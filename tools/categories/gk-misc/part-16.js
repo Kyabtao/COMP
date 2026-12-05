@@ -20,361 +20,361 @@
  "questions": [
   {
    "id": "gk-misc-p16-0001",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which currency is used in Guyana?",
    "options": [
-    "Fortitude - Cowardice",
-    "Fortitude - Friendship",
-    "Fortitude - Yielding",
-    "Fortitude - Turbulent"
-   ],
-   "answer": 0,
-   "explanation": "Only Fortitude - Cowardice is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0002",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pay through the nose - Take a subordinate role",
-    "Pay through the nose - Help in a difficult period",
-    "Pay through the nose - Very rarely",
-    "Pay through the nose - Pay too much"
-   ],
-   "answer": 3,
-   "explanation": "Only Pay through the nose - Pay too much is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0003",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The murder of one's brother - Inimitable",
-    "The murder of one's brother - Autobiographer",
-    "The murder of one's brother - Fratricide",
-    "The murder of one's brother - Patricide"
-   ],
-   "answer": 2,
-   "explanation": "Only The murder of one's brother - Fratricide is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0004",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Enrolment - Noticable",
-    "Enrolment - Enrollment",
-    "Enrolment - Emperior",
-    "Enrolment - Battalian"
-   ],
-   "answer": 1,
-   "explanation": "Only Enrolment - Enrollment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0005",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "SMPS - Power supply unit of a computer",
-    "Printer - Output device that produces hard copies",
-    "Multitasking - Organised collection of data",
-    "Cache memory - Very fast memory close to the CPU"
-   ],
-   "answer": 2,
-   "explanation": "The pair Multitasking - Organised collection of data is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0006",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "WPI - International Atomic Energy Agency",
-    "WPI - Wholesale Price Index",
-    "WPI - Medecins Sans Frontieres",
-    "WPI - Navigation with Indian Constellation"
-   ],
-   "answer": 1,
-   "explanation": "Only WPI - Wholesale Price Index is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0007",
-   "question": "Which currency is used in Nigeria?",
-   "options": [
+    "Sol",
+    "Guyanese Dollar",
     "Euro",
-    "Quetzal",
-    "Swiss Franc",
-    "Naira"
+    "Denar"
    ],
-   "answer": 3,
-   "explanation": "The currency of Nigeria is Abuja.",
+   "answer": 1,
+   "explanation": "The currency of Guyana is Guyanese Dollar.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0008",
-   "question": "Which element has atomic number 92?",
+   "id": "gk-misc-p16-0002",
+   "question": "To which category of elements does Copper belong?",
    "options": [
-    "Plutonium",
-    "Uranium",
-    "Helium",
-    "Germanium"
+    "Lanthanide",
+    "Actinide",
+    "Transition metal",
+    "Alkaline earth metal"
    ],
-   "answer": 1,
-   "explanation": "Atomic number 92 belongs to Uranium.",
+   "answer": 2,
+   "explanation": "Copper is classified as a Transition metal.",
    "topic": "Periodic Table",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0009",
+   "id": "gk-misc-p16-0003",
    "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "Rajiv Gandhi Orang National Park - Assam",
-    "Murlen National Park - Mizoram",
-    "Pin Valley National Park - Himachal Pradesh",
-    "Sitanadi Wildlife Sanctuary - Himachal Pradesh"
+    "Simlipal National Park - Odisha",
+    "Guru Ghasidas National Park - Odisha",
+    "Dudhwa National Park - Uttar Pradesh",
+    "Velavadar National Park - Gujarat"
    ],
-   "answer": 3,
-   "explanation": "The pair Sitanadi Wildlife Sanctuary - Himachal Pradesh is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Guru Ghasidas National Park - Odisha is not correctly matched.",
    "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0010",
-   "question": "Which of the following pairs of day and date is correctly matched?",
+   "id": "gk-misc-p16-0004",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "National Girl Child Day (India) - 14 November",
-    "National Girl Child Day (India) - 1 May",
-    "National Girl Child Day (India) - 22 December",
-    "National Girl Child Day (India) - 24 January"
+    "World Hypertension Day - 25 January",
+    "United Nations Day - 24 October",
+    "Gandhi Jayanti - 2 October",
+    "World Polio Day - 24 October"
    ],
-   "answer": 3,
-   "explanation": "Only National Girl Child Day (India) - 24 January is correctly matched.",
+   "answer": 0,
+   "explanation": "The pair World Hypertension Day - 25 January is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0011",
-   "question": "Self-satisfied is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0005",
+   "question": "Contempt is a synonym of which of the following words?",
    "options": [
-    "Itinerant",
-    "Vengeance",
-    "Complacent",
-    "Timid"
+    "Cryptic",
+    "Recalcitrant",
+    "Capricious",
+    "Disdain"
    ],
-   "answer": 2,
-   "explanation": "Self-satisfied is a synonym of Complacent.",
+   "answer": 3,
+   "explanation": "Contempt is a synonym of Disdain.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0012",
+   "id": "gk-misc-p16-0006",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Stagnant - Respected",
-    "Stagnant - Flowing",
-    "Stagnant - Rare",
-    "Stagnant - Plentiful"
+    "Alleviate - Divided",
+    "Alleviate - Industrious",
+    "Alleviate - Idealistic",
+    "Alleviate - Aggravate"
    ],
-   "answer": 1,
-   "explanation": "Only Stagnant - Flowing is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Alleviate - Aggravate is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0013",
+   "id": "gk-misc-p16-0007",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Pay through the nose - Pay too much",
-    "Pay through the nose - Remain undecided",
-    "Pay through the nose - Think before acting",
-    "Pay through the nose - Uncomfortable"
+    "Eat humble pie - Apologise humbly",
+    "Eat humble pie - A constant source of trouble",
+    "Eat humble pie - Surrender",
+    "Eat humble pie - Permanently"
    ],
    "answer": 0,
-   "explanation": "Only Pay through the nose - Pay too much is correctly matched.",
+   "explanation": "Only Eat humble pie - Apologise humbly is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0014",
+   "id": "gk-misc-p16-0008",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who has an unreasonable fear of strangers - Cannibal",
-    "One who has an unreasonable fear of strangers - Glutton",
-    "One who has an unreasonable fear of strangers - Xenophobic",
-    "One who has an unreasonable fear of strangers - Acrophobic"
+    "A place where medicines are prepared - Extempore",
+    "A place where medicines are prepared - Misanthrope",
+    "A place where medicines are prepared - Chauvinism",
+    "A place where medicines are prepared - Pharmacy"
    ],
-   "answer": 2,
-   "explanation": "Only One who has an unreasonable fear of strangers - Xenophobic is correctly matched.",
+   "answer": 3,
+   "explanation": "Only A place where medicines are prepared - Pharmacy is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0009",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IMA - Know Your Customer",
+    "IMA - National Defence Academy",
+    "IMA - Indian Military Academy",
+    "IMA - Net National Product"
+   ],
+   "answer": 2,
+   "explanation": "Only IMA - Indian Military Academy is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0010",
+   "question": "Which currency is used in San Marino?",
+   "options": [
+    "Tugrik",
+    "Euro",
+    "Liberian Dollar",
+    "Iraqi Dinar"
+   ],
+   "answer": 1,
+   "explanation": "The currency of San Marino is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0011",
+   "question": "To which category of elements does Selenium belong?",
+   "options": [
+    "Metalloid",
+    "Noble gas",
+    "Non-metal",
+    "Transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Selenium is classified as a Non-metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0012",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Kaimur Wildlife Sanctuary - Bihar",
+    "Simlipal National Park - Odisha",
+    "Nanda Devi National Park - West Bengal",
+    "Bandipur National Park - Karnataka"
+   ],
+   "answer": 2,
+   "explanation": "The pair Nanda Devi National Park - West Bengal is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0013",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Students' Day - 15 October",
+    "International Jazz Day - 19 November",
+    "World Radio Day - 13 February",
+    "World Vegan Day - 1 November"
+   ],
+   "answer": 1,
+   "explanation": "The pair International Jazz Day - 19 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0014",
+   "question": "Confuse is a synonym of which of the following words?",
+   "options": [
+    "Bewilder",
+    "Esoteric",
+    "Sedulous",
+    "Augment"
+   ],
+   "answer": 0,
+   "explanation": "Confuse is a synonym of Bewilder.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0015",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Irresistible - Advantagous",
-    "Irresistible - Irresistable",
-    "Irresistible - Wether",
-    "Irresistible - Humerous"
+    "Insolent - Polite",
+    "Insolent - Serious",
+    "Insolent - Rare",
+    "Insolent - Avoidable"
    ],
-   "answer": 1,
-   "explanation": "Only Irresistible - Irresistable is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only Insolent - Polite is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0016",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Webcam - Input device that captures video",
-    "Compiler - Program that converts source code into machine code",
-    "Keyboard - Input device used for typing",
-    "SMTP - Running several tasks at the same time"
+    "Eat humble pie - To lament what cannot be undone",
+    "Eat humble pie - Without wasting words",
+    "Eat humble pie - Face the main impact",
+    "Eat humble pie - Apologise humbly"
    ],
    "answer": 3,
-   "explanation": "The pair SMTP - Running several tasks at the same time is not correctly matched.",
-   "topic": "Computer Fundamentals",
+   "explanation": "Only Eat humble pie - Apologise humbly is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0017",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "LEO - United Nations High Commissioner for Refugees",
-    "LEO - Joint Entrance Examination",
-    "LEO - Low Earth Orbit",
-    "LEO - International Space Station"
+    "One who is always hopeful - Post-mortem",
+    "One who is always hopeful - Cannibal",
+    "One who is always hopeful - Omnipotent",
+    "One who is always hopeful - Optimist"
    ],
-   "answer": 2,
-   "explanation": "Only LEO - Low Earth Orbit is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 3,
+   "explanation": "Only One who is always hopeful - Optimist is correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0018",
-   "question": "Which currency is used in Eswatini?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Lilangeni",
-    "Euro",
-    "CFA Franc",
-    "US Dollar"
+    "POS - Deoxyribonucleic Acid",
+    "POS - Point of Sale",
+    "POS - National Cadet Corps",
+    "POS - National Institution for Transforming India"
+   ],
+   "answer": 1,
+   "explanation": "Only POS - Point of Sale is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0019",
+   "question": "Which currency is used in Haiti?",
+   "options": [
+    "Gourde",
+    "Birr",
+    "Canadian Dollar",
+    "Lebanese Pound"
    ],
    "answer": 0,
-   "explanation": "The currency of Eswatini is Mbabane.",
+   "explanation": "The currency of Haiti is Gourde.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0019",
-   "question": "Which element has atomic number 93?",
-   "options": [
-    "Mercury",
-    "Iron",
-    "Erbium",
-    "Neptunium"
-   ],
-   "answer": 3,
-   "explanation": "Atomic number 93 belongs to Neptunium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "gk-misc-p16-0020",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "question": "To which category of elements does Calcium belong?",
    "options": [
-    "Valley of Flowers National Park - Uttarakhand",
-    "Satkosia Tiger Reserve - Odisha",
-    "Pin Valley National Park - Maharashtra",
-    "Jim Corbett National Park - Uttarakhand"
+    "Post-transition metal",
+    "Alkaline earth metal",
+    "Lanthanide",
+    "Metalloid"
    ],
-   "answer": 2,
-   "explanation": "The pair Pin Valley National Park - Maharashtra is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
+   "answer": 1,
+   "explanation": "Calcium is classified as a Alkaline earth metal.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0021",
-   "question": "Which of the following pairs of day and date is correctly matched?",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "World Hepatitis Day - 11 October",
-    "World Hepatitis Day - 4 October",
-    "World Hepatitis Day - 28 July",
-    "World Hepatitis Day - 26 July"
+    "Ranthambore National Park - Rajasthan",
+    "Nanda Devi National Park - Uttarakhand",
+    "Dalma Wildlife Sanctuary - Mizoram",
+    "Vansda National Park - Gujarat"
    ],
    "answer": 2,
-   "explanation": "Only World Hepatitis Day - 28 July is correctly matched.",
-   "topic": "Important Days",
+   "explanation": "The pair Dalma Wildlife Sanctuary - Mizoram is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0022",
-   "question": "Punish is a synonym of which of the following words?",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "Sanguine",
-    "Contempt",
-    "Paucity",
-    "Castigate"
+    "World Water Day - 11 October",
+    "World Toilet Day - 19 November",
+    "International Migrants Day - 18 December",
+    "World Ozone Day - 16 September"
    ],
-   "answer": 3,
-   "explanation": "Punish is a synonym of Castigate.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "The pair World Water Day - 11 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0023",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Mysterious is a synonym of which of the following words?",
    "options": [
-    "Stagnant - Harmful",
-    "Stagnant - Interesting",
-    "Stagnant - Confident",
-    "Stagnant - Flowing"
+    "Gregarious",
+    "Pertinent",
+    "Curtail",
+    "Cryptic"
    ],
    "answer": 3,
-   "explanation": "Only Stagnant - Flowing is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
+   "explanation": "Mysterious is a synonym of Cryptic.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0024",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Look before you leap - To rebuke frankly",
-    "Look before you leap - Make an effort to improve",
-    "Look before you leap - Destroy at an early stage",
-    "Look before you leap - Think before acting"
+    "Insolent - Temporary",
+    "Insolent - Polite",
+    "Insolent - Provoke",
+    "Insolent - Divided"
    ],
-   "answer": 3,
-   "explanation": "Only Look before you leap - Think before acting is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 1,
+   "explanation": "Only Insolent - Polite is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -382,14 +382,14 @@
    "id": "gk-misc-p16-0025",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who has an unreasonable fear of strangers - Xenophobic",
-    "One who has an unreasonable fear of strangers - Claustrophobic",
-    "One who has an unreasonable fear of strangers - Biography",
-    "One who has an unreasonable fear of strangers - Acronym"
+    "A wolf in sheep's clothing - Secretly",
+    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
+    "A wolf in sheep's clothing - Something that seems bad but turns out to be good",
+    "A wolf in sheep's clothing - Unfair"
    ],
-   "answer": 0,
-   "explanation": "Only One who has an unreasonable fear of strangers - Xenophobic is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "Only A wolf in sheep's clothing - A dangerous person pretending to be harmless is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
@@ -397,134 +397,134 @@
    "id": "gk-misc-p16-0026",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Irresistible - Supercede",
-    "Irresistible - Cemetry",
-    "Irresistible - Irresistable",
-    "Irresistible - Sargeant"
+    "One who is always hopeful - Armoury",
+    "One who is always hopeful - Contagious",
+    "One who is always hopeful - Anarchy",
+    "One who is always hopeful - Optimist"
    ],
-   "answer": 2,
-   "explanation": "Only Irresistible - Irresistable is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "Only One who is always hopeful - Optimist is correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0027",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "CPU - Software stored permanently on a hardware chip",
-    "Assembler - Program that converts assembly language to machine code",
-    "C - Procedural programming language",
-    "Plug and play - Devices that work as soon as they are connected"
-   ],
-   "answer": 0,
-   "explanation": "The pair CPU - Software stored permanently on a hardware chip is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0028",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "LEO - University Grants Commission",
-    "LEO - Low Earth Orbit",
-    "LEO - Non Performing Asset",
-    "LEO - Bombay Stock Exchange"
+    "POS - International Union for Conservation of Nature",
+    "POS - Electromotive Force",
+    "POS - International Telecommunication Union",
+    "POS - Point of Sale"
    ],
-   "answer": 1,
-   "explanation": "Only LEO - Low Earth Orbit is correctly matched.",
+   "answer": 3,
+   "explanation": "Only POS - Point of Sale is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0029",
-   "question": "Which currency is used in Turkey?",
+   "id": "gk-misc-p16-0028",
+   "question": "Which currency is used in Albania?",
    "options": [
-    "Dram",
-    "Turkish Lira",
-    "Jamaican Dollar",
-    "Euro"
+    "Won",
+    "Belize Dollar",
+    "Lek",
+    "Congolese Franc"
    ],
-   "answer": 1,
-   "explanation": "The currency of Turkey is Ankara.",
+   "answer": 2,
+   "explanation": "The currency of Albania is Lek.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0030",
-   "question": "Which element has atomic number 75?",
+   "id": "gk-misc-p16-0029",
+   "question": "To which category of elements does Nickel belong?",
    "options": [
-    "Neptunium",
-    "Silicon",
-    "Rhenium",
-    "Strontium"
+    "Halogen",
+    "Post-transition metal",
+    "Transition metal",
+    "Non-metal"
    ],
    "answer": 2,
-   "explanation": "Atomic number 75 belongs to Rhenium.",
+   "explanation": "Nickel is classified as a Transition metal.",
    "topic": "Periodic Table",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0031",
+   "id": "gk-misc-p16-0030",
    "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "Veerangana Durgavati Tiger Reserve - Madhya Pradesh",
-    "Mudumalai National Park - Assam",
-    "Dachigam National Park - Jammu and Kashmir",
-    "Umred Karhandla Sanctuary - Maharashtra"
+    "Madhav Tiger Reserve - Madhya Pradesh",
+    "Kanwar Lake Bird Sanctuary - Bihar",
+    "Bhadra Tiger Reserve - Haryana",
+    "Sanjay Gandhi National Park - Maharashtra"
    ],
-   "answer": 1,
-   "explanation": "The pair Mudumalai National Park - Assam is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Bhadra Tiger Reserve - Haryana is not correctly matched.",
    "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0032",
-   "question": "Which of the following pairs of day and date is correctly matched?",
+   "id": "gk-misc-p16-0031",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Hepatitis Day - 4 July",
-    "World Hepatitis Day - 15 August",
-    "World Hepatitis Day - 24 October",
-    "World Hepatitis Day - 28 July"
+    "International Mountain Day - 11 December",
+    "World AIDS Day - 17 November",
+    "World Population Day - 11 July",
+    "International Jazz Day - 30 April"
    ],
-   "answer": 3,
-   "explanation": "Only World Hepatitis Day - 28 July is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair World AIDS Day - 17 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0033",
-   "question": "Trivial is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0032",
+   "question": "Forgive is a synonym of which of the following words?",
    "options": [
-    "Poignant",
-    "Munificent",
-    "Copious",
-    "Frivolous"
+    "Condone",
+    "Innovative",
+    "Wrath",
+    "Debilitate"
    ],
-   "answer": 3,
-   "explanation": "Trivial is a synonym of Frivolous.",
+   "answer": 0,
+   "explanation": "Forgive is a synonym of Condone.",
    "topic": "Synonyms",
    "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0033",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Enmity - Unproductive",
+    "Enmity - Friendship",
+    "Enmity - Secondary",
+    "Enmity - Prosperity"
+   ],
+   "answer": 1,
+   "explanation": "Only Enmity - Friendship is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0034",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ample - Insufficient",
-    "Ample - Concise",
-    "Ample - Extend",
-    "Ample - Flexible"
+    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
+    "A wolf in sheep's clothing - Bear the consequences",
+    "A wolf in sheep's clothing - To seek popular approval",
+    "A wolf in sheep's clothing - An important day"
    ],
    "answer": 0,
-   "explanation": "Only Ample - Insufficient is correctly matched.",
-   "topic": "Antonyms",
+   "explanation": "Only A wolf in sheep's clothing - A dangerous person pretending to be harmless is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
@@ -532,6529 +532,184 @@
    "id": "gk-misc-p16-0035",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Look before you leap - Live a miserable life",
-    "Look before you leap - To be honest",
-    "Look before you leap - Think before acting",
-    "Look before you leap - A cause of quarrel"
+    "One who studies languages - Zoo",
+    "One who studies languages - Linguist",
+    "One who studies languages - Connoisseur",
+    "One who studies languages - Soliloquy"
    ],
-   "answer": 2,
-   "explanation": "Only Look before you leap - Think before acting is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 1,
+   "explanation": "Only One who studies languages - Linguist is correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0036",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "A place where fishes are kept - Tailor",
-    "A place where fishes are kept - Regicide",
-    "A place where fishes are kept - Aquarium",
-    "A place where fishes are kept - Dockyard"
+    "CBI - International Atomic Energy Agency",
+    "CBI - Central Bureau of Investigation",
+    "CBI - Medecins Sans Frontieres",
+    "CBI - Navigation with Indian Constellation"
    ],
-   "answer": 2,
-   "explanation": "Only A place where fishes are kept - Aquarium is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "Only CBI - Central Bureau of Investigation is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0037",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which currency is used in Nigeria?",
    "options": [
-    "Remembrance - Posession",
-    "Remembrance - Rememberance",
-    "Remembrance - Wether",
-    "Remembrance - Beutiful"
+    "CFA Franc",
+    "Hryvnia",
+    "Seychellois Rupee",
+    "Naira"
    ],
-   "answer": 1,
-   "explanation": "Only Remembrance - Rememberance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
+   "answer": 3,
+   "explanation": "The currency of Nigeria is Naira.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0038",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
+   "question": "To which category of elements does Oganesson belong?",
    "options": [
-    "GUI - Interface that uses icons and windows",
-    "Cookie - Small file stored by a website in the browser",
-    "URL - Input device that captures sound",
-    "Unicode - Universal character encoding standard"
+    "Non-metal",
+    "Transition metal",
+    "Halogen",
+    "Noble gas"
    ],
-   "answer": 2,
-   "explanation": "The pair URL - Input device that captures sound is not correctly matched.",
-   "topic": "Computer Fundamentals",
+   "answer": 3,
+   "explanation": "Oganesson is classified as a Noble gas.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0039",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "APY - Union Public Service Commission",
-    "APY - European Organization for Nuclear Research",
-    "APY - Atal Pension Yojana",
-    "APY - International Maritime Organization"
+    "Kamlang Tiger Reserve - Arunachal Pradesh",
+    "Balphakram National Park - Madhya Pradesh",
+    "Chandra Prabha Wildlife Sanctuary - Uttar Pradesh",
+    "Guru Ghasidas National Park - Chhattisgarh"
    ],
-   "answer": 2,
-   "explanation": "Only APY - Atal Pension Yojana is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "The pair Balphakram National Park - Madhya Pradesh is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0040",
-   "question": "Which currency is used in Burkina Faso?",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "CFA Franc",
-    "Moroccan Dirham",
-    "Euro",
-    "Lilangeni"
+    "World Diabetes Day - 8 November",
+    "United Nations Day - 24 October",
+    "World Mental Health Day - 10 October",
+    "World Meteorological Day - 23 March"
    ],
    "answer": 0,
-   "explanation": "The currency of Burkina Faso is Ouagadougou.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
+   "explanation": "The pair World Diabetes Day - 8 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0041",
-   "question": "Which element has atomic number 51?",
+   "question": "Cautious is a synonym of which of the following words?",
    "options": [
-    "Rhodium",
-    "Antimony",
-    "Samarium",
-    "Strontium"
+    "Prudent",
+    "Fortitude",
+    "Banal",
+    "Comprehend"
    ],
-   "answer": 1,
-   "explanation": "Atomic number 51 belongs to Antimony.",
-   "topic": "Periodic Table",
+   "answer": 0,
+   "explanation": "Cautious is a synonym of Prudent.",
+   "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0042",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Keoladeo National Park - Rajasthan",
-    "Rajaji National Park - Uttarakhand",
-    "Dibru-Saikhowa National Park - Arunachal Pradesh",
-    "Anshi National Park - Karnataka"
+    "Enmity - Scarce",
+    "Enmity - Friendship",
+    "Enmity - Truth",
+    "Enmity - Agony"
    ],
-   "answer": 2,
-   "explanation": "The pair Dibru-Saikhowa National Park - Arunachal Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
+   "answer": 1,
+   "explanation": "Only Enmity - Friendship is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0043",
-   "question": "Which of the following pairs of day and date is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "World Water Day - 22 March",
-    "World Water Day - 10 October",
-    "World Water Day - 11 May",
-    "World Water Day - 3 May"
+    "By and large - To waste time",
+    "By and large - To retract one's statement",
+    "By and large - Generally",
+    "By and large - Relatives"
    ],
-   "answer": 0,
-   "explanation": "Only World Water Day - 22 March is correctly matched.",
-   "topic": "Important Days",
+   "answer": 2,
+   "explanation": "Only By and large - Generally is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0044",
-   "question": "Worsen is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Deteriorate",
-    "Deluge",
-    "Philanthropy",
-    "Empathy"
+    "One who studies languages - Infallible",
+    "One who studies languages - Mint",
+    "One who studies languages - Linguist",
+    "One who studies languages - Amphibians"
    ],
-   "answer": 0,
-   "explanation": "Worsen is a synonym of Deteriorate.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Only One who studies languages - Linguist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0045",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Ample - Cowardly",
-    "Ample - Liking",
-    "Ample - Mild",
-    "Ample - Insufficient"
+    "CBI - United Nations High Commissioner for Refugees",
+    "CBI - Joint Entrance Examination",
+    "CBI - Central Bureau of Investigation",
+    "CBI - International Space Station"
    ],
-   "answer": 3,
-   "explanation": "Only Ample - Insufficient is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "Only CBI - Central Bureau of Investigation is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0046",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which currency is used in Liechtenstein?",
    "options": [
-    "A leopard cannot change its spots - To be honest",
-    "A leopard cannot change its spots - To exaggerate a small matter",
-    "A leopard cannot change its spots - One's nature cannot be changed",
-    "A leopard cannot change its spots - Reveal secret information"
+    "Pula",
+    "Burundian Franc",
+    "Dalasi",
+    "Swiss Franc"
    ],
-   "answer": 2,
-   "explanation": "Only A leopard cannot change its spots - One's nature cannot be changed is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
+   "answer": 3,
+   "explanation": "The currency of Liechtenstein is Swiss Franc.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0047",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where fishes are kept - Nuisance",
-    "A place where fishes are kept - Scapegoat",
-    "A place where fishes are kept - Antibiotic",
-    "A place where fishes are kept - Aquarium"
-   ],
-   "answer": 3,
-   "explanation": "Only A place where fishes are kept - Aquarium is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0048",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Remembrance - Rememberance",
-    "Remembrance - Explaination",
-    "Remembrance - Referance",
-    "Remembrance - Supercede"
-   ],
-   "answer": 0,
-   "explanation": "Only Remembrance - Rememberance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0049",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Modem - Device that modulates signals for data transmission",
-    "Algorithm - Step by step method to solve a problem",
-    "ASCII - Standard code for representing characters",
-    "Unicode - Output device that prints large technical drawings"
-   ],
-   "answer": 3,
-   "explanation": "The pair Unicode - Output device that prints large technical drawings is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0050",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "APY - International Union for Conservation of Nature",
-    "APY - World Anti-Doping Agency",
-    "APY - Atal Pension Yojana",
-    "APY - Adenosine Triphosphate"
-   ],
-   "answer": 2,
-   "explanation": "Only APY - Atal Pension Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0051",
-   "question": "Which currency is used in Finland?",
-   "options": [
-    "Sol",
-    "Won",
-    "Euro",
-    "Bahamian Dollar"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Finland is Helsinki.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0052",
-   "question": "Which element has atomic number 109?",
-   "options": [
-    "Cobalt",
-    "Meitnerium",
-    "Phosphorus",
-    "Silver"
-   ],
-   "answer": 1,
-   "explanation": "Atomic number 109 belongs to Meitnerium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0053",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Kamlang Tiger Reserve - Arunachal Pradesh",
-    "Dibang Wildlife Sanctuary - Jammu and Kashmir",
-    "Rajiv Gandhi Orang National Park - Assam",
-    "Van Vihar National Park - Madhya Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "The pair Dibang Wildlife Sanctuary - Jammu and Kashmir is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0054",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Water Day - 27 September",
-    "World Water Day - 28 February",
-    "World Water Day - 8 May",
-    "World Water Day - 22 March"
-   ],
-   "answer": 3,
-   "explanation": "Only World Water Day - 22 March is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0055",
-   "question": "Beginner is a synonym of which of the following words?",
-   "options": [
-    "Novice",
-    "Innovative",
-    "Nomadic",
-    "Serene"
-   ],
-   "answer": 0,
-   "explanation": "Beginner is a synonym of Novice.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0056",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dubious - Obscure",
-    "Dubious - Meagre",
-    "Dubious - Scarce",
-    "Dubious - Certain"
-   ],
-   "answer": 3,
-   "explanation": "Only Dubious - Certain is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0057",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A leopard cannot change its spots - A dangerous person pretending to be harmless",
-    "A leopard cannot change its spots - Invalid",
-    "A leopard cannot change its spots - Without wasting words",
-    "A leopard cannot change its spots - One's nature cannot be changed"
-   ],
-   "answer": 3,
-   "explanation": "Only A leopard cannot change its spots - One's nature cannot be changed is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0058",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by officials - Chauvinism",
-    "Government by officials - Bureaucracy",
-    "Government by officials - Illiterate",
-    "Government by officials - Misanthrope"
-   ],
-   "answer": 1,
-   "explanation": "Only Government by officials - Bureaucracy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0059",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dependent - Parliment",
-    "Dependent - Dependant",
-    "Dependent - Unforseen",
-    "Dependent - Hunderd"
-   ],
-   "answer": 1,
-   "explanation": "Only Dependent - Dependant is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0060",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "CPU - The processing unit that executes instructions",
-    "URL - Address of a resource on the internet",
-    "HTTPS - Number system with base two",
-    "Scanner - Input device that converts paper documents to digital form"
-   ],
-   "answer": 2,
-   "explanation": "The pair HTTPS - Number system with base two is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0061",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "G20 - Launch Vehicle Mark 3",
-    "G20 - Athletics track and field club naming",
-    "G20 - Group of Twenty major economies",
-    "G20 - Non Performing Asset"
-   ],
-   "answer": 2,
-   "explanation": "Only G20 - Group of Twenty major economies is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0062",
-   "question": "Which currency is used in Angola?",
-   "options": [
-    "CFA Franc",
-    "Fijian Dollar",
-    "Kwanza",
-    "Cuban Peso"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Angola is Luanda.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0063",
-   "question": "Which element has atomic number 11?",
-   "options": [
-    "Rhenium",
-    "Tellurium",
-    "Sodium",
-    "Thorium"
-   ],
-   "answer": 2,
-   "explanation": "Atomic number 11 belongs to Sodium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0064",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Barnawapara Wildlife Sanctuary - Chhattisgarh",
-    "Melghat Tiger Reserve - Bihar",
-    "Rajgir Wildlife Sanctuary - Bihar",
-    "Kaimur Wildlife Sanctuary - Bihar"
-   ],
-   "answer": 1,
-   "explanation": "The pair Melghat Tiger Reserve - Bihar is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0065",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Statistics Day - 15 September",
-    "World Statistics Day - 14 December",
-    "World Statistics Day - 21 May",
-    "World Statistics Day - 20 October"
-   ],
-   "answer": 3,
-   "explanation": "Only World Statistics Day - 20 October is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0066",
-   "question": "Malicious is a synonym of which of the following words?",
-   "options": [
-    "Precipitate",
-    "Malevolent",
-    "Reverence",
-    "Magnanimous"
-   ],
-   "answer": 1,
-   "explanation": "Malicious is a synonym of Malevolent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0067",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dubious - Certain",
-    "Dubious - Lazy",
-    "Dubious - Cruel",
-    "Dubious - Wasteful"
-   ],
-   "answer": 0,
-   "explanation": "Only Dubious - Certain is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0068",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "In cold blood - Something easily understood",
-    "In cold blood - Deliberately and without emotion",
-    "In cold blood - Act wildly",
-    "In cold blood - To obstruct a plan"
-   ],
-   "answer": 1,
-   "explanation": "Only In cold blood - Deliberately and without emotion is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0069",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by officials - Cannibal",
-    "Government by officials - Bureaucracy",
-    "Government by officials - Post-mortem",
-    "Government by officials - Scapegoat"
-   ],
-   "answer": 1,
-   "explanation": "Only Government by officials - Bureaucracy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0070",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dependent - Bureu",
-    "Dependent - Dependant",
-    "Dependent - Sufficent",
-    "Dependent - Concieted"
-   ],
-   "answer": 1,
-   "explanation": "Only Dependent - Dependant is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0071",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Backup - Copy of data kept for recovery",
-    "IP address - Software that manages databases",
-    "GUI - Interface that uses icons and windows",
-    "Flowchart - Diagram of the steps of an algorithm"
-   ],
-   "answer": 1,
-   "explanation": "The pair IP address - Software that manages databases is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0072",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "G20 - Central Board of Direct Taxes",
-    "G20 - Union Public Service Commission",
-    "G20 - Group of Twenty major economies",
-    "G20 - Central Reserve Police Force"
-   ],
-   "answer": 2,
-   "explanation": "Only G20 - Group of Twenty major economies is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0073",
-   "question": "Which currency is used in Bahrain?",
-   "options": [
-    "Ouguiya",
-    "Australian Dollar",
-    "Bahraini Dinar",
-    "Sol"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Bahrain is Manama.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0074",
-   "question": "Which element has atomic number 114?",
-   "options": [
-    "Gallium",
-    "Flerovium",
-    "Carbon",
-    "Chlorine"
-   ],
-   "answer": 1,
-   "explanation": "Atomic number 114 belongs to Flerovium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0075",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bor Tiger Reserve - Maharashtra",
-    "Anshi National Park - Karnataka",
-    "Periyar National Park - Himachal Pradesh",
-    "Buxa Tiger Reserve - West Bengal"
-   ],
-   "answer": 2,
-   "explanation": "The pair Periyar National Park - Himachal Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0076",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Statistics Day - 9 August",
-    "World Statistics Day - 9 December",
-    "World Statistics Day - 20 October",
-    "World Statistics Day - 24 October"
-   ],
-   "answer": 2,
-   "explanation": "Only World Statistics Day - 20 October is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0077",
-   "question": "Destroy is a synonym of which of the following words?",
-   "options": [
-    "Annihilate",
-    "Coerce",
-    "Irascible",
-    "Nomadic"
-   ],
-   "answer": 0,
-   "explanation": "Destroy is a synonym of Annihilate.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0078",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sanguine - Replenish",
-    "Sanguine - Condemn",
-    "Sanguine - Pessimistic",
-    "Sanguine - Dull"
-   ],
-   "answer": 2,
-   "explanation": "Only Sanguine - Pessimistic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0079",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "In cold blood - Uncomfortable",
-    "In cold blood - A person who can do many things but is expert at none",
-    "In cold blood - Die while working",
-    "In cold blood - Deliberately and without emotion"
-   ],
-   "answer": 3,
-   "explanation": "Only In cold blood - Deliberately and without emotion is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0080",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who works with wood - Mint",
-    "A person who works with wood - Carpenter",
-    "A person who works with wood - Anarchy",
-    "A person who works with wood - Armoury"
-   ],
-   "answer": 1,
-   "explanation": "Only A person who works with wood - Carpenter is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0081",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cemetery - Cemetry",
-    "Cemetery - Facinate",
-    "Cemetery - Expedetion",
-    "Cemetery - Wellcome"
-   ],
-   "answer": 0,
-   "explanation": "Only Cemetery - Cemetry is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0082",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Bit - Smallest unit of digital data",
-    "TCP/IP - Core suite of internet protocols",
-    "SMPS - Network covering a city",
-    "Domain name - Human readable name of a website"
-   ],
-   "answer": 2,
-   "explanation": "The pair SMPS - Network covering a city is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0083",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "DC - Computed Tomography",
-    "DC - Direct Current",
-    "DC - Out Patient Department",
-    "DC - Comptroller and Auditor General"
-   ],
-   "answer": 1,
-   "explanation": "Only DC - Direct Current is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0084",
-   "question": "Which currency is used in Panama?",
-   "options": [
-    "Burundian Franc",
-    "CFA Franc",
-    "Balboa",
-    "Malawian Kwacha"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Panama is Panama City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0085",
-   "question": "Which element has atomic number 52?",
-   "options": [
-    "Carbon",
-    "Europium",
-    "Tellurium",
-    "Terbium"
-   ],
-   "answer": 2,
-   "explanation": "Atomic number 52 belongs to Tellurium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0086",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Vikramshila Gangetic Dolphin Sanctuary - Bihar",
-    "Bandipur National Park - Meghalaya",
-    "Intanki National Park - Nagaland",
-    "Silent Valley National Park - Kerala"
-   ],
-   "answer": 1,
-   "explanation": "The pair Bandipur National Park - Meghalaya is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0087",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "International Day of Peace - 4 July",
-    "International Day of Peace - 21 September",
-    "International Day of Peace - 11 May",
-    "International Day of Peace - 2 February"
-   ],
-   "answer": 1,
-   "explanation": "Only International Day of Peace - 21 September is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0088",
-   "question": "Uniform is a synonym of which of the following words?",
-   "options": [
-    "Hostile",
-    "Homogeneous",
-    "Uncanny",
-    "Susceptible"
-   ],
-   "answer": 1,
-   "explanation": "Uniform is a synonym of Homogeneous.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0089",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sanguine - Blameworthy",
-    "Sanguine - Plenty",
-    "Sanguine - Apathetic",
-    "Sanguine - Pessimistic"
-   ],
-   "answer": 3,
-   "explanation": "Only Sanguine - Pessimistic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0090",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "At daggers drawn - A person who can do many things but is expert at none",
-    "At daggers drawn - By fair or unfair means",
-    "At daggers drawn - In bitter enmity",
-    "At daggers drawn - To waste time"
-   ],
-   "answer": 2,
-   "explanation": "Only At daggers drawn - In bitter enmity is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0091",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who works with wood - Oligarchy",
-    "A person who works with wood - Zoo",
-    "A person who works with wood - Connoisseur",
-    "A person who works with wood - Carpenter"
-   ],
-   "answer": 3,
-   "explanation": "Only A person who works with wood - Carpenter is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0092",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cemetery - Liesure",
-    "Cemetery - Hapiness",
-    "Cemetery - Heros",
-    "Cemetery - Cemetry"
-   ],
-   "answer": 3,
-   "explanation": "Only Cemetery - Cemetry is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0093",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Monitor - Output device that displays visuals",
-    "DBMS - Device that modulates signals for data transmission",
-    "Webcam - Input device that captures video",
-    "Microphone - Input device that captures sound"
-   ],
-   "answer": 1,
-   "explanation": "The pair DBMS - Device that modulates signals for data transmission is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0094",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "DC - New Development Bank",
-    "DC - Employee Stock Option Plan",
-    "DC - Acquired Immune Deficiency Syndrome",
-    "DC - Direct Current"
-   ],
-   "answer": 3,
-   "explanation": "Only DC - Direct Current is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0095",
-   "question": "Which currency is used in Kuwait?",
-   "options": [
-    "Danish Krone",
-    "South Sudanese Pound",
-    "Moroccan Dirham",
-    "Kuwaiti Dinar"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Kuwait is Kuwait City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0096",
-   "question": "Which element has atomic number 6?",
-   "options": [
-    "Zirconium",
-    "Rhodium",
-    "Hydrogen",
-    "Carbon"
-   ],
-   "answer": 3,
-   "explanation": "Atomic number 6 belongs to Carbon.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0097",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Pin Valley National Park - Himachal Pradesh",
-    "Nagarhole National Park - Karnataka",
-    "Manas National Park - Uttarakhand",
-    "Pakhui Tiger Reserve - Arunachal Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "The pair Manas National Park - Uttarakhand is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0098",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "International Day of Peace - 20 October",
-    "International Day of Peace - 21 September",
-    "International Day of Peace - 19 August",
-    "International Day of Peace - 9 August"
-   ],
-   "answer": 1,
-   "explanation": "Only International Day of Peace - 21 September is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0099",
-   "question": "Relieve is a synonym of which of the following words?",
-   "options": [
-    "Alleviate",
-    "Reciprocal",
-    "Inadvertent",
-    "Surreptitious"
-   ],
-   "answer": 0,
-   "explanation": "Relieve is a synonym of Alleviate.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0100",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Capricious - Easy",
-    "Capricious - Intermittent",
-    "Capricious - Calm",
-    "Capricious - Steady"
-   ],
-   "answer": 3,
-   "explanation": "Only Capricious - Steady is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0101",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "At daggers drawn - In bitter enmity",
-    "At daggers drawn - Honest and open",
-    "At daggers drawn - Daydreams",
-    "At daggers drawn - Be dismissed from a job"
-   ],
-   "answer": 0,
-   "explanation": "Only At daggers drawn - In bitter enmity is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0102",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who cannot be imitated - Amphibians",
-    "One who cannot be imitated - Mint",
-    "One who cannot be imitated - Inimitable",
-    "One who cannot be imitated - Linguist"
-   ],
-   "answer": 2,
-   "explanation": "Only One who cannot be imitated - Inimitable is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0103",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reference - Bicycal",
-    "Reference - Changable",
-    "Reference - Referance",
-    "Reference - Labratory"
-   ],
-   "answer": 2,
-   "explanation": "Only Reference - Referance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0104",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "RAM - Volatile main memory used for running programs",
-    "Cache hit - When data requested is found in cache memory",
-    "HTML - Language used to structure web pages",
-    "Trojan horse - Portable USB flash storage device"
-   ],
-   "answer": 3,
-   "explanation": "The pair Trojan horse - Portable USB flash storage device is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0105",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CISF - Right to Education",
-    "CISF - Central Bureau of Investigation",
-    "CISF - Indian Space Research Organisation",
-    "CISF - Central Industrial Security Force"
-   ],
-   "answer": 3,
-   "explanation": "Only CISF - Central Industrial Security Force is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0106",
-   "question": "Which currency is used in Libya?",
-   "options": [
-    "Ringgit",
-    "Denar",
-    "Egyptian Pound",
-    "Libyan Dinar"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Libya is Tripoli.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0107",
-   "question": "Which element has atomic number 64?",
-   "options": [
-    "Terbium",
-    "Gadolinium",
-    "Boron",
-    "Aluminium"
-   ],
-   "answer": 1,
-   "explanation": "Atomic number 64 belongs to Gadolinium.",
-   "topic": "Periodic Table",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0108",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Jim Corbett National Park - Karnataka",
-    "Inderkilla National Park - Himachal Pradesh",
-    "Panna National Park - Madhya Pradesh",
-    "Nagarhole National Park - Karnataka"
-   ],
-   "answer": 0,
-   "explanation": "The pair Jim Corbett National Park - Karnataka is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0109",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Bee Day - 30 April",
-    "World Bee Day - 20 May",
-    "World Bee Day - fourth Sunday of September",
-    "World Bee Day - 29 September"
-   ],
-   "answer": 1,
-   "explanation": "Only World Bee Day - 20 May is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0110",
-   "question": "Dreadful is a synonym of which of the following words?",
-   "options": [
-    "Futile",
-    "Negligible",
-    "Appalling",
-    "Pacify"
-   ],
-   "answer": 2,
-   "explanation": "Dreadful is a synonym of Appalling.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0111",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Capricious - Timid",
-    "Capricious - Condemn",
-    "Capricious - Apathetic",
-    "Capricious - Steady"
-   ],
-   "answer": 3,
-   "explanation": "Only Capricious - Steady is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0112",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "All ears - Listening attentively",
-    "All ears - A hidden enemy",
-    "All ears - To exaggerate a small matter",
-    "All ears - Of the required standard"
-   ],
-   "answer": 0,
-   "explanation": "Only All ears - Listening attentively is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0113",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who cannot be imitated - Inimitable",
-    "One who cannot be imitated - Dystopia",
-    "One who cannot be imitated - Drunkard",
-    "One who cannot be imitated - Aviary"
-   ],
-   "answer": 0,
-   "explanation": "Only One who cannot be imitated - Inimitable is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0114",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reference - Occassion",
-    "Reference - Bicycal",
-    "Reference - Phenomenan",
-    "Reference - Referance"
-   ],
-   "answer": 3,
-   "explanation": "Only Reference - Referance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0115",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Byte - Eight bits of digital data",
-    "Worm - Malicious program that spreads on its own",
-    "Plug and play - Devices that work as soon as they are connected",
-    "Virus - Malicious program disguised as useful software"
-   ],
-   "answer": 3,
-   "explanation": "The pair Virus - Malicious program disguised as useful software is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0116",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CISF - National Institute of Technology",
-    "CISF - Geosynchronous Satellite Launch Vehicle",
-    "CISF - Central Industrial Security Force",
-    "CISF - Board of Control for Cricket in India"
-   ],
-   "answer": 2,
-   "explanation": "Only CISF - Central Industrial Security Force is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0117",
-   "question": "Which currency is used in Guinea?",
-   "options": [
-    "Som",
-    "Naira",
-    "Mexican Peso",
-    "Guinean Franc"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Guinea is Conakry.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0118",
-   "question": "To which category of elements does Neptunium belong?",
-   "options": [
-    "Actinide",
-    "Alkali metal",
-    "Non-metal",
-    "Noble gas"
-   ],
-   "answer": 0,
-   "explanation": "Neptunium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0119",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bandipur Tiger Reserve - Karnataka",
-    "Kanger Valley National Park - Chhattisgarh",
-    "Sanjay Gandhi National Park - Madhya Pradesh",
-    "Keibul Lamjao National Park - Manipur"
-   ],
-   "answer": 2,
-   "explanation": "The pair Sanjay Gandhi National Park - Madhya Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0120",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Bee Day - 20 May",
-    "World Bee Day - 26 January",
-    "World Bee Day - 3 March",
-    "World Bee Day - 14 October"
-   ],
-   "answer": 0,
-   "explanation": "Only World Bee Day - 20 May is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0121",
-   "question": "Gap is a synonym of which of the following words?",
-   "options": [
-    "Capitulate",
-    "Candid",
-    "Penchant",
-    "Hiatus"
-   ],
-   "answer": 3,
-   "explanation": "Gap is a synonym of Hiatus.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0122",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Benevolent - Solution",
-    "Benevolent - Independent",
-    "Benevolent - Malevolent",
-    "Benevolent - Unproductive"
-   ],
-   "answer": 2,
-   "explanation": "Only Benevolent - Malevolent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0123",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "All ears - Be logically sound",
-    "All ears - Catch in the act of doing wrong",
-    "All ears - An ambiguous compliment",
-    "All ears - Listening attentively"
-   ],
-   "answer": 3,
-   "explanation": "Only All ears - Listening attentively is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0124",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A substance that destroys germs - Autobiography",
-    "A substance that destroys germs - Barber",
-    "A substance that destroys germs - Hydrophobic",
-    "A substance that destroys germs - Disinfectant"
-   ],
-   "answer": 3,
-   "explanation": "Only A substance that destroys germs - Disinfectant is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0125",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Exaggerate - Oportunity",
-    "Exaggerate - Hereditory",
-    "Exaggerate - Irresistable",
-    "Exaggerate - Exagerate"
-   ],
-   "answer": 3,
-   "explanation": "Only Exaggerate - Exagerate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0126",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Python - High level general purpose programming language",
-    "Ransomware - Malware that locks files and demands payment",
-    "Virtual memory - Very fast memory close to the CPU",
-    "Compiler - Program that converts source code into machine code"
-   ],
-   "answer": 2,
-   "explanation": "The pair Virtual memory - Very fast memory close to the CPU is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0127",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "LED - International Maritime Organization",
-    "LED - Foreign Portfolio Investment",
-    "LED - Light Emitting Diode",
-    "LED - Jan Dhan, Aadhaar and Mobile"
-   ],
-   "answer": 2,
-   "explanation": "Only LED - Light Emitting Diode is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0128",
-   "question": "Which currency is used in Ukraine?",
-   "options": [
-    "Rufiyaa",
-    "Hryvnia",
-    "Euro",
-    "CFA Franc"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Ukraine is Kyiv.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0129",
-   "question": "To which category of elements does Hassium belong?",
-   "options": [
-    "Lanthanide",
-    "Non-metal",
-    "Alkaline earth metal",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Hassium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0130",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Vansda National Park - Gujarat",
-    "Anshi National Park - Uttarakhand",
-    "Guru Ghasidas National Park - Chhattisgarh",
-    "Phawngpui National Park - Mizoram"
-   ],
-   "answer": 1,
-   "explanation": "The pair Anshi National Park - Uttarakhand is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0131",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Computer Literacy Day - 2 December",
-    "World Computer Literacy Day - 11 July",
-    "World Computer Literacy Day - 4 February",
-    "World Computer Literacy Day - 24 October"
-   ],
-   "answer": 0,
-   "explanation": "Only World Computer Literacy Day - 2 December is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0132",
-   "question": "Thorough is a synonym of which of the following words?",
-   "options": [
-    "Intrinsic",
-    "Dormant",
-    "Meticulous",
-    "Painstaking"
-   ],
-   "answer": 3,
-   "explanation": "Thorough is a synonym of Painstaking.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0133",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Benevolent - Immune",
-    "Benevolent - Certain",
-    "Benevolent - Beneficial",
-    "Benevolent - Malevolent"
-   ],
-   "answer": 3,
-   "explanation": "Only Benevolent - Malevolent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0134",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Take to task - A constant source of trouble",
-    "Take to task - Permanently",
-    "Take to task - Reprimand",
-    "Take to task - Stranded"
-   ],
-   "answer": 2,
-   "explanation": "Only Take to task - Reprimand is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0135",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A substance that destroys germs - Meteorologist",
-    "A substance that destroys germs - Philanthropist",
-    "A substance that destroys germs - Plutocracy",
-    "A substance that destroys germs - Disinfectant"
-   ],
-   "answer": 3,
-   "explanation": "Only A substance that destroys germs - Disinfectant is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0136",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Exaggerate - Sieze",
-    "Exaggerate - Secratary",
-    "Exaggerate - Adolescant",
-    "Exaggerate - Exagerate"
-   ],
-   "answer": 3,
-   "explanation": "Only Exaggerate - Exagerate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0137",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Kernel - Core part of an operating system",
-    "HTTP - Protocol used to transfer web pages",
-    "Operating system - Malware that locks files and demands payment",
-    "SSD - Storage device with no moving parts"
-   ],
-   "answer": 2,
-   "explanation": "The pair Operating system - Malware that locks files and demands payment is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0138",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "LED - Research and Analysis Wing",
-    "LED - Unified Payments Interface",
-    "LED - Know Your Customer",
-    "LED - Light Emitting Diode"
-   ],
-   "answer": 3,
-   "explanation": "Only LED - Light Emitting Diode is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0139",
-   "question": "Which currency is used in Burundi?",
-   "options": [
-    "Yen",
-    "Lev",
-    "Shekel",
-    "Burundian Franc"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Burundi is Gitega.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0140",
-   "question": "To which category of elements does Xenon belong?",
-   "options": [
-    "Noble gas",
-    "Halogen",
-    "Lanthanide",
-    "Post-transition metal"
-   ],
-   "answer": 0,
-   "explanation": "Xenon is classified as a Noble gas.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0141",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Nagarhole National Park - Rajasthan",
-    "Nameri Tiger Reserve - Assam",
-    "Kanha Tiger Reserve - Madhya Pradesh",
-    "Mudumalai National Park - Tamil Nadu"
-   ],
-   "answer": 0,
-   "explanation": "The pair Nagarhole National Park - Rajasthan is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0142",
-   "question": "Which of the following pairs of day and date is correctly matched?",
-   "options": [
-    "World Computer Literacy Day - 1 July",
-    "World Computer Literacy Day - 17 November",
-    "World Computer Literacy Day - 21 November",
-    "World Computer Literacy Day - 2 December"
-   ],
-   "answer": 3,
-   "explanation": "Only World Computer Literacy Day - 2 December is correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0143",
-   "question": "Abundant is a synonym of which of the following words?",
-   "options": [
-    "Decorum",
-    "Copious",
-    "Germane",
-    "Superfluous"
-   ],
-   "answer": 1,
-   "explanation": "Abundant is a synonym of Copious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0144",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impede - Impossible",
-    "Impede - Length",
-    "Impede - Significant",
-    "Impede - Facilitate"
-   ],
-   "answer": 3,
-   "explanation": "Only Impede - Facilitate is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0145",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Take to task - Without wasting words",
-    "Take to task - Face the main impact",
-    "Take to task - Reprimand",
-    "Take to task - To become very angry"
-   ],
-   "answer": 2,
-   "explanation": "Only Take to task - Reprimand is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0146",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who does not care about food or comfort - Pandemic",
-    "One who does not care about food or comfort - Ascetic",
-    "One who does not care about food or comfort - Aristocracy",
-    "One who does not care about food or comfort - Zoologist"
-   ],
-   "answer": 1,
-   "explanation": "Only One who does not care about food or comfort - Ascetic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0147",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Mathematics - Appearence",
-    "Mathematics - Jealos",
-    "Mathematics - Millenium",
-    "Mathematics - Mathmatics"
-   ],
-   "answer": 3,
-   "explanation": "Only Mathematics - Mathmatics is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0148",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Cache hit - When data requested is found in cache memory",
-    "Flowchart - Diagram of the steps of an algorithm",
-    "POP3 - Protocol for retrieving email",
-    "Python - Informal description of a program"
-   ],
-   "answer": 3,
-   "explanation": "The pair Python - Informal description of a program is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0149",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RTE - Right to Education",
-    "RTE - National Testing Agency",
-    "RTE - Closed Circuit Television",
-    "RTE - European Organization for Nuclear Research"
-   ],
-   "answer": 0,
-   "explanation": "Only RTE - Right to Education is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0150",
-   "question": "Which currency is used in Ethiopia?",
-   "options": [
-    "Birr",
-    "Gourde",
-    "Zambian Kwacha",
-    "Lek"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Ethiopia is Addis Ababa.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0151",
-   "question": "To which category of elements does Vanadium belong?",
-   "options": [
-    "Transition metal",
-    "Post-transition metal",
-    "Lanthanide",
-    "Actinide"
-   ],
-   "answer": 0,
-   "explanation": "Vanadium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0152",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Kanha National Park - Madhya Pradesh",
-    "Panna National Park - Odisha",
-    "Vansda National Park - Gujarat",
-    "Nameri National Park - Assam"
-   ],
-   "answer": 1,
-   "explanation": "The pair Panna National Park - Odisha is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0153",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Sparrow Day - 21 May",
-    "World Ozone Day - 16 September",
-    "International Mother Language Day - 21 February",
-    "World Polio Day - 24 October"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Sparrow Day - 21 May is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0154",
-   "question": "Greed is a synonym of which of the following words?",
-   "options": [
-    "Avarice",
-    "Inadvertent",
-    "Deluge",
-    "Serene"
-   ],
-   "answer": 0,
-   "explanation": "Greed is a synonym of Avarice.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0155",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impede - Provoke",
-    "Impede - Agitation",
-    "Impede - Incompetent",
-    "Impede - Facilitate"
-   ],
-   "answer": 3,
-   "explanation": "Only Impede - Facilitate is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0156",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Iron horse - A railway engine",
-    "Iron horse - Unfair",
-    "Iron horse - Deliberate indifference",
-    "Iron horse - Secretly"
-   ],
-   "answer": 0,
-   "explanation": "Only Iron horse - A railway engine is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0157",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who does not care about food or comfort - Atheist",
-    "One who does not care about food or comfort - Analgesic",
-    "One who does not care about food or comfort - Ascetic",
-    "One who does not care about food or comfort - Philatelist"
-   ],
-   "answer": 2,
-   "explanation": "Only One who does not care about food or comfort - Ascetic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0158",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Mathematics - Foriegn",
-    "Mathematics - Ambitous",
-    "Mathematics - Mathmatics",
-    "Mathematics - Explaination"
-   ],
-   "answer": 2,
-   "explanation": "Only Mathematics - Mathmatics is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0159",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "DNS - System that translates domain names into IP addresses",
-    "MAN - Output device that displays visuals",
-    "Hub - Basic device that connects network devices",
-    "CLI - Interface that accepts typed commands"
-   ],
-   "answer": 1,
-   "explanation": "The pair MAN - Output device that displays visuals is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0160",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RTE - Right to Education",
-    "RTE - Human Immunodeficiency Virus",
-    "RTE - Tuberculosis",
-    "RTE - Public Private Partnership"
-   ],
-   "answer": 0,
-   "explanation": "Only RTE - Right to Education is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0161",
-   "question": "Which currency is used in Benin?",
-   "options": [
-    "Leu",
-    "CFA Franc",
-    "Loti",
-    "Manat"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Benin is Porto-Novo.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0162",
-   "question": "To which category of elements does Lanthanum belong?",
-   "options": [
-    "Post-transition metal",
-    "Transition metal",
-    "Metalloid",
-    "Lanthanide"
-   ],
-   "answer": 3,
-   "explanation": "Lanthanum is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0163",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Namdapha National Park - Arunachal Pradesh",
-    "Bhimbandh Wildlife Sanctuary - Bihar",
-    "Bandhavgarh National Park - Arunachal Pradesh",
-    "Kamlang Tiger Reserve - Arunachal Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "The pair Bandhavgarh National Park - Arunachal Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0164",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Migrants Day - 18 December",
-    "International Mother Language Day - 21 February",
-    "Teachers' Day (India) - 28 July",
-    "International Nurses Day - 12 May"
-   ],
-   "answer": 2,
-   "explanation": "The pair Teachers' Day (India) - 28 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0165",
-   "question": "Sluggish is a synonym of which of the following words?",
-   "options": [
-    "Torpid",
-    "Prodigal",
-    "Penitent",
-    "Robust"
-   ],
-   "answer": 0,
-   "explanation": "Sluggish is a synonym of Torpid.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0166",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Gregarious - Sufficient",
-    "Gregarious - Inconspicuous",
-    "Gregarious - Solitary",
-    "Gregarious - Timid"
-   ],
-   "answer": 2,
-   "explanation": "Only Gregarious - Solitary is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0167",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Iron horse - To seek popular approval",
-    "Iron horse - An important day",
-    "Iron horse - A railway engine",
-    "Iron horse - An absurd and unlikely story"
-   ],
-   "answer": 2,
-   "explanation": "Only Iron horse - A railway engine is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0168",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place of perfect happiness - Blacksmith",
-    "A place of perfect happiness - Tailor",
-    "A place of perfect happiness - Monologue",
-    "A place of perfect happiness - Utopia"
-   ],
-   "answer": 3,
-   "explanation": "Only A place of perfect happiness - Utopia is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0169",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acquaintance - Mathmatics",
-    "Acquaintance - Aquaintance",
-    "Acquaintance - Preceeding",
-    "Acquaintance - Accesible"
-   ],
-   "answer": 1,
-   "explanation": "Only Acquaintance - Aquaintance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0170",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Binary - Number system with base two",
-    "Trojan horse - Malicious program disguised as useful software",
-    "Pen drive - The processing unit that executes instructions",
-    "Scanner - Input device that converts paper documents to digital form"
-   ],
-   "answer": 2,
-   "explanation": "The pair Pen drive - The processing unit that executes instructions is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0171",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ORS - Oral Rehydration Solution",
-    "ORS - Net Asset Value",
-    "ORS - Brahmaputra Moscow missile",
-    "ORS - Study Webs of Active Learning for Young Aspiring Minds"
-   ],
-   "answer": 0,
-   "explanation": "Only ORS - Oral Rehydration Solution is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0172",
-   "question": "Which currency is used in Azerbaijan?",
-   "options": [
-    "Qatari Riyal",
-    "Manat",
-    "Leu",
-    "US Dollar"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Azerbaijan is Baku.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0173",
-   "question": "To which category of elements does Moscovium belong?",
-   "options": [
-    "Actinide",
-    "Post-transition metal",
-    "Transition metal",
-    "Lanthanide"
-   ],
-   "answer": 1,
-   "explanation": "Moscovium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0174",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bhadra Tiger Reserve - Karnataka",
-    "Dibang Wildlife Sanctuary - Arunachal Pradesh",
-    "Bor Tiger Reserve Buffer - Maharashtra",
-    "Dachigam National Park - West Bengal"
-   ],
-   "answer": 3,
-   "explanation": "The pair Dachigam National Park - West Bengal is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0175",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World First Aid Day - second Saturday of September",
-    "World Bee Day - 20 May",
-    "World Hindi Day - 10 January",
-    "Republic Day (India) - 18 December"
-   ],
-   "answer": 3,
-   "explanation": "The pair Republic Day (India) - 18 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0176",
-   "question": "Kind is a synonym of which of the following words?",
-   "options": [
-    "Frivolous",
-    "Germane",
-    "Innate",
-    "Benevolent"
-   ],
-   "answer": 3,
-   "explanation": "Kind is a synonym of Benevolent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0177",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Gregarious - Diminish",
-    "Gregarious - Respected",
-    "Gregarious - Decide",
-    "Gregarious - Solitary"
-   ],
-   "answer": 3,
-   "explanation": "Only Gregarious - Solitary is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0178",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tide over - To retract one's statement",
-    "Tide over - Show one's feelings openly",
-    "Tide over - Help in a difficult period",
-    "Tide over - Relatives"
-   ],
-   "answer": 2,
-   "explanation": "Only Tide over - Help in a difficult period is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0179",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place of perfect happiness - Dystopia",
-    "A place of perfect happiness - Linguist",
-    "A place of perfect happiness - Vegetarian",
-    "A place of perfect happiness - Utopia"
-   ],
-   "answer": 3,
-   "explanation": "Only A place of perfect happiness - Utopia is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0180",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acquaintance - Aggrevate",
-    "Acquaintance - Labratory",
-    "Acquaintance - Aquaintance",
-    "Acquaintance - Sacrafice"
-   ],
-   "answer": 2,
-   "explanation": "Only Acquaintance - Aquaintance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0181",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "SSD - Storage device with no moving parts",
-    "Malware - Software designed to damage or intrude",
-    "Ransomware - Malware that locks files and demands payment",
-    "Byte - Storage device with no moving parts"
-   ],
-   "answer": 3,
-   "explanation": "The pair Byte - Storage device with no moving parts is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0182",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ORS - Gross Domestic Product",
-    "ORS - Oral Rehydration Solution",
-    "ORS - Commission for Agricultural Costs and Prices",
-    "ORS - Pension Fund Regulatory and Development Authority"
-   ],
-   "answer": 1,
-   "explanation": "Only ORS - Oral Rehydration Solution is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0183",
-   "question": "Which currency is used in Guyana?",
-   "options": [
-    "Manat",
-    "Guyanese Dollar",
-    "Surinamese Dollar",
-    "Euro"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Guyana is Georgetown.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0184",
-   "question": "To which category of elements does Fermium belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Lanthanide",
-    "Actinide",
-    "Noble gas"
-   ],
-   "answer": 2,
-   "explanation": "Fermium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0185",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Indira Gandhi Wildlife Sanctuary - Uttar Pradesh",
-    "Bhimbandh Wildlife Sanctuary - Bihar",
-    "Khangchendzonga National Park - Sikkim",
-    "Nanda Devi National Park - Uttarakhand"
-   ],
-   "answer": 0,
-   "explanation": "The pair Indira Gandhi Wildlife Sanctuary - Uttar Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0186",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Toilet Day - 19 November",
-    "World Students' Day - 15 October",
-    "International Anti-Corruption Day - 9 December",
-    "World Book Day - 10 February"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Book Day - 10 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0187",
-   "question": "Calm is a synonym of which of the following words?",
-   "options": [
-    "Coerce",
-    "Serene",
-    "Verbose",
-    "Eminent"
-   ],
-   "answer": 1,
-   "explanation": "Calm is a synonym of Serene.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0188",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Conceal - Reveal",
-    "Conceal - Steady",
-    "Conceal - Seriousness",
-    "Conceal - Light"
-   ],
-   "answer": 0,
-   "explanation": "Only Conceal - Reveal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0189",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tide over - To discuss private matters openly",
-    "Tide over - Very rarely",
-    "Tide over - A very short distance",
-    "Tide over - Help in a difficult period"
-   ],
-   "answer": 3,
-   "explanation": "Only Tide over - Help in a difficult period is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0190",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where bees are kept - Patricide",
-    "A place where bees are kept - Entomologist",
-    "A place where bees are kept - Chauvinism",
-    "A place where bees are kept - Apiary"
-   ],
-   "answer": 3,
-   "explanation": "Only A place where bees are kept - Apiary is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0191",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fascinate - Gaurantee",
-    "Fascinate - Facinate",
-    "Fascinate - Arguement",
-    "Fascinate - Wierd"
-   ],
-   "answer": 1,
-   "explanation": "Only Fascinate - Facinate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0192",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Application software - Program that converts assembly language to machine code",
-    "Pen drive - Portable USB flash storage device",
-    "Operating system - Software that manages hardware and applications",
-    "JavaScript - Language that adds behaviour to web pages"
-   ],
-   "answer": 0,
-   "explanation": "The pair Application software - Program that converts assembly language to machine code is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0193",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NASA - Dematerialised account for shares",
-    "NASA - Medecins Sans Frontieres",
-    "NASA - National Aeronautics and Space Administration",
-    "NASA - National Electronic Funds Transfer"
-   ],
-   "answer": 2,
-   "explanation": "Only NASA - National Aeronautics and Space Administration is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0194",
-   "question": "Which currency is used in Australia?",
-   "options": [
-    "Australian Dollar",
-    "Sudanese Pound",
-    "CFA Franc",
-    "Guarani"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Australia is Canberra.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0195",
-   "question": "To which category of elements does Iron belong?",
-   "options": [
-    "Lanthanide",
-    "Alkaline earth metal",
-    "Halogen",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Iron is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0196",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Buxa Tiger Reserve - Maharashtra",
-    "Van Vihar National Park - Madhya Pradesh",
-    "Dachigam National Park - Jammu and Kashmir",
-    "Bor Tiger Reserve - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Buxa Tiger Reserve - Maharashtra is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0197",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Book Day - 23 April",
-    "International Mountain Day - 11 December",
-    "World Diabetes Day - 22 March",
-    "World Sparrow Day - 20 March"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Diabetes Day - 22 March is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0198",
-   "question": "Commonplace is a synonym of which of the following words?",
-   "options": [
-    "Scrupulous",
-    "Uncanny",
-    "Banal",
-    "Resilient"
-   ],
-   "answer": 2,
-   "explanation": "Commonplace is a synonym of Banal.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0199",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Conceal - Retain",
-    "Conceal - Reveal",
-    "Conceal - Genuine",
-    "Conceal - Soothe"
-   ],
-   "answer": 1,
-   "explanation": "Only Conceal - Reveal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0200",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Crocodile tears - Listening attentively",
-    "Crocodile tears - Catch in the act of doing wrong",
-    "Crocodile tears - Insincere grief",
-    "Crocodile tears - Much excitement over a trivial matter"
-   ],
-   "answer": 2,
-   "explanation": "Only Crocodile tears - Insincere grief is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0201",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where bees are kept - Apiary",
-    "A place where bees are kept - Invincible",
-    "A place where bees are kept - Mobocracy",
-    "A place where bees are kept - Tailor"
-   ],
-   "answer": 0,
-   "explanation": "Only A place where bees are kept - Apiary is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0202",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fascinate - Facinate",
-    "Fascinate - Convinient",
-    "Fascinate - Buisness",
-    "Fascinate - Perseverence"
-   ],
-   "answer": 0,
-   "explanation": "Only Fascinate - Facinate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0203",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Database - Organised collection of data",
-    "Encryption - Process of converting data into unreadable form",
-    "BIOS - Language used to style web pages",
-    "JavaScript - Language that adds behaviour to web pages"
-   ],
-   "answer": 2,
-   "explanation": "The pair BIOS - Language used to style web pages is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0204",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NASA - International Union for Conservation of Nature",
-    "NASA - International Cricket Council",
-    "NASA - National Aeronautics and Space Administration",
-    "NASA - Institute of Banking Personnel Selection"
-   ],
-   "answer": 2,
-   "explanation": "Only NASA - National Aeronautics and Space Administration is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0205",
-   "question": "Which currency is used in Monaco?",
-   "options": [
-    "Euro",
-    "Tenge",
-    "Metical",
-    "Ringgit"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Monaco is Monaco.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0206",
-   "question": "To which category of elements does Phosphorus belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Transition metal",
-    "Alkali metal",
-    "Non-metal"
-   ],
-   "answer": 3,
-   "explanation": "Phosphorus is classified as a Non-metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0207",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Silent Valley National Park - West Bengal",
-    "Vansda National Park - Gujarat",
-    "Bandipur National Park - Karnataka",
-    "Balphakram National Park - Meghalaya"
-   ],
-   "answer": 0,
-   "explanation": "The pair Silent Valley National Park - West Bengal is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0208",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Day of Education - 21 February",
-    "World Kindness Day - 13 November",
-    "International Day of Peace - 21 September",
-    "World AIDS Day - 1 December"
-   ],
-   "answer": 0,
-   "explanation": "The pair International Day of Education - 21 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0209",
-   "question": "Decrease is a synonym of which of the following words?",
-   "options": [
-    "Succinct",
-    "Sedulous",
-    "Diminish",
-    "Conspicuous"
-   ],
-   "answer": 2,
-   "explanation": "Decrease is a synonym of Diminish.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0210",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Docile - Unruly",
-    "Docile - Neglect",
-    "Docile - Clear",
-    "Docile - Safe"
-   ],
-   "answer": 0,
-   "explanation": "Only Docile - Unruly is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0211",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Crocodile tears - To make a fresh start",
-    "Crocodile tears - Insincere grief",
-    "Crocodile tears - Send a short letter",
-    "Crocodile tears - Agree completely"
-   ],
-   "answer": 1,
-   "explanation": "Only Crocodile tears - Insincere grief is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0212",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plants that live for one season - Regicide",
-    "Plants that live for one season - Oligarchy",
-    "Plants that live for one season - Tailor",
-    "Plants that live for one season - Annuals"
-   ],
-   "answer": 3,
-   "explanation": "Only Plants that live for one season - Annuals is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0213",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Chief - Writting",
-    "Chief - Consience",
-    "Chief - Cheif",
-    "Chief - Disatisfied"
-   ],
-   "answer": 2,
-   "explanation": "Only Chief - Cheif is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0214",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Cache - Software designed to damage or intrude",
-    "CLI - Interface that accepts typed commands",
-    "Motherboard - Main circuit board of a computer",
-    "Utility software - Program that maintains and optimises the system"
-   ],
-   "answer": 0,
-   "explanation": "The pair Cache - Software designed to damage or intrude is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0215",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PAN - Alternating Current",
-    "PAN - Association of Mutual Funds in India",
-    "PAN - Permanent Account Number",
-    "PAN - Competition Commission of India"
-   ],
-   "answer": 2,
-   "explanation": "Only PAN - Permanent Account Number is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0216",
-   "question": "Which currency is used in Mali?",
-   "options": [
-    "Bahamian Dollar",
-    "Liberian Dollar",
-    "Ngultrum",
-    "CFA Franc"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Mali is Bamako.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0217",
-   "question": "To which category of elements does Astatine belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Halogen",
-    "Actinide",
-    "Non-metal"
-   ],
-   "answer": 1,
-   "explanation": "Astatine is classified as a Halogen.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0218",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Tadoba National Park - Mizoram",
-    "Anshi National Park - Karnataka",
-    "Dalma Wildlife Sanctuary - Jharkhand",
-    "Hemis National Park - Ladakh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Tadoba National Park - Mizoram is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0219",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "National Girl Child Day (India) - 14 October",
-    "World Ozone Day - 16 September",
-    "National Education Day (India) - 11 November",
-    "World Philosophy Day - third Thursday of November"
-   ],
-   "answer": 0,
-   "explanation": "The pair National Girl Child Day (India) - 14 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0220",
-   "question": "Joy is a synonym of which of the following words?",
-   "options": [
-    "Capitulate",
-    "Connoisseur",
-    "Adversity",
-    "Ecstasy"
-   ],
-   "answer": 3,
-   "explanation": "Joy is a synonym of Ecstasy.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0221",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Docile - Safety",
-    "Docile - Agony",
-    "Docile - Diminish",
-    "Docile - Unruly"
-   ],
-   "answer": 3,
-   "explanation": "Only Docile - Unruly is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0222",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A nine days' wonder - A short-lived sensation",
-    "A nine days' wonder - Lose one's temper suddenly",
-    "A nine days' wonder - Be ruined",
-    "A nine days' wonder - Deliberately delaying"
-   ],
-   "answer": 0,
-   "explanation": "Only A nine days' wonder - A short-lived sensation is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0223",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plants that live for one season - Librarian",
-    "Plants that live for one season - Sociologist",
-    "Plants that live for one season - Annuals",
-    "Plants that live for one season - Numismatist"
-   ],
-   "answer": 2,
-   "explanation": "Only Plants that live for one season - Annuals is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0224",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Chief - Convinient",
-    "Chief - Ambasador",
-    "Chief - Referance",
-    "Chief - Cheif"
-   ],
-   "answer": 3,
-   "explanation": "Only Chief - Cheif is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0225",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Malware - Software designed to damage or intrude",
-    "Bluetooth - Malicious program disguised as useful software",
-    "Web browser - Software used to view web pages",
-    "Pseudocode - Informal description of a program"
-   ],
-   "answer": 1,
-   "explanation": "The pair Bluetooth - Malicious program disguised as useful software is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0226",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PAN - National Service Scheme",
-    "PAN - Initial Public Offering",
-    "PAN - International Committee of the Red Cross",
-    "PAN - Permanent Account Number"
-   ],
-   "answer": 3,
-   "explanation": "Only PAN - Permanent Account Number is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0227",
-   "question": "Which currency is used in France?",
-   "options": [
-    "Sri Lankan Rupee",
-    "Somali Shilling",
-    "Rufiyaa",
-    "Euro"
-   ],
-   "answer": 3,
-   "explanation": "The currency of France is Paris.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0228",
-   "question": "To which category of elements does Selenium belong?",
-   "options": [
-    "Non-metal",
-    "Transition metal",
-    "Alkali metal",
-    "Post-transition metal"
-   ],
-   "answer": 0,
-   "explanation": "Selenium is classified as a Non-metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0229",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Simlipal National Park - Bihar",
-    "Kudremukh National Park - Karnataka",
-    "Bhimbandh Wildlife Sanctuary - Bihar",
-    "Gautam Buddha Wildlife Sanctuary - Bihar"
-   ],
-   "answer": 0,
-   "explanation": "The pair Simlipal National Park - Bihar is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0230",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "National Education Day (India) - 11 November",
-    "Doctors' Day (India) - 1 July",
-    "World Milk Day - 1 June",
-    "Earth Day - 8 May"
-   ],
-   "answer": 3,
-   "explanation": "The pair Earth Day - 8 May is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0231",
-   "question": "Unpredictable is a synonym of which of the following words?",
-   "options": [
-    "Capricious",
-    "Ingenious",
-    "Ubiquitous",
-    "Equanimity"
-   ],
-   "answer": 0,
-   "explanation": "Unpredictable is a synonym of Capricious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0232",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Banal - Careless",
-    "Banal - Mild",
-    "Banal - Original",
-    "Banal - Sincerity"
-   ],
-   "answer": 2,
-   "explanation": "Only Banal - Original is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0233",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A nine days' wonder - A decision cannot be changed",
-    "A nine days' wonder - To rebuke frankly",
-    "A nine days' wonder - Help in a difficult period",
-    "A nine days' wonder - A short-lived sensation"
-   ],
-   "answer": 3,
-   "explanation": "Only A nine days' wonder - A short-lived sensation is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0234",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that can be eaten - Claustrophobic",
-    "Something that can be eaten - Acronym",
-    "Something that can be eaten - Mint",
-    "Something that can be eaten - Edible"
-   ],
-   "answer": 3,
-   "explanation": "Only Something that can be eaten - Edible is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0235",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ambassador - Particulary",
-    "Ambassador - Scisors",
-    "Ambassador - Ambasador",
-    "Ambassador - Tendancy"
-   ],
-   "answer": 2,
-   "explanation": "Only Ambassador - Ambasador is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0236",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "Encryption - L1, L2 and L3 are cache levels",
-    "HTTPS - Secure version of the web transfer protocol",
-    "Multiprocessing - Using more than one processor at a time",
-    "IP address - Unique address of a device on a network"
-   ],
-   "answer": 0,
-   "explanation": "The pair Encryption - L1, L2 and L3 are cache levels is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0237",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "FIFA - Federation Internationale de Football Association",
-    "FIFA - Association of South East Asian Nations",
-    "FIFA - Medecins Sans Frontieres",
-    "FIFA - European Organization for Nuclear Research"
-   ],
-   "answer": 0,
-   "explanation": "Only FIFA - Federation Internationale de Football Association is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0238",
-   "question": "Which currency is used in United Arab Emirates?",
-   "options": [
-    "Dirham",
-    "Manat",
-    "Euro",
-    "Som"
-   ],
-   "answer": 0,
-   "explanation": "The currency of United Arab Emirates is Abu Dhabi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0239",
-   "question": "To which category of elements does Lead belong?",
-   "options": [
-    "Actinide",
-    "Post-transition metal",
-    "Noble gas",
-    "Alkali metal"
-   ],
-   "answer": 1,
-   "explanation": "Lead is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0240",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Simlipal National Park - Odisha",
-    "Hemis National Park - Ladakh",
-    "Veerangana Durgavati Tiger Reserve - Madhya Pradesh",
-    "Dudhwa National Park - West Bengal"
-   ],
-   "answer": 3,
-   "explanation": "The pair Dudhwa National Park - West Bengal is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0241",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Mother Language Day - 21 February",
-    "International Mountain Day - 11 December",
-    "International Day of Peace - 21 September",
-    "International Day of the Girl Child - 28 July"
-   ],
-   "answer": 3,
-   "explanation": "The pair International Day of the Girl Child - 28 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0242",
-   "question": "Lively is a synonym of which of the following words?",
-   "options": [
-    "Homogeneous",
-    "Deluge",
-    "Feasible",
-    "Vivacious"
-   ],
-   "answer": 3,
-   "explanation": "Lively is a synonym of Vivacious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0243",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Banal - Unscrupulous",
-    "Banal - Idealistic",
-    "Banal - Fearful",
-    "Banal - Original"
-   ],
-   "answer": 3,
-   "explanation": "Only Banal - Original is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0244",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Burn the midnight oil - Immediately",
-    "Burn the midnight oil - Study or work late into the night",
-    "Burn the midnight oil - Of the required standard",
-    "Burn the midnight oil - Relatives"
-   ],
-   "answer": 1,
-   "explanation": "Only Burn the midnight oil - Study or work late into the night is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0245",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that can be eaten - Hydrophobic",
-    "Something that can be eaten - Invincible",
-    "Something that can be eaten - Hangar",
-    "Something that can be eaten - Edible"
-   ],
-   "answer": 3,
-   "explanation": "Only Something that can be eaten - Edible is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0246",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ambassador - Dissapoint",
-    "Ambassador - Restaurent",
-    "Ambassador - Ambasador",
-    "Ambassador - Villian"
-   ],
-   "answer": 2,
-   "explanation": "Only Ambassador - Ambasador is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0247",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "C - Procedural programming language",
-    "Application software - Program that performs a user task",
-    "Domain name - Human readable name of a website",
-    "Overclocking - Output device that displays visuals"
-   ],
-   "answer": 3,
-   "explanation": "The pair Overclocking - Output device that displays visuals is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0248",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "FIFA - Unmanned Aerial Vehicle",
-    "FIFA - Enforcement Directorate",
-    "FIFA - Federation Internationale de Football Association",
-    "FIFA - European Space Agency"
-   ],
-   "answer": 2,
-   "explanation": "Only FIFA - Federation Internationale de Football Association is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0249",
-   "question": "Which currency is used in Trinidad and Tobago?",
-   "options": [
-    "Lek",
-    "Swiss Franc",
-    "Trinidad and Tobago Dollar",
-    "Euro"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Trinidad and Tobago is Port of Spain.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0250",
-   "question": "To which category of elements does Thulium belong?",
-   "options": [
-    "Non-metal",
-    "Lanthanide",
-    "Transition metal",
-    "Actinide"
-   ],
-   "answer": 1,
-   "explanation": "Thulium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0251",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Dholpur-Karauli Tiger Reserve - Rajasthan",
-    "Anamudi Shola National Park - Kerala",
-    "Parambikulam Tiger Reserve - Madhya Pradesh",
-    "Sariska Tiger Reserve - Rajasthan"
-   ],
-   "answer": 2,
-   "explanation": "The pair Parambikulam Tiger Reserve - Madhya Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0252",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "United Nations Day - 24 October",
-    "World Kindness Day - 13 November",
-    "National Education Day (India) - fourth Sunday of September",
-    "Independence Day (India) - 15 August"
-   ],
-   "answer": 2,
-   "explanation": "The pair National Education Day (India) - fourth Sunday of September is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0253",
-   "question": "Obedient is a synonym of which of the following words?",
-   "options": [
-    "Vindicate",
-    "Docile",
-    "Eccentric",
-    "Vacillate"
-   ],
-   "answer": 1,
-   "explanation": "Obedient is a synonym of Docile.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0254",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Prudent - Reckless",
-    "Prudent - Lazy",
-    "Prudent - Modest",
-    "Prudent - Careless"
-   ],
-   "answer": 0,
-   "explanation": "Only Prudent - Reckless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0255",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Burn the midnight oil - Completely",
-    "Burn the midnight oil - Study or work late into the night",
-    "Burn the midnight oil - Keep away from",
-    "Burn the midnight oil - Unacceptable"
-   ],
-   "answer": 1,
-   "explanation": "Only Burn the midnight oil - Study or work late into the night is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0256",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of being in closed spaces - Octogenarian",
-    "One who has an unreasonable fear of being in closed spaces - Polyandry",
-    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
-    "One who has an unreasonable fear of being in closed spaces - Nuisance"
-   ],
-   "answer": 2,
-   "explanation": "Only One who has an unreasonable fear of being in closed spaces - Claustrophobic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0257",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Existence - Existense",
-    "Existence - Transfering",
-    "Existence - Suprise",
-    "Existence - Dependant"
-   ],
-   "answer": 0,
-   "explanation": "Only Existence - Existense is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0258",
-   "question": "Which of the following pairs of term and description is NOT correctly matched?",
-   "options": [
-    "CSS - Language used to style web pages",
-    "Boot - Process of starting a computer",
-    "Binary - Number system with base two",
-    "Firewall - Output device that produces sound"
-   ],
-   "answer": 3,
-   "explanation": "The pair Firewall - Output device that produces sound is not correctly matched.",
-   "topic": "Computer Fundamentals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0259",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UIDAI - Out Patient Department",
-    "UIDAI - Electrocardiogram",
-    "UIDAI - Unique Identification Authority of India",
-    "UIDAI - Pradhan Mantri Ujjwala Yojana"
-   ],
-   "answer": 2,
-   "explanation": "Only UIDAI - Unique Identification Authority of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0260",
-   "question": "Which currency is used in San Marino?",
-   "options": [
-    "Euro",
-    "Kip",
-    "Somoni",
-    "Turkish Lira"
-   ],
-   "answer": 0,
-   "explanation": "The currency of San Marino is San Marino.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0261",
-   "question": "To which category of elements does Silicon belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Noble gas",
-    "Halogen"
-   ],
-   "answer": 0,
-   "explanation": "Silicon is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0262",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bandhavgarh Tiger Reserve - Jharkhand",
-    "Sariska Tiger Reserve - Rajasthan",
-    "Simlipal National Park - Odisha",
-    "Udanti Sitanadi Tiger Reserve - Chhattisgarh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bandhavgarh Tiger Reserve - Jharkhand is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0263",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Standards Day - 14 October",
-    "International Day of the World's Indigenous Peoples - 9 August",
-    "Constitution Day (India) - 2 December",
-    "World AIDS Day - 1 December"
-   ],
-   "answer": 2,
-   "explanation": "The pair Constitution Day (India) - 2 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0264",
-   "question": "Sharpness is a synonym of which of the following words?",
-   "options": [
-    "Acumen",
-    "Falter",
-    "Capricious",
-    "Exorbitant"
-   ],
-   "answer": 0,
-   "explanation": "Sharpness is a synonym of Acumen.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0265",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Prudent - Reckless",
-    "Prudent - Permanent",
-    "Prudent - Plentiful",
-    "Prudent - Increase"
-   ],
-   "answer": 0,
-   "explanation": "Only Prudent - Reckless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0266",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dragging one's feet - Lose one's temper suddenly",
-    "Dragging one's feet - Make every effort",
-    "Dragging one's feet - Deliberately delaying",
-    "Dragging one's feet - A day of festivity"
-   ],
-   "answer": 2,
-   "explanation": "Only Dragging one's feet - Deliberately delaying is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0267",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of being in closed spaces - Patricide",
-    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
-    "One who has an unreasonable fear of being in closed spaces - Barber",
-    "One who has an unreasonable fear of being in closed spaces - Aquarium"
-   ],
-   "answer": 1,
-   "explanation": "Only One who has an unreasonable fear of being in closed spaces - Claustrophobic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0268",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Existence - Interupt",
-    "Existence - Concieted",
-    "Existence - Courgaeous",
-    "Existence - Existense"
-   ],
-   "answer": 3,
-   "explanation": "Only Existence - Existense is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0269",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UIDAI - Brahmaputra Moscow missile",
-    "UIDAI - Central Reserve Police Force",
-    "UIDAI - Unique Identification Authority of India",
-    "UIDAI - Atal Pension Yojana"
-   ],
-   "answer": 2,
-   "explanation": "Only UIDAI - Unique Identification Authority of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0270",
-   "question": "Which currency is used in India?",
-   "options": [
-    "Tugrik",
-    "Baht",
-    "Indian Rupee",
-    "Afghani"
-   ],
-   "answer": 2,
-   "explanation": "The currency of India is New Delhi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0271",
-   "question": "To which category of elements does Polonium belong?",
-   "options": [
-    "Actinide",
-    "Alkali metal",
-    "Metalloid",
-    "Halogen"
-   ],
-   "answer": 2,
-   "explanation": "Polonium is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0272",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Rajaji National Park - Uttarakhand",
-    "Achanakmar Tiger Reserve - Uttar Pradesh",
-    "Keibul Lamjao National Park - Manipur",
-    "Bandipur Tiger Reserve - Karnataka"
-   ],
-   "answer": 1,
-   "explanation": "The pair Achanakmar Tiger Reserve - Uttar Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0273",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "United Nations Day for South-South Cooperation - 12 September",
-    "World Diabetes Day - 14 November",
-    "World Polio Day - 24 October",
-    "National Science Day (India) - 4 October"
-   ],
-   "answer": 3,
-   "explanation": "The pair National Science Day (India) - 4 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0274",
-   "question": "Talkative is a synonym of which of the following words?",
-   "options": [
-    "Somnolent",
-    "Garrulous",
-    "Adversary",
-    "Brevity"
-   ],
-   "answer": 1,
-   "explanation": "Talkative is a synonym of Garrulous.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0275",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reticent - Talkative",
-    "Reticent - Birth",
-    "Reticent - Garrulous",
-    "Reticent - Stingy"
-   ],
-   "answer": 0,
-   "explanation": "Only Reticent - Talkative is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0276",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dragging one's feet - Agree completely",
-    "Dragging one's feet - A person who can do many things but is expert at none",
-    "Dragging one's feet - Make an effort to improve",
-    "Dragging one's feet - Deliberately delaying"
-   ],
-   "answer": 3,
-   "explanation": "Only Dragging one's feet - Deliberately delaying is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0277",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where weapons are stored - Chauvinism",
-    "A place where weapons are stored - Biennials",
-    "A place where weapons are stored - Armoury",
-    "A place where weapons are stored - Antonyms"
-   ],
-   "answer": 2,
-   "explanation": "Only A place where weapons are stored - Armoury is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0278",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Perseverance - Desparate",
-    "Perseverance - Perseverence",
-    "Perseverance - Ambitous",
-    "Perseverance - Inteligence"
-   ],
-   "answer": 1,
-   "explanation": "Only Perseverance - Perseverence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0279",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BARC - Bhabha Atomic Research Centre",
-    "BARC - United Nations Development Programme",
-    "BARC - South Asian Association for Regional Cooperation",
-    "BARC - One Time Password"
-   ],
-   "answer": 0,
-   "explanation": "Only BARC - Bhabha Atomic Research Centre is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0280",
-   "question": "Which currency is used in Portugal?",
-   "options": [
-    "CFA Franc",
-    "Sol",
-    "Cordoba",
-    "Euro"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Portugal is Lisbon.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0281",
-   "question": "To which category of elements does Antimony belong?",
-   "options": [
-    "Post-transition metal",
-    "Metalloid",
-    "Alkali metal",
-    "Transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Antimony is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0282",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Rajaji National Park - Gujarat",
-    "Valley of Flowers National Park - Uttarakhand",
-    "Eravikulam National Park - Kerala",
-    "Kanha National Park - Madhya Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Rajaji National Park - Gujarat is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0283",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Teachers' Day (India) - 5 September",
-    "Human Rights Day - 10 December",
-    "Independence Day (USA) - 11 July",
-    "World Radio Day - 13 February"
-   ],
-   "answer": 2,
-   "explanation": "The pair Independence Day (USA) - 11 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0284",
-   "question": "Meticulous is a synonym of which of the following words?",
-   "options": [
-    "Fastidious",
-    "Eulogy",
-    "Pacify",
-    "Malleable"
-   ],
-   "answer": 0,
-   "explanation": "Meticulous is a synonym of Fastidious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0285",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reticent - Impossible",
-    "Reticent - Neglect",
-    "Reticent - Talkative",
-    "Reticent - Cowardly"
-   ],
-   "answer": 2,
-   "explanation": "Only Reticent - Talkative is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0286",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Spill the beans - Reveal secret information",
-    "Spill the beans - To lament what cannot be undone",
-    "Spill the beans - Cowardly",
-    "Spill the beans - Full details"
-   ],
-   "answer": 0,
-   "explanation": "Only Spill the beans - Reveal secret information is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0287",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where weapons are stored - Autobiographer",
-    "A place where weapons are stored - Incorrigible",
-    "A place where weapons are stored - Library",
-    "A place where weapons are stored - Armoury"
-   ],
-   "answer": 3,
-   "explanation": "Only A place where weapons are stored - Armoury is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0288",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Perseverance - Occurence",
-    "Perseverance - Liason",
-    "Perseverance - Changable",
-    "Perseverance - Perseverence"
-   ],
-   "answer": 3,
-   "explanation": "Only Perseverance - Perseverence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0289",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BARC - Bhabha Atomic Research Centre",
-    "BARC - Adenosine Triphosphate",
-    "BARC - United Nations Environment Programme",
-    "BARC - Central Teacher Eligibility Test"
-   ],
-   "answer": 0,
-   "explanation": "Only BARC - Bhabha Atomic Research Centre is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0290",
-   "question": "Which currency is used in North Korea?",
-   "options": [
-    "Euro",
-    "Won",
-    "Canadian Dollar",
-    "Tanzanian Shilling"
-   ],
-   "answer": 1,
-   "explanation": "The currency of North Korea is Pyongyang.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0291",
-   "question": "To which category of elements does Americium belong?",
-   "options": [
-    "Transition metal",
-    "Actinide",
-    "Alkali metal",
-    "Non-metal"
-   ],
-   "answer": 1,
-   "explanation": "Americium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0292",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bor Tiger Reserve - Karnataka",
-    "Dibru-Saikhowa National Park - Assam",
-    "Udanti Sitanadi Tiger Reserve - Chhattisgarh",
-    "Anshi National Park - Karnataka"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bor Tiger Reserve - Karnataka is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0293",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Environment Day - 5 June",
-    "International Literacy Day - 7 April",
-    "National Youth Day (India) - 12 January",
-    "United Nations Day for South-South Cooperation - 12 September"
-   ],
-   "answer": 1,
-   "explanation": "The pair International Literacy Day - 7 April is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0294",
-   "question": "Flood is a synonym of which of the following words?",
-   "options": [
-    "Plight",
-    "Reciprocal",
-    "Sanguine",
-    "Deluge"
-   ],
-   "answer": 3,
-   "explanation": "Flood is a synonym of Deluge.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0295",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Zealous - Apathetic",
-    "Zealous - Talkative",
-    "Zealous - Serious",
-    "Zealous - Cowardice"
-   ],
-   "answer": 0,
-   "explanation": "Only Zealous - Apathetic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0296",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Spill the beans - Spoil a plan",
-    "Spill the beans - Bear the consequences",
-    "Spill the beans - Lose self-control",
-    "Spill the beans - Reveal secret information"
-   ],
-   "answer": 3,
-   "explanation": "Only Spill the beans - Reveal secret information is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0297",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who lives a simple life without possessions - Epitaph",
-    "One who lives a simple life without possessions - Recluse",
-    "One who lives a simple life without possessions - Fratricide",
-    "One who lives a simple life without possessions - Aviary"
-   ],
-   "answer": 1,
-   "explanation": "Only One who lives a simple life without possessions - Recluse is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0298",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Interrupt - Abundence",
-    "Interrupt - Sophistocated",
-    "Interrupt - Interupt",
-    "Interrupt - Grammer"
-   ],
-   "answer": 2,
-   "explanation": "Only Interrupt - Interupt is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0299",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICAR - Central Board of Indirect Taxes and Customs",
-    "ICAR - International Space Station",
-    "ICAR - Indian Council of Agricultural Research",
-    "ICAR - Direct Benefit Transfer"
-   ],
-   "answer": 2,
-   "explanation": "Only ICAR - Indian Council of Agricultural Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0300",
-   "question": "Which currency is used in Bolivia?",
-   "options": [
-    "Ngultrum",
-    "Zambian Kwacha",
-    "Leu",
-    "Boliviano"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Bolivia is Sucre.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0301",
-   "question": "To which category of elements does Berkelium belong?",
-   "options": [
-    "Post-transition metal",
-    "Non-metal",
-    "Alkaline earth metal",
-    "Actinide"
-   ],
-   "answer": 3,
-   "explanation": "Berkelium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0302",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Desert National Park - Madhya Pradesh",
-    "Nagarhole National Park - Karnataka",
-    "Manas National Park - Assam",
-    "Melghat Tiger Reserve - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Desert National Park - Madhya Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0303",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Gandhi Jayanti - 2 October",
-    "World Television Day - 18 December",
-    "World Computer Security Day - 30 November",
-    "World Osteoporosis Day - 20 October"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Television Day - 18 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0304",
-   "question": "Unharmed is a synonym of which of the following words?",
-   "options": [
-    "Augment",
-    "Innate",
-    "Arduous",
-    "Unscathed"
-   ],
-   "answer": 3,
-   "explanation": "Unharmed is a synonym of Unscathed.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0305",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Zealous - Flowing",
-    "Zealous - Provoke",
-    "Zealous - Apathetic",
-    "Zealous - Extravagant"
-   ],
-   "answer": 2,
-   "explanation": "Only Zealous - Apathetic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0306",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To bell the cat - Catch in the act of doing wrong",
-    "To bell the cat - To take the risk",
-    "To bell the cat - Solve a difficult problem",
-    "To bell the cat - Be ruined"
-   ],
-   "answer": 1,
-   "explanation": "Only To bell the cat - To take the risk is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0307",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who lives a simple life without possessions - Numismatist",
-    "One who lives a simple life without possessions - Recluse",
-    "One who lives a simple life without possessions - Aquarium",
-    "One who lives a simple life without possessions - Bureaucracy"
-   ],
-   "answer": 1,
-   "explanation": "Only One who lives a simple life without possessions - Recluse is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0308",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Interrupt - Cemetry",
-    "Interrupt - Knowlege",
-    "Interrupt - Withold",
-    "Interrupt - Interupt"
-   ],
-   "answer": 3,
-   "explanation": "Only Interrupt - Interupt is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0309",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICAR - Indian Council of Agricultural Research",
-    "ICAR - Electrocardiogram",
-    "ICAR - Global Positioning System",
-    "ICAR - United Nations High Commissioner for Refugees"
-   ],
-   "answer": 0,
-   "explanation": "Only ICAR - Indian Council of Agricultural Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0310",
-   "question": "Which currency is used in Papua New Guinea?",
-   "options": [
-    "Sol",
-    "Barbadian Dollar",
-    "Kina",
-    "Euro"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Papua New Guinea is Port Moresby.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0311",
-   "question": "To which category of elements does Sodium belong?",
-   "options": [
-    "Noble gas",
-    "Post-transition metal",
-    "Alkali metal",
-    "Transition metal"
-   ],
-   "answer": 2,
-   "explanation": "Sodium is classified as a Alkali metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0312",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Bhadra Tiger Reserve - Maharashtra",
-    "Kanwar Lake Bird Sanctuary - Bihar",
-    "Bandhavgarh National Park - Madhya Pradesh",
-    "Nanda Devi National Park - Uttarakhand"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bhadra Tiger Reserve - Maharashtra is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0313",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Independence Day (India) - 15 August",
-    "World Standards Day - 14 October",
-    "World Milk Day - 1 June",
-    "International Jazz Day - 14 November"
-   ],
-   "answer": 3,
-   "explanation": "The pair International Jazz Day - 14 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0314",
-   "question": "Silent is a synonym of which of the following words?",
-   "options": [
-    "Hypocrisy",
-    "Jubilant",
-    "Taciturn",
-    "Curtail"
-   ],
-   "answer": 2,
-   "explanation": "Silent is a synonym of Taciturn.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0315",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ostentatious - Modest",
-    "Ostentatious - Stingy",
-    "Ostentatious - Serious",
-    "Ostentatious - Thrifty"
-   ],
-   "answer": 0,
-   "explanation": "Only Ostentatious - Modest is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0316",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To bell the cat - Face any danger",
-    "To bell the cat - Solve a difficult problem",
-    "To bell the cat - To take the risk",
-    "To bell the cat - Study or work late into the night"
-   ],
-   "answer": 2,
-   "explanation": "Only To bell the cat - To take the risk is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0317",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who works with iron - Monologue",
-    "A person who works with iron - Blacksmith",
-    "A person who works with iron - Goldsmith",
-    "A person who works with iron - Epidemic"
-   ],
-   "answer": 1,
-   "explanation": "Only A person who works with iron - Blacksmith is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0318",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Separately - Geniune",
-    "Separately - Scisors",
-    "Separately - Seperate",
-    "Separately - Separetly"
-   ],
-   "answer": 3,
-   "explanation": "Only Separately - Separetly is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0319",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "KYC - Know Your Customer",
-    "KYC - Wholesale Price Index",
-    "KYC - International Civil Aviation Organization",
-    "KYC - National Service Scheme"
-   ],
-   "answer": 0,
-   "explanation": "Only KYC - Know Your Customer is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0320",
-   "question": "Which currency is used in Serbia?",
-   "options": [
-    "Dinar",
-    "Euro",
-    "Egyptian Pound",
-    "Syrian Pound"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Serbia is Belgrade.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0321",
-   "question": "To which category of elements does Lawrencium belong?",
-   "options": [
-    "Lanthanide",
-    "Transition metal",
-    "Actinide",
-    "Alkaline earth metal"
-   ],
-   "answer": 2,
-   "explanation": "Lawrencium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0322",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Sunderbans Tiger Reserve - West Bengal",
-    "Udanti Sitanadi Tiger Reserve - Chhattisgarh",
-    "Nokrek National Park - Rajasthan",
-    "Indira Gandhi Wildlife Sanctuary - Tamil Nadu"
-   ],
-   "answer": 2,
-   "explanation": "The pair Nokrek National Park - Rajasthan is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0323",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Computer Security Day - 30 November",
-    "Children's Day (India) - 14 November",
-    "World Philosophy Day - 28 July",
-    "World Energy Conservation Day - 14 December"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Philosophy Day - 28 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0324",
-   "question": "Cautious is a synonym of which of the following words?",
-   "options": [
-    "Vex",
-    "Wary",
-    "Penitent",
-    "Connoisseur"
-   ],
-   "answer": 1,
-   "explanation": "Cautious is a synonym of Wary.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0325",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ostentatious - Modest",
-    "Ostentatious - Disloyal",
-    "Ostentatious - Praise",
-    "Ostentatious - Truth"
-   ],
-   "answer": 0,
-   "explanation": "Only Ostentatious - Modest is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0326",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Move heaven and earth - Facing the same difficulty",
-    "Move heaven and earth - Destroy at an early stage",
-    "Move heaven and earth - Make every effort",
-    "Move heaven and earth - Act in defiance of"
-   ],
-   "answer": 2,
-   "explanation": "Only Move heaven and earth - Make every effort is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0327",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who works with iron - Blacksmith",
-    "A person who works with iron - Fragile",
-    "A person who works with iron - Somniloquist",
-    "A person who works with iron - Hermit"
-   ],
-   "answer": 0,
-   "explanation": "Only A person who works with iron - Blacksmith is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0328",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Separately - Separetly",
-    "Separately - Persue",
-    "Separately - Mathmatics",
-    "Separately - Cemetry"
-   ],
-   "answer": 0,
-   "explanation": "Only Separately - Separetly is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0329",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "KYC - Indian Council of Agricultural Research",
-    "KYC - Indian Institute of Management",
-    "KYC - United Nations Environment Programme",
-    "KYC - Know Your Customer"
-   ],
-   "answer": 3,
-   "explanation": "Only KYC - Know Your Customer is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0330",
-   "question": "Which currency is used in Central African Republic?",
-   "options": [
-    "CFA Franc",
-    "Euro",
-    "Sudanese Pound",
-    "Boliviano"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Central African Republic is Bangui.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0331",
-   "question": "To which category of elements does Titanium belong?",
-   "options": [
-    "Actinide",
-    "Lanthanide",
-    "Transition metal",
-    "Halogen"
-   ],
-   "answer": 2,
-   "explanation": "Titanium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0332",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Nanda Devi National Park - Arunachal Pradesh",
-    "Parambikulam Tiger Reserve - Kerala",
-    "Gir National Park - Gujarat",
-    "Sitanadi Wildlife Sanctuary - Chhattisgarh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Nanda Devi National Park - Arunachal Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0333",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Radiography Day - 8 November",
-    "World AIDS Day - 23 April",
-    "International Day of Peace - 21 September",
-    "World Diabetes Day - 14 November"
-   ],
-   "answer": 1,
-   "explanation": "The pair World AIDS Day - 23 April is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0334",
-   "question": "Respect is a synonym of which of the following words?",
-   "options": [
-    "Deference",
-    "Paucity",
-    "Deplete",
-    "Eccentric"
-   ],
-   "answer": 0,
-   "explanation": "Respect is a synonym of Deference.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0335",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Relinquish - Soothe",
-    "Relinquish - Harmful",
-    "Relinquish - Retain",
-    "Relinquish - Fragile"
-   ],
-   "answer": 2,
-   "explanation": "Only Relinquish - Retain is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0336",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Move heaven and earth - To take the risk",
-    "Move heaven and earth - Deceive",
-    "Move heaven and earth - Make every effort",
-    "Move heaven and earth - To win a victory"
-   ],
-   "answer": 2,
-   "explanation": "Only Move heaven and earth - Make every effort is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0337",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The murder of a human being - Dialogue",
-    "The murder of a human being - Dystopia",
-    "The murder of a human being - Autobiography",
-    "The murder of a human being - Homicide"
-   ],
-   "answer": 3,
-   "explanation": "Only The murder of a human being - Homicide is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0338",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Relevant - Relevent",
-    "Relevant - Scisors",
-    "Relevant - Enviroment",
-    "Relevant - Dependant"
-   ],
-   "answer": 0,
-   "explanation": "Only Relevant - Relevent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0339",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MRI - Sashastra Seema Bal",
-    "MRI - Group of Twenty major economies",
-    "MRI - Employees' Provident Fund",
-    "MRI - Magnetic Resonance Imaging"
-   ],
-   "answer": 3,
-   "explanation": "Only MRI - Magnetic Resonance Imaging is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0340",
-   "question": "Which currency is used in Namibia?",
-   "options": [
-    "Belize Dollar",
-    "Australian Dollar",
-    "Dinar",
-    "Namibian Dollar"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Namibia is Windhoek.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0341",
-   "question": "To which category of elements does Livermorium belong?",
-   "options": [
-    "Actinide",
-    "Transition metal",
-    "Post-transition metal",
-    "Alkaline earth metal"
-   ],
-   "answer": 2,
-   "explanation": "Livermorium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0342",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Betla National Park - Odisha",
-    "Pench National Park - Madhya Pradesh",
-    "Vansda National Park - Gujarat",
-    "Eravikulam National Park - Kerala"
-   ],
-   "answer": 0,
-   "explanation": "The pair Betla National Park - Odisha is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0343",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Labour Day - 5 June",
-    "World Mental Health Day - 10 October",
-    "National Girl Child Day (India) - 24 January",
-    "International Nurses Day - 12 May"
-   ],
-   "answer": 0,
-   "explanation": "The pair International Labour Day - 5 June is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0344",
-   "question": "Deep respect is a synonym of which of the following words?",
-   "options": [
-    "Obsolete",
-    "Reverence",
-    "Brevity",
-    "Foster"
-   ],
-   "answer": 1,
-   "explanation": "Deep respect is a synonym of Reverence.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0345",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Relinquish - Retain",
-    "Relinquish - Conventional",
-    "Relinquish - Birth",
-    "Relinquish - Certain"
-   ],
-   "answer": 0,
-   "explanation": "Only Relinquish - Retain is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0346",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To feather one's nest - To enrich oneself",
-    "To feather one's nest - Punish",
-    "To feather one's nest - Acknowledge a rival's merits",
-    "To feather one's nest - Deliberately and without emotion"
-   ],
-   "answer": 0,
-   "explanation": "Only To feather one's nest - To enrich oneself is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0347",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The murder of a human being - Regicide",
-    "The murder of a human being - Homicide",
-    "The murder of a human being - Author",
-    "The murder of a human being - Monologue"
-   ],
-   "answer": 1,
-   "explanation": "Only The murder of a human being - Homicide is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0348",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Relevant - Relevent",
-    "Relevant - Sacrafice",
-    "Relevant - Hereditory",
-    "Relevant - Enviroment"
-   ],
-   "answer": 0,
-   "explanation": "Only Relevant - Relevent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0349",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MRI - Bhabha Atomic Research Centre",
-    "MRI - Research and Analysis Wing",
-    "MRI - National Payments Corporation of India",
-    "MRI - Magnetic Resonance Imaging"
-   ],
-   "answer": 3,
-   "explanation": "Only MRI - Magnetic Resonance Imaging is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0350",
-   "question": "Which currency is used in Singapore?",
-   "options": [
-    "Sri Lankan Rupee",
-    "Singapore Dollar",
-    "Real",
-    "Surinamese Dollar"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Singapore is Singapore.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0351",
-   "question": "To which category of elements does Radon belong?",
-   "options": [
-    "Noble gas",
-    "Actinide",
-    "Alkali metal",
-    "Halogen"
-   ],
-   "answer": 0,
-   "explanation": "Radon is classified as a Noble gas.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0352",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Gir National Park - Gujarat",
-    "Dholpur-Karauli Tiger Reserve - Rajasthan",
-    "Guru Ghasidas-Tamor Pingla Tiger Reserve - Bihar",
-    "Khangchendzonga National Park - Sikkim"
-   ],
-   "answer": 2,
-   "explanation": "The pair Guru Ghasidas-Tamor Pingla Tiger Reserve - Bihar is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0353",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Refugee Day - 20 June",
-    "International Mountain Day - 11 December",
-    "International Women's Day - 8 March",
-    "World Hypertension Day - 23 March"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Hypertension Day - 23 March is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0354",
-   "question": "Widespread is a synonym of which of the following words?",
-   "options": [
-    "Augment",
-    "Preposterous",
-    "Sagacious",
-    "Prevalent"
-   ],
-   "answer": 3,
-   "explanation": "Widespread is a synonym of Prevalent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0355",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Inveterate - Safety",
-    "Inveterate - Praise",
-    "Inveterate - Occasional",
-    "Inveterate - Drought"
-   ],
-   "answer": 2,
-   "explanation": "Only Inveterate - Occasional is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0356",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To feather one's nest - Make money selfishly",
-    "To feather one's nest - To enrich oneself",
-    "To feather one's nest - Become known",
-    "To feather one's nest - A difficult problem"
-   ],
-   "answer": 1,
-   "explanation": "Only To feather one's nest - To enrich oneself is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0357",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A medicine that kills bacteria - Panacea",
-    "A medicine that kills bacteria - Somniloquist",
-    "A medicine that kills bacteria - Scapegoat",
-    "A medicine that kills bacteria - Antibiotic"
-   ],
-   "answer": 3,
-   "explanation": "Only A medicine that kills bacteria - Antibiotic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0358",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acquiesce - Dependant",
-    "Acquiesce - Aquiesce",
-    "Acquiesce - Aggrevate",
-    "Acquiesce - Goverment"
-   ],
-   "answer": 1,
-   "explanation": "Only Acquiesce - Aquiesce is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0359",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PM-KISAN - Pradhan Mantri Kisan Samman Nidhi",
-    "PM-KISAN - Gross Domestic Product",
-    "PM-KISAN - Know Your Customer",
-    "PM-KISAN - National Council of Educational Research and Training"
-   ],
-   "answer": 0,
-   "explanation": "Only PM-KISAN - Pradhan Mantri Kisan Samman Nidhi is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0360",
-   "question": "Which currency is used in Ghana?",
-   "options": [
-    "Mexican Peso",
-    "Malawian Kwacha",
-    "Surinamese Dollar",
-    "Cedi"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Ghana is Accra.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0361",
-   "question": "To which category of elements does Calcium belong?",
-   "options": [
-    "Lanthanide",
-    "Transition metal",
-    "Noble gas",
-    "Alkaline earth metal"
-   ],
-   "answer": 3,
-   "explanation": "Calcium is classified as a Alkaline earth metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0362",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Periyar National Park - Kerala",
-    "Kaimur Wildlife Sanctuary - West Bengal",
-    "Great Himalayan National Park - Himachal Pradesh",
-    "Nameri National Park - Assam"
-   ],
-   "answer": 1,
-   "explanation": "The pair Kaimur Wildlife Sanctuary - West Bengal is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0363",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Environment Day - 5 June",
-    "International Day of Education - 24 January",
-    "Independence Day (India) - 15 August",
-    "International Yoga Day - 21 February"
-   ],
-   "answer": 3,
-   "explanation": "The pair International Yoga Day - 21 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0364",
-   "question": "Glaring is a synonym of which of the following words?",
-   "options": [
-    "Redundant",
-    "Mundane",
-    "Flagrant",
-    "Extol"
-   ],
-   "answer": 2,
-   "explanation": "Glaring is a synonym of Flagrant.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0365",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Inveterate - Careless",
-    "Inveterate - Occasional",
-    "Inveterate - Genuine",
-    "Inveterate - Cowardice"
-   ],
-   "answer": 1,
-   "explanation": "Only Inveterate - Occasional is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0366",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To play to the gallery - Speak plainly",
-    "To play to the gallery - To seek popular approval",
-    "To play to the gallery - Occupy a less important position",
-    "To play to the gallery - Unfair"
-   ],
-   "answer": 1,
-   "explanation": "Only To play to the gallery - To seek popular approval is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0367",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A medicine that kills bacteria - Utopia",
-    "A medicine that kills bacteria - Nuisance",
-    "A medicine that kills bacteria - Antibiotic",
-    "A medicine that kills bacteria - Recluse"
-   ],
-   "answer": 2,
-   "explanation": "Only A medicine that kills bacteria - Antibiotic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0368",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acquiesce - Innocense",
-    "Acquiesce - Aquiesce",
-    "Acquiesce - Adolescant",
-    "Acquiesce - Goverment"
-   ],
-   "answer": 1,
-   "explanation": "Only Acquiesce - Aquiesce is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0369",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PM-KISAN - Enforcement Directorate",
-    "PM-KISAN - Dematerialised account for shares",
-    "PM-KISAN - Asian Infrastructure Investment Bank",
-    "PM-KISAN - Pradhan Mantri Kisan Samman Nidhi"
-   ],
-   "answer": 3,
-   "explanation": "Only PM-KISAN - Pradhan Mantri Kisan Samman Nidhi is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0370",
-   "question": "Which currency is used in Yemen?",
-   "options": [
-    "Euro",
-    "Dinar",
-    "Metical",
-    "Yemeni Rial"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Yemen is Sanaa.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0371",
-   "question": "To which category of elements does Nihonium belong?",
-   "options": [
-    "Transition metal",
-    "Post-transition metal",
-    "Lanthanide",
-    "Metalloid"
-   ],
-   "answer": 1,
-   "explanation": "Nihonium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0372",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Kanger Valley National Park - Chhattisgarh",
-    "Guru Ghasidas-Tamor Pingla Tiger Reserve - Chhattisgarh",
-    "Dibru-Saikhowa National Park - Assam",
-    "Keoladeo National Park - Tamil Nadu"
-   ],
-   "answer": 3,
-   "explanation": "The pair Keoladeo National Park - Tamil Nadu is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0373",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Gandhi Jayanti - 2 October",
-    "World Diabetes Day - 14 November",
-    "National Voters' Day (India) - 1 July",
-    "World Sparrow Day - 20 March"
-   ],
-   "answer": 2,
-   "explanation": "The pair National Voters' Day (India) - 1 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0374",
-   "question": "Reprimand is a synonym of which of the following words?",
-   "options": [
-    "Exhaustive",
-    "Deluge",
-    "Inevitable",
-    "Rebuke"
-   ],
-   "answer": 3,
-   "explanation": "Reprimand is a synonym of Rebuke.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0375",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Trivial - Virtuous",
-    "Trivial - Sorrowful",
-    "Trivial - Scarce",
-    "Trivial - Significant"
-   ],
-   "answer": 3,
-   "explanation": "Only Trivial - Significant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0376",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To play to the gallery - Deceive",
-    "To play to the gallery - Convey a great deal",
-    "To play to the gallery - To be secretly amused",
-    "To play to the gallery - To seek popular approval"
-   ],
-   "answer": 3,
-   "explanation": "Only To play to the gallery - To seek popular approval is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0377",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The murder of one's father - Oligarchy",
-    "The murder of one's father - Dialogue",
-    "The murder of one's father - Patricide",
-    "The murder of one's father - Taciturn"
-   ],
-   "answer": 2,
-   "explanation": "Only The murder of one's father - Patricide is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0378",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occasion - Occassion",
-    "Occasion - Ambasador",
-    "Occasion - Greatful",
-    "Occasion - Procede"
-   ],
-   "answer": 0,
-   "explanation": "Only Occasion - Occassion is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0379",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CVC - Central Vigilance Commission",
-    "CVC - International Cricket Council",
-    "CVC - Electromotive Force",
-    "CVC - Oral Rehydration Solution"
-   ],
-   "answer": 0,
-   "explanation": "Only CVC - Central Vigilance Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0380",
-   "question": "Which currency is used in Indonesia?",
-   "options": [
-    "Swiss Franc",
-    "Danish Krone",
-    "Rupiah",
-    "Euro"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Indonesia is Jakarta.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0381",
-   "question": "To which category of elements does Iridium belong?",
-   "options": [
-    "Non-metal",
-    "Alkaline earth metal",
-    "Actinide",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Iridium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0382",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Ratapani Tiger Reserve - Madhya Pradesh",
-    "Kanwar Lake Bird Sanctuary - Bihar",
-    "Hastinapur Wildlife Sanctuary - Uttar Pradesh",
-    "Intanki National Park - Rajasthan"
-   ],
-   "answer": 3,
-   "explanation": "The pair Intanki National Park - Rajasthan is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0383",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Red Cross Day - 8 May",
-    "World Braille Day - 10 February",
-    "World Mental Health Day - 10 October",
-    "International Literacy Day - 8 September"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Braille Day - 10 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0384",
-   "question": "Essential is a synonym of which of the following words?",
-   "options": [
-    "Magnanimous",
-    "Stagnant",
-    "Negligible",
-    "Imperative"
-   ],
-   "answer": 3,
-   "explanation": "Essential is a synonym of Imperative.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0385",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Trivial - Cruel",
-    "Trivial - Significant",
-    "Trivial - Improve",
-    "Trivial - Facilitate"
-   ],
-   "answer": 1,
-   "explanation": "Only Trivial - Significant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0386",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Rest on one's laurels - Be satisfied with past achievements",
-    "Rest on one's laurels - Of the required standard",
-    "Rest on one's laurels - To act unfairly",
-    "Rest on one's laurels - To shift responsibility"
-   ],
-   "answer": 0,
-   "explanation": "Only Rest on one's laurels - Be satisfied with past achievements is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0387",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The murder of one's father - Patricide",
-    "The murder of one's father - Zoologist",
-    "The murder of one's father - Dystopia",
-    "The murder of one's father - Ambidextrous"
-   ],
-   "answer": 0,
-   "explanation": "Only The murder of one's father - Patricide is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0388",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occasion - Yeild",
-    "Occasion - Unforseen",
-    "Occasion - Emperior",
-    "Occasion - Occassion"
-   ],
-   "answer": 3,
-   "explanation": "Only Occasion - Occassion is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0389",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CVC - Association of Mutual Funds in India",
-    "CVC - Indian Council of Medical Research",
-    "CVC - Central Vigilance Commission",
-    "CVC - Unmanned Aerial Vehicle"
-   ],
-   "answer": 2,
-   "explanation": "Only CVC - Central Vigilance Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0390",
-   "question": "Which currency is used in Somalia?",
-   "options": [
-    "Somali Shilling",
-    "Yen",
-    "Tunisian Dinar",
-    "US Dollar"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Somalia is Mogadishu.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0391",
-   "question": "To which category of elements does Niobium belong?",
-   "options": [
-    "Transition metal",
-    "Post-transition metal",
-    "Actinide",
-    "Alkaline earth metal"
-   ],
-   "answer": 0,
-   "explanation": "Niobium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0392",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Kanha National Park - Tamil Nadu",
-    "Tadoba National Park - Maharashtra",
-    "Phawngpui National Park - Mizoram",
-    "Neora Valley National Park - West Bengal"
-   ],
-   "answer": 0,
-   "explanation": "The pair Kanha National Park - Tamil Nadu is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0393",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Mother Language Day - 15 October",
-    "Human Rights Day - 10 December",
-    "World Milk Day - 1 June",
-    "World Television Day - 21 November"
-   ],
-   "answer": 0,
-   "explanation": "The pair International Mother Language Day - 15 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0394",
-   "question": "Brief is a synonym of which of the following words?",
-   "options": [
-    "Laconic",
-    "Rigorous",
-    "Tedious",
-    "Impoverish"
-   ],
-   "answer": 0,
-   "explanation": "Brief is a synonym of Laconic.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0395",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Contempt - Drought",
-    "Contempt - Respect",
-    "Contempt - Reckless",
-    "Contempt - Steady"
-   ],
-   "answer": 1,
-   "explanation": "Only Contempt - Respect is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0396",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Rest on one's laurels - Be satisfied with past achievements",
-    "Rest on one's laurels - To discuss private matters openly",
-    "Rest on one's laurels - Lose one's temper suddenly",
-    "Rest on one's laurels - Deceive"
-   ],
-   "answer": 0,
-   "explanation": "Only Rest on one's laurels - Be satisfied with past achievements is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0397",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who is made to bear the blame for others - Botanist",
-    "A person who is made to bear the blame for others - Librarian",
-    "A person who is made to bear the blame for others - Optimist",
-    "A person who is made to bear the blame for others - Scapegoat"
-   ],
-   "answer": 3,
-   "explanation": "Only A person who is made to bear the blame for others - Scapegoat is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0398",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Unforeseen - Litereture",
-    "Unforeseen - Sacrafice",
-    "Unforeseen - Unforseen",
-    "Unforeseen - Recieve"
-   ],
-   "answer": 2,
-   "explanation": "Only Unforeseen - Unforseen is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0399",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CSIR - Council of Scientific and Industrial Research",
-    "CSIR - Staff Selection Commission",
-    "CSIR - National Testing Agency",
-    "CSIR - Research and Analysis Wing"
-   ],
-   "answer": 0,
-   "explanation": "Only CSIR - Council of Scientific and Industrial Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0400",
-   "question": "Which currency is used in Peru?",
-   "options": [
-    "Moroccan Dirham",
-    "Sol",
-    "CFA Franc",
-    "Hryvnia"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Peru is Lima.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0401",
-   "question": "To which category of elements does Technetium belong?",
-   "options": [
-    "Lanthanide",
-    "Transition metal",
-    "Actinide",
-    "Post-transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Technetium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0402",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Parambikulam Tiger Reserve - Kerala",
-    "Khangchendzonga National Park - West Bengal",
-    "Bor Tiger Reserve Buffer - Maharashtra",
-    "Kaziranga National Park - Assam"
-   ],
-   "answer": 1,
-   "explanation": "The pair Khangchendzonga National Park - West Bengal is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0403",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Independence Day (USA) - 4 July",
-    "Gandhi Jayanti - 2 October",
-    "International Tea Day - 21 May",
-    "World No Tobacco Day - 9 August"
-   ],
-   "answer": 3,
-   "explanation": "The pair World No Tobacco Day - 9 August is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0404",
-   "question": "Patience is a synonym of which of the following words?",
-   "options": [
-    "Forbearance",
-    "Hamper",
-    "Ecstasy",
-    "Astute"
-   ],
-   "answer": 0,
-   "explanation": "Patience is a synonym of Forbearance.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0405",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Contempt - Respect",
-    "Contempt - Unfriendly",
-    "Contempt - Favourable",
-    "Contempt - Agreement"
-   ],
-   "answer": 0,
-   "explanation": "Only Contempt - Respect is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0406",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Rain cats and dogs - In bitter enmity",
-    "Rain cats and dogs - Rain heavily",
-    "Rain cats and dogs - Insincere grief",
-    "Rain cats and dogs - To retract one's statement"
-   ],
-   "answer": 1,
-   "explanation": "Only Rain cats and dogs - Rain heavily is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0407",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who is made to bear the blame for others - Acrophobic",
-    "A person who is made to bear the blame for others - Novice",
-    "A person who is made to bear the blame for others - Taciturn",
-    "A person who is made to bear the blame for others - Scapegoat"
-   ],
-   "answer": 3,
-   "explanation": "Only A person who is made to bear the blame for others - Scapegoat is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0408",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Unforeseen - Sufficent",
-    "Unforeseen - Posession",
-    "Unforeseen - Coloumn",
-    "Unforeseen - Unforseen"
-   ],
-   "answer": 3,
-   "explanation": "Only Unforeseen - Unforseen is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0409",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CSIR - International Cricket Council",
-    "CSIR - Employees' State Insurance",
-    "CSIR - Council of Scientific and Industrial Research",
-    "CSIR - Light Emitting Diode"
-   ],
-   "answer": 2,
-   "explanation": "Only CSIR - Council of Scientific and Industrial Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0410",
-   "question": "Which currency is used in Oman?",
-   "options": [
-    "Gourde",
-    "Omani Rial",
-    "CFA Franc",
-    "Jamaican Dollar"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Oman is Muscat.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0411",
-   "question": "To which category of elements does Boron belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Non-metal",
-    "Metalloid",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Boron is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0412",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Panna National Park - Madhya Pradesh",
-    "Namdapha National Park - Arunachal Pradesh",
-    "Valley of Flowers National Park - Rajasthan",
-    "Rajiv Gandhi Orang National Park - Assam"
-   ],
-   "answer": 2,
-   "explanation": "The pair Valley of Flowers National Park - Rajasthan is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0413",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Red Cross Day - 8 May",
-    "Human Rights Day - 24 January",
-    "National Mathematics Day (India) - 22 December",
-    "International Mother Language Day - 21 February"
-   ],
-   "answer": 1,
-   "explanation": "The pair Human Rights Day - 24 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0414",
-   "question": "Ordinary is a synonym of which of the following words?",
-   "options": [
-    "Prevalent",
-    "Debacle",
-    "Mundane",
-    "Ratify"
-   ],
-   "answer": 2,
-   "explanation": "Ordinary is a synonym of Mundane.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0415",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Complacent - Inarticulate",
-    "Complacent - Dissatisfied",
-    "Complacent - Birth",
-    "Complacent - Manifest"
-   ],
-   "answer": 1,
-   "explanation": "Only Complacent - Dissatisfied is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0416",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Rain cats and dogs - Full details",
-    "Rain cats and dogs - Rain heavily",
-    "Rain cats and dogs - To suspect foul play",
-    "Rain cats and dogs - Be ruined"
-   ],
-   "answer": 1,
-   "explanation": "Only Rain cats and dogs - Rain heavily is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0417",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who studies rocks - Fragile",
-    "One who studies rocks - Monologue",
-    "One who studies rocks - Geologist",
-    "One who studies rocks - Numismatist"
-   ],
-   "answer": 2,
-   "explanation": "Only One who studies rocks - Geologist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0418",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Woollen - Heros",
-    "Woollen - Carrage",
-    "Woollen - Woolen",
-    "Woollen - Foriegn"
-   ],
-   "answer": 2,
-   "explanation": "Only Woollen - Woolen is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0419",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MSP - International Monetary Fund",
-    "MSP - Minimum Support Price",
-    "MSP - Immediate Payment Service",
-    "MSP - Indian Council of Agricultural Research"
-   ],
-   "answer": 1,
-   "explanation": "Only MSP - Minimum Support Price is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0420",
-   "question": "Which currency is used in Laos?",
-   "options": [
-    "Kip",
-    "Cordoba",
-    "Loti",
-    "Kuwaiti Dinar"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Laos is Vientiane.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0421",
-   "question": "To which category of elements does Gadolinium belong?",
-   "options": [
-    "Actinide",
-    "Lanthanide",
-    "Post-transition metal",
-    "Transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Gadolinium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0422",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Great Himalayan National Park - Himachal Pradesh",
-    "Anamudi Shola National Park - Kerala",
-    "Pench National Park - Madhya Pradesh",
-    "Kamlang Tiger Reserve - Gujarat"
-   ],
-   "answer": 3,
-   "explanation": "The pair Kamlang Tiger Reserve - Gujarat is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0423",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Human Rights Day - 10 December",
-    "World Cancer Day - 4 February",
-    "World First Aid Day - second Saturday of September",
-    "World Population Day - 12 January"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Population Day - 12 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0424",
-   "question": "Predicament is a synonym of which of the following words?",
-   "options": [
-    "Unanimous",
-    "Plight",
-    "Annihilate",
-    "Austere"
-   ],
-   "answer": 1,
-   "explanation": "Predicament is a synonym of Plight.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0425",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Complacent - Counterfeit",
-    "Complacent - Impossible",
-    "Complacent - Dissatisfied",
-    "Complacent - Accept"
-   ],
-   "answer": 2,
-   "explanation": "Only Complacent - Dissatisfied is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0426",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ride roughshod - Treat harshly",
-    "Ride roughshod - Support",
-    "Ride roughshod - A weak point",
-    "Ride roughshod - To win a victory"
-   ],
-   "answer": 0,
-   "explanation": "Only Ride roughshod - Treat harshly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0427",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who studies rocks - Geologist",
-    "One who studies rocks - Regicide",
-    "One who studies rocks - Zoo",
-    "One who studies rocks - Aviary"
-   ],
-   "answer": 0,
-   "explanation": "Only One who studies rocks - Geologist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0428",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Woollen - Inteligence",
-    "Woollen - Febuary",
-    "Woollen - Woolen",
-    "Woollen - Transfering"
-   ],
-   "answer": 2,
-   "explanation": "Only Woollen - Woolen is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0429",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MSP - Minimum Support Price",
-    "MSP - Indian Standards Institution",
-    "MSP - South Asian Association for Regional Cooperation",
-    "MSP - Special Economic Zone"
-   ],
-   "answer": 0,
-   "explanation": "Only MSP - Minimum Support Price is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0430",
-   "question": "Which currency is used in Chad?",
-   "options": [
-    "Bahraini Dinar",
-    "Malawian Kwacha",
-    "Rupiah",
-    "CFA Franc"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Chad is N'Djamena.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0431",
-   "question": "To which category of elements does Meitnerium belong?",
-   "options": [
-    "Noble gas",
-    "Transition metal",
-    "Post-transition metal",
-    "Alkaline earth metal"
-   ],
-   "answer": 1,
-   "explanation": "Meitnerium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0432",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Satkosia Tiger Reserve - Odisha",
-    "Balphakram National Park - Meghalaya",
-    "Valmiki Tiger Reserve - Bihar",
-    "Kanwar Lake Bird Sanctuary - Madhya Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "The pair Kanwar Lake Bird Sanctuary - Madhya Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0433",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Doctors' Day (India) - 1 July",
-    "Kargil Vijay Diwas - 26 July",
-    "Children's Day (India) - 19 November",
-    "International Migrants Day - 18 December"
-   ],
-   "answer": 2,
-   "explanation": "The pair Children's Day (India) - 19 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0434",
-   "question": "Liking is a synonym of which of the following words?",
-   "options": [
-    "Penchant",
-    "Eccentric",
-    "Prevalent",
-    "Scrupulous"
-   ],
-   "answer": 0,
-   "explanation": "Liking is a synonym of Penchant.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0435",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Austere - Length",
-    "Austere - Luxurious",
-    "Austere - Hostile",
-    "Austere - Cowardice"
-   ],
-   "answer": 1,
-   "explanation": "Only Austere - Luxurious is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0436",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ride roughshod - An ineffective person or government",
-    "Ride roughshod - A mild punishment",
-    "Ride roughshod - Treat harshly",
-    "Ride roughshod - Lose self-control"
-   ],
-   "answer": 2,
-   "explanation": "Only Ride roughshod - Treat harshly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0437",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who studies birds - Biennials",
-    "One who studies birds - Ornithologist",
-    "One who studies birds - Incorrigible",
-    "One who studies birds - Philatelist"
-   ],
-   "answer": 1,
-   "explanation": "Only One who studies birds - Ornithologist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0438",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Emperor - Persistant",
-    "Emperor - Knowlege",
-    "Emperor - Unforseen",
-    "Emperor - Emperior"
-   ],
-   "answer": 3,
-   "explanation": "Only Emperor - Emperior is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0439",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "TB - Tuberculosis",
-    "TB - European Organization for Nuclear Research",
-    "TB - United Nations Environment Programme",
-    "TB - Insolvency and Bankruptcy Code"
-   ],
-   "answer": 0,
-   "explanation": "Only TB - Tuberculosis is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0440",
-   "question": "Which currency is used in Montenegro?",
-   "options": [
-    "Moroccan Dirham",
-    "Belarusian Ruble",
-    "Euro",
-    "Peso"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Montenegro is Podgorica.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0441",
-   "question": "To which category of elements does Samarium belong?",
-   "options": [
-    "Lanthanide",
-    "Non-metal",
-    "Transition metal",
-    "Halogen"
-   ],
-   "answer": 0,
-   "explanation": "Samarium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0442",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Sundarbans National Park - West Bengal",
-    "Vikramshila Gangetic Dolphin Sanctuary - Karnataka",
-    "Nokrek National Park - Meghalaya",
-    "Betla National Park - Jharkhand"
-   ],
-   "answer": 1,
-   "explanation": "The pair Vikramshila Gangetic Dolphin Sanctuary - Karnataka is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0443",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Mental Health Day - 2 February",
-    "World Meteorological Day - 23 March",
-    "National Sports Day (India) - 29 August",
-    "International Migrants Day - 18 December"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Mental Health Day - 2 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0444",
-   "question": "Outdated is a synonym of which of the following words?",
-   "options": [
-    "Hiatus",
-    "Quandary",
-    "Obsolete",
-    "Transient"
-   ],
-   "answer": 2,
-   "explanation": "Outdated is a synonym of Obsolete.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0445",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Austere - Disagree",
-    "Austere - Genuine",
-    "Austere - Inconspicuous",
-    "Austere - Luxurious"
-   ],
-   "answer": 3,
-   "explanation": "Only Austere - Luxurious is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0446",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ins and outs - Full details",
-    "Ins and outs - An unexpected winner",
-    "Ins and outs - Send a short letter",
-    "Ins and outs - Act wildly"
-   ],
-   "answer": 0,
-   "explanation": "Only Ins and outs - Full details is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0447",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who studies birds - Pharmacy",
-    "One who studies birds - Herbivores",
-    "One who studies birds - Ornithologist",
-    "One who studies birds - Mortuary"
-   ],
-   "answer": 2,
-   "explanation": "Only One who studies birds - Ornithologist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0448",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Emperor - Beutiful",
-    "Emperor - Emperior",
-    "Emperor - Curtesy",
-    "Emperor - Jealos"
-   ],
-   "answer": 1,
-   "explanation": "Only Emperor - Emperior is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0449",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "TB - Tuberculosis",
-    "TB - Immediate Payment Service",
-    "TB - Intelligence Bureau",
-    "TB - United Nations Educational, Scientific and Cultural Organization"
-   ],
-   "answer": 0,
-   "explanation": "Only TB - Tuberculosis is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0450",
-   "question": "Which currency is used in Nepal?",
-   "options": [
-    "Danish Krone",
-    "Nepalese Rupee",
-    "Balboa",
-    "Zimbabwean Dollar"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Nepal is Kathmandu.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0451",
-   "question": "To which category of elements does Lutetium belong?",
-   "options": [
-    "Halogen",
-    "Metalloid",
-    "Lanthanide",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Lutetium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0452",
-   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
-   "options": [
-    "Nanda Devi National Park - Uttarakhand",
-    "Barnawapara Wildlife Sanctuary - Chhattisgarh",
-    "Neora Valley National Park - West Bengal",
-    "Rajgir Wildlife Sanctuary - Himachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "The pair Rajgir Wildlife Sanctuary - Himachal Pradesh is not correctly matched.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0453",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Nurses Day - 12 May",
-    "International Yoga Day - 21 June",
-    "Kargil Vijay Diwas - 24 January",
-    "World Bee Day - 20 May"
-   ],
-   "answer": 2,
-   "explanation": "The pair Kargil Vijay Diwas - 24 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0454",
-   "question": "Scorn is a synonym of which of the following words?",
-   "options": [
-    "Surreptitious",
-    "Detrimental",
-    "Contempt",
-    "Jubilant"
-   ],
-   "answer": 2,
-   "explanation": "Scorn is a synonym of Contempt.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0455",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Diligent - Insufficient",
-    "Diligent - Lazy",
-    "Diligent - Barren",
-    "Diligent - Respect"
-   ],
-   "answer": 1,
-   "explanation": "Only Diligent - Lazy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0456",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ins and outs - Suspect something wrong",
-    "Ins and outs - Full details",
-    "Ins and outs - Make every effort",
-    "Ins and outs - A hint of future events"
-   ],
-   "answer": 1,
-   "explanation": "Only Ins and outs - Full details is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0457",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who writes books - Antiseptic",
-    "A person who writes books - Biennials",
-    "A person who writes books - Synonyms",
-    "A person who writes books - Author"
-   ],
-   "answer": 3,
-   "explanation": "Only A person who writes books - Author is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0458",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Necessary - Sincerly",
-    "Necessary - Accidently",
-    "Necessary - Woolen",
-    "Necessary - Neccessary"
-   ],
-   "answer": 3,
-   "explanation": "Only Necessary - Neccessary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0459",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIT - Indian Institute of Technology",
-    "IIT - World Anti-Doping Agency",
-    "IIT - National Stock Exchange",
-    "IIT - Sashastra Seema Bal"
-   ],
-   "answer": 0,
-   "explanation": "Only IIT - Indian Institute of Technology is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0460",
-   "question": "Which currency is used in Barbados?",
-   "options": [
-    "Renminbi",
-    "Manat",
-    "Barbadian Dollar",
-    "Kenyan Shilling"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Barbados is Bridgetown.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0461",
-   "question": "To which category of elements does Bohrium belong?",
-   "options": [
-    "Noble gas",
-    "Metalloid",
-    "Alkali metal",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Bohrium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0462",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Computer Literacy Day - 24 October",
-    "Independence Day (India) - 15 August",
-    "International Migrants Day - 18 December",
-    "International Mother Earth Day - 22 April"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Computer Literacy Day - 24 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0463",
-   "question": "Unnecessary is a synonym of which of the following words?",
-   "options": [
-    "Prevalent",
-    "Scrupulous",
-    "Redundant",
-    "Superfluous"
-   ],
-   "answer": 3,
-   "explanation": "Unnecessary is a synonym of Superfluous.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0464",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Diligent - Stingy",
-    "Diligent - Impossible",
-    "Diligent - Lazy",
-    "Diligent - Garrulous"
-   ],
-   "answer": 2,
-   "explanation": "Only Diligent - Lazy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0465",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Face the music - Die while working",
-    "Face the music - Solve a difficult problem",
-    "Face the music - Bear the consequences",
-    "Face the music - Completely"
-   ],
-   "answer": 2,
-   "explanation": "Only Face the music - Bear the consequences is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0466",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who writes books - Blacksmith",
-    "A person who writes books - Author",
-    "A person who writes books - Apiary",
-    "A person who writes books - Herbivores"
-   ],
-   "answer": 1,
-   "explanation": "Only A person who writes books - Author is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0467",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Necessary - Desparate",
-    "Necessary - Seperate",
-    "Necessary - Neccessary",
-    "Necessary - Supercede"
-   ],
-   "answer": 2,
-   "explanation": "Only Necessary - Neccessary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0468",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIT - Central Reserve Police Force",
-    "IIT - Net National Product",
-    "IIT - Indian Institute of Technology",
-    "IIT - Electrocardiogram"
-   ],
-   "answer": 2,
-   "explanation": "Only IIT - Indian Institute of Technology is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0469",
-   "question": "Which currency is used in Jamaica?",
-   "options": [
-    "Euro",
-    "Belize Dollar",
-    "Fijian Dollar",
-    "Jamaican Dollar"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Jamaica is Kingston.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0470",
    "question": "To which category of elements does Francium belong?",
    "options": [
     "Transition metal",
@@ -7069,178 +724,58 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0471",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0048",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "National Sports Day (India) - 29 August",
-    "International Labour Day - 1 May",
-    "National Energy Conservation Day (India) - 23 March",
-    "World Bee Day - 20 May"
-   ],
-   "answer": 2,
-   "explanation": "The pair National Energy Conservation Day (India) - 23 March is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0472",
-   "question": "Loyal is a synonym of which of the following words?",
-   "options": [
-    "Imminent",
-    "Incorrigible",
-    "Humane",
-    "Staunch"
+    "Sultanpur National Park - Haryana",
+    "Simlipal National Park - Odisha",
+    "Bhimbandh Wildlife Sanctuary - Bihar",
+    "Gir National Park - Arunachal Pradesh"
    ],
    "answer": 3,
-   "explanation": "Loyal is a synonym of Staunch.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0473",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Implicit - Flexible",
-    "Implicit - Explicit",
-    "Implicit - Steady",
-    "Implicit - Careless"
-   ],
-   "answer": 1,
-   "explanation": "Only Implicit - Explicit is correctly matched.",
-   "topic": "Antonyms",
+   "explanation": "The pair Gir National Park - Arunachal Pradesh is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0474",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Face the music - Bear the consequences",
-    "Face the music - An achievement to be proud of",
-    "Face the music - To break a promise",
-    "Face the music - Listening attentively"
-   ],
-   "answer": 0,
-   "explanation": "Only Face the music - Bear the consequences is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0475",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who studies the human mind - Antibiotic",
-    "One who studies the human mind - Mint",
-    "One who studies the human mind - Psychologist",
-    "One who studies the human mind - Polyandry"
-   ],
-   "answer": 2,
-   "explanation": "Only One who studies the human mind - Psychologist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0476",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Heroes - Heros",
-    "Heroes - Interupt",
-    "Heroes - Enrollment",
-    "Heroes - Bureu"
-   ],
-   "answer": 0,
-   "explanation": "Only Heroes - Heros is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0477",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "DNA - Deoxyribonucleic Acid",
-    "DNA - National Eligibility cum Entrance Test",
-    "DNA - International Committee of the Red Cross",
-    "DNA - Food and Agriculture Organization"
-   ],
-   "answer": 0,
-   "explanation": "Only DNA - Deoxyribonucleic Acid is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0478",
-   "question": "Which currency is used in Moldova?",
-   "options": [
-    "Leu",
-    "Mauritian Rupee",
-    "Bahraini Dinar",
-    "Euro"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Moldova is Chisinau.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0479",
-   "question": "To which category of elements does Rhenium belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Non-metal",
-    "Halogen"
-   ],
-   "answer": 1,
-   "explanation": "Rhenium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0480",
+   "id": "gk-misc-p16-0049",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Habitat Day - first Monday of October",
-    "International Women's Day - 8 March",
-    "World Wildlife Day - 1 May",
-    "World Television Day - 21 November"
+    "World Computer Security Day - 29 September",
+    "World Cancer Day - 4 February",
+    "International Mother Earth Day - 22 April",
+    "World Wildlife Day - 3 March"
    ],
-   "answer": 2,
-   "explanation": "The pair World Wildlife Day - 1 May is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair World Computer Security Day - 29 September is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0481",
-   "question": "Useless is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0050",
+   "question": "Unintentional is a synonym of which of the following words?",
    "options": [
-    "Nefarious",
-    "Futile",
-    "Spurious",
-    "Preposterous"
+    "Lucid",
+    "Corroborate",
+    "Punctilious",
+    "Inadvertent"
    ],
-   "answer": 1,
-   "explanation": "Useless is a synonym of Futile.",
+   "answer": 3,
+   "explanation": "Unintentional is a synonym of Inadvertent.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0482",
+   "id": "gk-misc-p16-0051",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Implicit - Restless",
-    "Implicit - Extraordinary",
+    "Implicit - Temporary",
+    "Implicit - Fine",
     "Implicit - Explicit",
-    "Implicit - Provoke"
+    "Implicit - Generosity"
    ],
    "answer": 2,
    "explanation": "Only Implicit - Explicit is correctly matched.",
@@ -7249,283 +784,148 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0483",
+   "id": "gk-misc-p16-0052",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "To burn one's fingers - To get into trouble",
-    "To burn one's fingers - Study or work late into the night",
-    "To burn one's fingers - Deeply involved",
-    "To burn one's fingers - One's nature cannot be changed"
+    "By and large - Generally",
+    "By and large - To discuss private matters openly",
+    "By and large - A very short distance",
+    "By and large - A hint of future events"
    ],
    "answer": 0,
-   "explanation": "Only To burn one's fingers - To get into trouble is correctly matched.",
+   "explanation": "Only By and large - Generally is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0484",
+   "id": "gk-misc-p16-0053",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who studies the human mind - Fratricide",
-    "One who studies the human mind - Psychologist",
-    "One who studies the human mind - Philanthropist",
-    "One who studies the human mind - Ascetic"
+    "Something that is very obvious - Manifest",
+    "Something that is very obvious - Dystopia",
+    "Something that is very obvious - Drunkard",
+    "Something that is very obvious - Aviary"
    ],
-   "answer": 1,
-   "explanation": "Only One who studies the human mind - Psychologist is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Something that is very obvious - Manifest is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0485",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Heroes - Tounge",
-    "Heroes - Ambasador",
-    "Heroes - Heros",
-    "Heroes - Paralell"
-   ],
-   "answer": 2,
-   "explanation": "Only Heroes - Heros is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0486",
+   "id": "gk-misc-p16-0054",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "DNA - Real Time Gross Settlement",
-    "DNA - Deoxyribonucleic Acid",
-    "DNA - Adenosine Triphosphate",
-    "DNA - Global Positioning System"
+    "NEFT - University Grants Commission",
+    "NEFT - National Electronic Funds Transfer",
+    "NEFT - Non Performing Asset",
+    "NEFT - Bombay Stock Exchange"
    ],
    "answer": 1,
-   "explanation": "Only DNA - Deoxyribonucleic Acid is correctly matched.",
+   "explanation": "Only NEFT - National Electronic Funds Transfer is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0487",
-   "question": "Which currency is used in South Sudan?",
+   "id": "gk-misc-p16-0055",
+   "question": "Which currency is used in United Arab Emirates?",
    "options": [
-    "South Sudanese Pound",
-    "Tunisian Dinar",
-    "Swedish Krona",
-    "Kip"
+    "Euro",
+    "CFA Franc",
+    "Bahamian Dollar",
+    "Dirham"
    ],
-   "answer": 0,
-   "explanation": "The currency of South Sudan is Juba.",
+   "answer": 3,
+   "explanation": "The currency of United Arab Emirates is Dirham.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0488",
-   "question": "To which category of elements does Plutonium belong?",
+   "id": "gk-misc-p16-0056",
+   "question": "To which category of elements does Iodine belong?",
    "options": [
-    "Transition metal",
-    "Lanthanide",
     "Halogen",
-    "Actinide"
+    "Alkaline earth metal",
+    "Post-transition metal",
+    "Non-metal"
    ],
-   "answer": 3,
-   "explanation": "Plutonium is classified as a Actinide.",
+   "answer": 0,
+   "explanation": "Iodine is classified as a Halogen.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0489",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0057",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "Doctors' Day (India) - 1 July",
-    "National Technology Day (India) - 11 May",
-    "World Hepatitis Day - 24 October",
-    "World Tourism Day - 27 September"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Hepatitis Day - 24 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0490",
-   "question": "Continuous is a synonym of which of the following words?",
-   "options": [
-    "Ubiquitous",
-    "Incessant",
-    "Foment",
-    "Extol"
+    "Sultanpur National Park - Haryana",
+    "Dibru-Saikhowa National Park - Rajasthan",
+    "Buxa Tiger Reserve - West Bengal",
+    "Umred Karhandla Sanctuary - Maharashtra"
    ],
    "answer": 1,
-   "explanation": "Continuous is a synonym of Incessant.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0491",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Venerable - Disreputable",
-    "Venerable - Industrious",
-    "Venerable - Unfriendly",
-    "Venerable - Stingy"
-   ],
-   "answer": 0,
-   "explanation": "Only Venerable - Disreputable is correctly matched.",
-   "topic": "Antonyms",
+   "explanation": "The pair Dibru-Saikhowa National Park - Rajasthan is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0492",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To burn one's fingers - Miscellaneous items",
-    "To burn one's fingers - To get into trouble",
-    "To burn one's fingers - Deliberately and without emotion",
-    "To burn one's fingers - A decision cannot be changed"
-   ],
-   "answer": 1,
-   "explanation": "Only To burn one's fingers - To get into trouble is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0493",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by a small group of people - Invincible",
-    "Government by a small group of people - Barber",
-    "Government by a small group of people - Oligarchy",
-    "Government by a small group of people - Abstruse"
-   ],
-   "answer": 2,
-   "explanation": "Only Government by a small group of people - Oligarchy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0494",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Guarantee - Dependant",
-    "Guarantee - Concious",
-    "Guarantee - Occassion",
-    "Guarantee - Gaurantee"
-   ],
-   "answer": 3,
-   "explanation": "Only Guarantee - Gaurantee is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0495",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IOC - International Olympic Committee",
-    "IOC - All India Council for Technical Education",
-    "IOC - Low Earth Orbit",
-    "IOC - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
-   ],
-   "answer": 0,
-   "explanation": "Only IOC - International Olympic Committee is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0496",
-   "question": "Which currency is used in Madagascar?",
-   "options": [
-    "Indian Rupee",
-    "Bolivar",
-    "Ariary",
-    "Vatu"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Madagascar is Antananarivo.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0497",
-   "question": "To which category of elements does Bromine belong?",
-   "options": [
-    "Non-metal",
-    "Transition metal",
-    "Alkali metal",
-    "Halogen"
-   ],
-   "answer": 3,
-   "explanation": "Bromine is classified as a Halogen.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0498",
+   "id": "gk-misc-p16-0058",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
     "World Pulses Day - 10 February",
-    "International Women's Day - 1 June",
-    "Children's Day (India) - 14 November",
-    "World Television Day - 21 November"
+    "International Mother Earth Day - 22 April",
+    "World Book Day - 10 February",
+    "World Kindness Day - 13 November"
    ],
-   "answer": 1,
-   "explanation": "The pair International Women's Day - 1 June is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair World Book Day - 10 February is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0499",
-   "question": "Calm is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0059",
+   "question": "Inactive is a synonym of which of the following words?",
    "options": [
-    "Fortitude",
-    "Pacify",
-    "Dexterity",
-    "Hostile"
+    "Quiescent",
+    "Benevolent",
+    "Curtail",
+    "Scrupulous"
    ],
-   "answer": 1,
-   "explanation": "Calm is a synonym of Pacify.",
+   "answer": 0,
+   "explanation": "Inactive is a synonym of Quiescent.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0500",
+   "id": "gk-misc-p16-0060",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Venerable - Disreputable",
-    "Venerable - Replenish",
-    "Venerable - Rigid",
-    "Venerable - Scarce"
+    "Implicit - Petty",
+    "Implicit - Careless",
+    "Implicit - Explicit",
+    "Implicit - Counterfeit"
    ],
-   "answer": 0,
-   "explanation": "Only Venerable - Disreputable is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Implicit - Explicit is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0501",
+   "id": "gk-misc-p16-0061",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "Read between the lines - Understand the hidden meaning",
-    "Read between the lines - Most important",
-    "Read between the lines - To make a fresh start",
-    "Read between the lines - To obstruct a plan"
+    "Read between the lines - Speak plainly",
+    "Read between the lines - Catch in the act of doing wrong",
+    "Read between the lines - Listening attentively"
    ],
    "answer": 0,
    "explanation": "Only Read between the lines - Understand the hidden meaning is correctly matched.",
@@ -7534,1588 +934,913 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0502",
+   "id": "gk-misc-p16-0062",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Government by a small group of people - Carpenter",
-    "Government by a small group of people - Oligarchy",
-    "Government by a small group of people - Epitaph",
-    "Government by a small group of people - Astronomer"
+    "Something that is very obvious - Autobiography",
+    "Something that is very obvious - Barber",
+    "Something that is very obvious - Hydrophobic",
+    "Something that is very obvious - Manifest"
    ],
-   "answer": 1,
-   "explanation": "Only Government by a small group of people - Oligarchy is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Something that is very obvious - Manifest is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0503",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Guarantee - Apparant",
-    "Guarantee - Gaurantee",
-    "Guarantee - Geniune",
-    "Guarantee - Ommision"
-   ],
-   "answer": 1,
-   "explanation": "Only Guarantee - Gaurantee is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0504",
+   "id": "gk-misc-p16-0063",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "IOC - International Olympic Committee",
-    "IOC - World Trade Organization",
-    "IOC - National Council of Educational Research and Training",
-    "IOC - Asian Development Bank"
+    "NEFT - Union Public Service Commission",
+    "NEFT - European Organization for Nuclear Research",
+    "NEFT - National Electronic Funds Transfer",
+    "NEFT - International Maritime Organization"
    ],
-   "answer": 0,
-   "explanation": "Only IOC - International Olympic Committee is correctly matched.",
+   "answer": 2,
+   "explanation": "Only NEFT - National Electronic Funds Transfer is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0505",
-   "question": "Which currency is used in Philippines?",
-   "options": [
-    "Chilean Peso",
-    "CFA Franc",
-    "Peso",
-    "Bolivar"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Philippines is Manila.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0506",
-   "question": "To which category of elements does Barium belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Alkali metal",
-    "Non-metal",
-    "Transition metal"
-   ],
-   "answer": 0,
-   "explanation": "Barium is classified as a Alkaline earth metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0507",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Diabetes Day - 14 November",
-    "World Computer Security Day - 30 November",
-    "World Post Day - 30 April",
-    "International Yoga Day - 21 June"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Post Day - 30 April is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0508",
-   "question": "Friendly is a synonym of which of the following words?",
-   "options": [
-    "Imperative",
-    "Cordial",
-    "Pragmatic",
-    "Tedious"
-   ],
-   "answer": 1,
-   "explanation": "Friendly is a synonym of Cordial.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0509",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Futile - Idealistic",
-    "Futile - Fruitful",
-    "Futile - Extravagant",
-    "Futile - Intermittent"
-   ],
-   "answer": 1,
-   "explanation": "Only Futile - Fruitful is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0510",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Read between the lines - Help in a difficult period",
-    "Read between the lines - Understand the hidden meaning",
-    "Read between the lines - Make money selfishly",
-    "Read between the lines - Surrender"
-   ],
-   "answer": 1,
-   "explanation": "Only Read between the lines - Understand the hidden meaning is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0511",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person employed to drive a car - Mint",
-    "A person employed to drive a car - Chauffeur",
-    "A person employed to drive a car - Ephemeral",
-    "A person employed to drive a car - Epitaph"
-   ],
-   "answer": 1,
-   "explanation": "Only A person employed to drive a car - Chauffeur is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0512",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Approximate - Marrige",
-    "Approximate - Appropraite",
-    "Approximate - Approxmate",
-    "Approximate - Publically"
-   ],
-   "answer": 2,
-   "explanation": "Only Approximate - Approxmate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0513",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICJ - International Court of Justice",
-    "ICJ - National Pension System",
-    "ICJ - Central Reserve Police Force",
-    "ICJ - Electrocardiogram"
-   ],
-   "answer": 0,
-   "explanation": "Only ICJ - International Court of Justice is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0514",
+   "id": "gk-misc-p16-0064",
    "question": "Which currency is used in Tajikistan?",
    "options": [
-    "Bahraini Dinar",
-    "Barbadian Dollar",
-    "CFA Franc",
-    "Somoni"
+    "Gourde",
+    "Denar",
+    "Somoni",
+    "Cedi"
    ],
-   "answer": 3,
-   "explanation": "The currency of Tajikistan is Dushanbe.",
+   "answer": 2,
+   "explanation": "The currency of Tajikistan is Somoni.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0515",
-   "question": "To which category of elements does Ytterbium belong?",
-   "options": [
-    "Lanthanide",
-    "Post-transition metal",
-    "Alkali metal",
-    "Transition metal"
-   ],
-   "answer": 0,
-   "explanation": "Ytterbium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0516",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Wetlands Day - 2 February",
-    "World Tourism Day - 19 November",
-    "International Asteroid Day - 30 June",
-    "World Mental Health Day - 10 October"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Tourism Day - 19 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0517",
-   "question": "Superfluous is a synonym of which of the following words?",
-   "options": [
-    "Mitigate",
-    "Lucid",
-    "Redundant",
-    "Extol"
-   ],
-   "answer": 2,
-   "explanation": "Superfluous is a synonym of Redundant.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0518",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Futile - Easy",
-    "Futile - Descend",
-    "Futile - Extend",
-    "Futile - Fruitful"
-   ],
-   "answer": 3,
-   "explanation": "Only Futile - Fruitful is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0519",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fly off the handle - An important day",
-    "Fly off the handle - A miser",
-    "Fly off the handle - Lose one's temper suddenly",
-    "Fly off the handle - Show one's feelings openly"
-   ],
-   "answer": 2,
-   "explanation": "Only Fly off the handle - Lose one's temper suddenly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0520",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person employed to drive a car - Chauvinism",
-    "A person employed to drive a car - Garrulous",
-    "A person employed to drive a car - Chauffeur",
-    "A person employed to drive a car - Homicide"
-   ],
-   "answer": 2,
-   "explanation": "Only A person employed to drive a car - Chauffeur is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0521",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Approximate - Approxmate",
-    "Approximate - Inteligence",
-    "Approximate - Vaccum",
-    "Approximate - Ommision"
-   ],
-   "answer": 0,
-   "explanation": "Only Approximate - Approxmate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0522",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICJ - International Court of Justice",
-    "ICJ - Digital Infrastructure for Knowledge Sharing",
-    "ICJ - National Service Scheme",
-    "ICJ - Asian Development Bank"
-   ],
-   "answer": 0,
-   "explanation": "Only ICJ - International Court of Justice is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0523",
-   "question": "Which currency is used in Guatemala?",
-   "options": [
-    "US Dollar",
-    "Zambian Kwacha",
-    "Quetzal",
-    "CFA Franc"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Guatemala is Guatemala City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0524",
-   "question": "To which category of elements does Thorium belong?",
-   "options": [
-    "Actinide",
-    "Transition metal",
-    "Lanthanide",
-    "Alkali metal"
-   ],
-   "answer": 0,
-   "explanation": "Thorium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0525",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Standards Day - 26 November",
-    "World Pulses Day - 10 February",
-    "World Hindi Day - 10 January",
-    "International Day of the World's Indigenous Peoples - 9 August"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Standards Day - 26 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0526",
-   "question": "Increase is a synonym of which of the following words?",
-   "options": [
-    "Vigilant",
-    "Salient",
-    "Augment",
-    "Homogeneous"
-   ],
-   "answer": 2,
-   "explanation": "Increase is a synonym of Augment.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0527",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Opulent - Beneficial",
-    "Opulent - Significant",
-    "Opulent - Poor",
-    "Opulent - Impossible"
-   ],
-   "answer": 2,
-   "explanation": "Only Opulent - Poor is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0528",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fly off the handle - Lose one's temper suddenly",
-    "Fly off the handle - With great success",
-    "Fly off the handle - To lament what cannot be undone",
-    "Fly off the handle - A hint of future events"
-   ],
-   "answer": 0,
-   "explanation": "Only Fly off the handle - Lose one's temper suddenly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0529",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A life story written by oneself - Aviary",
-    "A life story written by oneself - Obsolete",
-    "A life story written by oneself - Glutton",
-    "A life story written by oneself - Autobiography"
-   ],
-   "answer": 3,
-   "explanation": "Only A life story written by oneself - Autobiography is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0530",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fourth - Forth",
-    "Fourth - Geniune",
-    "Fourth - Phenomenan",
-    "Fourth - Arguement"
-   ],
-   "answer": 0,
-   "explanation": "Only Fourth - Forth is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0531",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NEET - Geosynchronous Satellite Launch Vehicle",
-    "NEET - International Union for Conservation of Nature",
-    "NEET - North Atlantic Treaty Organization",
-    "NEET - National Eligibility cum Entrance Test"
-   ],
-   "answer": 3,
-   "explanation": "Only NEET - National Eligibility cum Entrance Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0532",
-   "question": "Which currency is used in Mauritius?",
-   "options": [
-    "Zloty",
-    "Costa Rican Colon",
-    "Euro",
-    "Mauritian Rupee"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Mauritius is Port Louis.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0533",
-   "question": "To which category of elements does Actinium belong?",
-   "options": [
-    "Post-transition metal",
-    "Actinide",
-    "Transition metal",
-    "Alkali metal"
-   ],
-   "answer": 1,
-   "explanation": "Actinium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0534",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Jazz Day - 30 April",
-    "World Radiography Day - 8 November",
-    "World First Aid Day - 11 November",
-    "World Refugee Day - 20 June"
-   ],
-   "answer": 2,
-   "explanation": "The pair World First Aid Day - 11 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0535",
-   "question": "Sturdy is a synonym of which of the following words?",
-   "options": [
-    "Hiatus",
-    "Reverence",
-    "Deference",
-    "Robust"
-   ],
-   "answer": 3,
-   "explanation": "Sturdy is a synonym of Robust.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0536",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Opulent - Poor",
-    "Opulent - Scarce",
-    "Opulent - Inconspicuous",
-    "Opulent - Modern"
-   ],
-   "answer": 0,
-   "explanation": "Only Opulent - Poor is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0537",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A man of straw - A person of no substance",
-    "A man of straw - Facing the same difficulty",
-    "A man of straw - A feeling of resentment",
-    "A man of straw - Spoil a plan"
-   ],
-   "answer": 0,
-   "explanation": "Only A man of straw - A person of no substance is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0538",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A life story written by oneself - Autobiography",
-    "A life story written by oneself - Monarchy",
-    "A life story written by oneself - Epidemic",
-    "A life story written by oneself - Barber"
-   ],
-   "answer": 0,
-   "explanation": "Only A life story written by oneself - Autobiography is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0539",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fourth - Explaination",
-    "Fourth - Emperior",
-    "Fourth - Dependant",
-    "Fourth - Forth"
-   ],
-   "answer": 3,
-   "explanation": "Only Fourth - Forth is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0540",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NEET - National Eligibility cum Entrance Test",
-    "NEET - Railway Recruitment Board",
-    "NEET - Research and Analysis Wing",
-    "NEET - Global Positioning System"
-   ],
-   "answer": 0,
-   "explanation": "Only NEET - National Eligibility cum Entrance Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0541",
-   "question": "Which currency is used in Ivory Coast?",
-   "options": [
-    "Tunisian Dinar",
-    "Euro",
-    "Ariary",
-    "CFA Franc"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Ivory Coast is Yamoussoukro.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0542",
-   "question": "To which category of elements does Curium belong?",
-   "options": [
-    "Post-transition metal",
-    "Transition metal",
-    "Metalloid",
-    "Actinide"
-   ],
-   "answer": 3,
-   "explanation": "Curium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0543",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Cities Day - 31 October",
-    "Kargil Vijay Diwas - 26 July",
-    "World Heritage Day - 18 April",
-    "National Mathematics Day (India) - 4 October"
-   ],
-   "answer": 3,
-   "explanation": "The pair National Mathematics Day (India) - 4 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0544",
-   "question": "Productive is a synonym of which of the following words?",
-   "options": [
-    "Inundate",
-    "Prolific",
-    "Concur",
-    "Reverence"
-   ],
-   "answer": 1,
-   "explanation": "Productive is a synonym of Prolific.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0545",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Debilitate - Sensible",
-    "Debilitate - Truth",
-    "Debilitate - Fragile",
-    "Debilitate - Strengthen"
-   ],
-   "answer": 3,
-   "explanation": "Only Debilitate - Strengthen is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0546",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A man of straw - Act wildly",
-    "A man of straw - To take the risk",
-    "A man of straw - A person of no substance",
-    "A man of straw - To make every possible effort"
-   ],
-   "answer": 2,
-   "explanation": "Only A man of straw - A person of no substance is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0547",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who lives alone and avoids company - Hermit",
-    "One who lives alone and avoids company - Fragile",
-    "One who lives alone and avoids company - Contagious",
-    "One who lives alone and avoids company - Geologist"
-   ],
-   "answer": 0,
-   "explanation": "Only One who lives alone and avoids company - Hermit is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0548",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Quantity - Explaination",
-    "Quantity - Noticable",
-    "Quantity - Quanity",
-    "Quantity - Grammer"
-   ],
-   "answer": 2,
-   "explanation": "Only Quantity - Quanity is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0549",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIP - New Development Bank",
-    "IIP - Index of Industrial Production",
-    "IIP - National Education Policy",
-    "IIP - Adenosine Triphosphate"
-   ],
-   "answer": 1,
-   "explanation": "Only IIP - Index of Industrial Production is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0550",
-   "question": "Which currency is used in Romania?",
-   "options": [
-    "Bahamian Dollar",
-    "Pula",
-    "CFA Franc",
-    "Leu"
-   ],
-   "answer": 3,
-   "explanation": "The currency of Romania is Bucharest.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0551",
-   "question": "To which category of elements does Rutherfordium belong?",
-   "options": [
-    "Post-transition metal",
-    "Actinide",
-    "Lanthanide",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Rutherfordium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0552",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Heritage Day - 10 October",
-    "World Health Day - 7 April",
-    "International Nurses Day - 12 May",
-    "World Population Day - 11 July"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Heritage Day - 10 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0553",
-   "question": "Provisional is a synonym of which of the following words?",
-   "options": [
-    "Lucid",
-    "Dexterity",
-    "Hiatus",
-    "Tentative"
-   ],
-   "answer": 3,
-   "explanation": "Provisional is a synonym of Tentative.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0554",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Debilitate - Length",
-    "Debilitate - Careless",
-    "Debilitate - Strengthen",
-    "Debilitate - Secure"
-   ],
-   "answer": 2,
-   "explanation": "Only Debilitate - Strengthen is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0555",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cold shoulder - Fail to have the intended effect",
-    "Cold shoulder - Deliberate indifference",
-    "Cold shoulder - Completely",
-    "Cold shoulder - An ambiguous compliment"
-   ],
-   "answer": 1,
-   "explanation": "Only Cold shoulder - Deliberate indifference is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0556",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who lives alone and avoids company - Cannibal",
-    "One who lives alone and avoids company - Analgesic",
-    "One who lives alone and avoids company - Hermit",
-    "One who lives alone and avoids company - Xenophobia"
-   ],
-   "answer": 2,
-   "explanation": "Only One who lives alone and avoids company - Hermit is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0557",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Quantity - Quanity",
-    "Quantity - Exagerate",
-    "Quantity - Sieze",
-    "Quantity - Calender"
-   ],
-   "answer": 0,
-   "explanation": "Only Quantity - Quanity is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0558",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIP - International Cricket Council",
-    "IIP - Index of Industrial Production",
-    "IIP - Goods and Services Tax",
-    "IIP - Central Teacher Eligibility Test"
-   ],
-   "answer": 1,
-   "explanation": "Only IIP - Index of Industrial Production is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0559",
-   "question": "Which currency is used in Solomon Islands?",
-   "options": [
-    "Ouguiya",
-    "Bolivar",
-    "Solomon Islands Dollar",
-    "CFA Franc"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Solomon Islands is Honiara.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0560",
+   "id": "gk-misc-p16-0065",
    "question": "To which category of elements does Scandium belong?",
    "options": [
+    "Lanthanide",
     "Transition metal",
     "Alkali metal",
-    "Non-metal",
-    "Lanthanide"
+    "Actinide"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Scandium is classified as a Transition metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0561",
+   "id": "gk-misc-p16-0066",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Bor Tiger Reserve - Maharashtra",
+    "Gautam Buddha Wildlife Sanctuary - Madhya Pradesh",
+    "Satpura National Park - Madhya Pradesh",
+    "Buxa Tiger Reserve - West Bengal"
+   ],
+   "answer": 1,
+   "explanation": "The pair Gautam Buddha Wildlife Sanctuary - Madhya Pradesh is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0067",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "Engineers' Day (India) - 15 September",
-    "World Environment Day - 5 June",
-    "World Energy Conservation Day - 9 October",
-    "World Statistics Day - 20 October"
+    "World Cancer Day - 4 February",
+    "World Red Cross Day - 10 December",
+    "International Day of Peace - 21 September",
+    "World Hindi Day - 10 January"
    ],
-   "answer": 2,
-   "explanation": "The pair World Energy Conservation Day - 9 October is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair World Red Cross Day - 10 December is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0562",
-   "question": "Incite is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0068",
+   "question": "Ease is a synonym of which of the following words?",
    "options": [
-    "Foment",
-    "Hostile",
-    "Egregious",
-    "Empathy"
+    "Mitigate",
+    "Tedious",
+    "Facilitate",
+    "Perpetual"
    ],
-   "answer": 0,
-   "explanation": "Incite is a synonym of Foment.",
+   "answer": 2,
+   "explanation": "Ease is a synonym of Facilitate.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0563",
+   "id": "gk-misc-p16-0069",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Paucity - Rigid",
-    "Paucity - Abundance",
-    "Paucity - Praise",
-    "Paucity - Familiar"
+    "Unanimous - Enthusiasm",
+    "Unanimous - Certain",
+    "Unanimous - Divided",
+    "Unanimous - Agitation"
    ],
-   "answer": 1,
-   "explanation": "Only Paucity - Abundance is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Unanimous - Divided is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0564",
+   "id": "gk-misc-p16-0070",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Cold shoulder - A selfish motive",
-    "Cold shoulder - Suspect something wrong",
-    "Cold shoulder - Deliberate indifference",
-    "Cold shoulder - To obstruct a plan"
+    "Read between the lines - To make a fresh start",
+    "Read between the lines - Insincere grief",
+    "Read between the lines - Understand the hidden meaning",
+    "Read between the lines - Agree completely"
    ],
    "answer": 2,
-   "explanation": "Only Cold shoulder - Deliberate indifference is correctly matched.",
+   "explanation": "Only Read between the lines - Understand the hidden meaning is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0565",
+   "id": "gk-misc-p16-0071",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A speech made without preparation - Extempore",
-    "A speech made without preparation - Taciturn",
-    "A speech made without preparation - Endemic",
-    "A speech made without preparation - Xenophobia"
+    "A study of the human body - Meteorologist",
+    "A study of the human body - Philanthropist",
+    "A study of the human body - Plutocracy",
+    "A study of the human body - Anatomy"
    ],
-   "answer": 0,
-   "explanation": "Only A speech made without preparation - Extempore is correctly matched.",
+   "answer": 3,
+   "explanation": "Only A study of the human body - Anatomy is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0566",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dilemma - Maintainance",
-    "Dilemma - Calender",
-    "Dilemma - Dilemna",
-    "Dilemma - Collegue"
-   ],
-   "answer": 2,
-   "explanation": "Only Dilemma - Dilemna is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0567",
+   "id": "gk-misc-p16-0072",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "PMJAY - Goods and Services Tax",
-    "PMJAY - Low Earth Orbit",
-    "PMJAY - Pradhan Mantri Jan Arogya Yojana",
-    "PMJAY - Direct Current"
+    "IAEA - International Union for Conservation of Nature",
+    "IAEA - World Anti-Doping Agency",
+    "IAEA - International Atomic Energy Agency",
+    "IAEA - Adenosine Triphosphate"
    ],
    "answer": 2,
-   "explanation": "Only PMJAY - Pradhan Mantri Jan Arogya Yojana is correctly matched.",
+   "explanation": "Only IAEA - International Atomic Energy Agency is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0568",
-   "question": "Which currency is used in Brunei?",
+   "id": "gk-misc-p16-0073",
+   "question": "Which currency is used in Bulgaria?",
    "options": [
-    "Swiss Franc",
-    "Namibian Dollar",
-    "CFA Franc",
-    "Brunei Dollar"
+    "Tunisian Dinar",
+    "Lev",
+    "Manat",
+    "Shekel"
    ],
-   "answer": 3,
-   "explanation": "The currency of Brunei is Bandar Seri Begawan.",
+   "answer": 1,
+   "explanation": "The currency of Bulgaria is Lev.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0569",
-   "question": "To which category of elements does Roentgenium belong?",
+   "id": "gk-misc-p16-0074",
+   "question": "To which category of elements does Uranium belong?",
    "options": [
+    "Actinide",
     "Lanthanide",
-    "Halogen",
     "Transition metal",
-    "Alkaline earth metal"
+    "Metalloid"
    ],
-   "answer": 2,
-   "explanation": "Roentgenium is classified as a Transition metal.",
+   "answer": 0,
+   "explanation": "Uranium is classified as a Actinide.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0570",
+   "id": "gk-misc-p16-0075",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Gir National Park - Gujarat",
+    "Buxa Tiger Reserve - West Bengal",
+    "Neora Valley National Park - West Bengal",
+    "Tadoba National Park - Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "The pair Tadoba National Park - Madhya Pradesh is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0076",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Water Day - 8 September",
-    "World Energy Conservation Day - 14 December",
-    "Doctors' Day (India) - 1 July",
-    "Children's Day (India) - 14 November"
+    "International Tea Day - 21 May",
+    "World Population Day - 10 October",
+    "International Jazz Day - 30 April",
+    "World Computer Literacy Day - 2 December"
    ],
-   "answer": 0,
-   "explanation": "The pair World Water Day - 8 September is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair World Population Day - 10 October is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0571",
-   "question": "Doubtful is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0077",
+   "question": "Remorseful is a synonym of which of the following words?",
    "options": [
-    "Superfluous",
-    "Formidable",
-    "Egregious",
-    "Dubious"
+    "Penitent",
+    "Vehement",
+    "Exonerate",
+    "Cordial"
    ],
-   "answer": 3,
-   "explanation": "Doubtful is a synonym of Dubious.",
+   "answer": 0,
+   "explanation": "Remorseful is a synonym of Penitent.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0572",
+   "id": "gk-misc-p16-0078",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Paucity - Impossible",
-    "Paucity - Abundance",
-    "Paucity - Poor",
-    "Paucity - Open"
+    "Unanimous - Lazy",
+    "Unanimous - Biased",
+    "Unanimous - Disagree",
+    "Unanimous - Divided"
    ],
-   "answer": 1,
-   "explanation": "Only Paucity - Abundance is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Unanimous - Divided is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0573",
+   "id": "gk-misc-p16-0079",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Catch red-handed - Catch in the act of doing wrong",
-    "Catch red-handed - Thirteen",
-    "Catch red-handed - Facing the same difficulty",
-    "Catch red-handed - Live a miserable life"
+    "Above board - Deliberately delaying",
+    "Above board - Honest and open",
+    "Above board - Lose one's temper suddenly",
+    "Above board - In a straight line"
    ],
-   "answer": 0,
-   "explanation": "Only Catch red-handed - Catch in the act of doing wrong is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Above board - Honest and open is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0574",
+   "id": "gk-misc-p16-0080",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A speech made without preparation - Extempore",
-    "A speech made without preparation - Matricide",
-    "A speech made without preparation - Carpenter",
-    "A speech made without preparation - Omnipresent"
+    "A study of the human body - Pandemic",
+    "A study of the human body - Anatomy",
+    "A study of the human body - Aristocracy",
+    "A study of the human body - Zoologist"
    ],
-   "answer": 0,
-   "explanation": "Only A speech made without preparation - Extempore is correctly matched.",
+   "answer": 1,
+   "explanation": "Only A study of the human body - Anatomy is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0575",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dilemma - Dilemna",
-    "Dilemma - Neccessary",
-    "Dilemma - Sargeant",
-    "Dilemma - Appropraite"
-   ],
-   "answer": 0,
-   "explanation": "Only Dilemma - Dilemna is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0576",
+   "id": "gk-misc-p16-0081",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "PMJAY - Pradhan Mantri Jan Arogya Yojana",
-    "PMJAY - Electromotive Force",
-    "PMJAY - National Education Policy",
-    "PMJAY - National Defence Academy"
+    "IAEA - Launch Vehicle Mark 3",
+    "IAEA - Athletics track and field club naming",
+    "IAEA - International Atomic Energy Agency",
+    "IAEA - Non Performing Asset"
    ],
-   "answer": 0,
-   "explanation": "Only PMJAY - Pradhan Mantri Jan Arogya Yojana is correctly matched.",
+   "answer": 2,
+   "explanation": "Only IAEA - International Atomic Energy Agency is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0577",
-   "question": "Which currency is used in Qatar?",
+   "id": "gk-misc-p16-0082",
+   "question": "Which currency is used in Rwanda?",
    "options": [
-    "Danish Krone",
-    "Qatari Riyal",
-    "Sri Lankan Rupee",
-    "Euro"
+    "Quetzal",
+    "CFA Franc",
+    "Mexican Peso",
+    "Rwandan Franc"
    ],
-   "answer": 1,
-   "explanation": "The currency of Qatar is Doha.",
+   "answer": 3,
+   "explanation": "The currency of Rwanda is Rwandan Franc.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0578",
-   "question": "To which category of elements does Zinc belong?",
+   "id": "gk-misc-p16-0083",
+   "question": "To which category of elements does Nitrogen belong?",
    "options": [
-    "Actinide",
-    "Non-metal",
+    "Post-transition metal",
     "Transition metal",
+    "Non-metal",
+    "Noble gas"
+   ],
+   "answer": 2,
+   "explanation": "Nitrogen is classified as a Non-metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0084",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Kishtwar National Park - Bihar",
+    "Eravikulam National Park - Kerala",
+    "Ranthambore National Park - Rajasthan",
+    "Sundarbans National Park - West Bengal"
+   ],
+   "answer": 0,
+   "explanation": "The pair Kishtwar National Park - Bihar is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0085",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Hepatitis Day - 28 July",
+    "International Anti-Corruption Day - 9 December",
+    "World Environment Day - 10 January",
+    "World Television Day - 21 November"
+   ],
+   "answer": 2,
+   "explanation": "The pair World Environment Day - 10 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0086",
+   "question": "Heterodoxy is a synonym of which of the following words?",
+   "options": [
+    "Elated",
+    "Cryptic",
+    "Heresy",
+    "Plausible"
+   ],
+   "answer": 2,
+   "explanation": "Heterodoxy is a synonym of Heresy.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0087",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Capricious - Steady",
+    "Capricious - Fragile",
+    "Capricious - Modern",
+    "Capricious - Solitary"
+   ],
+   "answer": 0,
+   "explanation": "Only Capricious - Steady is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0088",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Above board - Help in a difficult period",
+    "Above board - Honest and open",
+    "Above board - To rebuke frankly",
+    "Above board - Unable to speak plainly"
+   ],
+   "answer": 1,
+   "explanation": "Only Above board - Honest and open is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0089",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Government by a small group of people - Atheist",
+    "Government by a small group of people - Analgesic",
+    "Government by a small group of people - Oligarchy",
+    "Government by a small group of people - Philatelist"
+   ],
+   "answer": 2,
+   "explanation": "Only Government by a small group of people - Oligarchy is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0090",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SIDBI - Central Board of Direct Taxes",
+    "SIDBI - Union Public Service Commission",
+    "SIDBI - Small Industries Development Bank of India",
+    "SIDBI - Central Reserve Police Force"
+   ],
+   "answer": 2,
+   "explanation": "Only SIDBI - Small Industries Development Bank of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0091",
+   "question": "Which currency is used in Slovakia?",
+   "options": [
+    "CFA Franc",
+    "Euro",
+    "Shekel",
+    "Kyat"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Slovakia is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0092",
+   "question": "To which category of elements does Caesium belong?",
+   "options": [
+    "Halogen",
+    "Transition metal",
+    "Alkali metal",
     "Lanthanide"
    ],
    "answer": 2,
-   "explanation": "Zinc is classified as a Transition metal.",
+   "explanation": "Caesium is classified as a Alkali metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0579",
+   "id": "gk-misc-p16-0093",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Namdapha National Park - Assam",
+    "Pin Valley National Park - Himachal Pradesh",
+    "Jim Corbett National Park - Uttarakhand",
+    "Rajaji National Park - Uttarakhand"
+   ],
+   "answer": 0,
+   "explanation": "The pair Namdapha National Park - Assam is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0094",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Food Day - 16 October",
-    "National Girl Child Day (India) - 24 January",
-    "International Tea Day - 14 October",
-    "World Sparrow Day - 20 March"
+    "World Nature Conservation Day - 28 July",
+    "World Oceans Day - 8 June",
+    "International Labour Day - 1 May",
+    "World Hindi Day - 1 July"
    ],
-   "answer": 2,
-   "explanation": "The pair International Tea Day - 14 October is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair World Hindi Day - 1 July is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0580",
-   "question": "Shrewd is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0095",
+   "question": "Widespread is a synonym of which of the following words?",
    "options": [
-    "Astute",
-    "Vivacious",
-    "Nomadic",
-    "Avarice"
+    "Scrupulous",
+    "Prevalent",
+    "Germane",
+    "Mundane"
    ],
-   "answer": 0,
-   "explanation": "Shrewd is a synonym of Astute.",
+   "answer": 1,
+   "explanation": "Widespread is a synonym of Prevalent.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0581",
+   "id": "gk-misc-p16-0096",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Indolent - Careless",
-    "Indolent - Industrious",
-    "Indolent - Stabilise",
-    "Indolent - Independent"
+    "Capricious - Concise",
+    "Capricious - Steady",
+    "Capricious - Hopeful",
+    "Capricious - Explicit"
    ],
    "answer": 1,
-   "explanation": "Only Indolent - Industrious is correctly matched.",
+   "explanation": "Only Capricious - Steady is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0582",
+   "id": "gk-misc-p16-0097",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Catch red-handed - Catch in the act of doing wrong",
-    "Catch red-handed - A narrow escape",
-    "Catch red-handed - In a great hurry",
-    "Catch red-handed - Between two equal dangers"
+    "Hold water - A controversial issue",
+    "Hold water - Relatives",
+    "Hold water - Of the required standard",
+    "Hold water - Be logically sound"
    ],
-   "answer": 0,
-   "explanation": "Only Catch red-handed - Catch in the act of doing wrong is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Hold water - Be logically sound is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0583",
+   "id": "gk-misc-p16-0098",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who repairs shoes - Antonyms",
-    "A person who repairs shoes - Cobbler",
-    "A person who repairs shoes - Beginner",
-    "A person who repairs shoes - Disinfectant"
+    "Government by a small group of people - Blacksmith",
+    "Government by a small group of people - Tailor",
+    "Government by a small group of people - Monologue",
+    "Government by a small group of people - Oligarchy"
    ],
-   "answer": 1,
-   "explanation": "Only A person who repairs shoes - Cobbler is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Government by a small group of people - Oligarchy is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0584",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Argument - Innocense",
-    "Argument - Arguement",
-    "Argument - Procede",
-    "Argument - Sacrafice"
-   ],
-   "answer": 1,
-   "explanation": "Only Argument - Arguement is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0585",
+   "id": "gk-misc-p16-0099",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "CSR - Minimum Support Price",
-    "CSR - State Bank of India",
-    "CSR - Pradhan Mantri Ujjwala Yojana",
-    "CSR - Corporate Social Responsibility"
+    "SIDBI - Computed Tomography",
+    "SIDBI - Small Industries Development Bank of India",
+    "SIDBI - Out Patient Department",
+    "SIDBI - Comptroller and Auditor General"
    ],
-   "answer": 3,
-   "explanation": "Only CSR - Corporate Social Responsibility is correctly matched.",
+   "answer": 1,
+   "explanation": "Only SIDBI - Small Industries Development Bank of India is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0586",
-   "question": "Which currency is used in Bahamas?",
+   "id": "gk-misc-p16-0100",
+   "question": "Which currency is used in United States of America?",
    "options": [
-    "Kip",
-    "Bahamian Dollar",
-    "Congolese Franc",
-    "Euro"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Bahamas is Nassau.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0587",
-   "question": "To which category of elements does Seaborgium belong?",
-   "options": [
-    "Transition metal",
-    "Noble gas",
-    "Lanthanide",
-    "Alkali metal"
-   ],
-   "answer": 0,
-   "explanation": "Seaborgium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0588",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "National Sports Day (India) - 14 October",
-    "World Wetlands Day - 2 February",
-    "Engineers' Day (India) - 15 September",
-    "Gandhi Jayanti - 2 October"
-   ],
-   "answer": 0,
-   "explanation": "The pair National Sports Day (India) - 14 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0589",
-   "question": "Disprove is a synonym of which of the following words?",
-   "options": [
-    "Ostentatious",
-    "Dormant",
-    "Dissent",
-    "Refute"
-   ],
-   "answer": 3,
-   "explanation": "Disprove is a synonym of Refute.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0590",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Indolent - Fearful",
-    "Indolent - Industrious",
-    "Indolent - Unproductive",
-    "Indolent - Unrepentant"
-   ],
-   "answer": 1,
-   "explanation": "Only Indolent - Industrious is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0591",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Make both ends meet - Hope for a good result",
-    "Make both ends meet - Deceive",
-    "Make both ends meet - Manage within one's income",
-    "Make both ends meet - Insincere grief"
-   ],
-   "answer": 2,
-   "explanation": "Only Make both ends meet - Manage within one's income is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0592",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A person who repairs shoes - Cobbler",
-    "A person who repairs shoes - Illiterate",
-    "A person who repairs shoes - Beginner",
-    "A person who repairs shoes - Connoisseur"
-   ],
-   "answer": 0,
-   "explanation": "Only A person who repairs shoes - Cobbler is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0593",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Argument - Arguement",
-    "Argument - Liason",
-    "Argument - Villian",
-    "Argument - Phenomenan"
-   ],
-   "answer": 0,
-   "explanation": "Only Argument - Arguement is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0594",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CSR - National Pension System",
-    "CSR - Tuberculosis",
-    "CSR - International Organization for Standardization",
-    "CSR - Corporate Social Responsibility"
-   ],
-   "answer": 3,
-   "explanation": "Only CSR - Corporate Social Responsibility is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0595",
-   "question": "Which currency is used in Luxembourg?",
-   "options": [
-    "Vatu",
-    "CFA Franc",
     "Euro",
-    "Lilangeni"
+    "Canadian Dollar",
+    "Norwegian Krone",
+    "US Dollar"
    ],
-   "answer": 2,
-   "explanation": "The currency of Luxembourg is Luxembourg City.",
+   "answer": 3,
+   "explanation": "The currency of United States of America is US Dollar.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0596",
-   "question": "To which category of elements does Gallium belong?",
+   "id": "gk-misc-p16-0101",
+   "question": "To which category of elements does Sulphur belong?",
    "options": [
-    "Transition metal",
-    "Halogen",
     "Post-transition metal",
+    "Transition metal",
+    "Actinide",
     "Non-metal"
    ],
-   "answer": 2,
-   "explanation": "Gallium is classified as a Post-transition metal.",
+   "answer": 3,
+   "explanation": "Sulphur is classified as a Non-metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0597",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0102",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "World Pulses Day - 10 February",
-    "World Red Cross Day - 10 January",
-    "World Ozone Day - 16 September",
-    "Doctors' Day (India) - 1 July"
+    "Sunderbans Tiger Reserve - West Bengal",
+    "Bhitarkanika National Park - Assam",
+    "Vikramshila Gangetic Dolphin Sanctuary - Bihar",
+    "Valmiki Tiger Reserve - Bihar"
    ],
    "answer": 1,
-   "explanation": "The pair World Red Cross Day - 10 January is not correctly matched.",
+   "explanation": "The pair Bhitarkanika National Park - Assam is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0103",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Mother Language Day - 21 February",
+    "World Food Day - 16 October",
+    "Human Rights Day - 10 December",
+    "National Science Day (India) - 24 October"
+   ],
+   "answer": 3,
+   "explanation": "The pair National Science Day (India) - 24 October is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0598",
-   "question": "Approve is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0104",
+   "question": "Useless is a synonym of which of the following words?",
    "options": [
-    "Ratify",
-    "Tedious",
-    "Dogmatic",
-    "Unscathed"
+    "Futile",
+    "Enigma",
+    "Empathy",
+    "Eminent"
    ],
    "answer": 0,
-   "explanation": "Approve is a synonym of Ratify.",
+   "explanation": "Useless is a synonym of Futile.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0599",
+   "id": "gk-misc-p16-0105",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Abandon - Easy",
-    "Abandon - Retain",
-    "Abandon - Occasional",
-    "Abandon - Careless"
+    "Peril - Alert",
+    "Peril - Fruitful",
+    "Peril - Safety",
+    "Peril - Interesting"
    ],
-   "answer": 1,
-   "explanation": "Only Abandon - Retain is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Peril - Safety is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0600",
+   "id": "gk-misc-p16-0106",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Make both ends meet - Lose one's temper suddenly",
-    "Make both ends meet - Help in a difficult period",
-    "Make both ends meet - Send a short letter",
-    "Make both ends meet - Manage within one's income"
+    "Hold water - Relatives",
+    "Hold water - Be logically sound",
+    "Hold water - Completely",
+    "Hold water - Unacceptable"
    ],
-   "answer": 3,
-   "explanation": "Only Make both ends meet - Manage within one's income is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Hold water - Be logically sound is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0601",
+   "id": "gk-misc-p16-0107",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who speaks very little - Taciturn",
-    "One who speaks very little - Illiterate",
-    "One who speaks very little - Inedible",
-    "One who speaks very little - Demographer"
+    "One who cannot be defeated - Dystopia",
+    "One who cannot be defeated - Linguist",
+    "One who cannot be defeated - Vegetarian",
+    "One who cannot be defeated - Invincible"
    ],
-   "answer": 0,
-   "explanation": "Only One who speaks very little - Taciturn is correctly matched.",
+   "answer": 3,
+   "explanation": "Only One who cannot be defeated - Invincible is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0602",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Intelligence - Villiage",
-    "Intelligence - Preceeding",
-    "Intelligence - Noticable",
-    "Intelligence - Inteligence"
-   ],
-   "answer": 3,
-   "explanation": "Only Intelligence - Inteligence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0603",
+   "id": "gk-misc-p16-0108",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "MSF - Atal Pension Yojana",
-    "MSF - National Aeronautics and Space Administration",
-    "MSF - Medecins Sans Frontieres",
-    "MSF - Reserve Bank of India"
+    "FPI - New Development Bank",
+    "FPI - Employee Stock Option Plan",
+    "FPI - Acquired Immune Deficiency Syndrome",
+    "FPI - Foreign Portfolio Investment"
    ],
-   "answer": 2,
-   "explanation": "Only MSF - Medecins Sans Frontieres is correctly matched.",
+   "answer": 3,
+   "explanation": "Only FPI - Foreign Portfolio Investment is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0604",
-   "question": "Which currency is used in Vanuatu?",
+   "id": "gk-misc-p16-0109",
+   "question": "Which currency is used in Kazakhstan?",
    "options": [
-    "Burundian Franc",
-    "Vatu",
-    "Euro",
-    "Somoni"
+    "Swedish Krona",
+    "Tenge",
+    "New Zealand Dollar",
+    "Afghani"
    ],
    "answer": 1,
-   "explanation": "The currency of Vanuatu is Port Vila.",
+   "explanation": "The currency of Kazakhstan is Tenge.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0605",
-   "question": "To which category of elements does Strontium belong?",
+   "id": "gk-misc-p16-0110",
+   "question": "To which category of elements does Curium belong?",
    "options": [
-    "Metalloid",
-    "Lanthanide",
-    "Alkaline earth metal",
-    "Transition metal"
+    "Transition metal",
+    "Non-metal",
+    "Actinide",
+    "Post-transition metal"
    ],
    "answer": 2,
-   "explanation": "Strontium is classified as a Alkaline earth metal.",
+   "explanation": "Curium is classified as a Actinide.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0606",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0111",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
    "options": [
-    "National Energy Conservation Day (India) - 14 December",
-    "World Food Day - 15 October",
-    "World First Aid Day - second Saturday of September",
-    "World Red Cross Day - 8 May"
+    "Rajiv Gandhi Orang National Park - Assam",
+    "Keoladeo National Park - Jammu and Kashmir",
+    "Murlen National Park - Mizoram",
+    "Neora Valley National Park - West Bengal"
    ],
    "answer": 1,
-   "explanation": "The pair World Food Day - 15 October is not correctly matched.",
+   "explanation": "The pair Keoladeo National Park - Jammu and Kashmir is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0112",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Day of the World's Indigenous Peoples - 9 August",
+    "Kargil Vijay Diwas - 26 July",
+    "World Toilet Day - 19 November",
+    "World Habitat Day - 1 November"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Habitat Day - 1 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0607",
+   "id": "gk-misc-p16-0113",
+   "question": "Disparage is a synonym of which of the following words?",
+   "options": [
+    "Flippant",
+    "Laudable",
+    "Belittle",
+    "Conspicuous"
+   ],
+   "answer": 2,
+   "explanation": "Disparage is a synonym of Belittle.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0114",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Peril - Safety",
+    "Peril - Unrepentant",
+    "Peril - Industrious",
+    "Peril - Dissatisfied"
+   ],
+   "answer": 0,
+   "explanation": "Only Peril - Safety is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0115",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To hit below the belt - A day of festivity",
+    "To hit below the belt - To act unfairly",
+    "To hit below the belt - An ambiguous compliment",
+    "To hit below the belt - Lose one's temper suddenly"
+   ],
+   "answer": 1,
+   "explanation": "Only To hit below the belt - To act unfairly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0116",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who cannot be defeated - Patricide",
+    "One who cannot be defeated - Entomologist",
+    "One who cannot be defeated - Chauvinism",
+    "One who cannot be defeated - Invincible"
+   ],
+   "answer": 3,
+   "explanation": "Only One who cannot be defeated - Invincible is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0117",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FPI - Right to Education",
+    "FPI - Central Bureau of Investigation",
+    "FPI - Indian Space Research Organisation",
+    "FPI - Foreign Portfolio Investment"
+   ],
+   "answer": 3,
+   "explanation": "Only FPI - Foreign Portfolio Investment is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0118",
+   "question": "Which currency is used in Latvia?",
+   "options": [
+    "Kuwaiti Dinar",
+    "Dirham",
+    "Swiss Franc",
+    "Euro"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Latvia is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0119",
+   "question": "To which category of elements does Dubnium belong?",
+   "options": [
+    "Non-metal",
+    "Post-transition metal",
+    "Actinide",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Dubnium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0120",
+   "question": "Which of the following pairs of national park and state is NOT correctly matched?",
+   "options": [
+    "Guindy National Park - Tamil Nadu",
+    "Sanjay Gandhi National Park - Maharashtra",
+    "Bhitarkanika National Park - Odisha",
+    "Khangchendzonga National Park - Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "The pair Khangchendzonga National Park - Maharashtra is not correctly matched.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0121",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Education Day (India) - 11 November",
+    "World Press Freedom Day - 3 May",
+    "Earth Day - 8 May",
+    "International Labour Day - 1 May"
+   ],
+   "answer": 2,
+   "explanation": "The pair Earth Day - 8 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0122",
    "question": "Threatening is a synonym of which of the following words?",
    "options": [
-    "Discern",
+    "Inadvertent",
     "Ominous",
-    "Belittle",
-    "Tedious"
+    "Condemn",
+    "Indict"
    ],
    "answer": 1,
    "explanation": "Threatening is a synonym of Ominous.",
@@ -9124,403 +1849,118 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0608",
+   "id": "gk-misc-p16-0123",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Abandon - Retain",
-    "Abandon - Pessimistic",
-    "Abandon - Clear",
-    "Abandon - Begin"
+    "Penitent - Turbulent",
+    "Penitent - Unrepentant",
+    "Penitent - Pessimistic",
+    "Penitent - Yielding"
    ],
-   "answer": 0,
-   "explanation": "Only Abandon - Retain is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Penitent - Unrepentant is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0609",
+   "id": "gk-misc-p16-0124",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Blow one's own trumpet - A dangerous person pretending to be harmless",
-    "Blow one's own trumpet - Noble birth",
-    "Blow one's own trumpet - Praise oneself",
-    "Blow one's own trumpet - With all one's belongings"
+    "To hit below the belt - To act unfairly",
+    "To hit below the belt - Ill feeling",
+    "To hit below the belt - Make an effort to improve",
+    "To hit below the belt - A person who can do many things but is expert at none"
    ],
-   "answer": 2,
-   "explanation": "Only Blow one's own trumpet - Praise oneself is correctly matched.",
+   "answer": 0,
+   "explanation": "Only To hit below the belt - To act unfairly is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0610",
+   "id": "gk-misc-p16-0125",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who speaks very little - Somniloquist",
-    "One who speaks very little - Infallible",
-    "One who speaks very little - Octogenarian",
-    "One who speaks very little - Taciturn"
+    "The murder of a king - Regicide",
+    "The murder of a king - Invincible",
+    "The murder of a king - Mobocracy",
+    "The murder of a king - Tailor"
    ],
-   "answer": 3,
-   "explanation": "Only One who speaks very little - Taciturn is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The murder of a king - Regicide is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0611",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Intelligence - Aggrevate",
-    "Intelligence - Inteligence",
-    "Intelligence - Goverment",
-    "Intelligence - Agressive"
-   ],
-   "answer": 1,
-   "explanation": "Only Intelligence - Inteligence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0612",
+   "id": "gk-misc-p16-0126",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "MSF - Commission for Agricultural Costs and Prices",
-    "MSF - Medecins Sans Frontieres",
-    "MSF - National Aeronautics and Space Administration",
-    "MSF - Closed Circuit Television"
+    "CSIR - National Institute of Technology",
+    "CSIR - Geosynchronous Satellite Launch Vehicle",
+    "CSIR - Council of Scientific and Industrial Research",
+    "CSIR - Board of Control for Cricket in India"
    ],
-   "answer": 1,
-   "explanation": "Only MSF - Medecins Sans Frontieres is correctly matched.",
+   "answer": 2,
+   "explanation": "Only CSIR - Council of Scientific and Industrial Research is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0613",
-   "question": "Which currency is used in Lebanon?",
+   "id": "gk-misc-p16-0127",
+   "question": "Which currency is used in Myanmar?",
    "options": [
-    "Lebanese Pound",
-    "Somali Shilling",
-    "Euro",
-    "Afghani"
+    "Kyat",
+    "Som",
+    "CFA Franc",
+    "Saudi Riyal"
    ],
    "answer": 0,
-   "explanation": "The currency of Lebanon is Beirut.",
+   "explanation": "The currency of Myanmar is Kyat.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0614",
-   "question": "To which category of elements does Radium belong?",
+   "id": "gk-misc-p16-0128",
+   "question": "To which category of elements does Thorium belong?",
    "options": [
-    "Lanthanide",
+    "Actinide",
+    "Non-metal",
     "Transition metal",
-    "Noble gas",
-    "Alkaline earth metal"
+    "Post-transition metal"
    ],
-   "answer": 3,
-   "explanation": "Radium is classified as a Alkaline earth metal.",
+   "answer": 0,
+   "explanation": "Thorium is classified as a Actinide.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0615",
+   "id": "gk-misc-p16-0129",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "International Jazz Day - 30 April",
-    "World Health Day - 19 August",
-    "International Day of Education - 24 January",
+    "National Youth Day (India) - 17 November",
+    "World Hypertension Day - 17 May",
+    "World Cancer Day - 4 February",
     "World Animal Day - 4 October"
    ],
-   "answer": 1,
-   "explanation": "The pair World Health Day - 19 August is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0616",
-   "question": "Hasten is a synonym of which of the following words?",
-   "options": [
-    "Contempt",
-    "Mitigate",
-    "Despondent",
-    "Expedite"
-   ],
-   "answer": 3,
-   "explanation": "Hasten is a synonym of Expedite.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0617",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Malleable - Active",
-    "Malleable - Rigid",
-    "Malleable - Irrelevant",
-    "Malleable - Confusing"
-   ],
-   "answer": 1,
-   "explanation": "Only Malleable - Rigid is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0618",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Blow one's own trumpet - Very rarely",
-    "Blow one's own trumpet - Lose self-control",
-    "Blow one's own trumpet - Praise oneself",
-    "Blow one's own trumpet - Manage within one's income"
-   ],
-   "answer": 2,
-   "explanation": "Only Blow one's own trumpet - Praise oneself is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0619",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Animals that live both on land and in water - Theocracy",
-    "Animals that live both on land and in water - Hangar",
-    "Animals that live both on land and in water - Amphibians",
-    "Animals that live both on land and in water - Matricide"
-   ],
-   "answer": 2,
-   "explanation": "Only Animals that live both on land and in water - Amphibians is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0620",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Village - Accesible",
-    "Village - Persue",
-    "Village - Beleive",
-    "Village - Villiage"
-   ],
-   "answer": 3,
-   "explanation": "Only Village - Villiage is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0621",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBI - South Asian Association for Regional Cooperation",
-    "CBI - Central Bureau of Investigation",
-    "CBI - Dematerialised account for shares",
-    "CBI - Immediate Payment Service"
-   ],
-   "answer": 1,
-   "explanation": "Only CBI - Central Bureau of Investigation is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0622",
-   "question": "Which currency is used in Tonga?",
-   "options": [
-    "Som",
-    "Euro",
-    "Pa'anga",
-    "Birr"
-   ],
-   "answer": 2,
-   "explanation": "The currency of Tonga is Nuku'alofa.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0623",
-   "question": "To which category of elements does Hafnium belong?",
-   "options": [
-    "Lanthanide",
-    "Noble gas",
-    "Transition metal",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Hafnium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0624",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Literacy Day - 8 September",
-    "World Habitat Day - 27 September",
-    "International Day of Democracy - 15 September",
-    "Constitution Day (India) - 26 November"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Habitat Day - 27 September is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0625",
-   "question": "Persistent is a synonym of which of the following words?",
-   "options": [
-    "Mundane",
-    "Latent",
-    "Proficient",
-    "Tenacious"
-   ],
-   "answer": 3,
-   "explanation": "Persistent is a synonym of Tenacious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0626",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Malleable - Liking",
-    "Malleable - Rigid",
-    "Malleable - Restless",
-    "Malleable - Abundance"
-   ],
-   "answer": 1,
-   "explanation": "Only Malleable - Rigid is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0627",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Flesh and blood - To obstruct a plan",
-    "Flesh and blood - Human nature",
-    "Flesh and blood - Confess fully",
-    "Flesh and blood - A dangerous person pretending to be harmless"
-   ],
-   "answer": 1,
-   "explanation": "Only Flesh and blood - Human nature is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0628",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Animals that live both on land and in water - Amphibians",
-    "Animals that live both on land and in water - Geologist",
-    "Animals that live both on land and in water - Pessimist",
-    "Animals that live both on land and in water - Antibiotic"
-   ],
    "answer": 0,
-   "explanation": "Only Animals that live both on land and in water - Amphibians is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0629",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Village - Wether",
-    "Village - Courgaeous",
-    "Village - Preceeding",
-    "Village - Villiage"
-   ],
-   "answer": 3,
-   "explanation": "Only Village - Villiage is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0630",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBI - National Eligibility cum Entrance Test",
-    "CBI - Non Performing Asset",
-    "CBI - Employees' Provident Fund",
-    "CBI - Central Bureau of Investigation"
-   ],
-   "answer": 3,
-   "explanation": "Only CBI - Central Bureau of Investigation is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0631",
-   "question": "Which currency is used in Niger?",
-   "options": [
-    "CFA Franc",
-    "Indian Rupee",
-    "Riel",
-    "Leu"
-   ],
-   "answer": 0,
-   "explanation": "The currency of Niger is Niamey.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0632",
-   "question": "To which category of elements does Gold belong?",
-   "options": [
-    "Lanthanide",
-    "Noble gas",
-    "Transition metal",
-    "Metalloid"
-   ],
-   "answer": 2,
-   "explanation": "Gold is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0633",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Habitat Day - first Monday of October",
-    "World Nature Conservation Day - 28 July",
-    "World Red Cross Day - 8 May",
-    "National Technology Day (India) - 30 April"
-   ],
-   "answer": 3,
-   "explanation": "The pair National Technology Day (India) - 30 April is not correctly matched.",
+   "explanation": "The pair National Youth Day (India) - 17 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0634",
+   "id": "gk-misc-p16-0130",
    "question": "Bold is a synonym of which of the following words?",
    "options": [
-    "Meticulous",
+    "Avarice",
     "Audacious",
-    "Reminisce",
-    "Surreptitious"
+    "Equanimity",
+    "Gregarious"
    ],
    "answer": 1,
    "explanation": "Bold is a synonym of Audacious.",
@@ -9529,637 +1969,6202 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0635",
+   "id": "gk-misc-p16-0131",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Abundant - Fearful",
-    "Abundant - Active",
-    "Abundant - Significant",
-    "Abundant - Scarce"
+    "Penitent - Rare",
+    "Penitent - Plentiful",
+    "Penitent - Pessimistic",
+    "Penitent - Unrepentant"
    ],
    "answer": 3,
-   "explanation": "Only Abundant - Scarce is correctly matched.",
+   "explanation": "Only Penitent - Unrepentant is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0636",
+   "id": "gk-misc-p16-0132",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Flesh and blood - Be satisfied with past achievements",
-    "Flesh and blood - Catch in the act of doing wrong",
-    "Flesh and blood - Human nature",
-    "Flesh and blood - A constant source of trouble"
+    "Burn one's boats - Full details",
+    "Burn one's boats - To lament what cannot be undone",
+    "Burn one's boats - To get into trouble",
+    "Burn one's boats - Act so as to make retreat impossible"
    ],
-   "answer": 2,
-   "explanation": "Only Flesh and blood - Human nature is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Burn one's boats - Act so as to make retreat impossible is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0637",
+   "id": "gk-misc-p16-0133",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The murder of one's mother - Illiterate",
-    "The murder of one's mother - Inevitable",
-    "The murder of one's mother - Matricide",
-    "The murder of one's mother - Hermit"
+    "The murder of a king - Xenophobic",
+    "The murder of a king - Oligarchy",
+    "The murder of a king - Regicide",
+    "The murder of a king - Tailor"
    ],
    "answer": 2,
-   "explanation": "Only The murder of one's mother - Matricide is correctly matched.",
+   "explanation": "Only The murder of a king - Regicide is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0638",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Grateful - Accomodation",
-    "Grateful - Greatful",
-    "Grateful - Referance",
-    "Grateful - Wierd"
-   ],
-   "answer": 1,
-   "explanation": "Only Grateful - Greatful is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0639",
+   "id": "gk-misc-p16-0134",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "CT - Comptroller and Auditor General",
-    "CT - Computed Tomography",
-    "CT - Automated Teller Machine",
-    "CT - Subscriber Identity Module"
+    "CSIR - International Maritime Organization",
+    "CSIR - Foreign Portfolio Investment",
+    "CSIR - Council of Scientific and Industrial Research",
+    "CSIR - Jan Dhan, Aadhaar and Mobile"
    ],
-   "answer": 1,
-   "explanation": "Only CT - Computed Tomography is correctly matched.",
+   "answer": 2,
+   "explanation": "Only CSIR - Council of Scientific and Industrial Research is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0640",
-   "question": "Which currency is used in Turkmenistan?",
+   "id": "gk-misc-p16-0135",
+   "question": "Which currency is used in Mexico?",
    "options": [
-    "Dalasi",
     "CFA Franc",
-    "Manat",
-    "Euro"
+    "Cedi",
+    "Mexican Peso",
+    "Denar"
    ],
    "answer": 2,
-   "explanation": "The currency of Turkmenistan is Ashgabat.",
+   "explanation": "The currency of Mexico is Mexican Peso.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0641",
-   "question": "To which category of elements does Zirconium belong?",
+   "id": "gk-misc-p16-0136",
+   "question": "To which category of elements does Rutherfordium belong?",
    "options": [
-    "Noble gas",
-    "Actinide",
-    "Lanthanide",
-    "Transition metal"
+    "Non-metal",
+    "Transition metal",
+    "Post-transition metal",
+    "Lanthanide"
    ],
-   "answer": 3,
-   "explanation": "Zirconium is classified as a Transition metal.",
+   "answer": 1,
+   "explanation": "Rutherfordium is classified as a Transition metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0642",
+   "id": "gk-misc-p16-0137",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "International Day of the World's Indigenous Peoples - 14 December",
-    "World Bee Day - 20 May",
-    "Gandhi Jayanti - 2 October",
-    "World Standards Day - 14 October"
+    "World Kindness Day - 26 January",
+    "World Animal Day - 4 October",
+    "Engineers' Day (India) - 15 September",
+    "National Sports Day (India) - 29 August"
    ],
    "answer": 0,
-   "explanation": "The pair International Day of the World's Indigenous Peoples - 14 December is not correctly matched.",
+   "explanation": "The pair World Kindness Day - 26 January is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0643",
-   "question": "Acquit is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0138",
+   "question": "Hidden is a synonym of which of the following words?",
    "options": [
-    "Candid",
-    "Exonerate",
-    "Imperative",
-    "Robust"
+    "Squalid",
+    "Latent",
+    "Brevity",
+    "Mundane"
    ],
    "answer": 1,
+   "explanation": "Hidden is a synonym of Latent.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0139",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Abandon - Harmful",
+    "Abandon - Interesting",
+    "Abandon - Modern",
+    "Abandon - Retain"
+   ],
+   "answer": 3,
+   "explanation": "Only Abandon - Retain is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0140",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Burn one's boats - Act so as to make retreat impossible",
+    "Burn one's boats - Bear the consequences",
+    "Burn one's boats - Lose self-control",
+    "Burn one's boats - To reverse the proper order"
+   ],
+   "answer": 0,
+   "explanation": "Only Burn one's boats - Act so as to make retreat impossible is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0141",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who has just started learning something - Sociologist",
+    "A person who has just started learning something - Numismatist",
+    "A person who has just started learning something - Glutton",
+    "A person who has just started learning something - Beginner"
+   ],
+   "answer": 3,
+   "explanation": "Only A person who has just started learning something - Beginner is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0142",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MGNREGS - Research and Analysis Wing",
+    "MGNREGS - Unified Payments Interface",
+    "MGNREGS - Know Your Customer",
+    "MGNREGS - Mahatma Gandhi National Rural Employment Guarantee Scheme"
+   ],
+   "answer": 3,
+   "explanation": "Only MGNREGS - Mahatma Gandhi National Rural Employment Guarantee Scheme is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0143",
+   "question": "Which currency is used in Bahamas?",
+   "options": [
+    "Canadian Dollar",
+    "Euro",
+    "Guinean Franc",
+    "Bahamian Dollar"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Bahamas is Bahamian Dollar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0144",
+   "question": "To which category of elements does Potassium belong?",
+   "options": [
+    "Metalloid",
+    "Alkali metal",
+    "Noble gas",
+    "Alkaline earth metal"
+   ],
+   "answer": 1,
+   "explanation": "Potassium is classified as a Alkali metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0145",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Migrants Day - 18 December",
+    "Independence Day (USA) - 4 July",
+    "World AIDS Day - 1 December",
+    "World Rivers Day - 4 October"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Rivers Day - 4 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0146",
+   "question": "Forsake is a synonym of which of the following words?",
+   "options": [
+    "Abandon",
+    "Banal",
+    "Opulent",
+    "Efficacy"
+   ],
+   "answer": 0,
+   "explanation": "Forsake is a synonym of Abandon.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0147",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Abandon - Flexible",
+    "Abandon - Stable",
+    "Abandon - Retain",
+    "Abandon - Concise"
+   ],
+   "answer": 2,
+   "explanation": "Only Abandon - Retain is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0148",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Go through fire and water - Be ruined",
+    "Go through fire and water - Think before acting",
+    "Go through fire and water - Face any danger",
+    "Go through fire and water - Solve a difficult problem"
+   ],
+   "answer": 2,
+   "explanation": "Only Go through fire and water - Face any danger is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0149",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who has just started learning something - Acronym",
+    "A person who has just started learning something - Mint",
+    "A person who has just started learning something - Polyandry",
+    "A person who has just started learning something - Beginner"
+   ],
+   "answer": 3,
+   "explanation": "Only A person who has just started learning something - Beginner is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0150",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MGNREGS - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "MGNREGS - National Testing Agency",
+    "MGNREGS - Closed Circuit Television",
+    "MGNREGS - European Organization for Nuclear Research"
+   ],
+   "answer": 0,
+   "explanation": "Only MGNREGS - Mahatma Gandhi National Rural Employment Guarantee Scheme is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0151",
+   "question": "Which currency is used in Greece?",
+   "options": [
+    "Dominican Peso",
+    "Forint",
+    "Euro",
+    "Algerian Dinar"
+   ],
+   "answer": 2,
+   "explanation": "The currency of Greece is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0152",
+   "question": "To which category of elements does Boron belong?",
+   "options": [
+    "Actinide",
+    "Metalloid",
+    "Transition metal",
+    "Post-transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Boron is classified as a Metalloid.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0153",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Mother Earth Day - 22 April",
+    "World First Aid Day - second Saturday of September",
+    "World Hindi Day - 10 January",
+    "International Literacy Day - 12 January"
+   ],
+   "answer": 3,
+   "explanation": "The pair International Literacy Day - 12 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0154",
+   "question": "Abandon is a synonym of which of the following words?",
+   "options": [
+    "Relinquish",
+    "Irascible",
+    "Paucity",
+    "Austere"
+   ],
+   "answer": 0,
+   "explanation": "Abandon is a synonym of Relinquish.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0155",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vehement - Irresolute",
+    "Vehement - Mild",
+    "Vehement - Cowardly",
+    "Vehement - Liking"
+   ],
+   "answer": 1,
+   "explanation": "Only Vehement - Mild is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0156",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Go through fire and water - To become very angry",
+    "Go through fire and water - Solve a difficult problem",
+    "Go through fire and water - Face any danger",
+    "Go through fire and water - Study or work late into the night"
+   ],
+   "answer": 2,
+   "explanation": "Only Go through fire and water - Face any danger is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0157",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Words with opposite meanings - Invincible",
+    "Words with opposite meanings - Hangar",
+    "Words with opposite meanings - Pharmacy",
+    "Words with opposite meanings - Antonyms"
+   ],
+   "answer": 3,
+   "explanation": "Only Words with opposite meanings - Antonyms is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0158",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ISS - International Space Station",
+    "ISS - Human Immunodeficiency Virus",
+    "ISS - Tuberculosis",
+    "ISS - Public Private Partnership"
+   ],
+   "answer": 0,
+   "explanation": "Only ISS - International Space Station is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0159",
+   "question": "Which currency is used in Hungary?",
+   "options": [
+    "Euro",
+    "Forint",
+    "Convertible Mark",
+    "Pula"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Hungary is Forint.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0160",
+   "question": "To which category of elements does Gold belong?",
+   "options": [
+    "Transition metal",
+    "Alkali metal",
+    "Actinide",
+    "Halogen"
+   ],
+   "answer": 0,
+   "explanation": "Gold is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0161",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Teachers' Day (India) - 24 January",
+    "World Toilet Day - 19 November",
+    "International Students' Day - 17 November",
+    "World Sparrow Day - 20 March"
+   ],
+   "answer": 0,
+   "explanation": "The pair Teachers' Day (India) - 24 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0162",
+   "question": "Flexible is a synonym of which of the following words?",
+   "options": [
+    "Resilient",
+    "Dexterity",
+    "Inadvertent",
+    "Stringent"
+   ],
+   "answer": 0,
+   "explanation": "Flexible is a synonym of Resilient.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0163",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vehement - Mild",
+    "Vehement - Distant",
+    "Vehement - Meagre",
+    "Vehement - Obscure"
+   ],
+   "answer": 0,
+   "explanation": "Only Vehement - Mild is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0164",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A leopard cannot change its spots - Facing the same difficulty",
+    "A leopard cannot change its spots - Destroy at an early stage",
+    "A leopard cannot change its spots - One's nature cannot be changed",
+    "A leopard cannot change its spots - Act in defiance of"
+   ],
+   "answer": 2,
+   "explanation": "Only A leopard cannot change its spots - One's nature cannot be changed is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0165",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Words with opposite meanings - Post-mortem",
+    "Words with opposite meanings - Octogenarian",
+    "Words with opposite meanings - Antonyms",
+    "Words with opposite meanings - Polyandry"
+   ],
+   "answer": 2,
+   "explanation": "Only Words with opposite meanings - Antonyms is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0166",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ISS - International Space Station",
+    "ISS - Net Asset Value",
+    "ISS - Brahmaputra Moscow missile",
+    "ISS - Study Webs of Active Learning for Young Aspiring Minds"
+   ],
+   "answer": 0,
+   "explanation": "Only ISS - International Space Station is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0167",
+   "question": "Which currency is used in Slovenia?",
+   "options": [
+    "Kuwaiti Dinar",
+    "Euro",
+    "Rwandan Franc",
+    "Kwanza"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Slovenia is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0168",
+   "question": "To which category of elements does Xenon belong?",
+   "options": [
+    "Actinide",
+    "Transition metal",
+    "Noble gas",
+    "Lanthanide"
+   ],
+   "answer": 2,
+   "explanation": "Xenon is classified as a Noble gas.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0169",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Nature Conservation Day - 28 July",
+    "World Heritage Day - 18 April",
+    "National Science Day (India) - 28 February",
+    "National Technology Day (India) - 12 January"
+   ],
+   "answer": 3,
+   "explanation": "The pair National Technology Day (India) - 12 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0170",
+   "question": "Recall is a synonym of which of the following words?",
+   "options": [
+    "Unanimous",
+    "Reminisce",
+    "Foment",
+    "Extol"
+   ],
+   "answer": 1,
+   "explanation": "Recall is a synonym of Reminisce.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0171",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Innocuous - Wasteful",
+    "Innocuous - Harmful",
+    "Innocuous - Cruel",
+    "Innocuous - Bold"
+   ],
+   "answer": 1,
+   "explanation": "Only Innocuous - Harmful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0172",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A leopard cannot change its spots - To take the risk",
+    "A leopard cannot change its spots - Deceive",
+    "A leopard cannot change its spots - One's nature cannot be changed",
+    "A leopard cannot change its spots - To win a victory"
+   ],
+   "answer": 2,
+   "explanation": "Only A leopard cannot change its spots - One's nature cannot be changed is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0173",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A medicine that reduces pain - Fratricide",
+    "A medicine that reduces pain - Aquarium",
+    "A medicine that reduces pain - Patricide",
+    "A medicine that reduces pain - Analgesic"
+   ],
+   "answer": 3,
+   "explanation": "Only A medicine that reduces pain - Analgesic is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0174",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IB - Gross Domestic Product",
+    "IB - Intelligence Bureau",
+    "IB - Commission for Agricultural Costs and Prices",
+    "IB - Pension Fund Regulatory and Development Authority"
+   ],
+   "answer": 1,
+   "explanation": "Only IB - Intelligence Bureau is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0175",
+   "question": "Which currency is used in Gabon?",
+   "options": [
+    "Taka",
+    "CFA Franc",
+    "Nepalese Rupee",
+    "Bolivar"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Gabon is CFA Franc.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0176",
+   "question": "To which category of elements does Californium belong?",
+   "options": [
+    "Transition metal",
+    "Lanthanide",
+    "Metalloid",
+    "Actinide"
+   ],
+   "answer": 3,
+   "explanation": "Californium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0177",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Day of Peace - 2 October",
+    "World Animal Day - 4 October",
+    "World Vegan Day - 1 November",
+    "World Osteoporosis Day - 20 October"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Day of Peace - 2 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0178",
+   "question": "Frank is a synonym of which of the following words?",
+   "options": [
+    "Judicious",
+    "Corroborate",
+    "Candid",
+    "Hostile"
+   ],
+   "answer": 2,
+   "explanation": "Frank is a synonym of Candid.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0179",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Innocuous - Harmful",
+    "Innocuous - Barren",
+    "Innocuous - Replenish",
+    "Innocuous - Condemn"
+   ],
+   "answer": 0,
+   "explanation": "Only Innocuous - Harmful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0180",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Kith and kin - Relatives",
+    "Kith and kin - Punish",
+    "Kith and kin - Acknowledge a rival's merits",
+    "Kith and kin - Deliberately and without emotion"
+   ],
+   "answer": 0,
+   "explanation": "Only Kith and kin - Relatives is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0181",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A medicine that reduces pain - Antonyms",
+    "A medicine that reduces pain - Analgesic",
+    "A medicine that reduces pain - Mortuary",
+    "A medicine that reduces pain - Biennials"
+   ],
+   "answer": 1,
+   "explanation": "Only A medicine that reduces pain - Analgesic is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0182",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IB - Dematerialised account for shares",
+    "IB - Medecins Sans Frontieres",
+    "IB - Intelligence Bureau",
+    "IB - National Electronic Funds Transfer"
+   ],
+   "answer": 2,
+   "explanation": "Only IB - Intelligence Bureau is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0183",
+   "question": "Which currency is used in Qatar?",
+   "options": [
+    "Sol",
+    "Birr",
+    "Qatari Riyal",
+    "Syrian Pound"
+   ],
+   "answer": 2,
+   "explanation": "The currency of Qatar is Qatari Riyal.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0184",
+   "question": "To which category of elements does Plutonium belong?",
+   "options": [
+    "Transition metal",
+    "Actinide",
+    "Halogen",
+    "Alkali metal"
+   ],
+   "answer": 1,
+   "explanation": "Plutonium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0185",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Kargil Vijay Diwas - 21 May",
+    "World AIDS Day - 1 December",
+    "World Energy Conservation Day - 14 December",
+    "National Science Day (India) - 28 February"
+   ],
+   "answer": 0,
+   "explanation": "The pair Kargil Vijay Diwas - 21 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0186",
+   "question": "Concise is a synonym of which of the following words?",
+   "options": [
+    "Terse",
+    "Sumptuous",
+    "Exacerbate",
+    "Plausible"
+   ],
+   "answer": 0,
+   "explanation": "Concise is a synonym of Terse.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0187",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Diminish - Plenty",
+    "Diminish - Increase",
+    "Diminish - Evasive",
+    "Diminish - Blameworthy"
+   ],
+   "answer": 1,
+   "explanation": "Only Diminish - Increase is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0188",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Kith and kin - Make money selfishly",
+    "Kith and kin - Relatives",
+    "Kith and kin - Become known",
+    "Kith and kin - A difficult problem"
+   ],
+   "answer": 1,
+   "explanation": "Only Kith and kin - Relatives is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0189",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Plants that live for one season - Autobiographer",
+    "Plants that live for one season - Library",
+    "Plants that live for one season - Entomologist",
+    "Plants that live for one season - Annuals"
+   ],
+   "answer": 3,
+   "explanation": "Only Plants that live for one season - Annuals is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0190",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LED - International Union for Conservation of Nature",
+    "LED - International Cricket Council",
+    "LED - Light Emitting Diode",
+    "LED - Institute of Banking Personnel Selection"
+   ],
+   "answer": 2,
+   "explanation": "Only LED - Light Emitting Diode is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0191",
+   "question": "Which currency is used in Belarus?",
+   "options": [
+    "Sri Lankan Rupee",
+    "Guinean Franc",
+    "Lari",
+    "Belarusian Ruble"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Belarus is Belarusian Ruble.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0192",
+   "question": "To which category of elements does Argon belong?",
+   "options": [
+    "Noble gas",
+    "Non-metal",
+    "Transition metal",
+    "Actinide"
+   ],
+   "answer": 0,
+   "explanation": "Argon is classified as a Noble gas.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0193",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Mental Health Day - 28 July",
+    "Teachers' Day (India) - 5 September",
+    "World Toilet Day - 19 November",
+    "World Oceans Day - 8 June"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Mental Health Day - 28 July is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0194",
+   "question": "Acquit is a synonym of which of the following words?",
+   "options": [
+    "Exonerate",
+    "Repudiate",
+    "Malleable",
+    "Concur"
+   ],
+   "answer": 0,
    "explanation": "Acquit is a synonym of Exonerate.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0644",
+   "id": "gk-misc-p16-0195",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Abundant - Verbose",
-    "Abundant - Strengthen",
-    "Abundant - Frequent",
-    "Abundant - Scarce"
+    "Diminish - Increase",
+    "Diminish - Calm",
+    "Diminish - Easy",
+    "Diminish - Acquired"
    ],
-   "answer": 3,
-   "explanation": "Only Abundant - Scarce is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Diminish - Increase is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0645",
+   "id": "gk-misc-p16-0196",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Keep one's fingers crossed - Between two equal dangers",
-    "Keep one's fingers crossed - Hope for a good result",
-    "Keep one's fingers crossed - At the last moment",
-    "Keep one's fingers crossed - Make money selfishly"
+    "To show the door - Speak plainly",
+    "To show the door - To ask someone to leave",
+    "To show the door - Occupy a less important position",
+    "To show the door - Unfair"
    ],
    "answer": 1,
-   "explanation": "Only Keep one's fingers crossed - Hope for a good result is correctly matched.",
+   "explanation": "Only To show the door - To ask someone to leave is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0646",
+   "id": "gk-misc-p16-0197",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The murder of one's mother - Acronym",
-    "The murder of one's mother - Matricide",
-    "The murder of one's mother - Author",
-    "The murder of one's mother - Invincible"
+    "Plants that live for one season - Epitaph",
+    "Plants that live for one season - Chauffeur",
+    "Plants that live for one season - Annuals",
+    "Plants that live for one season - Aviary"
+   ],
+   "answer": 2,
+   "explanation": "Only Plants that live for one season - Annuals is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0198",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LED - Alternating Current",
+    "LED - Association of Mutual Funds in India",
+    "LED - Light Emitting Diode",
+    "LED - Competition Commission of India"
+   ],
+   "answer": 2,
+   "explanation": "Only LED - Light Emitting Diode is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0199",
+   "question": "Which currency is used in Equatorial Guinea?",
+   "options": [
+    "Euro",
+    "CFA Franc",
+    "Mexican Peso",
+    "Somoni"
    ],
    "answer": 1,
+   "explanation": "The currency of Equatorial Guinea is CFA Franc.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0200",
+   "question": "To which category of elements does Tennessine belong?",
+   "options": [
+    "Alkaline earth metal",
+    "Transition metal",
+    "Halogen",
+    "Lanthanide"
+   ],
+   "answer": 2,
+   "explanation": "Tennessine is classified as a Halogen.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0201",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Braille Day - 11 May",
+    "National Technology Day (India) - 11 May",
+    "Republic Day (India) - 26 January",
+    "International Nurses Day - 12 May"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Braille Day - 11 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0202",
+   "question": "Harmful is a synonym of which of the following words?",
+   "options": [
+    "Voracious",
+    "Nefarious",
+    "Ecstasy",
+    "Detrimental"
+   ],
+   "answer": 3,
+   "explanation": "Harmful is a synonym of Detrimental.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0203",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hamper - Timid",
+    "Hamper - Assist",
+    "Hamper - Apathetic",
+    "Hamper - Beneficial"
+   ],
+   "answer": 1,
+   "explanation": "Only Hamper - Assist is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0204",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To show the door - Deceive",
+    "To show the door - Convey a great deal",
+    "To show the door - To be secretly amused",
+    "To show the door - To ask someone to leave"
+   ],
+   "answer": 3,
+   "explanation": "Only To show the door - To ask someone to leave is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0205",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who is between sixty and seventy years old - Aquarium",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "One who is between sixty and seventy years old - Numismatist",
+    "One who is between sixty and seventy years old - Omnivores"
+   ],
+   "answer": 1,
+   "explanation": "Only One who is between sixty and seventy years old - Sexagenarian is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0206",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMUY - National Service Scheme",
+    "PMUY - Initial Public Offering",
+    "PMUY - International Committee of the Red Cross",
+    "PMUY - Pradhan Mantri Ujjwala Yojana"
+   ],
+   "answer": 3,
+   "explanation": "Only PMUY - Pradhan Mantri Ujjwala Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0207",
+   "question": "Which currency is used in Togo?",
+   "options": [
+    "Dominican Peso",
+    "CFA Franc",
+    "Guyanese Dollar",
+    "Naira"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Togo is CFA Franc.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0208",
+   "question": "To which category of elements does Cadmium belong?",
+   "options": [
+    "Transition metal",
+    "Non-metal",
+    "Noble gas",
+    "Lanthanide"
+   ],
+   "answer": 0,
+   "explanation": "Cadmium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0209",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Teachers' Day (India) - 5 September",
+    "World First Aid Day - 8 June",
+    "World AIDS Day - 1 December",
+    "World Food Day - 16 October"
+   ],
+   "answer": 1,
+   "explanation": "The pair World First Aid Day - 8 June is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0210",
+   "question": "Disgrace is a synonym of which of the following words?",
+   "options": [
+    "Ignominy",
+    "Tentative",
+    "Facilitate",
+    "Hiatus"
+   ],
+   "answer": 0,
+   "explanation": "Disgrace is a synonym of Ignominy.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0211",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hamper - Solution",
+    "Hamper - Independent",
+    "Hamper - Assist",
+    "Hamper - Careless"
+   ],
+   "answer": 2,
+   "explanation": "Only Hamper - Assist is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0212",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Once in a blue moon - Very rarely",
+    "Once in a blue moon - Of the required standard",
+    "Once in a blue moon - To act unfairly",
+    "Once in a blue moon - To shift responsibility"
+   ],
+   "answer": 0,
+   "explanation": "Only Once in a blue moon - Very rarely is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0213",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who is between sixty and seventy years old - Epidemic",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "One who is between sixty and seventy years old - Monologue",
+    "One who is between sixty and seventy years old - Tailor"
+   ],
+   "answer": 1,
+   "explanation": "Only One who is between sixty and seventy years old - Sexagenarian is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0214",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMUY - Pradhan Mantri Ujjwala Yojana",
+    "PMUY - Association of South East Asian Nations",
+    "PMUY - Medecins Sans Frontieres",
+    "PMUY - European Organization for Nuclear Research"
+   ],
+   "answer": 0,
+   "explanation": "Only PMUY - Pradhan Mantri Ujjwala Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0215",
+   "question": "Which currency is used in Tonga?",
+   "options": [
+    "Norwegian Krone",
+    "Pa'anga",
+    "Solomon Islands Dollar",
+    "Bahraini Dinar"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Tonga is Pa'anga.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0216",
+   "question": "To which category of elements does Palladium belong?",
+   "options": [
+    "Non-metal",
+    "Post-transition metal",
+    "Actinide",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Palladium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0217",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Post Day - 9 October",
+    "World Population Day - 11 July",
+    "World Statistics Day - 20 October",
+    "Children's Day (India) - 15 August"
+   ],
+   "answer": 3,
+   "explanation": "The pair Children's Day (India) - 15 August is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0218",
+   "question": "Travelling is a synonym of which of the following words?",
+   "options": [
+    "Itinerant",
+    "Punctilious",
+    "Prudent",
+    "Deteriorate"
+   ],
+   "answer": 0,
+   "explanation": "Travelling is a synonym of Itinerant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0219",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Esoteric - Careless",
+    "Esoteric - Certain",
+    "Esoteric - Familiar",
+    "Esoteric - Confusing"
+   ],
+   "answer": 2,
+   "explanation": "Only Esoteric - Familiar is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0220",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Once in a blue moon - Very rarely",
+    "Once in a blue moon - To discuss private matters openly",
+    "Once in a blue moon - Lose one's temper suddenly",
+    "Once in a blue moon - Deceive"
+   ],
+   "answer": 0,
+   "explanation": "Only Once in a blue moon - Very rarely is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0221",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of one's mother - Somniloquist",
+    "The murder of one's mother - Florist",
+    "The murder of one's mother - Hermit",
+    "The murder of one's mother - Matricide"
+   ],
+   "answer": 3,
    "explanation": "Only The murder of one's mother - Matricide is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0647",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Grateful - Eigth",
-    "Grateful - Wellcome",
-    "Grateful - Greatful",
-    "Grateful - Maintainance"
-   ],
-   "answer": 2,
-   "explanation": "Only Grateful - Greatful is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0648",
+   "id": "gk-misc-p16-0222",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "CT - Computed Tomography",
-    "CT - United Nations Development Programme",
-    "CT - Asian Infrastructure Investment Bank",
-    "CT - Airborne Warning and Control System"
+    "AC - Unmanned Aerial Vehicle",
+    "AC - Enforcement Directorate",
+    "AC - Alternating Current",
+    "AC - European Space Agency"
    ],
-   "answer": 0,
-   "explanation": "Only CT - Computed Tomography is correctly matched.",
+   "answer": 2,
+   "explanation": "Only AC - Alternating Current is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0649",
-   "question": "Which currency is used in Lesotho?",
+   "id": "gk-misc-p16-0223",
+   "question": "Which currency is used in Tanzania?",
    "options": [
-    "Kwanza",
-    "Surinamese Dollar",
-    "Loti",
-    "CFA Franc"
+    "Euro",
+    "Tanzanian Shilling",
+    "CFA Franc",
+    "Trinidad and Tobago Dollar"
    ],
-   "answer": 2,
-   "explanation": "The currency of Lesotho is Maseru.",
+   "answer": 1,
+   "explanation": "The currency of Tanzania is Tanzanian Shilling.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0650",
-   "question": "To which category of elements does Nobelium belong?",
+   "id": "gk-misc-p16-0224",
+   "question": "To which category of elements does Krypton belong?",
    "options": [
     "Lanthanide",
-    "Transition metal",
-    "Actinide",
-    "Metalloid"
+    "Noble gas",
+    "Metalloid",
+    "Transition metal"
    ],
-   "answer": 2,
-   "explanation": "Nobelium is classified as a Actinide.",
+   "answer": 1,
+   "explanation": "Krypton is classified as a Noble gas.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0651",
+   "id": "gk-misc-p16-0225",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Mental Health Day - 10 October",
-    "World Hindi Day - 19 November",
-    "World Hypertension Day - 17 May",
-    "International Day of Democracy - 15 September"
+    "World Cancer Day - 4 February",
+    "World Energy Conservation Day - 14 December",
+    "World AIDS Day - 1 December",
+    "International Day of Democracy - 21 November"
    ],
-   "answer": 1,
-   "explanation": "The pair World Hindi Day - 19 November is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair International Day of Democracy - 21 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0652",
-   "question": "Absurd is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0226",
+   "question": "Danger is a synonym of which of the following words?",
    "options": [
-    "Intrepid",
-    "Infamous",
-    "Eminent",
-    "Preposterous"
+    "Divulge",
+    "Peril",
+    "Zealous",
+    "Pertinent"
    ],
-   "answer": 3,
-   "explanation": "Absurd is a synonym of Preposterous.",
+   "answer": 1,
+   "explanation": "Danger is a synonym of Peril.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0653",
+   "id": "gk-misc-p16-0227",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ambiguous - Condemn",
-    "Ambiguous - Overturn",
-    "Ambiguous - Assist",
-    "Ambiguous - Clear"
+    "Esoteric - Steady",
+    "Esoteric - Modest",
+    "Esoteric - Familiar",
+    "Esoteric - Significant"
    ],
-   "answer": 3,
-   "explanation": "Only Ambiguous - Clear is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Esoteric - Familiar is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0654",
+   "id": "gk-misc-p16-0228",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Keep one's fingers crossed - Do a pointless thing",
-    "Keep one's fingers crossed - Hope for a good result",
-    "Keep one's fingers crossed - At the last moment",
-    "Keep one's fingers crossed - Relatives"
+    "French leave - In bitter enmity",
+    "French leave - Absence without permission",
+    "French leave - Insincere grief",
+    "French leave - To retract one's statement"
    ],
    "answer": 1,
-   "explanation": "Only Keep one's fingers crossed - Hope for a good result is correctly matched.",
+   "explanation": "Only French leave - Absence without permission is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0655",
+   "id": "gk-misc-p16-0229",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A disease that occurs regularly in a region - Endemic",
-    "A disease that occurs regularly in a region - Biennials",
-    "A disease that occurs regularly in a region - Inimitable",
-    "A disease that occurs regularly in a region - Sociologist"
+    "The murder of one's mother - Dystopia",
+    "The murder of one's mother - Dialogue",
+    "The murder of one's mother - Etymologist",
+    "The murder of one's mother - Matricide"
    ],
-   "answer": 0,
-   "explanation": "Only A disease that occurs regularly in a region - Endemic is correctly matched.",
+   "answer": 3,
+   "explanation": "Only The murder of one's mother - Matricide is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0656",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Achievement - Carrage",
-    "Achievement - Succesful",
-    "Achievement - Achievment",
-    "Achievement - Secratary"
-   ],
-   "answer": 2,
-   "explanation": "Only Achievement - Achievment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0657",
+   "id": "gk-misc-p16-0230",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "PNB - Telecom Regulatory Authority of India",
-    "PNB - Public Distribution System",
-    "PNB - Punjab National Bank",
-    "PNB - Initial Public Offering"
+    "AC - Out Patient Department",
+    "AC - Electrocardiogram",
+    "AC - Alternating Current",
+    "AC - Pradhan Mantri Ujjwala Yojana"
    ],
    "answer": 2,
-   "explanation": "Only PNB - Punjab National Bank is correctly matched.",
+   "explanation": "Only AC - Alternating Current is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0658",
-   "question": "Which currency is used in Ireland?",
+   "id": "gk-misc-p16-0231",
+   "question": "Which currency is used in Spain?",
    "options": [
-    "CFA Franc",
     "Euro",
-    "Afghani",
-    "Dong"
+    "Bahraini Dinar",
+    "CFA Franc",
+    "Dalasi"
    ],
-   "answer": 1,
-   "explanation": "The currency of Ireland is Dublin.",
+   "answer": 0,
+   "explanation": "The currency of Spain is Euro.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0659",
-   "question": "To which category of elements does Bismuth belong?",
+   "id": "gk-misc-p16-0232",
+   "question": "To which category of elements does Neodymium belong?",
    "options": [
+    "Non-metal",
     "Metalloid",
-    "Post-transition metal",
-    "Transition metal",
-    "Non-metal"
+    "Lanthanide",
+    "Transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Neodymium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0233",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Literacy Day - 8 September",
+    "International Mother Language Day - 21 February",
+    "United Nations Day - 4 October",
+    "World Vegan Day - 1 November"
+   ],
+   "answer": 2,
+   "explanation": "The pair United Nations Day - 4 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0234",
+   "question": "Relevant is a synonym of which of the following words?",
+   "options": [
+    "Foment",
+    "Lucid",
+    "Pertinent",
+    "Stringent"
+   ],
+   "answer": 2,
+   "explanation": "Relevant is a synonym of Pertinent.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0235",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Taciturn - Garrulous",
+    "Taciturn - Stingy",
+    "Taciturn - Careless",
+    "Taciturn - Incompetent"
+   ],
+   "answer": 0,
+   "explanation": "Only Taciturn - Garrulous is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0236",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "French leave - Full details",
+    "French leave - Absence without permission",
+    "French leave - To suspect foul play",
+    "French leave - Be ruined"
    ],
    "answer": 1,
+   "explanation": "Only French leave - Absence without permission is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0237",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who eats too much - Septuagenarian",
+    "One who eats too much - Author",
+    "One who eats too much - Regicide",
+    "One who eats too much - Glutton"
+   ],
+   "answer": 3,
+   "explanation": "Only One who eats too much - Glutton is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0238",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "KVK - Brahmaputra Moscow missile",
+    "KVK - Central Reserve Police Force",
+    "KVK - Krishi Vigyan Kendra",
+    "KVK - Atal Pension Yojana"
+   ],
+   "answer": 2,
+   "explanation": "Only KVK - Krishi Vigyan Kendra is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0239",
+   "question": "Which currency is used in Azerbaijan?",
+   "options": [
+    "Euro",
+    "Kyat",
+    "Manat",
+    "Dominican Peso"
+   ],
+   "answer": 2,
+   "explanation": "The currency of Azerbaijan is Manat.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0240",
+   "question": "To which category of elements does Bismuth belong?",
+   "options": [
+    "Lanthanide",
+    "Halogen",
+    "Transition metal",
+    "Post-transition metal"
+   ],
+   "answer": 3,
    "explanation": "Bismuth is classified as a Post-transition metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0660",
+   "id": "gk-misc-p16-0241",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Osteoporosis Day - 20 October",
-    "National Mathematics Day (India) - 22 December",
-    "World Cancer Day - 11 July",
-    "Human Rights Day - 10 December"
+    "International Asteroid Day - 30 June",
+    "Independence Day (USA) - 22 April",
+    "World Wetlands Day - 2 February",
+    "National Voters' Day (India) - 25 January"
    ],
-   "answer": 2,
-   "explanation": "The pair World Cancer Day - 11 July is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Independence Day (USA) - 22 April is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0661",
-   "question": "Hostility is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0242",
+   "question": "Courage is a synonym of which of the following words?",
    "options": [
-    "Erudite",
-    "Enmity",
-    "Mitigate",
-    "Somnolent"
+    "Fortitude",
+    "Recalcitrant",
+    "Feasible",
+    "Prudent"
    ],
-   "answer": 1,
-   "explanation": "Hostility is a synonym of Enmity.",
+   "answer": 0,
+   "explanation": "Courage is a synonym of Fortitude.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0662",
+   "id": "gk-misc-p16-0243",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ambiguous - Turbulent",
-    "Ambiguous - Scarce",
-    "Ambiguous - Explicit",
-    "Ambiguous - Clear"
+    "Taciturn - Modern",
+    "Taciturn - Garrulous",
+    "Taciturn - Inconspicuous",
+    "Taciturn - Frugal"
    ],
-   "answer": 3,
-   "explanation": "Only Ambiguous - Clear is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Taciturn - Garrulous is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0663",
+   "id": "gk-misc-p16-0244",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Gift of the gab - Cowardly",
-    "Gift of the gab - Fluency of speech",
-    "Gift of the gab - Deeply involved",
-    "Gift of the gab - Understand the hidden meaning"
+    "Beyond the pale - Unacceptable",
+    "Beyond the pale - Support",
+    "Beyond the pale - A weak point",
+    "Beyond the pale - To win a victory"
    ],
-   "answer": 1,
-   "explanation": "Only Gift of the gab - Fluency of speech is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Beyond the pale - Unacceptable is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0664",
+   "id": "gk-misc-p16-0245",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A disease that occurs regularly in a region - Florist",
-    "A disease that occurs regularly in a region - Recluse",
-    "A disease that occurs regularly in a region - Centenarian",
-    "A disease that occurs regularly in a region - Endemic"
+    "One who eats too much - Glutton",
+    "One who eats too much - Theist",
+    "One who eats too much - Panacea",
+    "One who eats too much - Scapegoat"
    ],
-   "answer": 3,
-   "explanation": "Only A disease that occurs regularly in a region - Endemic is correctly matched.",
+   "answer": 0,
+   "explanation": "Only One who eats too much - Glutton is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0665",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Achievement - Achievment",
-    "Achievement - Tendancy",
-    "Achievement - Restaurent",
-    "Achievement - Religous"
-   ],
-   "answer": 0,
-   "explanation": "Only Achievement - Achievment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0666",
+   "id": "gk-misc-p16-0246",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "PNB - International Hockey Federation",
-    "PNB - Unique Identification Authority of India",
-    "PNB - United Nations Educational, Scientific and Cultural Organization",
-    "PNB - Punjab National Bank"
+    "KVK - Krishi Vigyan Kendra",
+    "KVK - United Nations Development Programme",
+    "KVK - South Asian Association for Regional Cooperation",
+    "KVK - One Time Password"
    ],
-   "answer": 3,
-   "explanation": "Only PNB - Punjab National Bank is correctly matched.",
+   "answer": 0,
+   "explanation": "Only KVK - Krishi Vigyan Kendra is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0667",
-   "question": "Which currency is used in Zambia?",
+   "id": "gk-misc-p16-0247",
+   "question": "Which currency is used in Estonia?",
    "options": [
-    "Qatari Riyal",
-    "Zambian Kwacha",
-    "Jamaican Dollar",
-    "US Dollar"
+    "Leone",
+    "Somali Shilling",
+    "Cordoba",
+    "Euro"
    ],
-   "answer": 1,
-   "explanation": "The currency of Zambia is Lusaka.",
+   "answer": 3,
+   "explanation": "The currency of Estonia is Euro.",
    "topic": "Countries, Capitals and Currencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0668",
-   "question": "To which category of elements does Oganesson belong?",
+   "id": "gk-misc-p16-0248",
+   "question": "To which category of elements does Tungsten belong?",
    "options": [
-    "Alkali metal",
-    "Noble gas",
+    "Transition metal",
     "Halogen",
-    "Transition metal"
+    "Post-transition metal",
+    "Non-metal"
    ],
-   "answer": 1,
-   "explanation": "Oganesson is classified as a Noble gas.",
+   "answer": 0,
+   "explanation": "Tungsten is classified as a Transition metal.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0669",
+   "id": "gk-misc-p16-0249",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Nature Conservation Day - 8 September",
-    "World Philosophy Day - third Thursday of November",
-    "International Jazz Day - 30 April",
-    "World Animal Day - 4 October"
+    "World Milk Day - 1 June",
+    "World Tourism Day - 27 September",
+    "World Nature Conservation Day - 7 April",
+    "World AIDS Day - 1 December"
    ],
-   "answer": 0,
-   "explanation": "The pair World Nature Conservation Day - 8 September is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair World Nature Conservation Day - 7 April is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0670",
-   "question": "Stubborn is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0250",
+   "question": "Countless is a synonym of which of the following words?",
    "options": [
-    "Ample",
-    "Prominent",
-    "Adamant",
-    "Diffident"
+    "Candid",
+    "Myriad",
+    "Loquacious",
+    "Fraudulent"
    ],
-   "answer": 2,
-   "explanation": "Stubborn is a synonym of Adamant.",
+   "answer": 1,
+   "explanation": "Countless is a synonym of Myriad.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0671",
+   "id": "gk-misc-p16-0251",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Foster - Flowing",
-    "Foster - Improve",
-    "Foster - Peaceable",
-    "Foster - Neglect"
+    "Cease - Condemn",
+    "Cease - Diminish",
+    "Cease - Begin",
+    "Cease - Permanent"
+   ],
+   "answer": 2,
+   "explanation": "Only Cease - Begin is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0252",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Beyond the pale - An ineffective person or government",
+    "Beyond the pale - A mild punishment",
+    "Beyond the pale - Unacceptable",
+    "Beyond the pale - Lose self-control"
+   ],
+   "answer": 2,
+   "explanation": "Only Beyond the pale - Unacceptable is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0253",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the origin of words - Recluse",
+    "One who studies the origin of words - Nuisance",
+    "One who studies the origin of words - Antiseptic",
+    "One who studies the origin of words - Etymologist"
    ],
    "answer": 3,
+   "explanation": "Only One who studies the origin of words - Etymologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0254",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ATP - Central Teacher Eligibility Test",
+    "ATP - Brazil, Russia, India, China and South Africa",
+    "ATP - Adenosine Triphosphate",
+    "ATP - United Nations Environment Programme"
+   ],
+   "answer": 2,
+   "explanation": "Only ATP - Adenosine Triphosphate is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0255",
+   "question": "Which currency is used in Afghanistan?",
+   "options": [
+    "Euro",
+    "CFA Franc",
+    "Afghani",
+    "Vatu"
+   ],
+   "answer": 2,
+   "explanation": "The currency of Afghanistan is Afghani.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0256",
+   "question": "To which category of elements does Oxygen belong?",
+   "options": [
+    "Post-transition metal",
+    "Actinide",
+    "Non-metal",
+    "Transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Oxygen is classified as a Non-metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0257",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Asteroid Day - 30 June",
+    "International Labour Day - 1 May",
+    "National Girl Child Day (India) - first Monday of October",
+    "World Milk Day - 1 June"
+   ],
+   "answer": 2,
+   "explanation": "The pair National Girl Child Day (India) - first Monday of October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0258",
+   "question": "Frugal is a synonym of which of the following words?",
+   "options": [
+    "Impasse",
+    "Thrifty",
+    "Belittle",
+    "Vindicate"
+   ],
+   "answer": 1,
+   "explanation": "Frugal is a synonym of Thrifty.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0259",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Cease - Explicit",
+    "Cease - Begin",
+    "Cease - Flowing",
+    "Cease - Light"
+   ],
+   "answer": 1,
+   "explanation": "Only Cease - Begin is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0260",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Herculean task - A very difficult task",
+    "Herculean task - An unexpected winner",
+    "Herculean task - Send a short letter",
+    "Herculean task - Act wildly"
+   ],
+   "answer": 0,
+   "explanation": "Only Herculean task - A very difficult task is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0261",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the origin of words - Etymologist",
+    "One who studies the origin of words - Dialogue",
+    "One who studies the origin of words - Oligarchy",
+    "One who studies the origin of words - Analgesic"
+   ],
+   "answer": 0,
+   "explanation": "Only One who studies the origin of words - Etymologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0262",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ATP - International Space Station",
+    "ATP - Direct Benefit Transfer",
+    "ATP - Adenosine Triphosphate",
+    "ATP - Organisation for Economic Co-operation and Development"
+   ],
+   "answer": 2,
+   "explanation": "Only ATP - Adenosine Triphosphate is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0263",
+   "question": "Which currency is used in Serbia?",
+   "options": [
+    "Vatu",
+    "Ouguiya",
+    "US Dollar",
+    "Dinar"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Serbia is Dinar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0264",
+   "question": "To which category of elements does Zirconium belong?",
+   "options": [
+    "Transition metal",
+    "Actinide",
+    "Alkaline earth metal",
+    "Metalloid"
+   ],
+   "answer": 0,
+   "explanation": "Zirconium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0265",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Day of Peace - 21 September",
+    "Independence Day (USA) - 4 July",
+    "International Nurses Day - 12 May",
+    "World No Tobacco Day - 19 November"
+   ],
+   "answer": 3,
+   "explanation": "The pair World No Tobacco Day - 19 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0266",
+   "question": "Meticulous is a synonym of which of the following words?",
+   "options": [
+    "Ample",
+    "Surreptitious",
+    "Fastidious",
+    "Debilitate"
+   ],
+   "answer": 2,
+   "explanation": "Meticulous is a synonym of Fastidious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0267",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sumptuous - Genuine",
+    "Sumptuous - Apathetic",
+    "Sumptuous - Lengthy",
+    "Sumptuous - Meagre"
+   ],
+   "answer": 3,
+   "explanation": "Only Sumptuous - Meagre is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0268",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Herculean task - Suspect something wrong",
+    "Herculean task - A very difficult task",
+    "Herculean task - Make every effort",
+    "Herculean task - A hint of future events"
+   ],
+   "answer": 1,
+   "explanation": "Only Herculean task - A very difficult task is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0269",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The killing of a whole race of people - Baker",
+    "The killing of a whole race of people - Ambidextrous",
+    "The killing of a whole race of people - Genocide",
+    "The killing of a whole race of people - Dystopia"
+   ],
+   "answer": 2,
+   "explanation": "Only The killing of a whole race of people - Genocide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0270",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CAG - Electrocardiogram",
+    "CAG - Jan Dhan, Aadhaar and Mobile",
+    "CAG - United Nations High Commissioner for Refugees",
+    "CAG - Comptroller and Auditor General"
+   ],
+   "answer": 3,
+   "explanation": "Only CAG - Comptroller and Auditor General is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0271",
+   "question": "Which currency is used in Italy?",
+   "options": [
+    "CFA Franc",
+    "Euro",
+    "Fijian Dollar",
+    "Syrian Pound"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Italy is Euro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0272",
+   "question": "To which category of elements does Molybdenum belong?",
+   "options": [
+    "Actinide",
+    "Alkali metal",
+    "Lanthanide",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Molybdenum is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0273",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Radio Day - 9 December",
+    "World Hepatitis Day - 28 July",
+    "World Rivers Day - fourth Sunday of September",
+    "Doctors' Day (India) - 1 July"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Radio Day - 9 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0274",
+   "question": "Expert is a synonym of which of the following words?",
+   "options": [
+    "Stringent",
+    "Salient",
+    "Foster",
+    "Connoisseur"
+   ],
+   "answer": 3,
+   "explanation": "Expert is a synonym of Connoisseur.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0275",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sumptuous - Clear",
+    "Sumptuous - Reasonable",
+    "Sumptuous - Polite",
+    "Sumptuous - Meagre"
+   ],
+   "answer": 3,
+   "explanation": "Only Sumptuous - Meagre is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0276",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "All ears - Die while working",
+    "All ears - Solve a difficult problem",
+    "All ears - Listening attentively",
+    "All ears - Completely"
+   ],
+   "answer": 2,
+   "explanation": "Only All ears - Listening attentively is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0277",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The killing of a whole race of people - Librarian",
+    "The killing of a whole race of people - Optimist",
+    "The killing of a whole race of people - Astronomer",
+    "The killing of a whole race of people - Genocide"
+   ],
+   "answer": 3,
+   "explanation": "Only The killing of a whole race of people - Genocide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0278",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CAG - Comptroller and Auditor General",
+    "CAG - Atal Pension Yojana",
+    "CAG - International Civil Aviation Organization",
+    "CAG - Wholesale Price Index"
+   ],
+   "answer": 0,
+   "explanation": "Only CAG - Comptroller and Auditor General is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0279",
+   "question": "Which currency is used in Brazil?",
+   "options": [
+    "Real",
+    "Birr",
+    "Bahraini Dinar",
+    "Dram"
+   ],
+   "answer": 0,
+   "explanation": "The currency of Brazil is Real.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0280",
+   "question": "To which category of elements does Praseodymium belong?",
+   "options": [
+    "Lanthanide",
+    "Alkali metal",
+    "Post-transition metal",
+    "Actinide"
+   ],
+   "answer": 0,
+   "explanation": "Praseodymium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0281",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Cities Day - 31 October",
+    "Human Rights Day - 21 May",
+    "World Water Day - 22 March",
+    "World Cancer Day - 4 February"
+   ],
+   "answer": 1,
+   "explanation": "The pair Human Rights Day - 21 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0282",
+   "question": "Defiant is a synonym of which of the following words?",
+   "options": [
+    "Hypocrisy",
+    "Recalcitrant",
+    "Itinerant",
+    "Cryptic"
+   ],
+   "answer": 1,
+   "explanation": "Defiant is a synonym of Recalcitrant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0283",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ecstasy - Agony",
+    "Ecstasy - Safety",
+    "Ecstasy - Extend",
+    "Ecstasy - Provoke"
+   ],
+   "answer": 0,
+   "explanation": "Only Ecstasy - Agony is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0284",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "All ears - An achievement to be proud of",
+    "All ears - Listening attentively",
+    "All ears - To break a promise",
+    "All ears - Immediately"
+   ],
+   "answer": 1,
+   "explanation": "Only All ears - Listening attentively is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0285",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who works with wood - Cannibal",
+    "A person who works with wood - Carpenter",
+    "A person who works with wood - Taciturn",
+    "A person who works with wood - Novice"
+   ],
+   "answer": 1,
+   "explanation": "Only A person who works with wood - Carpenter is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0286",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NASA - Indian Institute of Management",
+    "NASA - State Bank of India",
+    "NASA - United Nations Environment Programme",
+    "NASA - National Aeronautics and Space Administration"
+   ],
+   "answer": 3,
+   "explanation": "Only NASA - National Aeronautics and Space Administration is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0287",
+   "question": "Which currency is used in El Salvador?",
+   "options": [
+    "Manat",
+    "Czech Koruna",
+    "Euro",
+    "US Dollar"
+   ],
+   "answer": 3,
+   "explanation": "The currency of El Salvador is US Dollar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0288",
+   "question": "To which category of elements does Flerovium belong?",
+   "options": [
+    "Lanthanide",
+    "Post-transition metal",
+    "Non-metal",
+    "Actinide"
+   ],
+   "answer": 1,
+   "explanation": "Flerovium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0289",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Mother Language Day - 21 February",
+    "World Press Freedom Day - 2 February",
+    "National Education Day (India) - 11 November",
+    "National Technology Day (India) - 11 May"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Press Freedom Day - 2 February is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0290",
+   "question": "Failure is a synonym of which of the following words?",
+   "options": [
+    "Debacle",
+    "Imminent",
+    "Plight",
+    "Emaciated"
+   ],
+   "answer": 0,
+   "explanation": "Failure is a synonym of Debacle.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0291",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ecstasy - Careless",
+    "Ecstasy - Length",
+    "Ecstasy - Agony",
+    "Ecstasy - Insufficient"
+   ],
+   "answer": 2,
+   "explanation": "Only Ecstasy - Agony is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0292",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Lead a dog's life - Study or work late into the night",
+    "Lead a dog's life - Deliberately and without emotion",
+    "Lead a dog's life - Live a miserable life",
+    "Lead a dog's life - Deeply involved"
+   ],
+   "answer": 2,
+   "explanation": "Only Lead a dog's life - Live a miserable life is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0293",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who works with wood - Teetotaller",
+    "A person who works with wood - Fragile",
+    "A person who works with wood - Carpenter",
+    "A person who works with wood - Monologue"
+   ],
+   "answer": 2,
+   "explanation": "Only A person who works with wood - Carpenter is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0294",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NASA - Central Industrial Security Force",
+    "NASA - Sashastra Seema Bal",
+    "NASA - National Aeronautics and Space Administration",
+    "NASA - Employees' Provident Fund"
+   ],
+   "answer": 2,
+   "explanation": "Only NASA - National Aeronautics and Space Administration is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0295",
+   "question": "Which currency is used in Sri Lanka?",
+   "options": [
+    "Sri Lankan Rupee",
+    "Lek",
+    "Lev",
+    "Dominican Peso"
+   ],
+   "answer": 0,
+   "explanation": "The currency of Sri Lanka is Sri Lankan Rupee.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0296",
+   "question": "To which category of elements does Hafnium belong?",
+   "options": [
+    "Non-metal",
+    "Transition metal",
+    "Alkaline earth metal",
+    "Actinide"
+   ],
+   "answer": 1,
+   "explanation": "Hafnium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0297",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Kargil Vijay Diwas - 26 July",
+    "National Sports Day (India) - 29 August",
+    "International Mother Earth Day - 28 February",
+    "International Mountain Day - 11 December"
+   ],
+   "answer": 2,
+   "explanation": "The pair International Mother Earth Day - 28 February is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0298",
+   "question": "Showy is a synonym of which of the following words?",
+   "options": [
+    "Alleviate",
+    "Ostentatious",
+    "Paramount",
+    "Conceal"
+   ],
+   "answer": 1,
+   "explanation": "Showy is a synonym of Ostentatious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0299",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Erudite - Frugal",
+    "Erudite - Ignorant",
+    "Erudite - Fearful",
+    "Erudite - Unscrupulous"
+   ],
+   "answer": 1,
+   "explanation": "Only Erudite - Ignorant is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0300",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Lead a dog's life - Miscellaneous items",
+    "Lead a dog's life - A decision cannot be changed",
+    "Lead a dog's life - Of the required standard",
+    "Lead a dog's life - Live a miserable life"
+   ],
+   "answer": 3,
+   "explanation": "Only Lead a dog's life - Live a miserable life is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0301",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A disease that spreads by contact - Inedible",
+    "A disease that spreads by contact - Zoo",
+    "A disease that spreads by contact - Regicide",
+    "A disease that spreads by contact - Contagious"
+   ],
+   "answer": 3,
+   "explanation": "Only A disease that spreads by contact - Contagious is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0302",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SAI - Bhabha Atomic Research Centre",
+    "SAI - National Payments Corporation of India",
+    "SAI - Sports Authority of India",
+    "SAI - European Organization for Nuclear Research"
+   ],
+   "answer": 2,
+   "explanation": "Only SAI - Sports Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0303",
+   "question": "Which currency is used in Kuwait?",
+   "options": [
+    "CFA Franc",
+    "Dram",
+    "Euro",
+    "Kuwaiti Dinar"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Kuwait is Kuwaiti Dinar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0304",
+   "question": "To which category of elements does Technetium belong?",
+   "options": [
+    "Alkali metal",
+    "Noble gas",
+    "Transition metal",
+    "Halogen"
+   ],
+   "answer": 2,
+   "explanation": "Technetium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0305",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Science Day (India) - 28 February",
+    "World Tourism Day - 27 September",
+    "World AIDS Day - 1 December",
+    "Gandhi Jayanti - 22 December"
+   ],
+   "answer": 3,
+   "explanation": "The pair Gandhi Jayanti - 22 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0306",
+   "question": "Subservient is a synonym of which of the following words?",
+   "options": [
+    "Pugnacious",
+    "Servile",
+    "Timid",
+    "Frivolous"
+   ],
+   "answer": 1,
+   "explanation": "Subservient is a synonym of Servile.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0307",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Erudite - Ignorant",
+    "Erudite - Lazy",
+    "Erudite - Reject",
+    "Erudite - Modest"
+   ],
+   "answer": 0,
+   "explanation": "Only Erudite - Ignorant is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0308",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Go to the dogs - Without wasting words",
+    "Go to the dogs - Be ruined",
+    "Go to the dogs - To make a fresh start",
+    "Go to the dogs - To obstruct a plan"
+   ],
+   "answer": 1,
+   "explanation": "Only Go to the dogs - Be ruined is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0309",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A disease that spreads by contact - Biennials",
+    "A disease that spreads by contact - Vegan",
+    "A disease that spreads by contact - Incorrigible",
+    "A disease that spreads by contact - Contagious"
+   ],
+   "answer": 3,
+   "explanation": "Only A disease that spreads by contact - Contagious is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0310",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SAI - Know Your Customer",
+    "SAI - Sports Authority of India",
+    "SAI - National Eligibility Test",
+    "SAI - National Council of Educational Research and Training"
+   ],
+   "answer": 1,
+   "explanation": "Only SAI - Sports Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0311",
+   "question": "Which currency is used in Cambodia?",
+   "options": [
+    "Lari",
+    "CFA Franc",
+    "Indian Rupee",
+    "Riel"
+   ],
+   "answer": 3,
+   "explanation": "The currency of Cambodia is Riel.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0312",
+   "question": "To which category of elements does Silicon belong?",
+   "options": [
+    "Halogen",
+    "Alkaline earth metal",
+    "Metalloid",
+    "Post-transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Silicon is classified as a Metalloid.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0313",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Migrants Day - 18 December",
+    "Kargil Vijay Diwas - 26 July",
+    "International Jazz Day - 30 April",
+    "World Computer Literacy Day - 11 November"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Computer Literacy Day - 11 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0314",
+   "question": "Invent is a synonym of which of the following words?",
+   "options": [
+    "Feasible",
+    "Apathy",
+    "Connoisseur",
+    "Fabricate"
+   ],
+   "answer": 3,
+   "explanation": "Invent is a synonym of Fabricate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0315",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ephemeral - Permanent",
+    "Ephemeral - Concealed",
+    "Ephemeral - Plentiful",
+    "Ephemeral - Increase"
+   ],
+   "answer": 0,
+   "explanation": "Only Ephemeral - Permanent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0316",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Go to the dogs - Make money selfishly",
+    "Go to the dogs - Noble birth",
+    "Go to the dogs - Surrender",
+    "Go to the dogs - Be ruined"
+   ],
+   "answer": 3,
+   "explanation": "Only Go to the dogs - Be ruined is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0317",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who drinks too much alcohol - Mortuary",
+    "One who drinks too much alcohol - Herbivores",
+    "One who drinks too much alcohol - Annuals",
+    "One who drinks too much alcohol - Drunkard"
+   ],
+   "answer": 3,
+   "explanation": "Only One who drinks too much alcohol - Drunkard is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0318",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMFBY - Enforcement Directorate",
+    "PMFBY - Asian Infrastructure Investment Bank",
+    "PMFBY - Pradhan Mantri Fasal Bima Yojana",
+    "PMFBY - Dematerialised account for shares"
+   ],
+   "answer": 2,
+   "explanation": "Only PMFBY - Pradhan Mantri Fasal Bima Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0319",
+   "question": "Which currency is used in Lebanon?",
+   "options": [
+    "Tanzanian Shilling",
+    "Loti",
+    "Lebanese Pound",
+    "Rwandan Franc"
+   ],
+   "answer": 2,
+   "explanation": "The currency of Lebanon is Lebanese Pound.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0320",
+   "question": "To which category of elements does Bohrium belong?",
+   "options": [
+    "Transition metal",
+    "Actinide",
+    "Metalloid",
+    "Lanthanide"
+   ],
+   "answer": 0,
+   "explanation": "Bohrium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0321",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Nature Conservation Day - 28 July",
+    "World Oceans Day - 10 January",
+    "International Day of Peace - 21 September",
+    "World Kindness Day - 13 November"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Oceans Day - 10 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0322",
+   "question": "Omnipresent is a synonym of which of the following words?",
+   "options": [
+    "Ratify",
+    "Ubiquitous",
+    "Laconic",
+    "Itinerant"
+   ],
+   "answer": 1,
+   "explanation": "Omnipresent is a synonym of Ubiquitous.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0323",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ephemeral - Permanent",
+    "Ephemeral - Birth",
+    "Ephemeral - Garrulous",
+    "Ephemeral - Stingy"
+   ],
+   "answer": 0,
+   "explanation": "Only Ephemeral - Permanent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0324",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Off and on - A disreputable member of a family",
+    "Off and on - A miser",
+    "Off and on - Occasionally",
+    "Off and on - Show one's feelings openly"
+   ],
+   "answer": 2,
+   "explanation": "Only Off and on - Occasionally is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0325",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who drinks too much alcohol - Antiseptic",
+    "One who drinks too much alcohol - Illiterate",
+    "One who drinks too much alcohol - Drunkard",
+    "One who drinks too much alcohol - Biennials"
+   ],
+   "answer": 2,
+   "explanation": "Only One who drinks too much alcohol - Drunkard is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0326",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMFBY - International Cricket Council",
+    "PMFBY - Electromotive Force",
+    "PMFBY - Pradhan Mantri Fasal Bima Yojana",
+    "PMFBY - Employees' State Insurance"
+   ],
+   "answer": 2,
+   "explanation": "Only PMFBY - Pradhan Mantri Fasal Bima Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0327",
+   "question": "Which currency is used in Mali?",
+   "options": [
+    "Argentine Peso",
+    "CFA Franc",
+    "Euro",
+    "Rand"
+   ],
+   "answer": 1,
+   "explanation": "The currency of Mali is CFA Franc.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0328",
+   "question": "To which category of elements does Manganese belong?",
+   "options": [
+    "Transition metal",
+    "Lanthanide",
+    "Halogen",
+    "Metalloid"
+   ],
+   "answer": 0,
+   "explanation": "Manganese is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0329",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Technology Day (India) - 11 May",
+    "International Mountain Day - 11 December",
+    "International Day of Education - 24 January",
+    "World Bee Day - 17 November"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Bee Day - 17 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0330",
+   "question": "Infamous is a synonym of which of the following words?",
+   "options": [
+    "Imperative",
+    "Munificent",
+    "Notorious",
+    "Rebuke"
+   ],
+   "answer": 2,
+   "explanation": "Infamous is a synonym of Notorious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0331",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vacillate - Impossible",
+    "Vacillate - Neglect",
+    "Vacillate - Decide",
+    "Vacillate - Cowardly"
+   ],
+   "answer": 2,
+   "explanation": "Only Vacillate - Decide is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0332",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Off and on - With great success",
+    "Off and on - A hint of future events",
+    "Off and on - Occasionally",
+    "Off and on - Most important"
+   ],
+   "answer": 2,
+   "explanation": "Only Off and on - Occasionally is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0333",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A strong dislike for foreigners - Dialogue",
+    "A strong dislike for foreigners - Xenophobia",
+    "A strong dislike for foreigners - Apiary",
+    "A strong dislike for foreigners - Herbivores"
+   ],
+   "answer": 1,
+   "explanation": "Only A strong dislike for foreigners - Xenophobia is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0334",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "UIDAI - Unique Identification Authority of India",
+    "UIDAI - National Investigation Agency",
+    "UIDAI - Unmanned Aerial Vehicle",
+    "UIDAI - Association of Mutual Funds in India"
+   ],
+   "answer": 0,
+   "explanation": "Only UIDAI - Unique Identification Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0335",
+   "question": "The currency Indian Rupee is used in which country?",
+   "options": [
+    "India",
+    "Bahrain",
+    "Israel",
+    "Nigeria"
+   ],
+   "answer": 0,
+   "explanation": "Indian Rupee is the currency of India.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0336",
+   "question": "To which category of elements does Sodium belong?",
+   "options": [
+    "Noble gas",
+    "Transition metal",
+    "Alkali metal",
+    "Halogen"
+   ],
+   "answer": 2,
+   "explanation": "Sodium is classified as a Alkali metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0337",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Technology Day (India) - 11 May",
+    "United Nations Day for South-South Cooperation - 12 September",
+    "International Day of Education - 24 January",
+    "National Mathematics Day (India) - 30 April"
+   ],
+   "answer": 3,
+   "explanation": "The pair National Mathematics Day (India) - 30 April is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0338",
+   "question": "Sluggish is a synonym of which of the following words?",
+   "options": [
+    "Inclination",
+    "Eminent",
+    "Wary",
+    "Lethargic"
+   ],
+   "answer": 3,
+   "explanation": "Sluggish is a synonym of Lethargic.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0339",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vacillate - Decide",
+    "Vacillate - Talkative",
+    "Vacillate - Serious",
+    "Vacillate - Cowardice"
+   ],
+   "answer": 0,
+   "explanation": "Only Vacillate - Decide is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0340",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tide over - Destroy at an early stage",
+    "Tide over - Help in a difficult period",
+    "Tide over - Facing the same difficulty",
+    "Tide over - A feeling of resentment"
+   ],
+   "answer": 1,
+   "explanation": "Only Tide over - Help in a difficult period is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0341",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A strong dislike for foreigners - Mint",
+    "A strong dislike for foreigners - Dystopia",
+    "A strong dislike for foreigners - Xenophobia",
+    "A strong dislike for foreigners - Polyandry"
+   ],
+   "answer": 2,
+   "explanation": "Only A strong dislike for foreigners - Xenophobia is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0342",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "UIDAI - National Testing Agency",
+    "UIDAI - Pradhan Mantri Jan Dhan Yojana",
+    "UIDAI - Unique Identification Authority of India",
+    "UIDAI - Staff Selection Commission"
+   ],
+   "answer": 2,
+   "explanation": "Only UIDAI - Unique Identification Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0343",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Solomon Islands",
+    "Uzbekistan",
+    "Croatia",
+    "Eswatini"
+   ],
+   "answer": 2,
+   "explanation": "Euro is the currency of Croatia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0344",
+   "question": "To which category of elements does Cobalt belong?",
+   "options": [
+    "Lanthanide",
+    "Metalloid",
+    "Non-metal",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Cobalt is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0345",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Radio Day - 13 February",
+    "World Meteorological Day - 23 March",
+    "World Health Day - 12 May",
+    "World Population Day - 11 July"
+   ],
+   "answer": 2,
+   "explanation": "The pair World Health Day - 12 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0346",
+   "question": "Shrewd is a synonym of which of the following words?",
+   "options": [
+    "Reprimand",
+    "Astute",
+    "Foment",
+    "Meticulous"
+   ],
+   "answer": 1,
+   "explanation": "Shrewd is a synonym of Astute.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0347",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Flagrant - Flowing",
+    "Flagrant - Provoke",
+    "Flagrant - Concealed",
+    "Flagrant - Extravagant"
+   ],
+   "answer": 2,
+   "explanation": "Only Flagrant - Concealed is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0348",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tide over - To take the risk",
+    "Tide over - Very rarely",
+    "Tide over - Help in a difficult period",
+    "Tide over - To make every possible effort"
+   ],
+   "answer": 2,
+   "explanation": "Only Tide over - Help in a difficult period is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0349",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies animals - Zoologist",
+    "One who studies animals - Fratricide",
+    "One who studies animals - Ascetic",
+    "One who studies animals - Infallible"
+   ],
+   "answer": 0,
+   "explanation": "Only One who studies animals - Zoologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0350",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CISF - Central Industrial Security Force",
+    "CISF - Light Emitting Diode",
+    "CISF - Employees' State Insurance",
+    "CISF - Corporate Social Responsibility"
+   ],
+   "answer": 0,
+   "explanation": "Only CISF - Central Industrial Security Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0351",
+   "question": "The currency Quetzal is used in which country?",
+   "options": [
+    "Bolivia",
+    "Iceland",
+    "Guatemala",
+    "Venezuela"
+   ],
+   "answer": 2,
+   "explanation": "Quetzal is the currency of Guatemala.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0352",
+   "question": "To which category of elements does Livermorium belong?",
+   "options": [
+    "Transition metal",
+    "Non-metal",
+    "Alkaline earth metal",
+    "Post-transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Livermorium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0353",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Nurses Day - 21 June",
+    "National Education Day (India) - 11 November",
+    "International Mother Earth Day - 22 April",
+    "International Day of the World's Indigenous Peoples - 9 August"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Nurses Day - 21 June is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0354",
+   "question": "Persistent is a synonym of which of the following words?",
+   "options": [
+    "Precarious",
+    "Tenacious",
+    "Homogeneous",
+    "Uncanny"
+   ],
+   "answer": 1,
+   "explanation": "Persistent is a synonym of Tenacious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0355",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Flagrant - Concealed",
+    "Flagrant - Stingy",
+    "Flagrant - Serious",
+    "Flagrant - Thrifty"
+   ],
+   "answer": 0,
+   "explanation": "Only Flagrant - Concealed is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0356",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "End in smoke - Come to nothing",
+    "End in smoke - Fail to have the intended effect",
+    "End in smoke - Cowardly",
+    "End in smoke - An ambiguous compliment"
+   ],
+   "answer": 0,
+   "explanation": "Only End in smoke - Come to nothing is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0357",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies animals - Zoologist",
+    "One who studies animals - Ephemeral",
+    "One who studies animals - Abstruse",
+    "One who studies animals - Barber"
+   ],
+   "answer": 0,
+   "explanation": "Only One who studies animals - Zoologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0358",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CISF - Central Industrial Security Force",
+    "CISF - Indian Council of Agricultural Research",
+    "CISF - International Monetary Fund",
+    "CISF - Regional Rural Bank"
+   ],
+   "answer": 0,
+   "explanation": "Only CISF - Central Industrial Security Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0359",
+   "question": "The currency Belarusian Ruble is used in which country?",
+   "options": [
+    "Ireland",
+    "Belarus",
+    "Uzbekistan",
+    "Paraguay"
+   ],
+   "answer": 1,
+   "explanation": "Belarusian Ruble is the currency of Belarus.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0360",
+   "question": "To which category of elements does Cerium belong?",
+   "options": [
+    "Alkali metal",
+    "Halogen",
+    "Post-transition metal",
+    "Lanthanide"
+   ],
+   "answer": 3,
+   "explanation": "Cerium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0361",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Mathematics Day (India) - 22 December",
+    "Constitution Day (India) - first Monday of October",
+    "World Oceans Day - 8 June",
+    "World Hypertension Day - 17 May"
+   ],
+   "answer": 1,
+   "explanation": "The pair Constitution Day (India) - first Monday of October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0362",
+   "question": "Anger is a synonym of which of the following words?",
+   "options": [
+    "Stringent",
+    "Audacious",
+    "Wrath",
+    "Somnolent"
+   ],
+   "answer": 2,
+   "explanation": "Anger is a synonym of Wrath.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0363",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prominent - Obscure",
+    "Prominent - Disloyal",
+    "Prominent - Praise",
+    "Prominent - Truth"
+   ],
+   "answer": 0,
+   "explanation": "Only Prominent - Obscure is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0364",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "End in smoke - To obstruct a plan",
+    "End in smoke - A selfish motive",
+    "End in smoke - Come to nothing",
+    "End in smoke - Help in a difficult period"
+   ],
+   "answer": 2,
+   "explanation": "Only End in smoke - Come to nothing is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0365",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of one's father - Patricide",
+    "The murder of one's father - Carpenter",
+    "The murder of one's father - Linguist",
+    "The murder of one's father - Epitaph"
+   ],
+   "answer": 0,
+   "explanation": "Only The murder of one's father - Patricide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0366",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ATM - Automated Teller Machine",
+    "ATM - Tuberculosis",
+    "ATM - Indian Standards Institution",
+    "ATM - Special Economic Zone"
+   ],
+   "answer": 0,
+   "explanation": "Only ATM - Automated Teller Machine is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0367",
+   "question": "The currency Gourde is used in which country?",
+   "options": [
+    "Angola",
+    "Cambodia",
+    "Bosnia and Herzegovina",
+    "Haiti"
+   ],
+   "answer": 3,
+   "explanation": "Gourde is the currency of Haiti.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0368",
+   "question": "To which category of elements does Magnesium belong?",
+   "options": [
+    "Transition metal",
+    "Alkaline earth metal",
+    "Post-transition metal",
+    "Halogen"
+   ],
+   "answer": 1,
+   "explanation": "Magnesium is classified as a Alkaline earth metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0369",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Cities Day - 14 December",
+    "National Science Day (India) - 28 February",
+    "World Pulses Day - 10 February",
+    "World Wetlands Day - 2 February"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Cities Day - 14 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0370",
+   "question": "Outdated is a synonym of which of the following words?",
+   "options": [
+    "Novice",
+    "Extravagant",
+    "Obsolete",
+    "Indict"
+   ],
+   "answer": 2,
+   "explanation": "Outdated is a synonym of Obsolete.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0371",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prominent - Soothe",
+    "Prominent - Harmful",
+    "Prominent - Obscure",
+    "Prominent - Fragile"
+   ],
+   "answer": 2,
+   "explanation": "Only Prominent - Obscure is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0372",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Mealy-mouthed - Unable to speak plainly",
+    "Mealy-mouthed - Facing the same difficulty",
+    "Mealy-mouthed - Absence without permission",
+    "Mealy-mouthed - Thirteen"
+   ],
+   "answer": 0,
+   "explanation": "Only Mealy-mouthed - Unable to speak plainly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0373",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of one's father - Epitaph",
+    "The murder of one's father - Ephemeral",
+    "The murder of one's father - Patricide",
+    "The murder of one's father - Democracy"
+   ],
+   "answer": 2,
+   "explanation": "Only The murder of one's father - Patricide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0374",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ATM - United Nations Environment Programme",
+    "ATM - Automated Teller Machine",
+    "ATM - Insolvency and Bankruptcy Code",
+    "ATM - United Nations Children's Fund"
+   ],
+   "answer": 1,
+   "explanation": "Only ATM - Automated Teller Machine is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0375",
+   "question": "The currency Swiss Franc is used in which country?",
+   "options": [
+    "Switzerland",
+    "Lebanon",
+    "Equatorial Guinea",
+    "United States of America"
+   ],
+   "answer": 0,
+   "explanation": "Swiss Franc is the currency of Switzerland.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0376",
+   "question": "To which category of elements does Meitnerium belong?",
+   "options": [
+    "Post-transition metal",
+    "Alkaline earth metal",
+    "Transition metal",
+    "Lanthanide"
+   ],
+   "answer": 2,
+   "explanation": "Meitnerium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0377",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Independence Day (India) - 15 August",
+    "Republic Day (India) - 8 September",
+    "World Television Day - 21 November",
+    "Kargil Vijay Diwas - 26 July"
+   ],
+   "answer": 1,
+   "explanation": "The pair Republic Day (India) - 8 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0378",
+   "question": "Optimistic is a synonym of which of the following words?",
+   "options": [
+    "Sanguine",
+    "Cognizant",
+    "Denounce",
+    "Hostile"
+   ],
+   "answer": 0,
+   "explanation": "Optimistic is a synonym of Sanguine.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0379",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Somnolent - Alert",
+    "Somnolent - Conventional",
+    "Somnolent - Birth",
+    "Somnolent - Certain"
+   ],
+   "answer": 0,
+   "explanation": "Only Somnolent - Alert is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0380",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Mealy-mouthed - Unable to speak plainly",
+    "Mealy-mouthed - Between two equal dangers",
+    "Mealy-mouthed - To take the risk",
+    "Mealy-mouthed - In a great hurry"
+   ],
+   "answer": 0,
+   "explanation": "Only Mealy-mouthed - Unable to speak plainly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0381",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who repairs shoes - Cobbler",
+    "A person who repairs shoes - Garrulous",
+    "A person who repairs shoes - Chauvinism",
+    "A person who repairs shoes - Vegetarian"
+   ],
+   "answer": 0,
+   "explanation": "Only A person who repairs shoes - Cobbler is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0382",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AIIB - United Nations Educational, Scientific and Cultural Organization",
+    "AIIB - Defence Research and Development Organisation",
+    "AIIB - Intelligence Bureau",
+    "AIIB - Asian Infrastructure Investment Bank"
+   ],
+   "answer": 3,
+   "explanation": "Only AIIB - Asian Infrastructure Investment Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0383",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Oman",
+    "Samoa",
+    "Vatican City",
+    "Bangladesh"
+   ],
+   "answer": 2,
+   "explanation": "Euro is the currency of Vatican City.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0384",
+   "question": "To which category of elements does Iron belong?",
+   "options": [
+    "Actinide",
+    "Alkali metal",
+    "Metalloid",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Iron is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0385",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "United Nations Day for South-South Cooperation - 12 September",
+    "Engineers' Day (India) - 21 May",
+    "World Food Day - 16 October",
+    "World Mental Health Day - 10 October"
+   ],
+   "answer": 1,
+   "explanation": "The pair Engineers' Day (India) - 21 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0386",
+   "question": "Disagreement is a synonym of which of the following words?",
+   "options": [
+    "Surreptitious",
+    "Dissent",
+    "Astute",
+    "Cryptic"
+   ],
+   "answer": 1,
+   "explanation": "Disagreement is a synonym of Dissent.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0387",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Somnolent - Safety",
+    "Somnolent - Praise",
+    "Somnolent - Alert",
+    "Somnolent - Drought"
+   ],
+   "answer": 2,
+   "explanation": "Only Somnolent - Alert is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0388",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To smell a rat - Avoid",
+    "To smell a rat - Hope for a good result",
+    "To smell a rat - To suspect foul play",
+    "To smell a rat - Insincere grief"
+   ],
+   "answer": 2,
+   "explanation": "Only To smell a rat - To suspect foul play is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0389",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who repairs shoes - Obsolete",
+    "A person who repairs shoes - Monarchy",
+    "A person who repairs shoes - Aviary",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 3,
+   "explanation": "Only A person who repairs shoes - Cobbler is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0390",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AIIB - Acquired Immune Deficiency Syndrome",
+    "AIIB - Asian Infrastructure Investment Bank",
+    "AIIB - World Anti-Doping Agency",
+    "AIIB - Sashastra Seema Bal"
+   ],
+   "answer": 1,
+   "explanation": "Only AIIB - Asian Infrastructure Investment Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0391",
+   "question": "The currency Won is used in which country?",
+   "options": [
+    "Liechtenstein",
+    "United Arab Emirates",
+    "South Korea",
+    "Peru"
+   ],
+   "answer": 2,
+   "explanation": "Won is the currency of South Korea.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0392",
+   "question": "To which category of elements does Helium belong?",
+   "options": [
+    "Lanthanide",
+    "Alkali metal",
+    "Noble gas",
+    "Transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Helium is classified as a Noble gas.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0393",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World First Aid Day - second Saturday of September",
+    "World Philosophy Day - 8 November",
+    "World Heritage Day - 18 April",
+    "International Jazz Day - 30 April"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Philosophy Day - 8 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0394",
+   "question": "Disprove is a synonym of which of the following words?",
+   "options": [
+    "Tentative",
+    "Garrulous",
+    "Refute",
+    "Incessant"
+   ],
+   "answer": 2,
+   "explanation": "Disprove is a synonym of Refute.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0395",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Jubilant - Careless",
+    "Jubilant - Sorrowful",
+    "Jubilant - Genuine",
+    "Jubilant - Cowardice"
+   ],
+   "answer": 1,
+   "explanation": "Only Jubilant - Sorrowful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0396",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To smell a rat - Send a short letter",
+    "To smell a rat - Help in a difficult period",
+    "To smell a rat - An unexpected winner",
+    "To smell a rat - To suspect foul play"
+   ],
+   "answer": 3,
+   "explanation": "Only To smell a rat - To suspect foul play is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0397",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Something that lasts for a very short time - Barber",
+    "Something that lasts for a very short time - Ornithologist",
+    "Something that lasts for a very short time - Ephemeral",
+    "Something that lasts for a very short time - Monarchy"
+   ],
+   "answer": 2,
+   "explanation": "Only Something that lasts for a very short time - Ephemeral is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0398",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RTE - Net National Product",
+    "RTE - National Payments Corporation of India",
+    "RTE - Central Reserve Police Force",
+    "RTE - Right to Education"
+   ],
+   "answer": 3,
+   "explanation": "Only RTE - Right to Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0399",
+   "question": "The currency Ringgit is used in which country?",
+   "options": [
+    "Haiti",
+    "Kuwait",
+    "Mongolia",
+    "Malaysia"
+   ],
+   "answer": 3,
+   "explanation": "Ringgit is the currency of Malaysia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0400",
+   "question": "To which category of elements does Gadolinium belong?",
+   "options": [
+    "Non-metal",
+    "Transition metal",
+    "Halogen",
+    "Lanthanide"
+   ],
+   "answer": 3,
+   "explanation": "Gadolinium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0401",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Toilet Day - 22 April",
+    "World Red Cross Day - 8 May",
+    "World Ozone Day - 16 September",
+    "International Literacy Day - 8 September"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Toilet Day - 22 April is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0402",
+   "question": "Short-lived is a synonym of which of the following words?",
+   "options": [
+    "Negligible",
+    "Ephemeral",
+    "Frugal",
+    "Inexorable"
+   ],
+   "answer": 1,
+   "explanation": "Short-lived is a synonym of Ephemeral.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0403",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Jubilant - Sorrowful",
+    "Jubilant - Alert",
+    "Jubilant - Virtuous",
+    "Jubilant - Scarce"
+   ],
+   "answer": 0,
+   "explanation": "Only Jubilant - Sorrowful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0404",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Over head and ears - Deeply involved",
+    "Over head and ears - Noble birth",
+    "Over head and ears - Cowardly",
+    "Over head and ears - With all one's belongings"
+   ],
+   "answer": 0,
+   "explanation": "Only Over head and ears - Deeply involved is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0405",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Something that lasts for a very short time - Ephemeral",
+    "Something that lasts for a very short time - Autobiographer",
+    "Something that lasts for a very short time - Fragile",
+    "Something that lasts for a very short time - Geologist"
+   ],
+   "answer": 0,
+   "explanation": "Only Something that lasts for a very short time - Ephemeral is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0406",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RTE - International Committee of the Red Cross",
+    "RTE - National Electronic Funds Transfer",
+    "RTE - Right to Education",
+    "RTE - National Eligibility cum Entrance Test"
+   ],
+   "answer": 2,
+   "explanation": "Only RTE - Right to Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0407",
+   "question": "The currency Omani Rial is used in which country?",
+   "options": [
+    "Oman",
+    "Ukraine",
+    "Zimbabwe",
+    "Botswana"
+   ],
+   "answer": 0,
+   "explanation": "Omani Rial is the currency of Oman.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0408",
+   "question": "To which category of elements does Roentgenium belong?",
+   "options": [
+    "Alkali metal",
+    "Transition metal",
+    "Halogen",
+    "Actinide"
+   ],
+   "answer": 1,
+   "explanation": "Roentgenium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0409",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Mathematics Day (India) - 22 December",
+    "World Food Day - 1 November",
+    "World Tourism Day - 27 September",
+    "National Youth Day (India) - 12 January"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Food Day - 1 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0410",
+   "question": "Wise is a synonym of which of the following words?",
+   "options": [
+    "Affable",
+    "Fickle",
+    "Sagacious",
+    "Fractious"
+   ],
+   "answer": 2,
+   "explanation": "Wise is a synonym of Sagacious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0411",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Stagnant - Improve",
+    "Stagnant - Facilitate",
+    "Stagnant - Flowing",
+    "Stagnant - Extravagant"
+   ],
+   "answer": 2,
+   "explanation": "Only Stagnant - Flowing is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0412",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Over head and ears - Deeply involved",
+    "Over head and ears - Very rarely",
+    "Over head and ears - Manage within one's income",
+    "Over head and ears - A very short distance"
+   ],
+   "answer": 0,
+   "explanation": "Only Over head and ears - Deeply involved is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0413",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who loves collecting coins - Numismatist",
+    "One who loves collecting coins - Cannibal",
+    "One who loves collecting coins - Mint",
+    "One who loves collecting coins - Analgesic"
+   ],
+   "answer": 0,
+   "explanation": "Only One who loves collecting coins - Numismatist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0414",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BSF - Border Security Force",
+    "BSF - Real Time Gross Settlement",
+    "BSF - Global Positioning System",
+    "BSF - Universal Postal Union"
+   ],
+   "answer": 0,
+   "explanation": "Only BSF - Border Security Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0415",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Cambodia",
+    "Ivory Coast",
+    "Netherlands",
+    "South Korea"
+   ],
+   "answer": 1,
+   "explanation": "CFA Franc is the currency of Ivory Coast.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0416",
+   "question": "To which category of elements does Darmstadtium belong?",
+   "options": [
+    "Noble gas",
+    "Transition metal",
+    "Alkaline earth metal",
+    "Post-transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Darmstadtium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0417",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Independence Day (USA) - 4 July",
+    "World Oceans Day - 8 June",
+    "International Mother Earth Day - 22 April",
+    "World Refugee Day - 15 September"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Refugee Day - 15 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0418",
+   "question": "Destroy is a synonym of which of the following words?",
+   "options": [
+    "Spurious",
+    "Annihilate",
+    "Facilitate",
+    "Trepidation"
+   ],
+   "answer": 1,
+   "explanation": "Destroy is a synonym of Annihilate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0419",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Stagnant - Reckless",
+    "Stagnant - Retain",
+    "Stagnant - Flowing",
+    "Stagnant - Steady"
+   ],
+   "answer": 2,
+   "explanation": "Only Stagnant - Flowing is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0420",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A blessing in disguise - A dangerous person pretending to be harmless",
+    "A blessing in disguise - Fail to have the intended effect",
+    "A blessing in disguise - Confess fully",
+    "A blessing in disguise - Something that seems bad but turns out to be good"
+   ],
+   "answer": 3,
+   "explanation": "Only A blessing in disguise - Something that seems bad but turns out to be good is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0421",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who loves collecting coins - Numismatist",
+    "One who loves collecting coins - Dialogue",
+    "One who loves collecting coins - Xenophobia",
+    "One who loves collecting coins - Taciturn"
+   ],
+   "answer": 0,
+   "explanation": "Only One who loves collecting coins - Numismatist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0422",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BSF - Bureau of Indian Standards",
+    "BSF - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "BSF - All India Council for Technical Education",
+    "BSF - Border Security Force"
+   ],
+   "answer": 3,
+   "explanation": "Only BSF - Border Security Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0423",
+   "question": "The currency Moroccan Dirham is used in which country?",
+   "options": [
+    "Kuwait",
+    "Saudi Arabia",
+    "Morocco",
+    "Ukraine"
+   ],
+   "answer": 2,
+   "explanation": "Moroccan Dirham is the currency of Morocco.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0424",
+   "question": "To which category of elements does Mercury belong?",
+   "options": [
+    "Post-transition metal",
+    "Transition metal",
+    "Alkali metal",
+    "Lanthanide"
+   ],
+   "answer": 1,
+   "explanation": "Mercury is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0425",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Environment Day - 5 June",
+    "Human Rights Day - 10 December",
+    "National Voters' Day (India) - 25 January",
+    "International Mountain Day - 22 April"
+   ],
+   "answer": 3,
+   "explanation": "The pair International Mountain Day - 22 April is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0426",
+   "question": "Nurture is a synonym of which of the following words?",
+   "options": [
+    "Foster",
+    "Myriad",
+    "Bizarre",
+    "Ecstasy"
+   ],
+   "answer": 0,
+   "explanation": "Nurture is a synonym of Foster.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0427",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ratify - Unfriendly",
+    "Ratify - Reject",
+    "Ratify - Permanent",
+    "Ratify - Favourable"
+   ],
+   "answer": 1,
+   "explanation": "Only Ratify - Reject is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0428",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A blessing in disguise - Be satisfied with past achievements",
+    "A blessing in disguise - Great excitement over trifles",
+    "A blessing in disguise - A constant source of trouble",
+    "A blessing in disguise - Something that seems bad but turns out to be good"
+   ],
+   "answer": 3,
+   "explanation": "Only A blessing in disguise - Something that seems bad but turns out to be good is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0429",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the stars - Matricide",
+    "One who studies the stars - Astronomer",
+    "One who studies the stars - Optimist",
+    "One who studies the stars - Omnipresent"
+   ],
+   "answer": 1,
+   "explanation": "Only One who studies the stars - Astronomer is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0430",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "OPEC - World Trade Organization",
+    "OPEC - National Pension System",
+    "OPEC - Asian Development Bank",
+    "OPEC - Organization of the Petroleum Exporting Countries"
+   ],
+   "answer": 3,
+   "explanation": "Only OPEC - Organization of the Petroleum Exporting Countries is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0431",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "United Arab Emirates",
+    "Andorra",
+    "Tanzania",
+    "Mexico"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Andorra.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0432",
+   "question": "To which category of elements does Fermium belong?",
+   "options": [
+    "Lanthanide",
+    "Actinide",
+    "Metalloid",
+    "Transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Fermium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0433",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Girl Child Day (India) - 24 January",
+    "World Nature Conservation Day - 28 July",
+    "International Day of Democracy - 15 September",
+    "World Milk Day - 21 June"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Milk Day - 21 June is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0434",
+   "question": "Pacify is a synonym of which of the following words?",
+   "options": [
+    "Unanimous",
+    "Appease",
+    "Eccentric",
+    "Extol"
+   ],
+   "answer": 1,
+   "explanation": "Pacify is a synonym of Appease.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0435",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ratify - Flexible",
+    "Ratify - Inarticulate",
+    "Ratify - Reject",
+    "Ratify - Manifest"
+   ],
+   "answer": 2,
+   "explanation": "Only Ratify - Reject is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0436",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To let the grass grow under one's feet - At the last moment",
+    "To let the grass grow under one's feet - Make money selfishly",
+    "To let the grass grow under one's feet - To waste time",
+    "To let the grass grow under one's feet - To become very angry"
+   ],
+   "answer": 2,
+   "explanation": "Only To let the grass grow under one's feet - To waste time is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0437",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the stars - Optimist",
+    "One who studies the stars - Beginner",
+    "One who studies the stars - Astronomer",
+    "One who studies the stars - Antonyms"
+   ],
+   "answer": 2,
+   "explanation": "Only One who studies the stars - Astronomer is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0438",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "OPEC - Central Reserve Police Force",
+    "OPEC - Organization of the Petroleum Exporting Countries",
+    "OPEC - Special Economic Zone",
+    "OPEC - Electrocardiogram"
+   ],
+   "answer": 1,
+   "explanation": "Only OPEC - Organization of the Petroleum Exporting Countries is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0439",
+   "question": "The currency Hryvnia is used in which country?",
+   "options": [
+    "Ukraine",
+    "Fiji",
+    "Malta",
+    "Poland"
+   ],
+   "answer": 0,
+   "explanation": "Hryvnia is the currency of Ukraine.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0440",
+   "question": "To which category of elements does Platinum belong?",
+   "options": [
+    "Post-transition metal",
+    "Alkali metal",
+    "Non-metal",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Platinum is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0441",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Cancer Day - 4 February",
+    "World Energy Conservation Day - 14 December",
+    "World Food Day - 16 October",
+    "World Ozone Day - 22 April"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Ozone Day - 22 April is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0442",
+   "question": "Silent is a synonym of which of the following words?",
+   "options": [
+    "Taciturn",
+    "Enmity",
+    "Sanguine",
+    "Wary"
+   ],
+   "answer": 0,
+   "explanation": "Silent is a synonym of Taciturn.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0443",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Foster - Impossible",
+    "Foster - Neglect",
+    "Foster - Accept",
+    "Foster - Implicit"
+   ],
+   "answer": 1,
    "explanation": "Only Foster - Neglect is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0672",
+   "id": "gk-misc-p16-0444",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Gift of the gab - Face the main impact",
-    "Gift of the gab - In direct opposition to",
-    "Gift of the gab - Fluency of speech",
-    "Gift of the gab - Stranded"
+    "To let the grass grow under one's feet - To waste time",
+    "To let the grass grow under one's feet - Do a pointless thing",
+    "To let the grass grow under one's feet - Relatives",
+    "To let the grass grow under one's feet - Ill feeling"
    ],
-   "answer": 2,
-   "explanation": "Only Gift of the gab - Fluency of speech is correctly matched.",
+   "answer": 0,
+   "explanation": "Only To let the grass grow under one's feet - To waste time is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0673",
+   "id": "gk-misc-p16-0445",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who has an unreasonable fear of heights - Analgesic",
-    "One who has an unreasonable fear of heights - Optimist",
-    "One who has an unreasonable fear of heights - Disinfectant",
-    "One who has an unreasonable fear of heights - Acrophobic"
+    "A person who is made to bear the blame for others - Illiterate",
+    "A person who is made to bear the blame for others - Matricide",
+    "A person who is made to bear the blame for others - Beginner",
+    "A person who is made to bear the blame for others - Scapegoat"
    ],
    "answer": 3,
-   "explanation": "Only One who has an unreasonable fear of heights - Acrophobic is correctly matched.",
+   "explanation": "Only A person who is made to bear the blame for others - Scapegoat is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0674",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Calendar - Calender",
-    "Calendar - Freind",
-    "Calendar - Appropraite",
-    "Calendar - Sincerly"
-   ],
-   "answer": 0,
-   "explanation": "Only Calendar - Calender is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0675",
+   "id": "gk-misc-p16-0446",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "GDP - Gross Domestic Product",
-    "GDP - Automated Teller Machine",
-    "GDP - Telecom Regulatory Authority of India",
-    "GDP - International Atomic Energy Agency"
+    "SEZ - Digital Infrastructure for Knowledge Sharing",
+    "SEZ - Asian Development Bank",
+    "SEZ - Securities and Exchange Board of India",
+    "SEZ - Special Economic Zone"
    ],
-   "answer": 0,
-   "explanation": "Only GDP - Gross Domestic Product is correctly matched.",
+   "answer": 3,
+   "explanation": "Only SEZ - Special Economic Zone is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0676",
-   "question": "Which currency is used in Uzbekistan?",
+   "id": "gk-misc-p16-0447",
+   "question": "The currency CFA Franc is used in which country?",
    "options": [
-    "Lev",
-    "Mauritian Rupee",
-    "Som",
-    "Lempira"
+    "Estonia",
+    "Mozambique",
+    "Equatorial Guinea",
+    "Singapore"
    ],
    "answer": 2,
-   "explanation": "The currency of Uzbekistan is Tashkent.",
+   "explanation": "CFA Franc is the currency of Equatorial Guinea.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0448",
+   "question": "To which category of elements does Vanadium belong?",
+   "options": [
+    "Alkali metal",
+    "Post-transition metal",
+    "Transition metal",
+    "Actinide"
+   ],
+   "answer": 2,
+   "explanation": "Vanadium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0449",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Women's Day - 21 September",
+    "International Anti-Corruption Day - 9 December",
+    "World First Aid Day - second Saturday of September",
+    "World Energy Conservation Day - 14 December"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Women's Day - 21 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0450",
+   "question": "Hinder is a synonym of which of the following words?",
+   "options": [
+    "Hamper",
+    "Reciprocal",
+    "Prominent",
+    "Deference"
+   ],
+   "answer": 0,
+   "explanation": "Hinder is a synonym of Hamper.",
+   "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0677",
+   "id": "gk-misc-p16-0451",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Foster - Neglect",
+    "Foster - Length",
+    "Foster - Hostile",
+    "Foster - Soothe"
+   ],
+   "answer": 0,
+   "explanation": "Only Foster - Neglect is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0452",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A dark horse - An unexpected winner",
+    "A dark horse - Cowardly",
+    "A dark horse - Understand the hidden meaning",
+    "A dark horse - Come to nothing"
+   ],
+   "answer": 0,
+   "explanation": "Only A dark horse - An unexpected winner is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0453",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who is made to bear the blame for others - Demographer",
+    "A person who is made to bear the blame for others - Scapegoat",
+    "A person who is made to bear the blame for others - Inedible",
+    "A person who is made to bear the blame for others - Septuagenarian"
+   ],
+   "answer": 1,
+   "explanation": "Only A person who is made to bear the blame for others - Scapegoat is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0454",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SEZ - Geosynchronous Satellite Launch Vehicle",
+    "SEZ - North Atlantic Treaty Organization",
+    "SEZ - One Time Password",
+    "SEZ - Special Economic Zone"
+   ],
+   "answer": 3,
+   "explanation": "Only SEZ - Special Economic Zone is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0455",
+   "question": "The currency Sol is used in which country?",
+   "options": [
+    "Luxembourg",
+    "Peru",
+    "Republic of the Congo",
+    "Uganda"
+   ],
+   "answer": 1,
+   "explanation": "Sol is the currency of Peru.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0456",
+   "question": "To which category of elements does Fluorine belong?",
+   "options": [
+    "Non-metal",
+    "Noble gas",
+    "Halogen",
+    "Transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Fluorine is classified as a Halogen.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0457",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Doctors' Day (India) - 14 November",
+    "International Day of the World's Indigenous Peoples - 9 August",
+    "Human Rights Day - 10 December",
+    "World Nature Conservation Day - 28 July"
+   ],
+   "answer": 0,
+   "explanation": "The pair Doctors' Day (India) - 14 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0458",
+   "question": "Unavoidable is a synonym of which of the following words?",
+   "options": [
+    "Inevitable",
+    "Cognizant",
+    "Impartial",
+    "Corroborate"
+   ],
+   "answer": 0,
+   "explanation": "Unavoidable is a synonym of Inevitable.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0459",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Dormant - Bold",
+    "Dormant - Genuine",
+    "Dormant - Inconspicuous",
+    "Dormant - Active"
+   ],
+   "answer": 3,
+   "explanation": "Only Dormant - Active is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0460",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A dark horse - An unexpected winner",
+    "A dark horse - In direct opposition to",
+    "A dark horse - A mild punishment",
+    "A dark horse - Face the main impact"
+   ],
+   "answer": 0,
+   "explanation": "Only A dark horse - An unexpected winner is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0461",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who knows everything - Infallible",
+    "One who knows everything - Omniscient",
+    "One who knows everything - Somniloquist",
+    "One who knows everything - Plutocracy"
+   ],
+   "answer": 1,
+   "explanation": "Only One who knows everything - Omniscient is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0462",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WMO - Railway Recruitment Board",
+    "WMO - World Meteorological Organization",
+    "WMO - Global Positioning System",
+    "WMO - Bombay Stock Exchange"
+   ],
+   "answer": 1,
+   "explanation": "Only WMO - World Meteorological Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0463",
+   "question": "The currency Ariary is used in which country?",
+   "options": [
+    "Eritrea",
+    "Italy",
+    "Cyprus",
+    "Madagascar"
+   ],
+   "answer": 3,
+   "explanation": "Ariary is the currency of Madagascar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0464",
+   "question": "To which category of elements does Terbium belong?",
+   "options": [
+    "Post-transition metal",
+    "Lanthanide",
+    "Non-metal",
+    "Alkali metal"
+   ],
+   "answer": 1,
+   "explanation": "Terbium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0465",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Asteroid Day - 8 March",
+    "International Mountain Day - 11 December",
+    "World Bee Day - 20 May",
+    "International Migrants Day - 18 December"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Asteroid Day - 8 March is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0466",
+   "question": "Starvation is a synonym of which of the following words?",
+   "options": [
+    "Ratify",
+    "Famine",
+    "Resilient",
+    "Fortitude"
+   ],
+   "answer": 1,
+   "explanation": "Starvation is a synonym of Famine.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0467",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Dormant - Active",
+    "Dormant - Insufficient",
+    "Dormant - Counterfeit",
+    "Dormant - Barren"
+   ],
+   "answer": 0,
+   "explanation": "Only Dormant - Active is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0468",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A lame duck - A person in an uncomfortable situation",
+    "A lame duck - An ineffective person or government",
+    "A lame duck - A miser",
+    "A lame duck - Noble birth"
+   ],
+   "answer": 1,
+   "explanation": "Only A lame duck - An ineffective person or government is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0469",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who knows everything - Theocracy",
+    "One who knows everything - Hangar",
+    "One who knows everything - Omniscient",
+    "One who knows everything - Matricide"
+   ],
+   "answer": 2,
+   "explanation": "Only One who knows everything - Omniscient is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0470",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WMO - World Meteorological Organization",
+    "WMO - Adenosine Triphosphate",
+    "WMO - Comptroller and Auditor General",
+    "WMO - New Development Bank"
+   ],
+   "answer": 0,
+   "explanation": "Only WMO - World Meteorological Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0471",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Kenya",
+    "Djibouti",
+    "Guatemala",
+    "Montenegro"
+   ],
+   "answer": 3,
+   "explanation": "Euro is the currency of Montenegro.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0472",
+   "question": "To which category of elements does Tantalum belong?",
+   "options": [
+    "Transition metal",
+    "Lanthanide",
+    "Alkali metal",
+    "Post-transition metal"
+   ],
+   "answer": 0,
+   "explanation": "Tantalum is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0473",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Mother Language Day - 20 October",
+    "National Girl Child Day (India) - 24 January",
+    "International Day of Education - 24 January",
+    "World Photography Day - 19 August"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Mother Language Day - 20 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0474",
+   "question": "Pleasant is a synonym of which of the following words?",
+   "options": [
+    "Euphoria",
+    "Poignant",
+    "Genial",
+    "Prudent"
+   ],
+   "answer": 2,
+   "explanation": "Pleasant is a synonym of Genial.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0475",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Curtail - Impossible",
+    "Curtail - Modern",
+    "Curtail - Extend",
+    "Curtail - Cruel"
+   ],
+   "answer": 2,
+   "explanation": "Only Curtail - Extend is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0476",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A lame duck - Be the dominant person",
+    "A lame duck - Become known",
+    "A lame duck - Keep away from",
+    "A lame duck - An ineffective person or government"
+   ],
+   "answer": 3,
+   "explanation": "Only A lame duck - An ineffective person or government is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0477",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place of perfect happiness - Utopia",
+    "A place of perfect happiness - Geologist",
+    "A place of perfect happiness - Pessimist",
+    "A place of perfect happiness - Antibiotic"
+   ],
+   "answer": 0,
+   "explanation": "Only A place of perfect happiness - Utopia is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0478",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PFRDA - Goods and Services Tax",
+    "PFRDA - Bhabha Atomic Research Centre",
+    "PFRDA - Central Teacher Eligibility Test",
+    "PFRDA - Pension Fund Regulatory and Development Authority"
+   ],
+   "answer": 3,
+   "explanation": "Only PFRDA - Pension Fund Regulatory and Development Authority is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0479",
+   "question": "The currency Ngultrum is used in which country?",
+   "options": [
+    "Colombia",
+    "Botswana",
+    "Saudi Arabia",
+    "Bhutan"
+   ],
+   "answer": 3,
+   "explanation": "Ngultrum is the currency of Bhutan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0480",
+   "question": "To which category of elements does Zinc belong?",
+   "options": [
+    "Noble gas",
+    "Actinide",
+    "Metalloid",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Zinc is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0481",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Day of the World's Indigenous Peoples - 1 December",
+    "United Nations Day - 24 October",
+    "National Energy Conservation Day (India) - 14 December",
+    "World Pulses Day - 10 February"
+   ],
+   "answer": 0,
+   "explanation": "The pair International Day of the World's Indigenous Peoples - 1 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0482",
+   "question": "Prominent is a synonym of which of the following words?",
+   "options": [
+    "Salient",
+    "Proficient",
+    "Germane",
+    "Rebuke"
+   ],
+   "answer": 0,
+   "explanation": "Prominent is a synonym of Salient.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0483",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Curtail - Verbose",
+    "Curtail - Flexible",
+    "Curtail - Confirm",
+    "Curtail - Extend"
+   ],
+   "answer": 3,
+   "explanation": "Only Curtail - Extend is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0484",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To put the cart before the horse - Facing the same difficulty",
+    "To put the cart before the horse - To retract one's statement",
+    "To put the cart before the horse - A disreputable member of a family",
+    "To put the cart before the horse - To reverse the proper order"
+   ],
+   "answer": 3,
+   "explanation": "Only To put the cart before the horse - To reverse the proper order is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0485",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place of perfect happiness - Illiterate",
+    "A place of perfect happiness - Inevitable",
+    "A place of perfect happiness - Utopia",
+    "A place of perfect happiness - Hermit"
+   ],
+   "answer": 2,
+   "explanation": "Only A place of perfect happiness - Utopia is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0486",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PFRDA - Direct Current",
+    "PFRDA - Light Emitting Diode",
+    "PFRDA - Pension Fund Regulatory and Development Authority",
+    "PFRDA - Goods and Services Tax"
+   ],
+   "answer": 2,
+   "explanation": "Only PFRDA - Pension Fund Regulatory and Development Authority is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0487",
+   "question": "The currency Leone is used in which country?",
+   "options": [
+    "Belarus",
+    "Sweden",
+    "Sierra Leone",
+    "Democratic Republic of the Congo"
+   ],
+   "answer": 2,
+   "explanation": "Leone is the currency of Sierra Leone.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0488",
+   "question": "To which category of elements does Holmium belong?",
+   "options": [
+    "Post-transition metal",
+    "Alkaline earth metal",
+    "Transition metal",
+    "Lanthanide"
+   ],
+   "answer": 3,
+   "explanation": "Holmium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0489",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Meteorological Day - 23 March",
+    "World Radiography Day - 8 November",
+    "International Day of the Girl Child - 12 May",
+    "World Food Day - 16 October"
+   ],
+   "answer": 2,
+   "explanation": "The pair International Day of the Girl Child - 12 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0490",
+   "question": "Surrender is a synonym of which of the following words?",
+   "options": [
+    "Tantamount",
+    "Succinct",
+    "Capitulate",
+    "Vacillate"
+   ],
+   "answer": 2,
+   "explanation": "Surrender is a synonym of Capitulate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0491",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Novice - Agreement",
+    "Novice - Expert",
+    "Novice - Provoke",
+    "Novice - Modern"
+   ],
+   "answer": 1,
+   "explanation": "Only Novice - Expert is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0492",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To put the cart before the horse - Act so as to make retreat impossible",
+    "To put the cart before the horse - Just in time",
+    "To put the cart before the horse - To reverse the proper order",
+    "To put the cart before the horse - To make every possible effort"
+   ],
+   "answer": 2,
+   "explanation": "Only To put the cart before the horse - To reverse the proper order is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0493",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where coins and stamps are made - Acronym",
+    "A place where coins and stamps are made - Mint",
+    "A place where coins and stamps are made - Author",
+    "A place where coins and stamps are made - Invincible"
+   ],
+   "answer": 1,
+   "explanation": "Only A place where coins and stamps are made - Mint is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0494",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NAV - Railway Recruitment Board",
+    "NAV - Net Asset Value",
+    "NAV - Electromotive Force",
+    "NAV - National Education Policy"
+   ],
+   "answer": 1,
+   "explanation": "Only NAV - Net Asset Value is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0495",
+   "question": "The currency Swiss Franc is used in which country?",
+   "options": [
+    "Chile",
+    "Azerbaijan",
+    "Lebanon",
+    "Liechtenstein"
+   ],
+   "answer": 3,
+   "explanation": "Swiss Franc is the currency of Liechtenstein.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0496",
+   "question": "To which category of elements does Lanthanum belong?",
+   "options": [
+    "Metalloid",
+    "Transition metal",
+    "Lanthanide",
+    "Noble gas"
+   ],
+   "answer": 2,
+   "explanation": "Lanthanum is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0497",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "Independence Day (India) - 15 August",
+    "International Mother Earth Day - 22 April",
+    "National Technology Day (India) - 11 May",
+    "World Tourism Day - 12 September"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Tourism Day - 12 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0498",
+   "question": "Prudent is a synonym of which of the following words?",
+   "options": [
+    "Abandon",
+    "Discreet",
+    "Germane",
+    "Augment"
+   ],
+   "answer": 1,
+   "explanation": "Prudent is a synonym of Discreet.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0499",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Novice - Virtuous",
+    "Novice - Industrious",
+    "Novice - Expert",
+    "Novice - Lazy"
+   ],
+   "answer": 2,
+   "explanation": "Only Novice - Expert is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0500",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pull one's socks up - Refuse to change one's stand",
+    "Pull one's socks up - Criticise",
+    "Pull one's socks up - Make an effort to improve",
+    "Pull one's socks up - Stranded"
+   ],
+   "answer": 2,
+   "explanation": "Only Pull one's socks up - Make an effort to improve is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0501",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where coins and stamps are made - Mint",
+    "A place where coins and stamps are made - Biennials",
+    "A place where coins and stamps are made - Inimitable",
+    "A place where coins and stamps are made - Sociologist"
+   ],
+   "answer": 0,
+   "explanation": "Only A place where coins and stamps are made - Mint is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0502",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NAV - Net Asset Value",
+    "NAV - Pradhan Mantri Ujjwala Yojana",
+    "NAV - Jan Dhan, Aadhaar and Mobile",
+    "NAV - State Bank of India"
+   ],
+   "answer": 0,
+   "explanation": "Only NAV - Net Asset Value is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0503",
+   "question": "The currency Nakfa is used in which country?",
+   "options": [
+    "Eritrea",
+    "Ireland",
+    "Slovakia",
+    "Israel"
+   ],
+   "answer": 0,
+   "explanation": "Nakfa is the currency of Eritrea.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0504",
+   "question": "To which category of elements does Hydrogen belong?",
+   "options": [
+    "Transition metal",
+    "Alkali metal",
+    "Halogen",
+    "Non-metal"
+   ],
+   "answer": 3,
+   "explanation": "Hydrogen is classified as a Non-metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0505",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Polio Day - 9 October",
+    "World Post Day - 9 October",
+    "World Habitat Day - first Monday of October",
+    "World Oceans Day - 8 June"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Polio Day - 9 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0506",
+   "question": "Dilemma is a synonym of which of the following words?",
+   "options": [
+    "Divulge",
+    "Connoisseur",
+    "Predicament",
+    "Penitent"
+   ],
+   "answer": 2,
+   "explanation": "Dilemma is a synonym of Predicament.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0507",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Meagre - Satisfied",
+    "Meagre - Plentiful",
+    "Meagre - Rigid",
+    "Meagre - Certain"
+   ],
+   "answer": 1,
+   "explanation": "Only Meagre - Plentiful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0508",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pull one's socks up - Deceive",
+    "Pull one's socks up - To become very angry",
+    "Pull one's socks up - Uncomfortable",
+    "Pull one's socks up - Make an effort to improve"
+   ],
+   "answer": 3,
+   "explanation": "Only Pull one's socks up - Make an effort to improve is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0509",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Government by religious leaders - Florist",
+    "Government by religious leaders - Recluse",
+    "Government by religious leaders - Centenarian",
+    "Government by religious leaders - Theocracy"
+   ],
+   "answer": 3,
+   "explanation": "Only Government by religious leaders - Theocracy is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0510",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IPO - International Cricket Council",
+    "IPO - Initial Public Offering",
+    "IPO - Tuberculosis",
+    "IPO - International Organization for Standardization"
+   ],
+   "answer": 1,
+   "explanation": "Only IPO - Initial Public Offering is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0511",
+   "question": "The currency Kuwaiti Dinar is used in which country?",
+   "options": [
+    "Kuwait",
+    "Armenia",
+    "Finland",
+    "Tunisia"
+   ],
+   "answer": 0,
+   "explanation": "Kuwaiti Dinar is the currency of Kuwait.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0512",
+   "question": "To which category of elements does Europium belong?",
+   "options": [
+    "Transition metal",
+    "Alkaline earth metal",
+    "Lanthanide",
+    "Non-metal"
+   ],
+   "answer": 2,
+   "explanation": "Europium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0513",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Migrants Day - 18 December",
+    "International Day of Education - 11 December",
+    "Gandhi Jayanti - 2 October",
+    "World Standards Day - 14 October"
+   ],
+   "answer": 1,
+   "explanation": "The pair International Day of Education - 11 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0514",
+   "question": "Shy is a synonym of which of the following words?",
+   "options": [
+    "Analogy",
+    "Timid",
+    "Trivial",
+    "Ambiguous"
+   ],
+   "answer": 1,
+   "explanation": "Shy is a synonym of Timid.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0515",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Meagre - Flexible",
+    "Meagre - Modern",
+    "Meagre - Idealistic",
+    "Meagre - Plentiful"
+   ],
+   "answer": 3,
+   "explanation": "Only Meagre - Plentiful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0516",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The die is cast - In direct opposition to",
+    "The die is cast - A decision cannot be changed",
+    "The die is cast - Cowardly",
+    "The die is cast - To obstruct a plan"
+   ],
+   "answer": 1,
+   "explanation": "Only The die is cast - A decision cannot be changed is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0517",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Government by religious leaders - Analgesic",
+    "Government by religious leaders - Optimist",
+    "Government by religious leaders - Disinfectant",
+    "Government by religious leaders - Theocracy"
+   ],
+   "answer": 3,
+   "explanation": "Only Government by religious leaders - Theocracy is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0518",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IPO - Federation Internationale de Football Association",
+    "IPO - Initial Public Offering",
+    "IPO - Atal Pension Yojana",
+    "IPO - National Aeronautics and Space Administration"
+   ],
+   "answer": 1,
+   "explanation": "Only IPO - Initial Public Offering is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0519",
+   "question": "The currency Shekel is used in which country?",
+   "options": [
+    "Portugal",
+    "Togo",
+    "Israel",
+    "Netherlands"
+   ],
+   "answer": 2,
+   "explanation": "Shekel is the currency of Israel.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0520",
+   "question": "To which category of elements does Barium belong?",
+   "options": [
+    "Alkaline earth metal",
+    "Non-metal",
+    "Noble gas",
+    "Post-transition metal"
+   ],
+   "answer": 0,
+   "explanation": "Barium is classified as a Alkaline earth metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0521",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Cities Day - 31 October",
+    "International Migrants Day - 18 December",
+    "World Animal Day - 11 May",
+    "National Energy Conservation Day (India) - 14 December"
+   ],
+   "answer": 2,
+   "explanation": "The pair World Animal Day - 11 May is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0522",
+   "question": "Calm is a synonym of which of the following words?",
+   "options": [
+    "Inundate",
+    "Vengeance",
+    "Serene",
+    "Rebuke"
+   ],
+   "answer": 2,
+   "explanation": "Calm is a synonym of Serene.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0523",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Humane - Cruel",
+    "Humane - Overturn",
+    "Humane - Descend",
+    "Humane - Turbulent"
+   ],
+   "answer": 0,
+   "explanation": "Only Humane - Cruel is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0524",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The die is cast - To be in conflict",
+    "The die is cast - A decision cannot be changed",
+    "The die is cast - To exaggerate a small matter",
+    "The die is cast - Unacceptable"
+   ],
+   "answer": 1,
+   "explanation": "Only The die is cast - A decision cannot be changed is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0525",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who sells flowers - Florist",
+    "A person who sells flowers - Ascetic",
+    "A person who sells flowers - Infallible",
+    "A person who sells flowers - Demographer"
+   ],
+   "answer": 0,
+   "explanation": "Only A person who sells flowers - Florist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0526",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BARC - International Telecommunication Union",
+    "BARC - Closed Circuit Television",
+    "BARC - Bhabha Atomic Research Centre",
+    "BARC - Commission for Agricultural Costs and Prices"
+   ],
+   "answer": 2,
+   "explanation": "Only BARC - Bhabha Atomic Research Centre is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0527",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Slovenia",
+    "Bahamas",
+    "Kenya",
+    "Tajikistan"
+   ],
+   "answer": 0,
+   "explanation": "Euro is the currency of Slovenia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0528",
+   "question": "To which category of elements does Hassium belong?",
+   "options": [
+    "Metalloid",
+    "Alkali metal",
+    "Transition metal",
+    "Actinide"
+   ],
+   "answer": 2,
+   "explanation": "Hassium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0529",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Sports Day (India) - 20 October",
+    "World Habitat Day - first Monday of October",
+    "World Ozone Day - 16 September",
+    "Independence Day (India) - 15 August"
+   ],
+   "answer": 0,
+   "explanation": "The pair National Sports Day (India) - 20 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0530",
+   "question": "Temporary is a synonym of which of the following words?",
+   "options": [
+    "Lucid",
+    "Indolent",
+    "Transient",
+    "Capricious"
+   ],
+   "answer": 2,
+   "explanation": "Temporary is a synonym of Transient.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0531",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Humane - Aggravate",
+    "Humane - Cruel",
+    "Humane - Malevolent",
+    "Humane - Beneficial"
+   ],
+   "answer": 1,
+   "explanation": "Only Humane - Cruel is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0532",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Achilles' heel - Deceive",
+    "Achilles' heel - By fair or unfair means",
+    "Achilles' heel - A weak point",
+    "Achilles' heel - Show one's feelings openly"
+   ],
+   "answer": 2,
+   "explanation": "Only Achilles' heel - A weak point is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0533",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who sells flowers - Sociologist",
+    "A person who sells flowers - Florist",
+    "A person who sells flowers - Monologue",
+    "A person who sells flowers - Septuagenarian"
+   ],
+   "answer": 1,
+   "explanation": "Only A person who sells flowers - Florist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0534",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BARC - Tuberculosis",
+    "BARC - Dematerialised account for shares",
+    "BARC - Bhabha Atomic Research Centre",
+    "BARC - Immediate Payment Service"
+   ],
+   "answer": 2,
+   "explanation": "Only BARC - Bhabha Atomic Research Centre is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0535",
+   "question": "The currency Naira is used in which country?",
+   "options": [
+    "Algeria",
+    "France",
+    "Eritrea",
+    "Nigeria"
+   ],
+   "answer": 3,
+   "explanation": "Naira is the currency of Nigeria.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0536",
+   "question": "To which category of elements does Arsenic belong?",
+   "options": [
+    "Post-transition metal",
+    "Transition metal",
+    "Metalloid",
+    "Non-metal"
+   ],
+   "answer": 2,
+   "explanation": "Arsenic is classified as a Metalloid.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0537",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Food Day - 16 October",
+    "National Girl Child Day (India) - 24 January",
+    "National Youth Day (India) - 12 January",
+    "International Migrants Day - 28 July"
+   ],
+   "answer": 3,
+   "explanation": "The pair International Migrants Day - 28 July is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0538",
+   "question": "Flood is a synonym of which of the following words?",
+   "options": [
+    "Inundate",
+    "Thrifty",
+    "Mundane",
+    "Hypocrisy"
+   ],
+   "answer": 0,
+   "explanation": "Flood is a synonym of Inundate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0539",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Impartial - Industrious",
+    "Impartial - Scarce",
+    "Impartial - Biased",
+    "Impartial - Wasteful"
+   ],
+   "answer": 2,
+   "explanation": "Only Impartial - Biased is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0540",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Achilles' heel - Lose one's temper suddenly",
+    "Achilles' heel - Immediately",
+    "Achilles' heel - Insincere grief",
+    "Achilles' heel - A weak point"
+   ],
+   "answer": 3,
+   "explanation": "Only Achilles' heel - A weak point is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0541",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Words written on a tomb - Illiterate",
+    "Words written on a tomb - Centenarian",
+    "Words written on a tomb - Epitaph",
+    "Words written on a tomb - Chauffeur"
+   ],
+   "answer": 2,
+   "explanation": "Only Words written on a tomb - Epitaph is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0542",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FAO - Computed Tomography",
+    "FAO - Food and Agriculture Organization",
+    "FAO - Universal Postal Union",
+    "FAO - Non Performing Asset"
+   ],
+   "answer": 1,
+   "explanation": "Only FAO - Food and Agriculture Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0543",
+   "question": "The currency Egyptian Pound is used in which country?",
+   "options": [
+    "Gambia",
+    "Suriname",
+    "Egypt",
+    "Iraq"
+   ],
+   "answer": 2,
+   "explanation": "Egyptian Pound is the currency of Egypt.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0544",
    "question": "To which category of elements does Indium belong?",
    "options": [
     "Actinide",
@@ -10174,2832 +8179,117 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0678",
+   "id": "gk-misc-p16-0545",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Rivers Day - 11 October",
-    "International Mother Earth Day - 22 April",
-    "International Labour Day - 1 May",
-    "World Mental Health Day - 10 October"
+    "World Vegan Day - 1 November",
+    "National Science Day (India) - 28 February",
+    "National Education Day (India) - 8 November",
+    "National Girl Child Day (India) - 24 January"
    ],
-   "answer": 0,
-   "explanation": "The pair World Rivers Day - 11 October is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair National Education Day (India) - 8 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0679",
-   "question": "Strict is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0546",
+   "question": "Clever is a synonym of which of the following words?",
    "options": [
-    "Cryptic",
-    "Quiescent",
-    "Apathy",
-    "Rigorous"
+    "Placid",
+    "Poignant",
+    "Surreptitious",
+    "Ingenious"
    ],
    "answer": 3,
-   "explanation": "Strict is a synonym of Rigorous.",
+   "explanation": "Clever is a synonym of Ingenious.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0680",
+   "id": "gk-misc-p16-0547",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Foster - Neglect",
-    "Foster - Plenty",
-    "Foster - Increase",
-    "Foster - Timid"
+    "Impartial - Birth",
+    "Impartial - Permanent",
+    "Impartial - Biased",
+    "Impartial - Truth"
    ],
-   "answer": 0,
-   "explanation": "Only Foster - Neglect is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Impartial - Biased is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0681",
+   "id": "gk-misc-p16-0548",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Against the clock - In a great hurry",
-    "Against the clock - A hidden enemy",
-    "Against the clock - Noble birth",
-    "Against the clock - A miser"
+    "In the teeth of - In direct opposition to",
+    "In the teeth of - Stranded",
+    "In the teeth of - To face danger boldly",
+    "In the teeth of - Suspect something wrong"
    ],
    "answer": 0,
-   "explanation": "Only Against the clock - In a great hurry is correctly matched.",
+   "explanation": "Only In the teeth of - In direct opposition to is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0682",
+   "id": "gk-misc-p16-0549",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who has an unreasonable fear of heights - Acrophobic",
-    "One who has an unreasonable fear of heights - Ascetic",
-    "One who has an unreasonable fear of heights - Infallible",
-    "One who has an unreasonable fear of heights - Demographer"
+    "Words written on a tomb - Inevitable",
+    "Words written on a tomb - Optimist",
+    "Words written on a tomb - Regicide",
+    "Words written on a tomb - Epitaph"
    ],
-   "answer": 0,
-   "explanation": "Only One who has an unreasonable fear of heights - Acrophobic is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Words written on a tomb - Epitaph is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0683",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Calendar - Calender",
-    "Calendar - Hunderd",
-    "Calendar - Cheif",
-    "Calendar - Minature"
-   ],
-   "answer": 0,
-   "explanation": "Only Calendar - Calender is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0684",
+   "id": "gk-misc-p16-0550",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "GDP - New Development Bank",
-    "GDP - World Meteorological Organization",
-    "GDP - Common Law Admission Test",
-    "GDP - Gross Domestic Product"
+    "FAO - Food and Agriculture Organization",
+    "FAO - Comptroller and Auditor General",
+    "FAO - National Eligibility cum Entrance Test",
+    "FAO - World Health Organization"
    ],
-   "answer": 3,
-   "explanation": "Only GDP - Gross Domestic Product is correctly matched.",
+   "answer": 0,
+   "explanation": "Only FAO - Food and Agriculture Organization is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0685",
-   "question": "Which currency is used in Switzerland?",
+   "id": "gk-misc-p16-0551",
+   "question": "The currency Cedi is used in which country?",
    "options": [
-    "Pula",
-    "Swiss Franc",
-    "Denar",
-    "Hryvnia"
-   ],
-   "answer": 1,
-   "explanation": "The currency of Switzerland is Bern.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0686",
-   "question": "To which category of elements does Palladium belong?",
-   "options": [
-    "Alkali metal",
-    "Post-transition metal",
-    "Actinide",
-    "Transition metal"
+    "Guatemala",
+    "Mauritius",
+    "Tunisia",
+    "Ghana"
    ],
    "answer": 3,
-   "explanation": "Palladium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0687",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Doctors' Day (India) - 1 July",
-    "World Computer Security Day - 19 August",
-    "United Nations Day - 24 October",
-    "World Students' Day - 15 October"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Computer Security Day - 19 August is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0688",
-   "question": "Vulnerable is a synonym of which of the following words?",
-   "options": [
-    "Susceptible",
-    "Painstaking",
-    "Deference",
-    "Jubilant"
-   ],
-   "answer": 0,
-   "explanation": "Vulnerable is a synonym of Susceptible.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0689",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Voracious - Convict",
-    "Voracious - Enthusiasm",
-    "Voracious - Reticent",
-    "Voracious - Satisfied"
-   ],
-   "answer": 3,
-   "explanation": "Only Voracious - Satisfied is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0690",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Against the clock - Make money selfishly",
-    "Against the clock - Become known",
-    "Against the clock - In a great hurry",
-    "Against the clock - Keep away from"
-   ],
-   "answer": 2,
-   "explanation": "Only Against the clock - In a great hurry is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0691",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of water - Sociologist",
-    "One who has an unreasonable fear of water - Hydrophobic",
-    "One who has an unreasonable fear of water - Monologue",
-    "One who has an unreasonable fear of water - Septuagenarian"
-   ],
-   "answer": 1,
-   "explanation": "Only One who has an unreasonable fear of water - Hydrophobic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0692",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occurred - Goverment",
-    "Occurred - Occured",
-    "Occurred - Referance",
-    "Occurred - Indispensible"
-   ],
-   "answer": 1,
-   "explanation": "Only Occurred - Occured is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0693",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBIC - Central Board of Indirect Taxes and Customs",
-    "CBIC - Electrocardiogram",
-    "CBIC - Enforcement Directorate",
-    "CBIC - Central Vigilance Commission"
-   ],
-   "answer": 0,
-   "explanation": "Only CBIC - Central Board of Indirect Taxes and Customs is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0694",
-   "question": "The currency Sudanese Pound is used in which country?",
-   "options": [
-    "Latvia",
-    "Sudan",
-    "Sweden",
-    "Jamaica"
-   ],
-   "answer": 1,
-   "explanation": "Sudanese Pound is the currency of Sudan.",
+   "explanation": "Cedi is the currency of Ghana.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0695",
-   "question": "To which category of elements does Helium belong?",
-   "options": [
-    "Alkaline earth metal",
-    "Actinide",
-    "Noble gas",
-    "Non-metal"
-   ],
-   "answer": 2,
-   "explanation": "Helium is classified as a Noble gas.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0696",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Doctors' Day (India) - 11 October",
-    "Kargil Vijay Diwas - 26 July",
-    "World Cities Day - 31 October",
-    "Teachers' Day (India) - 5 September"
-   ],
-   "answer": 0,
-   "explanation": "The pair Doctors' Day (India) - 11 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0697",
-   "question": "Mysterious is a synonym of which of the following words?",
-   "options": [
-    "Cryptic",
-    "Comprehend",
-    "Spurious",
-    "Complacent"
-   ],
-   "answer": 0,
-   "explanation": "Mysterious is a synonym of Cryptic.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0698",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Voracious - Satisfied",
-    "Voracious - Feeble",
-    "Voracious - Dissatisfied",
-    "Voracious - Stingy"
-   ],
-   "answer": 0,
-   "explanation": "Only Voracious - Satisfied is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0699",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Kith and kin - Human nature",
-    "Kith and kin - Treat harshly",
-    "Kith and kin - To reverse the proper order",
-    "Kith and kin - Relatives"
-   ],
-   "answer": 3,
-   "explanation": "Only Kith and kin - Relatives is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0700",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of water - Illiterate",
-    "One who has an unreasonable fear of water - Centenarian",
-    "One who has an unreasonable fear of water - Hydrophobic",
-    "One who has an unreasonable fear of water - Chauffeur"
-   ],
-   "answer": 2,
-   "explanation": "Only One who has an unreasonable fear of water - Hydrophobic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0701",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occurred - Wierd",
-    "Occurred - Disipline",
-    "Occurred - Occured",
-    "Occurred - Concieted"
-   ],
-   "answer": 2,
-   "explanation": "Only Occurred - Occured is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0702",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBIC - Staff Selection Commission",
-    "CBIC - Public Private Partnership",
-    "CBIC - World Wide Fund for Nature",
-    "CBIC - Central Board of Indirect Taxes and Customs"
-   ],
-   "answer": 3,
-   "explanation": "Only CBIC - Central Board of Indirect Taxes and Customs is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0703",
-   "question": "The currency Denar is used in which country?",
-   "options": [
-    "Seychelles",
-    "China",
-    "Trinidad and Tobago",
-    "North Macedonia"
-   ],
-   "answer": 3,
-   "explanation": "Denar is the currency of North Macedonia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0704",
-   "question": "To which category of elements does Terbium belong?",
-   "options": [
-    "Transition metal",
-    "Metalloid",
-    "Halogen",
-    "Lanthanide"
-   ],
-   "answer": 3,
-   "explanation": "Terbium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0705",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Meteorological Day - 17 November",
-    "United Nations Day - 24 October",
-    "International Day of the Girl Child - 11 October",
-    "World Heart Day - 29 September"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Meteorological Day - 17 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0706",
-   "question": "Rant is a synonym of which of the following words?",
-   "options": [
-    "Tirade",
-    "Erudite",
-    "Augment",
-    "Analogy"
-   ],
-   "answer": 0,
-   "explanation": "Rant is a synonym of Tirade.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0707",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Extravagant - Frugal",
-    "Extravagant - Descend",
-    "Extravagant - Scanty",
-    "Extravagant - Plentiful"
-   ],
-   "answer": 0,
-   "explanation": "Only Extravagant - Frugal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0708",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Kith and kin - To ignore",
-    "Kith and kin - Full details",
-    "Kith and kin - To rebuke frankly",
-    "Kith and kin - Relatives"
-   ],
-   "answer": 3,
-   "explanation": "Only Kith and kin - Relatives is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0709",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plants that live for two seasons - Inevitable",
-    "Plants that live for two seasons - Optimist",
-    "Plants that live for two seasons - Regicide",
-    "Plants that live for two seasons - Biennials"
-   ],
-   "answer": 3,
-   "explanation": "Only Plants that live for two seasons - Biennials is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0710",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Parliament - Proffesor",
-    "Parliament - Procede",
-    "Parliament - Parliment",
-    "Parliament - Oportunity"
-   ],
-   "answer": 2,
-   "explanation": "Only Parliament - Parliment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0711",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MICR - National Electronic Funds Transfer",
-    "MICR - Magnetic Ink Character Recognition",
-    "MICR - Employees' Provident Fund",
-    "MICR - Defence Research and Development Organisation"
-   ],
-   "answer": 1,
-   "explanation": "Only MICR - Magnetic Ink Character Recognition is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0712",
-   "question": "The currency Guyanese Dollar is used in which country?",
-   "options": [
-    "Norway",
-    "Guyana",
-    "Singapore",
-    "Romania"
-   ],
-   "answer": 1,
-   "explanation": "Guyanese Dollar is the currency of Guyana.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0713",
-   "question": "To which category of elements does Flerovium belong?",
-   "options": [
-    "Post-transition metal",
-    "Transition metal",
-    "Actinide",
-    "Alkaline earth metal"
-   ],
-   "answer": 0,
-   "explanation": "Flerovium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0714",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Ozone Day - 16 September",
-    "United Nations Day for South-South Cooperation - 4 February",
-    "World No Tobacco Day - 31 May",
-    "International Mother Earth Day - 22 April"
-   ],
-   "answer": 1,
-   "explanation": "The pair United Nations Day for South-South Cooperation - 4 February is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0715",
-   "question": "Tendency is a synonym of which of the following words?",
-   "options": [
-    "Perpetual",
-    "Inclination",
-    "Incipient",
-    "Succinct"
-   ],
-   "answer": 1,
-   "explanation": "Tendency is a synonym of Inclination.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0716",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Extravagant - Extravagant",
-    "Extravagant - Frugal",
-    "Extravagant - Neglect",
-    "Extravagant - Unrepentant"
-   ],
-   "answer": 1,
-   "explanation": "Only Extravagant - Frugal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0717",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sailing in the same boat - Deliberately delaying",
-    "Sailing in the same boat - Facing the same difficulty",
-    "Sailing in the same boat - An ambiguous compliment",
-    "Sailing in the same boat - Fail to have the intended effect"
-   ],
-   "answer": 1,
-   "explanation": "Only Sailing in the same boat - Facing the same difficulty is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0718",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plants that live for two seasons - Biennials",
-    "Plants that live for two seasons - Illiterate",
-    "Plants that live for two seasons - Inedible",
-    "Plants that live for two seasons - Antibiotic"
-   ],
-   "answer": 0,
-   "explanation": "Only Plants that live for two seasons - Biennials is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0719",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Parliament - Rememberance",
-    "Parliament - Jewelery",
-    "Parliament - Parliment",
-    "Parliament - Disipline"
-   ],
-   "answer": 2,
-   "explanation": "Only Parliament - Parliment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0720",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "MICR - Micro, Small and Medium Enterprises",
-    "MICR - Telecom Regulatory Authority of India",
-    "MICR - Magnetic Ink Character Recognition",
-    "MICR - University Grants Commission"
-   ],
-   "answer": 2,
-   "explanation": "Only MICR - Magnetic Ink Character Recognition is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0721",
-   "question": "The currency Egyptian Pound is used in which country?",
-   "options": [
-    "Monaco",
-    "Estonia",
-    "Spain",
-    "Egypt"
-   ],
-   "answer": 3,
-   "explanation": "Egyptian Pound is the currency of Egypt.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0722",
-   "question": "To which category of elements does Mercury belong?",
-   "options": [
-    "Transition metal",
-    "Noble gas",
-    "Halogen",
-    "Actinide"
-   ],
-   "answer": 0,
-   "explanation": "Mercury is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0723",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Cancer Day - 4 February",
-    "Independence Day (India) - 15 August",
-    "World Vegan Day - 12 May",
-    "World AIDS Day - 1 December"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Vegan Day - 12 May is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0724",
-   "question": "Flood is a synonym of which of the following words?",
-   "options": [
-    "Ignominy",
-    "Infamous",
-    "Elicit",
-    "Inundate"
-   ],
-   "answer": 3,
-   "explanation": "Flood is a synonym of Inundate.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0725",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Affable - Respected",
-    "Affable - Unfriendly",
-    "Affable - Disreputable",
-    "Affable - Open"
-   ],
-   "answer": 1,
-   "explanation": "Only Affable - Unfriendly is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0726",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sailing in the same boat - Invalid",
-    "Sailing in the same boat - Do a pointless thing",
-    "Sailing in the same boat - To be secretly amused",
-    "Sailing in the same boat - Facing the same difficulty"
-   ],
-   "answer": 3,
-   "explanation": "Only Sailing in the same boat - Facing the same difficulty is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0727",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that cannot be eaten - Insolvent",
-    "Something that cannot be eaten - Polygamy",
-    "Something that cannot be eaten - Inedible",
-    "Something that cannot be eaten - Dystopia"
-   ],
-   "answer": 2,
-   "explanation": "Only Something that cannot be eaten - Inedible is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0728",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Comparison - Catagory",
-    "Comparison - Comparision",
-    "Comparison - Amatuer",
-    "Comparison - Unforseen"
-   ],
-   "answer": 1,
-   "explanation": "Only Comparison - Comparision is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0729",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "DIKSHA - Tax Deducted at Source",
-    "DIKSHA - Deoxyribonucleic Acid",
-    "DIKSHA - Digital Infrastructure for Knowledge Sharing",
-    "DIKSHA - Central Board of Direct Taxes"
-   ],
-   "answer": 2,
-   "explanation": "Only DIKSHA - Digital Infrastructure for Knowledge Sharing is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0730",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Cuba",
-    "Lithuania",
-    "Brunei",
-    "Bangladesh"
-   ],
-   "answer": 1,
-   "explanation": "Euro is the currency of Lithuania.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0731",
-   "question": "To which category of elements does Cobalt belong?",
-   "options": [
-    "Post-transition metal",
-    "Transition metal",
-    "Noble gas",
-    "Halogen"
-   ],
-   "answer": 1,
-   "explanation": "Cobalt is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0732",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Engineers' Day (India) - 11 December",
-    "World Radio Day - 13 February",
-    "World Health Day - 7 April",
-    "World Ozone Day - 16 September"
-   ],
-   "answer": 0,
-   "explanation": "The pair Engineers' Day (India) - 11 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0733",
-   "question": "Death is a synonym of which of the following words?",
-   "options": [
-    "Pacify",
-    "Superfluous",
-    "Turbulent",
-    "Demise"
-   ],
-   "answer": 3,
-   "explanation": "Death is a synonym of Demise.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0734",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Affable - Disreputable",
-    "Affable - Wasteful",
-    "Affable - Restless",
-    "Affable - Unfriendly"
-   ],
-   "answer": 3,
-   "explanation": "Only Affable - Unfriendly is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0735",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To turn a deaf ear - Destroy at an early stage",
-    "To turn a deaf ear - To ignore",
-    "To turn a deaf ear - Unable to speak plainly",
-    "To turn a deaf ear - To suspect foul play"
-   ],
-   "answer": 1,
-   "explanation": "Only To turn a deaf ear - To ignore is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0736",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that cannot be eaten - Teetotaller",
-    "Something that cannot be eaten - Vegan",
-    "Something that cannot be eaten - Recluse",
-    "Something that cannot be eaten - Inedible"
-   ],
-   "answer": 3,
-   "explanation": "Only Something that cannot be eaten - Inedible is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0737",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Comparison - Humerous",
-    "Comparison - Interupt",
-    "Comparison - Comparision",
-    "Comparison - Withold"
-   ],
-   "answer": 2,
-   "explanation": "Only Comparison - Comparision is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0738",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "DIKSHA - Central Industrial Security Force",
-    "DIKSHA - National Bank for Agriculture and Rural Development",
-    "DIKSHA - Digital Infrastructure for Knowledge Sharing",
-    "DIKSHA - Insurance Regulatory and Development Authority of India"
-   ],
-   "answer": 2,
-   "explanation": "Only DIKSHA - Digital Infrastructure for Knowledge Sharing is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0739",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "North Macedonia",
-    "San Marino",
-    "Kuwait",
-    "Mongolia"
-   ],
-   "answer": 1,
-   "explanation": "Euro is the currency of San Marino.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0740",
-   "question": "To which category of elements does Nickel belong?",
-   "options": [
-    "Transition metal",
-    "Post-transition metal",
-    "Actinide",
-    "Lanthanide"
-   ],
-   "answer": 0,
-   "explanation": "Nickel is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0741",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Computer Security Day - 30 November",
-    "International Day of the World's Indigenous Peoples - 9 August",
-    "Independence Day (India) - 18 December",
-    "United Nations Day - 24 October"
-   ],
-   "answer": 2,
-   "explanation": "The pair Independence Day (India) - 18 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0742",
-   "question": "Fluent is a synonym of which of the following words?",
-   "options": [
-    "Plausible",
-    "Eloquent",
-    "Zealous",
-    "Deference"
-   ],
-   "answer": 1,
-   "explanation": "Fluent is a synonym of Eloquent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0743",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Repudiate - Accept",
-    "Repudiate - Careless",
-    "Repudiate - Easy",
-    "Repudiate - Unscrupulous"
-   ],
-   "answer": 0,
-   "explanation": "Only Repudiate - Accept is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0744",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To turn a deaf ear - Completely",
-    "To turn a deaf ear - To ignore",
-    "To turn a deaf ear - Immediately",
-    "To turn a deaf ear - Full details"
-   ],
-   "answer": 1,
-   "explanation": "Only To turn a deaf ear - To ignore is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0745",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Excessive love for one's own country - Potter",
-    "Excessive love for one's own country - Astronomer",
-    "Excessive love for one's own country - Chauvinism",
-    "Excessive love for one's own country - Septuagenarian"
-   ],
-   "answer": 2,
-   "explanation": "Only Excessive love for one's own country - Chauvinism is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0746",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Harass - Harrass",
-    "Harass - Cemetry",
-    "Harass - Mischievious",
-    "Harass - Hunderd"
-   ],
-   "answer": 0,
-   "explanation": "Only Harass - Harrass is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0747",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "WWF - World Wide Fund for Nature",
-    "WWF - Central Teacher Eligibility Test",
-    "WWF - Punjab National Bank",
-    "WWF - Employees' State Insurance"
-   ],
-   "answer": 0,
-   "explanation": "Only WWF - World Wide Fund for Nature is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0748",
-   "question": "The currency Sol is used in which country?",
-   "options": [
-    "Suriname",
-    "Poland",
-    "Norway",
-    "Peru"
-   ],
-   "answer": 3,
-   "explanation": "Sol is the currency of Peru.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0749",
-   "question": "To which category of elements does Tungsten belong?",
-   "options": [
-    "Alkali metal",
-    "Non-metal",
-    "Lanthanide",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Tungsten is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0750",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "United Nations Day - 22 March",
-    "World Hepatitis Day - 28 July",
-    "World Mental Health Day - 10 October",
-    "International Tea Day - 21 May"
-   ],
-   "answer": 0,
-   "explanation": "The pair United Nations Day - 22 March is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0751",
-   "question": "Quarrelsome is a synonym of which of the following words?",
-   "options": [
-    "Benevolent",
-    "Pugnacious",
-    "Judicious",
-    "Meticulous"
-   ],
-   "answer": 1,
-   "explanation": "Quarrelsome is a synonym of Pugnacious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0752",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Repudiate - Abundance",
-    "Repudiate - Steady",
-    "Repudiate - Stingy",
-    "Repudiate - Accept"
-   ],
-   "answer": 3,
-   "explanation": "Only Repudiate - Accept is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0753",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Get down to brass tacks - Avoid the main point",
-    "Get down to brass tacks - Treat harshly",
-    "Get down to brass tacks - Barely manage to survive",
-    "Get down to brass tacks - Come to the essential point"
-   ],
-   "answer": 3,
-   "explanation": "Only Get down to brass tacks - Come to the essential point is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0754",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Excessive love for one's own country - Theist",
-    "Excessive love for one's own country - Chauvinism",
-    "Excessive love for one's own country - Blacksmith",
-    "Excessive love for one's own country - Botanist"
-   ],
-   "answer": 1,
-   "explanation": "Only Excessive love for one's own country - Chauvinism is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0755",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Harass - Persue",
-    "Harass - Agressive",
-    "Harass - Harrass",
-    "Harass - Freind"
-   ],
-   "answer": 2,
-   "explanation": "Only Harass - Harrass is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0756",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "WWF - Central Vigilance Commission",
-    "WWF - Indian Institute of Management",
-    "WWF - International Civil Aviation Organization",
-    "WWF - World Wide Fund for Nature"
-   ],
-   "answer": 3,
-   "explanation": "Only WWF - World Wide Fund for Nature is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0757",
-   "question": "The currency Ugandan Shilling is used in which country?",
-   "options": [
-    "Uganda",
-    "Pakistan",
-    "Belarus",
-    "United Kingdom"
-   ],
-   "answer": 0,
-   "explanation": "Ugandan Shilling is the currency of Uganda.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0758",
-   "question": "To which category of elements does Thallium belong?",
-   "options": [
-    "Lanthanide",
-    "Post-transition metal",
-    "Actinide",
-    "Transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Thallium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0759",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Constitution Day (India) - 26 November",
-    "World First Aid Day - second Saturday of September",
-    "World Philosophy Day - third Thursday of November",
-    "World Wetlands Day - 10 October"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Wetlands Day - 10 October is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0760",
-   "question": "Sufficient is a synonym of which of the following words?",
-   "options": [
-    "Humane",
-    "Haughty",
-    "Disparage",
-    "Ample"
-   ],
-   "answer": 3,
-   "explanation": "Sufficient is a synonym of Ample.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0761",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ephemeral - Careless",
-    "Ephemeral - Pessimistic",
-    "Ephemeral - Permanent",
-    "Ephemeral - Active"
-   ],
-   "answer": 2,
-   "explanation": "Only Ephemeral - Permanent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0762",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Get down to brass tacks - Come to the essential point",
-    "Get down to brass tacks - Rare",
-    "Get down to brass tacks - A narrow escape",
-    "Get down to brass tacks - Act so as to make retreat impossible"
-   ],
-   "answer": 0,
-   "explanation": "Only Get down to brass tacks - Come to the essential point is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0763",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where birds are kept - Edible",
-    "A place where birds are kept - Autobiographer",
-    "A place where birds are kept - Aviary",
-    "A place where birds are kept - Autobiography"
-   ],
-   "answer": 2,
-   "explanation": "Only A place where birds are kept - Aviary is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0764",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Marriage - Begining",
-    "Marriage - Marrige",
-    "Marriage - Occassion",
-    "Marriage - Immediat"
-   ],
-   "answer": 1,
-   "explanation": "Only Marriage - Marrige is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0765",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UGC - Bhabha Atomic Research Centre",
-    "UGC - University Grants Commission",
-    "UGC - Central Board of Indirect Taxes and Customs",
-    "UGC - Central Teacher Eligibility Test"
-   ],
-   "answer": 1,
-   "explanation": "Only UGC - University Grants Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0766",
-   "question": "The currency Ouguiya is used in which country?",
-   "options": [
-    "Mali",
-    "Sweden",
-    "Panama",
-    "Mauritania"
-   ],
-   "answer": 3,
-   "explanation": "Ouguiya is the currency of Mauritania.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0767",
-   "question": "To which category of elements does Darmstadtium belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Post-transition metal",
-    "Non-metal"
-   ],
-   "answer": 1,
-   "explanation": "Darmstadtium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0768",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Radio Day - 24 January",
-    "World Environment Day - 5 June",
-    "World Television Day - 21 November",
-    "International Yoga Day - 21 June"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Radio Day - 24 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0769",
-   "question": "Occasional is a synonym of which of the following words?",
-   "options": [
-    "Sporadic",
-    "Destitute",
-    "Staunch",
-    "Alleviate"
-   ],
-   "answer": 0,
-   "explanation": "Occasional is a synonym of Sporadic.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0770",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ephemeral - Permanent",
-    "Ephemeral - Praise",
-    "Ephemeral - Generosity",
-    "Ephemeral - Respect"
-   ],
-   "answer": 0,
-   "explanation": "Only Ephemeral - Permanent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0771",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pull one's socks up - To become very angry",
-    "Pull one's socks up - Make an effort to improve",
-    "Pull one's socks up - Just in time",
-    "Pull one's socks up - To be in conflict"
-   ],
-   "answer": 1,
-   "explanation": "Only Pull one's socks up - Make an effort to improve is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0772",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where birds are kept - Garrulous",
-    "A place where birds are kept - Aviary",
-    "A place where birds are kept - Armoury",
-    "A place where birds are kept - Novice"
-   ],
-   "answer": 1,
-   "explanation": "Only A place where birds are kept - Aviary is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0773",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Marriage - Collegue",
-    "Marriage - Beleive",
-    "Marriage - Dissappear",
-    "Marriage - Marrige"
-   ],
-   "answer": 3,
-   "explanation": "Only Marriage - Marrige is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0774",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UGC - International Monetary Fund",
-    "UGC - University Grants Commission",
-    "UGC - Index of Industrial Production",
-    "UGC - Geosynchronous Satellite Launch Vehicle"
-   ],
-   "answer": 1,
-   "explanation": "Only UGC - University Grants Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0775",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Niger",
-    "Italy",
-    "Poland",
-    "Rwanda"
-   ],
-   "answer": 0,
-   "explanation": "CFA Franc is the currency of Niger.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0776",
-   "question": "To which category of elements does Einsteinium belong?",
-   "options": [
-    "Actinide",
-    "Alkali metal",
-    "Noble gas",
-    "Non-metal"
-   ],
-   "answer": 0,
-   "explanation": "Einsteinium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0777",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Teachers' Day (India) - 5 September",
-    "World Refugee Day - 20 June",
-    "World Heart Day - 16 September",
-    "World Meteorological Day - 23 March"
-   ],
-   "answer": 2,
-   "explanation": "The pair World Heart Day - 16 September is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0778",
-   "question": "Frivolity is a synonym of which of the following words?",
-   "options": [
-    "Predicament",
-    "Levity",
-    "Prevalent",
-    "Reciprocal"
-   ],
-   "answer": 1,
-   "explanation": "Frivolity is a synonym of Levity.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0779",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cease - Careless",
-    "Cease - Foolish",
-    "Cease - Verbose",
-    "Cease - Begin"
-   ],
-   "answer": 3,
-   "explanation": "Only Cease - Begin is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0780",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pull one's socks up - A person used by another",
-    "Pull one's socks up - To be honest",
-    "Pull one's socks up - Make an effort to improve",
-    "Pull one's socks up - Send a short letter"
-   ],
-   "answer": 2,
-   "explanation": "Only Pull one's socks up - Make an effort to improve is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0781",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who does not know how to read and write - Numismatist",
-    "One who does not know how to read and write - Ornithologist",
-    "One who does not know how to read and write - Illiterate",
-    "One who does not know how to read and write - Somniloquist"
-   ],
-   "answer": 2,
-   "explanation": "Only One who does not know how to read and write - Illiterate is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0782",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Scissors - Jealos",
-    "Scissors - Scisors",
-    "Scissors - Ambitous",
-    "Scissors - Hereditory"
-   ],
-   "answer": 1,
-   "explanation": "Only Scissors - Scisors is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0783",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CRPF - Unique Identification Authority of India",
-    "CRPF - Study Webs of Active Learning for Young Aspiring Minds",
-    "CRPF - Geostationary Earth Orbit",
-    "CRPF - Central Reserve Police Force"
-   ],
-   "answer": 3,
-   "explanation": "Only CRPF - Central Reserve Police Force is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0784",
-   "question": "The currency Pa'anga is used in which country?",
-   "options": [
-    "Switzerland",
-    "Bosnia and Herzegovina",
-    "Qatar",
-    "Tonga"
-   ],
-   "answer": 3,
-   "explanation": "Pa'anga is the currency of Tonga.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0785",
-   "question": "To which category of elements does Carbon belong?",
-   "options": [
-    "Lanthanide",
-    "Metalloid",
-    "Non-metal",
-    "Transition metal"
-   ],
-   "answer": 2,
-   "explanation": "Carbon is classified as a Non-metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0786",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Refugee Day - 26 November",
-    "World No Tobacco Day - 31 May",
-    "Kargil Vijay Diwas - 26 July",
-    "Gandhi Jayanti - 2 October"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Refugee Day - 26 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0787",
-   "question": "Obvious is a synonym of which of the following words?",
-   "options": [
-    "Euphoria",
-    "Conspicuous",
-    "Levity",
-    "Genial"
-   ],
-   "answer": 1,
-   "explanation": "Obvious is a synonym of Conspicuous.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0788",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cease - Suppress",
-    "Cease - Praise",
-    "Cease - Begin",
-    "Cease - Flowing"
-   ],
-   "answer": 2,
-   "explanation": "Only Cease - Begin is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0789",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Stick to one's guns - Excessive official formality",
-    "Stick to one's guns - Refuse to change one's stand",
-    "Stick to one's guns - Do a pointless thing",
-    "Stick to one's guns - Do something remarkable"
-   ],
-   "answer": 1,
-   "explanation": "Only Stick to one's guns - Refuse to change one's stand is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0790",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who does not know how to read and write - Illiterate",
-    "One who does not know how to read and write - Carnivores",
-    "One who does not know how to read and write - Misanthrope",
-    "One who does not know how to read and write - Insolvent"
-   ],
-   "answer": 0,
-   "explanation": "Only One who does not know how to read and write - Illiterate is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0791",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Scissors - Noticable",
-    "Scissors - Sufficent",
-    "Scissors - Idiosyncracy",
-    "Scissors - Scisors"
-   ],
-   "answer": 3,
-   "explanation": "Only Scissors - Scisors is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0792",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CRPF - Athletics track and field club naming",
-    "CRPF - Corporate Social Responsibility",
-    "CRPF - Central Reserve Police Force",
-    "CRPF - Indian Council of Medical Research"
-   ],
-   "answer": 2,
-   "explanation": "Only CRPF - Central Reserve Police Force is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0793",
-   "question": "The currency Syrian Pound is used in which country?",
-   "options": [
-    "Bahrain",
-    "Hungary",
-    "Burkina Faso",
-    "Syria"
-   ],
-   "answer": 3,
-   "explanation": "Syrian Pound is the currency of Syria.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0794",
-   "question": "To which category of elements does Europium belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Lanthanide",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Europium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0795",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Milk Day - 1 June",
-    "World Bee Day - 26 January",
-    "World Hypertension Day - 17 May",
-    "World Refugee Day - 20 June"
-   ],
-   "answer": 1,
-   "explanation": "The pair World Bee Day - 26 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0796",
-   "question": "Insignificant is a synonym of which of the following words?",
-   "options": [
-    "Stagnant",
-    "Negligible",
-    "Dogmatic",
-    "Preposterous"
-   ],
-   "answer": 1,
-   "explanation": "Insignificant is a synonym of Negligible.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0797",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Meticulous - Careless",
-    "Meticulous - Foolish",
-    "Meticulous - Length",
-    "Meticulous - Order"
-   ],
-   "answer": 0,
-   "explanation": "Only Meticulous - Careless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0798",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Stick to one's guns - Be the dominant person",
-    "Stick to one's guns - Something easily understood",
-    "Stick to one's guns - To be in conflict",
-    "Stick to one's guns - Refuse to change one's stand"
-   ],
-   "answer": 3,
-   "explanation": "Only Stick to one's guns - Refuse to change one's stand is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0799",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who loves books - Bibliophile",
-    "One who loves books - Abstruse",
-    "One who loves books - Misanthrope",
-    "One who loves books - Vegetarian"
-   ],
-   "answer": 0,
-   "explanation": "Only One who loves books - Bibliophile is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0800",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Forty - Persistant",
-    "Forty - Fourty",
-    "Forty - Approxmate",
-    "Forty - Transfering"
-   ],
-   "answer": 1,
-   "explanation": "Only Forty - Fourty is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0801",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ISI - Unified Payments Interface",
-    "ISI - Indian Standards Institution",
-    "ISI - Indian Space Research Organisation",
-    "ISI - Magnetic Resonance Imaging"
-   ],
-   "answer": 1,
-   "explanation": "Only ISI - Indian Standards Institution is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0802",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Andorra",
-    "France",
-    "Chad",
-    "Qatar"
-   ],
-   "answer": 2,
-   "explanation": "CFA Franc is the currency of Chad.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0803",
-   "question": "To which category of elements does Protactinium belong?",
-   "options": [
-    "Transition metal",
-    "Post-transition metal",
-    "Non-metal",
-    "Actinide"
-   ],
-   "answer": 3,
-   "explanation": "Protactinium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0804",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Wetlands Day - 2 February",
-    "World Press Freedom Day - 3 May",
-    "World Mental Health Day - 10 October",
-    "World Photography Day - 22 April"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Photography Day - 22 April is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0805",
-   "question": "Talkative is a synonym of which of the following words?",
-   "options": [
-    "Dormant",
-    "Sporadic",
-    "Loquacious",
-    "Obstinate"
-   ],
-   "answer": 2,
-   "explanation": "Talkative is a synonym of Loquacious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0806",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Meticulous - Unruly",
-    "Meticulous - Unscrupulous",
-    "Meticulous - Careless",
-    "Meticulous - Stabilise"
-   ],
-   "answer": 2,
-   "explanation": "Only Meticulous - Careless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0807",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beyond the pale - Unacceptable",
-    "Beyond the pale - Something that seems bad but turns out to be good",
-    "Beyond the pale - Destroy at an early stage",
-    "Beyond the pale - Send a short letter"
-   ],
-   "answer": 0,
-   "explanation": "Only Beyond the pale - Unacceptable is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0808",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who loves books - Glutton",
-    "One who loves books - Bibliophile",
-    "One who loves books - Entomologist",
-    "One who loves books - Biography"
-   ],
-   "answer": 1,
-   "explanation": "Only One who loves books - Bibliophile is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0809",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Forty - Carrage",
-    "Forty - Adolescant",
-    "Forty - Supercede",
-    "Forty - Fourty"
-   ],
-   "answer": 3,
-   "explanation": "Only Forty - Fourty is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0810",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ISI - Employees' Provident Fund",
-    "ISI - Indian Standards Institution",
-    "ISI - Krishi Vigyan Kendra",
-    "ISI - International Hockey Federation"
-   ],
-   "answer": 1,
-   "explanation": "Only ISI - Indian Standards Institution is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0811",
-   "question": "The currency Yen is used in which country?",
-   "options": [
-    "Republic of the Congo",
-    "Japan",
-    "Kyrgyzstan",
-    "United Arab Emirates"
-   ],
-   "answer": 1,
-   "explanation": "Yen is the currency of Japan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0812",
-   "question": "To which category of elements does Argon belong?",
-   "options": [
-    "Lanthanide",
-    "Noble gas",
-    "Alkali metal",
-    "Post-transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Argon is classified as a Noble gas.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0813",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Nature Conservation Day - 28 July",
-    "World Animal Day - 4 October",
-    "Teachers' Day (India) - 5 September",
-    "World Pulses Day - 26 January"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Pulses Day - 26 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0814",
-   "question": "Vary is a synonym of which of the following words?",
-   "options": [
-    "Reciprocal",
-    "Fluctuate",
-    "Impasse",
-    "Implicit"
-   ],
-   "answer": 1,
-   "explanation": "Vary is a synonym of Fluctuate.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0815",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Munificent - Stingy",
-    "Munificent - Barren",
-    "Munificent - Fruitful",
-    "Munificent - Birth"
-   ],
-   "answer": 0,
-   "explanation": "Only Munificent - Stingy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0816",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beyond the pale - Unacceptable",
-    "Beyond the pale - Support",
-    "Beyond the pale - Face the main impact",
-    "Beyond the pale - Occupy a less important position"
-   ],
-   "answer": 0,
-   "explanation": "Only Beyond the pale - Unacceptable is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0817",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who looks at the dark side of things - Ornithologist",
-    "One who looks at the dark side of things - Abstruse",
-    "One who looks at the dark side of things - Pessimist",
-    "One who looks at the dark side of things - Atheist"
-   ],
-   "answer": 2,
-   "explanation": "Only One who looks at the dark side of things - Pessimist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0818",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government - Goverment",
-    "Government - Excelent",
-    "Government - Proffesor",
-    "Government - Litereture"
-   ],
-   "answer": 0,
-   "explanation": "Only Government - Goverment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0819",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NAV - Indian Financial System Code",
-    "NAV - Net Asset Value",
-    "NAV - United Nations Environment Programme",
-    "NAV - Non Performing Asset"
-   ],
-   "answer": 1,
-   "explanation": "Only NAV - Net Asset Value is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0820",
-   "question": "The currency Jamaican Dollar is used in which country?",
-   "options": [
-    "Jamaica",
-    "Chad",
-    "New Zealand",
-    "Saudi Arabia"
-   ],
-   "answer": 0,
-   "explanation": "Jamaican Dollar is the currency of Jamaica.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0821",
-   "question": "To which category of elements does Arsenic belong?",
-   "options": [
-    "Alkali metal",
-    "Noble gas",
-    "Actinide",
-    "Metalloid"
-   ],
-   "answer": 3,
-   "explanation": "Arsenic is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0822",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "Independence Day (USA) - 4 July",
-    "World Kindness Day - 13 November",
-    "International Nurses Day - third Thursday of November",
-    "Republic Day (India) - 26 January"
-   ],
-   "answer": 2,
-   "explanation": "The pair International Nurses Day - third Thursday of November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0823",
-   "question": "Pleasant is a synonym of which of the following words?",
-   "options": [
-    "Sycophant",
-    "Bizarre",
-    "Genial",
-    "Reprimand"
-   ],
-   "answer": 2,
-   "explanation": "Pleasant is a synonym of Genial.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0824",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Munificent - Dull",
-    "Munificent - Reasonable",
-    "Munificent - Cruel",
-    "Munificent - Stingy"
-   ],
-   "answer": 3,
-   "explanation": "Only Munificent - Stingy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0825",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To pass the buck - To shift responsibility",
-    "To pass the buck - Completely",
-    "To pass the buck - Send a short letter",
-    "To pass the buck - To hope for success"
-   ],
-   "answer": 0,
-   "explanation": "Only To pass the buck - To shift responsibility is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0826",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who looks at the dark side of things - Pessimist",
-    "One who looks at the dark side of things - Illiterate",
-    "One who looks at the dark side of things - Chauffeur",
-    "One who looks at the dark side of things - Omniscient"
-   ],
-   "answer": 0,
-   "explanation": "Only One who looks at the dark side of things - Pessimist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0827",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government - Agressive",
-    "Government - Secratary",
-    "Government - Goverment",
-    "Government - Beutiful"
-   ],
-   "answer": 2,
-   "explanation": "Only Government - Goverment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0828",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NAV - Indian Council of Agricultural Research",
-    "NAV - Consumer Price Index",
-    "NAV - Net Asset Value",
-    "NAV - Net National Product"
-   ],
-   "answer": 2,
-   "explanation": "Only NAV - Net Asset Value is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0829",
-   "question": "The currency Djiboutian Franc is used in which country?",
-   "options": [
-    "Kyrgyzstan",
-    "Burundi",
-    "Monaco",
-    "Djibouti"
-   ],
-   "answer": 3,
-   "explanation": "Djiboutian Franc is the currency of Djibouti.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0830",
-   "question": "To which category of elements does Neodymium belong?",
-   "options": [
-    "Alkali metal",
-    "Metalloid",
-    "Transition metal",
-    "Lanthanide"
-   ],
-   "answer": 3,
-   "explanation": "Neodymium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0831",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Press Freedom Day - 3 May",
-    "World Energy Conservation Day - 14 December",
-    "World Standards Day - 14 October",
-    "World Ozone Day - 30 November"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Ozone Day - 30 November is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0832",
-   "question": "Understand is a synonym of which of the following words?",
-   "options": [
-    "Hiatus",
-    "Comprehend",
-    "Ingenious",
-    "Ample"
-   ],
-   "answer": 1,
-   "explanation": "Understand is a synonym of Comprehend.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0833",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Turbulent - Permanent",
-    "Turbulent - Calm",
-    "Turbulent - Agony",
-    "Turbulent - Reject"
-   ],
-   "answer": 1,
-   "explanation": "Only Turbulent - Calm is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0834",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To pass the buck - Bear the consequences",
-    "To pass the buck - Make money selfishly",
-    "To pass the buck - To seek popular approval",
-    "To pass the buck - To shift responsibility"
-   ],
-   "answer": 3,
-   "explanation": "Only To pass the buck - To shift responsibility is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0835",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A life story written by another person - Mobocracy",
-    "A life story written by another person - Biographer",
-    "A life story written by another person - Infallible",
-    "A life story written by another person - Biography"
-   ],
-   "answer": 3,
-   "explanation": "Only A life story written by another person - Biography is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0836",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Parallel - Ridiculos",
-    "Parallel - Approxmate",
-    "Parallel - Paralell",
-    "Parallel - Scisors"
-   ],
-   "answer": 2,
-   "explanation": "Only Parallel - Paralell is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0837",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "GPS - Institute of Banking Personnel Selection",
-    "GPS - Reserve Bank of India",
-    "GPS - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "GPS - Global Positioning System"
-   ],
-   "answer": 3,
-   "explanation": "Only GPS - Global Positioning System is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0838",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Ivory Coast",
-    "Montenegro",
-    "Laos",
-    "Romania"
-   ],
-   "answer": 0,
-   "explanation": "CFA Franc is the currency of Ivory Coast.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0839",
-   "question": "To which category of elements does Chlorine belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Halogen",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Chlorine is classified as a Halogen.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0840",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "World Press Freedom Day - 18 December",
-    "World Bee Day - 20 May",
-    "Independence Day (India) - 15 August",
-    "International Nurses Day - 12 May"
-   ],
-   "answer": 0,
-   "explanation": "The pair World Press Freedom Day - 18 December is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0841",
-   "question": "Clear is a synonym of which of the following words?",
-   "options": [
-    "Itinerant",
-    "Explicit",
-    "Stagnant",
-    "Profuse"
-   ],
-   "answer": 1,
-   "explanation": "Clear is a synonym of Explicit.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0842",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Turbulent - Liking",
-    "Turbulent - Calm",
-    "Turbulent - Original",
-    "Turbulent - Wasteful"
-   ],
-   "answer": 1,
-   "explanation": "Only Turbulent - Calm is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0843",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "With flying colours - With great success",
-    "With flying colours - Ill feeling",
-    "With flying colours - Send a short letter",
-    "With flying colours - Cowardly"
-   ],
-   "answer": 0,
-   "explanation": "Only With flying colours - With great success is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0844",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A life story written by another person - Inevitable",
-    "A life story written by another person - Entomologist",
-    "A life story written by another person - Pharmacy",
-    "A life story written by another person - Biography"
-   ],
-   "answer": 3,
-   "explanation": "Only A life story written by another person - Biography is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0845",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Parallel - Aquaintance",
-    "Parallel - Paralell",
-    "Parallel - Villiage",
-    "Parallel - Particulary"
-   ],
-   "answer": 1,
-   "explanation": "Only Parallel - Paralell is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0846",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "GPS - Union Public Service Commission",
-    "GPS - Global Positioning System",
-    "GPS - Central Industrial Security Force",
-    "GPS - Launch Vehicle Mark 3"
-   ],
-   "answer": 1,
-   "explanation": "Only GPS - Global Positioning System is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0847",
-   "question": "The currency Malawian Kwacha is used in which country?",
-   "options": [
-    "Albania",
-    "Bolivia",
-    "South Korea",
-    "Malawi"
-   ],
-   "answer": 3,
-   "explanation": "Malawian Kwacha is the currency of Malawi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0848",
-   "question": "To which category of elements does Caesium belong?",
-   "options": [
-    "Actinide",
-    "Lanthanide",
-    "Post-transition metal",
-    "Alkali metal"
-   ],
-   "answer": 3,
-   "explanation": "Caesium is classified as a Alkali metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0849",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "National Youth Day (India) - 28 July",
-    "International Asteroid Day - 30 June",
-    "World Population Day - 11 July",
-    "World Hepatitis Day - 28 July"
-   ],
-   "answer": 0,
-   "explanation": "The pair National Youth Day (India) - 28 July is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0850",
-   "question": "Error is a synonym of which of the following words?",
-   "options": [
-    "Fabricate",
-    "Indict",
-    "Thrifty",
-    "Fallacy"
-   ],
-   "answer": 3,
-   "explanation": "Error is a synonym of Fallacy.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0851",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Intrinsic - Confident",
-    "Intrinsic - Inarticulate",
-    "Intrinsic - Lengthy",
-    "Intrinsic - Extrinsic"
-   ],
-   "answer": 3,
-   "explanation": "Only Intrinsic - Extrinsic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0852",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "With flying colours - Show one's feelings openly",
-    "With flying colours - To be kept waiting",
-    "With flying colours - To exaggerate a small matter",
-    "With flying colours - With great success"
-   ],
-   "answer": 3,
-   "explanation": "Only With flying colours - With great success is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0853",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where ships are repaired - Claustrophobic",
-    "A place where ships are repaired - Drunkard",
-    "A place where ships are repaired - Omnivores",
-    "A place where ships are repaired - Dockyard"
-   ],
-   "answer": 3,
-   "explanation": "Only A place where ships are repaired - Dockyard is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0854",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seize - Sophistocated",
-    "Seize - Labratory",
-    "Seize - Definately",
-    "Seize - Sieze"
-   ],
-   "answer": 3,
-   "explanation": "Only Seize - Sieze is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0855",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RRB - Railway Recruitment Board",
-    "RRB - United Nations High Commissioner for Refugees",
-    "RRB - Brahmaputra Moscow missile",
-    "RRB - Krishi Vigyan Kendra"
-   ],
-   "answer": 0,
-   "explanation": "Only RRB - Railway Recruitment Board is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0856",
-   "question": "The currency Zloty is used in which country?",
-   "options": [
-    "Yemen",
-    "Switzerland",
-    "Poland",
-    "Belarus"
-   ],
-   "answer": 2,
-   "explanation": "Zloty is the currency of Poland.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0857",
-   "question": "To which category of elements does Germanium belong?",
-   "options": [
-    "Metalloid",
-    "Transition metal",
-    "Lanthanide",
-    "Actinide"
-   ],
-   "answer": 0,
-   "explanation": "Germanium is classified as a Metalloid.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0858",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
-   "options": [
-    "International Day of the World's Indigenous Peoples - 9 August",
-    "Gandhi Jayanti - second Saturday of September",
-    "World Bee Day - 20 May",
-    "International Nurses Day - 12 May"
-   ],
-   "answer": 1,
-   "explanation": "The pair Gandhi Jayanti - second Saturday of September is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0859",
-   "question": "Temporary is a synonym of which of the following words?",
-   "options": [
-    "Inclination",
-    "Transient",
-    "Clandestine",
-    "Paucity"
-   ],
-   "answer": 1,
-   "explanation": "Temporary is a synonym of Transient.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0860",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Intrinsic - Acquired",
-    "Intrinsic - Extrinsic",
-    "Intrinsic - Prosperity",
-    "Intrinsic - Condemn"
-   ],
-   "answer": 1,
-   "explanation": "Only Intrinsic - Extrinsic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0861",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To fight a losing battle - Most important",
-    "To fight a losing battle - Avoid the main point",
-    "To fight a losing battle - To ignore",
-    "To fight a losing battle - To struggle without hope of success"
-   ],
-   "answer": 3,
-   "explanation": "Only To fight a losing battle - To struggle without hope of success is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0862",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where ships are repaired - Biography",
-    "A place where ships are repaired - Library",
-    "A place where ships are repaired - Dockyard",
-    "A place where ships are repaired - Octogenarian"
-   ],
-   "answer": 2,
-   "explanation": "Only A place where ships are repaired - Dockyard is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0863",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seize - Preceeding",
-    "Seize - Sieze",
-    "Seize - Dissapoint",
-    "Seize - Commitee"
-   ],
-   "answer": 1,
-   "explanation": "Only Seize - Sieze is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0864",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RRB - Railway Recruitment Board",
-    "RRB - Airborne Warning and Control System",
-    "RRB - International Organization for Standardization",
-    "RRB - National Payments Corporation of India"
-   ],
-   "answer": 0,
-   "explanation": "Only RRB - Railway Recruitment Board is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0865",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Georgia",
-    "Central African Republic",
-    "Spain",
-    "Zimbabwe"
-   ],
-   "answer": 1,
-   "explanation": "CFA Franc is the currency of Central African Republic.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0866",
+   "id": "gk-misc-p16-0552",
    "question": "To which category of elements does Rubidium belong?",
    "options": [
     "Post-transition metal",
-    "Lanthanide",
-    "Non-metal",
+    "Metalloid",
+    "Alkaline earth metal",
     "Alkali metal"
    ],
    "answer": 3,
@@ -13009,132 +8299,2802 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0867",
+   "id": "gk-misc-p16-0553",
    "question": "Which of the following pairs of day and date is NOT correctly matched?",
    "options": [
-    "World Cities Day - 11 May",
-    "World Heart Day - 29 September",
-    "International Day of Democracy - 15 September",
-    "International Yoga Day - 21 June"
+    "World Photography Day - 8 November",
+    "International Day of the World's Indigenous Peoples - 9 August",
+    "World Toilet Day - 19 November",
+    "World Radio Day - 13 February"
    ],
    "answer": 0,
-   "explanation": "The pair World Cities Day - 11 May is not correctly matched.",
+   "explanation": "The pair World Photography Day - 8 November is not correctly matched.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0868",
-   "question": "Thin is a synonym of which of the following words?",
+   "id": "gk-misc-p16-0554",
+   "question": "Inactive is a synonym of which of the following words?",
    "options": [
-    "Curtail",
-    "Incessant",
-    "Susceptible",
-    "Emaciated"
+    "Dormant",
+    "Poignant",
+    "Deference",
+    "Placid"
    ],
-   "answer": 3,
-   "explanation": "Thin is a synonym of Emaciated.",
+   "answer": 0,
+   "explanation": "Inactive is a synonym of Dormant.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0869",
+   "id": "gk-misc-p16-0555",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Foment - Replenish",
-    "Foment - Avoidable",
-    "Foment - Retain",
-    "Foment - Suppress"
+    "Haughty - Disreputable",
+    "Haughty - Careless",
+    "Haughty - Fearful",
+    "Haughty - Humble"
    ],
    "answer": 3,
-   "explanation": "Only Foment - Suppress is correctly matched.",
+   "explanation": "Only Haughty - Humble is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0870",
+   "id": "gk-misc-p16-0556",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "To fight a losing battle - To make a fresh start",
-    "To fight a losing battle - Act in defiance of",
-    "To fight a losing battle - Listening attentively",
-    "To fight a losing battle - To struggle without hope of success"
+    "In the teeth of - In bitter enmity",
+    "In the teeth of - In direct opposition to",
+    "In the teeth of - Something easily understood",
+    "In the teeth of - Unacceptable"
    ],
-   "answer": 3,
-   "explanation": "Only To fight a losing battle - To struggle without hope of success is correctly matched.",
+   "answer": 1,
+   "explanation": "Only In the teeth of - In direct opposition to is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0871",
+   "id": "gk-misc-p16-0557",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who cannot read or write - Recluse",
-    "One who cannot read or write - Linguist",
-    "One who cannot read or write - Illiterate",
-    "One who cannot read or write - Bureaucracy"
+    "One who is between eighty and ninety years old - Octogenarian",
+    "One who is between eighty and ninety years old - Illiterate",
+    "One who is between eighty and ninety years old - Inedible",
+    "One who is between eighty and ninety years old - Antibiotic"
    ],
-   "answer": 2,
-   "explanation": "Only One who cannot read or write - Illiterate is correctly matched.",
+   "answer": 0,
+   "explanation": "Only One who is between eighty and ninety years old - Octogenarian is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0872",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laboratory - Labratory",
-    "Laboratory - Relevent",
-    "Laboratory - Occurence",
-    "Laboratory - Separetly"
-   ],
-   "answer": 0,
-   "explanation": "Only Laboratory - Labratory is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0873",
+   "id": "gk-misc-p16-0558",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "SAI - International Cricket Council",
-    "SAI - Sports Authority of India",
-    "SAI - Launch Vehicle Mark 3",
-    "SAI - United Nations Environment Programme"
+    "NPCI - Small Industries Development Bank of India",
+    "NPCI - Point of Sale",
+    "NPCI - United Nations Development Programme",
+    "NPCI - National Payments Corporation of India"
    ],
-   "answer": 1,
-   "explanation": "Only SAI - Sports Authority of India is correctly matched.",
+   "answer": 3,
+   "explanation": "Only NPCI - National Payments Corporation of India is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0874",
-   "question": "The currency Pula is used in which country?",
+   "id": "gk-misc-p16-0559",
+   "question": "The currency Balboa is used in which country?",
    "options": [
-    "Botswana",
-    "Bahrain",
-    "Lebanon",
-    "Syria"
+    "France",
+    "Panama",
+    "Tunisia",
+    "Eswatini"
    ],
-   "answer": 0,
-   "explanation": "Pula is the currency of Botswana.",
+   "answer": 1,
+   "explanation": "Balboa is the currency of Panama.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0875",
-   "question": "To which category of elements does Silver belong?",
+   "id": "gk-misc-p16-0560",
+   "question": "To which category of elements does Niobium belong?",
+   "options": [
+    "Actinide",
+    "Metalloid",
+    "Transition metal",
+    "Alkali metal"
+   ],
+   "answer": 2,
+   "explanation": "Niobium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0561",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Water Day - 22 March",
+    "World Osteoporosis Day - 8 November",
+    "Teachers' Day (India) - 5 September",
+    "International Day of Peace - 21 September"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Osteoporosis Day - 8 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0562",
+   "question": "Careful is a synonym of which of the following words?",
+   "options": [
+    "Ample",
+    "Hamper",
+    "Vivacious",
+    "Meticulous"
+   ],
+   "answer": 3,
+   "explanation": "Careful is a synonym of Meticulous.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0563",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Haughty - Praise",
+    "Haughty - Accept",
+    "Haughty - Humble",
+    "Haughty - Contradict"
+   ],
+   "answer": 2,
+   "explanation": "Only Haughty - Humble is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0564",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pull the wool over one's eyes - Deceive",
+    "Pull the wool over one's eyes - Absence without permission",
+    "Pull the wool over one's eyes - An achievement to be proud of",
+    "Pull the wool over one's eyes - To obstruct a plan"
+   ],
+   "answer": 0,
+   "explanation": "Only Pull the wool over one's eyes - Deceive is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0565",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who is between eighty and ninety years old - Insolvent",
+    "One who is between eighty and ninety years old - Polygamy",
+    "One who is between eighty and ninety years old - Octogenarian",
+    "One who is between eighty and ninety years old - Dystopia"
+   ],
+   "answer": 2,
+   "explanation": "Only One who is between eighty and ninety years old - Octogenarian is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0566",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NPCI - Adenosine Triphosphate",
+    "NPCI - National Payments Corporation of India",
+    "NPCI - Joint Entrance Examination",
+    "NPCI - Initial Public Offering"
+   ],
+   "answer": 1,
+   "explanation": "Only NPCI - National Payments Corporation of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0567",
+   "question": "The currency Fijian Dollar is used in which country?",
+   "options": [
+    "Brazil",
+    "Fiji",
+    "Uganda",
+    "Mauritius"
+   ],
+   "answer": 1,
+   "explanation": "Fijian Dollar is the currency of Fiji.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0568",
+   "question": "To which category of elements does Erbium belong?",
+   "options": [
+    "Non-metal",
+    "Alkaline earth metal",
+    "Lanthanide",
+    "Actinide"
+   ],
+   "answer": 2,
+   "explanation": "Erbium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0569",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Energy Conservation Day - 20 October",
+    "World Vegan Day - 1 November",
+    "World Photography Day - 19 August",
+    "International Women's Day - 8 March"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Energy Conservation Day - 20 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0570",
+   "question": "Unmanageable is a synonym of which of the following words?",
+   "options": [
+    "Corroborate",
+    "Germane",
+    "Ostentatious",
+    "Incorrigible"
+   ],
+   "answer": 3,
+   "explanation": "Unmanageable is a synonym of Incorrigible.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0571",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Repudiate - Accept",
+    "Repudiate - Foolish",
+    "Repudiate - Poor",
+    "Repudiate - Contradict"
+   ],
+   "answer": 0,
+   "explanation": "Only Repudiate - Accept is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0572",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pull the wool over one's eyes - Speak plainly",
+    "Pull the wool over one's eyes - A futile search",
+    "Pull the wool over one's eyes - Deceive",
+    "Pull the wool over one's eyes - Punish"
+   ],
+   "answer": 2,
+   "explanation": "Only Pull the wool over one's eyes - Deceive is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0573",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A substance that destroys germs - Teetotaller",
+    "A substance that destroys germs - Vegan",
+    "A substance that destroys germs - Recluse",
+    "A substance that destroys germs - Disinfectant"
+   ],
+   "answer": 3,
+   "explanation": "Only A substance that destroys germs - Disinfectant is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0574",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ILO - Food Safety and Standards Authority of India",
+    "ILO - Unique Identification Authority of India",
+    "ILO - International Labour Organization",
+    "ILO - National Investigation Agency"
+   ],
+   "answer": 2,
+   "explanation": "Only ILO - International Labour Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0575",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Malta",
+    "Uzbekistan",
+    "Algeria",
+    "Chad"
+   ],
+   "answer": 3,
+   "explanation": "CFA Franc is the currency of Chad.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0576",
+   "question": "To which category of elements does Dysprosium belong?",
+   "options": [
+    "Alkaline earth metal",
+    "Non-metal",
+    "Lanthanide",
+    "Metalloid"
+   ],
+   "answer": 2,
+   "explanation": "Dysprosium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0577",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "National Energy Conservation Day (India) - 14 October",
+    "World Cancer Day - 4 February",
+    "World Habitat Day - first Monday of October",
+    "World Cities Day - 31 October"
+   ],
+   "answer": 0,
+   "explanation": "The pair National Energy Conservation Day (India) - 14 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0578",
+   "question": "Outrageous is a synonym of which of the following words?",
+   "options": [
+    "Foment",
+    "Penitent",
+    "Facilitate",
+    "Egregious"
+   ],
+   "answer": 3,
+   "explanation": "Outrageous is a synonym of Egregious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0579",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Repudiate - Stabilise",
+    "Repudiate - Sufficient",
+    "Repudiate - Diminish",
+    "Repudiate - Accept"
+   ],
+   "answer": 3,
+   "explanation": "Only Repudiate - Accept is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0580",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ride roughshod - Ill feeling",
+    "Ride roughshod - Deceive",
+    "Ride roughshod - Fail or be defeated",
+    "Ride roughshod - Treat harshly"
+   ],
+   "answer": 3,
+   "explanation": "Only Ride roughshod - Treat harshly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0581",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A substance that destroys germs - Potter",
+    "A substance that destroys germs - Astronomer",
+    "A substance that destroys germs - Disinfectant",
+    "A substance that destroys germs - Septuagenarian"
+   ],
+   "answer": 2,
+   "explanation": "Only A substance that destroys germs - Disinfectant is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0582",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ILO - Employee Stock Option Plan",
+    "ILO - European Organization for Nuclear Research",
+    "ILO - Telecom Regulatory Authority of India",
+    "ILO - International Labour Organization"
+   ],
+   "answer": 3,
+   "explanation": "Only ILO - International Labour Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0583",
+   "question": "The currency Denar is used in which country?",
+   "options": [
+    "Republic of the Congo",
+    "Georgia",
+    "South Sudan",
+    "North Macedonia"
+   ],
+   "answer": 3,
+   "explanation": "Denar is the currency of North Macedonia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0584",
+   "question": "To which category of elements does Germanium belong?",
+   "options": [
+    "Metalloid",
+    "Transition metal",
+    "Post-transition metal",
+    "Actinide"
+   ],
+   "answer": 0,
+   "explanation": "Germanium is classified as a Metalloid.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0585",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Pulses Day - 10 February",
+    "World Hepatitis Day - 28 July",
+    "World Television Day - 21 November",
+    "International Yoga Day - 4 January"
+   ],
+   "answer": 3,
+   "explanation": "The pair International Yoga Day - 4 January is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0586",
+   "question": "Charity is a synonym of which of the following words?",
+   "options": [
+    "Somnolent",
+    "Philanthropy",
+    "Timid",
+    "Fallacy"
+   ],
+   "answer": 1,
+   "explanation": "Charity is a synonym of Philanthropy.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0587",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Redundant - Essential",
+    "Redundant - Unproductive",
+    "Redundant - Reject",
+    "Redundant - Sorrowful"
+   ],
+   "answer": 0,
+   "explanation": "Only Redundant - Essential is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0588",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ride roughshod - A narrow escape",
+    "Ride roughshod - A weak point",
+    "Ride roughshod - Treat harshly",
+    "Ride roughshod - An achievement to be proud of"
+   ],
+   "answer": 2,
+   "explanation": "Only Ride roughshod - Treat harshly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0589",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Government by one person with absolute power - Theist",
+    "Government by one person with absolute power - Autocracy",
+    "Government by one person with absolute power - Blacksmith",
+    "Government by one person with absolute power - Botanist"
+   ],
+   "answer": 1,
+   "explanation": "Only Government by one person with absolute power - Autocracy is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0590",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PM-KISAN - Bhabha Atomic Research Centre",
+    "PM-KISAN - World Meteorological Organization",
+    "PM-KISAN - Pradhan Mantri Kisan Samman Nidhi",
+    "PM-KISAN - Commission for Agricultural Costs and Prices"
+   ],
+   "answer": 2,
+   "explanation": "Only PM-KISAN - Pradhan Mantri Kisan Samman Nidhi is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0591",
+   "question": "The currency Baht is used in which country?",
+   "options": [
+    "Kenya",
+    "Malta",
+    "Thailand",
+    "Honduras"
+   ],
+   "answer": 2,
+   "explanation": "Baht is the currency of Thailand.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0592",
+   "question": "To which category of elements does Aluminium belong?",
+   "options": [
+    "Transition metal",
+    "Post-transition metal",
+    "Alkaline earth metal",
+    "Lanthanide"
+   ],
+   "answer": 1,
+   "explanation": "Aluminium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0593",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Hypertension Day - 17 May",
+    "World Standards Day - 15 September",
+    "World Oceans Day - 8 June",
+    "International Jazz Day - 30 April"
+   ],
+   "answer": 1,
+   "explanation": "The pair World Standards Day - 15 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0594",
+   "question": "Daunting is a synonym of which of the following words?",
+   "options": [
+    "Formidable",
+    "Tedious",
+    "Alleviate",
+    "Surreptitious"
+   ],
+   "answer": 0,
+   "explanation": "Daunting is a synonym of Formidable.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0595",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Redundant - Careless",
+    "Redundant - Essential",
+    "Redundant - Solution",
+    "Redundant - Even-tempered"
+   ],
+   "answer": 1,
+   "explanation": "Only Redundant - Essential is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0596",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sailing in the same boat - An unexpected event",
+    "Sailing in the same boat - To discuss private matters openly",
+    "Sailing in the same boat - Something easily understood",
+    "Sailing in the same boat - Facing the same difficulty"
+   ],
+   "answer": 3,
+   "explanation": "Only Sailing in the same boat - Facing the same difficulty is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0597",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Government by one person with absolute power - Edible",
+    "Government by one person with absolute power - Autobiographer",
+    "Government by one person with absolute power - Autocracy",
+    "Government by one person with absolute power - Autobiography"
+   ],
+   "answer": 2,
+   "explanation": "Only Government by one person with absolute power - Autocracy is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0598",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PM-KISAN - Indian Institute of Management",
+    "PM-KISAN - Pradhan Mantri Kisan Samman Nidhi",
+    "PM-KISAN - Pradhan Mantri Jan Dhan Yojana",
+    "PM-KISAN - Regional Rural Bank"
+   ],
+   "answer": 1,
+   "explanation": "Only PM-KISAN - Pradhan Mantri Kisan Samman Nidhi is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0599",
+   "question": "The currency Burundian Franc is used in which country?",
+   "options": [
+    "Ivory Coast",
+    "Azerbaijan",
+    "Burundi",
+    "New Zealand"
+   ],
+   "answer": 2,
+   "explanation": "Burundian Franc is the currency of Burundi.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0600",
+   "question": "To which category of elements does Lawrencium belong?",
+   "options": [
+    "Post-transition metal",
+    "Transition metal",
+    "Actinide",
+    "Alkaline earth metal"
+   ],
+   "answer": 2,
+   "explanation": "Lawrencium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0601",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Hindi Day - 10 January",
+    "World Philosophy Day - third Thursday of November",
+    "World Students' Day - 15 October",
+    "World Heart Day - 8 November"
+   ],
+   "answer": 3,
+   "explanation": "The pair World Heart Day - 8 November is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0602",
+   "question": "Greedy is a synonym of which of the following words?",
+   "options": [
+    "Prominent",
+    "Voracious",
+    "Succinct",
+    "Sagacious"
+   ],
+   "answer": 1,
+   "explanation": "Greedy is a synonym of Voracious.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0603",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vigilant - Begin",
+    "Vigilant - Secondary",
+    "Vigilant - Careless",
+    "Vigilant - Immune"
+   ],
+   "answer": 2,
+   "explanation": "Only Vigilant - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0604",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sailing in the same boat - Unfair",
+    "Sailing in the same boat - Secretly",
+    "Sailing in the same boat - Facing the same difficulty",
+    "Sailing in the same boat - Very rarely"
+   ],
+   "answer": 2,
+   "explanation": "Only Sailing in the same boat - Facing the same difficulty is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0605",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of one's brother - Garrulous",
+    "The murder of one's brother - Fratricide",
+    "The murder of one's brother - Armoury",
+    "The murder of one's brother - Novice"
+   ],
+   "answer": 1,
+   "explanation": "Only The murder of one's brother - Fratricide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0606",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PAN - Regional Rural Bank",
+    "PAN - National Service Scheme",
+    "PAN - Permanent Account Number",
+    "PAN - National Eligibility Test"
+   ],
+   "answer": 2,
+   "explanation": "Only PAN - Permanent Account Number is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0607",
+   "question": "The currency Canadian Dollar is used in which country?",
+   "options": [
+    "Slovakia",
+    "Canada",
+    "Panama",
+    "Kuwait"
+   ],
+   "answer": 1,
+   "explanation": "Canadian Dollar is the currency of Canada.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0608",
+   "question": "To which category of elements does Lithium belong?",
+   "options": [
+    "Transition metal",
+    "Actinide",
+    "Alkali metal",
+    "Metalloid"
+   ],
+   "answer": 2,
+   "explanation": "Lithium is classified as a Alkali metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0609",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Toilet Day - 19 November",
+    "World Braille Day - 4 January",
+    "International Students' Day - 18 December",
+    "National Girl Child Day (India) - 24 January"
+   ],
+   "answer": 2,
+   "explanation": "The pair International Students' Day - 18 December is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0610",
+   "question": "Commonplace is a synonym of which of the following words?",
+   "options": [
+    "Banal",
+    "Tedious",
+    "Pragmatic",
+    "Peril"
+   ],
+   "answer": 0,
+   "explanation": "Commonplace is a synonym of Banal.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0611",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vigilant - Scarce",
+    "Vigilant - Careless",
+    "Vigilant - Foolish",
+    "Vigilant - Irrelevant"
+   ],
+   "answer": 1,
+   "explanation": "Only Vigilant - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0612",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rule the roost - Think before acting",
+    "Rule the roost - Noble birth",
+    "Rule the roost - A railway engine",
+    "Rule the roost - Be the dominant person"
+   ],
+   "answer": 3,
+   "explanation": "Only Rule the roost - Be the dominant person is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0613",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of one's brother - Numismatist",
+    "The murder of one's brother - Ornithologist",
+    "The murder of one's brother - Fratricide",
+    "The murder of one's brother - Somniloquist"
+   ],
+   "answer": 2,
+   "explanation": "Only The murder of one's brother - Fratricide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0614",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PAN - Pension Fund Regulatory and Development Authority",
+    "PAN - Indo-Tibetan Border Police",
+    "PAN - Permanent Account Number",
+    "PAN - South Asian Association for Regional Cooperation"
+   ],
+   "answer": 2,
+   "explanation": "Only PAN - Permanent Account Number is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0615",
+   "question": "The currency Leu is used in which country?",
+   "options": [
+    "Niger",
+    "Bangladesh",
+    "Albania",
+    "Romania"
+   ],
+   "answer": 3,
+   "explanation": "Leu is the currency of Romania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0616",
+   "question": "To which category of elements does Protactinium belong?",
+   "options": [
+    "Alkali metal",
+    "Transition metal",
+    "Actinide",
+    "Alkaline earth metal"
+   ],
+   "answer": 2,
+   "explanation": "Protactinium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0617",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Television Day - 8 March",
+    "World Animal Day - 4 October",
+    "World Ozone Day - 16 September",
+    "Kargil Vijay Diwas - 26 July"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Television Day - 8 March is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0618",
+   "question": "Confirm is a synonym of which of the following words?",
+   "options": [
+    "Corroborate",
+    "Mundane",
+    "Vacillate",
+    "Sagacious"
+   ],
+   "answer": 0,
+   "explanation": "Confirm is a synonym of Corroborate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0619",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Coarse - Virtuous",
+    "Coarse - Confident",
+    "Coarse - Fine",
+    "Coarse - Restless"
+   ],
+   "answer": 2,
+   "explanation": "Only Coarse - Fine is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0620",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rule the roost - Confess fully",
+    "Rule the roost - Excessive official formality",
+    "Rule the roost - Think before acting",
+    "Rule the roost - Be the dominant person"
+   ],
+   "answer": 3,
+   "explanation": "Only Rule the roost - Be the dominant person is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0621",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Animals that live both on land and in water - Amphibians",
+    "Animals that live both on land and in water - Carnivores",
+    "Animals that live both on land and in water - Misanthrope",
+    "Animals that live both on land and in water - Insolvent"
+   ],
+   "answer": 0,
+   "explanation": "Only Animals that live both on land and in water - Amphibians is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0622",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ITU - Central Vigilance Commission",
+    "ITU - International Telecommunication Union",
+    "ITU - Geosynchronous Satellite Launch Vehicle",
+    "ITU - Pradhan Mantri Kisan Samman Nidhi"
+   ],
+   "answer": 1,
+   "explanation": "Only ITU - International Telecommunication Union is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0623",
+   "question": "The currency Pound Sterling is used in which country?",
+   "options": [
+    "United Kingdom",
+    "Slovenia",
+    "Canada",
+    "Bhutan"
+   ],
+   "answer": 0,
+   "explanation": "Pound Sterling is the currency of United Kingdom.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0624",
+   "question": "To which category of elements does Astatine belong?",
+   "options": [
+    "Actinide",
+    "Halogen",
+    "Non-metal",
+    "Transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Astatine is classified as a Halogen.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0625",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "World Hepatitis Day - 24 October",
+    "World Cities Day - 31 October",
+    "International Jazz Day - 30 April",
+    "World Wildlife Day - 3 March"
+   ],
+   "answer": 0,
+   "explanation": "The pair World Hepatitis Day - 24 October is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0626",
+   "question": "Touching is a synonym of which of the following words?",
+   "options": [
+    "Dissent",
+    "Inundate",
+    "Poignant",
+    "Fortitude"
+   ],
+   "answer": 2,
+   "explanation": "Touching is a synonym of Poignant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0627",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Coarse - Fearful",
+    "Coarse - Sincerity",
+    "Coarse - Fine",
+    "Coarse - Active"
+   ],
+   "answer": 2,
+   "explanation": "Only Coarse - Fine is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0628",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bring to book - Punish",
+    "Bring to book - A person of no substance",
+    "Bring to book - Gain an advantage secretly",
+    "Bring to book - In a straight line"
+   ],
+   "answer": 0,
+   "explanation": "Only Bring to book - Punish is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0629",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Animals that live both on land and in water - Amphibians",
+    "Animals that live both on land and in water - Abstruse",
+    "Animals that live both on land and in water - Misanthrope",
+    "Animals that live both on land and in water - Vegetarian"
+   ],
+   "answer": 0,
+   "explanation": "Only Animals that live both on land and in water - Amphibians is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0630",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ITU - Foreign Direct Investment",
+    "ITU - Joint Entrance Examination",
+    "ITU - International Telecommunication Union",
+    "ITU - United Nations Development Programme"
+   ],
+   "answer": 2,
+   "explanation": "Only ITU - International Telecommunication Union is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0631",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Eritrea",
+    "North Korea",
+    "Estonia",
+    "South Sudan"
+   ],
+   "answer": 2,
+   "explanation": "Euro is the currency of Estonia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0632",
+   "question": "To which category of elements does Thallium belong?",
+   "options": [
+    "Post-transition metal",
+    "Transition metal",
+    "Actinide",
+    "Lanthanide"
+   ],
+   "answer": 0,
+   "explanation": "Thallium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0633",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "International Literacy Day - 8 September",
+    "Earth Day - 22 April",
+    "World Wildlife Day - 21 September",
+    "World Hypertension Day - 17 May"
+   ],
+   "answer": 2,
+   "explanation": "The pair World Wildlife Day - 21 September is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0634",
+   "question": "Generous is a synonym of which of the following words?",
+   "options": [
+    "Magnanimous",
+    "Stagnant",
+    "Bizarre",
+    "Genial"
+   ],
+   "answer": 0,
+   "explanation": "Generous is a synonym of Magnanimous.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0635",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Spurious - Verbose",
+    "Spurious - Solitary",
+    "Spurious - Genuine",
+    "Spurious - Frequent"
+   ],
+   "answer": 2,
+   "explanation": "Only Spurious - Genuine is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0636",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bring to book - Punish",
+    "Bring to book - Have a selfish motive",
+    "Bring to book - With great success",
+    "Bring to book - To get into trouble"
+   ],
+   "answer": 0,
+   "explanation": "Only Bring to book - Punish is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0637",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where weapons are stored - Glutton",
+    "A place where weapons are stored - Armoury",
+    "A place where weapons are stored - Entomologist",
+    "A place where weapons are stored - Biography"
+   ],
+   "answer": 1,
+   "explanation": "Only A place where weapons are stored - Armoury is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0638",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RAW - Association of Mutual Funds in India",
+    "RAW - International Cricket Council",
+    "RAW - Employee Stock Option Plan",
+    "RAW - Research and Analysis Wing"
+   ],
+   "answer": 3,
+   "explanation": "Only RAW - Research and Analysis Wing is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0639",
+   "question": "The currency Pakistani Rupee is used in which country?",
+   "options": [
+    "Pakistan",
+    "Mauritius",
+    "Monaco",
+    "Dominican Republic"
+   ],
+   "answer": 0,
+   "explanation": "Pakistani Rupee is the currency of Pakistan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0640",
+   "question": "To which category of elements does Strontium belong?",
+   "options": [
+    "Lanthanide",
+    "Transition metal",
+    "Alkaline earth metal",
+    "Actinide"
+   ],
+   "answer": 2,
+   "explanation": "Strontium is classified as a Alkaline earth metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0641",
+   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "options": [
+    "United Nations Day for South-South Cooperation - 12 September",
+    "World Toilet Day - 19 November",
+    "World Heritage Day - 26 July",
+    "World Radio Day - 13 February"
+   ],
+   "answer": 2,
+   "explanation": "The pair World Heritage Day - 26 July is not correctly matched.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0642",
+   "question": "Flood is a synonym of which of the following words?",
+   "options": [
+    "Impoverish",
+    "Reticent",
+    "Torpid",
+    "Deluge"
+   ],
+   "answer": 3,
+   "explanation": "Flood is a synonym of Deluge.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0643",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Spurious - Fearful",
+    "Spurious - Genuine",
+    "Spurious - Condemn",
+    "Spurious - Assist"
+   ],
+   "answer": 1,
+   "explanation": "Only Spurious - Genuine is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0644",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Make a clean breast of - Confess fully",
+    "Make a clean breast of - Something that seems bad but turns out to be good",
+    "Make a clean breast of - Honest and open",
+    "Make a clean breast of - A controversial issue"
+   ],
+   "answer": 0,
+   "explanation": "Only Make a clean breast of - Confess fully is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0645",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where weapons are stored - Ornithologist",
+    "A place where weapons are stored - Abstruse",
+    "A place where weapons are stored - Armoury",
+    "A place where weapons are stored - Atheist"
+   ],
+   "answer": 2,
+   "explanation": "Only A place where weapons are stored - Armoury is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0646",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RAW - Right to Education",
+    "RAW - Research and Analysis Wing",
+    "RAW - Central Statistics Office",
+    "RAW - Human Immunodeficiency Virus"
+   ],
+   "answer": 1,
+   "explanation": "Only RAW - Research and Analysis Wing is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0647",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Togo",
+    "Lesotho",
+    "Ecuador",
+    "Bahamas"
+   ],
+   "answer": 0,
+   "explanation": "CFA Franc is the currency of Togo.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0648",
+   "question": "To which category of elements does Radon belong?",
+   "options": [
+    "Post-transition metal",
+    "Actinide",
+    "Alkali metal",
+    "Noble gas"
+   ],
+   "answer": 3,
+   "explanation": "Radon is classified as a Noble gas.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0649",
+   "question": "Strange is a synonym of which of the following words?",
+   "options": [
+    "Audacious",
+    "Obstinate",
+    "Demise",
+    "Bizarre"
+   ],
+   "answer": 3,
+   "explanation": "Strange is a synonym of Bizarre.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0650",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Elated - Explicit",
+    "Elated - Scarce",
+    "Elated - Verbose",
+    "Elated - Depressed"
+   ],
+   "answer": 3,
+   "explanation": "Only Elated - Depressed is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0651",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Make a clean breast of - Deeply involved",
+    "Make a clean breast of - Punish",
+    "Make a clean breast of - By fair or unfair means",
+    "Make a clean breast of - Confess fully"
+   ],
+   "answer": 3,
+   "explanation": "Only Make a clean breast of - Confess fully is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0652",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where money is coined - Mint",
+    "A place where money is coined - Illiterate",
+    "A place where money is coined - Chauffeur",
+    "A place where money is coined - Omniscient"
+   ],
+   "answer": 0,
+   "explanation": "Only A place where money is coined - Mint is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0653",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CRPF - Council of Scientific and Industrial Research",
+    "CRPF - Computed Tomography",
+    "CRPF - Initial Public Offering",
+    "CRPF - Central Reserve Police Force"
+   ],
+   "answer": 3,
+   "explanation": "Only CRPF - Central Reserve Police Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0654",
+   "question": "The currency Sudanese Pound is used in which country?",
+   "options": [
+    "Sudan",
+    "Qatar",
+    "Venezuela",
+    "Oman"
+   ],
+   "answer": 0,
+   "explanation": "Sudanese Pound is the currency of Sudan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0655",
+   "question": "To which category of elements does Chromium belong?",
+   "options": [
+    "Metalloid",
+    "Transition metal",
+    "Actinide",
+    "Alkali metal"
+   ],
+   "answer": 1,
+   "explanation": "Chromium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0656",
+   "question": "Supreme is a synonym of which of the following words?",
+   "options": [
+    "Mitigate",
+    "Fluctuate",
+    "Eulogy",
+    "Paramount"
+   ],
+   "answer": 3,
+   "explanation": "Supreme is a synonym of Paramount.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0657",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Elated - Flowing",
+    "Elated - Depressed",
+    "Elated - Petty",
+    "Elated - Peaceable"
+   ],
+   "answer": 1,
+   "explanation": "Only Elated - Depressed is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0658",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To move heaven and earth - A comfortable situation",
+    "To move heaven and earth - To make every possible effort",
+    "To move heaven and earth - To win a victory",
+    "To move heaven and earth - By fair or unfair means"
+   ],
+   "answer": 1,
+   "explanation": "Only To move heaven and earth - To make every possible effort is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0659",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where money is coined - Mobocracy",
+    "A place where money is coined - Biographer",
+    "A place where money is coined - Infallible",
+    "A place where money is coined - Mint"
+   ],
+   "answer": 3,
+   "explanation": "Only A place where money is coined - Mint is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0660",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CRPF - Indian Council of Medical Research",
+    "CRPF - Institute of Banking Personnel Selection",
+    "CRPF - Central Reserve Police Force",
+    "CRPF - National Aeronautics and Space Administration"
+   ],
+   "answer": 2,
+   "explanation": "Only CRPF - Central Reserve Police Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0661",
+   "question": "The currency Lebanese Pound is used in which country?",
+   "options": [
+    "Eritrea",
+    "Poland",
+    "Lebanon",
+    "Togo"
+   ],
+   "answer": 2,
+   "explanation": "Lebanese Pound is the currency of Lebanon.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0662",
+   "question": "To which category of elements does Lutetium belong?",
+   "options": [
+    "Metalloid",
+    "Lanthanide",
+    "Transition metal",
+    "Alkali metal"
+   ],
+   "answer": 1,
+   "explanation": "Lutetium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0663",
+   "question": "Justify is a synonym of which of the following words?",
+   "options": [
+    "Vindicate",
+    "Candid",
+    "Tenacious",
+    "Terse"
+   ],
+   "answer": 0,
+   "explanation": "Justify is a synonym of Vindicate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0664",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Inevitable - Increase",
+    "Inevitable - Avoidable",
+    "Inevitable - Concise",
+    "Inevitable - Plenty"
+   ],
+   "answer": 1,
+   "explanation": "Only Inevitable - Avoidable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0665",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To move heaven and earth - To make every possible effort",
+    "To move heaven and earth - An ineffective person or government",
+    "To move heaven and earth - A short-lived sensation",
+    "To move heaven and earth - To struggle without hope of success"
+   ],
+   "answer": 0,
+   "explanation": "Only To move heaven and earth - To make every possible effort is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0666",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A substance that prevents infection - Inevitable",
+    "A substance that prevents infection - Entomologist",
+    "A substance that prevents infection - Pharmacy",
+    "A substance that prevents infection - Antiseptic"
+   ],
+   "answer": 3,
+   "explanation": "Only A substance that prevents infection - Antiseptic is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0667",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IBC - Computed Tomography",
+    "IBC - Regional Rural Bank",
+    "IBC - Insolvency and Bankruptcy Code",
+    "IBC - Fiscal Responsibility and Budget Management"
+   ],
+   "answer": 2,
+   "explanation": "Only IBC - Insolvency and Bankruptcy Code is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0668",
+   "question": "The currency Kyat is used in which country?",
+   "options": [
+    "Myanmar",
+    "Guyana",
+    "Belgium",
+    "Senegal"
+   ],
+   "answer": 0,
+   "explanation": "Kyat is the currency of Myanmar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0669",
+   "question": "To which category of elements does Neptunium belong?",
+   "options": [
+    "Actinide",
+    "Post-transition metal",
+    "Lanthanide",
+    "Transition metal"
+   ],
+   "answer": 0,
+   "explanation": "Neptunium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0670",
+   "question": "Calm is a synonym of which of the following words?",
+   "options": [
+    "Punctilious",
+    "Itinerant",
+    "Lucid",
+    "Placid"
+   ],
+   "answer": 3,
+   "explanation": "Calm is a synonym of Placid.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0671",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Inevitable - Avoidable",
+    "Inevitable - Intensify",
+    "Inevitable - Reticent",
+    "Inevitable - Convict"
+   ],
+   "answer": 0,
+   "explanation": "Only Inevitable - Avoidable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0672",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A gala day - Unfair",
+    "A gala day - To get into trouble",
+    "A gala day - To make a fresh start",
+    "A gala day - A day of festivity"
+   ],
+   "answer": 3,
+   "explanation": "Only A gala day - A day of festivity is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0673",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A substance that prevents infection - Claustrophobic",
+    "A substance that prevents infection - Drunkard",
+    "A substance that prevents infection - Omnivores",
+    "A substance that prevents infection - Antiseptic"
+   ],
+   "answer": 3,
+   "explanation": "Only A substance that prevents infection - Antiseptic is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0674",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IBC - Food Corporation of India",
+    "IBC - Foreign Direct Investment",
+    "IBC - Wholesale Price Index",
+    "IBC - Insolvency and Bankruptcy Code"
+   ],
+   "answer": 3,
+   "explanation": "Only IBC - Insolvency and Bankruptcy Code is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0675",
+   "question": "The currency Yemeni Rial is used in which country?",
+   "options": [
+    "Djibouti",
+    "Yemen",
+    "Eritrea",
+    "Eswatini"
+   ],
+   "answer": 1,
+   "explanation": "Yemeni Rial is the currency of Yemen.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0676",
+   "question": "To which category of elements does Mendelevium belong?",
+   "options": [
+    "Actinide",
+    "Noble gas",
+    "Halogen",
+    "Transition metal"
+   ],
+   "answer": 0,
+   "explanation": "Mendelevium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0677",
+   "question": "Inactive is a synonym of which of the following words?",
+   "options": [
+    "Rebuke",
+    "Stagnant",
+    "Adversity",
+    "Tantamount"
+   ],
+   "answer": 1,
+   "explanation": "Inactive is a synonym of Stagnant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0678",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deluge - Dissatisfied",
+    "Deluge - Extend",
+    "Deluge - Drought",
+    "Deluge - Stingy"
+   ],
+   "answer": 2,
+   "explanation": "Only Deluge - Drought is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0679",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A gala day - Come to the essential point",
+    "A gala day - A day of festivity",
+    "A gala day - To take the risk",
+    "A gala day - To get into trouble"
+   ],
+   "answer": 1,
+   "explanation": "Only A gala day - A day of festivity is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0680",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who talks in his sleep - Biography",
+    "A person who talks in his sleep - Library",
+    "A person who talks in his sleep - Somniloquist",
+    "A person who talks in his sleep - Octogenarian"
+   ],
+   "answer": 2,
+   "explanation": "Only A person who talks in his sleep - Somniloquist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0681",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WTO - Initial Public Offering",
+    "WTO - Defence Research and Development Organisation",
+    "WTO - World Trade Organization",
+    "WTO - Indian Council of Medical Research"
+   ],
+   "answer": 2,
+   "explanation": "Only WTO - World Trade Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0682",
+   "question": "The currency Loti is used in which country?",
+   "options": [
+    "Monaco",
+    "El Salvador",
+    "Lesotho",
+    "Mali"
+   ],
+   "answer": 2,
+   "explanation": "Loti is the currency of Lesotho.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0683",
+   "question": "To which category of elements does Nihonium belong?",
+   "options": [
+    "Post-transition metal",
+    "Actinide",
+    "Alkaline earth metal",
+    "Transition metal"
+   ],
+   "answer": 0,
+   "explanation": "Nihonium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0684",
+   "question": "Trivial is a synonym of which of the following words?",
+   "options": [
+    "Fastidious",
+    "Frivolous",
+    "Fallacy",
+    "Deplete"
+   ],
+   "answer": 1,
+   "explanation": "Trivial is a synonym of Frivolous.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0685",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deluge - Descend",
+    "Deluge - Drought",
+    "Deluge - Fearful",
+    "Deluge - Plentiful"
+   ],
+   "answer": 1,
+   "explanation": "Only Deluge - Drought is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0686",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "An apple of discord - Speak plainly",
+    "An apple of discord - To be involved in everything",
+    "An apple of discord - In good and bad times",
+    "An apple of discord - A cause of quarrel"
+   ],
+   "answer": 3,
+   "explanation": "Only An apple of discord - A cause of quarrel is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0687",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who talks in his sleep - Recluse",
+    "A person who talks in his sleep - Linguist",
+    "A person who talks in his sleep - Somniloquist",
+    "A person who talks in his sleep - Bureaucracy"
+   ],
+   "answer": 2,
+   "explanation": "Only A person who talks in his sleep - Somniloquist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0688",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WTO - World Trade Organization",
+    "WTO - Indian Space Research Organisation",
+    "WTO - Navigation with Indian Constellation",
+    "WTO - All India Council for Technical Education"
+   ],
+   "answer": 0,
+   "explanation": "Only WTO - World Trade Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0689",
+   "question": "The currency Taka is used in which country?",
+   "options": [
+    "Spain",
+    "Bangladesh",
+    "Czech Republic",
+    "Turkmenistan"
+   ],
+   "answer": 1,
+   "explanation": "Taka is the currency of Bangladesh.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0690",
+   "question": "To which category of elements does Polonium belong?",
+   "options": [
+    "Metalloid",
+    "Transition metal",
+    "Lanthanide",
+    "Alkaline earth metal"
+   ],
+   "answer": 0,
+   "explanation": "Polonium is classified as a Metalloid.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0691",
+   "question": "Insignificant is a synonym of which of the following words?",
+   "options": [
+    "Susceptible",
+    "Dogmatic",
+    "Negligible",
+    "Cryptic"
+   ],
+   "answer": 2,
+   "explanation": "Insignificant is a synonym of Negligible.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0692",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Laudable - Wasteful",
+    "Laudable - Blameworthy",
+    "Laudable - Neglect",
+    "Laudable - Unrepentant"
+   ],
+   "answer": 1,
+   "explanation": "Only Laudable - Blameworthy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0693",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "An apple of discord - Deceive",
+    "An apple of discord - A cause of quarrel",
+    "An apple of discord - Make an effort to improve",
+    "An apple of discord - Catch in the act of doing wrong"
+   ],
+   "answer": 1,
+   "explanation": "Only An apple of discord - A cause of quarrel is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0694",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where ships are repaired - Mortuary",
+    "A place where ships are repaired - Dockyard",
+    "A place where ships are repaired - Illiterate",
+    "A place where ships are repaired - Armoury"
+   ],
+   "answer": 1,
+   "explanation": "Only A place where ships are repaired - Dockyard is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0695",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICJ - International Court of Justice",
+    "ICJ - Indo-Tibetan Border Police",
+    "ICJ - International Hockey Federation",
+    "ICJ - National Service Scheme"
+   ],
+   "answer": 0,
+   "explanation": "Only ICJ - International Court of Justice is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0696",
+   "question": "The currency Danish Krone is used in which country?",
+   "options": [
+    "Denmark",
+    "Uganda",
+    "Maldives",
+    "Czech Republic"
+   ],
+   "answer": 0,
+   "explanation": "Danish Krone is the currency of Denmark.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0697",
+   "question": "To which category of elements does Tin belong?",
+   "options": [
+    "Post-transition metal",
+    "Halogen",
+    "Transition metal",
+    "Metalloid"
+   ],
+   "answer": 0,
+   "explanation": "Tin is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0698",
+   "question": "Error is a synonym of which of the following words?",
+   "options": [
+    "Incorrigible",
+    "Dexterity",
+    "Intrinsic",
+    "Fallacy"
+   ],
+   "answer": 3,
+   "explanation": "Error is a synonym of Fallacy.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0699",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Laudable - Respected",
+    "Laudable - Disreputable",
+    "Laudable - Dissatisfied",
+    "Laudable - Blameworthy"
+   ],
+   "answer": 3,
+   "explanation": "Only Laudable - Blameworthy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0700",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fight shy of - To obstruct a plan",
+    "Fight shy of - Be dismissed from a job",
+    "Fight shy of - Avoid",
+    "Fight shy of - A short-lived sensation"
+   ],
+   "answer": 2,
+   "explanation": "Only Fight shy of - Avoid is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0701",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where ships are repaired - Oligarchy",
+    "A place where ships are repaired - Librarian",
+    "A place where ships are repaired - Dockyard",
+    "A place where ships are repaired - Apiary"
+   ],
+   "answer": 2,
+   "explanation": "Only A place where ships are repaired - Dockyard is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0702",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICJ - Net Asset Value",
+    "ICJ - United Nations Environment Programme",
+    "ICJ - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "ICJ - International Court of Justice"
+   ],
+   "answer": 3,
+   "explanation": "Only ICJ - International Court of Justice is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0703",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Nicaragua",
+    "Cyprus",
+    "Afghanistan",
+    "Uzbekistan"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Cyprus.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0704",
+   "question": "To which category of elements does Lead belong?",
    "options": [
     "Actinide",
     "Transition metal",
+    "Lanthanide",
+    "Post-transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Lead is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0705",
+   "question": "Elation is a synonym of which of the following words?",
+   "options": [
+    "Fabricate",
+    "Preposterous",
+    "Euphoria",
+    "Extol"
+   ],
+   "answer": 2,
+   "explanation": "Elation is a synonym of Euphoria.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0706",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Audacious - Hopeful",
+    "Audacious - Disreputable",
+    "Audacious - Wasteful",
+    "Audacious - Timid"
+   ],
+   "answer": 3,
+   "explanation": "Only Audacious - Timid is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0707",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fight shy of - To obstruct a plan",
+    "Fight shy of - In a straight line",
+    "Fight shy of - To seek popular approval",
+    "Fight shy of - Avoid"
+   ],
+   "answer": 3,
+   "explanation": "Only Fight shy of - Avoid is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0708",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Animals that live in groups - Post-mortem",
+    "Animals that live in groups - Theocracy",
+    "Animals that live in groups - Polygamy",
+    "Animals that live in groups - Gregarious"
+   ],
+   "answer": 3,
+   "explanation": "Only Animals that live in groups - Gregarious is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0709",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CPI - Consumer Price Index",
+    "CPI - Unmanned Aerial Vehicle",
+    "CPI - Polar Satellite Launch Vehicle",
+    "CPI - Indian Council of Agricultural Research"
+   ],
+   "answer": 0,
+   "explanation": "Only CPI - Consumer Price Index is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0710",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "South Korea",
+    "San Marino",
+    "Armenia",
+    "Sweden"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of San Marino.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0711",
+   "question": "To which category of elements does Neon belong?",
+   "options": [
+    "Metalloid",
+    "Transition metal",
+    "Actinide",
+    "Noble gas"
+   ],
+   "answer": 3,
+   "explanation": "Neon is classified as a Noble gas.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0712",
+   "question": "Cautious is a synonym of which of the following words?",
+   "options": [
+    "Erudite",
+    "Dogmatic",
+    "Wary",
+    "Falter"
+   ],
+   "answer": 2,
+   "explanation": "Cautious is a synonym of Wary.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0713",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Audacious - Easy",
+    "Audacious - Condemn",
+    "Audacious - Timid",
+    "Audacious - Careless"
+   ],
+   "answer": 2,
+   "explanation": "Only Audacious - Timid is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0714",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Move heaven and earth - Agree completely",
+    "Move heaven and earth - Punish",
+    "Move heaven and earth - A person of no substance",
+    "Move heaven and earth - Make every effort"
+   ],
+   "answer": 3,
+   "explanation": "Only Move heaven and earth - Make every effort is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0715",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Animals that live in groups - Tailor",
+    "Animals that live in groups - Gregarious",
+    "Animals that live in groups - Ascetic",
+    "Animals that live in groups - Endemic"
+   ],
+   "answer": 1,
+   "explanation": "Only Animals that live in groups - Gregarious is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0716",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CPI - Know Your Customer",
+    "CPI - Consumer Price Index",
+    "CPI - Defence Research and Development Organisation",
+    "CPI - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
+   ],
+   "answer": 1,
+   "explanation": "Only CPI - Consumer Price Index is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0717",
+   "question": "The currency Qatari Riyal is used in which country?",
+   "options": [
+    "Qatar",
+    "Uganda",
+    "Burkina Faso",
+    "Niger"
+   ],
+   "answer": 0,
+   "explanation": "Qatari Riyal is the currency of Qatar.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0718",
+   "question": "To which category of elements does Ruthenium belong?",
+   "options": [
+    "Actinide",
     "Noble gas",
+    "Halogen",
+    "Transition metal"
+   ],
+   "answer": 3,
+   "explanation": "Ruthenium is classified as a Transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0719",
+   "question": "Clear is a synonym of which of the following words?",
+   "options": [
+    "Vehement",
+    "Succinct",
+    "Explicit",
+    "Fraudulent"
+   ],
+   "answer": 2,
+   "explanation": "Clear is a synonym of Explicit.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0720",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Acquit - Stingy",
+    "Acquit - Fine",
+    "Acquit - Steady",
+    "Acquit - Convict"
+   ],
+   "answer": 3,
+   "explanation": "Only Acquit - Convict is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0721",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Move heaven and earth - Deliberately and without emotion",
+    "Move heaven and earth - Make money selfishly",
+    "Move heaven and earth - Make every effort",
+    "Move heaven and earth - Secretly"
+   ],
+   "answer": 2,
+   "explanation": "Only Move heaven and earth - Make every effort is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0722",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who does not believe in God - Pharmacy",
+    "One who does not believe in God - Atheist",
+    "One who does not believe in God - Acrophobic",
+    "One who does not believe in God - Zoologist"
+   ],
+   "answer": 1,
+   "explanation": "Only One who does not believe in God - Atheist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0723",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GEO - Institute of Banking Personnel Selection",
+    "GEO - Geostationary Earth Orbit",
+    "GEO - Union Public Service Commission",
+    "GEO - World Meteorological Organization"
+   ],
+   "answer": 1,
+   "explanation": "Only GEO - Geostationary Earth Orbit is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0724",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Mali",
+    "Russia",
+    "Hungary",
+    "Honduras"
+   ],
+   "answer": 0,
+   "explanation": "CFA Franc is the currency of Mali.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0725",
+   "question": "To which category of elements does Thulium belong?",
+   "options": [
+    "Metalloid",
+    "Lanthanide",
+    "Transition metal",
+    "Alkaline earth metal"
+   ],
+   "answer": 1,
+   "explanation": "Thulium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0726",
+   "question": "Reprimand is a synonym of which of the following words?",
+   "options": [
+    "Rebuke",
+    "Spurious",
+    "Perpetual",
+    "Futile"
+   ],
+   "answer": 0,
+   "explanation": "Reprimand is a synonym of Rebuke.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0727",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Acquit - Convict",
+    "Acquit - Pessimistic",
+    "Acquit - Careless",
+    "Acquit - Beneficial"
+   ],
+   "answer": 0,
+   "explanation": "Only Acquit - Convict is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0728",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Null and void - Full details",
+    "Null and void - At the last moment",
+    "Null and void - Unable to speak plainly",
+    "Null and void - Invalid"
+   ],
+   "answer": 3,
+   "explanation": "Only Null and void - Invalid is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0729",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who does not believe in God - Soliloquy",
+    "One who does not believe in God - Atheist",
+    "One who does not believe in God - Dialogue",
+    "One who does not believe in God - Drunkard"
+   ],
+   "answer": 1,
+   "explanation": "Only One who does not believe in God - Atheist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0730",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GEO - Geostationary Earth Orbit",
+    "GEO - Unified Payments Interface",
+    "GEO - Research and Analysis Wing",
+    "GEO - Krishi Vigyan Kendra"
+   ],
+   "answer": 0,
+   "explanation": "Only GEO - Geostationary Earth Orbit is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0731",
+   "question": "The currency Algerian Dinar is used in which country?",
+   "options": [
+    "Qatar",
+    "Algeria",
+    "Djibouti",
+    "Senegal"
+   ],
+   "answer": 1,
+   "explanation": "Algerian Dinar is the currency of Algeria.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0732",
+   "question": "To which category of elements does Radium belong?",
+   "options": [
+    "Transition metal",
+    "Alkaline earth metal",
+    "Non-metal",
+    "Post-transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Radium is classified as a Alkaline earth metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0733",
+   "question": "Beginning is a synonym of which of the following words?",
+   "options": [
+    "Divulge",
+    "Stupendous",
+    "Magnanimous",
+    "Incipient"
+   ],
+   "answer": 3,
+   "explanation": "Beginning is a synonym of Incipient.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0734",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Timid - Petty",
+    "Timid - Respect",
+    "Timid - Bold",
+    "Timid - Praise"
+   ],
+   "answer": 2,
+   "explanation": "Only Timid - Bold is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0735",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Null and void - Invalid",
+    "Null and void - Something easily understood",
+    "Null and void - Act so as to make retreat impossible",
+    "Null and void - Great excitement over trifles"
+   ],
+   "answer": 0,
+   "explanation": "Only Null and void - Invalid is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0736",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A life story written by oneself - Obsolete",
+    "A life story written by oneself - Aquarium",
+    "A life story written by oneself - Theist",
+    "A life story written by oneself - Autobiography"
+   ],
+   "answer": 3,
+   "explanation": "Only A life story written by oneself - Autobiography is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0737",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PSLV - Universal Postal Union",
+    "PSLV - International Organization for Standardization",
+    "PSLV - Polar Satellite Launch Vehicle",
+    "PSLV - International Securities Identification Number"
+   ],
+   "answer": 2,
+   "explanation": "Only PSLV - Polar Satellite Launch Vehicle is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0738",
+   "question": "The currency Dominican Peso is used in which country?",
+   "options": [
+    "Zambia",
+    "Cyprus",
+    "Dominican Republic",
+    "Philippines"
+   ],
+   "answer": 2,
+   "explanation": "Dominican Peso is the currency of Dominican Republic.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0739",
+   "question": "To which category of elements does Silver belong?",
+   "options": [
+    "Halogen",
+    "Transition metal",
+    "Actinide",
     "Metalloid"
    ],
    "answer": 1,
@@ -13144,118 +11104,928 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0876",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0740",
+   "question": "Fearless is a synonym of which of the following words?",
    "options": [
-    "International Migrants Day - 18 December",
-    "World Post Day - 9 October",
-    "Doctors' Day (India) - 1 July",
-    "World Radiography Day - 3 May"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Radiography Day - 3 May is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0877",
-   "question": "Nurture is a synonym of which of the following words?",
-   "options": [
-    "Foster",
-    "Lucrative",
-    "Ratify",
-    "Querulous"
+    "Intrepid",
+    "Paucity",
+    "Esoteric",
+    "Vehement"
    ],
    "answer": 0,
-   "explanation": "Nurture is a synonym of Foster.",
+   "explanation": "Fearless is a synonym of Intrepid.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0878",
+   "id": "gk-misc-p16-0741",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Foment - Suppress",
-    "Foment - Truth",
-    "Foment - Temporary",
-    "Foment - Polite"
+    "Timid - Bold",
+    "Timid - Essential",
+    "Timid - Foolish",
+    "Timid - Verbose"
    ],
    "answer": 0,
-   "explanation": "Only Foment - Suppress is correctly matched.",
+   "explanation": "Only Timid - Bold is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0879",
+   "id": "gk-misc-p16-0742",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Run amuck - Support",
-    "Run amuck - Act wildly",
-    "Run amuck - Most important",
-    "Run amuck - To reverse the proper order"
+    "Hit the nail on the head - Uncomfortable",
+    "Hit the nail on the head - Reveal secret information",
+    "Hit the nail on the head - Remain undecided",
+    "Hit the nail on the head - Do or say the right thing"
    ],
-   "answer": 1,
-   "explanation": "Only Run amuck - Act wildly is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Hit the nail on the head - Do or say the right thing is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0880",
+   "id": "gk-misc-p16-0743",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who cannot read or write - Illiterate",
-    "One who cannot read or write - Mortuary",
-    "One who cannot read or write - Polyglot",
-    "One who cannot read or write - Armoury"
+    "A life story written by oneself - Antibiotic",
+    "A life story written by oneself - Autobiography",
+    "A life story written by oneself - Baker",
+    "A life story written by oneself - Omnipresent"
    ],
-   "answer": 0,
-   "explanation": "Only One who cannot read or write - Illiterate is correctly matched.",
+   "answer": 1,
+   "explanation": "Only A life story written by oneself - Autobiography is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0881",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laboratory - Adolescant",
-    "Laboratory - Scisors",
-    "Laboratory - Labratory",
-    "Laboratory - Yeild"
-   ],
-   "answer": 2,
-   "explanation": "Only Laboratory - Labratory is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0882",
+   "id": "gk-misc-p16-0744",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "SAI - Food and Agriculture Organization",
-    "SAI - Know Your Customer",
-    "SAI - Institute of Banking Personnel Selection",
-    "SAI - Sports Authority of India"
+    "PSLV - International Organization for Standardization",
+    "PSLV - Launch Vehicle Mark 3",
+    "PSLV - Board of Control for Cricket in India",
+    "PSLV - Polar Satellite Launch Vehicle"
    ],
    "answer": 3,
-   "explanation": "Only SAI - Sports Authority of India is correctly matched.",
+   "explanation": "Only PSLV - Polar Satellite Launch Vehicle is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0883",
+   "id": "gk-misc-p16-0745",
+   "question": "The currency Birr is used in which country?",
+   "options": [
+    "Ethiopia",
+    "Tunisia",
+    "Morocco",
+    "North Macedonia"
+   ],
+   "answer": 0,
+   "explanation": "Birr is the currency of Ethiopia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0746",
+   "question": "To which category of elements does Americium belong?",
+   "options": [
+    "Actinide",
+    "Transition metal",
+    "Non-metal",
+    "Alkali metal"
+   ],
+   "answer": 0,
+   "explanation": "Americium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0747",
+   "question": "Odd is a synonym of which of the following words?",
+   "options": [
+    "Uncanny",
+    "Diminish",
+    "Tantamount",
+    "Eccentric"
+   ],
+   "answer": 3,
+   "explanation": "Odd is a synonym of Eccentric.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0748",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extravagant - Praise",
+    "Extravagant - Flowing",
+    "Extravagant - Frugal",
+    "Extravagant - Implicit"
+   ],
+   "answer": 2,
+   "explanation": "Only Extravagant - Frugal is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0749",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hit the nail on the head - Repeat the same point",
+    "Hit the nail on the head - Do or say the right thing",
+    "Hit the nail on the head - A day of festivity",
+    "Hit the nail on the head - In direct opposition to"
+   ],
+   "answer": 1,
+   "explanation": "Only Hit the nail on the head - Do or say the right thing is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0750",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of a human being - Autobiographer",
+    "The murder of a human being - Inaudible",
+    "The murder of a human being - Monarchy",
+    "The murder of a human being - Homicide"
+   ],
+   "answer": 3,
+   "explanation": "Only The murder of a human being - Homicide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0751",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICAR - Indian Council of Agricultural Research",
+    "ICAR - Public Private Partnership",
+    "ICAR - Permanent Account Number",
+    "ICAR - Institute of Banking Personnel Selection"
+   ],
+   "answer": 0,
+   "explanation": "Only ICAR - Indian Council of Agricultural Research is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0752",
+   "question": "The currency Australian Dollar is used in which country?",
+   "options": [
+    "Ethiopia",
+    "Australia",
+    "Liberia",
+    "Montenegro"
+   ],
+   "answer": 1,
+   "explanation": "Australian Dollar is the currency of Australia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0753",
+   "question": "To which category of elements does Chlorine belong?",
+   "options": [
+    "Lanthanide",
+    "Halogen",
+    "Post-transition metal",
+    "Transition metal"
+   ],
+   "answer": 1,
+   "explanation": "Chlorine is classified as a Halogen.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0754",
+   "question": "Similarity is a synonym of which of the following words?",
+   "options": [
+    "Wrath",
+    "Copious",
+    "Dormant",
+    "Analogy"
+   ],
+   "answer": 3,
+   "explanation": "Similarity is a synonym of Analogy.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0755",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extravagant - Order",
+    "Extravagant - Frugal",
+    "Extravagant - Length",
+    "Extravagant - Fearful"
+   ],
+   "answer": 1,
+   "explanation": "Only Extravagant - Frugal is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0756",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To carry the day - To shift responsibility",
+    "To carry the day - To discuss private matters openly",
+    "To carry the day - To win a victory",
+    "To carry the day - Face the main impact"
+   ],
+   "answer": 2,
+   "explanation": "Only To carry the day - To win a victory is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0757",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The murder of a human being - Contagious",
+    "The murder of a human being - Drunkard",
+    "The murder of a human being - Homicide",
+    "The murder of a human being - Zoo"
+   ],
+   "answer": 2,
+   "explanation": "Only The murder of a human being - Homicide is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0758",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICAR - National Human Rights Commission",
+    "ICAR - Know Your Customer",
+    "ICAR - Indian Council of Agricultural Research",
+    "ICAR - Geosynchronous Satellite Launch Vehicle"
+   ],
+   "answer": 2,
+   "explanation": "Only ICAR - Indian Council of Agricultural Research is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0759",
+   "question": "The currency Rand is used in which country?",
+   "options": [
+    "United Kingdom",
+    "South Africa",
+    "Iceland",
+    "Uruguay"
+   ],
+   "answer": 1,
+   "explanation": "Rand is the currency of South Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0760",
+   "question": "To which category of elements does Phosphorus belong?",
+   "options": [
+    "Transition metal",
+    "Non-metal",
+    "Lanthanide",
+    "Noble gas"
+   ],
+   "answer": 1,
+   "explanation": "Phosphorus is classified as a Non-metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0761",
+   "question": "Skilled is a synonym of which of the following words?",
+   "options": [
+    "Proficient",
+    "Elated",
+    "Homogeneous",
+    "Scrupulous"
+   ],
+   "answer": 0,
+   "explanation": "Skilled is a synonym of Proficient.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0762",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Augment - Diminish",
+    "Augment - Significant",
+    "Augment - Stabilise",
+    "Augment - Unruly"
+   ],
+   "answer": 0,
+   "explanation": "Only Augment - Diminish is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0763",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To carry the day - To ignore",
+    "To carry the day - Be the dominant person",
+    "To carry the day - To win a victory",
+    "To carry the day - Reveal a secret"
+   ],
+   "answer": 2,
+   "explanation": "Only To carry the day - To win a victory is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0764",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the human mind - Theocracy",
+    "One who studies the human mind - Psychologist",
+    "One who studies the human mind - Acrophobic",
+    "One who studies the human mind - Autocracy"
+   ],
+   "answer": 1,
+   "explanation": "Only One who studies the human mind - Psychologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0765",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FRBM - Telecom Regulatory Authority of India",
+    "FRBM - Fiscal Responsibility and Budget Management",
+    "FRBM - National Institution for Transforming India",
+    "FRBM - National Council of Educational Research and Training"
+   ],
+   "answer": 1,
+   "explanation": "Only FRBM - Fiscal Responsibility and Budget Management is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0766",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Panama",
+    "Egypt",
+    "Bahrain",
+    "Central African Republic"
+   ],
+   "answer": 3,
+   "explanation": "CFA Franc is the currency of Central African Republic.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0767",
+   "question": "To which category of elements does Samarium belong?",
+   "options": [
+    "Transition metal",
+    "Actinide",
+    "Lanthanide",
+    "Post-transition metal"
+   ],
+   "answer": 2,
+   "explanation": "Samarium is classified as a Lanthanide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0768",
+   "question": "Embodiment is a synonym of which of the following words?",
+   "options": [
+    "Epitome",
+    "Pugnacious",
+    "Foster",
+    "Robust"
+   ],
+   "answer": 0,
+   "explanation": "Embodiment is a synonym of Epitome.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0769",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Augment - Barren",
+    "Augment - Liking",
+    "Augment - Diminish",
+    "Augment - Fruitful"
+   ],
+   "answer": 2,
+   "explanation": "Only Augment - Diminish is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0770",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Give the devil his due - Acknowledge a rival's merits",
+    "Give the devil his due - To be honest",
+    "Give the devil his due - A hidden enemy",
+    "Give the devil his due - Pay too much"
+   ],
+   "answer": 0,
+   "explanation": "Only Give the devil his due - Acknowledge a rival's merits is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0771",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "One who studies the human mind - Blacksmith",
+    "One who studies the human mind - Psychologist",
+    "One who studies the human mind - Polygamy",
+    "One who studies the human mind - Omniscient"
+   ],
+   "answer": 1,
+   "explanation": "Only One who studies the human mind - Psychologist is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0772",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FRBM - Navigation with Indian Constellation",
+    "FRBM - Board of Control for Cricket in India",
+    "FRBM - Fiscal Responsibility and Budget Management",
+    "FRBM - Food and Agriculture Organization"
+   ],
+   "answer": 2,
+   "explanation": "Only FRBM - Fiscal Responsibility and Budget Management is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0773",
    "question": "The currency Euro is used in which country?",
    "options": [
-    "Belarus",
+    "Iran",
+    "Spain",
+    "Brunei",
+    "Brazil"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Spain.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0774",
+   "question": "To which category of elements does Moscovium belong?",
+   "options": [
+    "Post-transition metal",
+    "Transition metal",
+    "Lanthanide",
+    "Noble gas"
+   ],
+   "answer": 0,
+   "explanation": "Moscovium is classified as a Post-transition metal.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0775",
+   "question": "Opponent is a synonym of which of the following words?",
+   "options": [
+    "Adversary",
+    "Novice",
+    "Ephemeral",
+    "Reminisce"
+   ],
+   "answer": 0,
+   "explanation": "Opponent is a synonym of Adversary.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0776",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ostentatious - Avoidable",
+    "Ostentatious - Cruel",
+    "Ostentatious - Modest",
+    "Ostentatious - Dull"
+   ],
+   "answer": 2,
+   "explanation": "Only Ostentatious - Modest is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0777",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Give the devil his due - A selfish motive",
+    "Give the devil his due - To make every possible effort",
+    "Give the devil his due - Listening attentively",
+    "Give the devil his due - Acknowledge a rival's merits"
+   ],
+   "answer": 3,
+   "explanation": "Only Give the devil his due - Acknowledge a rival's merits is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0778",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who works with gold - Carpenter",
+    "A person who works with gold - Aristocracy",
+    "A person who works with gold - Regicide",
+    "A person who works with gold - Goldsmith"
+   ],
+   "answer": 3,
+   "explanation": "Only A person who works with gold - Goldsmith is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0779",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ESI - Telecom Regulatory Authority of India",
+    "ESI - Subscriber Identity Module",
+    "ESI - National Aeronautics and Space Administration",
+    "ESI - Employees' State Insurance"
+   ],
+   "answer": 3,
+   "explanation": "Only ESI - Employees' State Insurance is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0780",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Kazakhstan",
+    "Liberia",
+    "Burkina Faso",
+    "Greece"
+   ],
+   "answer": 3,
+   "explanation": "Euro is the currency of Greece.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0781",
+   "question": "To which category of elements does Berkelium belong?",
+   "options": [
+    "Alkaline earth metal",
+    "Alkali metal",
+    "Transition metal",
+    "Actinide"
+   ],
+   "answer": 3,
+   "explanation": "Berkelium is classified as a Actinide.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0782",
+   "question": "Draw out is a synonym of which of the following words?",
+   "options": [
+    "Superfluous",
+    "Terse",
+    "Hiatus",
+    "Elicit"
+   ],
+   "answer": 3,
+   "explanation": "Draw out is a synonym of Elicit.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0783",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ostentatious - Wealthy",
+    "Ostentatious - Modest",
+    "Ostentatious - Agony",
+    "Ostentatious - Permanent"
+   ],
+   "answer": 1,
+   "explanation": "Only Ostentatious - Modest is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0784",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A hard nut to crack - Miscellaneous items",
+    "A hard nut to crack - A person of no substance",
+    "A hard nut to crack - Full details",
+    "A hard nut to crack - A difficult problem"
+   ],
+   "answer": 3,
+   "explanation": "Only A hard nut to crack - A difficult problem is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0785",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A person who works with gold - Goldsmith",
+    "A person who works with gold - Aquarium",
+    "A person who works with gold - Gregarious",
+    "A person who works with gold - Illiterate"
+   ],
+   "answer": 0,
+   "explanation": "Only A person who works with gold - Goldsmith is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0786",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ESI - Securities and Exchange Board of India",
+    "ESI - Bureau of Indian Standards",
+    "ESI - Reserve Bank of India",
+    "ESI - Employees' State Insurance"
+   ],
+   "answer": 3,
+   "explanation": "Only ESI - Employees' State Insurance is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0787",
+   "question": "The currency Singapore Dollar is used in which country?",
+   "options": [
+    "Venezuela",
+    "Haiti",
+    "Singapore",
+    "Equatorial Guinea"
+   ],
+   "answer": 2,
+   "explanation": "Singapore Dollar is the currency of Singapore.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0788",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "78 - B",
+    "78 - Re",
+    "78 - Pt",
+    "78 - K"
+   ],
+   "answer": 2,
+   "explanation": "Only 78 - Pt is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0789",
+   "question": "Wealthy is a synonym of which of the following words?",
+   "options": [
+    "Opulent",
+    "Deluge",
+    "Cryptic",
+    "Penitent"
+   ],
+   "answer": 0,
+   "explanation": "Wealthy is a synonym of Opulent.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0790",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Wary - Careless",
+    "Wary - Yielding",
+    "Wary - Rare",
+    "Wary - Liking"
+   ],
+   "answer": 0,
+   "explanation": "Only Wary - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0791",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A hard nut to crack - Criticise",
+    "A hard nut to crack - Ill feeling",
+    "A hard nut to crack - Avoid",
+    "A hard nut to crack - A difficult problem"
+   ],
+   "answer": 3,
+   "explanation": "Only A hard nut to crack - A difficult problem is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0792",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where dead bodies are kept - Inaudible",
+    "A place where dead bodies are kept - Misanthrope",
+    "A place where dead bodies are kept - Cobbler",
+    "A place where dead bodies are kept - Mortuary"
+   ],
+   "answer": 3,
+   "explanation": "Only A place where dead bodies are kept - Mortuary is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0793",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMJDY - Polar Satellite Launch Vehicle",
+    "PMJDY - Deoxyribonucleic Acid",
+    "PMJDY - Pradhan Mantri Jan Dhan Yojana",
+    "PMJDY - Common Law Admission Test"
+   ],
+   "answer": 2,
+   "explanation": "Only PMJDY - Pradhan Mantri Jan Dhan Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0794",
+   "question": "The currency Tanzanian Shilling is used in which country?",
+   "options": [
+    "Tanzania",
+    "Croatia",
+    "Maldives",
+    "India"
+   ],
+   "answer": 0,
+   "explanation": "Tanzanian Shilling is the currency of Tanzania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0795",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "78 - La",
+    "78 - Db",
+    "78 - Pt",
+    "78 - Am"
+   ],
+   "answer": 2,
+   "explanation": "Only 78 - Pt is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0796",
+   "question": "Thrifty is a synonym of which of the following words?",
+   "options": [
+    "Enmity",
+    "Frugal",
+    "Contempt",
+    "Capitulate"
+   ],
+   "answer": 1,
+   "explanation": "Thrifty is a synonym of Frugal.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0797",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Wary - Retain",
+    "Wary - Careless",
+    "Wary - Luxurious",
+    "Wary - Inarticulate"
+   ],
+   "answer": 1,
+   "explanation": "Only Wary - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0798",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To be at loggerheads - To exaggerate a small matter",
+    "To be at loggerheads - In bitter enmity",
+    "To be at loggerheads - Be dismissed from a job",
+    "To be at loggerheads - To be in conflict"
+   ],
+   "answer": 3,
+   "explanation": "Only To be at loggerheads - To be in conflict is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0799",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A place where dead bodies are kept - Somniloquist",
+    "A place where dead bodies are kept - Mortuary",
+    "A place where dead bodies are kept - Centenarian",
+    "A place where dead bodies are kept - Mobocracy"
+   ],
+   "answer": 1,
+   "explanation": "Only A place where dead bodies are kept - Mortuary is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0800",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PMJDY - Public Distribution System",
+    "PMJDY - United Nations Development Programme",
+    "PMJDY - Magnetic Ink Character Recognition",
+    "PMJDY - Pradhan Mantri Jan Dhan Yojana"
+   ],
+   "answer": 3,
+   "explanation": "Only PMJDY - Pradhan Mantri Jan Dhan Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0801",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Sierra Leone",
     "Portugal",
-    "Sweden",
-    "Nepal"
+    "Seychelles",
+    "Australia"
    ],
    "answer": 1,
    "explanation": "Euro is the currency of Portugal.",
@@ -13264,448 +12034,448 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0884",
-   "question": "To which category of elements does Copper belong?",
+   "id": "gk-misc-p16-0802",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Transition metal",
-    "Lanthanide",
-    "Post-transition metal",
-    "Halogen"
+    "80 - Hg",
+    "80 - Pu",
+    "80 - Ne",
+    "80 - Fe"
    ],
    "answer": 0,
-   "explanation": "Copper is classified as a Transition metal.",
+   "explanation": "Only 80 - Hg is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0885",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0803",
+   "question": "Exhaust is a synonym of which of the following words?",
    "options": [
-    "National Technology Day (India) - 11 May",
-    "World Energy Conservation Day - 14 December",
-    "International Tea Day - 21 May",
-    "World Toilet Day - 3 May"
-   ],
-   "answer": 3,
-   "explanation": "The pair World Toilet Day - 3 May is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0886",
-   "question": "Forsake is a synonym of which of the following words?",
-   "options": [
-    "Abandon",
-    "Resilient",
-    "Inevitable",
-    "Indict"
+    "Deplete",
+    "Audacious",
+    "Inclination",
+    "Conspicuous"
    ],
    "answer": 0,
-   "explanation": "Forsake is a synonym of Abandon.",
+   "explanation": "Exhaust is a synonym of Deplete.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0887",
+   "id": "gk-misc-p16-0804",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Notorious - Active",
-    "Notorious - Respected",
-    "Notorious - Enthusiasm",
-    "Notorious - Generosity"
+    "Tedious - Interesting",
+    "Tedious - Acquired",
+    "Tedious - Biased",
+    "Tedious - Birth"
    ],
-   "answer": 1,
-   "explanation": "Only Notorious - Respected is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Tedious - Interesting is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0888",
+   "id": "gk-misc-p16-0805",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Run amuck - Deliberately and without emotion",
-    "Run amuck - Act wildly",
-    "Run amuck - Act in defiance of",
-    "Run amuck - Take a subordinate role"
+    "To be at loggerheads - Do things in the wrong order",
+    "To be at loggerheads - Extremely happy",
+    "To be at loggerheads - Lose self-control",
+    "To be at loggerheads - To be in conflict"
    ],
-   "answer": 1,
-   "explanation": "Only Run amuck - Act wildly is correctly matched.",
+   "answer": 3,
+   "explanation": "Only To be at loggerheads - To be in conflict is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0889",
+   "id": "gk-misc-p16-0806",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who is a source of annoyance - Oligarchy",
-    "A person who is a source of annoyance - Nuisance",
-    "A person who is a source of annoyance - Pessimist",
-    "A person who is a source of annoyance - Apiary"
+    "One who can use both hands equally well - Ambidextrous",
+    "One who can use both hands equally well - Extempore",
+    "One who can use both hands equally well - Omnipresent",
+    "One who can use both hands equally well - Drunkard"
    ],
-   "answer": 1,
-   "explanation": "Only A person who is a source of annoyance - Nuisance is correctly matched.",
+   "answer": 0,
+   "explanation": "Only One who can use both hands equally well - Ambidextrous is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0890",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Desperate - Desparate",
-    "Desperate - Sufficent",
-    "Desperate - Immediat",
-    "Desperate - Sophistocated"
-   ],
-   "answer": 0,
-   "explanation": "Only Desperate - Desparate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0891",
+   "id": "gk-misc-p16-0807",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "ICC cricket - Know Your Customer",
-    "ICC cricket - International Cricket Council",
-    "ICC cricket - Magnetic Resonance Imaging",
-    "ICC cricket - National Cadet Corps"
+    "UNDP - United Nations Development Programme",
+    "UNDP - Indian Space Research Organisation",
+    "UNDP - Unified Payments Interface",
+    "UNDP - Organisation for Economic Co-operation and Development"
    ],
-   "answer": 1,
-   "explanation": "Only ICC cricket - International Cricket Council is correctly matched.",
+   "answer": 0,
+   "explanation": "Only UNDP - United Nations Development Programme is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0892",
-   "question": "The currency Ngultrum is used in which country?",
+   "id": "gk-misc-p16-0808",
+   "question": "The currency Euro is used in which country?",
    "options": [
-    "Germany",
-    "Belarus",
-    "Bhutan",
-    "Mongolia"
+    "Indonesia",
+    "New Zealand",
+    "Monaco",
+    "Mauritania"
    ],
    "answer": 2,
-   "explanation": "Ngultrum is the currency of Bhutan.",
+   "explanation": "Euro is the currency of Monaco.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0893",
-   "question": "To which category of elements does Magnesium belong?",
+   "id": "gk-misc-p16-0809",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Alkaline earth metal",
-    "Actinide",
-    "Post-transition metal",
-    "Transition metal"
+    "80 - Hg",
+    "80 - Rh",
+    "80 - B",
+    "80 - Hf"
    ],
    "answer": 0,
-   "explanation": "Magnesium is classified as a Alkaline earth metal.",
+   "explanation": "Only 80 - Hg is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0894",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0810",
+   "question": "Sociable is a synonym of which of the following words?",
    "options": [
-    "International Students' Day - 7 April",
-    "National Voters' Day (India) - 25 January",
-    "National Energy Conservation Day (India) - 14 December",
-    "World Animal Day - 4 October"
+    "Levity",
+    "Castigate",
+    "Assiduous",
+    "Gregarious"
    ],
-   "answer": 0,
-   "explanation": "The pair International Students' Day - 7 April is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0895",
-   "question": "Harmful is a synonym of which of the following words?",
-   "options": [
-    "Detrimental",
-    "Resilient",
-    "Falter",
-    "Incessant"
-   ],
-   "answer": 0,
-   "explanation": "Harmful is a synonym of Detrimental.",
+   "answer": 3,
+   "explanation": "Sociable is a synonym of Gregarious.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0896",
+   "id": "gk-misc-p16-0811",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Notorious - Luxurious",
-    "Notorious - Blameworthy",
-    "Notorious - Lengthy",
-    "Notorious - Respected"
+    "Tedious - Light",
+    "Tedious - Avoidable",
+    "Tedious - Evasive",
+    "Tedious - Interesting"
    ],
    "answer": 3,
-   "explanation": "Only Notorious - Respected is correctly matched.",
+   "explanation": "Only Tedious - Interesting is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0897",
+   "id": "gk-misc-p16-0812",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Hit the nail on the head - Do or say the right thing",
-    "Hit the nail on the head - To ask someone to leave",
-    "Hit the nail on the head - Convey a great deal",
-    "Hit the nail on the head - A cause of quarrel"
+    "Hang fire - Deliberately and without emotion",
+    "Hang fire - Fail or be defeated",
+    "Hang fire - Relatives",
+    "Hang fire - Remain undecided"
    ],
-   "answer": 0,
-   "explanation": "Only Hit the nail on the head - Do or say the right thing is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Hang fire - Remain undecided is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0898",
+   "id": "gk-misc-p16-0813",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who is a source of annoyance - Theocracy",
-    "A person who is a source of annoyance - Perennials",
-    "A person who is a source of annoyance - Polygamy",
-    "A person who is a source of annoyance - Nuisance"
+    "One who can use both hands equally well - Chauvinism",
+    "One who can use both hands equally well - Matricide",
+    "One who can use both hands equally well - Hermit",
+    "One who can use both hands equally well - Ambidextrous"
    ],
    "answer": 3,
-   "explanation": "Only A person who is a source of annoyance - Nuisance is correctly matched.",
+   "explanation": "Only One who can use both hands equally well - Ambidextrous is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0899",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Desperate - Relevent",
-    "Desperate - Desparate",
-    "Desperate - Sophistocated",
-    "Desperate - Forth"
-   ],
-   "answer": 1,
-   "explanation": "Only Desperate - Desparate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0900",
+   "id": "gk-misc-p16-0814",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "ICC cricket - International Organization for Standardization",
-    "ICC cricket - International Monetary Fund",
-    "ICC cricket - International Cricket Council",
-    "ICC cricket - Telecom Regulatory Authority of India"
+    "UNDP - Alternating Current",
+    "UNDP - United Nations Development Programme",
+    "UNDP - Krishi Vigyan Kendra",
+    "UNDP - Indian Institute of Management"
    ],
-   "answer": 2,
-   "explanation": "Only ICC cricket - International Cricket Council is correctly matched.",
+   "answer": 1,
+   "explanation": "Only UNDP - United Nations Development Programme is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0901",
-   "question": "The currency Ringgit is used in which country?",
+   "id": "gk-misc-p16-0815",
+   "question": "The currency Euro is used in which country?",
    "options": [
-    "Malaysia",
-    "Angola",
-    "Burkina Faso",
-    "Democratic Republic of the Congo"
+    "Senegal",
+    "Austria",
+    "Cambodia",
+    "South Africa"
    ],
-   "answer": 0,
-   "explanation": "Ringgit is the currency of Malaysia.",
+   "answer": 1,
+   "explanation": "Euro is the currency of Austria.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0902",
-   "question": "To which category of elements does Molybdenum belong?",
+   "id": "gk-misc-p16-0816",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Lanthanide",
-    "Non-metal",
-    "Noble gas",
-    "Transition metal"
+    "40 - Ts",
+    "40 - Zr",
+    "40 - Mc",
+    "40 - Hf"
    ],
-   "answer": 3,
-   "explanation": "Molybdenum is classified as a Transition metal.",
+   "answer": 1,
+   "explanation": "Only 40 - Zr is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0903",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0817",
+   "question": "Possible is a synonym of which of the following words?",
    "options": [
-    "International Mountain Day - 11 December",
-    "Republic Day (India) - 26 January",
-    "World Rivers Day - fourth Sunday of September",
-    "World Milk Day - 19 August"
+    "Impartial",
+    "Foster",
+    "Feasible",
+    "Esoteric"
    ],
-   "answer": 3,
-   "explanation": "The pair World Milk Day - 19 August is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0904",
-   "question": "Propriety is a synonym of which of the following words?",
-   "options": [
-    "Destitute",
-    "Decorum",
-    "Quandary",
-    "Assiduous"
-   ],
-   "answer": 1,
-   "explanation": "Propriety is a synonym of Decorum.",
+   "answer": 2,
+   "explanation": "Possible is a synonym of Feasible.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0905",
+   "id": "gk-misc-p16-0818",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Famine - Order",
-    "Famine - Rare",
-    "Famine - Secure",
-    "Famine - Plenty"
+    "Paucity - Irresolute",
+    "Paucity - Truth",
+    "Paucity - Expert",
+    "Paucity - Abundance"
    ],
    "answer": 3,
-   "explanation": "Only Famine - Plenty is correctly matched.",
+   "explanation": "Only Paucity - Abundance is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0906",
+   "id": "gk-misc-p16-0819",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Hit the nail on the head - To obstruct a plan",
-    "Hit the nail on the head - Become known",
-    "Hit the nail on the head - Do or say the right thing",
-    "Hit the nail on the head - Great excitement over trifles"
+    "Hang fire - Remain undecided",
+    "Hang fire - A decision cannot be changed",
+    "Hang fire - Spoil a plan",
+    "Hang fire - To be involved in everything"
    ],
-   "answer": 2,
-   "explanation": "Only Hit the nail on the head - Do or say the right thing is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Hang fire - Remain undecided is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0907",
+   "id": "gk-misc-p16-0820",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who takes care of books in a library - Ascetic",
-    "A person who takes care of books in a library - Epitaph",
-    "A person who takes care of books in a library - Librarian",
-    "A person who takes care of books in a library - Tailor"
+    "Animals that eat only plants - Panacea",
+    "Animals that eat only plants - Polyandry",
+    "Animals that eat only plants - Herbivores",
+    "Animals that eat only plants - Extempore"
    ],
    "answer": 2,
-   "explanation": "Only A person who takes care of books in a library - Librarian is correctly matched.",
+   "explanation": "Only Animals that eat only plants - Herbivores is correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0908",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Abundance - Explaination",
-    "Abundance - Wellcome",
-    "Abundance - Abundence",
-    "Abundance - Untill"
-   ],
-   "answer": 2,
-   "explanation": "Only Abundance - Abundence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0909",
+   "id": "gk-misc-p16-0821",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "NIT - National Institute of Technology",
-    "NIT - Real Time Gross Settlement",
-    "NIT - National Eligibility Test",
-    "NIT - Food and Agriculture Organization"
+    "NATO - Employees' State Insurance",
+    "NATO - Shanghai Cooperation Organisation",
+    "NATO - National Service Scheme",
+    "NATO - North Atlantic Treaty Organization"
    ],
-   "answer": 0,
-   "explanation": "Only NIT - National Institute of Technology is correctly matched.",
+   "answer": 3,
+   "explanation": "Only NATO - North Atlantic Treaty Organization is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0910",
-   "question": "The currency US Dollar is used in which country?",
+   "id": "gk-misc-p16-0822",
+   "question": "The currency Tala is used in which country?",
    "options": [
-    "El Salvador",
-    "Seychelles",
-    "Namibia",
-    "Latvia"
+    "Thailand",
+    "Bangladesh",
+    "Cambodia",
+    "Samoa"
    ],
-   "answer": 0,
-   "explanation": "US Dollar is the currency of El Salvador.",
+   "answer": 3,
+   "explanation": "Tala is the currency of Samoa.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0911",
-   "question": "To which category of elements does Krypton belong?",
+   "id": "gk-misc-p16-0823",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Post-transition metal",
-    "Halogen",
-    "Noble gas",
-    "Transition metal"
+    "40 - Ag",
+    "40 - Zr",
+    "40 - Rf",
+    "40 - Mn"
    ],
-   "answer": 2,
-   "explanation": "Krypton is classified as a Noble gas.",
+   "answer": 1,
+   "explanation": "Only 40 - Zr is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0912",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0824",
+   "question": "Changeable is a synonym of which of the following words?",
    "options": [
-    "United Nations Day - 24 October",
-    "World Ozone Day - 16 September",
-    "Independence Day (India) - 15 August",
-    "World Oceans Day - 28 July"
+    "Fickle",
+    "Erudite",
+    "Repudiate",
+    "Corroborate"
    ],
-   "answer": 3,
-   "explanation": "The pair World Oceans Day - 28 July is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 0,
+   "explanation": "Changeable is a synonym of Fickle.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0825",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Paucity - Generosity",
+    "Paucity - Length",
+    "Paucity - Abundance",
+    "Paucity - Insufficient"
+   ],
+   "answer": 2,
+   "explanation": "Only Paucity - Abundance is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0913",
+   "id": "gk-misc-p16-0826",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Call a spade a spade - Act in defiance of",
+    "Call a spade a spade - Speak plainly",
+    "Call a spade a spade - A law no longer observed",
+    "Call a spade a spade - To be kept waiting"
+   ],
+   "answer": 1,
+   "explanation": "Only Call a spade a spade - Speak plainly is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0827",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Animals that eat only plants - Herbivores",
+    "Animals that eat only plants - Contagious",
+    "Animals that eat only plants - Bureaucracy",
+    "Animals that eat only plants - Polygamy"
+   ],
+   "answer": 0,
+   "explanation": "Only Animals that eat only plants - Herbivores is correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0828",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NATO - International Space Station",
+    "NATO - Wholesale Price Index",
+    "NATO - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "NATO - North Atlantic Treaty Organization"
+   ],
+   "answer": 3,
+   "explanation": "Only NATO - North Atlantic Treaty Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0829",
+   "question": "The currency Lempira is used in which country?",
+   "options": [
+    "Samoa",
+    "India",
+    "Ghana",
+    "Honduras"
+   ],
+   "answer": 3,
+   "explanation": "Lempira is the currency of Honduras.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0830",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "68 - He",
+    "68 - Ag",
+    "68 - Er",
+    "68 - Nh"
+   ],
+   "answer": 2,
+   "explanation": "Only 68 - Er is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0831",
    "question": "Pliable is a synonym of which of the following words?",
    "options": [
     "Malleable",
-    "Penchant",
-    "Clandestine",
-    "Fastidious"
+    "Egregious",
+    "Opulent",
+    "Obsolete"
    ],
    "answer": 0,
    "explanation": "Pliable is a synonym of Malleable.",
@@ -13714,47 +12484,1277 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0914",
+   "id": "gk-misc-p16-0832",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Famine - Lengthy",
-    "Famine - Restless",
-    "Famine - Implausible",
-    "Famine - Plenty"
+    "Transient - Luxurious",
+    "Transient - Calm",
+    "Transient - Permanent",
+    "Transient - Improve"
    ],
-   "answer": 3,
-   "explanation": "Only Famine - Plenty is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Transient - Permanent is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0915",
+   "id": "gk-misc-p16-0833",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "In the nick of time - Lose self-control",
-    "In the nick of time - In a great hurry",
-    "In the nick of time - Bear the consequences",
-    "In the nick of time - Just in time"
+    "Call a spade a spade - Speak plainly",
+    "Call a spade a spade - Begin a conversation",
+    "Call a spade a spade - Reveal secret information",
+    "Call a spade a spade - Do things in the wrong order"
    ],
-   "answer": 3,
-   "explanation": "Only In the nick of time - Just in time is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Call a spade a spade - Speak plainly is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0834",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who works with wood - Carpenter",
+    "One who loves books - Septuagenarian",
+    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who loves books - Septuagenarian is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0835",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ESA - Central Board of Indirect Taxes and Customs",
+    "ESA - National Institution for Transforming India",
+    "ESA - European Space Agency",
+    "ESA - Athletics track and field club naming"
+   ],
+   "answer": 2,
+   "explanation": "Only ESA - European Space Agency is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0836",
+   "question": "The currency Jordanian Dinar is used in which country?",
+   "options": [
+    "Turkmenistan",
+    "Germany",
+    "Jordan",
+    "Papua New Guinea"
+   ],
+   "answer": 2,
+   "explanation": "Jordanian Dinar is the currency of Jordan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0837",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "68 - Hg",
+    "68 - Th",
+    "68 - Er",
+    "68 - Pm"
+   ],
+   "answer": 2,
+   "explanation": "Only 68 - Er is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0838",
+   "question": "Opinionated is a synonym of which of the following words?",
+   "options": [
+    "Dogmatic",
+    "Voracious",
+    "Laudable",
+    "Fallacy"
+   ],
+   "answer": 0,
+   "explanation": "Opinionated is a synonym of Dogmatic.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0839",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Transient - Permanent",
+    "Transient - Open",
+    "Transient - Extravagant",
+    "Transient - Order"
+   ],
+   "answer": 0,
+   "explanation": "Only Transient - Permanent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0840",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bite the dust - A disreputable member of a family",
+    "Bite the dust - One's nature cannot be changed",
+    "Bite the dust - Remain undecided",
+    "Bite the dust - Fail or be defeated"
+   ],
+   "answer": 3,
+   "explanation": "Only Bite the dust - Fail or be defeated is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0841",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where fishes are kept - Aquarium",
+    "A person who guides tourists - Guide",
+    "A person who works with gold - Anarchy",
+    "One who is between sixty and seventy years old - Sexagenarian"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who works with gold - Anarchy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0842",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ESA - European Space Agency",
+    "ESA - Research and Analysis Wing",
+    "ESA - National Investigation Agency",
+    "ESA - Association of South East Asian Nations"
+   ],
+   "answer": 0,
+   "explanation": "Only ESA - European Space Agency is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0843",
+   "question": "The currency Surinamese Dollar is used in which country?",
+   "options": [
+    "Suriname",
+    "Cyprus",
+    "Uruguay",
+    "Papua New Guinea"
+   ],
+   "answer": 0,
+   "explanation": "Surinamese Dollar is the currency of Suriname.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0844",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "2 - He",
+    "2 - Es",
+    "2 - Au",
+    "2 - Zr"
+   ],
+   "answer": 0,
+   "explanation": "Only 2 - He is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0845",
+   "question": "Weak is a synonym of which of the following words?",
+   "options": [
+    "Languid",
+    "Venerable",
+    "Stringent",
+    "Emaciated"
+   ],
+   "answer": 0,
+   "explanation": "Weak is a synonym of Languid.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0846",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Volatile - Assist",
+    "Volatile - Stable",
+    "Volatile - Rare",
+    "Volatile - Lengthy"
+   ],
+   "answer": 1,
+   "explanation": "Only Volatile - Stable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0847",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bite the dust - With great success",
+    "Bite the dust - Deliberately delaying",
+    "Bite the dust - Fail or be defeated",
+    "Bite the dust - Cowardly"
+   ],
+   "answer": 2,
+   "explanation": "Only Bite the dust - Fail or be defeated is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0848",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A substance that prevents infection - Acrophobic",
+    "One who lives a simple life without possessions - Recluse",
+    "One who is all powerful - Omnipotent",
+    "One who drinks too much alcohol - Drunkard"
+   ],
+   "answer": 0,
+   "explanation": "The pair A substance that prevents infection - Acrophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0849",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CT - Computed Tomography",
+    "CT - Shanghai Cooperation Organisation",
+    "CT - Reserve Bank of India",
+    "CT - Polar Satellite Launch Vehicle"
+   ],
+   "answer": 0,
+   "explanation": "Only CT - Computed Tomography is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0850",
+   "question": "The currency Solomon Islands Dollar is used in which country?",
+   "options": [
+    "Solomon Islands",
+    "Cuba",
+    "Spain",
+    "Angola"
+   ],
+   "answer": 0,
+   "explanation": "Solomon Islands Dollar is the currency of Solomon Islands.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0851",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "2 - Gd",
+    "2 - He",
+    "2 - U",
+    "2 - Ti"
+   ],
+   "answer": 1,
+   "explanation": "Only 2 - He is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0852",
+   "question": "Huge is a synonym of which of the following words?",
+   "options": [
+    "Servile",
+    "Meagre",
+    "Inveterate",
+    "Immense"
+   ],
+   "answer": 3,
+   "explanation": "Huge is a synonym of Immense.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0853",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Volatile - Energetic",
+    "Volatile - Stable",
+    "Volatile - Apathetic",
+    "Volatile - Agitation"
+   ],
+   "answer": 1,
+   "explanation": "Only Volatile - Stable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0854",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Come to light - Spoil a plan",
+    "Come to light - Become known",
+    "Come to light - Insincere grief",
+    "Come to light - Ill feeling"
+   ],
+   "answer": 1,
+   "explanation": "Only Come to light - Become known is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0855",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who cannot be imitated - Inimitable",
+    "The practice of having many husbands - Polyandry",
+    "A medicine that kills bacteria - Antibiotic",
+    "An examination of a dead body - Matricide"
+   ],
+   "answer": 3,
+   "explanation": "The pair An examination of a dead body - Matricide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0856",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CT - Foreign Portfolio Investment",
+    "CT - Net Asset Value",
+    "CT - Asian Infrastructure Investment Bank",
+    "CT - Computed Tomography"
+   ],
+   "answer": 3,
+   "explanation": "Only CT - Computed Tomography is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0857",
+   "question": "The currency Dram is used in which country?",
+   "options": [
+    "Andorra",
+    "Zambia",
+    "Armenia",
+    "Vietnam"
+   ],
+   "answer": 2,
+   "explanation": "Dram is the currency of Armenia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0858",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "19 - K",
+    "19 - Fr",
+    "19 - Ho",
+    "19 - As"
+   ],
+   "answer": 0,
+   "explanation": "Only 19 - K is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0859",
+   "question": "Habitual is a synonym of which of the following words?",
+   "options": [
+    "Verbose",
+    "Preposterous",
+    "Docile",
+    "Inveterate"
+   ],
+   "answer": 3,
+   "explanation": "Habitual is a synonym of Inveterate.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0860",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Nefarious - Convict",
+    "Nefarious - Timid",
+    "Nefarious - Reputable",
+    "Nefarious - Virtuous"
+   ],
+   "answer": 3,
+   "explanation": "Only Nefarious - Virtuous is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0861",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Come to light - Punish",
+    "Come to light - A person who can do many things but is expert at none",
+    "Come to light - Face the main impact",
+    "Come to light - Become known"
+   ],
+   "answer": 3,
+   "explanation": "Only Come to light - Become known is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0862",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who cannot be heard - Inaudible",
+    "A person who works with wood - Carpenter",
+    "A medicine that reduces pain - Insolvent",
+    "Government by officials - Bureaucracy"
+   ],
+   "answer": 2,
+   "explanation": "The pair A medicine that reduces pain - Insolvent is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0863",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NITI - National Institution for Transforming India",
+    "NITI - Electrocardiogram",
+    "NITI - Deoxyribonucleic Acid",
+    "NITI - Securities and Exchange Board of India"
+   ],
+   "answer": 0,
+   "explanation": "Only NITI - National Institution for Transforming India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0864",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Eritrea",
+    "North Macedonia",
+    "Sierra Leone",
+    "Italy"
+   ],
+   "answer": 3,
+   "explanation": "Euro is the currency of Italy.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0865",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "19 - K",
+    "19 - Se",
+    "19 - Fm",
+    "19 - Ds"
+   ],
+   "answer": 0,
+   "explanation": "Only 19 - K is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0866",
+   "question": "Wasteful is a synonym of which of the following words?",
+   "options": [
+    "Ratify",
+    "Extravagant",
+    "Obsolete",
+    "Surreptitious"
+   ],
+   "answer": 1,
+   "explanation": "Wasteful is a synonym of Extravagant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0867",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Nefarious - Dull",
+    "Nefarious - Fearful",
+    "Nefarious - Respected",
+    "Nefarious - Virtuous"
+   ],
+   "answer": 3,
+   "explanation": "Only Nefarious - Virtuous is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0868",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rain cats and dogs - Lose one's temper suddenly",
+    "Rain cats and dogs - A very difficult task",
+    "Rain cats and dogs - Rain heavily",
+    "Rain cats and dogs - Deceive"
+   ],
+   "answer": 2,
+   "explanation": "Only Rain cats and dogs - Rain heavily is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0869",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who works with iron - Blacksmith",
+    "One who studies the weather - Meteorologist",
+    "One who talks too much - Infallible",
+    "A substance that destroys germs - Disinfectant"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who talks too much - Infallible is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0870",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NITI - Sports Authority of India",
+    "NITI - National Institution for Transforming India",
+    "NITI - Asian Development Bank",
+    "NITI - One Time Password"
+   ],
+   "answer": 1,
+   "explanation": "Only NITI - National Institution for Transforming India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0871",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Seychelles",
+    "Malaysia",
+    "Ireland",
+    "Qatar"
+   ],
+   "answer": 2,
+   "explanation": "Euro is the currency of Ireland.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0872",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "102 - Ag",
+    "102 - Kr",
+    "102 - Pt",
+    "102 - No"
+   ],
+   "answer": 3,
+   "explanation": "Only 102 - No is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0873",
+   "question": "Decrease is a synonym of which of the following words?",
+   "options": [
+    "Diminish",
+    "Deference",
+    "Foster",
+    "Falter"
+   ],
+   "answer": 0,
+   "explanation": "Decrease is a synonym of Diminish.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0874",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Clandestine - Replenish",
+    "Clandestine - Order",
+    "Clandestine - Open",
+    "Clandestine - Bold"
+   ],
+   "answer": 2,
+   "explanation": "Only Clandestine - Open is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0875",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rain cats and dogs - Rain heavily",
+    "Rain cats and dogs - A very difficult task",
+    "Rain cats and dogs - To lament what cannot be undone",
+    "Rain cats and dogs - Avoid"
+   ],
+   "answer": 0,
+   "explanation": "Only Rain cats and dogs - Rain heavily is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0876",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who repairs shoes - Cobbler",
+    "One who studies the stars - Astronomer",
+    "A speech made without preparation - Aquarium",
+    "One who eats human flesh - Cannibal"
+   ],
+   "answer": 2,
+   "explanation": "The pair A speech made without preparation - Aquarium is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0877",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FDI - Foreign Direct Investment",
+    "FDI - Unique Identification Authority of India",
+    "FDI - International Securities Identification Number",
+    "FDI - Group of Twenty major economies"
+   ],
+   "answer": 0,
+   "explanation": "Only FDI - Foreign Direct Investment is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0878",
+   "question": "The currency Chilean Peso is used in which country?",
+   "options": [
+    "Chile",
+    "Ireland",
+    "Ecuador",
+    "Burundi"
+   ],
+   "answer": 0,
+   "explanation": "Chilean Peso is the currency of Chile.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0879",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "102 - Tl",
+    "102 - Rg",
+    "102 - No",
+    "102 - Dy"
+   ],
+   "answer": 2,
+   "explanation": "Only 102 - No is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0880",
+   "question": "Lavish is a synonym of which of the following words?",
+   "options": [
+    "Paramount",
+    "Diminish",
+    "Meticulous",
+    "Sumptuous"
+   ],
+   "answer": 3,
+   "explanation": "Lavish is a synonym of Sumptuous.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0881",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Clandestine - Open",
+    "Clandestine - Contradict",
+    "Clandestine - Unrepentant",
+    "Clandestine - Concealed"
+   ],
+   "answer": 0,
+   "explanation": "Only Clandestine - Open is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0882",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bag and baggage - Speak plainly",
+    "Bag and baggage - To lament what cannot be undone",
+    "Bag and baggage - With all one's belongings",
+    "Bag and baggage - A person without influence"
+   ],
+   "answer": 2,
+   "explanation": "Only Bag and baggage - With all one's belongings is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0883",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Rule by a mob - Mobocracy",
+    "Plants that live for one season - Somnambulist",
+    "A person who walks in his sleep - Somnambulist",
+    "A place where books are kept - Library"
+   ],
+   "answer": 1,
+   "explanation": "The pair Plants that live for one season - Somnambulist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0884",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FDI - Foreign Direct Investment",
+    "FDI - Adenosine Triphosphate",
+    "FDI - Electrocardiogram",
+    "FDI - Pradhan Mantri Fasal Bima Yojana"
+   ],
+   "answer": 0,
+   "explanation": "Only FDI - Foreign Direct Investment is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0885",
+   "question": "The currency Turkish Lira is used in which country?",
+   "options": [
+    "Australia",
+    "Somalia",
+    "Turkey",
+    "Tunisia"
+   ],
+   "answer": 2,
+   "explanation": "Turkish Lira is the currency of Turkey.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0886",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "54 - Am",
+    "54 - Ti",
+    "54 - B",
+    "54 - Xe"
+   ],
+   "answer": 3,
+   "explanation": "Only 54 - Xe is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0887",
+   "question": "Rude is a synonym of which of the following words?",
+   "options": [
+    "Diligent",
+    "Turbulent",
+    "Frivolous",
+    "Insolent"
+   ],
+   "answer": 3,
+   "explanation": "Rude is a synonym of Insolent.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0888",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tranquil - Sufficient",
+    "Tranquil - Restless",
+    "Tranquil - Convict",
+    "Tranquil - Sorrowful"
+   ],
+   "answer": 1,
+   "explanation": "Only Tranquil - Restless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0889",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bag and baggage - A very difficult task",
+    "Bag and baggage - Do a pointless thing",
+    "Bag and baggage - With all one's belongings",
+    "Bag and baggage - Very rarely"
+   ],
+   "answer": 2,
+   "explanation": "Only Bag and baggage - With all one's belongings is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0890",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Words with the same meaning - Synonyms",
+    "One who studies the human mind - Psychologist",
+    "One who cannot be corrected - Incorrigible",
+    "Government by the wealthy - Omnipotent"
+   ],
+   "answer": 3,
+   "explanation": "The pair Government by the wealthy - Omnipotent is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0891",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GST - Goods and Services Tax",
+    "GST - International Monetary Fund",
+    "GST - Personal Identification Number",
+    "GST - Indian Standards Institution"
+   ],
+   "answer": 0,
+   "explanation": "Only GST - Goods and Services Tax is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0892",
+   "question": "The currency Guyanese Dollar is used in which country?",
+   "options": [
+    "Philippines",
+    "Monaco",
+    "Seychelles",
+    "Guyana"
+   ],
+   "answer": 3,
+   "explanation": "Guyanese Dollar is the currency of Guyana.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0893",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "54 - Th",
+    "54 - Am",
+    "54 - Ra",
+    "54 - Xe"
+   ],
+   "answer": 3,
+   "explanation": "Only 54 - Xe is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0894",
+   "question": "Make poor is a synonym of which of the following words?",
+   "options": [
+    "Languid",
+    "Docile",
+    "Alleviate",
+    "Impoverish"
+   ],
+   "answer": 3,
+   "explanation": "Make poor is a synonym of Impoverish.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0895",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tranquil - Evasive",
+    "Tranquil - Wealthy",
+    "Tranquil - Reticent",
+    "Tranquil - Restless"
+   ],
+   "answer": 3,
+   "explanation": "Only Tranquil - Restless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0896",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Baker's dozen - Occasionally",
+    "Baker's dozen - Thirteen",
+    "Baker's dozen - A disreputable member of a family",
+    "Baker's dozen - Act wildly"
+   ],
+   "answer": 1,
+   "explanation": "Only Baker's dozen - Thirteen is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0897",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A conversation between two people - Dialogue",
+    "A person who works with wood - Carpenter",
+    "One who studies the origin of words - Etymologist",
+    "A place where weapons are stored - Chauffeur"
+   ],
+   "answer": 3,
+   "explanation": "The pair A place where weapons are stored - Chauffeur is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0898",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GST - Micro, Small and Medium Enterprises",
+    "GST - Goods and Services Tax",
+    "GST - Magnetic Resonance Imaging",
+    "GST - National Stock Exchange"
+   ],
+   "answer": 1,
+   "explanation": "Only GST - Goods and Services Tax is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0899",
+   "question": "The currency Lilangeni is used in which country?",
+   "options": [
+    "Lithuania",
+    "Eswatini",
+    "Nicaragua",
+    "Philippines"
+   ],
+   "answer": 1,
+   "explanation": "Lilangeni is the currency of Eswatini.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0900",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "39 - Br",
+    "39 - Pm",
+    "39 - Y",
+    "39 - Ba"
+   ],
+   "answer": 2,
+   "explanation": "Only 39 - Y is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0901",
+   "question": "Frivolous is a synonym of which of the following words?",
+   "options": [
+    "Itinerant",
+    "Idiosyncrasy",
+    "Flippant",
+    "Affable"
+   ],
+   "answer": 2,
+   "explanation": "Frivolous is a synonym of Flippant.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0902",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Scrupulous - Seriousness",
+    "Scrupulous - Unscrupulous",
+    "Scrupulous - Safety",
+    "Scrupulous - Frequent"
+   ],
+   "answer": 1,
+   "explanation": "Only Scrupulous - Unscrupulous is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0903",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Baker's dozen - A constant source of trouble",
+    "Baker's dozen - Extremely happy",
+    "Baker's dozen - Talk without coming to the point",
+    "Baker's dozen - Thirteen"
+   ],
+   "answer": 3,
+   "explanation": "Only Baker's dozen - Thirteen is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0904",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The murder of one's mother - Matricide",
+    "Government by a small group of people - Oligarchy",
+    "One who never makes a mistake - Botanist",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who never makes a mistake - Botanist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0905",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BRICS - Tuberculosis",
+    "BRICS - Brazil, Russia, India, China and South Africa",
+    "BRICS - Insurance Regulatory and Development Authority of India",
+    "BRICS - International Atomic Energy Agency"
+   ],
+   "answer": 1,
+   "explanation": "Only BRICS - Brazil, Russia, India, China and South Africa is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0906",
+   "question": "The currency Renminbi is used in which country?",
+   "options": [
+    "Belgium",
+    "Hungary",
+    "Seychelles",
+    "China"
+   ],
+   "answer": 3,
+   "explanation": "Renminbi is the currency of China.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0907",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "39 - As",
+    "39 - Ti",
+    "39 - Og",
+    "39 - Y"
+   ],
+   "answer": 3,
+   "explanation": "Only 39 - Y is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0908",
+   "question": "Equivalent is a synonym of which of the following words?",
+   "options": [
+    "Delineate",
+    "Anarchy",
+    "Tantamount",
+    "Uphold"
+   ],
+   "answer": 2,
+   "explanation": "Equivalent is a synonym of Tantamount.",
+   "topic": "Synonyms",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0909",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Scrupulous - Unscrupulous",
+    "Scrupulous - Foolish",
+    "Scrupulous - Agitation",
+    "Scrupulous - Descend"
+   ],
+   "answer": 0,
+   "explanation": "Only Scrupulous - Unscrupulous is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0910",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "To see red - To become very angry",
+    "To see red - Most important",
+    "To see red - To take the risk",
+    "To see red - To ask someone to leave"
+   ],
+   "answer": 0,
+   "explanation": "Only To see red - To become very angry is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0911",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is no longer in use - Obsolete",
+    "A person who writes about his own life - Autobiographer",
+    "A person who makes and sells bread - Infallible",
+    "One who does not know how to read and write - Illiterate"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who makes and sells bread - Infallible is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0912",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BRICS - National Security Guard",
+    "BRICS - Sashastra Seema Bal",
+    "BRICS - Brazil, Russia, India, China and South Africa",
+    "BRICS - Athletics track and field club naming"
+   ],
+   "answer": 2,
+   "explanation": "Only BRICS - Brazil, Russia, India, China and South Africa is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0913",
+   "question": "The currency Bolivar is used in which country?",
+   "options": [
+    "Venezuela",
+    "China",
+    "Hungary",
+    "Poland"
+   ],
+   "answer": 0,
+   "explanation": "Bolivar is the currency of Venezuela.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0914",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "63 - Eu",
+    "63 - Be",
+    "63 - Rg",
+    "63 - Tc"
+   ],
+   "answer": 0,
+   "explanation": "Only 63 - Eu is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0915",
+   "question": "Concise is a synonym of which of the following words?",
+   "options": [
+    "Adversary",
+    "Gregarious",
+    "Succinct",
+    "Perpetual"
+   ],
+   "answer": 2,
+   "explanation": "Concise is a synonym of Succinct.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0916",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who takes care of books in a library - Zoologist",
-    "A person who takes care of books in a library - Librarian",
-    "A person who takes care of books in a library - Acrophobic",
-    "A person who takes care of books in a library - Autobiography"
+    "Lucid - Humble",
+    "Lucid - Confusing",
+    "Lucid - Cowardly",
+    "Lucid - Begin"
    ],
    "answer": 1,
-   "explanation": "Only A person who takes care of books in a library - Librarian is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Lucid - Confusing is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13762,88 +13762,88 @@
    "id": "gk-misc-p16-0917",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Abundance - Priviledge",
-    "Abundance - Abundence",
-    "Abundance - Eigth",
-    "Abundance - Appropraite"
+    "To see red - Support",
+    "To see red - Confess fully",
+    "To see red - A very difficult task",
+    "To see red - To become very angry"
    ],
-   "answer": 1,
-   "explanation": "Only Abundance - Abundence is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "Only To see red - To become very angry is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0918",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "NIT - National Aeronautics and Space Administration",
-    "NIT - Research and Analysis Wing",
-    "NIT - Geostationary Earth Orbit",
-    "NIT - National Institute of Technology"
+    "Something that can be easily broken - Fragile",
+    "A place of perfect happiness - Utopia",
+    "Animals that live in groups - Theocracy",
+    "A person who is an expert in a field - Connoisseur"
    ],
-   "answer": 3,
-   "explanation": "Only NIT - National Institute of Technology is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 2,
+   "explanation": "The pair Animals that live in groups - Theocracy is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0919",
-   "question": "The currency Singapore Dollar is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Singapore",
-    "Turkmenistan",
-    "Ecuador",
-    "Djibouti"
+    "CLAT - Common Law Admission Test",
+    "CLAT - Bureau of Indian Standards",
+    "CLAT - United Nations Children's Fund",
+    "CLAT - Securities and Exchange Board of India"
    ],
    "answer": 0,
-   "explanation": "Singapore Dollar is the currency of Singapore.",
-   "topic": "Countries, Capitals and Currencies",
+   "explanation": "Only CLAT - Common Law Admission Test is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0920",
-   "question": "To which category of elements does Aluminium belong?",
+   "question": "The currency Swedish Krona is used in which country?",
    "options": [
-    "Lanthanide",
-    "Post-transition metal",
-    "Transition metal",
-    "Alkaline earth metal"
+    "Sweden",
+    "Mauritius",
+    "Fiji",
+    "Sierra Leone"
    ],
-   "answer": 1,
-   "explanation": "Aluminium is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
+   "answer": 0,
+   "explanation": "Swedish Krona is the currency of Sweden.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0921",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "World Population Day - 11 July",
-    "World No Tobacco Day - 31 May",
-    "International Day of the World's Indigenous Peoples - 9 August",
-    "World Animal Day - 21 November"
+    "63 - Te",
+    "63 - U",
+    "63 - Eu",
+    "63 - Tm"
    ],
-   "answer": 3,
-   "explanation": "The pair World Animal Day - 21 November is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 2,
+   "explanation": "Only 63 - Eu is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0922",
-   "question": "Rebuke is a synonym of which of the following words?",
+   "question": "Dilemma is a synonym of which of the following words?",
    "options": [
-    "Reprimand",
-    "Perpetual",
-    "Surreptitious",
-    "Plausible"
+    "Extol",
+    "Wrath",
+    "Quandary",
+    "Bizarre"
    ],
-   "answer": 0,
-   "explanation": "Rebuke is a synonym of Reprimand.",
+   "answer": 2,
+   "explanation": "Dilemma is a synonym of Quandary.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
@@ -13852,13 +13852,13 @@
    "id": "gk-misc-p16-0923",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Augment - Diminish",
-    "Augment - Frugal",
-    "Augment - Energetic",
-    "Augment - Intensify"
+    "Lucid - Decide",
+    "Lucid - Seriousness",
+    "Lucid - Confusing",
+    "Lucid - Suppress"
    ],
-   "answer": 0,
-   "explanation": "Only Augment - Diminish is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Lucid - Confusing is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
@@ -13867,419 +13867,419 @@
    "id": "gk-misc-p16-0924",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "In the nick of time - To get into trouble",
-    "In the nick of time - To exaggerate a small matter",
-    "In the nick of time - Support",
-    "In the nick of time - Just in time"
+    "Flesh and blood - Deceive",
+    "Flesh and blood - Human nature",
+    "Flesh and blood - Permanently",
+    "Flesh and blood - To waste time"
    ],
-   "answer": 3,
-   "explanation": "Only In the nick of time - Just in time is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Flesh and blood - Human nature is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0925",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who hates mankind - Dialogue",
-    "One who hates mankind - Misanthrope",
-    "One who hates mankind - Drunkard",
-    "One who hates mankind - Genocide"
+    "One who does not care about food or comfort - Ascetic",
+    "A person who works with wood - Bureaucracy",
+    "One who knows everything - Omniscient",
+    "A place where dead bodies are kept - Mortuary"
    ],
    "answer": 1,
-   "explanation": "Only One who hates mankind - Misanthrope is correctly matched.",
+   "explanation": "The pair A person who works with wood - Bureaucracy is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0926",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Apparent - Bicycal",
-    "Apparent - Apparant",
-    "Apparent - Calender",
-    "Apparent - Appearence"
+    "CLAT - International Monetary Fund",
+    "CLAT - Foreign Direct Investment",
+    "CLAT - Magnetic Resonance Imaging",
+    "CLAT - Common Law Admission Test"
    ],
-   "answer": 1,
-   "explanation": "Only Apparent - Apparant is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "Only CLAT - Common Law Admission Test is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0927",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "The currency Libyan Dinar is used in which country?",
    "options": [
-    "CERN - Bureau of Indian Standards",
-    "CERN - Pradhan Mantri Jan Dhan Yojana",
-    "CERN - European Organization for Nuclear Research",
-    "CERN - Council of Scientific and Industrial Research"
+    "Libya",
+    "Ukraine",
+    "Iraq",
+    "Pakistan"
    ],
-   "answer": 2,
-   "explanation": "Only CERN - European Organization for Nuclear Research is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "Libyan Dinar is the currency of Libya.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0928",
-   "question": "The currency Tala is used in which country?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Samoa",
-    "Armenia",
-    "Costa Rica",
-    "Bosnia and Herzegovina"
+    "86 - Sb",
+    "86 - Fe",
+    "86 - Rn",
+    "86 - Cu"
    ],
-   "answer": 0,
-   "explanation": "Tala is the currency of Samoa.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "Only 86 - Rn is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0929",
-   "question": "To which category of elements does Yttrium belong?",
+   "question": "Forceful is a synonym of which of the following words?",
    "options": [
-    "Lanthanide",
-    "Post-transition metal",
-    "Non-metal",
-    "Transition metal"
+    "Eloquent",
+    "Forbearance",
+    "Vehement",
+    "Ominous"
    ],
-   "answer": 3,
-   "explanation": "Yttrium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "answer": 2,
+   "explanation": "Forceful is a synonym of Vehement.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0930",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "International Migrants Day - 18 December",
-    "International Day of Peace - 28 February",
-    "World Television Day - 21 November",
-    "World Tourism Day - 27 September"
+    "Eloquent - Fine",
+    "Eloquent - Convict",
+    "Eloquent - Dull",
+    "Eloquent - Inarticulate"
    ],
-   "answer": 1,
-   "explanation": "The pair International Day of Peace - 28 February is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 3,
+   "explanation": "Only Eloquent - Inarticulate is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0931",
-   "question": "Frank is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Salient",
-    "Candid",
-    "Foment",
-    "Immense"
+    "Flesh and blood - Human nature",
+    "Flesh and blood - A futile search",
+    "Flesh and blood - Make money selfishly",
+    "Flesh and blood - Unable to speak plainly"
    ],
-   "answer": 1,
-   "explanation": "Frank is a synonym of Candid.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "Only Flesh and blood - Human nature is correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0932",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Augment - Convict",
-    "Augment - Enthusiasm",
-    "Augment - Barren",
-    "Augment - Diminish"
+    "One who loves collecting stamps - Philatelist",
+    "One who loves collecting coins - Numismatist",
+    "A person who is an expert in a field - Bureaucracy",
+    "One who does not know how to read and write - Illiterate"
    ],
-   "answer": 3,
-   "explanation": "Only Augment - Diminish is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "The pair A person who is an expert in a field - Bureaucracy is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0933",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To let the grass grow under one's feet - Full details",
-    "To let the grass grow under one's feet - Something easily understood",
-    "To let the grass grow under one's feet - To waste time",
-    "To let the grass grow under one's feet - Permanently"
-   ],
-   "answer": 2,
-   "explanation": "Only To let the grass grow under one's feet - To waste time is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0934",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who hates mankind - Misanthrope",
-    "One who hates mankind - Omnivores",
-    "One who hates mankind - Obsolete",
-    "One who hates mankind - Theist"
-   ],
-   "answer": 0,
-   "explanation": "Only One who hates mankind - Misanthrope is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0935",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Apparent - Goverment",
-    "Apparent - Wellcome",
-    "Apparent - Independance",
-    "Apparent - Apparant"
-   ],
-   "answer": 3,
-   "explanation": "Only Apparent - Apparant is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0936",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "CERN - Polar Satellite Launch Vehicle",
-    "CERN - European Organization for Nuclear Research",
-    "CERN - Central Reserve Police Force",
-    "CERN - National Bank for Agriculture and Rural Development"
+    "CACP - Closed Circuit Television",
+    "CACP - Know Your Customer",
+    "CACP - Krishi Vigyan Kendra",
+    "CACP - Commission for Agricultural Costs and Prices"
    ],
-   "answer": 1,
-   "explanation": "Only CERN - European Organization for Nuclear Research is correctly matched.",
+   "answer": 3,
+   "explanation": "Only CACP - Commission for Agricultural Costs and Prices is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0937",
-   "question": "The currency Swedish Krona is used in which country?",
+   "id": "gk-misc-p16-0934",
+   "question": "The currency Kwanza is used in which country?",
    "options": [
-    "Fiji",
-    "Sweden",
-    "Portugal",
-    "Eritrea"
+    "Angola",
+    "Bangladesh",
+    "Gambia",
+    "Monaco"
    ],
-   "answer": 1,
-   "explanation": "Swedish Krona is the currency of Sweden.",
+   "answer": 0,
+   "explanation": "Kwanza is the currency of Angola.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0938",
-   "question": "To which category of elements does Iodine belong?",
+   "id": "gk-misc-p16-0935",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Transition metal",
-    "Halogen",
-    "Noble gas",
-    "Actinide"
+    "86 - Ta",
+    "86 - S",
+    "86 - Am",
+    "86 - Rn"
    ],
-   "answer": 1,
-   "explanation": "Iodine is classified as a Halogen.",
+   "answer": 3,
+   "explanation": "Only 86 - Rn is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0939",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0936",
+   "question": "Stop is a synonym of which of the following words?",
    "options": [
-    "National Energy Conservation Day (India) - 14 December",
-    "World Energy Conservation Day - 14 December",
-    "International Mother Earth Day - 8 March",
-    "World First Aid Day - second Saturday of September"
+    "Dexterity",
+    "Intrinsic",
+    "Cease",
+    "Discern"
    ],
    "answer": 2,
-   "explanation": "The pair International Mother Earth Day - 8 March is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0940",
-   "question": "Respected is a synonym of which of the following words?",
-   "options": [
-    "Venerable",
-    "Disdain",
-    "Somnolent",
-    "Tantamount"
-   ],
-   "answer": 0,
-   "explanation": "Respected is a synonym of Venerable.",
+   "explanation": "Stop is a synonym of Cease.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0941",
+   "id": "gk-misc-p16-0937",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Recalcitrant - Dull",
-    "Recalcitrant - Intermittent",
-    "Recalcitrant - Cowardice",
-    "Recalcitrant - Obedient"
+    "Eloquent - Inarticulate",
+    "Eloquent - Stingy",
+    "Eloquent - Neglect",
+    "Eloquent - Foolish"
    ],
-   "answer": 3,
-   "explanation": "Only Recalcitrant - Obedient is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Eloquent - Inarticulate is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0942",
+   "id": "gk-misc-p16-0938",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "To let the grass grow under one's feet - With great success",
-    "To let the grass grow under one's feet - To waste time",
-    "To let the grass grow under one's feet - A decision cannot be changed",
-    "To let the grass grow under one's feet - A weak point"
+    "Stick to one's guns - Think before acting",
+    "Stick to one's guns - A day of festivity",
+    "Stick to one's guns - Talk without coming to the point",
+    "Stick to one's guns - Refuse to change one's stand"
    ],
-   "answer": 1,
-   "explanation": "Only To let the grass grow under one's feet - To waste time is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Stick to one's guns - Refuse to change one's stand is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0943",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p16-0939",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is more than one hundred years old - Omnipresent",
-    "One who is more than one hundred years old - Centenarian",
-    "One who is more than one hundred years old - Baker",
-    "One who is more than one hundred years old - Antibiotic"
+    "A disease that spreads by contact - Contagious",
+    "A place where weapons are stored - Armoury",
+    "A person who talks in his sleep - Somniloquist",
+    "One who cannot be imitated - Guide"
    ],
-   "answer": 1,
-   "explanation": "Only One who is more than one hundred years old - Centenarian is correctly matched.",
+   "answer": 3,
+   "explanation": "The pair One who cannot be imitated - Guide is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0940",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CACP - International Monetary Fund",
+    "CACP - Defence Research and Development Organisation",
+    "CACP - Commission for Agricultural Costs and Prices",
+    "CACP - One Time Password"
+   ],
+   "answer": 2,
+   "explanation": "Only CACP - Commission for Agricultural Costs and Prices is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0941",
+   "question": "The currency Somoni is used in which country?",
+   "options": [
+    "Tajikistan",
+    "South Africa",
+    "New Zealand",
+    "Togo"
+   ],
+   "answer": 0,
+   "explanation": "Somoni is the currency of Tajikistan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0942",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "111 - Rg",
+    "111 - S",
+    "111 - Cu",
+    "111 - W"
+   ],
+   "answer": 0,
+   "explanation": "Only 111 - Rg is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0943",
+   "question": "Lawlessness is a synonym of which of the following words?",
+   "options": [
+    "Uncanny",
+    "Preposterous",
+    "Complacent",
+    "Anarchy"
+   ],
+   "answer": 3,
+   "explanation": "Lawlessness is a synonym of Anarchy.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0944",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Writing - Hapiness",
-    "Writing - Sophistocated",
-    "Writing - Writting",
-    "Writing - Publically"
+    "Latent - Manifest",
+    "Latent - Obedient",
+    "Latent - Concealed",
+    "Latent - Acquired"
    ],
-   "answer": 2,
-   "explanation": "Only Writing - Writting is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only Latent - Manifest is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0945",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "ESI - Organization of the Petroleum Exporting Countries",
-    "ESI - Public Distribution System",
-    "ESI - Employees' State Insurance",
-    "ESI - Association of Mutual Funds in India"
+    "Stick to one's guns - Catch in the act of doing wrong",
+    "Stick to one's guns - Refuse to change one's stand",
+    "Stick to one's guns - Exaggerated speech",
+    "Stick to one's guns - Absence without permission"
    ],
-   "answer": 2,
-   "explanation": "Only ESI - Employees' State Insurance is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "Only Stick to one's guns - Refuse to change one's stand is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0946",
-   "question": "The currency Uruguayan Peso is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Uruguay",
-    "Albania",
-    "Sierra Leone",
-    "Ghana"
+    "Animals that eat only flesh - Carnivores",
+    "One who has an unreasonable fear of strangers - Xenophobic",
+    "A strong dislike for foreigners - Xenophobia",
+    "One who studies insects - Edible"
    ],
-   "answer": 0,
-   "explanation": "Uruguayan Peso is the currency of Uruguay.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 3,
+   "explanation": "The pair One who studies insects - Edible is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0947",
-   "question": "To which category of elements does Mendelevium belong?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Noble gas",
-    "Actinide",
-    "Transition metal",
-    "Non-metal"
+    "GNP - Initial Public Offering",
+    "GNP - National Aeronautics and Space Administration",
+    "GNP - Index of Industrial Production",
+    "GNP - Gross National Product"
    ],
-   "answer": 1,
-   "explanation": "Mendelevium is classified as a Actinide.",
-   "topic": "Periodic Table",
+   "answer": 3,
+   "explanation": "Only GNP - Gross National Product is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0948",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "The currency Lev is used in which country?",
    "options": [
-    "National Technology Day (India) - 11 May",
-    "World Bee Day - 20 May",
-    "International Day of Democracy - 11 October",
-    "International Jazz Day - 30 April"
+    "Bulgaria",
+    "Turkmenistan",
+    "New Zealand",
+    "Canada"
    ],
-   "answer": 2,
-   "explanation": "The pair International Day of Democracy - 11 October is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 0,
+   "explanation": "Lev is the currency of Bulgaria.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0949",
-   "question": "Dangerous is a synonym of which of the following words?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Hazardous",
-    "Bewilder",
-    "Tranquil",
-    "Anarchy"
+    "111 - N",
+    "111 - Mc",
+    "111 - Er",
+    "111 - Rg"
    ],
-   "answer": 0,
-   "explanation": "Dangerous is a synonym of Hazardous.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 3,
+   "explanation": "Only 111 - Rg is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0950",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Obscure is a synonym of which of the following words?",
    "options": [
-    "Recalcitrant - Alert",
-    "Recalcitrant - Bold",
-    "Recalcitrant - Concealed",
-    "Recalcitrant - Obedient"
+    "Debacle",
+    "Esoteric",
+    "Stringent",
+    "Venerable"
    ],
-   "answer": 3,
-   "explanation": "Only Recalcitrant - Obedient is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
+   "answer": 1,
+   "explanation": "Obscure is a synonym of Esoteric.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0951",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "By hook or by crook - With all one's belongings",
-    "By hook or by crook - A selfish motive",
-    "By hook or by crook - Deliberately and without emotion",
-    "By hook or by crook - By fair or unfair means"
+    "Latent - Agreement",
+    "Latent - Pessimistic",
+    "Latent - Conventional",
+    "Latent - Manifest"
    ],
    "answer": 3,
-   "explanation": "Only By hook or by crook - By fair or unfair means is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "explanation": "Only Latent - Manifest is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14287,29 +14287,29 @@
    "id": "gk-misc-p16-0952",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who is more than one hundred years old - Autobiographer",
-    "One who is more than one hundred years old - Inaudible",
-    "One who is more than one hundred years old - Monarchy",
-    "One who is more than one hundred years old - Centenarian"
+    "To bell the cat - To struggle without hope of success",
+    "To bell the cat - To take the risk",
+    "To bell the cat - Help in a difficult period",
+    "To bell the cat - To be kept waiting"
    ],
-   "answer": 3,
-   "explanation": "Only One who is more than one hundred years old - Centenarian is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "Only To bell the cat - To take the risk is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0953",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Writing - Quanity",
-    "Writing - Enviroment",
-    "Writing - Appearence",
-    "Writing - Writting"
+    "Animals that live both on land and in water - Amphibians",
+    "One who looks at the dark side of things - Pessimist",
+    "A person who talks in his sleep - Autocracy",
+    "One who studies insects - Entomologist"
    ],
-   "answer": 3,
-   "explanation": "Only Writing - Writting is correctly matched.",
-   "topic": "Spellings",
+   "answer": 2,
+   "explanation": "The pair A person who talks in his sleep - Autocracy is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
@@ -14317,254 +14317,254 @@
    "id": "gk-misc-p16-0954",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "ESI - Employees' State Insurance",
-    "ESI - Indian Space Research Organisation",
-    "ESI - International Securities Identification Number",
-    "ESI - Universal Postal Union"
+    "GNP - Gross National Product",
+    "GNP - Net National Product",
+    "GNP - National Stock Exchange",
+    "GNP - National Eligibility Test"
    ],
    "answer": 0,
-   "explanation": "Only ESI - Employees' State Insurance is correctly matched.",
+   "explanation": "Only GNP - Gross National Product is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0955",
-   "question": "The currency Boliviano is used in which country?",
+   "question": "The currency Argentine Peso is used in which country?",
    "options": [
-    "Spain",
-    "Bolivia",
-    "Jordan",
-    "Qatar"
+    "Costa Rica",
+    "Dominican Republic",
+    "Argentina",
+    "Eritrea"
    ],
-   "answer": 1,
-   "explanation": "Boliviano is the currency of Bolivia.",
+   "answer": 2,
+   "explanation": "Argentine Peso is the currency of Argentina.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0956",
-   "question": "To which category of elements does Erbium belong?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Halogen",
-    "Post-transition metal",
-    "Alkali metal",
-    "Lanthanide"
+    "47 - Ts",
+    "47 - Ag",
+    "47 - Ir",
+    "47 - Pt"
    ],
-   "answer": 3,
-   "explanation": "Erbium is classified as a Lanthanide.",
+   "answer": 1,
+   "explanation": "Only 47 - Ag is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0957",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Support is a synonym of which of the following words?",
    "options": [
-    "World Photography Day - 19 August",
-    "World Diabetes Day - 14 November",
-    "National Energy Conservation Day (India) - 14 December",
-    "World Osteoporosis Day - 8 June"
+    "Eulogy",
+    "Prominent",
+    "Uphold",
+    "Laudable"
    ],
-   "answer": 3,
-   "explanation": "The pair World Osteoporosis Day - 8 June is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
+   "answer": 2,
+   "explanation": "Support is a synonym of Uphold.",
+   "topic": "Synonyms",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0958",
-   "question": "Changeable is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Dogmatic",
-    "Fickle",
-    "Munificent",
-    "Inveterate"
+    "Onerous - Foolish",
+    "Onerous - Retain",
+    "Onerous - Light",
+    "Onerous - Inconspicuous"
    ],
-   "answer": 1,
-   "explanation": "Changeable is a synonym of Fickle.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Only Onerous - Light is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0959",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Arduous - Cruel",
-    "Arduous - Lenient",
-    "Arduous - Counterfeit",
-    "Arduous - Easy"
+    "To bell the cat - To take the risk",
+    "To bell the cat - Act in defiance of",
+    "To bell the cat - Begin a conversation",
+    "To bell the cat - Make an effort to improve"
    ],
-   "answer": 3,
-   "explanation": "Only Arduous - Easy is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "Only To bell the cat - To take the risk is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0960",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "By hook or by crook - Suspect something wrong",
-    "By hook or by crook - By fair or unfair means",
-    "By hook or by crook - Make money selfishly",
-    "By hook or by crook - Take a subordinate role"
+    "Government by officials - Bureaucracy",
+    "One who studies insects - Entomologist",
+    "A place where money is coined - Mint",
+    "Government by the nobility - Fratricide"
    ],
-   "answer": 1,
-   "explanation": "Only By hook or by crook - By fair or unfair means is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 3,
+   "explanation": "The pair Government by the nobility - Fratricide is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0961",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who is between sixty and seventy years old - Contagious",
-    "One who is between sixty and seventy years old - Drunkard",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "One who is between sixty and seventy years old - Zoo"
-   ],
-   "answer": 2,
-   "explanation": "Only One who is between sixty and seventy years old - Sexagenarian is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0962",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Hundred - Supercede",
-    "Hundred - Sieze",
-    "Hundred - Curtesy",
-    "Hundred - Hunderd"
-   ],
-   "answer": 3,
-   "explanation": "Only Hundred - Hunderd is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0963",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "NCERT - National Council of Educational Research and Training",
-    "NCERT - Gross National Product",
-    "NCERT - Jan Dhan, Aadhaar and Mobile",
-    "NCERT - Krishi Vigyan Kendra"
+    "IFSC - Indian Financial System Code",
+    "IFSC - International Maritime Organization",
+    "IFSC - Pradhan Mantri Fasal Bima Yojana",
+    "IFSC - Dematerialised account for shares"
    ],
    "answer": 0,
-   "explanation": "Only NCERT - National Council of Educational Research and Training is correctly matched.",
+   "explanation": "Only IFSC - Indian Financial System Code is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0964",
-   "question": "The currency CFA Franc is used in which country?",
+   "id": "gk-misc-p16-0962",
+   "question": "The currency Bahamian Dollar is used in which country?",
    "options": [
-    "Samoa",
-    "Syria",
-    "Togo",
-    "Zimbabwe"
+    "Lesotho",
+    "Bahamas",
+    "Italy",
+    "Suriname"
    ],
-   "answer": 2,
-   "explanation": "CFA Franc is the currency of Togo.",
+   "answer": 1,
+   "explanation": "Bahamian Dollar is the currency of Bahamas.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0965",
-   "question": "To which category of elements does Hydrogen belong?",
+   "id": "gk-misc-p16-0963",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Non-metal",
-    "Transition metal",
-    "Lanthanide",
-    "Alkali metal"
+    "47 - Cu",
+    "47 - Am",
+    "47 - Ag",
+    "47 - Pb"
    ],
-   "answer": 0,
-   "explanation": "Hydrogen is classified as a Non-metal.",
+   "answer": 2,
+   "explanation": "Only 47 - Ag is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0966",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0964",
+   "question": "Peaceful is a synonym of which of the following words?",
    "options": [
-    "International Asteroid Day - 25 January",
-    "Doctors' Day (India) - 1 July",
-    "World Radio Day - 13 February",
-    "World Nature Conservation Day - 28 July"
-   ],
-   "answer": 0,
-   "explanation": "The pair International Asteroid Day - 25 January is not correctly matched.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0967",
-   "question": "Thorough is a synonym of which of the following words?",
-   "options": [
-    "Preposterous",
-    "Malleable",
-    "Torpid",
-    "Exhaustive"
+    "Reticent",
+    "Discreet",
+    "Condone",
+    "Tranquil"
    ],
    "answer": 3,
-   "explanation": "Thorough is a synonym of Exhaustive.",
+   "explanation": "Peaceful is a synonym of Tranquil.",
    "topic": "Synonyms",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0968",
+   "id": "gk-misc-p16-0965",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Arduous - Enthusiasm",
-    "Arduous - Easy",
-    "Arduous - Concealed",
-    "Arduous - Condemn"
+    "Onerous - Distant",
+    "Onerous - Conventional",
+    "Onerous - Accept",
+    "Onerous - Light"
    ],
-   "answer": 1,
-   "explanation": "Only Arduous - Easy is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Onerous - Light is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0969",
+   "id": "gk-misc-p16-0966",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "To be above board - To face danger boldly",
-    "To be above board - To be honest",
-    "To be above board - Very rarely",
-    "To be above board - Act wildly"
+    "Nip in the bud - A law no longer observed",
+    "Nip in the bud - An important day",
+    "Nip in the bud - Destroy at an early stage",
+    "Nip in the bud - To ignore"
    ],
-   "answer": 1,
-   "explanation": "Only To be above board - To be honest is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Nip in the bud - Destroy at an early stage is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0970",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p16-0967",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is between sixty and seventy years old - Theocracy",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "One who is between sixty and seventy years old - Acrophobic",
-    "One who is between sixty and seventy years old - Autocracy"
+    "Government by a king or queen - Monarchy",
+    "One who can use both hands equally well - Plutocracy",
+    "The murder of a human being - Homicide",
+    "One who drinks too much alcohol - Drunkard"
    ],
    "answer": 1,
-   "explanation": "Only One who is between sixty and seventy years old - Sexagenarian is correctly matched.",
+   "explanation": "The pair One who can use both hands equally well - Plutocracy is not correctly matched.",
    "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0968",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IFSC - Indian Financial System Code",
+    "IFSC - Immediate Payment Service",
+    "IFSC - Organisation for Economic Co-operation and Development",
+    "IFSC - Oral Rehydration Solution"
+   ],
+   "answer": 0,
+   "explanation": "Only IFSC - Indian Financial System Code is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0969",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "France",
+    "Singapore",
+    "Peru",
+    "Guinea"
+   ],
+   "answer": 0,
+   "explanation": "Euro is the currency of France.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0970",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "1 - Cs",
+    "1 - H",
+    "1 - Si",
+    "1 - Ce"
+   ],
+   "answer": 1,
+   "explanation": "Only 1 - H is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -14572,104 +14572,104 @@
    "id": "gk-misc-p16-0971",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Hundred - Jewelery",
-    "Hundred - Hunderd",
-    "Hundred - Managment",
-    "Hundred - Wenesday"
+    "Connoisseur - Deadlock",
+    "Connoisseur - Expert",
+    "Connoisseur - Generous",
+    "Connoisseur - Decrease"
    ],
    "answer": 1,
-   "explanation": "Only Hundred - Hunderd is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only Connoisseur - Expert is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0972",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "NCERT - National Council of Educational Research and Training",
-    "NCERT - United Nations Children's Fund",
-    "NCERT - World Trade Organization",
-    "NCERT - National Service Scheme"
+    "Magnanimous - Divided",
+    "Magnanimous - Petty",
+    "Magnanimous - Independent",
+    "Magnanimous - Turbulent"
    ],
-   "answer": 0,
-   "explanation": "Only NCERT - National Council of Educational Research and Training is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "Only Magnanimous - Petty is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0973",
-   "question": "The currency Euro is used in which country?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Moldova",
-    "Hungary",
-    "Solomon Islands",
-    "Latvia"
+    "Nip in the bud - Rain heavily",
+    "Nip in the bud - Live a miserable life",
+    "Nip in the bud - Absence without permission",
+    "Nip in the bud - Destroy at an early stage"
    ],
    "answer": 3,
-   "explanation": "Euro is the currency of Latvia.",
-   "topic": "Countries, Capitals and Currencies",
+   "explanation": "Only Nip in the bud - Destroy at an early stage is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0974",
-   "question": "To which category of elements does Lithium belong?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Post-transition metal",
-    "Transition metal",
-    "Alkali metal",
-    "Alkaline earth metal"
+    "One who cannot be imitated - Inimitable",
+    "A disease that spreads by contact - Hermit",
+    "The murder of a king - Regicide",
+    "One who never makes a mistake - Infallible"
    ],
-   "answer": 2,
-   "explanation": "Lithium is classified as a Alkali metal.",
-   "topic": "Periodic Table",
+   "answer": 1,
+   "explanation": "The pair A disease that spreads by contact - Hermit is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0975",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "World Environment Day - 28 July",
-    "Independence Day (USA) - 4 July",
-    "World Mental Health Day - 10 October",
-    "World Philosophy Day - third Thursday of November"
+    "SSB - Joint Entrance Examination",
+    "SSB - Indian Standards Institution",
+    "SSB - Sashastra Seema Bal",
+    "SSB - Closed Circuit Television"
    ],
-   "answer": 0,
-   "explanation": "The pair World Environment Day - 28 July is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 2,
+   "explanation": "Only SSB - Sashastra Seema Bal is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0976",
-   "question": "Irritable is a synonym of which of the following words?",
+   "question": "The currency Iraqi Dinar is used in which country?",
    "options": [
-    "Stagnant",
-    "Vacillate",
-    "Fractious",
-    "Cryptic"
+    "Saudi Arabia",
+    "Kenya",
+    "Iraq",
+    "Gabon"
    ],
    "answer": 2,
-   "explanation": "Irritable is a synonym of Fractious.",
-   "topic": "Synonyms",
-   "level": 2,
+   "explanation": "Iraqi Dinar is the currency of Iraq.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0977",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Inevitable - Delay",
-    "Inevitable - Avoidable",
-    "Inevitable - Sensible",
-    "Inevitable - Malevolent"
+    "1 - H",
+    "1 - Nb",
+    "1 - Ar",
+    "1 - Lr"
    ],
-   "answer": 1,
-   "explanation": "Only Inevitable - Avoidable is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "Only 1 - H is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -14677,14 +14677,14 @@
    "id": "gk-misc-p16-0978",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "To be above board - To waste time",
-    "To be above board - A short-lived sensation",
-    "To be above board - Suspect something wrong",
-    "To be above board - To be honest"
+    "Connoisseur - Reduce",
+    "Connoisseur - Expert",
+    "Connoisseur - Inactive",
+    "Connoisseur - Flatterer"
    ],
-   "answer": 3,
-   "explanation": "Only To be above board - To be honest is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 1,
+   "explanation": "Only Connoisseur - Expert is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14692,14 +14692,14 @@
    "id": "gk-misc-p16-0979",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Government by a king or queen - Blacksmith",
-    "Government by a king or queen - Monarchy",
-    "Government by a king or queen - Polygamy",
-    "Government by a king or queen - Omniscient"
+    "Magnanimous - Distant",
+    "Magnanimous - Petty",
+    "Magnanimous - Luxurious",
+    "Magnanimous - Stingy"
    ],
    "answer": 1,
-   "explanation": "Only Government by a king or queen - Monarchy is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Magnanimous - Petty is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14707,103 +14707,103 @@
    "id": "gk-misc-p16-0980",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Amateur - Withold",
-    "Amateur - Amatuer",
-    "Amateur - Referance",
-    "Amateur - Goverment"
+    "Straw in the wind - Bear the consequences",
+    "Straw in the wind - A hint of future events",
+    "Straw in the wind - In direct opposition to",
+    "Straw in the wind - A weak point"
    ],
    "answer": 1,
-   "explanation": "Only Amateur - Amatuer is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only Straw in the wind - A hint of future events is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0981",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "SWAYAM - United Nations Educational, Scientific and Cultural Organization",
-    "SWAYAM - Study Webs of Active Learning for Young Aspiring Minds",
-    "SWAYAM - Pension Fund Regulatory and Development Authority",
-    "SWAYAM - International Space Station"
+    "An examination of a dead body - Post-mortem",
+    "Animals that eat plants and flesh - Omnivores",
+    "A cure for all diseases - Herbivores",
+    "A disease that spreads worldwide - Pandemic"
    ],
-   "answer": 1,
-   "explanation": "Only SWAYAM - Study Webs of Active Learning for Young Aspiring Minds is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 2,
+   "explanation": "The pair A cure for all diseases - Herbivores is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0982",
-   "question": "The currency Won is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Hungary",
-    "Netherlands",
-    "Egypt",
-    "South Korea"
+    "SSB - Indian Military Academy",
+    "SSB - Intensive Care Unit",
+    "SSB - Sashastra Seema Bal",
+    "SSB - World Intellectual Property Organization"
    ],
-   "answer": 3,
-   "explanation": "Won is the currency of South Korea.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "Only SSB - Sashastra Seema Bal is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0983",
-   "question": "To which category of elements does Sulphur belong?",
+   "question": "The currency Nepalese Rupee is used in which country?",
    "options": [
-    "Lanthanide",
-    "Alkaline earth metal",
-    "Transition metal",
-    "Non-metal"
+    "Switzerland",
+    "Vanuatu",
+    "Sudan",
+    "Nepal"
    ],
    "answer": 3,
-   "explanation": "Sulphur is classified as a Non-metal.",
-   "topic": "Periodic Table",
+   "explanation": "Nepalese Rupee is the currency of Nepal.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0984",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "World Book Day - 23 April",
-    "International Day of the World's Indigenous Peoples - 9 August",
-    "World Computer Literacy Day - 2 December",
-    "World Kindness Day - 12 May"
+    "49 - Mt",
+    "49 - V",
+    "49 - In",
+    "49 - Te"
    ],
-   "answer": 3,
-   "explanation": "The pair World Kindness Day - 12 May is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 2,
+   "explanation": "Only 49 - In is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0985",
-   "question": "Failure is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Taciturn",
-    "Debacle",
-    "Eccentric",
-    "Flagrant"
+    "Incorrigible - Reprimand",
+    "Incorrigible - Shrewd",
+    "Incorrigible - Unmanageable",
+    "Incorrigible - Lacking"
    ],
-   "answer": 1,
-   "explanation": "Failure is a synonym of Debacle.",
+   "answer": 2,
+   "explanation": "Only Incorrigible - Unmanageable is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0986",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Inevitable - Significant",
-    "Inevitable - Sorrowful",
-    "Inevitable - Avoidable",
-    "Inevitable - Counterfeit"
+    "Vivacious - Peaceable",
+    "Vivacious - Agreement",
+    "Vivacious - Obscure",
+    "Vivacious - Dull"
    ],
-   "answer": 2,
-   "explanation": "Only Inevitable - Avoidable is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Vivacious - Dull is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
@@ -14812,209 +14812,209 @@
    "id": "gk-misc-p16-0987",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Go to the dogs - Be ruined",
-    "Go to the dogs - An achievement to be proud of",
-    "Go to the dogs - Manage within one's income",
-    "Go to the dogs - Bear the consequences"
+    "Straw in the wind - A miser",
+    "Straw in the wind - Barely manage to survive",
+    "Straw in the wind - Interfere",
+    "Straw in the wind - A hint of future events"
    ],
-   "answer": 0,
-   "explanation": "Only Go to the dogs - Be ruined is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Straw in the wind - A hint of future events is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0988",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Government by a king or queen - Carpenter",
-    "Government by a king or queen - Aristocracy",
-    "Government by a king or queen - Regicide",
-    "Government by a king or queen - Monarchy"
+    "One who is between seventy and eighty years old - Septuagenarian",
+    "A cure for all diseases - Panacea",
+    "The murder of one's mother - Somnambulist",
+    "The murder of a human being - Homicide"
    ],
-   "answer": 3,
-   "explanation": "Only Government by a king or queen - Monarchy is correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The murder of one's mother - Somnambulist is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0989",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Amateur - Innocense",
-    "Amateur - Amatuer",
-    "Amateur - Secratary",
-    "Amateur - Fourty"
+    "CTET - Human Immunodeficiency Virus",
+    "CTET - Central Teacher Eligibility Test",
+    "CTET - National Stock Exchange",
+    "CTET - Deoxyribonucleic Acid"
    ],
    "answer": 1,
-   "explanation": "Only Amateur - Amatuer is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only CTET - Central Teacher Eligibility Test is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0990",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "The currency Namibian Dollar is used in which country?",
    "options": [
-    "SWAYAM - Institute of Banking Personnel Selection",
-    "SWAYAM - National Institution for Transforming India",
-    "SWAYAM - Gross National Product",
-    "SWAYAM - Study Webs of Active Learning for Young Aspiring Minds"
+    "Ghana",
+    "Namibia",
+    "Chad",
+    "Spain"
    ],
-   "answer": 3,
-   "explanation": "Only SWAYAM - Study Webs of Active Learning for Young Aspiring Minds is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "Namibian Dollar is the currency of Namibia.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p16-0991",
-   "question": "The currency Euro is used in which country?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Ireland",
-    "Egypt",
-    "Slovakia",
-    "Gambia"
+    "49 - In",
+    "49 - Mn",
+    "49 - Nd",
+    "49 - Sg"
    ],
    "answer": 0,
-   "explanation": "Euro is the currency of Ireland.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0992",
-   "question": "To which category of elements does Cadmium belong?",
-   "options": [
-    "Actinide",
-    "Halogen",
-    "Post-transition metal",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Cadmium is classified as a Transition metal.",
+   "explanation": "Only 49 - In is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0993",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p16-0992",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "World Kindness Day - 13 November",
-    "World Statistics Day - 4 February",
-    "World Book Day - 23 April",
-    "World Heritage Day - 18 April"
+    "Incorrigible - Irritable",
+    "Incorrigible - Thin",
+    "Incorrigible - Severe",
+    "Incorrigible - Unmanageable"
    ],
-   "answer": 1,
-   "explanation": "The pair World Statistics Day - 4 February is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 3,
+   "explanation": "Only Incorrigible - Unmanageable is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0994",
-   "question": "Friendly is a synonym of which of the following words?",
-   "options": [
-    "Cease",
-    "Taciturn",
-    "Bewilder",
-    "Affable"
-   ],
-   "answer": 3,
-   "explanation": "Friendly is a synonym of Affable.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0995",
+   "id": "gk-misc-p16-0993",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Exonerate - Blame",
-    "Exonerate - Significant",
-    "Exonerate - Favourable",
-    "Exonerate - Confusing"
+    "Vivacious - Dull",
+    "Vivacious - Manifest",
+    "Vivacious - Fruitful",
+    "Vivacious - Diminish"
    ],
    "answer": 0,
-   "explanation": "Only Exonerate - Blame is correctly matched.",
+   "explanation": "Only Vivacious - Dull is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0996",
+   "id": "gk-misc-p16-0994",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Go to the dogs - To obstruct a plan",
-    "Go to the dogs - Be ruined",
-    "Go to the dogs - To face danger boldly",
-    "Go to the dogs - In direct opposition to"
+    "To put a spoke in one's wheel - To obstruct a plan",
+    "To put a spoke in one's wheel - Praise oneself",
+    "To put a spoke in one's wheel - Completely",
+    "To put a spoke in one's wheel - Gain an advantage secretly"
    ],
-   "answer": 1,
-   "explanation": "Only Go to the dogs - Be ruined is correctly matched.",
+   "answer": 0,
+   "explanation": "Only To put a spoke in one's wheel - To obstruct a plan is correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0997",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p16-0995",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "An imaginary place where everything is bad - Dystopia",
-    "An imaginary place where everything is bad - Aquarium",
-    "An imaginary place where everything is bad - Gregarious",
-    "An imaginary place where everything is bad - Illiterate"
+    "Government by officials - Bureaucracy",
+    "A long speech by one person in a group - Omniscient",
+    "One who is more than one hundred years old - Centenarian",
+    "A place where medicines are prepared - Pharmacy"
    ],
-   "answer": 0,
-   "explanation": "Only An imaginary place where everything is bad - Dystopia is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair A long speech by one person in a group - Omniscient is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-0998",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Threshold - Wether",
-    "Threshold - Recomend",
-    "Threshold - Beleive",
-    "Threshold - Threshhold"
-   ],
-   "answer": 3,
-   "explanation": "Only Threshold - Threshhold is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p16-0999",
+   "id": "gk-misc-p16-0996",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "EMF - Pradhan Mantri Fasal Bima Yojana",
-    "EMF - National Investigation Agency",
-    "EMF - Electromotive Force",
-    "EMF - Research and Analysis Wing"
+    "CTET - Automated Teller Machine",
+    "CTET - International Organization for Standardization",
+    "CTET - Central Teacher Eligibility Test",
+    "CTET - Consumer Price Index"
    ],
    "answer": 2,
-   "explanation": "Only EMF - Electromotive Force is correctly matched.",
+   "explanation": "Only CTET - Central Teacher Eligibility Test is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p16-1000",
-   "question": "The currency Baht is used in which country?",
+   "id": "gk-misc-p16-0997",
+   "question": "The currency Euro is used in which country?",
    "options": [
-    "Portugal",
-    "Venezuela",
-    "Yemen",
-    "Thailand"
+    "China",
+    "Paraguay",
+    "Cambodia",
+    "Netherlands"
    ],
    "answer": 3,
-   "explanation": "Baht is the currency of Thailand.",
+   "explanation": "Euro is the currency of Netherlands.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0998",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "10 - Bk",
+    "10 - Am",
+    "10 - Nd",
+    "10 - Ne"
+   ],
+   "answer": 3,
+   "explanation": "Only 10 - Ne is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-0999",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Insolent - Denounce",
+    "Insolent - Fear",
+    "Insolent - Rude",
+    "Insolent - Charity"
+   ],
+   "answer": 2,
+   "explanation": "Only Insolent - Rude is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p16-1000",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Predicament - Respected",
+    "Predicament - Solution",
+    "Predicament - Verbose",
+    "Predicament - Reasonable"
+   ],
+   "answer": 1,
+   "explanation": "Only Predicament - Solution is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   }

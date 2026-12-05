@@ -318,12 +318,12 @@
    "id": "indian-polity-00021",
    "question": "Which part of the Constitution deals with: The Union Government?",
    "options": [
-    "Part XVIII, Articles 352-360",
+    "Article 93",
+    "Article 356",
     "Part V, Articles 52-151",
-    "Article 1",
-    "Part III, Articles 12-35"
+    "Part XVIII, Articles 352-360"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Union Government is covered under Part V, Articles 52-151.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -333,10 +333,10 @@
    "id": "indian-polity-00022",
    "question": "The 61st Amendment of the Constitution is related to which subject?",
    "options": [
-    "Provided reservation for economically weaker sections",
+    "Added the Ninth Schedule and land reform laws",
     "Reduced the voting age from 21 to 18 years",
     "Introduced the Goods and Services Tax",
-    "Limited the size of the Council of Ministers"
+    "Gave constitutional status to Municipalities"
    ],
    "answer": 1,
    "explanation": "The 61st Amendment (1989) — Reduced the voting age from 21 to 18 years.",
@@ -346,14 +346,14 @@
   },
   {
    "id": "indian-polity-00023",
-   "question": "Number of Schedules in the Constitution?",
+   "question": "In Indian polity, which answer matches: Number of Schedules in the Constitution?",
    "options": [
-    "Canada",
-    "42nd Amendment",
+    "12",
+    "Article 112 (Annual Financial Statement)",
     "250 members",
-    "12"
+    "6"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Number of Schedules in the Constitution — 12.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -363,9 +363,9 @@
    "id": "indian-polity-00024",
    "question": "Telecom Regulatory Authority of India is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
     "Constitutional head of the Republic",
-    "Protects human rights in India",
+    "Head of the Union Government",
+    "Aids and advises the President",
     "Regulator of telecommunications"
    ],
    "answer": 3,
@@ -378,12 +378,12 @@
    "id": "indian-polity-00025",
    "question": "Which part of the Constitution deals with: Election Commission of India?",
    "options": [
-    "Part VI, Articles 152-237",
-    "Article 81",
-    "Article 93",
-    "Article 324"
+    "Article 324",
+    "Article 280",
+    "Article 148",
+    "Article 80"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Election Commission of India is covered under Article 324.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -393,10 +393,10 @@
    "id": "indian-polity-00026",
    "question": "The First Amendment of the Constitution is related to which subject?",
    "options": [
-    "Provided reservation for economically weaker sections",
+    "Introduced the anti-defection law (Tenth Schedule)",
     "Added the Ninth Schedule and land reform laws",
-    "Introduced the Goods and Services Tax",
-    "Gave constitutional status to Municipalities"
+    "Gave constitutional status to Panchayati Raj",
+    "Reserved one-third of seats for women in legislatures"
    ],
    "answer": 1,
    "explanation": "The First Amendment (1951) — Added the Ninth Schedule and land reform laws.",
@@ -406,14 +406,14 @@
   },
   {
    "id": "indian-polity-00027",
-   "question": "Minimum age to become a member of the Lok Sabha?",
+   "question": "In Indian polity, which answer matches: Minimum age to become a member of the Lok Sabha?",
    "options": [
+    "26 January 1950",
     "25 years",
-    "12",
-    "Habeas Corpus",
-    "Anti-defection provisions"
+    "Canada",
+    "Union, State and Concurrent Lists"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Minimum age to become a member of the Lok Sabha — 25 years.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -423,12 +423,12 @@
    "id": "indian-polity-00028",
    "question": "Parliament of India is best described as which of the following?",
    "options": [
-    "Head of the Indian judiciary",
     "Union legislature consisting of the President and two Houses",
-    "Administered by the President through administrators",
-    "Local body at the district level"
+    "Second highest law officer of the Union",
+    "Regulator of the securities market",
+    "Administered by the President through administrators"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Parliament of India — Union legislature consisting of the President and two Houses.",
    "topic": "Institutions of India",
    "level": 2,
@@ -438,12 +438,12 @@
    "id": "indian-polity-00029",
    "question": "Which part of the Constitution deals with: Advocate General of a State?",
    "options": [
-    "Article 352",
-    "Article 124",
-    "Article 165",
-    "Article 356"
+    "Articles 19-22",
+    "Article 21A",
+    "Article 214",
+    "Article 165"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Advocate General of a State is covered under Article 165.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -453,10 +453,10 @@
    "id": "indian-polity-00030",
    "question": "The 52nd Amendment of the Constitution is related to which subject?",
    "options": [
+    "Reorganised states on linguistic lines",
     "Called the Mini Constitution; added Fundamental Duties",
-    "Gave constitutional status to Municipalities",
     "Introduced the anti-defection law (Tenth Schedule)",
-    "Limited the size of the Council of Ministers"
+    "Gave constitutional status to Panchayati Raj"
    ],
    "answer": 2,
    "explanation": "The 52nd Amendment (1985) — Introduced the anti-defection law (Tenth Schedule).",
@@ -466,12 +466,12 @@
   },
   {
    "id": "indian-polity-00031",
-   "question": "Which writ questions the legality of a person's claim to an office?",
+   "question": "In Indian polity, which answer matches: Which writ questions the legality of a person's claim to an office?",
    "options": [
     "Quo Warranto",
-    "Mandamus",
-    "42nd Amendment",
-    "Powers of Municipalities"
+    "The Lok Sabha",
+    "The Supreme Court collegium",
+    "25"
    ],
    "answer": 0,
    "explanation": "Which writ questions the legality of a person's claim to an office — Quo Warranto.",
@@ -483,12 +483,12 @@
    "id": "indian-polity-00032",
    "question": "Comptroller and Auditor General is best described as which of the following?",
    "options": [
-    "Union legislature consisting of the President and two Houses",
-    "Council of States, permanent house",
-    "Local body at the district level",
-    "Audits government accounts"
+    "Regulator of the securities market",
+    "Audits government accounts",
+    "Recruits civil servants for the Union",
+    "Head of the State Government"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Comptroller and Auditor General — Audits government accounts.",
    "topic": "Institutions of India",
    "level": 2,
@@ -498,12 +498,12 @@
    "id": "indian-polity-00033",
    "question": "Which part of the Constitution deals with: Union Public Service Commission?",
    "options": [
-    "Articles 25-28",
-    "Article 76",
-    "Article 324",
-    "Article 315"
+    "Article 360",
+    "Article 21",
+    "Article 315",
+    "Article 1"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Union Public Service Commission is covered under Article 315.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -513,12 +513,12 @@
    "id": "indian-polity-00034",
    "question": "The 44th Amendment of the Constitution is related to which subject?",
    "options": [
-    "Removed the right to property from Fundamental Rights",
-    "Called the Mini Constitution; added Fundamental Duties",
-    "Made elementary education a Fundamental Right",
-    "Provided reservation for economically weaker sections"
+    "Extended reservation of seats for SCs and STs",
+    "Added the Ninth Schedule and land reform laws",
+    "Reorganised states on linguistic lines",
+    "Removed the right to property from Fundamental Rights"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The 44th Amendment (1978) — Removed the right to property from Fundamental Rights.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -526,14 +526,14 @@
   },
   {
    "id": "indian-polity-00035",
-   "question": "Jammu and Kashmir was reorganised into Union Territories in?",
+   "question": "In Indian polity, which answer matches: Jammu and Kashmir was reorganised into Union Territories in?",
    "options": [
-    "1951",
-    "35 years",
     "2019",
-    "The Chief Justice of India"
+    "6",
+    "The President of India",
+    "M. N. Roy"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Jammu and Kashmir was reorganised into Union Territories in — 2019.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -543,12 +543,12 @@
    "id": "indian-polity-00036",
    "question": "Chief Minister is best described as which of the following?",
    "options": [
+    "Audits government accounts",
+    "Regulator of the securities market",
     "Head of the State Government",
-    "Policy think tank of the Government of India",
-    "Aids and advises the President",
-    "Local self-government at the village level"
+    "Second highest law officer of the Union"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Chief Minister — Head of the State Government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -559,11 +559,11 @@
    "question": "Which part of the Constitution deals with: Right to Freedom?",
    "options": [
     "Article 315",
-    "Article 17",
     "Articles 19-22",
-    "Article 74"
+    "Articles 29-30",
+    "Part IV, Articles 36-51"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Right to Freedom is covered under Articles 19-22.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -573,12 +573,12 @@
    "id": "indian-polity-00038",
    "question": "The 74th Amendment of the Constitution is related to which subject?",
    "options": [
+    "Added the Ninth Schedule and land reform laws",
+    "Introduced the Goods and Services Tax",
     "Gave constitutional status to Municipalities",
-    "Reserved one-third of seats for women in legislatures",
-    "Removed the right to property from Fundamental Rights",
-    "Limited the size of the Council of Ministers"
+    "Provided reservation for economically weaker sections"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The 74th Amendment (1992) — Gave constitutional status to Municipalities.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -586,12 +586,12 @@
   },
   {
    "id": "indian-polity-00039",
-   "question": "Constituent Assembly was constituted under the?",
+   "question": "In Indian polity, which answer matches: Constituent Assembly was constituted under the?",
    "options": [
-    "Election Commission of India",
-    "The Supreme Court of India",
+    "Union, State and Concurrent Lists",
+    "The Prime Minister",
     "Cabinet Mission Plan",
-    "35 years"
+    "Parliament"
    ],
    "answer": 2,
    "explanation": "Constituent Assembly was constituted under the — Cabinet Mission Plan.",
@@ -603,12 +603,12 @@
    "id": "indian-polity-00040",
    "question": "Reserve Bank of India is best described as which of the following?",
    "options": [
+    "Apex judicial body of India",
     "Central bank and monetary authority",
-    "Chief legal adviser to the Government of India",
-    "Administered by the President through administrators",
-    "Supervises elections to Parliament and State legislatures"
+    "Aids and advises the President",
+    "Regulator of telecommunications"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Reserve Bank of India — Central bank and monetary authority.",
    "topic": "Institutions of India",
    "level": 2,
@@ -618,12 +618,12 @@
    "id": "indian-polity-00041",
    "question": "Which part of the Constitution deals with: High Courts?",
    "options": [
-    "Articles 19-22",
-    "Article 214",
-    "Article 165",
-    "Article 1"
+    "Article 356",
+    "Article 93",
+    "Article 280",
+    "Article 214"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "High Courts is covered under Article 214.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -633,9 +633,9 @@
    "id": "indian-polity-00042",
    "question": "The 73rd Amendment of the Constitution is related to which subject?",
    "options": [
-    "Called the Mini Constitution; added Fundamental Duties",
-    "Limited the size of the Council of Ministers",
     "Provided reservation for economically weaker sections",
+    "Gave constitutional status to Municipalities",
+    "Removed the right to property from Fundamental Rights",
     "Gave constitutional status to Panchayati Raj"
    ],
    "answer": 3,
@@ -646,14 +646,14 @@
   },
   {
    "id": "indian-polity-00043",
-   "question": "Seventh Schedule deals with?",
+   "question": "In Indian polity, which answer matches: Seventh Schedule deals with?",
    "options": [
-    "The Chief Justice of India",
-    "Habeas Corpus",
     "Union, State and Concurrent Lists",
-    "Canada"
+    "25 years",
+    "Powers of Municipalities",
+    "Prohibition"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Seventh Schedule deals with — Union, State and Concurrent Lists.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -663,9 +663,9 @@
    "id": "indian-polity-00044",
    "question": "Supreme Court of India is best described as which of the following?",
    "options": [
-    "Law-making body of a State",
-    "Administered by the President through administrators",
-    "Local body at the district level",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "Union legislature consisting of the President and two Houses",
+    "Policy think tank of the Government of India",
     "Apex judicial body of India"
    ],
    "answer": 3,
@@ -678,12 +678,12 @@
    "id": "indian-polity-00045",
    "question": "Which part of the Constitution deals with: Panchayats?",
    "options": [
-    "Part IX, Articles 243-243O",
-    "Part IXA, Articles 243P-243ZG",
+    "Part II, Articles 5-11",
+    "Part VI, Articles 152-237",
     "Article 165",
-    "Article 75"
+    "Part IX, Articles 243-243O"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Panchayats is covered under Part IX, Articles 243-243O.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -693,12 +693,12 @@
    "id": "indian-polity-00046",
    "question": "The 86th Amendment of the Constitution is related to which subject?",
    "options": [
-    "Removed the right to property from Fundamental Rights",
+    "Reorganised states on linguistic lines",
+    "Provided reservation for economically weaker sections",
     "Made elementary education a Fundamental Right",
-    "Introduced the Goods and Services Tax",
-    "Limited the size of the Council of Ministers"
+    "Reduced the voting age from 21 to 18 years"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The 86th Amendment (2002) — Made elementary education a Fundamental Right.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -706,12 +706,12 @@
   },
   {
    "id": "indian-polity-00047",
-   "question": "Who is the constitutional head of a State?",
+   "question": "In Indian polity, which answer matches: Who is the constitutional head of a State?",
    "options": [
-    "Impeachment",
+    "26 January 1950",
     "The Governor",
-    "30 years",
-    "2019"
+    "The Prime Minister",
+    "Comptroller and Auditor General"
    ],
    "answer": 1,
    "explanation": "Who is the constitutional head of a State — The Governor.",
@@ -723,12 +723,12 @@
    "id": "indian-polity-00048",
    "question": "Vice President of India is best described as which of the following?",
    "options": [
-    "Head of the Indian judiciary",
-    "Recommends distribution of taxes between the Centre and States",
-    "Constitutional head of a State",
-    "Ex-officio Chairman of the Rajya Sabha"
+    "Regulator of the insurance sector",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "Council of States, permanent house",
+    "Audits government accounts"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Vice President of India — Ex-officio Chairman of the Rajya Sabha.",
    "topic": "Institutions of India",
    "level": 2,
@@ -738,12 +738,12 @@
    "id": "indian-polity-00049",
    "question": "Which part of the Constitution deals with: Composition of the Lok Sabha?",
    "options": [
-    "Part IXA, Articles 243P-243ZG",
+    "Article 32",
+    "Article 360",
     "Article 81",
-    "Part V, Articles 52-151",
-    "Article 17"
+    "Part III, Articles 12-35"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Composition of the Lok Sabha is covered under Article 81.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -753,12 +753,12 @@
    "id": "indian-polity-00050",
    "question": "The 91st Amendment of the Constitution is related to which subject?",
    "options": [
-    "Limited the size of the Council of Ministers",
-    "Gave constitutional status to Panchayati Raj",
-    "Provided reservation for economically weaker sections",
-    "Called the Mini Constitution; added Fundamental Duties"
+    "Called the Mini Constitution; added Fundamental Duties",
+    "Added the Ninth Schedule and land reform laws",
+    "Extended reservation of seats for SCs and STs",
+    "Limited the size of the Council of Ministers"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The 91st Amendment (2003) — Limited the size of the Council of Ministers.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -766,12 +766,12 @@
   },
   {
    "id": "indian-polity-00051",
-   "question": "Who administers the oath of office to the President?",
+   "question": "In Indian polity, which answer matches: Who administers the oath of office to the President?",
    "options": [
-    "Dr. Rajendra Prasad",
-    "Election Commission of India",
+    "Land reform laws protected from judicial review",
+    "The Lok Sabha",
     "The Chief Justice of India",
-    "Article 112 (Annual Financial Statement)"
+    "Parliament"
    ],
    "answer": 2,
    "explanation": "Who administers the oath of office to the President — The Chief Justice of India.",
@@ -783,10 +783,10 @@
    "id": "indian-polity-00052",
    "question": "Union Territories is best described as which of the following?",
    "options": [
-    "Supervises elections to Parliament and State legislatures",
+    "Ex-officio Chairman of the Rajya Sabha",
     "Administered by the President through administrators",
     "Head of the Indian judiciary",
-    "Regulator of the insurance sector"
+    "Supervises elections to Parliament and State legislatures"
    ],
    "answer": 1,
    "explanation": "Union Territories — Administered by the President through administrators.",
@@ -798,12 +798,12 @@
    "id": "indian-polity-00053",
    "question": "Which part of the Constitution deals with: Abolition of titles?",
    "options": [
-    "Article 214",
-    "Article 18",
-    "Part XIV, Articles 308-323",
-    "Article 356"
+    "Part IXA, Articles 243P-243ZG",
+    "Article 17",
+    "Article 21A",
+    "Article 18"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Abolition of titles is covered under Article 18.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -814,9 +814,9 @@
    "question": "The 42nd Amendment of the Constitution is related to which subject?",
    "options": [
     "Called the Mini Constitution; added Fundamental Duties",
-    "Provided reservation for economically weaker sections",
-    "Removed the right to property from Fundamental Rights",
-    "Gave constitutional status to Municipalities"
+    "Reduced the voting age from 21 to 18 years",
+    "Reorganised states on linguistic lines",
+    "Introduced the Goods and Services Tax"
    ],
    "answer": 0,
    "explanation": "The 42nd Amendment (1976) — Called the Mini Constitution; added Fundamental Duties.",
@@ -826,11 +826,11 @@
   },
   {
    "id": "indian-polity-00055",
-   "question": "The Preamble declares India to be?",
+   "question": "In Indian polity, which answer matches: The Preamble declares India to be?",
    "options": [
-    "The Prime Minister",
-    "2019",
-    "Article 112 (Annual Financial Statement)",
+    "Land reform laws protected from judicial review",
+    "30 years",
+    "Anti-defection provisions",
     "A Sovereign Socialist Secular Democratic Republic"
    ],
    "answer": 3,
@@ -843,12 +843,12 @@
    "id": "indian-polity-00056",
    "question": "Lok Sabha is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
-    "House of the People",
-    "Second highest law officer of the Union",
-    "Central bank and monetary authority"
+    "Protects human rights in India",
+    "Head of the State Government",
+    "Law-making body of a State",
+    "House of the People"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Lok Sabha — House of the People.",
    "topic": "Institutions of India",
    "level": 2,
@@ -858,12 +858,12 @@
    "id": "indian-polity-00057",
    "question": "Which part of the Constitution deals with: Supreme Court of India?",
    "options": [
-    "Article 74",
-    "Article 324",
-    "Article 124",
-    "Articles 14-18"
+    "Part III, Articles 12-35",
+    "Article 352",
+    "Article 93",
+    "Article 124"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Supreme Court of India is covered under Article 124.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -873,12 +873,12 @@
    "id": "indian-polity-00058",
    "question": "The Seventh Amendment of the Constitution is related to which subject?",
    "options": [
+    "Reorganised states on linguistic lines",
     "Made elementary education a Fundamental Right",
-    "Gave constitutional status to Municipalities",
-    "Reserved one-third of seats for women in legislatures",
-    "Reorganised states on linguistic lines"
+    "Added the Ninth Schedule and land reform laws",
+    "Introduced the anti-defection law (Tenth Schedule)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Seventh Amendment (1956) — Reorganised states on linguistic lines.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -886,11 +886,11 @@
   },
   {
    "id": "indian-polity-00059",
-   "question": "The maximum gap between two sessions of Parliament is?",
+   "question": "In Indian polity, which answer matches: The maximum gap between two sessions of Parliament is?",
    "options": [
-    "United Kingdom",
-    "Habeas Corpus",
-    "M. N. Roy",
+    "Official languages",
+    "42nd Amendment",
+    "Parliament",
     "6 months"
    ],
    "answer": 3,
@@ -903,12 +903,12 @@
    "id": "indian-polity-00060",
    "question": "National Human Rights Commission is best described as which of the following?",
    "options": [
+    "Head of the Union Government",
     "Protects human rights in India",
-    "House of the People",
-    "Apex judicial body of India",
-    "Regulator of the securities market"
+    "Deputy to the Prime Minister in the policy think tank",
+    "Audits government accounts"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "National Human Rights Commission — Protects human rights in India.",
    "topic": "Institutions of India",
    "level": 2,
@@ -918,10 +918,10 @@
    "id": "indian-polity-00061",
    "question": "Which part of the Constitution deals with: Right to Freedom of Religion?",
    "options": [
-    "Part V, Articles 52-151",
+    "Article 76",
     "Articles 25-28",
-    "Articles 23-24",
-    "Part XIV, Articles 308-323"
+    "Article 75",
+    "Part I, Articles 1-4"
    ],
    "answer": 1,
    "explanation": "Right to Freedom of Religion is covered under Articles 25-28.",
@@ -933,12 +933,12 @@
    "id": "indian-polity-00062",
    "question": "The 106th Amendment of the Constitution is related to which subject?",
    "options": [
-    "Added the Ninth Schedule and land reform laws",
     "Called the Mini Constitution; added Fundamental Duties",
     "Reserved one-third of seats for women in legislatures",
-    "Provided reservation for economically weaker sections"
+    "Made elementary education a Fundamental Right",
+    "Gave constitutional status to Panchayati Raj"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The 106th Amendment (2023) — Reserved one-third of seats for women in legislatures.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -946,14 +946,14 @@
   },
   {
    "id": "indian-polity-00063",
-   "question": "Tenth Schedule deals with?",
+   "question": "In Indian polity, which answer matches: Tenth Schedule deals with?",
    "options": [
-    "Land reform laws protected from judicial review",
-    "26 January 1950",
-    "1951",
-    "Anti-defection provisions"
+    "6 years",
+    "Anti-defection provisions",
+    "The Supreme Court of India",
+    "11"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Tenth Schedule deals with — Anti-defection provisions.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -963,9 +963,9 @@
    "id": "indian-polity-00064",
    "question": "SEBI is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
-    "Union legislature consisting of the President and two Houses",
-    "Second highest law officer of the Union",
+    "Local body at the district level",
+    "Audits government accounts",
+    "Central bank and monetary authority",
     "Regulator of the securities market"
    ],
    "answer": 3,
@@ -979,9 +979,9 @@
    "question": "Which part of the Constitution deals with: Protection of life and personal liberty?",
    "options": [
     "Article 21",
-    "Article 76",
-    "Part IVA, Article 51A",
-    "Part XVIII, Articles 352-360"
+    "Article 81",
+    "Article 54",
+    "Part IXA, Articles 243P-243ZG"
    ],
    "answer": 0,
    "explanation": "Protection of life and personal liberty is covered under Article 21.",
@@ -993,12 +993,12 @@
    "id": "indian-polity-00066",
    "question": "The 104th Amendment of the Constitution is related to which subject?",
    "options": [
-    "Gave constitutional status to Municipalities",
-    "Gave constitutional status to Panchayati Raj",
-    "Removed the right to property from Fundamental Rights",
-    "Extended reservation of seats for SCs and STs"
+    "Extended reservation of seats for SCs and STs",
+    "Introduced the Goods and Services Tax",
+    "Added the Ninth Schedule and land reform laws",
+    "Reduced the voting age from 21 to 18 years"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The 104th Amendment (2019) — Extended reservation of seats for SCs and STs.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -1006,14 +1006,14 @@
   },
   {
    "id": "indian-polity-00067",
-   "question": "Source of amendment procedure?",
+   "question": "In Indian polity, which answer matches: Source of amendment procedure?",
    "options": [
-    "22",
-    "South Africa",
-    "Certiorari",
-    "6"
+    "The Lok Sabha",
+    "26 January 1950",
+    "6 months",
+    "South Africa"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Source of amendment procedure — South Africa.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1023,12 +1023,12 @@
    "id": "indian-polity-00068",
    "question": "Council of Ministers is best described as which of the following?",
    "options": [
+    "Recruits civil servants for the Union",
+    "Regulator of telecommunications",
     "Aids and advises the President",
-    "Recommends distribution of taxes between the Centre and States",
-    "House of the People",
-    "Union legislature consisting of the President and two Houses"
+    "Second highest law officer of the Union"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Council of Ministers — Aids and advises the President.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1038,8 +1038,8 @@
    "id": "indian-polity-00069",
    "question": "Which part of the Constitution deals with: Abolition of untouchability?",
    "options": [
-    "Part IXA, Articles 243P-243ZG",
-    "Article 356",
+    "Article 360",
+    "Article 214",
     "Article 17",
     "Article 315"
    ],
@@ -1053,12 +1053,12 @@
    "id": "indian-polity-00070",
    "question": "The 101st Amendment of the Constitution is related to which subject?",
    "options": [
-    "Limited the size of the Council of Ministers",
-    "Reduced the voting age from 21 to 18 years",
+    "Called the Mini Constitution; added Fundamental Duties",
     "Introduced the Goods and Services Tax",
-    "Gave constitutional status to Municipalities"
+    "Made elementary education a Fundamental Right",
+    "Reserved one-third of seats for women in legislatures"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The 101st Amendment (2016) — Introduced the Goods and Services Tax.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -1066,14 +1066,14 @@
   },
   {
    "id": "indian-polity-00071",
-   "question": "The contingency fund of India is maintained by?",
+   "question": "In Indian polity, which answer matches: The contingency fund of India is maintained by?",
    "options": [
-    "25 years",
     "The President of India",
-    "6",
-    "18 years"
+    "South Africa",
+    "Quo Warranto",
+    "1951"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The contingency fund of India is maintained by — The President of India.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1083,12 +1083,12 @@
    "id": "indian-polity-00072",
    "question": "Attorney General of India is best described as which of the following?",
    "options": [
-    "Regulator of the insurance sector",
-    "Union legislature consisting of the President and two Houses",
-    "Chief legal adviser to the Government of India",
-    "Regulator of telecommunications"
+    "Local self-government at the village level",
+    "Constitutional head of a State",
+    "Recruits civil servants for the Union",
+    "Chief legal adviser to the Government of India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Attorney General of India — Chief legal adviser to the Government of India.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1098,10 +1098,10 @@
    "id": "indian-polity-00073",
    "question": "Which part of the Constitution deals with: President's rule in states?",
    "options": [
-    "Part XVII, Articles 343-351",
-    "Article 23",
+    "Part XV, Articles 324-329",
+    "Article 124",
     "Article 356",
-    "Article 75"
+    "Articles 29-30"
    ],
    "answer": 2,
    "explanation": "President's rule in states is covered under Article 356.",
@@ -1113,10 +1113,10 @@
    "id": "indian-polity-00074",
    "question": "The 103rd Amendment of the Constitution is related to which subject?",
    "options": [
-    "Extended reservation of seats for SCs and STs",
-    "Gave constitutional status to Panchayati Raj",
+    "Limited the size of the Council of Ministers",
+    "Made elementary education a Fundamental Right",
     "Provided reservation for economically weaker sections",
-    "Limited the size of the Council of Ministers"
+    "Removed the right to property from Fundamental Rights"
    ],
    "answer": 2,
    "explanation": "The 103rd Amendment (2019) — Provided reservation for economically weaker sections.",
@@ -1126,14 +1126,14 @@
   },
   {
    "id": "indian-polity-00075",
-   "question": "The head of the Indian Republic is?",
+   "question": "In Indian polity, which answer matches: The head of the Indian Republic is?",
    "options": [
-    "The President of India",
-    "Official languages",
-    "5 years",
-    "Anti-defection provisions"
+    "Kesavananda Bharati case (1973)",
+    "United States of America",
+    "22",
+    "The President of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The head of the Indian Republic is — The President of India.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1143,12 +1143,12 @@
    "id": "indian-polity-00076",
    "question": "Prime Minister of India is best described as which of the following?",
    "options": [
-    "Local self-government at the village level",
+    "Constitutional head of the Republic",
     "Local self-government in urban areas",
-    "Head of the State Government",
-    "Head of the Union Government"
+    "Head of the Union Government",
+    "Recruits civil servants for the Union"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Prime Minister of India — Head of the Union Government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1158,9 +1158,9 @@
    "id": "indian-polity-00077",
    "question": "Which part of the Constitution deals with: Comptroller and Auditor General of India?",
    "options": [
-    "Articles 19-22",
-    "Article 360",
     "Article 18",
+    "Article 280",
+    "Article 165",
     "Article 148"
    ],
    "answer": 3,
@@ -1171,29 +1171,29 @@
   },
   {
    "id": "indian-polity-00078",
-   "question": "Which amendment is described as: Gave constitutional status to Panchayati Raj?",
+   "question": "Which amendment is described as: Gave constitutional status to Municipalities?",
    "options": [
-    "73rd Amendment",
+    "74th Amendment",
+    "First Amendment",
     "91st Amendment",
-    "101st Amendment",
-    "104th Amendment"
+    "42nd Amendment"
    ],
    "answer": 0,
-   "explanation": "73rd Amendment — Gave constitutional status to Panchayati Raj.",
+   "explanation": "74th Amendment — Gave constitutional status to Municipalities.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00079",
-   "question": "The Preamble was amended in?",
+   "question": "In Indian polity, which answer matches: The Preamble was amended in?",
    "options": [
-    "Article 112 (Annual Financial Statement)",
     "1976",
-    "The Governor",
-    "42nd Amendment"
+    "Japan",
+    "Ireland",
+    "Dr. B. R. Ambedkar"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Preamble was amended in — 1976.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1203,12 +1203,12 @@
    "id": "indian-polity-00080",
    "question": "Chief Justice of India is best described as which of the following?",
    "options": [
-    "Head of the State Government",
-    "Apex judicial body of India",
     "Head of the Indian judiciary",
-    "Local self-government in urban areas"
+    "Protects human rights in India",
+    "Local self-government at the village level",
+    "Administered by the President through administrators"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Chief Justice of India — Head of the Indian judiciary.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1218,12 +1218,12 @@
    "id": "indian-polity-00081",
    "question": "Which part of the Constitution deals with: Cultural and Educational Rights?",
    "options": [
-    "Part XV, Articles 324-329",
-    "Articles 29-30",
-    "Part XVIII, Articles 352-360",
-    "Part III, Articles 12-35"
+    "Part IV, Articles 36-51",
+    "Article 352",
+    "Article 81",
+    "Articles 29-30"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Cultural and Educational Rights is covered under Articles 29-30.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1231,26 +1231,26 @@
   },
   {
    "id": "indian-polity-00082",
-   "question": "Which amendment is described as: Reorganised states on linguistic lines?",
+   "question": "Which amendment is described as: Made elementary education a Fundamental Right?",
    "options": [
-    "61st Amendment",
-    "52nd Amendment",
-    "73rd Amendment",
-    "Seventh Amendment"
+    "86th Amendment",
+    "106th Amendment",
+    "103rd Amendment",
+    "73rd Amendment"
    ],
-   "answer": 3,
-   "explanation": "Seventh Amendment — Reorganised states on linguistic lines.",
+   "answer": 0,
+   "explanation": "86th Amendment — Made elementary education a Fundamental Right.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00083",
-   "question": "The Public Accounts Committee is a body of?",
+   "question": "In Indian polity, which answer matches: The Public Accounts Committee is a body of?",
    "options": [
-    "Union, State and Concurrent Lists",
-    "35 years",
-    "United Kingdom",
+    "The Supreme Court of India",
+    "The Chief Justice of the concerned High Court",
+    "The Governor",
     "Parliament"
    ],
    "answer": 3,
@@ -1263,10 +1263,10 @@
    "id": "indian-polity-00084",
    "question": "NITI Aayog Vice Chairman is best described as which of the following?",
    "options": [
-    "Regulator of telecommunications",
-    "Administered by the President through administrators",
+    "Chief legal adviser to the Government of India",
+    "Council of States, permanent house",
     "Deputy to the Prime Minister in the policy think tank",
-    "Law-making body of a State"
+    "Protects human rights in India"
    ],
    "answer": 2,
    "explanation": "NITI Aayog Vice Chairman — Deputy to the Prime Minister in the policy think tank.",
@@ -1278,12 +1278,12 @@
    "id": "indian-polity-00085",
    "question": "Which part of the Constitution deals with: Prohibition of child labour in factories?",
    "options": [
+    "Article 93",
     "Article 24",
-    "Article 54",
-    "Article 17",
-    "Article 21"
+    "Article 148",
+    "Article 76"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Prohibition of child labour in factories is covered under Article 24.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1291,29 +1291,29 @@
   },
   {
    "id": "indian-polity-00086",
-   "question": "Which amendment is described as: Extended reservation of seats for SCs and STs?",
+   "question": "Which amendment is described as: Removed the right to property from Fundamental Rights?",
    "options": [
-    "44th Amendment",
-    "73rd Amendment",
-    "104th Amendment",
-    "74th Amendment"
+    "52nd Amendment",
+    "Seventh Amendment",
+    "61st Amendment",
+    "44th Amendment"
    ],
-   "answer": 2,
-   "explanation": "104th Amendment — Extended reservation of seats for SCs and STs.",
+   "answer": 3,
+   "explanation": "44th Amendment — Removed the right to property from Fundamental Rights.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00087",
-   "question": "Who conducts elections in India?",
+   "question": "In Indian polity, which answer matches: Who conducts elections in India?",
    "options": [
-    "United States of America",
-    "42nd Amendment",
-    "Japan",
-    "Election Commission of India"
+    "Mandamus",
+    "Special status of Jammu and Kashmir",
+    "Election Commission of India",
+    "Habeas Corpus"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Who conducts elections in India — Election Commission of India.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1323,12 +1323,12 @@
    "id": "indian-polity-00088",
    "question": "Central Vigilance Commission is best described as which of the following?",
    "options": [
-    "Deputy to the Prime Minister in the policy think tank",
-    "Regulator of the insurance sector",
     "Watches over vigilance in government",
-    "Local body at the district level"
+    "Apex judicial body of India",
+    "Recommends distribution of taxes between the Centre and States",
+    "Constitutional head of a State"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Central Vigilance Commission — Watches over vigilance in government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1338,10 +1338,10 @@
    "id": "indian-polity-00089",
    "question": "Which part of the Constitution deals with: Municipalities?",
    "options": [
-    "Part XIV, Articles 308-323",
+    "Article 148",
     "Part IXA, Articles 243P-243ZG",
-    "Articles 29-30",
-    "Article 124"
+    "Part I, Articles 1-4",
+    "Part XIV, Articles 308-323"
    ],
    "answer": 1,
    "explanation": "Municipalities is covered under Part IXA, Articles 243P-243ZG.",
@@ -1351,27 +1351,27 @@
   },
   {
    "id": "indian-polity-00090",
-   "question": "Which amendment is described as: Introduced the Goods and Services Tax?",
+   "question": "Which amendment is described as: Added the Ninth Schedule and land reform laws?",
    "options": [
-    "104th Amendment",
-    "103rd Amendment",
-    "101st Amendment",
-    "61st Amendment"
+    "61st Amendment",
+    "First Amendment",
+    "Seventh Amendment",
+    "52nd Amendment"
    ],
-   "answer": 2,
-   "explanation": "101st Amendment — Introduced the Goods and Services Tax.",
+   "answer": 1,
+   "explanation": "First Amendment — Added the Ninth Schedule and land reform laws.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00091",
-   "question": "Chairman of the Drafting Committee?",
+   "question": "In Indian polity, which answer matches: Chairman of the Drafting Committee?",
    "options": [
     "Dr. B. R. Ambedkar",
-    "Article 112 (Annual Financial Statement)",
-    "South Africa",
-    "35 years"
+    "Habeas Corpus",
+    "26 November 1949",
+    "6 months"
    ],
    "answer": 0,
    "explanation": "Chairman of the Drafting Committee — Dr. B. R. Ambedkar.",
@@ -1383,12 +1383,12 @@
    "id": "indian-polity-00092",
    "question": "Municipality is best described as which of the following?",
    "options": [
-    "Local body at the district level",
-    "Aids and advises the President",
+    "Protects human rights in India",
     "Local self-government in urban areas",
-    "Administered by the President through administrators"
+    "Local body at the district level",
+    "Law-making body of a State"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Municipality — Local self-government in urban areas.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1398,12 +1398,12 @@
    "id": "indian-polity-00093",
    "question": "Which part of the Constitution deals with: Appointment of the Prime Minister and Council of Ministers?",
    "options": [
-    "Article 75",
-    "Article 21",
     "Article 315",
-    "Article 324"
+    "Article 124",
+    "Part XVIII, Articles 352-360",
+    "Article 75"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Appointment of the Prime Minister and Council of Ministers is covered under Article 75.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1411,26 +1411,26 @@
   },
   {
    "id": "indian-polity-00094",
-   "question": "Which amendment is described as: Added the Ninth Schedule and land reform laws?",
+   "question": "Which amendment is described as: Introduced the anti-defection law (Tenth Schedule)?",
    "options": [
-    "Seventh Amendment",
-    "86th Amendment",
-    "First Amendment",
+    "61st Amendment",
+    "52nd Amendment",
+    "74th Amendment",
     "101st Amendment"
    ],
-   "answer": 2,
-   "explanation": "First Amendment — Added the Ninth Schedule and land reform laws.",
+   "answer": 1,
+   "explanation": "52nd Amendment — Introduced the anti-defection law (Tenth Schedule).",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00095",
-   "question": "Which writ is issued to compel performance of a public duty?",
+   "question": "In Indian polity, which answer matches: Which writ is issued to compel performance of a public duty?",
    "options": [
     "Mandamus",
-    "5 years",
-    "Quo Warranto",
+    "South Africa",
+    "552 members",
     "Land reform laws protected from judicial review"
    ],
    "answer": 0,
@@ -1443,10 +1443,10 @@
    "id": "indian-polity-00096",
    "question": "IRDAI is best described as which of the following?",
    "options": [
-    "Local self-government in urban areas",
+    "Head of the State Government",
     "Regulator of the insurance sector",
-    "Regulator of the securities market",
-    "Ex-officio Chairman of the Rajya Sabha"
+    "Second highest law officer of the Union",
+    "Recommends distribution of taxes between the Centre and States"
    ],
    "answer": 1,
    "explanation": "IRDAI — Regulator of the insurance sector.",
@@ -1458,12 +1458,12 @@
    "id": "indian-polity-00097",
    "question": "Which part of the Constitution deals with: Financial emergency?",
    "options": [
-    "Article 352",
-    "Part I, Articles 1-4",
-    "Article 360",
-    "Part VI, Articles 152-237"
+    "Part II, Articles 5-11",
+    "Article 81",
+    "Article 124",
+    "Article 360"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Financial emergency is covered under Article 360.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1471,25 +1471,25 @@
   },
   {
    "id": "indian-polity-00098",
-   "question": "Which amendment is described as: Reserved one-third of seats for women in legislatures?",
+   "question": "Which amendment is described as: Reorganised states on linguistic lines?",
    "options": [
+    "73rd Amendment",
     "First Amendment",
-    "104th Amendment",
-    "101st Amendment",
-    "106th Amendment"
+    "Seventh Amendment",
+    "86th Amendment"
    ],
-   "answer": 3,
-   "explanation": "106th Amendment — Reserved one-third of seats for women in legislatures.",
+   "answer": 2,
+   "explanation": "Seventh Amendment — Reorganised states on linguistic lines.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00099",
-   "question": "Article 370 was abrogated in?",
+   "question": "In Indian polity, which answer matches: Article 370 was abrogated in?",
    "options": [
     "Canada",
-    "42nd Amendment",
+    "Dr. Rajendra Prasad",
     "2019",
     "Certiorari"
    ],
@@ -1503,12 +1503,12 @@
    "id": "indian-polity-00100",
    "question": "Union Public Service Commission is best described as which of the following?",
    "options": [
-    "Deputy to the Prime Minister in the policy think tank",
-    "Aids and advises the President",
+    "Regulator of the securities market",
     "Recruits civil servants for the Union",
-    "Watches over vigilance in government"
+    "Council of States, permanent house",
+    "Apex judicial body of India"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Union Public Service Commission — Recruits civil servants for the Union.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1518,12 +1518,12 @@
    "id": "indian-polity-00101",
    "question": "Which part of the Constitution deals with: Right against Exploitation?",
    "options": [
-    "Part II, Articles 5-11",
-    "Article 214",
-    "Article 352",
-    "Articles 23-24"
+    "Article 148",
+    "Articles 23-24",
+    "Articles 19-22",
+    "Articles 25-28"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Right against Exploitation is covered under Articles 23-24.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1531,26 +1531,26 @@
   },
   {
    "id": "indian-polity-00102",
-   "question": "Which amendment is described as: Reduced the voting age from 21 to 18 years?",
+   "question": "Which amendment is described as: Reserved one-third of seats for women in legislatures?",
    "options": [
-    "73rd Amendment",
-    "86th Amendment",
-    "61st Amendment",
-    "74th Amendment"
+    "106th Amendment",
+    "52nd Amendment",
+    "74th Amendment",
+    "First Amendment"
    ],
-   "answer": 2,
-   "explanation": "61st Amendment — Reduced the voting age from 21 to 18 years.",
+   "answer": 0,
+   "explanation": "106th Amendment — Reserved one-third of seats for women in legislatures.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00103",
-   "question": "Source of the Concurrent List?",
+   "question": "In Indian polity, which answer matches: Source of the Concurrent List?",
    "options": [
-    "35 years",
-    "42nd Amendment",
-    "Land reform laws protected from judicial review",
+    "25",
+    "Anti-defection provisions",
+    "The Chief Justice of India",
     "Australia"
    ],
    "answer": 3,
@@ -1563,12 +1563,12 @@
    "id": "indian-polity-00104",
    "question": "Governor is best described as which of the following?",
    "options": [
-    "Local body at the district level",
+    "Union legislature consisting of the President and two Houses",
+    "Regulator of telecommunications",
     "Aids and advises the President",
-    "Constitutional head of a State",
-    "Administered by the President through administrators"
+    "Constitutional head of a State"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Governor — Constitutional head of a State.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1578,10 +1578,10 @@
    "id": "indian-polity-00105",
    "question": "Which part of the Constitution deals with: Appointment of the Chief Justice of India?",
    "options": [
-    "Article 17",
-    "Article 124",
     "Article 315",
-    "Article 23"
+    "Article 124",
+    "Article 23",
+    "Part III, Articles 12-35"
    ],
    "answer": 1,
    "explanation": "Appointment of the Chief Justice of India is covered under Article 124.",
@@ -1591,29 +1591,29 @@
   },
   {
    "id": "indian-polity-00106",
-   "question": "Which amendment is described as: Called the Mini Constitution; added Fundamental Duties?",
+   "question": "Which amendment is described as: Extended reservation of seats for SCs and STs?",
    "options": [
-    "104th Amendment",
-    "74th Amendment",
     "101st Amendment",
-    "42nd Amendment"
+    "104th Amendment",
+    "73rd Amendment",
+    "44th Amendment"
    ],
-   "answer": 3,
-   "explanation": "42nd Amendment — Called the Mini Constitution; added Fundamental Duties.",
+   "answer": 1,
+   "explanation": "104th Amendment — Extended reservation of seats for SCs and STs.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00107",
-   "question": "Term of the President of India?",
+   "question": "In Indian polity, which answer matches: Term of the President of India?",
    "options": [
-    "Quo Warranto",
-    "The Chief Justice of the concerned High Court",
-    "Canada",
-    "5 years"
+    "B. N. Rau",
+    "5 years",
+    "The Chief Justice of India",
+    "South Africa"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Term of the President of India — 5 years.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1623,12 +1623,12 @@
    "id": "indian-polity-00108",
    "question": "Rajya Sabha is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
-    "Council of States, permanent house",
-    "Chief legal adviser to the Government of India",
-    "Head of the Indian judiciary"
+    "Constitutional head of a State",
+    "Union legislature consisting of the President and two Houses",
+    "Recommends distribution of taxes between the Centre and States",
+    "Council of States, permanent house"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Rajya Sabha — Council of States, permanent house.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1638,12 +1638,12 @@
    "id": "indian-polity-00109",
    "question": "Which part of the Constitution deals with: Right to Constitutional Remedies?",
    "options": [
-    "Articles 19-22",
     "Article 32",
-    "Part XV, Articles 324-329",
-    "Part I, Articles 1-4"
+    "Part III, Articles 12-35",
+    "Article 21",
+    "Articles 25-28"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Right to Constitutional Remedies is covered under Article 32.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1651,29 +1651,29 @@
   },
   {
    "id": "indian-polity-00110",
-   "question": "Which amendment is described as: Gave constitutional status to Municipalities?",
+   "question": "Which amendment is described as: Provided reservation for economically weaker sections?",
    "options": [
-    "74th Amendment",
-    "44th Amendment",
-    "Seventh Amendment",
-    "101st Amendment"
+    "106th Amendment",
+    "103rd Amendment",
+    "73rd Amendment",
+    "First Amendment"
    ],
-   "answer": 0,
-   "explanation": "74th Amendment — Gave constitutional status to Municipalities.",
+   "answer": 1,
+   "explanation": "103rd Amendment — Provided reservation for economically weaker sections.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00111",
-   "question": "Term of a member of the Rajya Sabha?",
+   "question": "In Indian polity, which answer matches: Term of a member of the Rajya Sabha?",
    "options": [
-    "2019",
+    "30 years",
+    "26 November 1949",
     "6 years",
-    "Certiorari",
-    "Official languages"
+    "Japan"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Term of a member of the Rajya Sabha — 6 years.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1683,12 +1683,12 @@
    "id": "indian-polity-00112",
    "question": "Finance Commission is best described as which of the following?",
    "options": [
-    "Local self-government at the village level",
+    "House of the People",
+    "Deputy to the Prime Minister in the policy think tank",
     "Recommends distribution of taxes between the Centre and States",
-    "Watches over vigilance in government",
-    "Deputy to the Prime Minister in the policy think tank"
+    "Regulator of telecommunications"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Finance Commission — Recommends distribution of taxes between the Centre and States.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1698,12 +1698,12 @@
    "id": "indian-polity-00113",
    "question": "Which part of the Constitution deals with: Election of the President?",
    "options": [
-    "Part IVA, Article 51A",
+    "Articles 25-28",
+    "Article 75",
     "Article 54",
-    "Article 280",
-    "Article 76"
+    "Part XVIII, Articles 352-360"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Election of the President is covered under Article 54.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1711,29 +1711,29 @@
   },
   {
    "id": "indian-polity-00114",
-   "question": "Which amendment is described as: Made elementary education a Fundamental Right?",
+   "question": "Which amendment is described as: Introduced the Goods and Services Tax?",
    "options": [
-    "42nd Amendment",
-    "61st Amendment",
-    "74th Amendment",
-    "86th Amendment"
+    "86th Amendment",
+    "101st Amendment",
+    "44th Amendment",
+    "First Amendment"
    ],
-   "answer": 3,
-   "explanation": "86th Amendment — Made elementary education a Fundamental Right.",
+   "answer": 1,
+   "explanation": "101st Amendment — Introduced the Goods and Services Tax.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00115",
-   "question": "Twelfth Schedule deals with?",
+   "question": "In Indian polity, which answer matches: Twelfth Schedule deals with?",
    "options": [
-    "Cabinet Mission Plan",
-    "M. N. Roy",
-    "Article 112 (Annual Financial Statement)",
-    "Powers of Municipalities"
+    "Powers of Municipalities",
+    "Special status of Jammu and Kashmir",
+    "30 years",
+    "Article 112 (Annual Financial Statement)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Twelfth Schedule deals with — Powers of Municipalities.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1743,12 +1743,12 @@
    "id": "indian-polity-00116",
    "question": "Panchayat is best described as which of the following?",
    "options": [
-    "Head of the State Government",
+    "Deputy to the Prime Minister in the policy think tank",
+    "Aids and advises the President",
     "Local self-government at the village level",
-    "Supervises elections to Parliament and State legislatures",
-    "Apex judicial body of India"
+    "Head of the Union Government"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Panchayat — Local self-government at the village level.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1758,12 +1758,12 @@
    "id": "indian-polity-00117",
    "question": "Which part of the Constitution deals with: Union of India consisting of States and Union Territories?",
    "options": [
-    "Article 1",
-    "Article 23",
-    "Article 81",
-    "Articles 14-18"
+    "Article 54",
+    "Article 315",
+    "Articles 14-18",
+    "Article 1"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Union of India consisting of States and Union Territories is covered under Article 1.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1771,29 +1771,29 @@
   },
   {
    "id": "indian-polity-00118",
-   "question": "Which amendment is described as: Removed the right to property from Fundamental Rights?",
+   "question": "Which amendment is described as: Limited the size of the Council of Ministers?",
    "options": [
-    "74th Amendment",
-    "101st Amendment",
     "44th Amendment",
-    "106th Amendment"
+    "106th Amendment",
+    "74th Amendment",
+    "91st Amendment"
    ],
-   "answer": 2,
-   "explanation": "44th Amendment — Removed the right to property from Fundamental Rights.",
+   "answer": 3,
+   "explanation": "91st Amendment — Limited the size of the Council of Ministers.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00119",
-   "question": "Source of the emergency provisions?",
+   "question": "In Indian polity, which answer matches: Source of the emergency provisions?",
    "options": [
-    "26 January 1950",
-    "42nd Amendment",
     "Germany",
-    "M. N. Roy"
+    "2019",
+    "Quo Warranto",
+    "25 years"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Source of the emergency provisions — Germany.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1803,10 +1803,10 @@
    "id": "indian-polity-00120",
    "question": "Zilla Parishad is best described as which of the following?",
    "options": [
-    "Council of States, permanent house",
-    "Law-making body of a State",
+    "Regulator of the securities market",
+    "Watches over vigilance in government",
     "Local body at the district level",
-    "Recommends distribution of taxes between the Centre and States"
+    "Law-making body of a State"
    ],
    "answer": 2,
    "explanation": "Zilla Parishad — Local body at the district level.",
@@ -1818,12 +1818,12 @@
    "id": "indian-polity-00121",
    "question": "Which part of the Constitution deals with: Right to Equality?",
    "options": [
-    "Article 17",
-    "Part IVA, Article 51A",
-    "Part XV, Articles 324-329",
-    "Articles 14-18"
+    "Articles 25-28",
+    "Articles 14-18",
+    "Article 23",
+    "Part I, Articles 1-4"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Right to Equality is covered under Articles 14-18.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1831,29 +1831,29 @@
   },
   {
    "id": "indian-polity-00122",
-   "question": "Which amendment is described as: Introduced the anti-defection law (Tenth Schedule)?",
+   "question": "Which amendment is described as: Gave constitutional status to Panchayati Raj?",
    "options": [
+    "First Amendment",
+    "44th Amendment",
     "73rd Amendment",
-    "104th Amendment",
-    "52nd Amendment",
-    "61st Amendment"
+    "101st Amendment"
    ],
    "answer": 2,
-   "explanation": "52nd Amendment — Introduced the anti-defection law (Tenth Schedule).",
+   "explanation": "73rd Amendment — Gave constitutional status to Panchayati Raj.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00123",
-   "question": "Number of languages in the Eighth Schedule?",
+   "question": "In Indian polity, which answer matches: Number of languages in the Eighth Schedule?",
    "options": [
-    "United Kingdom",
-    "22",
-    "2019",
-    "South Africa"
+    "Kesavananda Bharati case (1973)",
+    "Comptroller and Auditor General",
+    "United States of America",
+    "22"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Number of languages in the Eighth Schedule — 22.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1863,9 +1863,9 @@
    "id": "indian-polity-00124",
    "question": "State Legislature is best described as which of the following?",
    "options": [
-    "Central bank and monetary authority",
-    "Deputy to the Prime Minister in the policy think tank",
-    "Recruits civil servants for the Union",
+    "Local self-government in urban areas",
+    "Constitutional head of a State",
+    "Protects human rights in India",
     "Law-making body of a State"
    ],
    "answer": 3,
@@ -1878,12 +1878,12 @@
    "id": "indian-polity-00125",
    "question": "Which part of the Constitution deals with: Directive Principles of State Policy?",
    "options": [
-    "Article 148",
-    "Article 214",
-    "Part III, Articles 12-35",
-    "Part IV, Articles 36-51"
+    "Part IV, Articles 36-51",
+    "Articles 25-28",
+    "Article 74",
+    "Part VI, Articles 152-237"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Directive Principles of State Policy is covered under Part IV, Articles 36-51.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -1891,29 +1891,29 @@
   },
   {
    "id": "indian-polity-00126",
-   "question": "Which amendment is described as: Provided reservation for economically weaker sections?",
+   "question": "Which amendment is described as: Reduced the voting age from 21 to 18 years?",
    "options": [
-    "52nd Amendment",
-    "103rd Amendment",
+    "86th Amendment",
     "First Amendment",
-    "74th Amendment"
+    "61st Amendment",
+    "104th Amendment"
    ],
-   "answer": 1,
-   "explanation": "103rd Amendment — Provided reservation for economically weaker sections.",
+   "answer": 2,
+   "explanation": "61st Amendment — Reduced the voting age from 21 to 18 years.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00127",
-   "question": "Which writ is issued to restrain an authority from acting beyond its power?",
+   "question": "In Indian polity, which answer matches: Which writ is issued to restrain an authority from acting beyond its power?",
    "options": [
+    "Cabinet Mission Plan",
     "Prohibition",
-    "Japan",
-    "South Africa",
-    "The Chief Justice of India"
+    "A Sovereign Socialist Secular Democratic Republic",
+    "The Prime Minister"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Which writ is issued to restrain an authority from acting beyond its power — Prohibition.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1923,12 +1923,12 @@
    "id": "indian-polity-00128",
    "question": "Solicitor General of India is best described as which of the following?",
    "options": [
-    "Supervises elections to Parliament and State legislatures",
-    "Second highest law officer of the Union",
-    "Aids and advises the President",
-    "Local body at the district level"
+    "Central bank and monetary authority",
+    "Council of States, permanent house",
+    "Law-making body of a State",
+    "Second highest law officer of the Union"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Solicitor General of India — Second highest law officer of the Union.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1938,10 +1938,10 @@
    "id": "indian-polity-00129",
    "question": "Which part of the Constitution deals with: Attorney General of India?",
    "options": [
-    "Article 18",
+    "Articles 25-28",
     "Article 76",
-    "Article 1",
-    "Article 214"
+    "Article 54",
+    "Article 165"
    ],
    "answer": 1,
    "explanation": "Attorney General of India is covered under Article 76.",
@@ -1951,29 +1951,29 @@
   },
   {
    "id": "indian-polity-00130",
-   "question": "Which amendment is described as: Limited the size of the Council of Ministers?",
+   "question": "Which amendment is described as: Called the Mini Constitution; added Fundamental Duties?",
    "options": [
-    "First Amendment",
-    "42nd Amendment",
+    "101st Amendment",
     "61st Amendment",
-    "91st Amendment"
+    "73rd Amendment",
+    "42nd Amendment"
    ],
    "answer": 3,
-   "explanation": "91st Amendment — Limited the size of the Council of Ministers.",
+   "explanation": "42nd Amendment — Called the Mini Constitution; added Fundamental Duties.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00131",
-   "question": "Which writ is issued to release a detained person?",
+   "question": "In Indian polity, which answer matches: Which writ is issued to release a detained person?",
    "options": [
+    "26 November 1949",
+    "The Supreme Court collegium",
     "Habeas Corpus",
-    "Article 112 (Annual Financial Statement)",
-    "1951",
-    "Land reform laws protected from judicial review"
+    "Canada"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which writ is issued to release a detained person — Habeas Corpus.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -1983,12 +1983,12 @@
    "id": "indian-polity-00132",
    "question": "President of India is best described as which of the following?",
    "options": [
-    "Head of the Union Government",
+    "Apex judicial body of India",
+    "Recruits civil servants for the Union",
     "Constitutional head of the Republic",
-    "Local body at the district level",
-    "Ex-officio Chairman of the Rajya Sabha"
+    "Policy think tank of the Government of India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "President of India — Constitutional head of the Republic.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1998,12 +1998,12 @@
    "id": "indian-polity-00133",
    "question": "Which part of the Constitution deals with: Services under the Union and States?",
    "options": [
-    "Article 32",
     "Part XIV, Articles 308-323",
     "Article 124",
-    "Article 165"
+    "Article 76",
+    "Article 75"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Services under the Union and States is covered under Part XIV, Articles 308-323.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2013,10 +2013,10 @@
    "id": "indian-polity-00134",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "103rd Amendment - 2002",
+    "103rd Amendment - 2016",
     "103rd Amendment - 2019",
-    "103rd Amendment - 1989",
-    "103rd Amendment - 1985"
+    "103rd Amendment - 2023",
+    "103rd Amendment - 1978"
    ],
    "answer": 1,
    "explanation": "Only 103rd Amendment - 2019 is correctly matched.",
@@ -2026,14 +2026,14 @@
   },
   {
    "id": "indian-polity-00135",
-   "question": "The budget is laid before Parliament under?",
+   "question": "In Indian polity, which answer matches: The budget is laid before Parliament under?",
    "options": [
-    "Comptroller and Auditor General",
-    "Mandamus",
+    "Dr. B. R. Ambedkar",
     "Article 112 (Annual Financial Statement)",
+    "2019",
     "The President of India"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The budget is laid before Parliament under — Article 112 (Annual Financial Statement).",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2043,12 +2043,12 @@
    "id": "indian-polity-00136",
    "question": "NITI Aayog is best described as which of the following?",
    "options": [
+    "Council of States, permanent house",
+    "Recommends distribution of taxes between the Centre and States",
     "Policy think tank of the Government of India",
-    "Second highest law officer of the Union",
-    "Constitutional head of the Republic",
-    "Chief legal adviser to the Government of India"
+    "Head of the Union Government"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "NITI Aayog — Policy think tank of the Government of India.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2058,12 +2058,12 @@
    "id": "indian-polity-00137",
    "question": "Which part of the Constitution deals with: Official language?",
    "options": [
-    "Article 124",
-    "Part IVA, Article 51A",
-    "Article 80",
-    "Part XVII, Articles 343-351"
+    "Articles 23-24",
+    "Part XVII, Articles 343-351",
+    "Part I, Articles 1-4",
+    "Article 352"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Official language is covered under Part XVII, Articles 343-351.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2073,9 +2073,9 @@
    "id": "indian-polity-00138",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "103rd Amendment - 1989",
+    "103rd Amendment - 1976",
     "103rd Amendment - 2019",
-    "103rd Amendment - 1985",
+    "103rd Amendment - 1992",
     "103rd Amendment - 2003"
    ],
    "answer": 1,
@@ -2086,11 +2086,11 @@
   },
   {
    "id": "indian-polity-00139",
-   "question": "Number of Parts in the Constitution (as amended)?",
+   "question": "In Indian polity, which answer matches: Number of Parts in the Constitution (as amended)?",
    "options": [
-    "Canada",
+    "Comptroller and Auditor General",
+    "Powers of Municipalities",
     "Special status of Jammu and Kashmir",
-    "Land reform laws protected from judicial review",
     "25"
    ],
    "answer": 3,
@@ -2103,9 +2103,9 @@
    "id": "indian-polity-00140",
    "question": "Election Commission of India is best described as which of the following?",
    "options": [
-    "Head of the Indian judiciary",
-    "Law-making body of a State",
     "Constitutional head of the Republic",
+    "Head of the Union Government",
+    "Local self-government at the village level",
     "Supervises elections to Parliament and State legislatures"
    ],
    "answer": 3,
@@ -2118,10 +2118,10 @@
    "id": "indian-polity-00141",
    "question": "Which part of the Constitution deals with: Fundamental Duties?",
    "options": [
-    "Article 1",
-    "Article 324",
+    "Article 54",
+    "Part IV, Articles 36-51",
     "Part IVA, Article 51A",
-    "Article 21"
+    "Articles 19-22"
    ],
    "answer": 2,
    "explanation": "Fundamental Duties is covered under Part IVA, Article 51A.",
@@ -2133,12 +2133,12 @@
    "id": "indian-polity-00142",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "106th Amendment - 2016",
     "106th Amendment - 2023",
-    "106th Amendment - 1978",
-    "106th Amendment - 2019"
+    "106th Amendment - 1951",
+    "106th Amendment - 1989",
+    "106th Amendment - 2002"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Only 106th Amendment - 2023 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -2146,12 +2146,12 @@
   },
   {
    "id": "indian-polity-00143",
-   "question": "Who is the head of the Union Council of Ministers?",
+   "question": "In Indian polity, which answer matches: Who is the head of the Union Council of Ministers?",
    "options": [
-    "11",
+    "26 November 1949",
     "The Prime Minister",
-    "United Kingdom",
-    "Land reform laws protected from judicial review"
+    "Ireland",
+    "Quo Warranto"
    ],
    "answer": 1,
    "explanation": "Who is the head of the Union Council of Ministers — The Prime Minister.",
@@ -2161,15 +2161,15 @@
   },
   {
    "id": "indian-polity-00144",
-   "question": "Which institution is described as: Ex-officio Chairman of the Rajya Sabha?",
+   "question": "Which institution is described as: Recruits civil servants for the Union?",
    "options": [
-    "NITI Aayog Vice Chairman",
-    "Comptroller and Auditor General",
-    "Zilla Parishad",
-    "Vice President of India"
+    "Union Public Service Commission",
+    "Finance Commission",
+    "SEBI",
+    "Municipality"
    ],
-   "answer": 3,
-   "explanation": "Ex-officio Chairman of the Rajya Sabha describes Vice President of India.",
+   "answer": 0,
+   "explanation": "Recruits civil servants for the Union describes Union Public Service Commission.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2178,12 +2178,12 @@
    "id": "indian-polity-00145",
    "question": "Which part of the Constitution deals with: The Union and its territory?",
    "options": [
+    "Article 74",
+    "Articles 25-28",
     "Part I, Articles 1-4",
-    "Article 214",
-    "Article 360",
-    "Articles 19-22"
+    "Article 23"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The Union and its territory is covered under Part I, Articles 1-4.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2193,12 +2193,12 @@
    "id": "indian-polity-00146",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
+    "106th Amendment - 2019",
+    "106th Amendment - 2003",
     "106th Amendment - 2023",
-    "106th Amendment - 1978",
-    "106th Amendment - 1992",
-    "106th Amendment - 2019"
+    "106th Amendment - 1978"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Only 106th Amendment - 2023 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
@@ -2206,14 +2206,14 @@
   },
   {
    "id": "indian-polity-00147",
-   "question": "Source of the federal structure with a strong Centre?",
+   "question": "In Indian polity, which answer matches: Source of the federal structure with a strong Centre?",
    "options": [
-    "Certiorari",
-    "25 years",
+    "Dr. Rajendra Prasad",
     "Canada",
-    "2019"
+    "United States of America",
+    "Prohibition"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Source of the federal structure with a strong Centre — Canada.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2221,15 +2221,15 @@
   },
   {
    "id": "indian-polity-00148",
-   "question": "Which institution is described as: Local body at the district level?",
+   "question": "Which institution is described as: Head of the State Government?",
    "options": [
-    "Vice President of India",
-    "Parliament of India",
-    "Zilla Parishad",
-    "Finance Commission"
+    "Reserve Bank of India",
+    "Comptroller and Auditor General",
+    "Union Territories",
+    "Chief Minister"
    ],
-   "answer": 2,
-   "explanation": "Local body at the district level describes Zilla Parishad.",
+   "answer": 3,
+   "explanation": "Head of the State Government describes Chief Minister.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2238,8 +2238,8 @@
    "id": "indian-polity-00149",
    "question": "Which part of the Constitution deals with: Composition of the Rajya Sabha?",
    "options": [
-    "Article 124",
-    "Article 324",
+    "Articles 25-28",
+    "Article 21",
     "Article 214",
     "Article 80"
    ],
@@ -2253,27 +2253,27 @@
    "id": "indian-polity-00150",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "73rd Amendment - 2023",
-    "73rd Amendment - 1992",
-    "73rd Amendment - 2002",
-    "73rd Amendment - 1956"
+    "74th Amendment - 1951",
+    "74th Amendment - 2019",
+    "74th Amendment - 1992",
+    "74th Amendment - 2016"
    ],
-   "answer": 1,
-   "explanation": "Only 73rd Amendment - 1992 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only 74th Amendment - 1992 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00151",
-   "question": "Minimum age to become a member of the Rajya Sabha?",
+   "question": "In Indian polity, which answer matches: Minimum age to become a member of the Rajya Sabha?",
    "options": [
-    "The Supreme Court collegium",
+    "30 years",
     "2019",
-    "Land reform laws protected from judicial review",
-    "30 years"
+    "6 years",
+    "The Governor"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Minimum age to become a member of the Rajya Sabha — 30 years.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2281,15 +2281,15 @@
   },
   {
    "id": "indian-polity-00152",
-   "question": "Which institution is described as: Protects human rights in India?",
+   "question": "Which institution is described as: Second highest law officer of the Union?",
    "options": [
-    "Governor",
-    "National Human Rights Commission",
-    "Supreme Court of India",
-    "Chief Minister"
+    "Council of Ministers",
+    "Solicitor General of India",
+    "Vice President of India",
+    "Finance Commission"
    ],
    "answer": 1,
-   "explanation": "Protects human rights in India describes National Human Rights Commission.",
+   "explanation": "Second highest law officer of the Union describes Solicitor General of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2298,12 +2298,12 @@
    "id": "indian-polity-00153",
    "question": "Which part of the Constitution deals with: Speaker and Deputy Speaker of the Lok Sabha?",
    "options": [
-    "Article 165",
     "Article 93",
-    "Article 1",
-    "Part XV, Articles 324-329"
+    "Article 81",
+    "Article 360",
+    "Article 324"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Speaker and Deputy Speaker of the Lok Sabha is covered under Article 93.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2313,27 +2313,27 @@
    "id": "indian-polity-00154",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "73rd Amendment - 2019",
-    "73rd Amendment - 1992",
-    "73rd Amendment - 1951",
-    "73rd Amendment - 2023"
+    "74th Amendment - 1978",
+    "74th Amendment - 2003",
+    "74th Amendment - 1992",
+    "74th Amendment - 2019"
    ],
-   "answer": 1,
-   "explanation": "Only 73rd Amendment - 1992 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only 74th Amendment - 1992 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00155",
-   "question": "Removal of the President is called?",
+   "question": "In Indian polity, which answer matches: Removal of the President is called?",
    "options": [
-    "Impeachment",
     "Quo Warranto",
-    "Comptroller and Auditor General",
-    "11"
+    "Impeachment",
+    "Mandamus",
+    "35 years"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Removal of the President is called — Impeachment.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2341,15 +2341,15 @@
   },
   {
    "id": "indian-polity-00156",
-   "question": "Which institution is described as: Local self-government in urban areas?",
+   "question": "Which institution is described as: Constitutional head of the Republic?",
    "options": [
-    "Supreme Court of India",
-    "Attorney General of India",
-    "Comptroller and Auditor General",
-    "Municipality"
+    "President of India",
+    "Union Territories",
+    "Chief Justice of India",
+    "Supreme Court of India"
    ],
-   "answer": 3,
-   "explanation": "Local self-government in urban areas describes Municipality.",
+   "answer": 0,
+   "explanation": "Constitutional head of the Republic describes President of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2358,12 +2358,12 @@
    "id": "indian-polity-00157",
    "question": "Which part of the Constitution deals with: The State Government?",
    "options": [
-    "Article 24",
-    "Part IVA, Article 51A",
-    "Part IX, Articles 243-243O",
-    "Part VI, Articles 152-237"
+    "Article 124",
+    "Articles 19-22",
+    "Part VI, Articles 152-237",
+    "Part III, Articles 12-35"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The State Government is covered under Part VI, Articles 152-237.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2373,27 +2373,27 @@
    "id": "indian-polity-00158",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Amendment - 1951",
-    "First Amendment - 2003",
-    "First Amendment - 1985",
-    "First Amendment - 1956"
+    "101st Amendment - 1951",
+    "101st Amendment - 2016",
+    "101st Amendment - 1992",
+    "101st Amendment - 2019"
    ],
-   "answer": 0,
-   "explanation": "Only First Amendment - 1951 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only 101st Amendment - 2016 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00159",
-   "question": "The word 'socialist' was added by?",
+   "question": "In Indian polity, which answer matches: The word 'socialist' was added by?",
    "options": [
     "Union, State and Concurrent Lists",
+    "Ireland",
     "42nd Amendment",
-    "1976",
-    "25"
+    "Parliament"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The word 'socialist' was added by — 42nd Amendment.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2401,15 +2401,15 @@
   },
   {
    "id": "indian-polity-00160",
-   "question": "Which institution is described as: Recruits civil servants for the Union?",
+   "question": "Which institution is described as: Regulator of the securities market?",
    "options": [
-    "Prime Minister of India",
-    "Union Public Service Commission",
-    "NITI Aayog",
-    "IRDAI"
+    "Parliament of India",
+    "SEBI",
+    "Reserve Bank of India",
+    "Election Commission of India"
    ],
    "answer": 1,
-   "explanation": "Recruits civil servants for the Union describes Union Public Service Commission.",
+   "explanation": "Regulator of the securities market describes SEBI.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2418,12 +2418,12 @@
    "id": "indian-polity-00161",
    "question": "Which part of the Constitution deals with: Elections?",
    "options": [
-    "Articles 29-30",
-    "Article 124",
-    "Part XV, Articles 324-329",
-    "Article 75"
+    "Article 80",
+    "Article 1",
+    "Article 360",
+    "Part XV, Articles 324-329"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Elections is covered under Part XV, Articles 324-329.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2433,25 +2433,25 @@
    "id": "indian-polity-00162",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Amendment - 1951",
-    "First Amendment - 1976",
-    "First Amendment - 2003",
-    "First Amendment - 2016"
+    "101st Amendment - 2016",
+    "101st Amendment - 1976",
+    "101st Amendment - 2003",
+    "101st Amendment - 1956"
    ],
    "answer": 0,
-   "explanation": "Only First Amendment - 1951 is correctly matched.",
+   "explanation": "Only 101st Amendment - 2016 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00163",
-   "question": "Ninth Schedule deals with?",
+   "question": "In Indian polity, which answer matches: Ninth Schedule deals with?",
    "options": [
-    "6 months",
-    "Canada",
+    "Anti-defection provisions",
+    "The Supreme Court collegium",
     "Land reform laws protected from judicial review",
-    "22"
+    "Cabinet Mission Plan"
    ],
    "answer": 2,
    "explanation": "Ninth Schedule deals with — Land reform laws protected from judicial review.",
@@ -2461,15 +2461,15 @@
   },
   {
    "id": "indian-polity-00164",
-   "question": "Which institution is described as: Head of the Union Government?",
+   "question": "Which institution is described as: Watches over vigilance in government?",
    "options": [
-    "Prime Minister of India",
-    "SEBI",
-    "Council of Ministers",
-    "Chief Justice of India"
+    "State Legislature",
+    "Vice President of India",
+    "Central Vigilance Commission",
+    "Council of Ministers"
    ],
-   "answer": 0,
-   "explanation": "Head of the Union Government describes Prime Minister of India.",
+   "answer": 2,
+   "explanation": "Watches over vigilance in government describes Central Vigilance Commission.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2478,12 +2478,12 @@
    "id": "indian-polity-00165",
    "question": "Which part of the Constitution deals with: Finance Commission?",
    "options": [
-    "Article 23",
-    "Part XVII, Articles 343-351",
-    "Part IVA, Article 51A",
-    "Article 280"
+    "Article 280",
+    "Part III, Articles 12-35",
+    "Article 32",
+    "Article 124"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Finance Commission is covered under Article 280.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2493,27 +2493,27 @@
    "id": "indian-polity-00166",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "74th Amendment - 1992",
-    "74th Amendment - 1989",
-    "74th Amendment - 2002",
-    "74th Amendment - 1956"
+    "First Amendment - 2003",
+    "First Amendment - 1985",
+    "First Amendment - 1951",
+    "First Amendment - 2019"
    ],
-   "answer": 0,
-   "explanation": "Only 74th Amendment - 1992 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only First Amendment - 1951 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00167",
-   "question": "Number of Fundamental Rights?",
+   "question": "In Indian polity, which answer matches: Number of Fundamental Rights?",
    "options": [
+    "Union, State and Concurrent Lists",
     "1951",
     "6",
-    "25 years",
-    "2019"
+    "35 years"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Number of Fundamental Rights — 6.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2521,15 +2521,15 @@
   },
   {
    "id": "indian-polity-00168",
-   "question": "Which institution is described as: Central bank and monetary authority?",
+   "question": "Which institution is described as: Administered by the President through administrators?",
    "options": [
-    "Election Commission of India",
-    "Parliament of India",
-    "State Legislature",
-    "Reserve Bank of India"
+    "Central Vigilance Commission",
+    "NITI Aayog Vice Chairman",
+    "Union Territories",
+    "Lok Sabha"
    ],
-   "answer": 3,
-   "explanation": "Central bank and monetary authority describes Reserve Bank of India.",
+   "answer": 2,
+   "explanation": "Administered by the President through administrators describes Union Territories.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2538,12 +2538,12 @@
    "id": "indian-polity-00169",
    "question": "Which part of the Constitution deals with: Right to Education?",
    "options": [
-    "Part IV, Articles 36-51",
-    "Article 21A",
     "Article 315",
-    "Article 74"
+    "Article 324",
+    "Article 21A",
+    "Article 75"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Right to Education is covered under Article 21A.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2553,27 +2553,27 @@
    "id": "indian-polity-00170",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "74th Amendment - 1992",
-    "74th Amendment - 2023",
-    "74th Amendment - 1956",
-    "74th Amendment - 2003"
+    "First Amendment - 1951",
+    "First Amendment - 1992",
+    "First Amendment - 2003",
+    "First Amendment - 1956"
    ],
    "answer": 0,
-   "explanation": "Only 74th Amendment - 1992 is correctly matched.",
+   "explanation": "Only First Amendment - 1951 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00171",
-   "question": "Who appoints the Governor of a State?",
+   "question": "In Indian polity, which answer matches: Who appoints the Governor of a State?",
    "options": [
-    "12",
-    "The President of India",
-    "A Sovereign Socialist Secular Democratic Republic",
-    "6"
+    "Mandamus",
+    "1951",
+    "Canada",
+    "The President of India"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Who appoints the Governor of a State — The President of India.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2581,15 +2581,15 @@
   },
   {
    "id": "indian-polity-00172",
-   "question": "Which institution is described as: House of the People?",
+   "question": "Which institution is described as: Recommends distribution of taxes between the Centre and States?",
    "options": [
-    "Lok Sabha",
-    "President of India",
-    "Central Vigilance Commission",
-    "Vice President of India"
+    "Finance Commission",
+    "Union Territories",
+    "NITI Aayog Vice Chairman",
+    "Chief Minister"
    ],
    "answer": 0,
-   "explanation": "House of the People describes Lok Sabha.",
+   "explanation": "Recommends distribution of taxes between the Centre and States describes Finance Commission.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2598,12 +2598,12 @@
    "id": "indian-polity-00173",
    "question": "Which part of the Constitution deals with: Fundamental Rights?",
    "options": [
-    "Article 17",
-    "Article 1",
-    "Article 74",
-    "Part III, Articles 12-35"
+    "Article 356",
+    "Part III, Articles 12-35",
+    "Article 124",
+    "Article 23"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Fundamental Rights is covered under Part III, Articles 12-35.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2613,27 +2613,27 @@
    "id": "indian-polity-00174",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "104th Amendment - 2019",
-    "104th Amendment - 1976",
-    "104th Amendment - 1992",
-    "104th Amendment - 1989"
+    "Seventh Amendment - 2002",
+    "Seventh Amendment - 1976",
+    "Seventh Amendment - 2019",
+    "Seventh Amendment - 1956"
    ],
-   "answer": 0,
-   "explanation": "Only 104th Amendment - 2019 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Seventh Amendment - 1956 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00175",
-   "question": "Money Bill can be introduced only in?",
+   "question": "In Indian polity, which answer matches: Money Bill can be introduced only in?",
    "options": [
+    "5 years",
     "The Lok Sabha",
-    "The President of India",
-    "Comptroller and Auditor General",
-    "Canada"
+    "26 January 1950",
+    "Dr. Rajendra Prasad"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Money Bill can be introduced only in — The Lok Sabha.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2641,15 +2641,15 @@
   },
   {
    "id": "indian-polity-00176",
-   "question": "Which institution is described as: Recommends distribution of taxes between the Centre and States?",
+   "question": "Which institution is described as: Central bank and monetary authority?",
    "options": [
-    "Parliament of India",
-    "Reserve Bank of India",
     "IRDAI",
-    "Finance Commission"
+    "Vice President of India",
+    "Reserve Bank of India",
+    "Governor"
    ],
-   "answer": 3,
-   "explanation": "Recommends distribution of taxes between the Centre and States describes Finance Commission.",
+   "answer": 2,
+   "explanation": "Central bank and monetary authority describes Reserve Bank of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2658,12 +2658,12 @@
    "id": "indian-polity-00177",
    "question": "Which part of the Constitution deals with: Council of Ministers to aid and advise the President?",
    "options": [
-    "Article 324",
     "Article 74",
-    "Article 80",
-    "Article 352"
+    "Article 93",
+    "Article 18",
+    "Part III, Articles 12-35"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Council of Ministers to aid and advise the President is covered under Article 74.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2673,27 +2673,27 @@
    "id": "indian-polity-00178",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "104th Amendment - 1956",
-    "104th Amendment - 2019",
-    "104th Amendment - 1989",
-    "104th Amendment - 1992"
+    "Seventh Amendment - 1956",
+    "Seventh Amendment - 2023",
+    "Seventh Amendment - 2003",
+    "Seventh Amendment - 1989"
    ],
-   "answer": 1,
-   "explanation": "Only 104th Amendment - 2019 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Seventh Amendment - 1956 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00179",
-   "question": "Source of procedure established by law?",
+   "question": "In Indian polity, which answer matches: Source of procedure established by law?",
    "options": [
-    "Germany",
-    "Quo Warranto",
-    "Japan",
-    "The President of India"
+    "The President of India",
+    "25",
+    "Powers of Municipalities",
+    "Japan"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Source of procedure established by law — Japan.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2701,15 +2701,15 @@
   },
   {
    "id": "indian-polity-00180",
-   "question": "Which institution is described as: Regulator of the insurance sector?",
+   "question": "Which institution is described as: Head of the Indian judiciary?",
    "options": [
-    "Vice President of India",
-    "Attorney General of India",
-    "Solicitor General of India",
-    "IRDAI"
+    "Chief Justice of India",
+    "Lok Sabha",
+    "Prime Minister of India",
+    "Reserve Bank of India"
    ],
-   "answer": 3,
-   "explanation": "Regulator of the insurance sector describes IRDAI.",
+   "answer": 0,
+   "explanation": "Head of the Indian judiciary describes Chief Justice of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2718,12 +2718,12 @@
    "id": "indian-polity-00181",
    "question": "Which part of the Constitution deals with: Prevention of human trafficking and forced labour?",
    "options": [
-    "Part XVIII, Articles 352-360",
-    "Article 32",
+    "Article 76",
     "Article 23",
-    "Article 93"
+    "Article 165",
+    "Part XV, Articles 324-329"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Prevention of human trafficking and forced labour is covered under Article 23.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2733,27 +2733,27 @@
    "id": "indian-polity-00182",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "52nd Amendment - 1985",
-    "52nd Amendment - 1951",
-    "52nd Amendment - 2003",
-    "52nd Amendment - 1992"
+    "73rd Amendment - 1992",
+    "73rd Amendment - 1989",
+    "73rd Amendment - 1976",
+    "73rd Amendment - 1985"
    ],
    "answer": 0,
-   "explanation": "Only 52nd Amendment - 1985 is correctly matched.",
+   "explanation": "Only 73rd Amendment - 1992 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00183",
-   "question": "The word 'secular' was added by?",
+   "question": "In Indian polity, which answer matches: The word 'secular' was added by?",
    "options": [
-    "1951",
-    "552 members",
-    "18 years",
-    "42nd Amendment"
+    "Kesavananda Bharati case (1973)",
+    "42nd Amendment",
+    "Land reform laws protected from judicial review",
+    "Canada"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The word 'secular' was added by — 42nd Amendment.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2761,15 +2761,15 @@
   },
   {
    "id": "indian-polity-00184",
-   "question": "Which institution is described as: Council of States, permanent house?",
+   "question": "Which institution is described as: Ex-officio Chairman of the Rajya Sabha?",
    "options": [
-    "Chief Justice of India",
+    "Comptroller and Auditor General",
     "Vice President of India",
-    "Rajya Sabha",
+    "President of India",
     "Union Territories"
    ],
-   "answer": 2,
-   "explanation": "Council of States, permanent house describes Rajya Sabha.",
+   "answer": 1,
+   "explanation": "Ex-officio Chairman of the Rajya Sabha describes Vice President of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2778,12 +2778,12 @@
    "id": "indian-polity-00185",
    "question": "Which part of the Constitution deals with: Citizenship?",
    "options": [
-    "Article 76",
-    "Article 315",
-    "Article 352",
-    "Part II, Articles 5-11"
+    "Part V, Articles 52-151",
+    "Article 21A",
+    "Part II, Articles 5-11",
+    "Article 124"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Citizenship is covered under Part II, Articles 5-11.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2793,25 +2793,25 @@
    "id": "indian-polity-00186",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "52nd Amendment - 1976",
-    "52nd Amendment - 1985",
-    "52nd Amendment - 1956",
-    "52nd Amendment - 2003"
+    "73rd Amendment - 2019",
+    "73rd Amendment - 1992",
+    "73rd Amendment - 1989",
+    "73rd Amendment - 1956"
    ],
    "answer": 1,
-   "explanation": "Only 52nd Amendment - 1985 is correctly matched.",
+   "explanation": "Only 73rd Amendment - 1992 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00187",
-   "question": "Maximum strength of the Rajya Sabha?",
+   "question": "In Indian polity, which answer matches: Maximum strength of the Rajya Sabha?",
    "options": [
     "250 members",
-    "12",
-    "Official languages",
-    "Dr. Rajendra Prasad"
+    "2019",
+    "26 November 1949",
+    "552 members"
    ],
    "answer": 0,
    "explanation": "Maximum strength of the Rajya Sabha — 250 members.",
@@ -2821,15 +2821,15 @@
   },
   {
    "id": "indian-polity-00188",
-   "question": "Which institution is described as: Regulator of the securities market?",
+   "question": "Which institution is described as: Apex judicial body of India?",
    "options": [
-    "SEBI",
-    "Vice President of India",
-    "President of India",
-    "Union Territories"
+    "Municipality",
+    "Supreme Court of India",
+    "Prime Minister of India",
+    "President of India"
    ],
-   "answer": 0,
-   "explanation": "Regulator of the securities market describes SEBI.",
+   "answer": 1,
+   "explanation": "Apex judicial body of India describes Supreme Court of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2838,10 +2838,10 @@
    "id": "indian-polity-00189",
    "question": "Which part of the Constitution deals with: Emergency provisions?",
    "options": [
-    "Article 93",
-    "Part IV, Articles 36-51",
+    "Article 124",
+    "Part IVA, Article 51A",
     "Part XVIII, Articles 352-360",
-    "Article 80"
+    "Article 21A"
    ],
    "answer": 2,
    "explanation": "Emergency provisions is covered under Part XVIII, Articles 352-360.",
@@ -2853,27 +2853,27 @@
    "id": "indian-polity-00190",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "61st Amendment - 1956",
-    "61st Amendment - 1989",
-    "61st Amendment - 1976",
-    "61st Amendment - 1978"
+    "91st Amendment - 2003",
+    "91st Amendment - 1992",
+    "91st Amendment - 1989",
+    "91st Amendment - 1951"
    ],
-   "answer": 1,
-   "explanation": "Only 61st Amendment - 1989 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only 91st Amendment - 2003 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00191",
-   "question": "Number of Fundamental Duties?",
+   "question": "In Indian polity, which answer matches: Number of Fundamental Duties?",
    "options": [
-    "11",
-    "30 years",
-    "2019",
-    "The Lok Sabha"
+    "Dr. B. R. Ambedkar",
+    "9 December 1946",
+    "6 years",
+    "11"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Number of Fundamental Duties — 11.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2881,15 +2881,15 @@
   },
   {
    "id": "indian-polity-00192",
-   "question": "Which institution is described as: Aids and advises the President?",
+   "question": "Which institution is described as: Deputy to the Prime Minister in the policy think tank?",
    "options": [
-    "Municipality",
-    "Election Commission of India",
-    "Vice President of India",
-    "Council of Ministers"
+    "Union Territories",
+    "NITI Aayog Vice Chairman",
+    "Panchayat",
+    "Comptroller and Auditor General"
    ],
-   "answer": 3,
-   "explanation": "Aids and advises the President describes Council of Ministers.",
+   "answer": 1,
+   "explanation": "Deputy to the Prime Minister in the policy think tank describes NITI Aayog Vice Chairman.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2898,12 +2898,12 @@
    "id": "indian-polity-00193",
    "question": "Which part of the Constitution deals with: Emergency due to war or external aggression?",
    "options": [
-    "Part III, Articles 12-35",
-    "Article 76",
-    "Articles 19-22",
-    "Article 352"
+    "Article 93",
+    "Part IV, Articles 36-51",
+    "Article 352",
+    "Article 80"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Emergency due to war or external aggression is covered under Article 352.",
    "topic": "Constitution Articles",
    "level": 2,
@@ -2913,27 +2913,27 @@
    "id": "indian-polity-00194",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "61st Amendment - 2016",
-    "61st Amendment - 1992",
-    "61st Amendment - 2002",
-    "61st Amendment - 1989"
+    "91st Amendment - 1992",
+    "91st Amendment - 2003",
+    "91st Amendment - 1976",
+    "91st Amendment - 1956"
    ],
-   "answer": 3,
-   "explanation": "Only 61st Amendment - 1989 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only 91st Amendment - 2003 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00195",
-   "question": "Minimum age to become a voter in India?",
+   "question": "In Indian polity, which answer matches: Minimum age to become a voter in India?",
    "options": [
+    "Parliament",
+    "The Lok Sabha",
     "18 years",
-    "Prohibition",
-    "26 November 1949",
-    "Kesavananda Bharati case (1973)"
+    "30 years"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Minimum age to become a voter in India — 18 years.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -2941,30 +2941,30 @@
   },
   {
    "id": "indian-polity-00196",
-   "question": "Which institution is described as: Regulator of telecommunications?",
+   "question": "Which institution is described as: Constitutional head of a State?",
    "options": [
-    "Telecom Regulatory Authority of India",
-    "Parliament of India",
-    "Finance Commission",
-    "Vice President of India"
+    "State Legislature",
+    "SEBI",
+    "Union Territories",
+    "Governor"
    ],
-   "answer": 0,
-   "explanation": "Regulator of telecommunications describes Telecom Regulatory Authority of India.",
+   "answer": 3,
+   "explanation": "Constitutional head of a State describes Governor.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00197",
-   "question": "Article 18 of the Constitution deals with which of the following?",
+   "question": "Articles 19-22 of the Constitution deals with which of the following?",
    "options": [
-    "Abolition of titles",
-    "The State Government",
-    "Fundamental Rights",
-    "Council of Ministers to aid and advise the President"
+    "Advocate General of a State",
+    "Protection of life and personal liberty",
+    "Right to Freedom",
+    "President's rule in states"
    ],
-   "answer": 0,
-   "explanation": "Article 18 deals with Abolition of titles.",
+   "answer": 2,
+   "explanation": "Articles 19-22 deals with Right to Freedom.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -2973,24 +2973,24 @@
    "id": "indian-polity-00198",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "86th Amendment - 2002",
-    "86th Amendment - 1992",
-    "86th Amendment - 1985",
-    "86th Amendment - 1978"
+    "104th Amendment - 2019",
+    "104th Amendment - 1985",
+    "104th Amendment - 1978",
+    "104th Amendment - 1956"
    ],
    "answer": 0,
-   "explanation": "Only 86th Amendment - 2002 is correctly matched.",
+   "explanation": "Only 104th Amendment - 2019 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00199",
-   "question": "Date the Constitution came into force?",
+   "question": "In Indian polity, which answer matches: Date the Constitution came into force?",
    "options": [
-    "18 years",
-    "Quo Warranto",
-    "Australia",
+    "9 December 1946",
+    "12",
+    "The President of India",
     "26 January 1950"
    ],
    "answer": 3,
@@ -3001,30 +3001,30 @@
   },
   {
    "id": "indian-polity-00200",
-   "question": "Which institution is described as: Union legislature consisting of the President and two Houses?",
+   "question": "Which institution is described as: Local body at the district level?",
    "options": [
-    "Municipality",
-    "Finance Commission",
-    "IRDAI",
-    "Parliament of India"
+    "Chief Minister",
+    "President of India",
+    "Solicitor General of India",
+    "Zilla Parishad"
    ],
    "answer": 3,
-   "explanation": "Union legislature consisting of the President and two Houses describes Parliament of India.",
+   "explanation": "Local body at the district level describes Zilla Parishad.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00201",
-   "question": "Article 74 of the Constitution deals with which of the following?",
+   "question": "Part III, Articles 12-35 of the Constitution deals with which of the following?",
    "options": [
-    "Council of Ministers to aid and advise the President",
-    "Composition of the Rajya Sabha",
-    "Official language",
-    "Emergency provisions"
+    "Emergency due to war or external aggression",
+    "High Courts",
+    "President's rule in states",
+    "Fundamental Rights"
    ],
-   "answer": 0,
-   "explanation": "Article 74 deals with Council of Ministers to aid and advise the President.",
+   "answer": 3,
+   "explanation": "Part III, Articles 12-35 deals with Fundamental Rights.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3033,27 +3033,27 @@
    "id": "indian-polity-00202",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "86th Amendment - 2003",
-    "86th Amendment - 1951",
-    "86th Amendment - 2002",
-    "86th Amendment - 2016"
+    "104th Amendment - 1976",
+    "104th Amendment - 2016",
+    "104th Amendment - 2019",
+    "104th Amendment - 1992"
    ],
    "answer": 2,
-   "explanation": "Only 86th Amendment - 2002 is correctly matched.",
+   "explanation": "Only 104th Amendment - 2019 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00203",
-   "question": "The First Amendment of the Constitution was made in?",
+   "question": "In Indian polity, which answer matches: The First Amendment of the Constitution was made in?",
    "options": [
-    "6 months",
-    "250 members",
     "1951",
-    "Dr. Rajendra Prasad"
+    "B. N. Rau",
+    "Habeas Corpus",
+    "6 years"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The First Amendment of the Constitution was made in — 1951.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3061,30 +3061,30 @@
   },
   {
    "id": "indian-polity-00204",
-   "question": "Which institution is described as: Supervises elections to Parliament and State legislatures?",
+   "question": "Which institution is described as: Union legislature consisting of the President and two Houses?",
    "options": [
+    "National Human Rights Commission",
     "Prime Minister of India",
     "Parliament of India",
-    "Election Commission of India",
-    "Chief Minister"
+    "Union Territories"
    ],
    "answer": 2,
-   "explanation": "Supervises elections to Parliament and State legislatures describes Election Commission of India.",
+   "explanation": "Union legislature consisting of the President and two Houses describes Parliament of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00205",
-   "question": "Part III, Articles 12-35 of the Constitution deals with which of the following?",
+   "question": "Article 76 of the Constitution deals with which of the following?",
    "options": [
+    "The Union Government",
+    "Attorney General of India",
     "Fundamental Rights",
-    "Election Commission of India",
-    "Composition of the Rajya Sabha",
-    "Union Public Service Commission"
+    "Abolition of untouchability"
    ],
-   "answer": 0,
-   "explanation": "Part III, Articles 12-35 deals with Fundamental Rights.",
+   "answer": 1,
+   "explanation": "Article 76 deals with Attorney General of India.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3093,27 +3093,27 @@
    "id": "indian-polity-00206",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "44th Amendment - 1978",
-    "44th Amendment - 2023",
-    "44th Amendment - 1989",
-    "44th Amendment - 2019"
+    "52nd Amendment - 1985",
+    "52nd Amendment - 1989",
+    "52nd Amendment - 1978",
+    "52nd Amendment - 1992"
    ],
    "answer": 0,
-   "explanation": "Only 44th Amendment - 1978 is correctly matched.",
+   "explanation": "Only 52nd Amendment - 1985 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00207",
-   "question": "Who administers the oath to the Governor?",
+   "question": "In Indian polity, which answer matches: Who administers the oath to the Governor?",
    "options": [
-    "Election Commission of India",
+    "Powers of Municipalities",
+    "22",
     "The Chief Justice of the concerned High Court",
-    "12",
-    "42nd Amendment"
+    "The President of India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Who administers the oath to the Governor — The Chief Justice of the concerned High Court.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3121,30 +3121,30 @@
   },
   {
    "id": "indian-polity-00208",
-   "question": "Which institution is described as: Administered by the President through administrators?",
+   "question": "Which institution is described as: Regulator of telecommunications?",
    "options": [
-    "NITI Aayog",
-    "SEBI",
-    "Supreme Court of India",
-    "Union Territories"
+    "Central Vigilance Commission",
+    "Telecom Regulatory Authority of India",
+    "Chief Justice of India",
+    "NITI Aayog"
    ],
-   "answer": 3,
-   "explanation": "Administered by the President through administrators describes Union Territories.",
+   "answer": 1,
+   "explanation": "Regulator of telecommunications describes Telecom Regulatory Authority of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00209",
-   "question": "Article 17 of the Constitution deals with which of the following?",
+   "question": "Part IV, Articles 36-51 of the Constitution deals with which of the following?",
    "options": [
+    "Citizenship",
+    "Directive Principles of State Policy",
     "Financial emergency",
-    "Cultural and Educational Rights",
-    "Advocate General of a State",
-    "Abolition of untouchability"
+    "Emergency provisions"
    ],
-   "answer": 3,
-   "explanation": "Article 17 deals with Abolition of untouchability.",
+   "answer": 1,
+   "explanation": "Part IV, Articles 36-51 deals with Directive Principles of State Policy.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3153,27 +3153,27 @@
    "id": "indian-polity-00210",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "44th Amendment - 1978",
-    "44th Amendment - 2003",
-    "44th Amendment - 2016",
-    "44th Amendment - 2019"
+    "52nd Amendment - 2002",
+    "52nd Amendment - 2003",
+    "52nd Amendment - 1985",
+    "52nd Amendment - 2016"
    ],
-   "answer": 0,
-   "explanation": "Only 44th Amendment - 1978 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only 52nd Amendment - 1985 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00211",
-   "question": "Which writ is issued by a higher court to a lower court to send records?",
+   "question": "In Indian polity, which answer matches: Which writ is issued by a higher court to a lower court to send records?",
    "options": [
-    "Comptroller and Auditor General",
-    "18 years",
+    "35 years",
     "Certiorari",
-    "5 years"
+    "6 years",
+    "22"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which writ is issued by a higher court to a lower court to send records — Certiorari.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3181,30 +3181,30 @@
   },
   {
    "id": "indian-polity-00212",
-   "question": "Which institution is described as: Policy think tank of the Government of India?",
+   "question": "Which institution is described as: Supervises elections to Parliament and State legislatures?",
    "options": [
-    "President of India",
-    "NITI Aayog",
-    "Union Territories",
-    "Prime Minister of India"
+    "Finance Commission",
+    "Panchayat",
+    "Election Commission of India",
+    "Lok Sabha"
    ],
-   "answer": 1,
-   "explanation": "Policy think tank of the Government of India describes NITI Aayog.",
+   "answer": 2,
+   "explanation": "Supervises elections to Parliament and State legislatures describes Election Commission of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00213",
-   "question": "Article 360 of the Constitution deals with which of the following?",
+   "question": "Article 324 of the Constitution deals with which of the following?",
    "options": [
-    "Financial emergency",
-    "Directive Principles of State Policy",
-    "Panchayats",
-    "Advocate General of a State"
+    "Election Commission of India",
+    "Finance Commission",
+    "Elections",
+    "Right to Equality"
    ],
    "answer": 0,
-   "explanation": "Article 360 deals with Financial emergency.",
+   "explanation": "Article 324 deals with Election Commission of India.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3213,27 +3213,27 @@
    "id": "indian-polity-00214",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "101st Amendment - 2002",
-    "101st Amendment - 1951",
-    "101st Amendment - 2016",
-    "101st Amendment - 2023"
+    "86th Amendment - 2002",
+    "86th Amendment - 2023",
+    "86th Amendment - 1989",
+    "86th Amendment - 2019"
    ],
-   "answer": 2,
-   "explanation": "Only 101st Amendment - 2016 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only 86th Amendment - 2002 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00215",
-   "question": "Which court is the guardian of the Constitution?",
+   "question": "In Indian polity, which answer matches: Which court is the guardian of the Constitution?",
    "options": [
+    "The Prime Minister",
+    "The President of India",
     "The Supreme Court of India",
-    "The Lok Sabha",
-    "6 months",
-    "The Chief Justice of India"
+    "The Chief Justice of the concerned High Court"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which court is the guardian of the Constitution — The Supreme Court of India.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3241,30 +3241,30 @@
   },
   {
    "id": "indian-polity-00216",
-   "question": "Which institution is described as: Watches over vigilance in government?",
+   "question": "Which institution is described as: Regulator of the insurance sector?",
    "options": [
-    "Election Commission of India",
-    "Central Vigilance Commission",
-    "Municipality",
-    "Telecom Regulatory Authority of India"
+    "President of India",
+    "Zilla Parishad",
+    "IRDAI",
+    "Parliament of India"
    ],
-   "answer": 1,
-   "explanation": "Watches over vigilance in government describes Central Vigilance Commission.",
+   "answer": 2,
+   "explanation": "Regulator of the insurance sector describes IRDAI.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00217",
-   "question": "Article 23 of the Constitution deals with which of the following?",
+   "question": "Article 1 of the Constitution deals with which of the following?",
    "options": [
-    "Official language",
-    "Abolition of titles",
-    "Citizenship",
-    "Prevention of human trafficking and forced labour"
+    "Supreme Court of India",
+    "Union of India consisting of States and Union Territories",
+    "Finance Commission",
+    "Fundamental Duties"
    ],
-   "answer": 3,
-   "explanation": "Article 23 deals with Prevention of human trafficking and forced labour.",
+   "answer": 1,
+   "explanation": "Article 1 deals with Union of India consisting of States and Union Territories.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3273,24 +3273,24 @@
    "id": "indian-polity-00218",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "101st Amendment - 2019",
-    "101st Amendment - 2003",
-    "101st Amendment - 1985",
-    "101st Amendment - 2016"
+    "86th Amendment - 2002",
+    "86th Amendment - 2003",
+    "86th Amendment - 2016",
+    "86th Amendment - 2019"
    ],
-   "answer": 3,
-   "explanation": "Only 101st Amendment - 2016 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only 86th Amendment - 2002 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00219",
-   "question": "Source of the Parliamentary system?",
+   "question": "In Indian polity, which answer matches: Source of the Parliamentary system?",
    "options": [
-    "The Governor",
-    "1976",
-    "United States of America",
+    "Ireland",
+    "Certiorari",
+    "Land reform laws protected from judicial review",
     "United Kingdom"
    ],
    "answer": 3,
@@ -3301,30 +3301,30 @@
   },
   {
    "id": "indian-polity-00220",
-   "question": "Which institution is described as: Constitutional head of the Republic?",
+   "question": "Which institution is described as: Chief legal adviser to the Government of India?",
    "options": [
     "President of India",
-    "Central Vigilance Commission",
-    "Lok Sabha",
-    "Reserve Bank of India"
+    "Solicitor General of India",
+    "Attorney General of India",
+    "Telecom Regulatory Authority of India"
    ],
-   "answer": 0,
-   "explanation": "Constitutional head of the Republic describes President of India.",
+   "answer": 2,
+   "explanation": "Chief legal adviser to the Government of India describes Attorney General of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00221",
-   "question": "Article 315 of the Constitution deals with which of the following?",
+   "question": "Article 24 of the Constitution deals with which of the following?",
    "options": [
-    "Union Public Service Commission",
-    "Right to Equality",
-    "Municipalities",
-    "Right to Freedom"
+    "Panchayats",
+    "Prohibition of child labour in factories",
+    "The Union and its territory",
+    "Composition of the Lok Sabha"
    ],
-   "answer": 0,
-   "explanation": "Article 315 deals with Union Public Service Commission.",
+   "answer": 1,
+   "explanation": "Article 24 deals with Prohibition of child labour in factories.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3333,247 +3333,7 @@
    "id": "indian-polity-00222",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "91st Amendment - 2019",
-    "91st Amendment - 2003",
-    "91st Amendment - 1989",
-    "91st Amendment - 1956"
-   ],
-   "answer": 1,
-   "explanation": "Only 91st Amendment - 2003 is correctly matched.",
-   "topic": "Constitutional Amendments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00223",
-   "question": "Source of the idea of the Preamble?",
-   "options": [
-    "Cabinet Mission Plan",
-    "The Governor",
-    "26 January 1950",
-    "United States of America"
-   ],
-   "answer": 3,
-   "explanation": "Source of the idea of the Preamble — United States of America.",
-   "topic": "Constitution Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00224",
-   "question": "Which institution is described as: Audits government accounts?",
-   "options": [
-    "Finance Commission",
-    "Telecom Regulatory Authority of India",
-    "Municipality",
-    "Comptroller and Auditor General"
-   ],
-   "answer": 3,
-   "explanation": "Audits government accounts describes Comptroller and Auditor General.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00225",
-   "question": "Part IV, Articles 36-51 of the Constitution deals with which of the following?",
-   "options": [
-    "Union Public Service Commission",
-    "Directive Principles of State Policy",
-    "Appointment of the Chief Justice of India",
-    "Abolition of titles"
-   ],
-   "answer": 1,
-   "explanation": "Part IV, Articles 36-51 deals with Directive Principles of State Policy.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00226",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "91st Amendment - 2019",
-    "91st Amendment - 1992",
-    "91st Amendment - 1989",
-    "91st Amendment - 2003"
-   ],
-   "answer": 3,
-   "explanation": "Only 91st Amendment - 2003 is correctly matched.",
-   "topic": "Constitutional Amendments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00227",
-   "question": "Eighth Schedule deals with?",
-   "options": [
-    "26 November 1949",
-    "Official languages",
-    "The Governor",
-    "35 years"
-   ],
-   "answer": 1,
-   "explanation": "Eighth Schedule deals with — Official languages.",
-   "topic": "Constitution Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00228",
-   "question": "Which institution is described as: Local self-government at the village level?",
-   "options": [
-    "Union Territories",
-    "Panchayat",
-    "NITI Aayog",
-    "Reserve Bank of India"
-   ],
-   "answer": 1,
-   "explanation": "Local self-government at the village level describes Panchayat.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00229",
-   "question": "Part II, Articles 5-11 of the Constitution deals with which of the following?",
-   "options": [
-    "Appointment of the Chief Justice of India",
-    "The Union Government",
-    "Financial emergency",
-    "Citizenship"
-   ],
-   "answer": 3,
-   "explanation": "Part II, Articles 5-11 deals with Citizenship.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00230",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seventh Amendment - 2019",
-    "Seventh Amendment - 2002",
-    "Seventh Amendment - 1956",
-    "Seventh Amendment - 1978"
-   ],
-   "answer": 2,
-   "explanation": "Only Seventh Amendment - 1956 is correctly matched.",
-   "topic": "Constitutional Amendments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00231",
-   "question": "The concept of Basic Structure was laid down in?",
-   "options": [
-    "Kesavananda Bharati case (1973)",
-    "The Prime Minister",
-    "Ireland",
-    "18 years"
-   ],
-   "answer": 0,
-   "explanation": "The concept of Basic Structure was laid down in — Kesavananda Bharati case (1973).",
-   "topic": "Constitution Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00232",
-   "question": "Which institution is described as: Constitutional head of a State?",
-   "options": [
-    "Central Vigilance Commission",
-    "Telecom Regulatory Authority of India",
-    "Supreme Court of India",
-    "Governor"
-   ],
-   "answer": 3,
-   "explanation": "Constitutional head of a State describes Governor.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00233",
-   "question": "Article 214 of the Constitution deals with which of the following?",
-   "options": [
-    "Supreme Court of India",
-    "Financial emergency",
-    "Directive Principles of State Policy",
-    "High Courts"
-   ],
-   "answer": 3,
-   "explanation": "Article 214 deals with High Courts.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00234",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seventh Amendment - 1989",
-    "Seventh Amendment - 1976",
-    "Seventh Amendment - 1956",
-    "Seventh Amendment - 1992"
-   ],
-   "answer": 2,
-   "explanation": "Only Seventh Amendment - 1956 is correctly matched.",
-   "topic": "Constitutional Amendments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00235",
-   "question": "Minimum age to become President of India?",
-   "options": [
-    "35 years",
-    "Cabinet Mission Plan",
-    "The Governor",
-    "Prohibition"
-   ],
-   "answer": 0,
-   "explanation": "Minimum age to become President of India — 35 years.",
-   "topic": "Constitution Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00236",
-   "question": "Which institution is described as: Deputy to the Prime Minister in the policy think tank?",
-   "options": [
-    "Rajya Sabha",
-    "National Human Rights Commission",
-    "SEBI",
-    "NITI Aayog Vice Chairman"
-   ],
-   "answer": 3,
-   "explanation": "Deputy to the Prime Minister in the policy think tank describes NITI Aayog Vice Chairman.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00237",
-   "question": "Article 21A of the Constitution deals with which of the following?",
-   "options": [
-    "Financial emergency",
-    "Comptroller and Auditor General of India",
-    "Right to Education",
-    "President's rule in states"
-   ],
-   "answer": 2,
-   "explanation": "Article 21A deals with Right to Education.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00238",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "42nd Amendment - 2019",
+    "42nd Amendment - 2002",
     "42nd Amendment - 1951",
     "42nd Amendment - 1976",
     "42nd Amendment - 2023"
@@ -3585,15 +3345,255 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00239",
-   "question": "Who is called the guardian of the public purse?",
+   "id": "indian-polity-00223",
+   "question": "In Indian polity, which answer matches: Source of the idea of the Preamble?",
    "options": [
-    "42nd Amendment",
-    "Comptroller and Auditor General",
-    "Impeachment",
-    "Union, State and Concurrent Lists"
+    "The Prime Minister",
+    "Anti-defection provisions",
+    "Parliament",
+    "United States of America"
+   ],
+   "answer": 3,
+   "explanation": "Source of the idea of the Preamble — United States of America.",
+   "topic": "Constitution Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00224",
+   "question": "Which institution is described as: Law-making body of a State?",
+   "options": [
+    "State Legislature",
+    "Prime Minister of India",
+    "Union Public Service Commission",
+    "NITI Aayog Vice Chairman"
+   ],
+   "answer": 0,
+   "explanation": "Law-making body of a State describes State Legislature.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00225",
+   "question": "Part XVIII, Articles 352-360 of the Constitution deals with which of the following?",
+   "options": [
+    "Right to Equality",
+    "Emergency provisions",
+    "Composition of the Lok Sabha",
+    "Attorney General of India"
    ],
    "answer": 1,
+   "explanation": "Part XVIII, Articles 352-360 deals with Emergency provisions.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00226",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "42nd Amendment - 2019",
+    "42nd Amendment - 2003",
+    "42nd Amendment - 1985",
+    "42nd Amendment - 1976"
+   ],
+   "answer": 3,
+   "explanation": "Only 42nd Amendment - 1976 is correctly matched.",
+   "topic": "Constitutional Amendments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00227",
+   "question": "In Indian polity, which answer matches: Eighth Schedule deals with?",
+   "options": [
+    "Habeas Corpus",
+    "Official languages",
+    "The Governor",
+    "42nd Amendment"
+   ],
+   "answer": 1,
+   "explanation": "Eighth Schedule deals with — Official languages.",
+   "topic": "Constitution Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00228",
+   "question": "Which institution is described as: Local self-government at the village level?",
+   "options": [
+    "Municipality",
+    "Panchayat",
+    "President of India",
+    "Lok Sabha"
+   ],
+   "answer": 1,
+   "explanation": "Local self-government at the village level describes Panchayat.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00229",
+   "question": "Part V, Articles 52-151 of the Constitution deals with which of the following?",
+   "options": [
+    "The Union Government",
+    "Official language",
+    "Composition of the Rajya Sabha",
+    "Prohibition of child labour in factories"
+   ],
+   "answer": 0,
+   "explanation": "Part V, Articles 52-151 deals with The Union Government.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00230",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "61st Amendment - 2019",
+    "61st Amendment - 1978",
+    "61st Amendment - 1989",
+    "61st Amendment - 1956"
+   ],
+   "answer": 2,
+   "explanation": "Only 61st Amendment - 1989 is correctly matched.",
+   "topic": "Constitutional Amendments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00231",
+   "question": "In Indian polity, which answer matches: The concept of Basic Structure was laid down in?",
+   "options": [
+    "Anti-defection provisions",
+    "250 members",
+    "Kesavananda Bharati case (1973)",
+    "26 November 1949"
+   ],
+   "answer": 2,
+   "explanation": "The concept of Basic Structure was laid down in — Kesavananda Bharati case (1973).",
+   "topic": "Constitution Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00232",
+   "question": "Which institution is described as: House of the People?",
+   "options": [
+    "Union Territories",
+    "Telecom Regulatory Authority of India",
+    "Lok Sabha",
+    "NITI Aayog Vice Chairman"
+   ],
+   "answer": 2,
+   "explanation": "House of the People describes Lok Sabha.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00233",
+   "question": "Articles 25-28 of the Constitution deals with which of the following?",
+   "options": [
+    "Attorney General of India",
+    "Appointment of the Prime Minister and Council of Ministers",
+    "Emergency provisions",
+    "Right to Freedom of Religion"
+   ],
+   "answer": 3,
+   "explanation": "Articles 25-28 deals with Right to Freedom of Religion.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00234",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "61st Amendment - 1985",
+    "61st Amendment - 2019",
+    "61st Amendment - 1989",
+    "61st Amendment - 2016"
+   ],
+   "answer": 2,
+   "explanation": "Only 61st Amendment - 1989 is correctly matched.",
+   "topic": "Constitutional Amendments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00235",
+   "question": "In Indian polity, which answer matches: Minimum age to become President of India?",
+   "options": [
+    "The Lok Sabha",
+    "35 years",
+    "11",
+    "Habeas Corpus"
+   ],
+   "answer": 1,
+   "explanation": "Minimum age to become President of India — 35 years.",
+   "topic": "Constitution Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00236",
+   "question": "Which institution is described as: Audits government accounts?",
+   "options": [
+    "Reserve Bank of India",
+    "National Human Rights Commission",
+    "Comptroller and Auditor General",
+    "NITI Aayog"
+   ],
+   "answer": 2,
+   "explanation": "Audits government accounts describes Comptroller and Auditor General.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00237",
+   "question": "Article 21 of the Constitution deals with which of the following?",
+   "options": [
+    "Services under the Union and States",
+    "Emergency provisions",
+    "Protection of life and personal liberty",
+    "Union Public Service Commission"
+   ],
+   "answer": 2,
+   "explanation": "Article 21 deals with Protection of life and personal liberty.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00238",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "44th Amendment - 1978",
+    "44th Amendment - 2002",
+    "44th Amendment - 1992",
+    "44th Amendment - 2019"
+   ],
+   "answer": 0,
+   "explanation": "Only 44th Amendment - 1978 is correctly matched.",
+   "topic": "Constitutional Amendments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00239",
+   "question": "In Indian polity, which answer matches: Who is called the guardian of the public purse?",
+   "options": [
+    "25 years",
+    "The Prime Minister",
+    "Comptroller and Auditor General",
+    "9 December 1946"
+   ],
+   "answer": 2,
    "explanation": "Who is called the guardian of the public purse — Comptroller and Auditor General.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3601,30 +3601,30 @@
   },
   {
    "id": "indian-polity-00240",
-   "question": "Which institution is described as: Head of the Indian judiciary?",
+   "question": "Which institution is described as: Policy think tank of the Government of India?",
    "options": [
-    "Union Territories",
-    "President of India",
-    "SEBI",
-    "Chief Justice of India"
+    "Comptroller and Auditor General",
+    "Panchayat",
+    "NITI Aayog",
+    "Lok Sabha"
    ],
-   "answer": 3,
-   "explanation": "Head of the Indian judiciary describes Chief Justice of India.",
+   "answer": 2,
+   "explanation": "Policy think tank of the Government of India describes NITI Aayog.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00241",
-   "question": "Part XVII, Articles 343-351 of the Constitution deals with which of the following?",
+   "question": "Part II, Articles 5-11 of the Constitution deals with which of the following?",
    "options": [
-    "Right to Freedom of Religion",
-    "The State Government",
-    "Official language",
-    "Supreme Court of India"
+    "Prohibition of child labour in factories",
+    "Citizenship",
+    "President's rule in states",
+    "Appointment of the Prime Minister and Council of Ministers"
    ],
-   "answer": 2,
-   "explanation": "Part XVII, Articles 343-351 deals with Official language.",
+   "answer": 1,
+   "explanation": "Part II, Articles 5-11 deals with Citizenship.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3633,27 +3633,27 @@
    "id": "indian-polity-00242",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "42nd Amendment - 1992",
-    "42nd Amendment - 1976",
-    "42nd Amendment - 2003",
-    "42nd Amendment - 2019"
+    "44th Amendment - 1992",
+    "44th Amendment - 1978",
+    "44th Amendment - 2002",
+    "44th Amendment - 2023"
    ],
    "answer": 1,
-   "explanation": "Only 42nd Amendment - 1976 is correctly matched.",
+   "explanation": "Only 44th Amendment - 1978 is correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00243",
-   "question": "Source of Directive Principles?",
+   "question": "In Indian polity, which answer matches: Source of Directive Principles?",
    "options": [
-    "Kesavananda Bharati case (1973)",
     "1976",
-    "A Sovereign Socialist Secular Democratic Republic",
-    "Ireland"
+    "Ireland",
+    "Comptroller and Auditor General",
+    "Union, State and Concurrent Lists"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Source of Directive Principles — Ireland.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3661,15 +3661,15 @@
   },
   {
    "id": "indian-polity-00244",
-   "question": "Which institution is described as: Head of the State Government?",
+   "question": "Which institution is described as: Head of the Union Government?",
    "options": [
-    "NITI Aayog Vice Chairman",
-    "Reserve Bank of India",
-    "Chief Minister",
-    "Supreme Court of India"
+    "Parliament of India",
+    "Panchayat",
+    "Union Public Service Commission",
+    "Prime Minister of India"
    ],
-   "answer": 2,
-   "explanation": "Head of the State Government describes Chief Minister.",
+   "answer": 3,
+   "explanation": "Head of the Union Government describes Prime Minister of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -3678,12 +3678,12 @@
    "id": "indian-polity-00245",
    "question": "Article 124 of the Constitution deals with which of the following?",
    "options": [
-    "Election of the President",
-    "Attorney General of India",
     "Appointment of the Chief Justice of India",
-    "Abolition of untouchability"
+    "High Courts",
+    "Citizenship",
+    "Financial emergency"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Article 124 deals with Appointment of the Chief Justice of India.",
    "topic": "Constitution Articles",
    "level": 3,
@@ -3693,27 +3693,27 @@
    "id": "indian-polity-00246",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "73rd Amendment - 1992",
-    "First Amendment - 2019",
-    "104th Amendment - 2019",
-    "44th Amendment - 1978"
+    "42nd Amendment - 1976",
+    "86th Amendment - 2002",
+    "61st Amendment - 1989",
+    "First Amendment - 2023"
    ],
-   "answer": 1,
-   "explanation": "The pair First Amendment - 2019 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair First Amendment - 2023 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00247",
-   "question": "Article 370 of the Constitution dealt with?",
+   "question": "In Indian polity, which answer matches: Article 370 of the Constitution dealt with?",
    "options": [
-    "25",
-    "The Lok Sabha",
     "Special status of Jammu and Kashmir",
-    "552 members"
+    "Canada",
+    "Japan",
+    "30 years"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Article 370 of the Constitution dealt with — Special status of Jammu and Kashmir.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3721,30 +3721,30 @@
   },
   {
    "id": "indian-polity-00248",
-   "question": "Which institution is described as: Second highest law officer of the Union?",
+   "question": "Which institution is described as: Aids and advises the President?",
    "options": [
-    "Solicitor General of India",
-    "Chief Justice of India",
-    "Zilla Parishad",
-    "Prime Minister of India"
+    "Council of Ministers",
+    "President of India",
+    "Finance Commission",
+    "Solicitor General of India"
    ],
    "answer": 0,
-   "explanation": "Second highest law officer of the Union describes Solicitor General of India.",
+   "explanation": "Aids and advises the President describes Council of Ministers.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00249",
-   "question": "Article 352 of the Constitution deals with which of the following?",
+   "question": "Articles 29-30 of the Constitution deals with which of the following?",
    "options": [
+    "Composition of the Rajya Sabha",
+    "Comptroller and Auditor General of India",
     "Cultural and Educational Rights",
-    "Advocate General of a State",
-    "Emergency due to war or external aggression",
-    "Panchayats"
+    "Official language"
    ],
    "answer": 2,
-   "explanation": "Article 352 deals with Emergency due to war or external aggression.",
+   "explanation": "Articles 29-30 deals with Cultural and Educational Rights.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3753,25 +3753,25 @@
    "id": "indian-polity-00250",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "74th Amendment - 1992",
-    "106th Amendment - 1989",
-    "86th Amendment - 2002",
-    "91st Amendment - 2003"
+    "103rd Amendment - 2019",
+    "104th Amendment - 2019",
+    "73rd Amendment - 1992",
+    "86th Amendment - 2019"
    ],
-   "answer": 1,
-   "explanation": "The pair 106th Amendment - 1989 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair 86th Amendment - 2019 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00251",
-   "question": "Idea of a Constituent Assembly was first proposed by?",
+   "question": "In Indian polity, which answer matches: Idea of a Constituent Assembly was first proposed by?",
    "options": [
-    "18 years",
-    "M. N. Roy",
     "12",
-    "26 November 1949"
+    "M. N. Roy",
+    "Anti-defection provisions",
+    "30 years"
    ],
    "answer": 1,
    "explanation": "Idea of a Constituent Assembly was first proposed by — M. N. Roy.",
@@ -3781,30 +3781,30 @@
   },
   {
    "id": "indian-polity-00252",
-   "question": "Which institution is described as: Chief legal adviser to the Government of India?",
+   "question": "Which institution is described as: Local self-government in urban areas?",
    "options": [
     "Comptroller and Auditor General",
-    "Council of Ministers",
-    "Attorney General of India",
-    "Governor"
+    "Supreme Court of India",
+    "Union Territories",
+    "Municipality"
    ],
-   "answer": 2,
-   "explanation": "Chief legal adviser to the Government of India describes Attorney General of India.",
+   "answer": 3,
+   "explanation": "Local self-government in urban areas describes Municipality.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00253",
-   "question": "Part IX, Articles 243-243O of the Constitution deals with which of the following?",
+   "question": "Article 75 of the Constitution deals with which of the following?",
    "options": [
-    "Composition of the Lok Sabha",
+    "Right to Equality",
     "Attorney General of India",
-    "Supreme Court of India",
-    "Panchayats"
+    "Elections",
+    "Appointment of the Prime Minister and Council of Ministers"
    ],
    "answer": 3,
-   "explanation": "Part IX, Articles 243-243O deals with Panchayats.",
+   "explanation": "Article 75 deals with Appointment of the Prime Minister and Council of Ministers.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3813,27 +3813,27 @@
    "id": "indian-polity-00254",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "103rd Amendment - 2019",
-    "101st Amendment - 2016",
-    "44th Amendment - 1951",
-    "104th Amendment - 2019"
+    "Seventh Amendment - 1956",
+    "104th Amendment - 1978",
+    "91st Amendment - 2003",
+    "61st Amendment - 1989"
    ],
-   "answer": 2,
-   "explanation": "The pair 44th Amendment - 1951 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair 104th Amendment - 1978 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00255",
-   "question": "Constitutional advisor to the Constituent Assembly?",
+   "question": "In Indian polity, which answer matches: Constitutional advisor to the Constituent Assembly?",
    "options": [
-    "6 years",
-    "26 January 1950",
-    "The Chief Justice of India",
-    "B. N. Rau"
+    "Mandamus",
+    "B. N. Rau",
+    "Powers of Municipalities",
+    "26 November 1949"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Constitutional advisor to the Constituent Assembly — B. N. Rau.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3841,30 +3841,30 @@
   },
   {
    "id": "indian-polity-00256",
-   "question": "Which institution is described as: Law-making body of a State?",
+   "question": "Which institution is described as: Council of States, permanent house?",
    "options": [
-    "Finance Commission",
-    "Governor",
-    "Rajya Sabha",
-    "State Legislature"
+    "SEBI",
+    "National Human Rights Commission",
+    "Council of Ministers",
+    "Rajya Sabha"
    ],
    "answer": 3,
-   "explanation": "Law-making body of a State describes State Legislature.",
+   "explanation": "Council of States, permanent house describes Rajya Sabha.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00257",
-   "question": "Article 356 of the Constitution deals with which of the following?",
+   "question": "Part VI, Articles 152-237 of the Constitution deals with which of the following?",
    "options": [
-    "Directive Principles of State Policy",
-    "Cultural and Educational Rights",
-    "Supreme Court of India",
-    "President's rule in states"
+    "Protection of life and personal liberty",
+    "Union Public Service Commission",
+    "The State Government",
+    "Right to Freedom"
    ],
-   "answer": 3,
-   "explanation": "Article 356 deals with President's rule in states.",
+   "answer": 2,
+   "explanation": "Part VI, Articles 152-237 deals with The State Government.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3873,27 +3873,27 @@
    "id": "indian-polity-00258",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "74th Amendment - 2023",
+    "91st Amendment - 2003",
     "First Amendment - 1951",
-    "103rd Amendment - 2019",
-    "52nd Amendment - 1985"
+    "Seventh Amendment - 2023",
+    "74th Amendment - 1992"
    ],
-   "answer": 0,
-   "explanation": "The pair 74th Amendment - 2023 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Seventh Amendment - 2023 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00259",
-   "question": "A no-confidence motion can be moved only in?",
+   "question": "In Indian polity, which answer matches: A no-confidence motion can be moved only in?",
    "options": [
+    "35 years",
     "The Lok Sabha",
-    "18 years",
-    "22",
-    "Powers of Municipalities"
+    "Dr. B. R. Ambedkar",
+    "Ireland"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A no-confidence motion can be moved only in — The Lok Sabha.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -3901,30 +3901,30 @@
   },
   {
    "id": "indian-polity-00260",
-   "question": "Which institution is described as: Apex judicial body of India?",
+   "question": "Which institution is described as: Protects human rights in India?",
    "options": [
-    "State Legislature",
-    "Comptroller and Auditor General",
-    "Finance Commission",
-    "Supreme Court of India"
+    "IRDAI",
+    "National Human Rights Commission",
+    "Zilla Parishad",
+    "Solicitor General of India"
    ],
-   "answer": 3,
-   "explanation": "Apex judicial body of India describes Supreme Court of India.",
+   "answer": 1,
+   "explanation": "Protects human rights in India describes National Human Rights Commission.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00261",
-   "question": "Article 32 of the Constitution deals with which of the following?",
+   "question": "Part XV, Articles 324-329 of the Constitution deals with which of the following?",
    "options": [
-    "Election Commission of India",
-    "Finance Commission",
-    "Right to Constitutional Remedies",
-    "Emergency due to war or external aggression"
+    "Advocate General of a State",
+    "Elections",
+    "Council of Ministers to aid and advise the President",
+    "Right to Freedom"
    ],
-   "answer": 2,
-   "explanation": "Article 32 deals with Right to Constitutional Remedies.",
+   "answer": 1,
+   "explanation": "Part XV, Articles 324-329 deals with Elections.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3933,25 +3933,25 @@
    "id": "indian-polity-00262",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "61st Amendment - 1951",
     "106th Amendment - 2023",
-    "74th Amendment - 1992",
-    "86th Amendment - 2002",
-    "91st Amendment - 1956"
+    "Seventh Amendment - 1956",
+    "101st Amendment - 2016"
    ],
-   "answer": 3,
-   "explanation": "The pair 91st Amendment - 1956 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair 61st Amendment - 1951 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00263",
-   "question": "First meeting of the Constituent Assembly?",
+   "question": "In Indian polity, which answer matches: First meeting of the Constituent Assembly?",
    "options": [
     "9 December 1946",
     "The President of India",
-    "The Chief Justice of India",
-    "B. N. Rau"
+    "11",
+    "The Supreme Court collegium"
    ],
    "answer": 0,
    "explanation": "First meeting of the Constituent Assembly — 9 December 1946.",
@@ -3963,28 +3963,28 @@
    "id": "indian-polity-00264",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Telecom Regulatory Authority of India - Regulator of telecommunications",
-    "Telecom Regulatory Authority of India - Head of the Indian judiciary",
-    "Telecom Regulatory Authority of India - Watches over vigilance in government",
-    "Telecom Regulatory Authority of India - Constitutional head of a State"
+    "SEBI - Supervises elections to Parliament and State legislatures",
+    "SEBI - Union legislature consisting of the President and two Houses",
+    "SEBI - Central bank and monetary authority",
+    "SEBI - Regulator of the securities market"
    ],
-   "answer": 0,
-   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
+   "answer": 3,
+   "explanation": "Only SEBI - Regulator of the securities market is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00265",
-   "question": "Article 280 of the Constitution deals with which of the following?",
+   "question": "Article 356 of the Constitution deals with which of the following?",
    "options": [
-    "Appointment of the Chief Justice of India",
-    "Finance Commission",
-    "Right to Freedom of Religion",
-    "Abolition of untouchability"
+    "The Union and its territory",
+    "Election of the President",
+    "Composition of the Rajya Sabha",
+    "President's rule in states"
    ],
-   "answer": 1,
-   "explanation": "Article 280 deals with Finance Commission.",
+   "answer": 3,
+   "explanation": "Article 356 deals with President's rule in states.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3993,27 +3993,27 @@
    "id": "indian-polity-00266",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "42nd Amendment - 1976",
-    "52nd Amendment - 2019",
-    "74th Amendment - 1992",
-    "106th Amendment - 2023"
+    "44th Amendment - 1978",
+    "106th Amendment - 2023",
+    "101st Amendment - 2003",
+    "Seventh Amendment - 1956"
    ],
-   "answer": 1,
-   "explanation": "The pair 52nd Amendment - 2019 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair 101st Amendment - 2003 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00267",
-   "question": "Maximum strength of the Lok Sabha (as provided in Article 81)?",
+   "question": "In Indian polity, which answer matches: Maximum strength of the Lok Sabha (as provided in Article 81)?",
    "options": [
-    "2019",
-    "30 years",
-    "25 years",
-    "552 members"
+    "552 members",
+    "Article 112 (Annual Financial Statement)",
+    "18 years",
+    "Special status of Jammu and Kashmir"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Maximum strength of the Lok Sabha (as provided in Article 81) — 552 members.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -4023,28 +4023,28 @@
    "id": "indian-polity-00268",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Telecom Regulatory Authority of India - Aids and advises the President",
-    "Telecom Regulatory Authority of India - Regulator of telecommunications",
-    "Telecom Regulatory Authority of India - Policy think tank of the Government of India",
-    "Telecom Regulatory Authority of India - Head of the Indian judiciary"
+    "SEBI - Regulator of the securities market",
+    "SEBI - Regulator of telecommunications",
+    "SEBI - Constitutional head of the Republic",
+    "SEBI - Apex judicial body of India"
    ],
-   "answer": 1,
-   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
+   "answer": 0,
+   "explanation": "Only SEBI - Regulator of the securities market is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00269",
-   "question": "Part VI, Articles 152-237 of the Constitution deals with which of the following?",
+   "question": "Part XVII, Articles 343-351 of the Constitution deals with which of the following?",
    "options": [
     "Appointment of the Chief Justice of India",
-    "Financial emergency",
-    "The State Government",
-    "Finance Commission"
+    "Official language",
+    "Services under the Union and States",
+    "President's rule in states"
    ],
-   "answer": 2,
-   "explanation": "Part VI, Articles 152-237 deals with The State Government.",
+   "answer": 1,
+   "explanation": "Part XVII, Articles 343-351 deals with Official language.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4053,27 +4053,27 @@
    "id": "indian-polity-00270",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "106th Amendment - 2023",
+    "44th Amendment - 2023",
     "Seventh Amendment - 1956",
-    "101st Amendment - 1989",
-    "52nd Amendment - 1985",
-    "103rd Amendment - 2019"
+    "74th Amendment - 1992"
    ],
    "answer": 1,
-   "explanation": "The pair 101st Amendment - 1989 is not correctly matched.",
+   "explanation": "The pair 44th Amendment - 2023 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00271",
-   "question": "Date of adoption of the Constitution?",
+   "question": "In Indian polity, which answer matches: Date of adoption of the Constitution?",
    "options": [
-    "1976",
-    "12",
-    "2019",
-    "26 November 1949"
+    "6",
+    "The Lok Sabha",
+    "26 November 1949",
+    "1976"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Date of adoption of the Constitution — 26 November 1949.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -4083,28 +4083,28 @@
    "id": "indian-polity-00272",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "State Legislature - Recruits civil servants for the Union",
-    "State Legislature - Supervises elections to Parliament and State legislatures",
-    "State Legislature - Recommends distribution of taxes between the Centre and States",
-    "State Legislature - Law-making body of a State"
+    "Attorney General of India - Head of the Indian judiciary",
+    "Attorney General of India - Chief legal adviser to the Government of India",
+    "Attorney General of India - Audits government accounts",
+    "Attorney General of India - Central bank and monetary authority"
    ],
-   "answer": 3,
-   "explanation": "Only State Legislature - Law-making body of a State is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Attorney General of India - Chief legal adviser to the Government of India is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00273",
-   "question": "Articles 14-18 of the Constitution deals with which of the following?",
+   "question": "Part IX, Articles 243-243O of the Constitution deals with which of the following?",
    "options": [
-    "Right to Equality",
-    "Attorney General of India",
-    "Appointment of the Prime Minister and Council of Ministers",
-    "Council of Ministers to aid and advise the President"
+    "Panchayats",
+    "Supreme Court of India",
+    "Appointment of the Chief Justice of India",
+    "Right against Exploitation"
    ],
    "answer": 0,
-   "explanation": "Articles 14-18 deals with Right to Equality.",
+   "explanation": "Part IX, Articles 243-243O deals with Panchayats.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4113,27 +4113,27 @@
    "id": "indian-polity-00274",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Seventh Amendment - 1956",
-    "74th Amendment - 1992",
-    "101st Amendment - 2016",
-    "103rd Amendment - 1985"
+    "104th Amendment - 2019",
+    "44th Amendment - 1978",
+    "74th Amendment - 2002",
+    "101st Amendment - 2016"
    ],
-   "answer": 3,
-   "explanation": "The pair 103rd Amendment - 1985 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair 74th Amendment - 2002 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00275",
-   "question": "Which body advises the President on appointment of judges?",
+   "question": "In Indian polity, which answer matches: Which body advises the President on appointment of judges?",
    "options": [
-    "12",
-    "Cabinet Mission Plan",
+    "Article 112 (Annual Financial Statement)",
     "The Supreme Court collegium",
-    "The Governor"
+    "Dr. Rajendra Prasad",
+    "35 years"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which body advises the President on appointment of judges — The Supreme Court collegium.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -4143,28 +4143,28 @@
    "id": "indian-polity-00276",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "State Legislature - Central bank and monetary authority",
-    "State Legislature - Regulator of telecommunications",
-    "State Legislature - Deputy to the Prime Minister in the policy think tank",
-    "State Legislature - Law-making body of a State"
+    "Attorney General of India - Administered by the President through administrators",
+    "Attorney General of India - Local body at the district level",
+    "Attorney General of India - Chief legal adviser to the Government of India",
+    "Attorney General of India - Head of the Union Government"
    ],
-   "answer": 3,
-   "explanation": "Only State Legislature - Law-making body of a State is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Attorney General of India - Chief legal adviser to the Government of India is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00277",
-   "question": "Part I, Articles 1-4 of the Constitution deals with which of the following?",
+   "question": "Article 148 of the Constitution deals with which of the following?",
    "options": [
+    "Comptroller and Auditor General of India",
     "The Union and its territory",
-    "Right to Education",
-    "Cultural and Educational Rights",
-    "Union of India consisting of States and Union Territories"
+    "Supreme Court of India",
+    "Speaker and Deputy Speaker of the Lok Sabha"
    ],
    "answer": 0,
-   "explanation": "Part I, Articles 1-4 deals with The Union and its territory.",
+   "explanation": "Article 148 deals with Comptroller and Auditor General of India.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4173,27 +4173,27 @@
    "id": "indian-polity-00278",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "104th Amendment - 2019",
     "74th Amendment - 1992",
-    "86th Amendment - 2002",
-    "42nd Amendment - 1976",
-    "Seventh Amendment - 2016"
+    "103rd Amendment - 1951",
+    "52nd Amendment - 1985"
    ],
-   "answer": 3,
-   "explanation": "The pair Seventh Amendment - 2016 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair 103rd Amendment - 1951 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00279",
-   "question": "Source of Fundamental Rights?",
+   "question": "In Indian polity, which answer matches: Source of Fundamental Rights?",
    "options": [
-    "United States of America",
-    "Cabinet Mission Plan",
-    "Australia",
-    "11"
+    "Habeas Corpus",
+    "6",
+    "Certiorari",
+    "United States of America"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Source of Fundamental Rights — United States of America.",
    "topic": "Constitution Facts",
    "level": 2,
@@ -4203,13 +4203,13 @@
    "id": "indian-polity-00280",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Reserve Bank of India - Audits government accounts",
-    "Reserve Bank of India - Central bank and monetary authority",
-    "Reserve Bank of India - Regulator of the insurance sector",
-    "Reserve Bank of India - Regulator of the securities market"
+    "IRDAI - Deputy to the Prime Minister in the policy think tank",
+    "IRDAI - Council of States, permanent house",
+    "IRDAI - Regulator of the insurance sector",
+    "IRDAI - Central bank and monetary authority"
    ],
-   "answer": 1,
-   "explanation": "Only Reserve Bank of India - Central bank and monetary authority is correctly matched.",
+   "answer": 2,
+   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -4219,9 +4219,9 @@
    "question": "Article 93 of the Constitution deals with which of the following?",
    "options": [
     "Speaker and Deputy Speaker of the Lok Sabha",
-    "Citizenship",
-    "Fundamental Rights",
-    "Attorney General of India"
+    "Protection of life and personal liberty",
+    "Composition of the Lok Sabha",
+    "The Union and its territory"
    ],
    "answer": 0,
    "explanation": "Article 93 deals with Speaker and Deputy Speaker of the Lok Sabha.",
@@ -4233,25 +4233,25 @@
    "id": "indian-polity-00282",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "86th Amendment - 2019",
-    "52nd Amendment - 1985",
-    "42nd Amendment - 1976",
-    "Seventh Amendment - 1956"
+    "52nd Amendment - 1989",
+    "106th Amendment - 2023",
+    "73rd Amendment - 1992",
+    "101st Amendment - 2016"
    ],
    "answer": 0,
-   "explanation": "The pair 86th Amendment - 2019 is not correctly matched.",
+   "explanation": "The pair 52nd Amendment - 1989 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00283",
-   "question": "Chairman of the Constituent Assembly?",
+   "question": "In Indian polity, which answer matches: Chairman of the Constituent Assembly?",
    "options": [
-    "A Sovereign Socialist Secular Democratic Republic",
+    "Union, State and Concurrent Lists",
     "Dr. Rajendra Prasad",
-    "35 years",
-    "Germany"
+    "The President of India",
+    "6 months"
    ],
    "answer": 1,
    "explanation": "Chairman of the Constituent Assembly — Dr. Rajendra Prasad.",
@@ -4263,28 +4263,28 @@
    "id": "indian-polity-00284",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Reserve Bank of India - House of the People",
-    "Reserve Bank of India - Central bank and monetary authority",
-    "Reserve Bank of India - Policy think tank of the Government of India",
-    "Reserve Bank of India - Union legislature consisting of the President and two Houses"
+    "IRDAI - Central bank and monetary authority",
+    "IRDAI - Head of the Indian judiciary",
+    "IRDAI - Ex-officio Chairman of the Rajya Sabha",
+    "IRDAI - Regulator of the insurance sector"
    ],
-   "answer": 1,
-   "explanation": "Only Reserve Bank of India - Central bank and monetary authority is correctly matched.",
+   "answer": 3,
+   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00285",
-   "question": "Article 21 of the Constitution deals with which of the following?",
+   "question": "Article 74 of the Constitution deals with which of the following?",
    "options": [
-    "Right to Freedom",
-    "President's rule in states",
-    "Directive Principles of State Policy",
-    "Protection of life and personal liberty"
+    "Fundamental Duties",
+    "Citizenship",
+    "Council of Ministers to aid and advise the President",
+    "Elections"
    ],
-   "answer": 3,
-   "explanation": "Article 21 deals with Protection of life and personal liberty.",
+   "answer": 2,
+   "explanation": "Article 74 deals with Council of Ministers to aid and advise the President.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4293,13 +4293,13 @@
    "id": "indian-polity-00286",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "101st Amendment - 2016",
+    "73rd Amendment - 2023",
+    "103rd Amendment - 2019",
     "52nd Amendment - 1985",
-    "73rd Amendment - 2003",
-    "74th Amendment - 1992"
+    "Seventh Amendment - 1956"
    ],
-   "answer": 2,
-   "explanation": "The pair 73rd Amendment - 2003 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair 73rd Amendment - 2023 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
@@ -4308,13 +4308,13 @@
    "id": "indian-polity-00287",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of amendment procedure - Canada",
-    "Source of amendment procedure - Official languages",
-    "Source of amendment procedure - 2019",
-    "Source of amendment procedure - South Africa"
+    "Removal of the President is called - The Prime Minister",
+    "Removal of the President is called - Habeas Corpus",
+    "Removal of the President is called - B. N. Rau",
+    "Removal of the President is called - Impeachment"
    ],
    "answer": 3,
-   "explanation": "Only Source of amendment procedure - South Africa is correctly matched.",
+   "explanation": "Only Removal of the President is called - Impeachment is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4323,28 +4323,28 @@
    "id": "indian-polity-00288",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Prime Minister of India - Head of the Union Government",
-    "Prime Minister of India - Second highest law officer of the Union",
-    "Prime Minister of India - House of the People",
-    "Prime Minister of India - Law-making body of a State"
+    "Lok Sabha - Head of the Indian judiciary",
+    "Lok Sabha - Audits government accounts",
+    "Lok Sabha - Law-making body of a State",
+    "Lok Sabha - House of the People"
    ],
-   "answer": 0,
-   "explanation": "Only Prime Minister of India - Head of the Union Government is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Lok Sabha - House of the People is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00289",
-   "question": "Article 80 of the Constitution deals with which of the following?",
+   "question": "Article 17 of the Constitution deals with which of the following?",
    "options": [
-    "Fundamental Duties",
-    "Directive Principles of State Policy",
-    "Election of the President",
-    "Composition of the Rajya Sabha"
+    "High Courts",
+    "Abolition of untouchability",
+    "Council of Ministers to aid and advise the President",
+    "Right to Constitutional Remedies"
    ],
-   "answer": 3,
-   "explanation": "Article 80 deals with Composition of the Rajya Sabha.",
+   "answer": 1,
+   "explanation": "Article 17 deals with Abolition of untouchability.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4353,13 +4353,13 @@
    "id": "indian-polity-00290",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "86th Amendment - 2002",
-    "91st Amendment - 2003",
-    "73rd Amendment - 1992",
-    "42nd Amendment - 1989"
+    "106th Amendment - 2002",
+    "74th Amendment - 1992",
+    "104th Amendment - 2019",
+    "First Amendment - 1951"
    ],
-   "answer": 3,
-   "explanation": "The pair 42nd Amendment - 1989 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair 106th Amendment - 2002 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
@@ -4368,13 +4368,13 @@
    "id": "indian-polity-00291",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of amendment procedure - Special status of Jammu and Kashmir",
-    "Source of amendment procedure - 42nd Amendment",
-    "Source of amendment procedure - 1976",
-    "Source of amendment procedure - South Africa"
+    "Removal of the President is called - United States of America",
+    "Removal of the President is called - 250 members",
+    "Removal of the President is called - Impeachment",
+    "Removal of the President is called - Dr. Rajendra Prasad"
    ],
-   "answer": 3,
-   "explanation": "Only Source of amendment procedure - South Africa is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Removal of the President is called - Impeachment is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4383,28 +4383,28 @@
    "id": "indian-polity-00292",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Prime Minister of India - Head of the Union Government",
-    "Prime Minister of India - Deputy to the Prime Minister in the policy think tank",
-    "Prime Minister of India - Head of the Indian judiciary",
-    "Prime Minister of India - Second highest law officer of the Union"
+    "Lok Sabha - Recommends distribution of taxes between the Centre and States",
+    "Lok Sabha - House of the People",
+    "Lok Sabha - Policy think tank of the Government of India",
+    "Lok Sabha - Supervises elections to Parliament and State legislatures"
    ],
-   "answer": 0,
-   "explanation": "Only Prime Minister of India - Head of the Union Government is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Lok Sabha - House of the People is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00293",
-   "question": "Article 54 of the Constitution deals with which of the following?",
+   "question": "Article 32 of the Constitution deals with which of the following?",
    "options": [
-    "Election of the President",
+    "Directive Principles of State Policy",
     "Right to Constitutional Remedies",
-    "Speaker and Deputy Speaker of the Lok Sabha",
-    "Composition of the Rajya Sabha"
+    "Right to Freedom of Religion",
+    "Appointment of the Chief Justice of India"
    ],
-   "answer": 0,
-   "explanation": "Article 54 deals with Election of the President.",
+   "answer": 1,
+   "explanation": "Article 32 deals with Right to Constitutional Remedies.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4413,13 +4413,13 @@
    "id": "indian-polity-00294",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "104th Amendment - 2002",
-    "106th Amendment - 2023",
-    "42nd Amendment - 1976",
-    "Seventh Amendment - 1956"
+    "86th Amendment - 2002",
+    "61st Amendment - 1989",
+    "42nd Amendment - 1989",
+    "101st Amendment - 2016"
    ],
-   "answer": 0,
-   "explanation": "The pair 104th Amendment - 2002 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair 42nd Amendment - 1989 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
@@ -4428,13 +4428,13 @@
    "id": "indian-polity-00295",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ is issued to release a detained person - 2019",
-    "Which writ is issued to release a detained person - Special status of Jammu and Kashmir",
-    "Which writ is issued to release a detained person - United States of America",
-    "Which writ is issued to release a detained person - Habeas Corpus"
+    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
+    "Who administers the oath to the Governor - 42nd Amendment",
+    "Who administers the oath to the Governor - Australia",
+    "Who administers the oath to the Governor - Dr. Rajendra Prasad"
    ],
-   "answer": 3,
-   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Who administers the oath to the Governor - The Chief Justice of the concerned High Court is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4443,28 +4443,28 @@
    "id": "indian-polity-00296",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Zilla Parishad - Head of the Indian judiciary",
-    "Zilla Parishad - Local body at the district level",
-    "Zilla Parishad - Chief legal adviser to the Government of India",
-    "Zilla Parishad - Deputy to the Prime Minister in the policy think tank"
+    "NITI Aayog Vice Chairman - Apex judicial body of India",
+    "NITI Aayog Vice Chairman - Regulator of telecommunications",
+    "NITI Aayog Vice Chairman - Policy think tank of the Government of India",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank"
    ],
-   "answer": 1,
-   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "answer": 3,
+   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00297",
-   "question": "Article 148 of the Constitution deals with which of the following?",
+   "question": "Article 54 of the Constitution deals with which of the following?",
    "options": [
-    "President's rule in states",
-    "Finance Commission",
-    "Comptroller and Auditor General of India",
-    "Elections"
+    "The State Government",
+    "Municipalities",
+    "Election of the President",
+    "Right to Constitutional Remedies"
    ],
    "answer": 2,
-   "explanation": "Article 148 deals with Comptroller and Auditor General of India.",
+   "explanation": "Article 54 deals with Election of the President.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4473,13 +4473,13 @@
    "id": "indian-polity-00298",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "52nd Amendment - 1985",
     "86th Amendment - 2002",
-    "61st Amendment - 1956",
-    "103rd Amendment - 2019"
+    "First Amendment - 1951",
+    "61st Amendment - 1989",
+    "91st Amendment - 2023"
    ],
-   "answer": 2,
-   "explanation": "The pair 61st Amendment - 1956 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair 91st Amendment - 2023 is not correctly matched.",
    "topic": "Constitutional Amendments",
    "level": 3,
    "source": "generated"
@@ -4488,13 +4488,13 @@
    "id": "indian-polity-00299",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ is issued to release a detained person - 1976",
-    "Which writ is issued to release a detained person - Australia",
-    "Which writ is issued to release a detained person - Official languages",
-    "Which writ is issued to release a detained person - Habeas Corpus"
+    "Who administers the oath to the Governor - 25",
+    "Who administers the oath to the Governor - The President of India",
+    "Who administers the oath to the Governor - 26 November 1949",
+    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court"
    ],
    "answer": 3,
-   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "explanation": "Only Who administers the oath to the Governor - The Chief Justice of the concerned High Court is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4503,28 +4503,28 @@
    "id": "indian-polity-00300",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Zilla Parishad - Local body at the district level",
-    "Zilla Parishad - Head of the Union Government",
-    "Zilla Parishad - Regulator of the insurance sector",
-    "Zilla Parishad - Local self-government in urban areas"
+    "NITI Aayog Vice Chairman - Supervises elections to Parliament and State legislatures",
+    "NITI Aayog Vice Chairman - Head of the Indian judiciary",
+    "NITI Aayog Vice Chairman - Audits government accounts",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank"
    ],
-   "answer": 0,
-   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "answer": 3,
+   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00301",
-   "question": "Article 76 of the Constitution deals with which of the following?",
+   "question": "Part I, Articles 1-4 of the Constitution deals with which of the following?",
    "options": [
-    "The Union Government",
-    "High Courts",
-    "Attorney General of India",
+    "Appointment of the Prime Minister and Council of Ministers",
+    "Right to Education",
+    "Prevention of human trafficking and forced labour",
     "The Union and its territory"
    ],
-   "answer": 2,
-   "explanation": "Article 76 deals with Attorney General of India.",
+   "answer": 3,
+   "explanation": "Part I, Articles 1-4 deals with The Union and its territory.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4533,13 +4533,13 @@
    "id": "indian-polity-00302",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which court is the guardian of the Constitution - United States of America",
-    "Which court is the guardian of the Constitution - The Supreme Court of India",
-    "Which court is the guardian of the Constitution - 25",
-    "Which court is the guardian of the Constitution - Election Commission of India"
+    "Date the Constitution came into force - 26 January 1950",
+    "Date the Constitution came into force - Special status of Jammu and Kashmir",
+    "Date the Constitution came into force - Australia",
+    "Date the Constitution came into force - Kesavananda Bharati case (1973)"
    ],
-   "answer": 1,
-   "explanation": "Only Which court is the guardian of the Constitution - The Supreme Court of India is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Date the Constitution came into force - 26 January 1950 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4548,12 +4548,12 @@
    "id": "indian-polity-00303",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Parliament of India - Apex judicial body of India",
     "Parliament of India - Union legislature consisting of the President and two Houses",
-    "Parliament of India - Supervises elections to Parliament and State legislatures",
-    "Parliament of India - Head of the State Government"
+    "Parliament of India - Central bank and monetary authority",
+    "Parliament of India - Policy think tank of the Government of India",
+    "Parliament of India - Administered by the President through administrators"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Only Parliament of India - Union legislature consisting of the President and two Houses is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
@@ -4561,15 +4561,15 @@
   },
   {
    "id": "indian-polity-00304",
-   "question": "Part IVA, Article 51A of the Constitution deals with which of the following?",
+   "question": "Part IXA, Articles 243P-243ZG of the Constitution deals with which of the following?",
    "options": [
-    "Fundamental Duties",
-    "Abolition of titles",
-    "High Courts",
-    "President's rule in states"
+    "Union Public Service Commission",
+    "Speaker and Deputy Speaker of the Lok Sabha",
+    "Municipalities",
+    "Prohibition of child labour in factories"
    ],
-   "answer": 0,
-   "explanation": "Part IVA, Article 51A deals with Fundamental Duties.",
+   "answer": 2,
+   "explanation": "Part IXA, Articles 243P-243ZG deals with Municipalities.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4578,13 +4578,13 @@
    "id": "indian-polity-00305",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which court is the guardian of the Constitution - Kesavananda Bharati case (1973)",
-    "Which court is the guardian of the Constitution - Anti-defection provisions",
-    "Which court is the guardian of the Constitution - 42nd Amendment",
-    "Which court is the guardian of the Constitution - The Supreme Court of India"
+    "Date the Constitution came into force - 6",
+    "Date the Constitution came into force - The Chief Justice of the concerned High Court",
+    "Date the Constitution came into force - 26 January 1950",
+    "Date the Constitution came into force - 42nd Amendment"
    ],
-   "answer": 3,
-   "explanation": "Only Which court is the guardian of the Constitution - The Supreme Court of India is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Date the Constitution came into force - 26 January 1950 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4593,12 +4593,12 @@
    "id": "indian-polity-00306",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Parliament of India - Regulator of telecommunications",
-    "Parliament of India - Constitutional head of the Republic",
+    "Parliament of India - Chief legal adviser to the Government of India",
     "Parliament of India - Union legislature consisting of the President and two Houses",
-    "Parliament of India - Audits government accounts"
+    "Parliament of India - Head of the Union Government",
+    "Parliament of India - Law-making body of a State"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Only Parliament of India - Union legislature consisting of the President and two Houses is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
@@ -4606,15 +4606,15 @@
   },
   {
    "id": "indian-polity-00307",
-   "question": "Articles 19-22 of the Constitution deals with which of the following?",
+   "question": "Article 280 of the Constitution deals with which of the following?",
    "options": [
-    "Council of Ministers to aid and advise the President",
-    "Fundamental Rights",
-    "Right to Freedom",
-    "Official language"
+    "Right against Exploitation",
+    "Election of the President",
+    "Abolition of titles",
+    "Finance Commission"
    ],
-   "answer": 2,
-   "explanation": "Articles 19-22 deals with Right to Freedom.",
+   "answer": 3,
+   "explanation": "Article 280 deals with Finance Commission.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4623,13 +4623,13 @@
    "id": "indian-polity-00308",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ is issued to compel performance of a public duty - Kesavananda Bharati case (1973)",
-    "Which writ is issued to compel performance of a public duty - 18 years",
-    "Which writ is issued to compel performance of a public duty - Mandamus",
-    "Which writ is issued to compel performance of a public duty - Parliament"
+    "The Public Accounts Committee is a body of - 9 December 1946",
+    "The Public Accounts Committee is a body of - Parliament",
+    "The Public Accounts Committee is a body of - 35 years",
+    "The Public Accounts Committee is a body of - Official languages"
    ],
-   "answer": 2,
-   "explanation": "Only Which writ is issued to compel performance of a public duty - Mandamus is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The Public Accounts Committee is a body of - Parliament is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4638,28 +4638,28 @@
    "id": "indian-polity-00309",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "SEBI - Aids and advises the President",
-    "SEBI - Recommends distribution of taxes between the Centre and States",
-    "SEBI - Regulator of the insurance sector",
-    "SEBI - Regulator of the securities market"
+    "Council of Ministers - Ex-officio Chairman of the Rajya Sabha",
+    "Council of Ministers - Aids and advises the President",
+    "Council of Ministers - Recommends distribution of taxes between the Centre and States",
+    "Council of Ministers - Council of States, permanent house"
    ],
-   "answer": 3,
-   "explanation": "Only SEBI - Regulator of the securities market is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Council of Ministers - Aids and advises the President is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00310",
-   "question": "Part IXA, Articles 243P-243ZG of the Constitution deals with which of the following?",
+   "question": "Article 80 of the Constitution deals with which of the following?",
    "options": [
-    "Services under the Union and States",
-    "The Union and its territory",
-    "Prohibition of child labour in factories",
-    "Municipalities"
+    "Emergency provisions",
+    "Composition of the Rajya Sabha",
+    "Advocate General of a State",
+    "Composition of the Lok Sabha"
    ],
-   "answer": 3,
-   "explanation": "Part IXA, Articles 243P-243ZG deals with Municipalities.",
+   "answer": 1,
+   "explanation": "Article 80 deals with Composition of the Rajya Sabha.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4668,13 +4668,13 @@
    "id": "indian-polity-00311",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ is issued to compel performance of a public duty - Mandamus",
-    "Which writ is issued to compel performance of a public duty - South Africa",
-    "Which writ is issued to compel performance of a public duty - 25 years",
-    "Which writ is issued to compel performance of a public duty - A Sovereign Socialist Secular Democratic Republic"
+    "The Public Accounts Committee is a body of - The President of India",
+    "The Public Accounts Committee is a body of - Parliament",
+    "The Public Accounts Committee is a body of - A Sovereign Socialist Secular Democratic Republic",
+    "The Public Accounts Committee is a body of - 26 January 1950"
    ],
-   "answer": 0,
-   "explanation": "Only Which writ is issued to compel performance of a public duty - Mandamus is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The Public Accounts Committee is a body of - Parliament is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4683,28 +4683,28 @@
    "id": "indian-polity-00312",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "SEBI - Regulator of the securities market",
-    "SEBI - Local self-government in urban areas",
-    "SEBI - Chief legal adviser to the Government of India",
-    "SEBI - Apex judicial body of India"
+    "Council of Ministers - Aids and advises the President",
+    "Council of Ministers - Recruits civil servants for the Union",
+    "Council of Ministers - Protects human rights in India",
+    "Council of Ministers - Head of the Indian judiciary"
    ],
    "answer": 0,
-   "explanation": "Only SEBI - Regulator of the securities market is correctly matched.",
+   "explanation": "Only Council of Ministers - Aids and advises the President is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "indian-polity-00313",
-   "question": "Article 81 of the Constitution deals with which of the following?",
+   "question": "Article 315 of the Constitution deals with which of the following?",
    "options": [
-    "Fundamental Rights",
-    "Right to Freedom of Religion",
-    "Composition of the Lok Sabha",
-    "Advocate General of a State"
+    "Right against Exploitation",
+    "Appointment of the Prime Minister and Council of Ministers",
+    "Union Public Service Commission",
+    "Election of the President"
    ],
    "answer": 2,
-   "explanation": "Article 81 deals with Composition of the Lok Sabha.",
+   "explanation": "Article 315 deals with Union Public Service Commission.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4713,13 +4713,13 @@
    "id": "indian-polity-00314",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ questions the legality of a person's claim to an office - Quo Warranto",
-    "Which writ questions the legality of a person's claim to an office - Article 112 (Annual Financial Statement)",
-    "Which writ questions the legality of a person's claim to an office - Official languages",
-    "Which writ questions the legality of a person's claim to an office - The President of India"
+    "Number of languages in the Eighth Schedule - The President of India",
+    "Number of languages in the Eighth Schedule - 2019",
+    "Number of languages in the Eighth Schedule - Prohibition",
+    "Number of languages in the Eighth Schedule - 22"
    ],
-   "answer": 0,
-   "explanation": "Only Which writ questions the legality of a person's claim to an office - Quo Warranto is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Number of languages in the Eighth Schedule - 22 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4728,10 +4728,10 @@
    "id": "indian-polity-00315",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Municipality - Regulator of the insurance sector",
-    "Municipality - Regulator of telecommunications",
+    "Municipality - Head of the Union Government",
+    "Municipality - Watches over vigilance in government",
     "Municipality - Local self-government in urban areas",
-    "Municipality - Deputy to the Prime Minister in the policy think tank"
+    "Municipality - Regulator of the insurance sector"
    ],
    "answer": 2,
    "explanation": "Only Municipality - Local self-government in urban areas is correctly matched.",
@@ -4741,15 +4741,15 @@
   },
   {
    "id": "indian-polity-00316",
-   "question": "Article 24 of the Constitution deals with which of the following?",
+   "question": "Article 21A of the Constitution deals with which of the following?",
    "options": [
-    "Financial emergency",
-    "Prohibition of child labour in factories",
-    "Services under the Union and States",
-    "Elections"
+    "Appointment of the Chief Justice of India",
+    "Abolition of untouchability",
+    "Right to Education",
+    "Composition of the Lok Sabha"
    ],
-   "answer": 1,
-   "explanation": "Article 24 deals with Prohibition of child labour in factories.",
+   "answer": 2,
+   "explanation": "Article 21A deals with Right to Education.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -4758,13 +4758,13 @@
    "id": "indian-polity-00317",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ questions the legality of a person's claim to an office - Union, State and Concurrent Lists",
-    "Which writ questions the legality of a person's claim to an office - The Chief Justice of the concerned High Court",
-    "Which writ questions the legality of a person's claim to an office - Quo Warranto",
-    "Which writ questions the legality of a person's claim to an office - 18 years"
+    "Number of languages in the Eighth Schedule - 22",
+    "Number of languages in the Eighth Schedule - Dr. Rajendra Prasad",
+    "Number of languages in the Eighth Schedule - 18 years",
+    "Number of languages in the Eighth Schedule - 250 members"
    ],
-   "answer": 2,
-   "explanation": "Only Which writ questions the legality of a person's claim to an office - Quo Warranto is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Number of languages in the Eighth Schedule - 22 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -4773,12 +4773,12 @@
    "id": "indian-polity-00318",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
+    "Municipality - Second highest law officer of the Union",
+    "Municipality - Supervises elections to Parliament and State legislatures",
     "Municipality - Local self-government in urban areas",
-    "Municipality - Constitutional head of a State",
-    "Municipality - Union legislature consisting of the President and two Houses",
-    "Municipality - Regulator of the insurance sector"
+    "Municipality - Apex judicial body of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Only Municipality - Local self-government in urban areas is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
@@ -4786,417 +4786,12 @@
   },
   {
    "id": "indian-polity-00319",
-   "question": "Part XVIII, Articles 352-360 of the Constitution deals with which of the following?",
-   "options": [
-    "Right to Education",
-    "Emergency provisions",
-    "The Union and its territory",
-    "Right to Freedom"
-   ],
-   "answer": 1,
-   "explanation": "Part XVIII, Articles 352-360 deals with Emergency provisions.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00320",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Money Bill can be introduced only in - Parliament",
-    "Money Bill can be introduced only in - Certiorari",
-    "Money Bill can be introduced only in - Mandamus",
-    "Money Bill can be introduced only in - The Lok Sabha"
-   ],
-   "answer": 3,
-   "explanation": "Only Money Bill can be introduced only in - The Lok Sabha is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00321",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General - Head of the State Government",
-    "Comptroller and Auditor General - Watches over vigilance in government",
-    "Comptroller and Auditor General - Audits government accounts",
-    "Comptroller and Auditor General - Union legislature consisting of the President and two Houses"
-   ],
-   "answer": 2,
-   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00322",
-   "question": "Article 165 of the Constitution deals with which of the following?",
-   "options": [
-    "Financial emergency",
-    "Fundamental Rights",
-    "Prohibition of child labour in factories",
-    "Advocate General of a State"
-   ],
-   "answer": 3,
-   "explanation": "Article 165 deals with Advocate General of a State.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00323",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Money Bill can be introduced only in - The Lok Sabha",
-    "Money Bill can be introduced only in - 35 years",
-    "Money Bill can be introduced only in - 22",
-    "Money Bill can be introduced only in - 9 December 1946"
-   ],
-   "answer": 0,
-   "explanation": "Only Money Bill can be introduced only in - The Lok Sabha is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00324",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General - Watches over vigilance in government",
-    "Comptroller and Auditor General - Regulator of the securities market",
-    "Comptroller and Auditor General - Recruits civil servants for the Union",
-    "Comptroller and Auditor General - Audits government accounts"
-   ],
-   "answer": 3,
-   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00325",
-   "question": "Part V, Articles 52-151 of the Constitution deals with which of the following?",
-   "options": [
-    "Election of the President",
-    "Financial emergency",
-    "The Union Government",
-    "Abolition of untouchability"
-   ],
-   "answer": 2,
-   "explanation": "Part V, Articles 52-151 deals with The Union Government.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00326",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Article 370 was abrogated in - 2019",
-    "Article 370 was abrogated in - Special status of Jammu and Kashmir",
-    "Article 370 was abrogated in - The Prime Minister",
-    "Article 370 was abrogated in - Comptroller and Auditor General"
-   ],
-   "answer": 0,
-   "explanation": "Only Article 370 was abrogated in - 2019 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00327",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Rajya Sabha - Watches over vigilance in government",
-    "Rajya Sabha - Head of the Indian judiciary",
-    "Rajya Sabha - House of the People",
-    "Rajya Sabha - Council of States, permanent house"
-   ],
-   "answer": 3,
-   "explanation": "Only Rajya Sabha - Council of States, permanent house is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00328",
-   "question": "Article 124 of the Constitution deals with which of the following?",
-   "options": [
-    "Abolition of titles",
-    "Supreme Court of India",
-    "Emergency due to war or external aggression",
-    "Composition of the Rajya Sabha"
-   ],
-   "answer": 1,
-   "explanation": "Article 124 deals with Supreme Court of India.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00329",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Article 370 was abrogated in - Land reform laws protected from judicial review",
-    "Article 370 was abrogated in - 1951",
-    "Article 370 was abrogated in - Impeachment",
-    "Article 370 was abrogated in - 2019"
-   ],
-   "answer": 3,
-   "explanation": "Only Article 370 was abrogated in - 2019 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00330",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Rajya Sabha - Constitutional head of the Republic",
-    "Rajya Sabha - Union legislature consisting of the President and two Houses",
-    "Rajya Sabha - Watches over vigilance in government",
-    "Rajya Sabha - Council of States, permanent house"
-   ],
-   "answer": 3,
-   "explanation": "Only Rajya Sabha - Council of States, permanent house is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00331",
-   "question": "Articles 25-28 of the Constitution deals with which of the following?",
-   "options": [
-    "Right to Freedom of Religion",
-    "Abolition of untouchability",
-    "Composition of the Rajya Sabha",
-    "Elections"
-   ],
-   "answer": 0,
-   "explanation": "Articles 25-28 deals with Right to Freedom of Religion.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00332",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Who appoints the Governor of a State - The President of India",
-    "Who appoints the Governor of a State - 22",
-    "Who appoints the Governor of a State - United States of America",
-    "Who appoints the Governor of a State - 9 December 1946"
-   ],
-   "answer": 0,
-   "explanation": "Only Who appoints the Governor of a State - The President of India is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00333",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "Central Vigilance Commission - Aids and advises the President",
-    "Central Vigilance Commission - Ex-officio Chairman of the Rajya Sabha",
-    "Central Vigilance Commission - House of the People"
-   ],
-   "answer": 0,
-   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00334",
-   "question": "Part XV, Articles 324-329 of the Constitution deals with which of the following?",
-   "options": [
-    "Directive Principles of State Policy",
-    "Attorney General of India",
-    "Citizenship",
-    "Elections"
-   ],
-   "answer": 3,
-   "explanation": "Part XV, Articles 324-329 deals with Elections.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00335",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Who appoints the Governor of a State - 552 members",
-    "Who appoints the Governor of a State - M. N. Roy",
-    "Who appoints the Governor of a State - The President of India",
-    "Who appoints the Governor of a State - Parliament"
-   ],
-   "answer": 2,
-   "explanation": "Only Who appoints the Governor of a State - The President of India is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00336",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Central Vigilance Commission - Supervises elections to Parliament and State legislatures",
-    "Central Vigilance Commission - Constitutional head of a State",
-    "Central Vigilance Commission - Local self-government in urban areas",
-    "Central Vigilance Commission - Watches over vigilance in government"
-   ],
-   "answer": 3,
-   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00337",
-   "question": "Articles 29-30 of the Constitution deals with which of the following?",
-   "options": [
-    "Cultural and Educational Rights",
-    "Emergency due to war or external aggression",
-    "Supreme Court of India",
-    "Municipalities"
-   ],
-   "answer": 0,
-   "explanation": "Articles 29-30 deals with Cultural and Educational Rights.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00338",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ninth Schedule deals with - 22",
-    "Ninth Schedule deals with - 1951",
-    "Ninth Schedule deals with - Land reform laws protected from judicial review",
-    "Ninth Schedule deals with - Powers of Municipalities"
-   ],
-   "answer": 2,
-   "explanation": "Only Ninth Schedule deals with - Land reform laws protected from judicial review is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00339",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Supreme Court of India - Apex judicial body of India",
-    "Supreme Court of India - Local self-government in urban areas",
-    "Supreme Court of India - Chief legal adviser to the Government of India",
-    "Supreme Court of India - Local body at the district level"
-   ],
-   "answer": 0,
-   "explanation": "Only Supreme Court of India - Apex judicial body of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00340",
-   "question": "Article 75 of the Constitution deals with which of the following?",
-   "options": [
-    "The State Government",
-    "Council of Ministers to aid and advise the President",
-    "Appointment of the Prime Minister and Council of Ministers",
-    "Emergency due to war or external aggression"
-   ],
-   "answer": 2,
-   "explanation": "Article 75 deals with Appointment of the Prime Minister and Council of Ministers.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00341",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ninth Schedule deals with - The President of India",
-    "Ninth Schedule deals with - Land reform laws protected from judicial review",
-    "Ninth Schedule deals with - M. N. Roy",
-    "Ninth Schedule deals with - 18 years"
-   ],
-   "answer": 1,
-   "explanation": "Only Ninth Schedule deals with - Land reform laws protected from judicial review is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00342",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Supreme Court of India - Apex judicial body of India",
-    "Supreme Court of India - Regulator of telecommunications",
-    "Supreme Court of India - Union legislature consisting of the President and two Houses",
-    "Supreme Court of India - House of the People"
-   ],
-   "answer": 0,
-   "explanation": "Only Supreme Court of India - Apex judicial body of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00343",
-   "question": "Article 324 of the Constitution deals with which of the following?",
-   "options": [
-    "Directive Principles of State Policy",
-    "Finance Commission",
-    "Fundamental Rights",
-    "Election Commission of India"
-   ],
-   "answer": 3,
-   "explanation": "Article 324 deals with Election Commission of India.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00344",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Which writ is issued by a higher court to a lower court to send records - The President of India",
-    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
-    "Which writ is issued by a higher court to a lower court to send records - Mandamus",
-    "Which writ is issued by a higher court to a lower court to send records - Germany"
-   ],
-   "answer": 1,
-   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00345",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Finance Commission - Aids and advises the President",
-    "Finance Commission - Deputy to the Prime Minister in the policy think tank",
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Finance Commission - Local self-government at the village level"
-   ],
-   "answer": 2,
-   "explanation": "Only Finance Commission - Recommends distribution of taxes between the Centre and States is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00346",
    "question": "Part XIV, Articles 308-323 of the Constitution deals with which of the following?",
    "options": [
-    "Appointment of the Prime Minister and Council of Ministers",
+    "Emergency due to war or external aggression",
     "Services under the Union and States",
-    "Council of Ministers to aid and advise the President",
-    "Union of India consisting of States and Union Territories"
+    "Financial emergency",
+    "Composition of the Lok Sabha"
    ],
    "answer": 1,
    "explanation": "Part XIV, Articles 308-323 deals with Services under the Union and States.",
@@ -5205,87 +4800,312 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00347",
+   "id": "indian-polity-00320",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
-    "Which writ is issued by a higher court to a lower court to send records - Anti-defection provisions",
-    "Which writ is issued by a higher court to a lower court to send records - Australia",
-    "Which writ is issued by a higher court to a lower court to send records - Cabinet Mission Plan"
+    "Which body advises the President on appointment of judges - The Supreme Court collegium",
+    "Which body advises the President on appointment of judges - 6 months",
+    "Which body advises the President on appointment of judges - Special status of Jammu and Kashmir",
+    "Which body advises the President on appointment of judges - Canada"
    ],
    "answer": 0,
-   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
+   "explanation": "Only Which body advises the President on appointment of judges - The Supreme Court collegium is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00348",
+   "id": "indian-polity-00321",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Finance Commission - Protects human rights in India",
-    "Finance Commission - Head of the Indian judiciary",
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Finance Commission - Regulator of telecommunications"
+    "Governor - Union legislature consisting of the President and two Houses",
+    "Governor - Constitutional head of the Republic",
+    "Governor - Constitutional head of a State",
+    "Governor - Regulator of telecommunications"
    ],
    "answer": 2,
-   "explanation": "Only Finance Commission - Recommends distribution of taxes between the Centre and States is correctly matched.",
+   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00349",
-   "question": "Article 1 of the Constitution deals with which of the following?",
+   "id": "indian-polity-00322",
+   "question": "Article 18 of the Constitution deals with which of the following?",
    "options": [
+    "Right against Exploitation",
+    "Abolition of titles",
     "Right to Equality",
-    "Union of India consisting of States and Union Territories",
-    "Finance Commission",
-    "Abolition of untouchability"
+    "Union Public Service Commission"
    ],
    "answer": 1,
-   "explanation": "Article 1 deals with Union of India consisting of States and Union Territories.",
+   "explanation": "Article 18 deals with Abolition of titles.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00350",
+   "id": "indian-polity-00323",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Duties - Habeas Corpus",
-    "Number of Fundamental Duties - United States of America",
-    "Number of Fundamental Duties - 11",
-    "Number of Fundamental Duties - Germany"
+    "Which body advises the President on appointment of judges - The Supreme Court of India",
+    "Which body advises the President on appointment of judges - 30 years",
+    "Which body advises the President on appointment of judges - 6",
+    "Which body advises the President on appointment of judges - The Supreme Court collegium"
    ],
-   "answer": 2,
-   "explanation": "Only Number of Fundamental Duties - 11 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Which body advises the President on appointment of judges - The Supreme Court collegium is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00351",
+   "id": "indian-polity-00324",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Union Public Service Commission - Second highest law officer of the Union",
-    "Union Public Service Commission - Local self-government in urban areas",
-    "Union Public Service Commission - Recruits civil servants for the Union",
-    "Union Public Service Commission - Ex-officio Chairman of the Rajya Sabha"
+    "Governor - Aids and advises the President",
+    "Governor - Recommends distribution of taxes between the Centre and States",
+    "Governor - Regulator of the insurance sector",
+    "Governor - Constitutional head of a State"
    ],
-   "answer": 2,
-   "explanation": "Only Union Public Service Commission - Recruits civil servants for the Union is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00352",
+   "id": "indian-polity-00325",
+   "question": "Article 23 of the Constitution deals with which of the following?",
+   "options": [
+    "Prevention of human trafficking and forced labour",
+    "Financial emergency",
+    "Fundamental Duties",
+    "The State Government"
+   ],
+   "answer": 0,
+   "explanation": "Article 23 deals with Prevention of human trafficking and forced labour.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00326",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The Preamble declares India to be - 6 months",
+    "The Preamble declares India to be - Comptroller and Auditor General",
+    "The Preamble declares India to be - 25",
+    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic"
+   ],
+   "answer": 3,
+   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00327",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Rajya Sabha - Council of States, permanent house",
+    "Rajya Sabha - Local self-government in urban areas",
+    "Rajya Sabha - Chief legal adviser to the Government of India",
+    "Rajya Sabha - Apex judicial body of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Rajya Sabha - Council of States, permanent house is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00328",
+   "question": "Article 214 of the Constitution deals with which of the following?",
+   "options": [
+    "Finance Commission",
+    "Cultural and Educational Rights",
+    "High Courts",
+    "The Union and its territory"
+   ],
+   "answer": 2,
+   "explanation": "Article 214 deals with High Courts.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00329",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
+    "The Preamble declares India to be - 26 January 1950",
+    "The Preamble declares India to be - The President of India",
+    "The Preamble declares India to be - Union, State and Concurrent Lists"
+   ],
+   "answer": 0,
+   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00330",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Rajya Sabha - Regulator of the insurance sector",
+    "Rajya Sabha - Regulator of telecommunications",
+    "Rajya Sabha - Council of States, permanent house",
+    "Rajya Sabha - Deputy to the Prime Minister in the policy think tank"
+   ],
+   "answer": 2,
+   "explanation": "Only Rajya Sabha - Council of States, permanent house is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00331",
+   "question": "Article 352 of the Constitution deals with which of the following?",
+   "options": [
+    "The Union and its territory",
+    "Council of Ministers to aid and advise the President",
+    "Citizenship",
+    "Emergency due to war or external aggression"
+   ],
+   "answer": 3,
+   "explanation": "Article 352 deals with Emergency due to war or external aggression.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00332",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The word 'socialist' was added by - United Kingdom",
+    "The word 'socialist' was added by - 18 years",
+    "The word 'socialist' was added by - Powers of Municipalities",
+    "The word 'socialist' was added by - 42nd Amendment"
+   ],
+   "answer": 3,
+   "explanation": "Only The word 'socialist' was added by - 42nd Amendment is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00333",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "NITI Aayog - Constitutional head of a State",
+    "NITI Aayog - Union legislature consisting of the President and two Houses",
+    "NITI Aayog - Policy think tank of the Government of India",
+    "NITI Aayog - Local self-government in urban areas"
+   ],
+   "answer": 2,
+   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00334",
+   "question": "Articles 14-18 of the Constitution deals with which of the following?",
+   "options": [
+    "Finance Commission",
+    "Emergency due to war or external aggression",
+    "Right to Equality",
+    "The State Government"
+   ],
+   "answer": 2,
+   "explanation": "Articles 14-18 deals with Right to Equality.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00335",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The word 'socialist' was added by - 42nd Amendment",
+    "The word 'socialist' was added by - 1951",
+    "The word 'socialist' was added by - 25",
+    "The word 'socialist' was added by - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only The word 'socialist' was added by - 42nd Amendment is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00336",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "NITI Aayog - Policy think tank of the Government of India",
+    "NITI Aayog - Audits government accounts",
+    "NITI Aayog - Head of the State Government",
+    "NITI Aayog - Union legislature consisting of the President and two Houses"
+   ],
+   "answer": 0,
+   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00337",
+   "question": "Article 165 of the Constitution deals with which of the following?",
+   "options": [
+    "Elections",
+    "Union Public Service Commission",
+    "Advocate General of a State",
+    "Prohibition of child labour in factories"
+   ],
+   "answer": 2,
+   "explanation": "Article 165 deals with Advocate General of a State.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00338",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Term of a member of the Rajya Sabha - 2019",
+    "Term of a member of the Rajya Sabha - United States of America",
+    "Term of a member of the Rajya Sabha - The Lok Sabha",
+    "Term of a member of the Rajya Sabha - 6 years"
+   ],
+   "answer": 3,
+   "explanation": "Only Term of a member of the Rajya Sabha - 6 years is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00339",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Reserve Bank of India - Constitutional head of the Republic",
+    "Reserve Bank of India - Watches over vigilance in government",
+    "Reserve Bank of India - Central bank and monetary authority",
+    "Reserve Bank of India - Regulator of the securities market"
+   ],
+   "answer": 2,
+   "explanation": "Only Reserve Bank of India - Central bank and monetary authority is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00340",
    "question": "Articles 23-24 of the Constitution deals with which of the following?",
    "options": [
-    "Appointment of the Prime Minister and Council of Ministers",
-    "Abolition of titles",
-    "High Courts",
+    "Cultural and Educational Rights",
+    "Elections",
+    "Election Commission of India",
     "Right against Exploitation"
    ],
    "answer": 3,
@@ -5295,16 +5115,196 @@
    "source": "generated"
   },
   {
+   "id": "indian-polity-00341",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Term of a member of the Rajya Sabha - 6 years",
+    "Term of a member of the Rajya Sabha - 35 years",
+    "Term of a member of the Rajya Sabha - 22",
+    "Term of a member of the Rajya Sabha - Anti-defection provisions"
+   ],
+   "answer": 0,
+   "explanation": "Only Term of a member of the Rajya Sabha - 6 years is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00342",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Reserve Bank of India - Head of the Indian judiciary",
+    "Reserve Bank of India - Watches over vigilance in government",
+    "Reserve Bank of India - Central bank and monetary authority",
+    "Reserve Bank of India - Council of States, permanent house"
+   ],
+   "answer": 2,
+   "explanation": "Only Reserve Bank of India - Central bank and monetary authority is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00343",
+   "question": "Article 360 of the Constitution deals with which of the following?",
+   "options": [
+    "Right to Freedom",
+    "Election Commission of India",
+    "Panchayats",
+    "Financial emergency"
+   ],
+   "answer": 3,
+   "explanation": "Article 360 deals with Financial emergency.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00344",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Minimum age to become President of India - 42nd Amendment",
+    "Minimum age to become President of India - The Governor",
+    "Minimum age to become President of India - United States of America",
+    "Minimum age to become President of India - 35 years"
+   ],
+   "answer": 3,
+   "explanation": "Only Minimum age to become President of India - 35 years is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00345",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Chief Justice of India - Regulator of the securities market",
+    "Chief Justice of India - Union legislature consisting of the President and two Houses",
+    "Chief Justice of India - House of the People",
+    "Chief Justice of India - Head of the Indian judiciary"
+   ],
+   "answer": 3,
+   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00346",
+   "question": "Article 124 of the Constitution deals with which of the following?",
+   "options": [
+    "Prohibition of child labour in factories",
+    "Right to Equality",
+    "The Union Government",
+    "Supreme Court of India"
+   ],
+   "answer": 3,
+   "explanation": "Article 124 deals with Supreme Court of India.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00347",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Minimum age to become President of India - 35 years",
+    "Minimum age to become President of India - United States of America",
+    "Minimum age to become President of India - 1951",
+    "Minimum age to become President of India - The Chief Justice of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Minimum age to become President of India - 35 years is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00348",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Chief Justice of India - Deputy to the Prime Minister in the policy think tank",
+    "Chief Justice of India - Head of the Indian judiciary",
+    "Chief Justice of India - Law-making body of a State",
+    "Chief Justice of India - Watches over vigilance in government"
+   ],
+   "answer": 1,
+   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00349",
+   "question": "Part IVA, Article 51A of the Constitution deals with which of the following?",
+   "options": [
+    "Emergency due to war or external aggression",
+    "Emergency provisions",
+    "Services under the Union and States",
+    "Fundamental Duties"
+   ],
+   "answer": 3,
+   "explanation": "Part IVA, Article 51A deals with Fundamental Duties.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00350",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of the Parliamentary system - United Kingdom",
+    "Source of the Parliamentary system - The Supreme Court collegium",
+    "Source of the Parliamentary system - South Africa",
+    "Source of the Parliamentary system - Australia"
+   ],
+   "answer": 0,
+   "explanation": "Only Source of the Parliamentary system - United Kingdom is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00351",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "National Human Rights Commission - Protects human rights in India",
+    "National Human Rights Commission - Deputy to the Prime Minister in the policy think tank",
+    "National Human Rights Commission - Chief legal adviser to the Government of India",
+    "National Human Rights Commission - Audits government accounts"
+   ],
+   "answer": 0,
+   "explanation": "Only National Human Rights Commission - Protects human rights in India is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00352",
+   "question": "Article 81 of the Constitution deals with which of the following?",
+   "options": [
+    "Appointment of the Prime Minister and Council of Ministers",
+    "Composition of the Lok Sabha",
+    "Council of Ministers to aid and advise the President",
+    "Union of India consisting of States and Union Territories"
+   ],
+   "answer": 1,
+   "explanation": "Article 81 deals with Composition of the Lok Sabha.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "indian-polity-00353",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Duties - 11",
-    "Number of Fundamental Duties - Certiorari",
-    "Number of Fundamental Duties - B. N. Rau",
-    "Number of Fundamental Duties - Anti-defection provisions"
+    "Source of the Parliamentary system - 12",
+    "Source of the Parliamentary system - Article 112 (Annual Financial Statement)",
+    "Source of the Parliamentary system - United Kingdom",
+    "Source of the Parliamentary system - Kesavananda Bharati case (1973)"
    ],
-   "answer": 0,
-   "explanation": "Only Number of Fundamental Duties - 11 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Source of the Parliamentary system - United Kingdom is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5313,13 +5313,13 @@
    "id": "indian-polity-00354",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Union Public Service Commission - House of the People",
-    "Union Public Service Commission - Law-making body of a State",
-    "Union Public Service Commission - Regulator of the insurance sector",
-    "Union Public Service Commission - Recruits civil servants for the Union"
+    "National Human Rights Commission - Law-making body of a State",
+    "National Human Rights Commission - Deputy to the Prime Minister in the policy think tank",
+    "National Human Rights Commission - Protects human rights in India",
+    "National Human Rights Commission - Constitutional head of the Republic"
    ],
-   "answer": 3,
-   "explanation": "Only Union Public Service Commission - Recruits civil servants for the Union is correctly matched.",
+   "answer": 2,
+   "explanation": "Only National Human Rights Commission - Protects human rights in India is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -5328,13 +5328,13 @@
    "id": "indian-polity-00355",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Prevention of human trafficking and forced labour - Article 23",
-    "Prevention of human trafficking and forced labour - Article 352",
-    "Prevention of human trafficking and forced labour - Part IV, Articles 36-51",
-    "Prevention of human trafficking and forced labour - Part V, Articles 52-151"
+    "Abolition of untouchability - Article 17",
+    "Abolition of untouchability - Article 74",
+    "Abolition of untouchability - Articles 29-30",
+    "Abolition of untouchability - Article 54"
    ],
    "answer": 0,
-   "explanation": "Only Prevention of human trafficking and forced labour - Article 23 is correctly matched.",
+   "explanation": "Only Abolition of untouchability - Article 17 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5343,13 +5343,13 @@
    "id": "indian-polity-00356",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Parts in the Constitution (as amended) - Anti-defection provisions",
-    "Number of Parts in the Constitution (as amended) - 11",
-    "Number of Parts in the Constitution (as amended) - Cabinet Mission Plan",
-    "Number of Parts in the Constitution (as amended) - 25"
+    "Tenth Schedule deals with - Australia",
+    "Tenth Schedule deals with - The Lok Sabha",
+    "Tenth Schedule deals with - Anti-defection provisions",
+    "Tenth Schedule deals with - 35 years"
    ],
-   "answer": 3,
-   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5358,10 +5358,10 @@
    "id": "indian-polity-00357",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Union Territories - Head of the Indian judiciary",
+    "Union Territories - House of the People",
     "Union Territories - Administered by the President through administrators",
-    "Union Territories - Head of the State Government",
-    "Union Territories - Regulator of the securities market"
+    "Union Territories - Recruits civil servants for the Union",
+    "Union Territories - Second highest law officer of the Union"
    ],
    "answer": 1,
    "explanation": "Only Union Territories - Administered by the President through administrators is correctly matched.",
@@ -5373,13 +5373,13 @@
    "id": "indian-polity-00358",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Prevention of human trafficking and forced labour - Part I, Articles 1-4",
-    "Prevention of human trafficking and forced labour - Article 32",
-    "Prevention of human trafficking and forced labour - Article 23",
-    "Prevention of human trafficking and forced labour - Article 356"
+    "Abolition of untouchability - Article 17",
+    "Abolition of untouchability - Part IV, Articles 36-51",
+    "Abolition of untouchability - Part XIV, Articles 308-323",
+    "Abolition of untouchability - Articles 23-24"
    ],
-   "answer": 2,
-   "explanation": "Only Prevention of human trafficking and forced labour - Article 23 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Abolition of untouchability - Article 17 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5388,13 +5388,13 @@
    "id": "indian-polity-00359",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Parts in the Constitution (as amended) - Dr. B. R. Ambedkar",
-    "Number of Parts in the Constitution (as amended) - 9 December 1946",
-    "Number of Parts in the Constitution (as amended) - United States of America",
-    "Number of Parts in the Constitution (as amended) - 25"
+    "Tenth Schedule deals with - Parliament",
+    "Tenth Schedule deals with - 6 months",
+    "Tenth Schedule deals with - Anti-defection provisions",
+    "Tenth Schedule deals with - 30 years"
    ],
-   "answer": 3,
-   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5403,10 +5403,10 @@
    "id": "indian-polity-00360",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Union Territories - Regulator of telecommunications",
-    "Union Territories - Law-making body of a State",
+    "Union Territories - Head of the Indian judiciary",
+    "Union Territories - Supervises elections to Parliament and State legislatures",
     "Union Territories - Administered by the President through administrators",
-    "Union Territories - Council of States, permanent house"
+    "Union Territories - Regulator of the insurance sector"
    ],
    "answer": 2,
    "explanation": "Only Union Territories - Administered by the President through administrators is correctly matched.",
@@ -5418,13 +5418,13 @@
    "id": "indian-polity-00361",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Financial emergency - Article 360",
-    "Financial emergency - Article 76",
-    "Financial emergency - Article 18",
-    "Financial emergency - Part IV, Articles 36-51"
+    "Finance Commission - Article 360",
+    "Finance Commission - Article 21",
+    "Finance Commission - Part VI, Articles 152-237",
+    "Finance Commission - Article 280"
    ],
-   "answer": 0,
-   "explanation": "Only Financial emergency - Article 360 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Finance Commission - Article 280 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5433,13 +5433,13 @@
    "id": "indian-polity-00362",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is the head of the Union Council of Ministers - Union, State and Concurrent Lists",
-    "Who is the head of the Union Council of Ministers - Certiorari",
-    "Who is the head of the Union Council of Ministers - The Governor",
-    "Who is the head of the Union Council of Ministers - The Prime Minister"
+    "Source of the federal structure with a strong Centre - The Lok Sabha",
+    "Source of the federal structure with a strong Centre - 18 years",
+    "Source of the federal structure with a strong Centre - Canada",
+    "Source of the federal structure with a strong Centre - 2019"
    ],
-   "answer": 3,
-   "explanation": "Only Who is the head of the Union Council of Ministers - The Prime Minister is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Source of the federal structure with a strong Centre - Canada is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5448,13 +5448,13 @@
    "id": "indian-polity-00363",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Election Commission of India - Ex-officio Chairman of the Rajya Sabha",
-    "Election Commission of India - Central bank and monetary authority",
-    "Election Commission of India - Supervises elections to Parliament and State legislatures",
-    "Election Commission of India - Apex judicial body of India"
+    "Comptroller and Auditor General - Local self-government at the village level",
+    "Comptroller and Auditor General - Regulator of the insurance sector",
+    "Comptroller and Auditor General - Audits government accounts",
+    "Comptroller and Auditor General - Head of the Indian judiciary"
    ],
    "answer": 2,
-   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
+   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -5463,13 +5463,13 @@
    "id": "indian-polity-00364",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Financial emergency - Article 360",
-    "Financial emergency - Article 280",
-    "Financial emergency - Part IXA, Articles 243P-243ZG",
-    "Financial emergency - Article 214"
+    "Finance Commission - Article 360",
+    "Finance Commission - Article 93",
+    "Finance Commission - Article 280",
+    "Finance Commission - Articles 29-30"
    ],
-   "answer": 0,
-   "explanation": "Only Financial emergency - Article 360 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Finance Commission - Article 280 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5478,13 +5478,13 @@
    "id": "indian-polity-00365",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is the head of the Union Council of Ministers - Prohibition",
-    "Who is the head of the Union Council of Ministers - The Prime Minister",
-    "Who is the head of the Union Council of Ministers - Election Commission of India",
-    "Who is the head of the Union Council of Ministers - Ireland"
+    "Source of the federal structure with a strong Centre - Canada",
+    "Source of the federal structure with a strong Centre - M. N. Roy",
+    "Source of the federal structure with a strong Centre - Kesavananda Bharati case (1973)",
+    "Source of the federal structure with a strong Centre - 2019"
    ],
-   "answer": 1,
-   "explanation": "Only Who is the head of the Union Council of Ministers - The Prime Minister is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Source of the federal structure with a strong Centre - Canada is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5493,13 +5493,13 @@
    "id": "indian-polity-00366",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Election Commission of India - Aids and advises the President",
-    "Election Commission of India - Head of the State Government",
-    "Election Commission of India - Recommends distribution of taxes between the Centre and States",
-    "Election Commission of India - Supervises elections to Parliament and State legislatures"
+    "Comptroller and Auditor General - Audits government accounts",
+    "Comptroller and Auditor General - Head of the Indian judiciary",
+    "Comptroller and Auditor General - Local self-government at the village level",
+    "Comptroller and Auditor General - Council of States, permanent house"
    ],
-   "answer": 3,
-   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -5508,13 +5508,13 @@
    "id": "indian-polity-00367",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Attorney General of India - Article 76",
-    "Attorney General of India - Part XVII, Articles 343-351",
-    "Attorney General of India - Part XIV, Articles 308-323",
-    "Attorney General of India - Articles 19-22"
+    "Right to Equality - Part XVII, Articles 343-351",
+    "Right to Equality - Article 21",
+    "Right to Equality - Articles 14-18",
+    "Right to Equality - Part XV, Articles 324-329"
    ],
-   "answer": 0,
-   "explanation": "Only Attorney General of India - Article 76 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Right to Equality - Articles 14-18 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5523,13 +5523,13 @@
    "id": "indian-polity-00368",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
-    "Chairman of the Drafting Committee - Impeachment",
-    "Chairman of the Drafting Committee - 6 years",
-    "Chairman of the Drafting Committee - 6 months"
+    "Term of the President of India - Germany",
+    "Term of the President of India - 5 years",
+    "Term of the President of India - Australia",
+    "Term of the President of India - Article 112 (Annual Financial Statement)"
    ],
-   "answer": 0,
-   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Term of the President of India - 5 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -5538,12 +5538,12 @@
    "id": "indian-polity-00369",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Chief Minister - Supervises elections to Parliament and State legislatures",
-    "Chief Minister - Head of the State Government",
-    "Chief Minister - Local self-government in urban areas",
-    "Chief Minister - Administered by the President through administrators"
+    "Chief Minister - Regulator of the securities market",
+    "Chief Minister - Local body at the district level",
+    "Chief Minister - Central bank and monetary authority",
+    "Chief Minister - Head of the State Government"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Only Chief Minister - Head of the State Government is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
@@ -5553,13 +5553,13 @@
    "id": "indian-polity-00370",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Attorney General of India - Article 76",
-    "Attorney General of India - Part XVII, Articles 343-351",
-    "Attorney General of India - Articles 19-22",
-    "Attorney General of India - Article 21A"
+    "Right to Equality - Articles 19-22",
+    "Right to Equality - Article 17",
+    "Right to Equality - Articles 14-18",
+    "Right to Equality - Article 32"
    ],
-   "answer": 0,
-   "explanation": "Only Attorney General of India - Article 76 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Right to Equality - Articles 14-18 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -5568,2079 +5568,9 @@
    "id": "indian-polity-00371",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Drafting Committee - Union, State and Concurrent Lists",
-    "Chairman of the Drafting Committee - Ireland",
-    "Chairman of the Drafting Committee - 30 years",
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar"
-   ],
-   "answer": 3,
-   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00372",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Chief Minister - Local self-government at the village level",
-    "Chief Minister - Constitutional head of the Republic",
-    "Chief Minister - Head of the State Government",
-    "Chief Minister - Apex judicial body of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Chief Minister - Head of the State Government is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00373",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right against Exploitation - Part VI, Articles 152-237",
-    "Right against Exploitation - Part XVII, Articles 343-351",
-    "Right against Exploitation - Articles 23-24",
-    "Right against Exploitation - Part XVIII, Articles 352-360"
-   ],
-   "answer": 2,
-   "explanation": "Only Right against Exploitation - Articles 23-24 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00374",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seventh Schedule deals with - Prohibition",
-    "Seventh Schedule deals with - 1976",
-    "Seventh Schedule deals with - Kesavananda Bharati case (1973)",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists"
-   ],
-   "answer": 3,
-   "explanation": "Only Seventh Schedule deals with - Union, State and Concurrent Lists is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00375",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Attorney General of India - Protects human rights in India",
-    "Attorney General of India - Chief legal adviser to the Government of India",
-    "Attorney General of India - Local self-government at the village level",
-    "Attorney General of India - Second highest law officer of the Union"
-   ],
-   "answer": 1,
-   "explanation": "Only Attorney General of India - Chief legal adviser to the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00376",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right against Exploitation - Articles 23-24",
-    "Right against Exploitation - Article 352",
-    "Right against Exploitation - Article 23",
-    "Right against Exploitation - Article 18"
-   ],
-   "answer": 0,
-   "explanation": "Only Right against Exploitation - Articles 23-24 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00377",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Seventh Schedule deals with - 30 years",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists",
-    "Seventh Schedule deals with - Kesavananda Bharati case (1973)",
-    "Seventh Schedule deals with - 11"
-   ],
-   "answer": 1,
-   "explanation": "Only Seventh Schedule deals with - Union, State and Concurrent Lists is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00378",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Attorney General of India - Chief legal adviser to the Government of India",
-    "Attorney General of India - Protects human rights in India",
-    "Attorney General of India - Council of States, permanent house",
-    "Attorney General of India - Audits government accounts"
-   ],
-   "answer": 0,
-   "explanation": "Only Attorney General of India - Chief legal adviser to the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00379",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Equality - Articles 14-18",
-    "Right to Equality - Article 315",
-    "Right to Equality - Article 32",
-    "Right to Equality - Part XV, Articles 324-329"
-   ],
-   "answer": 0,
-   "explanation": "Only Right to Equality - Articles 14-18 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00380",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The First Amendment of the Constitution was made in - 26 November 1949",
-    "The First Amendment of the Constitution was made in - The President of India",
-    "The First Amendment of the Constitution was made in - 1951",
-    "The First Amendment of the Constitution was made in - The Lok Sabha"
-   ],
-   "answer": 2,
-   "explanation": "Only The First Amendment of the Constitution was made in - 1951 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00381",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Solicitor General of India - Supervises elections to Parliament and State legislatures",
-    "Solicitor General of India - Chief legal adviser to the Government of India",
-    "Solicitor General of India - Head of the State Government",
-    "Solicitor General of India - Second highest law officer of the Union"
-   ],
-   "answer": 3,
-   "explanation": "Only Solicitor General of India - Second highest law officer of the Union is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00382",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Equality - Article 80",
-    "Right to Equality - Part I, Articles 1-4",
-    "Right to Equality - Article 356",
-    "Right to Equality - Articles 14-18"
-   ],
-   "answer": 3,
-   "explanation": "Only Right to Equality - Articles 14-18 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00383",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The First Amendment of the Constitution was made in - 1951",
-    "The First Amendment of the Constitution was made in - 26 November 1949",
-    "The First Amendment of the Constitution was made in - M. N. Roy",
-    "The First Amendment of the Constitution was made in - 25"
-   ],
-   "answer": 0,
-   "explanation": "Only The First Amendment of the Constitution was made in - 1951 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00384",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Solicitor General of India - Head of the Union Government",
-    "Solicitor General of India - Second highest law officer of the Union",
-    "Solicitor General of India - Union legislature consisting of the President and two Houses",
-    "Solicitor General of India - Aids and advises the President"
-   ],
-   "answer": 1,
-   "explanation": "Only Solicitor General of India - Second highest law officer of the Union is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00385",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Union of India consisting of States and Union Territories - Article 23",
-    "Union of India consisting of States and Union Territories - Article 81",
-    "Union of India consisting of States and Union Territories - Article 124",
-    "Union of India consisting of States and Union Territories - Article 1"
-   ],
-   "answer": 3,
-   "explanation": "Only Union of India consisting of States and Union Territories - Article 1 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00386",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Term of a member of the Rajya Sabha - A Sovereign Socialist Secular Democratic Republic",
-    "Term of a member of the Rajya Sabha - 6 years",
-    "Term of a member of the Rajya Sabha - B. N. Rau",
-    "Term of a member of the Rajya Sabha - 6"
-   ],
-   "answer": 1,
-   "explanation": "Only Term of a member of the Rajya Sabha - 6 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00387",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog Vice Chairman - Constitutional head of the Republic",
-    "NITI Aayog Vice Chairman - House of the People",
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
-    "NITI Aayog Vice Chairman - Constitutional head of a State"
-   ],
-   "answer": 2,
-   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00388",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Union of India consisting of States and Union Territories - Article 1",
-    "Union of India consisting of States and Union Territories - Part XIV, Articles 308-323",
-    "Union of India consisting of States and Union Territories - Article 76",
-    "Union of India consisting of States and Union Territories - Article 74"
-   ],
-   "answer": 0,
-   "explanation": "Only Union of India consisting of States and Union Territories - Article 1 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00389",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Term of a member of the Rajya Sabha - 25",
-    "Term of a member of the Rajya Sabha - 11",
-    "Term of a member of the Rajya Sabha - 6 years",
-    "Term of a member of the Rajya Sabha - 22"
-   ],
-   "answer": 2,
-   "explanation": "Only Term of a member of the Rajya Sabha - 6 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00390",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog Vice Chairman - Supervises elections to Parliament and State legislatures",
-    "NITI Aayog Vice Chairman - Central bank and monetary authority",
-    "NITI Aayog Vice Chairman - Chief legal adviser to the Government of India",
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank"
-   ],
-   "answer": 3,
-   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00391",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Speaker and Deputy Speaker of the Lok Sabha - Part XVIII, Articles 352-360",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 214",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
-    "Speaker and Deputy Speaker of the Lok Sabha - Part IXA, Articles 243P-243ZG"
-   ],
-   "answer": 2,
-   "explanation": "Only Speaker and Deputy Speaker of the Lok Sabha - Article 93 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00392",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the Parliamentary system - Prohibition",
-    "Source of the Parliamentary system - The Prime Minister",
-    "Source of the Parliamentary system - United Kingdom",
-    "Source of the Parliamentary system - Australia"
-   ],
-   "answer": 2,
-   "explanation": "Only Source of the Parliamentary system - United Kingdom is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00393",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Chief Justice of India - Protects human rights in India",
-    "Chief Justice of India - Head of the State Government",
-    "Chief Justice of India - Head of the Indian judiciary",
-    "Chief Justice of India - Deputy to the Prime Minister in the policy think tank"
-   ],
-   "answer": 2,
-   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00394",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Speaker and Deputy Speaker of the Lok Sabha - Part XIV, Articles 308-323",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 54",
-    "Speaker and Deputy Speaker of the Lok Sabha - Part II, Articles 5-11"
-   ],
-   "answer": 1,
-   "explanation": "Only Speaker and Deputy Speaker of the Lok Sabha - Article 93 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00395",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the Parliamentary system - The President of India",
-    "Source of the Parliamentary system - 25",
-    "Source of the Parliamentary system - Germany",
-    "Source of the Parliamentary system - United Kingdom"
-   ],
-   "answer": 3,
-   "explanation": "Only Source of the Parliamentary system - United Kingdom is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00396",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Chief Justice of India - Head of the Union Government",
-    "Chief Justice of India - Ex-officio Chairman of the Rajya Sabha",
-    "Chief Justice of India - Head of the Indian judiciary",
-    "Chief Justice of India - Policy think tank of the Government of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00397",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Council of Ministers to aid and advise the President - Part XV, Articles 324-329",
-    "Council of Ministers to aid and advise the President - Part II, Articles 5-11",
-    "Council of Ministers to aid and advise the President - Part XIV, Articles 308-323"
-   ],
-   "answer": 0,
-   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00398",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The word 'socialist' was added by - United States of America",
-    "The word 'socialist' was added by - The Prime Minister",
-    "The word 'socialist' was added by - Ireland",
-    "The word 'socialist' was added by - 42nd Amendment"
-   ],
-   "answer": 3,
-   "explanation": "Only The word 'socialist' was added by - 42nd Amendment is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00399",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Governor - Local self-government in urban areas",
-    "Governor - Constitutional head of a State",
-    "Governor - Regulator of telecommunications",
-    "Governor - Apex judicial body of India"
-   ],
-   "answer": 1,
-   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00400",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Council of Ministers to aid and advise the President - Article 75",
-    "Council of Ministers to aid and advise the President - Articles 29-30",
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Council of Ministers to aid and advise the President - Articles 14-18"
-   ],
-   "answer": 2,
-   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00401",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The word 'socialist' was added by - Prohibition",
-    "The word 'socialist' was added by - Habeas Corpus",
-    "The word 'socialist' was added by - The Lok Sabha",
-    "The word 'socialist' was added by - 42nd Amendment"
-   ],
-   "answer": 3,
-   "explanation": "Only The word 'socialist' was added by - 42nd Amendment is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00402",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Governor - Deputy to the Prime Minister in the policy think tank",
-    "Governor - Recruits civil servants for the Union",
-    "Governor - Constitutional head of a State",
-    "Governor - Audits government accounts"
-   ],
-   "answer": 2,
-   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00403",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Education - Part I, Articles 1-4",
-    "Right to Education - Article 24",
-    "Right to Education - Article 21",
-    "Right to Education - Article 21A"
-   ],
-   "answer": 3,
-   "explanation": "Only Right to Education - Article 21A is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00404",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Twelfth Schedule deals with - Powers of Municipalities",
-    "Twelfth Schedule deals with - 552 members",
-    "Twelfth Schedule deals with - 5 years",
-    "Twelfth Schedule deals with - South Africa"
-   ],
-   "answer": 0,
-   "explanation": "Only Twelfth Schedule deals with - Powers of Municipalities is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00405",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "IRDAI - Recommends distribution of taxes between the Centre and States",
-    "IRDAI - Recruits civil servants for the Union",
-    "IRDAI - Local body at the district level",
-    "IRDAI - Regulator of the insurance sector"
-   ],
-   "answer": 3,
-   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00406",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Education - Article 75",
-    "Right to Education - Article 32",
-    "Right to Education - Article 21A",
-    "Right to Education - Part II, Articles 5-11"
-   ],
-   "answer": 2,
-   "explanation": "Only Right to Education - Article 21A is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00407",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Twelfth Schedule deals with - Certiorari",
-    "Twelfth Schedule deals with - Powers of Municipalities",
-    "Twelfth Schedule deals with - Impeachment",
-    "Twelfth Schedule deals with - Kesavananda Bharati case (1973)"
-   ],
-   "answer": 1,
-   "explanation": "Only Twelfth Schedule deals with - Powers of Municipalities is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00408",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "IRDAI - Regulator of the insurance sector",
-    "IRDAI - Watches over vigilance in government",
-    "IRDAI - Administered by the President through administrators",
-    "IRDAI - Regulator of the securities market"
-   ],
-   "answer": 0,
-   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00409",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Directive Principles of State Policy - Article 356",
-    "Directive Principles of State Policy - Part IV, Articles 36-51",
-    "Directive Principles of State Policy - Articles 23-24",
-    "Directive Principles of State Policy - Article 1"
-   ],
-   "answer": 1,
-   "explanation": "Only Directive Principles of State Policy - Part IV, Articles 36-51 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00410",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The budget is laid before Parliament under - Land reform laws protected from judicial review",
-    "The budget is laid before Parliament under - M. N. Roy",
-    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
-    "The budget is laid before Parliament under - United Kingdom"
-   ],
-   "answer": 2,
-   "explanation": "Only The budget is laid before Parliament under - Article 112 (Annual Financial Statement) is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00411",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Vice President of India - Ex-officio Chairman of the Rajya Sabha",
-    "Vice President of India - Local self-government at the village level",
-    "Vice President of India - Council of States, permanent house",
-    "Vice President of India - Recruits civil servants for the Union"
-   ],
-   "answer": 0,
-   "explanation": "Only Vice President of India - Ex-officio Chairman of the Rajya Sabha is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00412",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Directive Principles of State Policy - Part IV, Articles 36-51",
-    "Directive Principles of State Policy - Article 32",
-    "Directive Principles of State Policy - Articles 14-18",
-    "Directive Principles of State Policy - Part XVII, Articles 343-351"
-   ],
-   "answer": 0,
-   "explanation": "Only Directive Principles of State Policy - Part IV, Articles 36-51 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00413",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The budget is laid before Parliament under - Impeachment",
-    "The budget is laid before Parliament under - Election Commission of India",
-    "The budget is laid before Parliament under - The Governor",
-    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)"
-   ],
-   "answer": 3,
-   "explanation": "Only The budget is laid before Parliament under - Article 112 (Annual Financial Statement) is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00414",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Vice President of India - Policy think tank of the Government of India",
-    "Vice President of India - Local body at the district level",
-    "Vice President of India - Ex-officio Chairman of the Rajya Sabha",
-    "Vice President of India - Second highest law officer of the Union"
-   ],
-   "answer": 2,
-   "explanation": "Only Vice President of India - Ex-officio Chairman of the Rajya Sabha is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00415",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Prohibition of child labour in factories - Articles 29-30",
-    "Prohibition of child labour in factories - Article 24",
-    "Prohibition of child labour in factories - Article 360",
-    "Prohibition of child labour in factories - Articles 14-18"
-   ],
-   "answer": 1,
-   "explanation": "Only Prohibition of child labour in factories - Article 24 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00416",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Minimum age to become a member of the Rajya Sabha - 42nd Amendment",
-    "Minimum age to become a member of the Rajya Sabha - 30 years",
-    "Minimum age to become a member of the Rajya Sabha - 1976",
-    "Minimum age to become a member of the Rajya Sabha - Impeachment"
-   ],
-   "answer": 1,
-   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00417",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog - Central bank and monetary authority",
-    "NITI Aayog - Watches over vigilance in government",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "NITI Aayog - House of the People"
-   ],
-   "answer": 2,
-   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00418",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Prohibition of child labour in factories - Part V, Articles 52-151",
-    "Prohibition of child labour in factories - Article 24",
-    "Prohibition of child labour in factories - Part IXA, Articles 243P-243ZG",
-    "Prohibition of child labour in factories - Part XV, Articles 324-329"
-   ],
-   "answer": 1,
-   "explanation": "Only Prohibition of child labour in factories - Article 24 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00419",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Minimum age to become a member of the Rajya Sabha - Prohibition",
-    "Minimum age to become a member of the Rajya Sabha - 30 years",
-    "Minimum age to become a member of the Rajya Sabha - Union, State and Concurrent Lists",
-    "Minimum age to become a member of the Rajya Sabha - 5 years"
-   ],
-   "answer": 1,
-   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00420",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog - Regulator of the insurance sector",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "NITI Aayog - Constitutional head of a State",
-    "NITI Aayog - Audits government accounts"
-   ],
-   "answer": 1,
-   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00421",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Composition of the Rajya Sabha - Article 280",
-    "Composition of the Rajya Sabha - Article 24",
-    "Composition of the Rajya Sabha - Article 148",
-    "Composition of the Rajya Sabha - Article 80"
-   ],
-   "answer": 3,
-   "explanation": "Only Composition of the Rajya Sabha - Article 80 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00422",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Jammu and Kashmir was reorganised into Union Territories in - 22",
-    "Jammu and Kashmir was reorganised into Union Territories in - 25",
-    "Jammu and Kashmir was reorganised into Union Territories in - 26 January 1950",
-    "Jammu and Kashmir was reorganised into Union Territories in - 2019"
-   ],
-   "answer": 3,
-   "explanation": "Only Jammu and Kashmir was reorganised into Union Territories in - 2019 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00423",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Council of Ministers - Second highest law officer of the Union",
-    "Council of Ministers - Regulator of telecommunications",
-    "Council of Ministers - Law-making body of a State",
-    "Council of Ministers - Aids and advises the President"
-   ],
-   "answer": 3,
-   "explanation": "Only Council of Ministers - Aids and advises the President is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00424",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Composition of the Rajya Sabha - Articles 14-18",
-    "Composition of the Rajya Sabha - Article 356",
-    "Composition of the Rajya Sabha - Article 80",
-    "Composition of the Rajya Sabha - Article 24"
-   ],
-   "answer": 2,
-   "explanation": "Only Composition of the Rajya Sabha - Article 80 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00425",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Jammu and Kashmir was reorganised into Union Territories in - United States of America",
-    "Jammu and Kashmir was reorganised into Union Territories in - 2019",
-    "Jammu and Kashmir was reorganised into Union Territories in - Quo Warranto",
-    "Jammu and Kashmir was reorganised into Union Territories in - The Chief Justice of India"
-   ],
-   "answer": 1,
-   "explanation": "Only Jammu and Kashmir was reorganised into Union Territories in - 2019 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00426",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Council of Ministers - House of the People",
-    "Council of Ministers - Aids and advises the President",
-    "Council of Ministers - Head of the Indian judiciary",
-    "Council of Ministers - Constitutional head of the Republic"
-   ],
-   "answer": 1,
-   "explanation": "Only Council of Ministers - Aids and advises the President is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00427",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "President's rule in states - Article 54",
-    "President's rule in states - Article 356",
-    "President's rule in states - Article 21A",
-    "President's rule in states - Articles 23-24"
-   ],
-   "answer": 1,
-   "explanation": "Only President's rule in states - Article 356 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00428",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Number of Schedules in the Constitution - Mandamus",
-    "Number of Schedules in the Constitution - 25 years",
-    "Number of Schedules in the Constitution - 12",
-    "Number of Schedules in the Constitution - The Supreme Court of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Number of Schedules in the Constitution - 12 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00429",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Panchayat - Ex-officio Chairman of the Rajya Sabha",
-    "Panchayat - Local self-government at the village level",
-    "Panchayat - Constitutional head of the Republic",
-    "Panchayat - Regulator of telecommunications"
-   ],
-   "answer": 1,
-   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00430",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "President's rule in states - Article 124",
-    "President's rule in states - Article 280",
-    "President's rule in states - Article 165",
-    "President's rule in states - Article 356"
-   ],
-   "answer": 3,
-   "explanation": "Only President's rule in states - Article 356 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00431",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Number of Schedules in the Constitution - 35 years",
-    "Number of Schedules in the Constitution - Comptroller and Auditor General",
-    "Number of Schedules in the Constitution - 12",
-    "Number of Schedules in the Constitution - Habeas Corpus"
-   ],
-   "answer": 2,
-   "explanation": "Only Number of Schedules in the Constitution - 12 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00432",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Panchayat - Constitutional head of a State",
-    "Panchayat - Local body at the district level",
-    "Panchayat - Apex judicial body of India",
-    "Panchayat - Local self-government at the village level"
-   ],
-   "answer": 3,
-   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00433",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Fundamental Duties - Part XV, Articles 324-329",
-    "Fundamental Duties - Article 54",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Fundamental Duties - Articles 19-22"
-   ],
-   "answer": 2,
-   "explanation": "Only Fundamental Duties - Part IVA, Article 51A is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00434",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of procedure established by law - The President of India",
-    "Source of procedure established by law - Japan",
-    "Source of procedure established by law - M. N. Roy",
-    "Source of procedure established by law - 22"
-   ],
-   "answer": 1,
-   "explanation": "Only Source of procedure established by law - Japan is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00435",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "National Human Rights Commission - Aids and advises the President",
-    "National Human Rights Commission - Constitutional head of the Republic",
-    "National Human Rights Commission - Protects human rights in India",
-    "National Human Rights Commission - Supervises elections to Parliament and State legislatures"
-   ],
-   "answer": 2,
-   "explanation": "Only National Human Rights Commission - Protects human rights in India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00436",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Fundamental Duties - Articles 19-22",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Fundamental Duties - Article 24",
-    "Fundamental Duties - Articles 29-30"
-   ],
-   "answer": 1,
-   "explanation": "Only Fundamental Duties - Part IVA, Article 51A is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00437",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of procedure established by law - Cabinet Mission Plan",
-    "Source of procedure established by law - Union, State and Concurrent Lists",
-    "Source of procedure established by law - Japan",
-    "Source of procedure established by law - 1951"
-   ],
-   "answer": 2,
-   "explanation": "Only Source of procedure established by law - Japan is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00438",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "National Human Rights Commission - Local body at the district level",
-    "National Human Rights Commission - Watches over vigilance in government",
-    "National Human Rights Commission - House of the People",
-    "National Human Rights Commission - Protects human rights in India"
-   ],
-   "answer": 3,
-   "explanation": "Only National Human Rights Commission - Protects human rights in India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00439",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Finance Commission - Article 280",
-    "Finance Commission - Article 75",
-    "Finance Commission - Article 21",
-    "Finance Commission - Articles 25-28"
-   ],
-   "answer": 0,
-   "explanation": "Only Finance Commission - Article 280 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00440",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenth Schedule deals with - Anti-defection provisions",
-    "Tenth Schedule deals with - United States of America",
-    "Tenth Schedule deals with - Canada",
-    "Tenth Schedule deals with - Comptroller and Auditor General"
-   ],
-   "answer": 0,
-   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00441",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Lok Sabha - Local self-government in urban areas",
-    "Lok Sabha - House of the People",
-    "Lok Sabha - Regulator of the insurance sector",
-    "Lok Sabha - Constitutional head of a State"
-   ],
-   "answer": 1,
-   "explanation": "Only Lok Sabha - House of the People is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00442",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Finance Commission - Part IXA, Articles 243P-243ZG",
-    "Finance Commission - Article 280",
-    "Finance Commission - Articles 25-28",
-    "Finance Commission - Part IVA, Article 51A"
-   ],
-   "answer": 1,
-   "explanation": "Only Finance Commission - Article 280 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00443",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenth Schedule deals with - The Lok Sabha",
-    "Tenth Schedule deals with - South Africa",
-    "Tenth Schedule deals with - Anti-defection provisions",
-    "Tenth Schedule deals with - The President of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00444",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Lok Sabha - Local self-government at the village level",
-    "Lok Sabha - House of the People",
-    "Lok Sabha - Administered by the President through administrators",
-    "Lok Sabha - Second highest law officer of the Union"
-   ],
-   "answer": 1,
-   "explanation": "Only Lok Sabha - House of the People is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00445",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Abolition of titles - Article 18",
-    "Abolition of titles - Article 360",
-    "Abolition of titles - Article 21",
-    "Abolition of titles - Article 124"
-   ],
-   "answer": 0,
-   "explanation": "Only Abolition of titles - Article 18 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00446",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Chairman of the Constituent Assembly - Japan",
-    "Chairman of the Constituent Assembly - Quo Warranto",
-    "Chairman of the Constituent Assembly - 250 members",
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
-   ],
-   "answer": 3,
-   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00447",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "President of India - Regulator of the securities market",
-    "President of India - Constitutional head of the Republic",
-    "President of India - House of the People",
-    "President of India - Recommends distribution of taxes between the Centre and States"
-   ],
-   "answer": 1,
-   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00448",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Abolition of titles - Article 18",
-    "Abolition of titles - Article 356",
-    "Abolition of titles - Articles 25-28",
-    "Abolition of titles - Part II, Articles 5-11"
-   ],
-   "answer": 0,
-   "explanation": "Only Abolition of titles - Article 18 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00449",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
-    "Chairman of the Constituent Assembly - 1951",
-    "Chairman of the Constituent Assembly - Article 112 (Annual Financial Statement)",
-    "Chairman of the Constituent Assembly - The Supreme Court collegium"
-   ],
-   "answer": 0,
-   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00450",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "President of India - Constitutional head of the Republic",
-    "President of India - Head of the Union Government",
-    "President of India - Local self-government at the village level",
-    "President of India - Council of States, permanent house"
-   ],
-   "answer": 0,
-   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00451",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "The State Government - Part VI, Articles 152-237",
-    "The State Government - Articles 23-24",
-    "The State Government - Part IX, Articles 243-243O",
-    "The State Government - Article 17"
-   ],
-   "answer": 0,
-   "explanation": "Only The State Government - Part VI, Articles 152-237 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00452",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the emergency provisions - The Lok Sabha",
-    "Source of the emergency provisions - Anti-defection provisions",
-    "Source of the emergency provisions - The President of India",
-    "Source of the emergency provisions - Germany"
-   ],
-   "answer": 3,
-   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00453",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Vice President of India - Constitutional head of the Republic",
-    "IRDAI - Regulator of the insurance sector",
-    "Zilla Parishad - Local body at the district level"
-   ],
-   "answer": 1,
-   "explanation": "The pair Vice President of India - Constitutional head of the Republic is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00454",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "The State Government - Part VI, Articles 152-237",
-    "The State Government - Article 1",
-    "The State Government - Article 24",
-    "The State Government - Article 124"
-   ],
-   "answer": 0,
-   "explanation": "Only The State Government - Part VI, Articles 152-237 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00455",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the emergency provisions - Germany",
-    "Source of the emergency provisions - 552 members",
-    "Source of the emergency provisions - Election Commission of India",
-    "Source of the emergency provisions - The President of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00456",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Governor - Constitutional head of a State",
-    "NITI Aayog Vice Chairman - Regulator of telecommunications",
-    "Parliament of India - Union legislature consisting of the President and two Houses"
-   ],
-   "answer": 2,
-   "explanation": "The pair NITI Aayog Vice Chairman - Regulator of telecommunications is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00457",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General of India - Article 24",
-    "Comptroller and Auditor General of India - Article 148",
-    "Comptroller and Auditor General of India - Articles 29-30",
-    "Comptroller and Auditor General of India - Article 93"
-   ],
-   "answer": 1,
-   "explanation": "Only Comptroller and Auditor General of India - Article 148 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00458",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First meeting of the Constituent Assembly - Mandamus",
-    "First meeting of the Constituent Assembly - 30 years",
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "First meeting of the Constituent Assembly - 5 years"
-   ],
-   "answer": 2,
-   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00459",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Council of Ministers - Aids and advises the President",
-    "Panchayat - Local self-government at the village level",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Solicitor General of India - Ex-officio Chairman of the Rajya Sabha"
-   ],
-   "answer": 3,
-   "explanation": "The pair Solicitor General of India - Ex-officio Chairman of the Rajya Sabha is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00460",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General of India - Part IX, Articles 243-243O",
-    "Comptroller and Auditor General of India - Article 324",
-    "Comptroller and Auditor General of India - Article 148",
-    "Comptroller and Auditor General of India - Article 360"
-   ],
-   "answer": 2,
-   "explanation": "Only Comptroller and Auditor General of India - Article 148 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00461",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First meeting of the Constituent Assembly - Union, State and Concurrent Lists",
-    "First meeting of the Constituent Assembly - 35 years",
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "First meeting of the Constituent Assembly - 25"
-   ],
-   "answer": 2,
-   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00462",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "State Legislature - Regulator of the securities market",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Union Public Service Commission - Recruits civil servants for the Union",
-    "SEBI - Regulator of the securities market"
-   ],
-   "answer": 0,
-   "explanation": "The pair State Legislature - Regulator of the securities market is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00463",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Emergency due to war or external aggression - Article 352",
-    "Emergency due to war or external aggression - Article 124",
-    "Emergency due to war or external aggression - Article 80",
-    "Emergency due to war or external aggression - Part IX, Articles 243-243O"
-   ],
-   "answer": 0,
-   "explanation": "Only Emergency due to war or external aggression - Article 352 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00464",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the Concurrent List - M. N. Roy",
-    "Source of the Concurrent List - 35 years",
-    "Source of the Concurrent List - The Chief Justice of the concerned High Court",
-    "Source of the Concurrent List - Australia"
-   ],
-   "answer": 3,
-   "explanation": "Only Source of the Concurrent List - Australia is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00465",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Union Public Service Commission - Recruits civil servants for the Union",
-    "Council of Ministers - Council of States, permanent house",
-    "NITI Aayog - Policy think tank of the Government of India"
-   ],
-   "answer": 2,
-   "explanation": "The pair Council of Ministers - Council of States, permanent house is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00466",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Emergency due to war or external aggression - Article 352",
-    "Emergency due to war or external aggression - Part III, Articles 12-35",
-    "Emergency due to war or external aggression - Article 148",
-    "Emergency due to war or external aggression - Article 80"
-   ],
-   "answer": 0,
-   "explanation": "Only Emergency due to war or external aggression - Article 352 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00467",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the Concurrent List - 22",
-    "Source of the Concurrent List - 6 months",
-    "Source of the Concurrent List - Australia",
-    "Source of the Concurrent List - A Sovereign Socialist Secular Democratic Republic"
-   ],
-   "answer": 2,
-   "explanation": "Only Source of the Concurrent List - Australia is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00468",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog - Policy think tank of the Government of India",
-    "IRDAI - Union legislature consisting of the President and two Houses",
-    "Chief Justice of India - Head of the Indian judiciary",
-    "Municipality - Local self-government in urban areas"
-   ],
-   "answer": 1,
-   "explanation": "The pair IRDAI - Union legislature consisting of the President and two Houses is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00469",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Abolition of untouchability - Article 214",
-    "Abolition of untouchability - Articles 14-18",
-    "Abolition of untouchability - Article 32",
-    "Abolition of untouchability - Article 17"
-   ],
-   "answer": 3,
-   "explanation": "Only Abolition of untouchability - Article 17 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00470",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Minimum age to become a voter in India - 11",
-    "Minimum age to become a voter in India - The Supreme Court collegium",
-    "Minimum age to become a voter in India - 18 years",
-    "Minimum age to become a voter in India - 250 members"
-   ],
-   "answer": 2,
-   "explanation": "Only Minimum age to become a voter in India - 18 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00471",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "SEBI - Watches over vigilance in government",
-    "Council of Ministers - Aids and advises the President",
-    "Municipality - Local self-government in urban areas",
-    "Panchayat - Local self-government at the village level"
-   ],
-   "answer": 0,
-   "explanation": "The pair SEBI - Watches over vigilance in government is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00472",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Abolition of untouchability - Part IX, Articles 243-243O",
-    "Abolition of untouchability - Article 54",
-    "Abolition of untouchability - Article 17",
-    "Abolition of untouchability - Article 32"
-   ],
-   "answer": 2,
-   "explanation": "Only Abolition of untouchability - Article 17 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00473",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Minimum age to become a voter in India - 12",
-    "Minimum age to become a voter in India - 18 years",
-    "Minimum age to become a voter in India - 6 months",
-    "Minimum age to become a voter in India - The Chief Justice of the concerned High Court"
-   ],
-   "answer": 1,
-   "explanation": "Only Minimum age to become a voter in India - 18 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00474",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Union Public Service Commission - Central bank and monetary authority",
-    "Governor - Constitutional head of a State",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "National Human Rights Commission - Protects human rights in India"
-   ],
-   "answer": 0,
-   "explanation": "The pair Union Public Service Commission - Central bank and monetary authority is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00475",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Election of the President - Article 81",
-    "Election of the President - Article 280",
-    "Election of the President - Article 54",
-    "Election of the President - Part III, Articles 12-35"
-   ],
-   "answer": 2,
-   "explanation": "Only Election of the President - Article 54 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00476",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Removal of the President is called - Impeachment",
-    "Removal of the President is called - Australia",
-    "Removal of the President is called - 9 December 1946",
-    "Removal of the President is called - Quo Warranto"
-   ],
-   "answer": 0,
-   "explanation": "Only Removal of the President is called - Impeachment is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00477",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "President of India - Constitutional head of the Republic",
-    "State Legislature - Law-making body of a State",
-    "IRDAI - Regulator of the insurance sector",
-    "Lok Sabha - Administered by the President through administrators"
-   ],
-   "answer": 3,
-   "explanation": "The pair Lok Sabha - Administered by the President through administrators is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00478",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Election of the President - Article 18",
-    "Election of the President - Article 54",
-    "Election of the President - Article 360",
-    "Election of the President - Article 75"
-   ],
-   "answer": 1,
-   "explanation": "Only Election of the President - Article 54 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00479",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Removal of the President is called - The Supreme Court collegium",
-    "Removal of the President is called - Special status of Jammu and Kashmir",
-    "Removal of the President is called - Impeachment",
-    "Removal of the President is called - Parliament"
-   ],
-   "answer": 2,
-   "explanation": "Only Removal of the President is called - Impeachment is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00480",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Reserve Bank of India - Central bank and monetary authority",
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "Union Territories - Apex judicial body of India"
-   ],
-   "answer": 3,
-   "explanation": "The pair Union Territories - Apex judicial body of India is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00481",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Union Public Service Commission - Part II, Articles 5-11",
-    "Union Public Service Commission - Articles 23-24",
-    "Union Public Service Commission - Article 315",
-    "Union Public Service Commission - Articles 14-18"
-   ],
-   "answer": 2,
-   "explanation": "Only Union Public Service Commission - Article 315 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00482",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "The Preamble declares India to be - 552 members",
-    "The Preamble declares India to be - The Supreme Court of India",
-    "The Preamble declares India to be - Prohibition"
-   ],
-   "answer": 0,
-   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00483",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog - Policy think tank of the Government of India",
-    "State Legislature - Law-making body of a State",
-    "Zilla Parishad - Chief legal adviser to the Government of India",
-    "Rajya Sabha - Council of States, permanent house"
-   ],
-   "answer": 2,
-   "explanation": "The pair Zilla Parishad - Chief legal adviser to the Government of India is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00484",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Union Public Service Commission - Part XVII, Articles 343-351",
-    "Union Public Service Commission - Article 1",
-    "Union Public Service Commission - Article 124",
-    "Union Public Service Commission - Article 315"
-   ],
-   "answer": 3,
-   "explanation": "Only Union Public Service Commission - Article 315 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00485",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The Preamble declares India to be - 30 years",
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "The Preamble declares India to be - 1951",
-    "The Preamble declares India to be - Powers of Municipalities"
-   ],
-   "answer": 1,
-   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00486",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Union Territories - Administered by the President through administrators",
-    "Comptroller and Auditor General - Local body at the district level",
-    "Panchayat - Local self-government at the village level",
-    "Union Public Service Commission - Recruits civil servants for the Union"
-   ],
-   "answer": 1,
-   "explanation": "The pair Comptroller and Auditor General - Local body at the district level is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00487",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "The Union and its territory - Part XV, Articles 324-329",
-    "The Union and its territory - Part III, Articles 12-35",
-    "The Union and its territory - Part I, Articles 1-4",
-    "The Union and its territory - Articles 25-28"
-   ],
-   "answer": 2,
-   "explanation": "Only The Union and its territory - Part I, Articles 1-4 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00488",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Eighth Schedule deals with - Australia",
-    "Eighth Schedule deals with - 6 months",
-    "Eighth Schedule deals with - United States of America",
-    "Eighth Schedule deals with - Official languages"
-   ],
-   "answer": 3,
-   "explanation": "Only Eighth Schedule deals with - Official languages is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00489",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "National Human Rights Commission - Protects human rights in India",
-    "Union Public Service Commission - Recruits civil servants for the Union",
-    "Supreme Court of India - Apex judicial body of India",
-    "Governor - Second highest law officer of the Union"
-   ],
-   "answer": 3,
-   "explanation": "The pair Governor - Second highest law officer of the Union is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00490",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "The Union and its territory - Part XVIII, Articles 352-360",
-    "The Union and its territory - Article 315",
-    "The Union and its territory - Articles 19-22",
-    "The Union and its territory - Part I, Articles 1-4"
-   ],
-   "answer": 3,
-   "explanation": "Only The Union and its territory - Part I, Articles 1-4 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00491",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Eighth Schedule deals with - The Lok Sabha",
-    "Eighth Schedule deals with - 6",
-    "Eighth Schedule deals with - Official languages",
-    "Eighth Schedule deals with - 5 years"
-   ],
-   "answer": 2,
-   "explanation": "Only Eighth Schedule deals with - Official languages is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00492",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
-    "Election Commission of India - Supervises elections to Parliament and State legislatures",
-    "NITI Aayog - Regulator of the insurance sector",
-    "Prime Minister of India - Head of the Union Government"
-   ],
-   "answer": 2,
-   "explanation": "The pair NITI Aayog - Regulator of the insurance sector is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00493",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Advocate General of a State - Articles 29-30",
-    "Advocate General of a State - Article 165",
-    "Advocate General of a State - Article 356",
-    "Advocate General of a State - Part V, Articles 52-151"
-   ],
-   "answer": 1,
-   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00494",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A no-confidence motion can be moved only in - Anti-defection provisions",
-    "A no-confidence motion can be moved only in - United States of America",
-    "A no-confidence motion can be moved only in - The Lok Sabha",
-    "A no-confidence motion can be moved only in - 42nd Amendment"
-   ],
-   "answer": 2,
-   "explanation": "Only A no-confidence motion can be moved only in - The Lok Sabha is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00495",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "President of India - Recruits civil servants for the Union",
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "IRDAI - Regulator of the insurance sector"
-   ],
-   "answer": 1,
-   "explanation": "The pair President of India - Recruits civil servants for the Union is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00496",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Advocate General of a State - Article 352",
-    "Advocate General of a State - Article 75",
-    "Advocate General of a State - Article 165",
-    "Advocate General of a State - Part XVIII, Articles 352-360"
-   ],
-   "answer": 2,
-   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00497",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A no-confidence motion can be moved only in - 42nd Amendment",
-    "A no-confidence motion can be moved only in - 1976",
-    "A no-confidence motion can be moved only in - The Lok Sabha",
-    "A no-confidence motion can be moved only in - Special status of Jammu and Kashmir"
-   ],
-   "answer": 2,
-   "explanation": "Only A no-confidence motion can be moved only in - The Lok Sabha is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00498",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Solicitor General of India - Second highest law officer of the Union",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Rajya Sabha - House of the People"
-   ],
-   "answer": 3,
-   "explanation": "The pair Rajya Sabha - House of the People is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00499",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Supreme Court of India - Articles 14-18",
-    "Supreme Court of India - Article 165",
-    "Supreme Court of India - Article 124",
-    "Supreme Court of India - Article 148"
-   ],
-   "answer": 2,
-   "explanation": "Only Supreme Court of India - Article 124 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00500",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Who administers the oath of office to the President - The Chief Justice of India",
-    "Who administers the oath of office to the President - 2019",
-    "Who administers the oath of office to the President - 1951",
-    "Who administers the oath of office to the President - 5 years"
-   ],
-   "answer": 0,
-   "explanation": "Only Who administers the oath of office to the President - The Chief Justice of India is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00501",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Telecom Regulatory Authority of India - Regulator of telecommunications",
-    "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Panchayat - Council of States, permanent house",
-    "Governor - Constitutional head of a State"
-   ],
-   "answer": 2,
-   "explanation": "The pair Panchayat - Council of States, permanent house is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00502",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Supreme Court of India - Part IXA, Articles 243P-243ZG",
-    "Supreme Court of India - Article 124",
-    "Supreme Court of India - Part XV, Articles 324-329",
-    "Supreme Court of India - Article 352"
-   ],
-   "answer": 1,
-   "explanation": "Only Supreme Court of India - Article 124 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00503",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Who administers the oath of office to the President - The President of India",
-    "Who administers the oath of office to the President - Certiorari",
-    "Who administers the oath of office to the President - The Chief Justice of India",
-    "Who administers the oath of office to the President - M. N. Roy"
-   ],
-   "answer": 2,
-   "explanation": "Only Who administers the oath of office to the President - The Chief Justice of India is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00504",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
-    "National Human Rights Commission - Protects human rights in India",
-    "Reserve Bank of India - Watches over vigilance in government",
-    "IRDAI - Regulator of the insurance sector"
-   ],
-   "answer": 2,
-   "explanation": "The pair Reserve Bank of India - Watches over vigilance in government is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00505",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Official language - Article 324",
-    "Official language - Part IV, Articles 36-51",
-    "Official language - Part XVII, Articles 343-351",
-    "Official language - Article 165"
-   ],
-   "answer": 2,
-   "explanation": "Only Official language - Part XVII, Articles 343-351 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00506",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Term of the President of India - 5 years",
-    "Term of the President of India - Certiorari",
-    "Term of the President of India - 2019",
-    "Term of the President of India - 1951"
-   ],
-   "answer": 0,
-   "explanation": "Only Term of the President of India - 5 years is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00507",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "National Human Rights Commission - Protects human rights in India",
-    "Municipality - Audits government accounts",
-    "State Legislature - Law-making body of a State",
-    "Chief Minister - Head of the State Government"
-   ],
-   "answer": 1,
-   "explanation": "The pair Municipality - Audits government accounts is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00508",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Official language - Part XVII, Articles 343-351",
-    "Official language - Part IVA, Article 51A",
-    "Official language - Part IXA, Articles 243P-243ZG",
-    "Official language - Articles 29-30"
-   ],
-   "answer": 0,
-   "explanation": "Only Official language - Part XVII, Articles 343-351 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00509",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
+    "Term of the President of India - Kesavananda Bharati case (1973)",
     "Term of the President of India - The Prime Minister",
-    "Term of the President of India - 1951",
-    "Term of the President of India - Japan",
+    "Term of the President of India - 6 years",
     "Term of the President of India - 5 years"
    ],
    "answer": 3,
@@ -7650,117 +5580,387 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00510",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00372",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Central Vigilance Commission - Head of the Indian judiciary",
-    "State Legislature - Law-making body of a State",
-    "Attorney General of India - Chief legal adviser to the Government of India",
-    "Governor - Constitutional head of a State"
+    "Chief Minister - Chief legal adviser to the Government of India",
+    "Chief Minister - Ex-officio Chairman of the Rajya Sabha",
+    "Chief Minister - Regulator of the securities market",
+    "Chief Minister - Head of the State Government"
    ],
-   "answer": 0,
-   "explanation": "The pair Central Vigilance Commission - Head of the Indian judiciary is not correctly matched.",
+   "answer": 3,
+   "explanation": "Only Chief Minister - Head of the State Government is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00511",
+   "id": "indian-polity-00373",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "High Courts - Articles 14-18",
-    "High Courts - Article 352",
-    "High Courts - Article 214",
-    "High Courts - Article 21"
+    "Election Commission of India - Article 124",
+    "Election Commission of India - Article 165",
+    "Election Commission of India - Article 74",
+    "Election Commission of India - Article 324"
    ],
-   "answer": 2,
-   "explanation": "Only High Courts - Article 214 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Election Commission of India - Article 324 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00512",
+   "id": "indian-polity-00374",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of languages in the Eighth Schedule - 9 December 1946",
-    "Number of languages in the Eighth Schedule - 22",
-    "Number of languages in the Eighth Schedule - Impeachment",
-    "Number of languages in the Eighth Schedule - The Prime Minister"
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Maximum strength of the Rajya Sabha - The Lok Sabha",
+    "Maximum strength of the Rajya Sabha - Dr. B. R. Ambedkar",
+    "Maximum strength of the Rajya Sabha - 5 years"
+   ],
+   "answer": 0,
+   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00375",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Election Commission of India - Head of the Indian judiciary",
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Election Commission of India - Law-making body of a State",
+    "Election Commission of India - Audits government accounts"
    ],
    "answer": 1,
-   "explanation": "Only Number of languages in the Eighth Schedule - 22 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00513",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Parliament of India - Council of States, permanent house",
-    "Union Territories - Administered by the President through administrators",
-    "Council of Ministers - Aids and advises the President",
-    "Attorney General of India - Chief legal adviser to the Government of India"
-   ],
-   "answer": 0,
-   "explanation": "The pair Parliament of India - Council of States, permanent house is not correctly matched.",
+   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00514",
+   "id": "indian-polity-00376",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "High Courts - Article 214",
-    "High Courts - Article 80",
-    "High Courts - Part XIV, Articles 308-323",
-    "High Courts - Article 356"
+    "Election Commission of India - Article 280",
+    "Election Commission of India - Article 356",
+    "Election Commission of India - Part IXA, Articles 243P-243ZG",
+    "Election Commission of India - Article 324"
    ],
-   "answer": 0,
-   "explanation": "Only High Courts - Article 214 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Election Commission of India - Article 324 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00515",
+   "id": "indian-polity-00377",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of languages in the Eighth Schedule - 22",
-    "Number of languages in the Eighth Schedule - Land reform laws protected from judicial review",
-    "Number of languages in the Eighth Schedule - Certiorari",
-    "Number of languages in the Eighth Schedule - A Sovereign Socialist Secular Democratic Republic"
+    "Maximum strength of the Rajya Sabha - Kesavananda Bharati case (1973)",
+    "Maximum strength of the Rajya Sabha - The Chief Justice of the concerned High Court",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Maximum strength of the Rajya Sabha - 2019"
    ],
-   "answer": 0,
-   "explanation": "Only Number of languages in the Eighth Schedule - 22 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00516",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00378",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "National Human Rights Commission - Regulator of the securities market",
-    "Council of Ministers - Aids and advises the President",
-    "Panchayat - Local self-government at the village level",
-    "Municipality - Local self-government in urban areas"
+    "Election Commission of India - Central bank and monetary authority",
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Election Commission of India - Local self-government at the village level",
+    "Election Commission of India - Deputy to the Prime Minister in the policy think tank"
    ],
-   "answer": 0,
-   "explanation": "The pair National Human Rights Commission - Regulator of the securities market is not correctly matched.",
+   "answer": 1,
+   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00517",
+   "id": "indian-polity-00379",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom of Religion - Article 124",
+    "Right to Freedom of Religion - Articles 14-18",
+    "Right to Freedom of Religion - Article 93",
+    "Right to Freedom of Religion - Articles 25-28"
+   ],
+   "answer": 3,
+   "explanation": "Only Right to Freedom of Religion - Articles 25-28 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00380",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of the Concurrent List - Australia",
+    "Source of the Concurrent List - The President of India",
+    "Source of the Concurrent List - 2019",
+    "Source of the Concurrent List - Official languages"
+   ],
+   "answer": 0,
+   "explanation": "Only Source of the Concurrent List - Australia is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00381",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Central Vigilance Commission - Constitutional head of a State",
+    "Central Vigilance Commission - Aids and advises the President",
+    "Central Vigilance Commission - Watches over vigilance in government",
+    "Central Vigilance Commission - Head of the Union Government"
+   ],
+   "answer": 2,
+   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00382",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom of Religion - Articles 25-28",
+    "Right to Freedom of Religion - Article 76",
+    "Right to Freedom of Religion - Part IX, Articles 243-243O",
+    "Right to Freedom of Religion - Article 124"
+   ],
+   "answer": 0,
+   "explanation": "Only Right to Freedom of Religion - Articles 25-28 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00383",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of the Concurrent List - Australia",
+    "Source of the Concurrent List - United States of America",
+    "Source of the Concurrent List - The Supreme Court collegium",
+    "Source of the Concurrent List - Parliament"
+   ],
+   "answer": 0,
+   "explanation": "Only Source of the Concurrent List - Australia is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00384",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Central Vigilance Commission - Aids and advises the President",
+    "Central Vigilance Commission - Administered by the President through administrators",
+    "Central Vigilance Commission - Watches over vigilance in government",
+    "Central Vigilance Commission - Central bank and monetary authority"
+   ],
+   "answer": 2,
+   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00385",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Comptroller and Auditor General of India - Article 356",
+    "Comptroller and Auditor General of India - Part VI, Articles 152-237",
+    "Comptroller and Auditor General of India - Article 148",
+    "Comptroller and Auditor General of India - Article 21"
+   ],
+   "answer": 2,
+   "explanation": "Only Comptroller and Auditor General of India - Article 148 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00386",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A no-confidence motion can be moved only in - Canada",
+    "A no-confidence motion can be moved only in - Mandamus",
+    "A no-confidence motion can be moved only in - The Lok Sabha",
+    "A no-confidence motion can be moved only in - 25"
+   ],
+   "answer": 2,
+   "explanation": "Only A no-confidence motion can be moved only in - The Lok Sabha is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00387",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Vice President of India - Ex-officio Chairman of the Rajya Sabha",
+    "Vice President of India - Supervises elections to Parliament and State legislatures",
+    "Vice President of India - Second highest law officer of the Union",
+    "Vice President of India - Local self-government at the village level"
+   ],
+   "answer": 0,
+   "explanation": "Only Vice President of India - Ex-officio Chairman of the Rajya Sabha is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00388",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Comptroller and Auditor General of India - Part V, Articles 52-151",
+    "Comptroller and Auditor General of India - Part III, Articles 12-35",
+    "Comptroller and Auditor General of India - Article 76",
+    "Comptroller and Auditor General of India - Article 148"
+   ],
+   "answer": 3,
+   "explanation": "Only Comptroller and Auditor General of India - Article 148 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00389",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "A no-confidence motion can be moved only in - Powers of Municipalities",
+    "A no-confidence motion can be moved only in - 250 members",
+    "A no-confidence motion can be moved only in - The Lok Sabha",
+    "A no-confidence motion can be moved only in - Kesavananda Bharati case (1973)"
+   ],
+   "answer": 2,
+   "explanation": "Only A no-confidence motion can be moved only in - The Lok Sabha is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00390",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Vice President of India - House of the People",
+    "Vice President of India - Watches over vigilance in government",
+    "Vice President of India - Law-making body of a State",
+    "Vice President of India - Ex-officio Chairman of the Rajya Sabha"
+   ],
+   "answer": 3,
+   "explanation": "Only Vice President of India - Ex-officio Chairman of the Rajya Sabha is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00391",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Attorney General of India - Articles 23-24",
+    "Attorney General of India - Article 74",
+    "Attorney General of India - Article 76",
+    "Attorney General of India - Article 23"
+   ],
+   "answer": 2,
+   "explanation": "Only Attorney General of India - Article 76 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00392",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The Preamble was amended in - The Prime Minister",
+    "The Preamble was amended in - Quo Warranto",
+    "The Preamble was amended in - Australia",
+    "The Preamble was amended in - 1976"
+   ],
+   "answer": 3,
+   "explanation": "Only The Preamble was amended in - 1976 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00393",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Panchayat - Apex judicial body of India",
+    "Panchayat - Ex-officio Chairman of the Rajya Sabha",
+    "Panchayat - Head of the State Government",
+    "Panchayat - Local self-government at the village level"
+   ],
+   "answer": 3,
+   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00394",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Attorney General of India - Part XV, Articles 324-329",
+    "Attorney General of India - Part I, Articles 1-4",
+    "Attorney General of India - Article 21A",
+    "Attorney General of India - Article 76"
+   ],
+   "answer": 3,
+   "explanation": "Only Attorney General of India - Article 76 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00395",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The Preamble was amended in - M. N. Roy",
+    "The Preamble was amended in - 1976",
+    "The Preamble was amended in - 552 members",
+    "The Preamble was amended in - The President of India"
+   ],
+   "answer": 1,
+   "explanation": "Only The Preamble was amended in - 1976 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00396",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Panchayat - Chief legal adviser to the Government of India",
+    "Panchayat - Head of the State Government",
+    "Panchayat - Second highest law officer of the Union",
+    "Panchayat - Local self-government at the village level"
+   ],
+   "answer": 3,
+   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00397",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
     "Services under the Union and States - Article 21",
-    "Services under the Union and States - Article 21A",
-    "Services under the Union and States - Article 356",
+    "Services under the Union and States - Article 124",
+    "Services under the Union and States - Part XVIII, Articles 352-360",
     "Services under the Union and States - Part XIV, Articles 308-323"
    ],
    "answer": 3,
@@ -7770,238 +5970,373 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00518",
+   "id": "indian-polity-00398",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is the constitutional head of a State - Canada",
-    "Who is the constitutional head of a State - Certiorari",
-    "Who is the constitutional head of a State - The Prime Minister",
-    "Who is the constitutional head of a State - The Governor"
+    "Number of Fundamental Rights - 6",
+    "Number of Fundamental Rights - 1951",
+    "Number of Fundamental Rights - The Prime Minister",
+    "Number of Fundamental Rights - Dr. B. R. Ambedkar"
    ],
-   "answer": 3,
-   "explanation": "Only Who is the constitutional head of a State - The Governor is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00519",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00399",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Zilla Parishad - Local body at the district level",
-    "Attorney General of India - Chief legal adviser to the Government of India",
-    "Panchayat - Local self-government at the village level",
-    "Finance Commission - Head of the Indian judiciary"
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Finance Commission - Policy think tank of the Government of India",
+    "Finance Commission - Administered by the President through administrators",
+    "Finance Commission - Aids and advises the President"
    ],
-   "answer": 3,
-   "explanation": "The pair Finance Commission - Head of the Indian judiciary is not correctly matched.",
+   "answer": 0,
+   "explanation": "Only Finance Commission - Recommends distribution of taxes between the Centre and States is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00520",
+   "id": "indian-polity-00400",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Services under the Union and States - Article 17",
+    "Services under the Union and States - Part XVII, Articles 343-351",
+    "Services under the Union and States - Part XV, Articles 324-329",
     "Services under the Union and States - Part XIV, Articles 308-323",
-    "Services under the Union and States - Article 280",
-    "Services under the Union and States - Article 74"
+    "Services under the Union and States - Article 18"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Only Services under the Union and States - Part XIV, Articles 308-323 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00521",
+   "id": "indian-polity-00401",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is the constitutional head of a State - 9 December 1946",
-    "Who is the constitutional head of a State - The Governor",
-    "Who is the constitutional head of a State - Japan",
-    "Who is the constitutional head of a State - Special status of Jammu and Kashmir"
+    "Number of Fundamental Rights - 250 members",
+    "Number of Fundamental Rights - Impeachment",
+    "Number of Fundamental Rights - 6",
+    "Number of Fundamental Rights - The Supreme Court collegium"
    ],
-   "answer": 1,
-   "explanation": "Only Who is the constitutional head of a State - The Governor is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00522",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00402",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Parliament of India - Union legislature consisting of the President and two Houses",
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Election Commission of India - Supervises elections to Parliament and State legislatures",
-    "Chief Minister - Local self-government in urban areas"
-   ],
-   "answer": 3,
-   "explanation": "The pair Chief Minister - Local self-government in urban areas is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00523",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Panchayats - Article 1",
-    "Panchayats - Article 214",
-    "Panchayats - Part IX, Articles 243-243O",
-    "Panchayats - Article 32"
-   ],
-   "answer": 2,
-   "explanation": "Only Panchayats - Part IX, Articles 243-243O is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00524",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - Japan",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - Dr. B. R. Ambedkar",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 250 members"
-   ],
-   "answer": 2,
-   "explanation": "Only Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00525",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "Supreme Court of India - Aids and advises the President",
+    "Finance Commission - Second highest law officer of the Union",
+    "Finance Commission - Constitutional head of the Republic",
     "Finance Commission - Recommends distribution of taxes between the Centre and States",
-    "Chief Justice of India - Head of the Indian judiciary",
-    "National Human Rights Commission - Protects human rights in India"
-   ],
-   "answer": 0,
-   "explanation": "The pair Supreme Court of India - Aids and advises the President is not correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00526",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Panchayats - Article 93",
-    "Panchayats - Article 148",
-    "Panchayats - Article 1",
-    "Panchayats - Part IX, Articles 243-243O"
-   ],
-   "answer": 3,
-   "explanation": "Only Panchayats - Part IX, Articles 243-243O is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00527",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 35 years",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - The Lok Sabha",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - The President of India"
+    "Finance Commission - Ex-officio Chairman of the Rajya Sabha"
    ],
    "answer": 2,
-   "explanation": "Only Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00528",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
-   "options": [
-    "NITI Aayog - Policy think tank of the Government of India",
-    "Chief Minister - Head of the State Government",
-    "Telecom Regulatory Authority of India - Regulator of telecommunications",
-    "Chief Justice of India - Second highest law officer of the Union"
-   ],
-   "answer": 3,
-   "explanation": "The pair Chief Justice of India - Second highest law officer of the Union is not correctly matched.",
+   "explanation": "Only Finance Commission - Recommends distribution of taxes between the Centre and States is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00529",
+   "id": "indian-polity-00403",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Appointment of the Prime Minister and Council of Ministers - Part I, Articles 1-4",
-    "Appointment of the Prime Minister and Council of Ministers - Part XIV, Articles 308-323",
-    "Appointment of the Prime Minister and Council of Ministers - Article 23"
+    "Right against Exploitation - Part XV, Articles 324-329",
+    "Right against Exploitation - Article 280",
+    "Right against Exploitation - Article 18",
+    "Right against Exploitation - Articles 23-24"
    ],
-   "answer": 0,
-   "explanation": "Only Appointment of the Prime Minister and Council of Ministers - Article 75 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Right against Exploitation - Articles 23-24 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00530",
+   "id": "indian-polity-00404",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The word 'secular' was added by - 25",
-    "The word 'secular' was added by - United States of America",
-    "The word 'secular' was added by - Special status of Jammu and Kashmir",
-    "The word 'secular' was added by - 42nd Amendment"
+    "Source of amendment procedure - 6 months",
+    "Source of amendment procedure - 9 December 1946",
+    "Source of amendment procedure - South Africa",
+    "Source of amendment procedure - Japan"
    ],
-   "answer": 3,
-   "explanation": "Only The word 'secular' was added by - 42nd Amendment is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Source of amendment procedure - South Africa is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00531",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00405",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Union Public Service Commission - Recruits civil servants for the Union",
-    "Election Commission of India - Deputy to the Prime Minister in the policy think tank",
-    "IRDAI - Regulator of the insurance sector",
-    "NITI Aayog - Policy think tank of the Government of India"
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Solicitor General of India - Head of the Indian judiciary",
+    "Solicitor General of India - Central bank and monetary authority",
+    "Solicitor General of India - Protects human rights in India"
    ],
-   "answer": 1,
-   "explanation": "The pair Election Commission of India - Deputy to the Prime Minister in the policy think tank is not correctly matched.",
+   "answer": 0,
+   "explanation": "Only Solicitor General of India - Second highest law officer of the Union is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00532",
+   "id": "indian-polity-00406",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Appointment of the Prime Minister and Council of Ministers - Article 214",
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Appointment of the Prime Minister and Council of Ministers - Article 24",
-    "Appointment of the Prime Minister and Council of Ministers - Article 74"
+    "Right against Exploitation - Articles 23-24",
+    "Right against Exploitation - Article 214",
+    "Right against Exploitation - Article 76",
+    "Right against Exploitation - Part I, Articles 1-4"
    ],
-   "answer": 1,
-   "explanation": "Only Appointment of the Prime Minister and Council of Ministers - Article 75 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Right against Exploitation - Articles 23-24 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00533",
+   "id": "indian-polity-00407",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of amendment procedure - The Chief Justice of India",
+    "Source of amendment procedure - The President of India",
+    "Source of amendment procedure - South Africa",
+    "Source of amendment procedure - Cabinet Mission Plan"
+   ],
+   "answer": 2,
+   "explanation": "Only Source of amendment procedure - South Africa is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00408",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Solicitor General of India - Local self-government at the village level",
+    "Solicitor General of India - Head of the Union Government",
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Solicitor General of India - Council of States, permanent house"
+   ],
+   "answer": 2,
+   "explanation": "Only Solicitor General of India - Second highest law officer of the Union is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00409",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Education - Article 74",
+    "Right to Education - Article 23",
+    "Right to Education - Article 21A",
+    "Right to Education - Part XVIII, Articles 352-360"
+   ],
+   "answer": 2,
+   "explanation": "Only Right to Education - Article 21A is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00410",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Date of adoption of the Constitution - 26 November 1949",
+    "Date of adoption of the Constitution - 18 years",
+    "Date of adoption of the Constitution - The Supreme Court collegium",
+    "Date of adoption of the Constitution - The Governor"
+   ],
+   "answer": 0,
+   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00411",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "State Legislature - Law-making body of a State",
+    "State Legislature - Central bank and monetary authority",
+    "State Legislature - Apex judicial body of India",
+    "State Legislature - Audits government accounts"
+   ],
+   "answer": 0,
+   "explanation": "Only State Legislature - Law-making body of a State is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00412",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Education - Article 76",
+    "Right to Education - Article 21A",
+    "Right to Education - Article 93",
+    "Right to Education - Article 75"
+   ],
+   "answer": 1,
+   "explanation": "Only Right to Education - Article 21A is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00413",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Date of adoption of the Constitution - Parliament",
+    "Date of adoption of the Constitution - 26 November 1949",
+    "Date of adoption of the Constitution - Mandamus",
+    "Date of adoption of the Constitution - 30 years"
+   ],
+   "answer": 1,
+   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00414",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "State Legislature - Apex judicial body of India",
+    "State Legislature - Law-making body of a State",
+    "State Legislature - Local self-government in urban areas",
+    "State Legislature - Protects human rights in India"
+   ],
+   "answer": 1,
+   "explanation": "Only State Legislature - Law-making body of a State is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00415",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Supreme Court of India - Part XVIII, Articles 352-360",
+    "Supreme Court of India - Article 360",
+    "Supreme Court of India - Articles 29-30",
+    "Supreme Court of India - Article 124"
+   ],
+   "answer": 3,
+   "explanation": "Only Supreme Court of India - Article 124 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00416",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Constitutional advisor to the Constituent Assembly - 35 years",
+    "Constitutional advisor to the Constituent Assembly - United States of America",
+    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
+    "Constitutional advisor to the Constituent Assembly - Canada"
+   ],
+   "answer": 2,
+   "explanation": "Only Constitutional advisor to the Constituent Assembly - B. N. Rau is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00417",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Union Public Service Commission - Policy think tank of the Government of India",
+    "Union Public Service Commission - Aids and advises the President",
+    "Union Public Service Commission - Recruits civil servants for the Union",
+    "Union Public Service Commission - Deputy to the Prime Minister in the policy think tank"
+   ],
+   "answer": 2,
+   "explanation": "Only Union Public Service Commission - Recruits civil servants for the Union is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00418",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Supreme Court of India - Article 124",
+    "Supreme Court of India - Article 54",
+    "Supreme Court of India - Part II, Articles 5-11",
+    "Supreme Court of India - Part XV, Articles 324-329"
+   ],
+   "answer": 0,
+   "explanation": "Only Supreme Court of India - Article 124 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00419",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Constitutional advisor to the Constituent Assembly - 11",
+    "Constitutional advisor to the Constituent Assembly - Election Commission of India",
+    "Constitutional advisor to the Constituent Assembly - The Lok Sabha",
+    "Constitutional advisor to the Constituent Assembly - B. N. Rau"
+   ],
+   "answer": 3,
+   "explanation": "Only Constitutional advisor to the Constituent Assembly - B. N. Rau is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00420",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Union Public Service Commission - Local body at the district level",
+    "Union Public Service Commission - Recruits civil servants for the Union",
+    "Union Public Service Commission - Head of the Union Government",
+    "Union Public Service Commission - Regulator of the insurance sector"
+   ],
+   "answer": 1,
+   "explanation": "Only Union Public Service Commission - Recruits civil servants for the Union is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00421",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Prohibition of child labour in factories - Article 24",
+    "Prohibition of child labour in factories - Part XIV, Articles 308-323",
+    "Prohibition of child labour in factories - Part XV, Articles 324-329",
+    "Prohibition of child labour in factories - Part VI, Articles 152-237"
+   ],
+   "answer": 0,
+   "explanation": "Only Prohibition of child labour in factories - Article 24 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00422",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "The word 'secular' was added by - 42nd Amendment",
-    "The word 'secular' was added by - 6",
-    "The word 'secular' was added by - 25 years",
-    "The word 'secular' was added by - 2019"
+    "The word 'secular' was added by - The Lok Sabha",
+    "The word 'secular' was added by - Mandamus",
+    "The word 'secular' was added by - A Sovereign Socialist Secular Democratic Republic"
    ],
    "answer": 0,
    "explanation": "Only The word 'secular' was added by - 42nd Amendment is correctly matched.",
@@ -8010,328 +6345,613 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00534",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00423",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Reserve Bank of India - Central bank and monetary authority",
-    "Chief Minister - Head of the State Government",
-    "Panchayat - Local self-government at the village level",
-    "Attorney General of India - Head of the State Government"
+    "Supreme Court of India - Apex judicial body of India",
+    "Supreme Court of India - Watches over vigilance in government",
+    "Supreme Court of India - Aids and advises the President",
+    "Supreme Court of India - House of the People"
    ],
-   "answer": 3,
-   "explanation": "The pair Attorney General of India - Head of the State Government is not correctly matched.",
+   "answer": 0,
+   "explanation": "Only Supreme Court of India - Apex judicial body of India is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00535",
+   "id": "indian-polity-00424",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Right to Constitutional Remedies - Article 32",
-    "Right to Constitutional Remedies - Article 18",
-    "Right to Constitutional Remedies - Part II, Articles 5-11",
-    "Right to Constitutional Remedies - Article 54"
+    "Prohibition of child labour in factories - Article 80",
+    "Prohibition of child labour in factories - Article 75",
+    "Prohibition of child labour in factories - Article 24",
+    "Prohibition of child labour in factories - Articles 14-18"
    ],
-   "answer": 0,
-   "explanation": "Only Right to Constitutional Remedies - Article 32 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Prohibition of child labour in factories - Article 24 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00536",
+   "id": "indian-polity-00425",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
-    "Who administers the oath to the Governor - The Prime Minister",
-    "Who administers the oath to the Governor - 42nd Amendment",
-    "Who administers the oath to the Governor - 1976"
+    "The word 'secular' was added by - Quo Warranto",
+    "The word 'secular' was added by - 25",
+    "The word 'secular' was added by - 42nd Amendment",
+    "The word 'secular' was added by - 1976"
    ],
-   "answer": 0,
-   "explanation": "Only Who administers the oath to the Governor - The Chief Justice of the concerned High Court is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The word 'secular' was added by - 42nd Amendment is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00537",
-   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "id": "indian-polity-00426",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Rajya Sabha - Council of States, permanent house",
-    "Telecom Regulatory Authority of India - Local self-government at the village level",
-    "Parliament of India - Union legislature consisting of the President and two Houses",
+    "Supreme Court of India - Local self-government at the village level",
+    "Supreme Court of India - Apex judicial body of India",
+    "Supreme Court of India - Local self-government in urban areas",
+    "Supreme Court of India - Supervises elections to Parliament and State legislatures"
+   ],
+   "answer": 1,
+   "explanation": "Only Supreme Court of India - Apex judicial body of India is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00427",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The Union Government - Part I, Articles 1-4",
+    "The Union Government - Article 24",
+    "The Union Government - Article 75",
+    "The Union Government - Part V, Articles 52-151"
+   ],
+   "answer": 3,
+   "explanation": "Only The Union Government - Part V, Articles 52-151 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00428",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Chairman of the Drafting Committee - 6 months",
+    "Chairman of the Drafting Committee - The Supreme Court collegium",
+    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
+    "Chairman of the Drafting Committee - Prohibition"
+   ],
+   "answer": 2,
+   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00429",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Zilla Parishad - Local body at the district level",
+    "Zilla Parishad - Second highest law officer of the Union",
+    "Zilla Parishad - Recruits civil servants for the Union",
+    "Zilla Parishad - Recommends distribution of taxes between the Centre and States"
+   ],
+   "answer": 0,
+   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00430",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The Union Government - Article 75",
+    "The Union Government - Article 32",
+    "The Union Government - Part V, Articles 52-151",
+    "The Union Government - Part II, Articles 5-11"
+   ],
+   "answer": 2,
+   "explanation": "Only The Union Government - Part V, Articles 52-151 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00431",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Chairman of the Drafting Committee - 1951",
+    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
+    "Chairman of the Drafting Committee - Article 112 (Annual Financial Statement)",
+    "Chairman of the Drafting Committee - 552 members"
+   ],
+   "answer": 1,
+   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00432",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Zilla Parishad - Deputy to the Prime Minister in the policy think tank",
+    "Zilla Parishad - Regulator of the securities market",
+    "Zilla Parishad - Local body at the district level",
+    "Zilla Parishad - Head of the Indian judiciary"
+   ],
+   "answer": 2,
+   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00433",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Fundamental Duties - Article 356",
+    "Fundamental Duties - Part IVA, Article 51A",
+    "Fundamental Duties - Articles 23-24",
+    "Fundamental Duties - Article 1"
+   ],
+   "answer": 1,
+   "explanation": "Only Fundamental Duties - Part IVA, Article 51A is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00434",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of Directive Principles - Ireland",
+    "Source of Directive Principles - A Sovereign Socialist Secular Democratic Republic",
+    "Source of Directive Principles - The Prime Minister",
+    "Source of Directive Principles - The Chief Justice of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Source of Directive Principles - Ireland is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00435",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "President of India - Local body at the district level",
+    "President of India - Law-making body of a State",
+    "President of India - Administered by the President through administrators",
     "President of India - Constitutional head of the Republic"
    ],
-   "answer": 1,
-   "explanation": "The pair Telecom Regulatory Authority of India - Local self-government at the village level is not correctly matched.",
+   "answer": 3,
+   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00538",
+   "id": "indian-polity-00436",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Right to Constitutional Remedies - Article 21A",
-    "Right to Constitutional Remedies - Article 32",
-    "Right to Constitutional Remedies - Article 124",
-    "Right to Constitutional Remedies - Article 356"
+    "Fundamental Duties - Part IVA, Article 51A",
+    "Fundamental Duties - Article 32",
+    "Fundamental Duties - Articles 14-18",
+    "Fundamental Duties - Part XVII, Articles 343-351"
    ],
-   "answer": 1,
-   "explanation": "Only Right to Constitutional Remedies - Article 32 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Fundamental Duties - Part IVA, Article 51A is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00539",
+   "id": "indian-polity-00437",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who administers the oath to the Governor - 42nd Amendment",
-    "Who administers the oath to the Governor - 12",
-    "Who administers the oath to the Governor - A Sovereign Socialist Secular Democratic Republic",
-    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court"
+    "Source of Directive Principles - South Africa",
+    "Source of Directive Principles - Land reform laws protected from judicial review",
+    "Source of Directive Principles - 25",
+    "Source of Directive Principles - Ireland"
    ],
    "answer": 3,
-   "explanation": "Only Who administers the oath to the Governor - The Chief Justice of the concerned High Court is correctly matched.",
+   "explanation": "Only Source of Directive Principles - Ireland is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00540",
+   "id": "indian-polity-00438",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "President of India - Regulator of the securities market",
+    "President of India - Constitutional head of the Republic",
+    "President of India - Regulator of the insurance sector",
+    "President of India - Policy think tank of the Government of India"
+   ],
+   "answer": 1,
+   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00439",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Appointment of the Chief Justice of India - Articles 29-30",
+    "Appointment of the Chief Justice of India - Article 124",
+    "Appointment of the Chief Justice of India - Article 360",
+    "Appointment of the Chief Justice of India - Articles 14-18"
+   ],
+   "answer": 1,
+   "explanation": "Only Appointment of the Chief Justice of India - Article 124 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00440",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Article 370 was abrogated in - 26 November 1949",
+    "Article 370 was abrogated in - Impeachment",
+    "Article 370 was abrogated in - 2019",
+    "Article 370 was abrogated in - The Supreme Court collegium"
+   ],
+   "answer": 2,
+   "explanation": "Only Article 370 was abrogated in - 2019 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00441",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Telecom Regulatory Authority of India - Regulator of telecommunications",
+    "Telecom Regulatory Authority of India - Council of States, permanent house",
+    "Telecom Regulatory Authority of India - Audits government accounts",
+    "Telecom Regulatory Authority of India - Local self-government at the village level"
+   ],
+   "answer": 0,
+   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00442",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Appointment of the Chief Justice of India - Part V, Articles 52-151",
+    "Appointment of the Chief Justice of India - Article 124",
+    "Appointment of the Chief Justice of India - Part IXA, Articles 243P-243ZG",
+    "Appointment of the Chief Justice of India - Part XV, Articles 324-329"
+   ],
+   "answer": 1,
+   "explanation": "Only Appointment of the Chief Justice of India - Article 124 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00443",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Article 370 was abrogated in - 6",
+    "Article 370 was abrogated in - Australia",
+    "Article 370 was abrogated in - 2019",
+    "Article 370 was abrogated in - 30 years"
+   ],
+   "answer": 2,
+   "explanation": "Only Article 370 was abrogated in - 2019 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00444",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Telecom Regulatory Authority of India - Regulator of telecommunications",
+    "Telecom Regulatory Authority of India - Protects human rights in India",
+    "Telecom Regulatory Authority of India - Constitutional head of a State",
+    "Telecom Regulatory Authority of India - Administered by the President through administrators"
+   ],
+   "answer": 0,
+   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00445",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The State Government - Article 280",
+    "The State Government - Article 24",
+    "The State Government - Article 148",
+    "The State Government - Part VI, Articles 152-237"
+   ],
+   "answer": 3,
+   "explanation": "Only The State Government - Part VI, Articles 152-237 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00446",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Money Bill can be introduced only in - Ireland",
+    "Money Bill can be introduced only in - Official languages",
+    "Money Bill can be introduced only in - The Lok Sabha",
+    "Money Bill can be introduced only in - Powers of Municipalities"
+   ],
+   "answer": 2,
+   "explanation": "Only Money Bill can be introduced only in - The Lok Sabha is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00447",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Prime Minister of India - Head of the Union Government",
+    "Prime Minister of India - Council of States, permanent house",
+    "Prime Minister of India - Regulator of telecommunications",
+    "Prime Minister of India - Recommends distribution of taxes between the Centre and States"
+   ],
+   "answer": 0,
+   "explanation": "Only Prime Minister of India - Head of the Union Government is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00448",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The State Government - Articles 14-18",
+    "The State Government - Article 356",
+    "The State Government - Part VI, Articles 152-237",
+    "The State Government - Article 24"
+   ],
+   "answer": 2,
+   "explanation": "Only The State Government - Part VI, Articles 152-237 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00449",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Money Bill can be introduced only in - The Lok Sabha",
+    "Money Bill can be introduced only in - The President of India",
+    "Money Bill can be introduced only in - Impeachment",
+    "Money Bill can be introduced only in - United States of America"
+   ],
+   "answer": 0,
+   "explanation": "Only Money Bill can be introduced only in - The Lok Sabha is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00450",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Prime Minister of India - Regulator of the insurance sector",
+    "Prime Minister of India - Head of the Union Government",
+    "Prime Minister of India - Council of States, permanent house",
+    "Prime Minister of India - Supervises elections to Parliament and State legislatures"
+   ],
+   "answer": 1,
+   "explanation": "Only Prime Minister of India - Head of the Union Government is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00451",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Appointment of the Prime Minister and Council of Ministers - Article 54",
+    "Appointment of the Prime Minister and Council of Ministers - Article 75",
+    "Appointment of the Prime Minister and Council of Ministers - Article 21A",
+    "Appointment of the Prime Minister and Council of Ministers - Articles 23-24"
+   ],
+   "answer": 1,
+   "explanation": "Only Appointment of the Prime Minister and Council of Ministers - Article 75 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00452",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to release a detained person - 5 years",
+    "Which writ is issued to release a detained person - Anti-defection provisions",
+    "Which writ is issued to release a detained person - 9 December 1946",
+    "Which writ is issued to release a detained person - Habeas Corpus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00453",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Comptroller and Auditor General - Audits government accounts",
+    "Municipality - Local self-government in urban areas",
+    "State Legislature - Law-making body of a State",
+    "Election Commission of India - Administered by the President through administrators"
+   ],
+   "answer": 3,
+   "explanation": "The pair Election Commission of India - Administered by the President through administrators is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00454",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Appointment of the Prime Minister and Council of Ministers - Article 124",
+    "Appointment of the Prime Minister and Council of Ministers - Article 280",
+    "Appointment of the Prime Minister and Council of Ministers - Article 165",
+    "Appointment of the Prime Minister and Council of Ministers - Article 75"
+   ],
+   "answer": 3,
+   "explanation": "Only Appointment of the Prime Minister and Council of Ministers - Article 75 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00455",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to release a detained person - South Africa",
+    "Which writ is issued to release a detained person - Germany",
+    "Which writ is issued to release a detained person - Dr. Rajendra Prasad",
+    "Which writ is issued to release a detained person - Habeas Corpus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00456",
    "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
     "Governor - Constitutional head of a State",
     "Municipality - Local self-government in urban areas",
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "Prime Minister of India - Supervises elections to Parliament and State legislatures"
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Prime Minister of India - Head of the Indian judiciary"
    ],
    "answer": 3,
-   "explanation": "The pair Prime Minister of India - Supervises elections to Parliament and State legislatures is not correctly matched.",
+   "explanation": "The pair Prime Minister of India - Head of the Indian judiciary is not correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00541",
+   "id": "indian-polity-00457",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "The Union Government - Part V, Articles 52-151",
-    "The Union Government - Article 93",
-    "The Union Government - Article 23",
-    "The Union Government - Part IV, Articles 36-51"
-   ],
-   "answer": 0,
-   "explanation": "Only The Union Government - Part V, Articles 52-151 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00542",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Date of adoption of the Constitution - 26 November 1949",
-    "Date of adoption of the Constitution - 42nd Amendment",
-    "Date of adoption of the Constitution - Habeas Corpus",
-    "Date of adoption of the Constitution - 26 January 1950"
-   ],
-   "answer": 0,
-   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00543",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "The Union Government - Article 165",
-    "The Union Government - Part I, Articles 1-4",
-    "The Union Government - Part V, Articles 52-151",
-    "The Union Government - Article 80"
+    "Union of India consisting of States and Union Territories - Part XV, Articles 324-329",
+    "Union of India consisting of States and Union Territories - Article 54",
+    "Union of India consisting of States and Union Territories - Article 1",
+    "Union of India consisting of States and Union Territories - Articles 19-22"
    ],
    "answer": 2,
-   "explanation": "Only The Union Government - Part V, Articles 52-151 is correctly matched.",
+   "explanation": "Only Union of India consisting of States and Union Territories - Article 1 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00544",
+   "id": "indian-polity-00458",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Date of adoption of the Constitution - 22",
-    "Date of adoption of the Constitution - 26 November 1949",
-    "Date of adoption of the Constitution - 30 years",
-    "Date of adoption of the Constitution - 6 years"
+    "Which writ is issued by a higher court to a lower court to send records - United States of America",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "Which writ is issued by a higher court to a lower court to send records - The Chief Justice of the concerned High Court",
+    "Which writ is issued by a higher court to a lower court to send records - Special status of Jammu and Kashmir"
    ],
    "answer": 1,
-   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
+   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00545",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00459",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Right to Freedom - Articles 19-22",
-    "Right to Freedom - Article 360",
-    "Right to Freedom - Article 124",
-    "Right to Freedom - Part II, Articles 5-11"
-   ],
-   "answer": 0,
-   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00546",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Which writ is issued to restrain an authority from acting beyond its power - The Supreme Court of India",
-    "Which writ is issued to restrain an authority from acting beyond its power - Quo Warranto",
-    "Which writ is issued to restrain an authority from acting beyond its power - Official languages",
-    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition"
-   ],
-   "answer": 3,
-   "explanation": "Only Which writ is issued to restrain an authority from acting beyond its power - Prohibition is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00547",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Freedom - Article 214",
-    "Right to Freedom - Part XV, Articles 324-329",
-    "Right to Freedom - Articles 19-22",
-    "Right to Freedom - Article 23"
+    "Municipality - Local self-government in urban areas",
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Central Vigilance Commission - Head of the State Government",
+    "Prime Minister of India - Head of the Union Government"
    ],
    "answer": 2,
-   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
-   "topic": "Constitution Articles",
+   "explanation": "The pair Central Vigilance Commission - Head of the State Government is not correctly matched.",
+   "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00548",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Which writ is issued to restrain an authority from acting beyond its power - Quo Warranto",
-    "Which writ is issued to restrain an authority from acting beyond its power - The Lok Sabha",
-    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
-    "Which writ is issued to restrain an authority from acting beyond its power - Union, State and Concurrent Lists"
-   ],
-   "answer": 2,
-   "explanation": "Only Which writ is issued to restrain an authority from acting beyond its power - Prohibition is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00549",
+   "id": "indian-polity-00460",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Election Commission of India - Article 324",
-    "Election Commission of India - Part VI, Articles 152-237",
-    "Election Commission of India - Article 280",
-    "Election Commission of India - Part II, Articles 5-11"
+    "Union of India consisting of States and Union Territories - Articles 19-22",
+    "Union of India consisting of States and Union Territories - Article 1",
+    "Union of India consisting of States and Union Territories - Article 24",
+    "Union of India consisting of States and Union Territories - Articles 29-30"
    ],
-   "answer": 0,
-   "explanation": "Only Election Commission of India - Article 324 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Union of India consisting of States and Union Territories - Article 1 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00550",
+   "id": "indian-polity-00461",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
-    "Constitutional advisor to the Constituent Assembly - South Africa",
-    "Constitutional advisor to the Constituent Assembly - M. N. Roy",
-    "Constitutional advisor to the Constituent Assembly - Special status of Jammu and Kashmir"
+    "Which writ is issued by a higher court to a lower court to send records - The Chief Justice of India",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "Which writ is issued by a higher court to a lower court to send records - The Supreme Court collegium",
+    "Which writ is issued by a higher court to a lower court to send records - Mandamus"
    ],
-   "answer": 0,
-   "explanation": "Only Constitutional advisor to the Constituent Assembly - B. N. Rau is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00551",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00462",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Election Commission of India - Article 21",
-    "Election Commission of India - Article 352",
-    "Election Commission of India - Article 324",
-    "Election Commission of India - Article 81"
+    "Union Territories - Administered by the President through administrators",
+    "Vice President of India - Law-making body of a State",
+    "Telecom Regulatory Authority of India - Regulator of telecommunications",
+    "Finance Commission - Recommends distribution of taxes between the Centre and States"
    ],
-   "answer": 2,
-   "explanation": "Only Election Commission of India - Article 324 is correctly matched.",
-   "topic": "Constitution Articles",
+   "answer": 1,
+   "explanation": "The pair Vice President of India - Law-making body of a State is not correctly matched.",
+   "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00552",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
-    "Constitutional advisor to the Constituent Assembly - Ireland",
-    "Constitutional advisor to the Constituent Assembly - The Chief Justice of India",
-    "Constitutional advisor to the Constituent Assembly - Union, State and Concurrent Lists"
-   ],
-   "answer": 0,
-   "explanation": "Only Constitutional advisor to the Constituent Assembly - B. N. Rau is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00553",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Cultural and Educational Rights - Article 324",
-    "Cultural and Educational Rights - Part XVII, Articles 343-351",
-    "Cultural and Educational Rights - Part XIV, Articles 308-323",
-    "Cultural and Educational Rights - Articles 29-30"
-   ],
-   "answer": 3,
-   "explanation": "Only Cultural and Educational Rights - Articles 29-30 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00554",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The Public Accounts Committee is a body of - 6 years",
-    "The Public Accounts Committee is a body of - United Kingdom",
-    "The Public Accounts Committee is a body of - Canada",
-    "The Public Accounts Committee is a body of - Parliament"
-   ],
-   "answer": 3,
-   "explanation": "Only The Public Accounts Committee is a body of - Parliament is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00555",
+   "id": "indian-polity-00463",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
     "Cultural and Educational Rights - Articles 29-30",
-    "Cultural and Educational Rights - Articles 23-24",
-    "Cultural and Educational Rights - Part XVIII, Articles 352-360",
-    "Cultural and Educational Rights - Part V, Articles 52-151"
+    "Cultural and Educational Rights - Article 75",
+    "Cultural and Educational Rights - Article 21",
+    "Cultural and Educational Rights - Articles 25-28"
    ],
    "answer": 0,
    "explanation": "Only Cultural and Educational Rights - Articles 29-30 is correctly matched.",
@@ -8340,403 +6960,553 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00556",
+   "id": "indian-polity-00464",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The Public Accounts Committee is a body of - 250 members",
-    "The Public Accounts Committee is a body of - The President of India",
-    "The Public Accounts Committee is a body of - Australia",
-    "The Public Accounts Committee is a body of - Parliament"
-   ],
-   "answer": 3,
-   "explanation": "Only The Public Accounts Committee is a body of - Parliament is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00557",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Freedom of Religion - Articles 25-28",
-    "Right to Freedom of Religion - Article 21A",
-    "Right to Freedom of Religion - Article 352",
-    "Right to Freedom of Religion - Article 93"
-   ],
-   "answer": 0,
-   "explanation": "Only Right to Freedom of Religion - Articles 25-28 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00558",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of the federal structure with a strong Centre - 12",
-    "Source of the federal structure with a strong Centre - Canada",
-    "Source of the federal structure with a strong Centre - Mandamus",
-    "Source of the federal structure with a strong Centre - 11"
-   ],
-   "answer": 1,
-   "explanation": "Only Source of the federal structure with a strong Centre - Canada is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00559",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Right to Freedom of Religion - Part I, Articles 1-4",
-    "Right to Freedom of Religion - Articles 14-18",
-    "Right to Freedom of Religion - Articles 25-28",
-    "Right to Freedom of Religion - Part III, Articles 12-35"
+    "Minimum age to become a member of the Lok Sabha - Cabinet Mission Plan",
+    "Minimum age to become a member of the Lok Sabha - 42nd Amendment",
+    "Minimum age to become a member of the Lok Sabha - 25 years",
+    "Minimum age to become a member of the Lok Sabha - 35 years"
    ],
    "answer": 2,
-   "explanation": "Only Right to Freedom of Religion - Articles 25-28 is correctly matched.",
-   "topic": "Constitution Articles",
+   "explanation": "Only Minimum age to become a member of the Lok Sabha - 25 years is correctly matched.",
+   "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00560",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "indian-polity-00465",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Source of the federal structure with a strong Centre - Canada",
-    "Source of the federal structure with a strong Centre - 5 years",
-    "Source of the federal structure with a strong Centre - Anti-defection provisions",
-    "Source of the federal structure with a strong Centre - 552 members"
+    "Rajya Sabha - Aids and advises the President",
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Attorney General of India - Chief legal adviser to the Government of India"
    ],
    "answer": 0,
-   "explanation": "Only Source of the federal structure with a strong Centre - Canada is correctly matched.",
-   "topic": "Constitution Facts",
+   "explanation": "The pair Rajya Sabha - Aids and advises the President is not correctly matched.",
+   "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00561",
+   "id": "indian-polity-00466",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Emergency provisions - Article 21A",
-    "Emergency provisions - Article 24",
-    "Emergency provisions - Part XIV, Articles 308-323",
-    "Emergency provisions - Part XVIII, Articles 352-360"
+    "Cultural and Educational Rights - Part IXA, Articles 243P-243ZG",
+    "Cultural and Educational Rights - Articles 29-30",
+    "Cultural and Educational Rights - Articles 25-28",
+    "Cultural and Educational Rights - Part IVA, Article 51A"
    ],
-   "answer": 3,
-   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Cultural and Educational Rights - Articles 29-30 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00562",
+   "id": "indian-polity-00467",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Maximum strength of the Rajya Sabha - Quo Warranto",
-    "Maximum strength of the Rajya Sabha - The Supreme Court of India",
-    "Maximum strength of the Rajya Sabha - The President of India",
-    "Maximum strength of the Rajya Sabha - 250 members"
+    "Minimum age to become a member of the Lok Sabha - Union, State and Concurrent Lists",
+    "Minimum age to become a member of the Lok Sabha - Land reform laws protected from judicial review",
+    "Minimum age to become a member of the Lok Sabha - Prohibition",
+    "Minimum age to become a member of the Lok Sabha - 25 years"
    ],
    "answer": 3,
-   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
+   "explanation": "Only Minimum age to become a member of the Lok Sabha - 25 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00563",
+   "id": "indian-polity-00468",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Telecom Regulatory Authority of India - Regulator of telecommunications",
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Union Public Service Commission - Recruits civil servants for the Union",
+    "NITI Aayog - Second highest law officer of the Union"
+   ],
+   "answer": 3,
+   "explanation": "The pair NITI Aayog - Second highest law officer of the Union is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00469",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Emergency provisions - Part IVA, Article 51A",
-    "Emergency provisions - Article 21",
-    "Emergency provisions - Article 360"
+    "Advocate General of a State - Article 165",
+    "Advocate General of a State - Article 360",
+    "Advocate General of a State - Article 21",
+    "Advocate General of a State - Article 124"
    ],
    "answer": 0,
-   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
+   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00564",
+   "id": "indian-polity-00470",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Maximum strength of the Rajya Sabha - Parliament",
-    "Maximum strength of the Rajya Sabha - M. N. Roy",
-    "Maximum strength of the Rajya Sabha - Official languages",
-    "Maximum strength of the Rajya Sabha - 250 members"
+    "Twelfth Schedule deals with - 35 years",
+    "Twelfth Schedule deals with - United Kingdom",
+    "Twelfth Schedule deals with - Canada",
+    "Twelfth Schedule deals with - Powers of Municipalities"
    ],
    "answer": 3,
-   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
+   "explanation": "Only Twelfth Schedule deals with - Powers of Municipalities is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00565",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00471",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Appointment of the Chief Justice of India - Article 74",
-    "Appointment of the Chief Justice of India - Part VI, Articles 152-237",
-    "Appointment of the Chief Justice of India - Part I, Articles 1-4",
-    "Appointment of the Chief Justice of India - Article 124"
+    "Vice President of India - Ex-officio Chairman of the Rajya Sabha",
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Finance Commission - Head of the State Government",
+    "Lok Sabha - House of the People"
    ],
-   "answer": 3,
-   "explanation": "Only Appointment of the Chief Justice of India - Article 124 is correctly matched.",
-   "topic": "Constitution Articles",
+   "answer": 2,
+   "explanation": "The pair Finance Commission - Head of the State Government is not correctly matched.",
+   "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00566",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The head of the Indian Republic is - Japan",
-    "The head of the Indian Republic is - The Supreme Court collegium",
-    "The head of the Indian Republic is - 2019",
-    "The head of the Indian Republic is - The President of India"
-   ],
-   "answer": 3,
-   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00567",
+   "id": "indian-polity-00472",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Appointment of the Chief Justice of India - Article 124",
-    "Appointment of the Chief Justice of India - Article 32",
-    "Appointment of the Chief Justice of India - Part III, Articles 12-35",
-    "Appointment of the Chief Justice of India - Article 148"
+    "Advocate General of a State - Article 165",
+    "Advocate General of a State - Article 356",
+    "Advocate General of a State - Articles 25-28",
+    "Advocate General of a State - Part II, Articles 5-11"
    ],
    "answer": 0,
-   "explanation": "Only Appointment of the Chief Justice of India - Article 124 is correctly matched.",
+   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00568",
+   "id": "indian-polity-00473",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The head of the Indian Republic is - The President of India",
-    "The head of the Indian Republic is - 18 years",
-    "The head of the Indian Republic is - Comptroller and Auditor General",
-    "The head of the Indian Republic is - 11"
+    "Twelfth Schedule deals with - Anti-defection provisions",
+    "Twelfth Schedule deals with - Powers of Municipalities",
+    "Twelfth Schedule deals with - Comptroller and Auditor General",
+    "Twelfth Schedule deals with - The Lok Sabha"
    ],
-   "answer": 0,
-   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Twelfth Schedule deals with - Powers of Municipalities is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00569",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00474",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Fundamental Rights - Article 124",
-    "Fundamental Rights - Article 21",
-    "Fundamental Rights - Article 18",
-    "Fundamental Rights - Part III, Articles 12-35"
+    "SEBI - Regulator of the securities market",
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Governor - Constitutional head of a State",
+    "President of India - House of the People"
    ],
    "answer": 3,
+   "explanation": "The pair President of India - House of the People is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00475",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Fundamental Rights - Part III, Articles 12-35",
+    "Fundamental Rights - Articles 23-24",
+    "Fundamental Rights - Part IX, Articles 243-243O",
+    "Fundamental Rights - Article 17"
+   ],
+   "answer": 0,
    "explanation": "Only Fundamental Rights - Part III, Articles 12-35 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00570",
+   "id": "indian-polity-00476",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is called the guardian of the public purse - 25 years",
-    "Who is called the guardian of the public purse - Kesavananda Bharati case (1973)",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General",
-    "Who is called the guardian of the public purse - Dr. B. R. Ambedkar"
+    "The contingency fund of India is maintained by - The President of India",
+    "The contingency fund of India is maintained by - Quo Warranto",
+    "The contingency fund of India is maintained by - 6 months",
+    "The contingency fund of India is maintained by - Election Commission of India"
    ],
-   "answer": 2,
-   "explanation": "Only Who is called the guardian of the public purse - Comptroller and Auditor General is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The contingency fund of India is maintained by - The President of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00571",
+   "id": "indian-polity-00477",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Council of Ministers - Aids and advises the President",
+    "Rajya Sabha - Council of States, permanent house",
+    "Zilla Parishad - Local self-government at the village level",
+    "Chief Minister - Head of the State Government"
+   ],
+   "answer": 2,
+   "explanation": "The pair Zilla Parishad - Local self-government at the village level is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00478",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Fundamental Rights - Article 80",
     "Fundamental Rights - Part III, Articles 12-35",
-    "Fundamental Rights - Article 17",
+    "Fundamental Rights - Article 1",
+    "Fundamental Rights - Article 24",
     "Fundamental Rights - Article 124"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Only Fundamental Rights - Part III, Articles 12-35 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00572",
+   "id": "indian-polity-00479",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who is called the guardian of the public purse - 5 years",
-    "Who is called the guardian of the public purse - The Supreme Court collegium",
-    "Who is called the guardian of the public purse - The Chief Justice of the concerned High Court",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General"
+    "The contingency fund of India is maintained by - Kesavananda Bharati case (1973)",
+    "The contingency fund of India is maintained by - The President of India",
+    "The contingency fund of India is maintained by - 30 years",
+    "The contingency fund of India is maintained by - Union, State and Concurrent Lists"
    ],
-   "answer": 3,
-   "explanation": "Only Who is called the guardian of the public purse - Comptroller and Auditor General is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The contingency fund of India is maintained by - The President of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00573",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00480",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Elections - Article 356",
-    "Elections - Part XVII, Articles 343-351",
-    "Elections - Part XV, Articles 324-329",
-    "Elections - Articles 19-22"
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Municipality - Local self-government in urban areas",
+    "Panchayat - Union legislature consisting of the President and two Houses",
+    "Chief Justice of India - Head of the Indian judiciary"
    ],
    "answer": 2,
-   "explanation": "Only Elections - Part XV, Articles 324-329 is correctly matched.",
+   "explanation": "The pair Panchayat - Union legislature consisting of the President and two Houses is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00481",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Panchayats - Article 24",
+    "Panchayats - Part IX, Articles 243-243O",
+    "Panchayats - Articles 29-30",
+    "Panchayats - Article 93"
+   ],
+   "answer": 1,
+   "explanation": "Only Panchayats - Part IX, Articles 243-243O is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00574",
+   "id": "indian-polity-00482",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
+    "The budget is laid before Parliament under - The President of India",
+    "The budget is laid before Parliament under - 30 years",
+    "The budget is laid before Parliament under - 25",
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)"
+   ],
+   "answer": 3,
+   "explanation": "Only The budget is laid before Parliament under - Article 112 (Annual Financial Statement) is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00483",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Parliament of India - House of the People",
+    "Municipality - Local self-government in urban areas",
+    "Panchayat - Local self-government at the village level",
+    "State Legislature - Law-making body of a State"
+   ],
+   "answer": 0,
+   "explanation": "The pair Parliament of India - House of the People is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00484",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Panchayats - Article 360",
+    "Panchayats - Part IX, Articles 243-243O",
+    "Panchayats - Article 324",
+    "Panchayats - Article 124"
+   ],
+   "answer": 1,
+   "explanation": "Only Panchayats - Part IX, Articles 243-243O is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00485",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The budget is laid before Parliament under - M. N. Roy",
+    "The budget is laid before Parliament under - United States of America",
+    "The budget is laid before Parliament under - 35 years",
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)"
+   ],
+   "answer": 3,
+   "explanation": "Only The budget is laid before Parliament under - Article 112 (Annual Financial Statement) is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00486",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "National Human Rights Commission - Protects human rights in India",
+    "Governor - Constitutional head of a State",
+    "Solicitor General of India - Ex-officio Chairman of the Rajya Sabha"
+   ],
+   "answer": 3,
+   "explanation": "The pair Solicitor General of India - Ex-officio Chairman of the Rajya Sabha is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00487",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Directive Principles of State Policy - Article 76",
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Directive Principles of State Policy - Part IX, Articles 243-243O",
+    "Directive Principles of State Policy - Article 124"
+   ],
+   "answer": 1,
+   "explanation": "Only Directive Principles of State Policy - Part IV, Articles 36-51 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00488",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The maximum gap between two sessions of Parliament is - 1951",
+    "The maximum gap between two sessions of Parliament is - 22",
     "The maximum gap between two sessions of Parliament is - 6 months",
-    "The maximum gap between two sessions of Parliament is - United States of America",
-    "The maximum gap between two sessions of Parliament is - Cabinet Mission Plan",
     "The maximum gap between two sessions of Parliament is - 1976"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Only The maximum gap between two sessions of Parliament is - 6 months is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00575",
+   "id": "indian-polity-00489",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "IRDAI - Regulator of the insurance sector",
+    "Reserve Bank of India - Central bank and monetary authority",
+    "NITI Aayog Vice Chairman - Council of States, permanent house",
+    "President of India - Constitutional head of the Republic"
+   ],
+   "answer": 2,
+   "explanation": "The pair NITI Aayog Vice Chairman - Council of States, permanent house is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00490",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Elections - Part XV, Articles 324-329",
-    "Elections - Article 124",
-    "Elections - Article 356",
-    "Elections - Articles 29-30"
+    "Directive Principles of State Policy - Article 80",
+    "Directive Principles of State Policy - Article 148",
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Directive Principles of State Policy - Article 76"
    ],
-   "answer": 0,
-   "explanation": "Only Elections - Part XV, Articles 324-329 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Directive Principles of State Policy - Part IV, Articles 36-51 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00576",
+   "id": "indian-polity-00491",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The maximum gap between two sessions of Parliament is - Kesavananda Bharati case (1973)",
-    "The maximum gap between two sessions of Parliament is - Ireland",
     "The maximum gap between two sessions of Parliament is - 6 months",
+    "The maximum gap between two sessions of Parliament is - The President of India",
+    "The maximum gap between two sessions of Parliament is - B. N. Rau",
     "The maximum gap between two sessions of Parliament is - The Supreme Court collegium"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Only The maximum gap between two sessions of Parliament is - 6 months is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00577",
+   "id": "indian-polity-00492",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Reserve Bank of India - Central bank and monetary authority",
+    "Comptroller and Auditor General - Recruits civil servants for the Union",
+    "Zilla Parishad - Local body at the district level"
+   ],
+   "answer": 2,
+   "explanation": "The pair Comptroller and Auditor General - Recruits civil servants for the Union is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00493",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Composition of the Lok Sabha - Articles 14-18",
-    "Composition of the Lok Sabha - Article 315",
-    "Composition of the Lok Sabha - Part II, Articles 5-11",
-    "Composition of the Lok Sabha - Article 81"
+    "Speaker and Deputy Speaker of the Lok Sabha - Articles 14-18",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 32",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 148"
    ],
-   "answer": 3,
-   "explanation": "Only Composition of the Lok Sabha - Article 81 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Speaker and Deputy Speaker of the Lok Sabha - Article 93 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00578",
+   "id": "indian-polity-00494",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of the idea of the Preamble - The President of India",
-    "Source of the idea of the Preamble - 26 January 1950",
-    "Source of the idea of the Preamble - United States of America",
-    "Source of the idea of the Preamble - 9 December 1946"
+    "Jammu and Kashmir was reorganised into Union Territories in - The Chief Justice of the concerned High Court",
+    "Jammu and Kashmir was reorganised into Union Territories in - 2019",
+    "Jammu and Kashmir was reorganised into Union Territories in - 250 members",
+    "Jammu and Kashmir was reorganised into Union Territories in - The President of India"
    ],
-   "answer": 2,
-   "explanation": "Only Source of the idea of the Preamble - United States of America is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Jammu and Kashmir was reorganised into Union Territories in - 2019 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00579",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00495",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Composition of the Lok Sabha - Part XVII, Articles 343-351",
-    "Composition of the Lok Sabha - Article 23",
-    "Composition of the Lok Sabha - Article 81",
-    "Composition of the Lok Sabha - Article 165"
+    "NITI Aayog - Policy think tank of the Government of India",
+    "State Legislature - Law-making body of a State",
+    "Reserve Bank of India - Chief legal adviser to the Government of India",
+    "Rajya Sabha - Council of States, permanent house"
    ],
    "answer": 2,
-   "explanation": "Only Composition of the Lok Sabha - Article 81 is correctly matched.",
+   "explanation": "The pair Reserve Bank of India - Chief legal adviser to the Government of India is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00496",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 32",
+    "Speaker and Deputy Speaker of the Lok Sabha - Part IVA, Article 51A",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 54",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93"
+   ],
+   "answer": 3,
+   "explanation": "Only Speaker and Deputy Speaker of the Lok Sabha - Article 93 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00580",
+   "id": "indian-polity-00497",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of the idea of the Preamble - The President of India",
-    "Source of the idea of the Preamble - Prohibition",
-    "Source of the idea of the Preamble - United States of America",
-    "Source of the idea of the Preamble - 6 years"
+    "Jammu and Kashmir was reorganised into Union Territories in - Canada",
+    "Jammu and Kashmir was reorganised into Union Territories in - 2019",
+    "Jammu and Kashmir was reorganised into Union Territories in - Australia",
+    "Jammu and Kashmir was reorganised into Union Territories in - 9 December 1946"
    ],
-   "answer": 2,
-   "explanation": "Only Source of the idea of the Preamble - United States of America is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Jammu and Kashmir was reorganised into Union Territories in - 2019 is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00581",
+   "id": "indian-polity-00498",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Union Territories - Administered by the President through administrators",
+    "Governor - Local body at the district level",
+    "Panchayat - Local self-government at the village level",
+    "Union Public Service Commission - Recruits civil servants for the Union"
+   ],
+   "answer": 1,
+   "explanation": "The pair Governor - Local body at the district level is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00499",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Citizenship - Article 21",
-    "Citizenship - Article 80",
-    "Citizenship - Part XVII, Articles 343-351",
-    "Citizenship - Part II, Articles 5-11"
+    "President's rule in states - Article 81",
+    "President's rule in states - Article 356",
+    "President's rule in states - Article 280",
+    "President's rule in states - Article 360"
    ],
-   "answer": 3,
-   "explanation": "Only Citizenship - Part II, Articles 5-11 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only President's rule in states - Article 356 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00582",
+   "id": "indian-polity-00500",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "Who conducts elections in India - Election Commission of India",
-    "Who conducts elections in India - 30 years",
-    "Who conducts elections in India - The President of India",
-    "Who conducts elections in India - The Chief Justice of India"
+    "Who conducts elections in India - Quo Warranto",
+    "Who conducts elections in India - Special status of Jammu and Kashmir",
+    "Who conducts elections in India - The Supreme Court collegium"
    ],
    "answer": 0,
    "explanation": "Only Who conducts elections in India - Election Commission of India is correctly matched.",
@@ -8745,27 +7515,42 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00583",
+   "id": "indian-polity-00501",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "National Human Rights Commission - Protects human rights in India",
+    "Union Public Service Commission - Recruits civil servants for the Union",
+    "Supreme Court of India - Apex judicial body of India",
+    "Union Territories - Second highest law officer of the Union"
+   ],
+   "answer": 3,
+   "explanation": "The pair Union Territories - Second highest law officer of the Union is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00502",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Citizenship - Part XVII, Articles 343-351",
-    "Citizenship - Part II, Articles 5-11",
-    "Citizenship - Article 280",
-    "Citizenship - Article 75"
+    "President's rule in states - Article 18",
+    "President's rule in states - Article 360",
+    "President's rule in states - Article 315",
+    "President's rule in states - Article 356"
    ],
-   "answer": 1,
-   "explanation": "Only Citizenship - Part II, Articles 5-11 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only President's rule in states - Article 356 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "indian-polity-00584",
+   "id": "indian-polity-00503",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Who conducts elections in India - 25",
-    "Who conducts elections in India - 42nd Amendment",
-    "Who conducts elections in India - Article 112 (Annual Financial Statement)",
+    "Who conducts elections in India - The Supreme Court of India",
+    "Who conducts elections in India - Prohibition",
+    "Who conducts elections in India - Powers of Municipalities",
     "Who conducts elections in India - Election Commission of India"
    ],
    "answer": 3,
@@ -8775,22 +7560,1447 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00585",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "indian-polity-00504",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
    "options": [
-    "Municipalities - Part I, Articles 1-4",
-    "Municipalities - Article 352",
-    "Municipalities - Part IXA, Articles 243P-243ZG",
-    "Municipalities - Article 74"
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Chief Minister - Regulator of the insurance sector",
+    "Prime Minister of India - Head of the Union Government"
    ],
    "answer": 2,
+   "explanation": "The pair Chief Minister - Regulator of the insurance sector is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00505",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Prevention of human trafficking and forced labour - Article 23",
+    "Prevention of human trafficking and forced labour - Article 148",
+    "Prevention of human trafficking and forced labour - Articles 23-24",
+    "Prevention of human trafficking and forced labour - Part II, Articles 5-11"
+   ],
+   "answer": 0,
+   "explanation": "Only Prevention of human trafficking and forced labour - Article 23 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00506",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ questions the legality of a person's claim to an office - 1951",
+    "Which writ questions the legality of a person's claim to an office - United States of America",
+    "Which writ questions the legality of a person's claim to an office - Powers of Municipalities",
+    "Which writ questions the legality of a person's claim to an office - Quo Warranto"
+   ],
+   "answer": 3,
+   "explanation": "Only Which writ questions the legality of a person's claim to an office - Quo Warranto is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00507",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Central Vigilance Commission - Watches over vigilance in government",
+    "Lok Sabha - Recruits civil servants for the Union",
+    "Council of Ministers - Aids and advises the President",
+    "IRDAI - Regulator of the insurance sector"
+   ],
+   "answer": 1,
+   "explanation": "The pair Lok Sabha - Recruits civil servants for the Union is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00508",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Prevention of human trafficking and forced labour - Article 23",
+    "Prevention of human trafficking and forced labour - Article 124",
+    "Prevention of human trafficking and forced labour - Part XVII, Articles 343-351",
+    "Prevention of human trafficking and forced labour - Part IV, Articles 36-51"
+   ],
+   "answer": 0,
+   "explanation": "Only Prevention of human trafficking and forced labour - Article 23 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00509",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ questions the legality of a person's claim to an office - United States of America",
+    "Which writ questions the legality of a person's claim to an office - Certiorari",
+    "Which writ questions the legality of a person's claim to an office - Quo Warranto",
+    "Which writ questions the legality of a person's claim to an office - Australia"
+   ],
+   "answer": 2,
+   "explanation": "Only Which writ questions the legality of a person's claim to an office - Quo Warranto is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00510",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Solicitor General of India - Second highest law officer of the Union",
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Attorney General of India - Regulator of the insurance sector"
+   ],
+   "answer": 3,
+   "explanation": "The pair Attorney General of India - Regulator of the insurance sector is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00511",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Elections - Article 81",
+    "Elections - Part V, Articles 52-151",
+    "Elections - Part XV, Articles 324-329",
+    "Elections - Part III, Articles 12-35"
+   ],
+   "answer": 2,
+   "explanation": "Only Elections - Part XV, Articles 324-329 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00512",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to restrain an authority from acting beyond its power - 6",
+    "Which writ is issued to restrain an authority from acting beyond its power - The Governor",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
+    "Which writ is issued to restrain an authority from acting beyond its power - The Lok Sabha"
+   ],
+   "answer": 2,
+   "explanation": "Only Which writ is issued to restrain an authority from acting beyond its power - Prohibition is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00513",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Panchayat - Local self-government at the village level",
+    "Governor - Constitutional head of a State",
+    "Union Public Service Commission - Council of States, permanent house",
+    "Telecom Regulatory Authority of India - Regulator of telecommunications"
+   ],
+   "answer": 2,
+   "explanation": "The pair Union Public Service Commission - Council of States, permanent house is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00514",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Elections - Article 214",
+    "Elections - Article 315",
+    "Elections - Article 54",
+    "Elections - Part XV, Articles 324-329"
+   ],
+   "answer": 3,
+   "explanation": "Only Elections - Part XV, Articles 324-329 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00515",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to restrain an authority from acting beyond its power - 25",
+    "Which writ is issued to restrain an authority from acting beyond its power - United States of America",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
+    "Which writ is issued to restrain an authority from acting beyond its power - 42nd Amendment"
+   ],
+   "answer": 2,
+   "explanation": "Only Which writ is issued to restrain an authority from acting beyond its power - Prohibition is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00516",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "IRDAI - Regulator of the insurance sector",
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Supreme Court of India - Law-making body of a State",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank"
+   ],
+   "answer": 2,
+   "explanation": "The pair Supreme Court of India - Law-making body of a State is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00517",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Emergency due to war or external aggression - Articles 29-30",
+    "Emergency due to war or external aggression - Article 360",
+    "Emergency due to war or external aggression - Article 1",
+    "Emergency due to war or external aggression - Article 352"
+   ],
+   "answer": 3,
+   "explanation": "Only Emergency due to war or external aggression - Article 352 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00518",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Parts in the Constitution (as amended) - 25 years",
+    "Number of Parts in the Constitution (as amended) - 1976",
+    "Number of Parts in the Constitution (as amended) - 42nd Amendment",
+    "Number of Parts in the Constitution (as amended) - 25"
+   ],
+   "answer": 3,
+   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00519",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "State Legislature - Law-making body of a State",
+    "SEBI - Protects human rights in India",
+    "National Human Rights Commission - Protects human rights in India",
+    "Chief Minister - Head of the State Government"
+   ],
+   "answer": 1,
+   "explanation": "The pair SEBI - Protects human rights in India is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00520",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Emergency due to war or external aggression - Article 324",
+    "Emergency due to war or external aggression - Article 75",
+    "Emergency due to war or external aggression - Article 280",
+    "Emergency due to war or external aggression - Article 352"
+   ],
+   "answer": 3,
+   "explanation": "Only Emergency due to war or external aggression - Article 352 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00521",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Parts in the Constitution (as amended) - Impeachment",
+    "Number of Parts in the Constitution (as amended) - 1951",
+    "Number of Parts in the Constitution (as amended) - 25",
+    "Number of Parts in the Constitution (as amended) - 5 years"
+   ],
+   "answer": 2,
+   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00522",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Attorney General of India - Chief legal adviser to the Government of India",
+    "State Legislature - Law-making body of a State",
+    "Rajya Sabha - Council of States, permanent house",
+    "Chief Justice of India - House of the People"
+   ],
+   "answer": 3,
+   "explanation": "The pair Chief Justice of India - House of the People is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00523",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Protection of life and personal liberty - Article 76",
+    "Protection of life and personal liberty - Article 148",
+    "Protection of life and personal liberty - Part XVIII, Articles 352-360",
+    "Protection of life and personal liberty - Article 21"
+   ],
+   "answer": 3,
+   "explanation": "Only Protection of life and personal liberty - Article 21 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00524",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The First Amendment of the Constitution was made in - M. N. Roy",
+    "The First Amendment of the Constitution was made in - 6",
+    "The First Amendment of the Constitution was made in - The President of India",
+    "The First Amendment of the Constitution was made in - 1951"
+   ],
+   "answer": 3,
+   "explanation": "Only The First Amendment of the Constitution was made in - 1951 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00525",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Parliament of India - Union legislature consisting of the President and two Houses",
+    "Union Territories - Administered by the President through administrators",
+    "State Legislature - Supervises elections to Parliament and State legislatures"
+   ],
+   "answer": 3,
+   "explanation": "The pair State Legislature - Supervises elections to Parliament and State legislatures is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00526",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Protection of life and personal liberty - Article 21",
+    "Protection of life and personal liberty - Article 75",
+    "Protection of life and personal liberty - Article 93",
+    "Protection of life and personal liberty - Part XVII, Articles 343-351"
+   ],
+   "answer": 0,
+   "explanation": "Only Protection of life and personal liberty - Article 21 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00527",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The First Amendment of the Constitution was made in - 1951",
+    "The First Amendment of the Constitution was made in - 5 years",
+    "The First Amendment of the Constitution was made in - 2019",
+    "The First Amendment of the Constitution was made in - Certiorari"
+   ],
+   "answer": 0,
+   "explanation": "Only The First Amendment of the Constitution was made in - 1951 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00528",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Union Territories - Administered by the President through administrators",
+    "Finance Commission - Recommends distribution of taxes between the Centre and States",
+    "Reserve Bank of India - Central bank and monetary authority",
+    "Municipality - Local self-government at the village level"
+   ],
+   "answer": 3,
+   "explanation": "The pair Municipality - Local self-government at the village level is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00529",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Composition of the Lok Sabha - Articles 29-30",
+    "Composition of the Lok Sabha - Article 124",
+    "Composition of the Lok Sabha - Article 315",
+    "Composition of the Lok Sabha - Article 81"
+   ],
+   "answer": 3,
+   "explanation": "Only Composition of the Lok Sabha - Article 81 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00530",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Who appoints the Governor of a State - The Prime Minister",
+    "Who appoints the Governor of a State - 1951",
+    "Who appoints the Governor of a State - Japan",
+    "Who appoints the Governor of a State - The President of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Who appoints the Governor of a State - The President of India is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00531",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Zilla Parishad - Local body at the district level",
+    "National Human Rights Commission - Chief legal adviser to the Government of India",
+    "IRDAI - Regulator of the insurance sector",
+    "Solicitor General of India - Second highest law officer of the Union"
+   ],
+   "answer": 1,
+   "explanation": "The pair National Human Rights Commission - Chief legal adviser to the Government of India is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00532",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Composition of the Lok Sabha - Article 81",
+    "Composition of the Lok Sabha - Article 124",
+    "Composition of the Lok Sabha - Part II, Articles 5-11",
+    "Composition of the Lok Sabha - Part IXA, Articles 243P-243ZG"
+   ],
+   "answer": 0,
+   "explanation": "Only Composition of the Lok Sabha - Article 81 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00533",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Who appoints the Governor of a State - 9 December 1946",
+    "Who appoints the Governor of a State - The President of India",
+    "Who appoints the Governor of a State - Impeachment",
+    "Who appoints the Governor of a State - The Prime Minister"
+   ],
+   "answer": 1,
+   "explanation": "Only Who appoints the Governor of a State - The President of India is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00534",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Union Public Service Commission - Recruits civil servants for the Union",
+    "Supreme Court of India - Apex judicial body of India",
+    "IRDAI - Head of the State Government",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank"
+   ],
+   "answer": 2,
+   "explanation": "The pair IRDAI - Head of the State Government is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00535",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Citizenship - Part II, Articles 5-11",
+    "Citizenship - Article 324",
+    "Citizenship - Article 74",
+    "Citizenship - Part IVA, Article 51A"
+   ],
+   "answer": 0,
+   "explanation": "Only Citizenship - Part II, Articles 5-11 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00536",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)",
+    "The concept of Basic Structure was laid down in - Land reform laws protected from judicial review",
+    "The concept of Basic Structure was laid down in - Certiorari",
+    "The concept of Basic Structure was laid down in - A Sovereign Socialist Secular Democratic Republic"
+   ],
+   "answer": 0,
+   "explanation": "Only The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973) is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00537",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "Vice President of India - Ex-officio Chairman of the Rajya Sabha",
+    "Telecom Regulatory Authority of India - Recommends distribution of taxes between the Centre and States",
+    "Solicitor General of India - Second highest law officer of the Union",
+    "Chief Minister - Head of the State Government"
+   ],
+   "answer": 1,
+   "explanation": "The pair Telecom Regulatory Authority of India - Recommends distribution of taxes between the Centre and States is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00538",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Citizenship - Article 21",
+    "Citizenship - Article 356",
+    "Citizenship - Article 124",
+    "Citizenship - Part II, Articles 5-11"
+   ],
+   "answer": 3,
+   "explanation": "Only Citizenship - Part II, Articles 5-11 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00539",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The concept of Basic Structure was laid down in - Canada",
+    "The concept of Basic Structure was laid down in - Certiorari",
+    "The concept of Basic Structure was laid down in - The Prime Minister",
+    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)"
+   ],
+   "answer": 3,
+   "explanation": "Only The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973) is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00540",
+   "question": "Which of the following pairs of institution and description is NOT correctly matched?",
+   "options": [
+    "NITI Aayog - Policy think tank of the Government of India",
+    "Comptroller and Auditor General - Audits government accounts",
+    "Council of Ministers - Regulator of telecommunications",
+    "Municipality - Local self-government in urban areas"
+   ],
+   "answer": 2,
+   "explanation": "The pair Council of Ministers - Regulator of telecommunications is not correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00541",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Election of the President - Article 54",
+    "Election of the President - Part XVIII, Articles 352-360",
+    "Election of the President - Part IX, Articles 243-243O",
+    "Election of the President - Article 124"
+   ],
+   "answer": 0,
+   "explanation": "Only Election of the President - Article 54 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00542",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Fundamental Duties - 9 December 1946",
+    "Number of Fundamental Duties - 11",
+    "Number of Fundamental Duties - Japan",
+    "Number of Fundamental Duties - Special status of Jammu and Kashmir"
+   ],
+   "answer": 1,
+   "explanation": "Only Number of Fundamental Duties - 11 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00543",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Election of the President - Article 54",
+    "Election of the President - Article 17",
+    "Election of the President - Articles 25-28",
+    "Election of the President - Article 214"
+   ],
+   "answer": 0,
+   "explanation": "Only Election of the President - Article 54 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00544",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Fundamental Duties - Japan",
+    "Number of Fundamental Duties - Dr. B. R. Ambedkar",
+    "Number of Fundamental Duties - 11",
+    "Number of Fundamental Duties - 250 members"
+   ],
+   "answer": 2,
+   "explanation": "Only Number of Fundamental Duties - 11 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00545",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Union Public Service Commission - Article 315",
+    "Union Public Service Commission - Article 148",
+    "Union Public Service Commission - Article 1",
+    "Union Public Service Commission - Article 214"
+   ],
+   "answer": 0,
+   "explanation": "Only Union Public Service Commission - Article 315 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00546",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to compel performance of a public duty - 35 years",
+    "Which writ is issued to compel performance of a public duty - The Lok Sabha",
+    "Which writ is issued to compel performance of a public duty - Mandamus",
+    "Which writ is issued to compel performance of a public duty - The President of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Which writ is issued to compel performance of a public duty - Mandamus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00547",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Union Public Service Commission - Article 124",
+    "Union Public Service Commission - Article 315",
+    "Union Public Service Commission - Article 352",
+    "Union Public Service Commission - Part VI, Articles 152-237"
+   ],
+   "answer": 1,
+   "explanation": "Only Union Public Service Commission - Article 315 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00548",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to compel performance of a public duty - 25",
+    "Which writ is issued to compel performance of a public duty - United States of America",
+    "Which writ is issued to compel performance of a public duty - Special status of Jammu and Kashmir",
+    "Which writ is issued to compel performance of a public duty - Mandamus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which writ is issued to compel performance of a public duty - Mandamus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00549",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Municipalities - Part IXA, Articles 243P-243ZG",
+    "Municipalities - Articles 25-28",
+    "Municipalities - Article 148",
+    "Municipalities - Part IX, Articles 243-243O"
+   ],
+   "answer": 0,
    "explanation": "Only Municipalities - Part IXA, Articles 243P-243ZG is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
+   "id": "indian-polity-00550",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Eighth Schedule deals with - Official languages",
+    "Eighth Schedule deals with - 6",
+    "Eighth Schedule deals with - 25 years",
+    "Eighth Schedule deals with - 2019"
+   ],
+   "answer": 0,
+   "explanation": "Only Eighth Schedule deals with - Official languages is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00551",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Municipalities - Part IVA, Article 51A",
+    "Municipalities - Articles 14-18",
+    "Municipalities - Part XVII, Articles 343-351",
+    "Municipalities - Part IXA, Articles 243P-243ZG"
+   ],
+   "answer": 3,
+   "explanation": "Only Municipalities - Part IXA, Articles 243P-243ZG is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00552",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Eighth Schedule deals with - Official languages",
+    "Eighth Schedule deals with - The Prime Minister",
+    "Eighth Schedule deals with - 42nd Amendment",
+    "Eighth Schedule deals with - 1976"
+   ],
+   "answer": 0,
+   "explanation": "Only Eighth Schedule deals with - Official languages is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00553",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Emergency provisions - Part XVIII, Articles 352-360",
+    "Emergency provisions - Article 93",
+    "Emergency provisions - Articles 14-18",
+    "Emergency provisions - Part XVII, Articles 343-351"
+   ],
+   "answer": 0,
+   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00554",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which court is the guardian of the Constitution - 42nd Amendment",
+    "Which court is the guardian of the Constitution - 12",
+    "Which court is the guardian of the Constitution - A Sovereign Socialist Secular Democratic Republic",
+    "Which court is the guardian of the Constitution - The Supreme Court of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Which court is the guardian of the Constitution - The Supreme Court of India is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00555",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Emergency provisions - Part XVIII, Articles 352-360",
+    "Emergency provisions - Article 124",
+    "Emergency provisions - Article 23",
+    "Emergency provisions - Article 80"
+   ],
+   "answer": 0,
+   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00556",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which court is the guardian of the Constitution - The Supreme Court of India",
+    "Which court is the guardian of the Constitution - 42nd Amendment",
+    "Which court is the guardian of the Constitution - Habeas Corpus",
+    "Which court is the guardian of the Constitution - 26 January 1950"
+   ],
+   "answer": 0,
+   "explanation": "Only Which court is the guardian of the Constitution - The Supreme Court of India is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00557",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Official language - Article 74",
+    "Official language - Part XVII, Articles 343-351",
+    "Official language - Article 214",
+    "Official language - Part V, Articles 52-151"
+   ],
+   "answer": 1,
+   "explanation": "Only Official language - Part XVII, Articles 343-351 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00558",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 22",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 30 years",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 6 years"
+   ],
+   "answer": 1,
+   "explanation": "Only Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00559",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Official language - Article 32",
+    "Official language - Part XV, Articles 324-329",
+    "Official language - Part XVII, Articles 343-351",
+    "Official language - Article 93"
+   ],
+   "answer": 2,
+   "explanation": "Only Official language - Part XVII, Articles 343-351 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00560",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - The Supreme Court of India",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - Quo Warranto",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - Official languages",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members"
+   ],
+   "answer": 3,
+   "explanation": "Only Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00561",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Council of Ministers to aid and advise the President - Part III, Articles 12-35",
+    "Council of Ministers to aid and advise the President - Part IVA, Article 51A",
+    "Council of Ministers to aid and advise the President - Articles 19-22",
+    "Council of Ministers to aid and advise the President - Article 74"
+   ],
+   "answer": 3,
+   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00562",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Schedules in the Constitution - Quo Warranto",
+    "Number of Schedules in the Constitution - Prohibition",
+    "Number of Schedules in the Constitution - 12",
+    "Number of Schedules in the Constitution - The Lok Sabha"
+   ],
+   "answer": 2,
+   "explanation": "Only Number of Schedules in the Constitution - 12 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00563",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Council of Ministers to aid and advise the President - Part III, Articles 12-35",
+    "Council of Ministers to aid and advise the President - Article 21A",
+    "Council of Ministers to aid and advise the President - Part IXA, Articles 243P-243ZG",
+    "Council of Ministers to aid and advise the President - Article 74"
+   ],
+   "answer": 3,
+   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00564",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Number of Schedules in the Constitution - Certiorari",
+    "Number of Schedules in the Constitution - 12",
+    "Number of Schedules in the Constitution - Special status of Jammu and Kashmir",
+    "Number of Schedules in the Constitution - M. N. Roy"
+   ],
+   "answer": 1,
+   "explanation": "Only Number of Schedules in the Constitution - 12 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00565",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Abolition of titles - Article 18",
+    "Abolition of titles - Article 214",
+    "Abolition of titles - Article 124",
+    "Abolition of titles - Articles 14-18"
+   ],
+   "answer": 0,
+   "explanation": "Only Abolition of titles - Article 18 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00566",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of procedure established by law - Union, State and Concurrent Lists",
+    "Source of procedure established by law - The Chief Justice of India",
+    "Source of procedure established by law - Japan",
+    "Source of procedure established by law - Impeachment"
+   ],
+   "answer": 2,
+   "explanation": "Only Source of procedure established by law - Japan is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00567",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Abolition of titles - Article 21A",
+    "Abolition of titles - Part XVII, Articles 343-351",
+    "Abolition of titles - Article 21",
+    "Abolition of titles - Article 18"
+   ],
+   "answer": 3,
+   "explanation": "Only Abolition of titles - Article 18 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00568",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of procedure established by law - Land reform laws protected from judicial review",
+    "Source of procedure established by law - 6 years",
+    "Source of procedure established by law - Japan",
+    "Source of procedure established by law - United Kingdom"
+   ],
+   "answer": 2,
+   "explanation": "Only Source of procedure established by law - Japan is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00569",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Financial emergency - Article 360",
+    "Financial emergency - Article 21",
+    "Financial emergency - Part XVII, Articles 343-351",
+    "Financial emergency - Article 1"
+   ],
+   "answer": 0,
+   "explanation": "Only Financial emergency - Article 360 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00570",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
+    "Constituent Assembly was constituted under the - The President of India",
+    "Constituent Assembly was constituted under the - Australia",
+    "Constituent Assembly was constituted under the - Powers of Municipalities"
+   ],
+   "answer": 0,
+   "explanation": "Only Constituent Assembly was constituted under the - Cabinet Mission Plan is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00571",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Financial emergency - Part XVIII, Articles 352-360",
+    "Financial emergency - Article 76",
+    "Financial emergency - Article 80",
+    "Financial emergency - Article 360"
+   ],
+   "answer": 3,
+   "explanation": "Only Financial emergency - Article 360 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00572",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
+    "Constituent Assembly was constituted under the - 12",
+    "Constituent Assembly was constituted under the - 2019",
+    "Constituent Assembly was constituted under the - Mandamus"
+   ],
+   "answer": 0,
+   "explanation": "Only Constituent Assembly was constituted under the - Cabinet Mission Plan is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00573",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Composition of the Rajya Sabha - Part XV, Articles 324-329",
+    "Composition of the Rajya Sabha - Article 81",
+    "Composition of the Rajya Sabha - Article 80",
+    "Composition of the Rajya Sabha - Article 93"
+   ],
+   "answer": 2,
+   "explanation": "Only Composition of the Rajya Sabha - Article 80 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00574",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Who is called the guardian of the public purse - United States of America",
+    "Who is called the guardian of the public purse - 5 years",
+    "Who is called the guardian of the public purse - Comptroller and Auditor General",
+    "Who is called the guardian of the public purse - 552 members"
+   ],
+   "answer": 2,
+   "explanation": "Only Who is called the guardian of the public purse - Comptroller and Auditor General is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00575",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Composition of the Rajya Sabha - Part I, Articles 1-4",
+    "Composition of the Rajya Sabha - Article 80",
+    "Composition of the Rajya Sabha - Part III, Articles 12-35",
+    "Composition of the Rajya Sabha - Part XV, Articles 324-329"
+   ],
+   "answer": 1,
+   "explanation": "Only Composition of the Rajya Sabha - Article 80 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00576",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Who is called the guardian of the public purse - The Supreme Court of India",
+    "Who is called the guardian of the public purse - 25 years",
+    "Who is called the guardian of the public purse - Comptroller and Auditor General",
+    "Who is called the guardian of the public purse - The President of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Who is called the guardian of the public purse - Comptroller and Auditor General is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00577",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Constitutional Remedies - Article 24",
+    "Right to Constitutional Remedies - Article 32",
+    "Right to Constitutional Remedies - Article 124",
+    "Right to Constitutional Remedies - Part XIV, Articles 308-323"
+   ],
+   "answer": 1,
+   "explanation": "Only Right to Constitutional Remedies - Article 32 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00578",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Seventh Schedule deals with - 1951",
+    "Seventh Schedule deals with - M. N. Roy",
+    "Seventh Schedule deals with - Parliament"
+   ],
+   "answer": 0,
+   "explanation": "Only Seventh Schedule deals with - Union, State and Concurrent Lists is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00579",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Constitutional Remedies - Article 280",
+    "Right to Constitutional Remedies - Article 32",
+    "Right to Constitutional Remedies - Article 21",
+    "Right to Constitutional Remedies - Article 360"
+   ],
+   "answer": 1,
+   "explanation": "Only Right to Constitutional Remedies - Article 32 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00580",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Seventh Schedule deals with - 2019",
+    "Seventh Schedule deals with - The Supreme Court collegium",
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Seventh Schedule deals with - 26 November 1949"
+   ],
+   "answer": 2,
+   "explanation": "Only Seventh Schedule deals with - Union, State and Concurrent Lists is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00581",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The Union and its territory - Part III, Articles 12-35",
+    "The Union and its territory - Article 24",
+    "The Union and its territory - Part VI, Articles 152-237",
+    "The Union and its territory - Part I, Articles 1-4"
+   ],
+   "answer": 3,
+   "explanation": "Only The Union and its territory - Part I, Articles 1-4 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00582",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of the emergency provisions - A Sovereign Socialist Secular Democratic Republic",
+    "Source of the emergency provisions - 11",
+    "Source of the emergency provisions - Comptroller and Auditor General",
+    "Source of the emergency provisions - Germany"
+   ],
+   "answer": 3,
+   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00583",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "The Union and its territory - Article 148",
+    "The Union and its territory - Part III, Articles 12-35",
+    "The Union and its territory - Part XVIII, Articles 352-360",
+    "The Union and its territory - Part I, Articles 1-4"
+   ],
+   "answer": 3,
+   "explanation": "Only The Union and its territory - Part I, Articles 1-4 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00584",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Source of the emergency provisions - Germany",
+    "Source of the emergency provisions - 25 years",
+    "Source of the emergency provisions - Kesavananda Bharati case (1973)",
+    "Source of the emergency provisions - Mandamus"
+   ],
+   "answer": 0,
+   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00585",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "High Courts - Article 124",
+    "High Courts - Article 21",
+    "High Courts - Article 18",
+    "High Courts - Article 214"
+   ],
+   "answer": 3,
+   "explanation": "Only High Courts - Article 214 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "indian-polity-00586",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Article 370 of the Constitution dealt with - Comptroller and Auditor General",
+    "Article 370 of the Constitution dealt with - The Supreme Court collegium",
+    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
+    "Article 370 of the Constitution dealt with - Ireland"
+   ],
+   "answer": 2,
+   "explanation": "Only Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00587",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "High Courts - Article 80",
+    "High Courts - Article 214",
+    "High Courts - Article 17",
+    "High Courts - Article 124"
+   ],
+   "answer": 1,
+   "explanation": "Only High Courts - Article 214 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00588",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Article 370 of the Constitution dealt with - 6",
+    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
+    "Article 370 of the Constitution dealt with - United States of America",
+    "Article 370 of the Constitution dealt with - 12"
+   ],
+   "answer": 1,
+   "explanation": "Only Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00589",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom - Article 356",
+    "Right to Freedom - Part XVII, Articles 343-351",
+    "Right to Freedom - Articles 19-22",
+    "Right to Freedom - Part XV, Articles 324-329"
+   ],
+   "answer": 2,
+   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00590",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First meeting of the Constituent Assembly - Official languages",
+    "First meeting of the Constituent Assembly - Kesavananda Bharati case (1973)",
+    "First meeting of the Constituent Assembly - 9 December 1946",
+    "First meeting of the Constituent Assembly - Ireland"
+   ],
+   "answer": 2,
+   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00591",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom - Articles 19-22",
+    "Right to Freedom - Article 124",
+    "Right to Freedom - Article 356",
+    "Right to Freedom - Articles 29-30"
+   ],
+   "answer": 0,
+   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00592",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First meeting of the Constituent Assembly - The President of India",
+    "First meeting of the Constituent Assembly - 26 January 1950",
+    "First meeting of the Constituent Assembly - 9 December 1946",
+    "First meeting of the Constituent Assembly - Article 112 (Annual Financial Statement)"
+   ],
+   "answer": 2,
+   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00593",
+   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
+   "options": [
+    "Advocate General of a State - Article 165",
+    "Election of the President - Article 54",
+    "Right to Freedom - Article 54",
+    "Abolition of titles - Article 18"
+   ],
+   "answer": 2,
+   "explanation": "The pair Right to Freedom - Article 54 is not correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00594",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ninth Schedule deals with - The President of India",
+    "Ninth Schedule deals with - Prohibition",
+    "Ninth Schedule deals with - Land reform laws protected from judicial review",
+    "Ninth Schedule deals with - 6 years"
+   ],
+   "answer": 2,
+   "explanation": "Only Ninth Schedule deals with - Land reform laws protected from judicial review is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00595",
+   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
+   "options": [
+    "Abolition of titles - Article 18",
+    "Union Public Service Commission - Article 315",
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Union of India consisting of States and Union Territories - Article 124"
+   ],
+   "answer": 3,
+   "explanation": "The pair Union of India consisting of States and Union Territories - Article 124 is not correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00596",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ninth Schedule deals with - Land reform laws protected from judicial review",
+    "Ninth Schedule deals with - 30 years",
+    "Ninth Schedule deals with - The President of India",
+    "Ninth Schedule deals with - The Chief Justice of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Ninth Schedule deals with - Land reform laws protected from judicial review is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00597",
+   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
+   "options": [
+    "Abolition of titles - Article 32",
+    "Prohibition of child labour in factories - Article 24",
+    "Attorney General of India - Article 76",
+    "Right to Freedom of Religion - Articles 25-28"
+   ],
+   "answer": 0,
+   "explanation": "The pair Abolition of titles - Article 32 is not correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00598",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Idea of a Constituent Assembly was first proposed by - 25",
+    "Idea of a Constituent Assembly was first proposed by - 42nd Amendment",
+    "Idea of a Constituent Assembly was first proposed by - Article 112 (Annual Financial Statement)",
+    "Idea of a Constituent Assembly was first proposed by - M. N. Roy"
+   ],
+   "answer": 3,
+   "explanation": "Only Idea of a Constituent Assembly was first proposed by - M. N. Roy is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00599",
+   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
+   "options": [
+    "Speaker and Deputy Speaker of the Lok Sabha - Part XIV, Articles 308-323",
+    "Fundamental Rights - Part III, Articles 12-35",
+    "Appointment of the Prime Minister and Council of Ministers - Article 75",
+    "Panchayats - Part IX, Articles 243-243O"
+   ],
+   "answer": 0,
+   "explanation": "The pair Speaker and Deputy Speaker of the Lok Sabha - Part XIV, Articles 308-323 is not correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "indian-polity-00600",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "Idea of a Constituent Assembly was first proposed by - 552 members",
@@ -8805,226 +9015,16 @@
    "source": "generated"
   },
   {
-   "id": "indian-polity-00587",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Municipalities - Article 54",
-    "Municipalities - Part IXA, Articles 243P-243ZG",
-    "Municipalities - Part XIV, Articles 308-323",
-    "Municipalities - Article 315"
-   ],
-   "answer": 1,
-   "explanation": "Only Municipalities - Part IXA, Articles 243P-243ZG is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00588",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Idea of a Constituent Assembly was first proposed by - Dr. B. R. Ambedkar",
-    "Idea of a Constituent Assembly was first proposed by - 30 years",
-    "Idea of a Constituent Assembly was first proposed by - M. N. Roy",
-    "Idea of a Constituent Assembly was first proposed by - The Supreme Court collegium"
-   ],
-   "answer": 2,
-   "explanation": "Only Idea of a Constituent Assembly was first proposed by - M. N. Roy is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00589",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Protection of life and personal liberty - Article 24",
-    "Protection of life and personal liberty - Article 21",
-    "Protection of life and personal liberty - Article 23",
-    "Protection of life and personal liberty - Article 32"
-   ],
-   "answer": 1,
-   "explanation": "Only Protection of life and personal liberty - Article 21 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00590",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Date the Constitution came into force - 26 January 1950",
-    "Date the Constitution came into force - United Kingdom",
-    "Date the Constitution came into force - Japan",
-    "Date the Constitution came into force - 552 members"
-   ],
-   "answer": 0,
-   "explanation": "Only Date the Constitution came into force - 26 January 1950 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00591",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Protection of life and personal liberty - Articles 25-28",
-    "Protection of life and personal liberty - Article 148",
-    "Protection of life and personal liberty - Article 315",
-    "Protection of life and personal liberty - Article 21"
-   ],
-   "answer": 3,
-   "explanation": "Only Protection of life and personal liberty - Article 21 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00592",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Date the Constitution came into force - 26 January 1950",
-    "Date the Constitution came into force - 6",
-    "Date the Constitution came into force - 25",
-    "Date the Constitution came into force - The President of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Date the Constitution came into force - 26 January 1950 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00593",
-   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
-   "options": [
-    "The State Government - Part VI, Articles 152-237",
-    "Directive Principles of State Policy - Part IV, Articles 36-51",
-    "High Courts - Articles 14-18",
-    "Right against Exploitation - Articles 23-24"
-   ],
-   "answer": 2,
-   "explanation": "The pair High Courts - Articles 14-18 is not correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00594",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of Directive Principles - 1976",
-    "Source of Directive Principles - Prohibition",
-    "Source of Directive Principles - 30 years",
-    "Source of Directive Principles - Ireland"
-   ],
-   "answer": 3,
-   "explanation": "Only Source of Directive Principles - Ireland is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00595",
-   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
-   "options": [
-    "The State Government - Part VI, Articles 152-237",
-    "Attorney General of India - Article 76",
-    "Comptroller and Auditor General of India - Part V, Articles 52-151",
-    "Supreme Court of India - Article 124"
-   ],
-   "answer": 2,
-   "explanation": "The pair Comptroller and Auditor General of India - Part V, Articles 52-151 is not correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00596",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Source of Directive Principles - 42nd Amendment",
-    "Source of Directive Principles - Cabinet Mission Plan",
-    "Source of Directive Principles - Ireland",
-    "Source of Directive Principles - Dr. Rajendra Prasad"
-   ],
-   "answer": 2,
-   "explanation": "Only Source of Directive Principles - Ireland is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00597",
-   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
-   "options": [
-    "Directive Principles of State Policy - Part IV, Articles 36-51",
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Supreme Court of India - Part I, Articles 1-4",
-    "The Union and its territory - Part I, Articles 1-4"
-   ],
-   "answer": 2,
-   "explanation": "The pair Supreme Court of India - Part I, Articles 1-4 is not correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00598",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
-    "Constituent Assembly was constituted under the - United Kingdom",
-    "Constituent Assembly was constituted under the - Canada",
-    "Constituent Assembly was constituted under the - The Supreme Court collegium"
-   ],
-   "answer": 0,
-   "explanation": "Only Constituent Assembly was constituted under the - Cabinet Mission Plan is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00599",
-   "question": "Which of the following pairs of provision and article is NOT correctly matched?",
-   "options": [
-    "The Union and its territory - Part I, Articles 1-4",
-    "Supreme Court of India - Article 124",
-    "Elections - Part XV, Articles 324-329",
-    "Election Commission of India - Articles 19-22"
-   ],
-   "answer": 3,
-   "explanation": "The pair Election Commission of India - Articles 19-22 is not correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "indian-polity-00600",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
-    "Constituent Assembly was constituted under the - United States of America",
-    "Constituent Assembly was constituted under the - 18 years",
-    "Constituent Assembly was constituted under the - 6 years"
-   ],
-   "answer": 0,
-   "explanation": "Only Constituent Assembly was constituted under the - Cabinet Mission Plan is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "indian-polity-00601",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Cultural and Educational Rights - Article 21A",
-    "Attorney General of India - Article 76",
-    "Right to Constitutional Remedies - Article 32"
+    "Appointment of the Prime Minister and Council of Ministers - Article 75",
+    "Emergency due to war or external aggression - Articles 14-18",
+    "Election Commission of India - Article 324",
+    "Services under the Union and States - Part XIV, Articles 308-323"
    ],
    "answer": 1,
-   "explanation": "The pair Cultural and Educational Rights - Article 21A is not correctly matched.",
+   "explanation": "The pair Emergency due to war or external aggression - Articles 14-18 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9033,13 +9033,13 @@
    "id": "indian-polity-00602",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The concept of Basic Structure was laid down in - 25 years",
-    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)",
-    "The concept of Basic Structure was laid down in - The Chief Justice of the concerned High Court",
-    "The concept of Basic Structure was laid down in - Ireland"
+    "The head of the Indian Republic is - Dr. B. R. Ambedkar",
+    "The head of the Indian Republic is - 30 years",
+    "The head of the Indian Republic is - The President of India",
+    "The head of the Indian Republic is - The Supreme Court collegium"
    ],
-   "answer": 1,
-   "explanation": "Only The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973) is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9048,13 +9048,13 @@
    "id": "indian-polity-00603",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Attorney General of India - Article 76",
-    "Comptroller and Auditor General of India - Article 148",
-    "Protection of life and personal liberty - Article 21",
-    "Appointment of the Chief Justice of India - Article 76"
+    "President's rule in states - Part XIV, Articles 308-323",
+    "Official language - Part XVII, Articles 343-351",
+    "Right to Constitutional Remedies - Article 32",
+    "Right to Freedom of Religion - Articles 25-28"
    ],
-   "answer": 3,
-   "explanation": "The pair Appointment of the Chief Justice of India - Article 76 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair President's rule in states - Part XIV, Articles 308-323 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9063,13 +9063,13 @@
    "id": "indian-polity-00604",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The concept of Basic Structure was laid down in - The President of India",
-    "The concept of Basic Structure was laid down in - Cabinet Mission Plan",
-    "The concept of Basic Structure was laid down in - 22",
-    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)"
+    "The head of the Indian Republic is - The President of India",
+    "The head of the Indian Republic is - United Kingdom",
+    "The head of the Indian Republic is - Japan",
+    "The head of the Indian Republic is - 552 members"
    ],
-   "answer": 3,
-   "explanation": "Only The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973) is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9078,13 +9078,13 @@
    "id": "indian-polity-00605",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Emergency due to war or external aggression - Article 21",
-    "The Union and its territory - Part I, Articles 1-4",
-    "President's rule in states - Article 356",
-    "Prohibition of child labour in factories - Article 24"
+    "Appointment of the Prime Minister and Council of Ministers - Article 75",
+    "Citizenship - Part II, Articles 5-11",
+    "Right to Equality - Articles 14-18",
+    "Right against Exploitation - Articles 29-30"
    ],
-   "answer": 0,
-   "explanation": "The pair Emergency due to war or external aggression - Article 21 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Right against Exploitation - Articles 29-30 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9093,13 +9093,13 @@
    "id": "indian-polity-00606",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The Preamble was amended in - Habeas Corpus",
-    "The Preamble was amended in - Election Commission of India",
-    "The Preamble was amended in - 1976",
-    "The Preamble was amended in - Union, State and Concurrent Lists"
+    "Who is the constitutional head of a State - The Governor",
+    "Who is the constitutional head of a State - 6",
+    "Who is the constitutional head of a State - 25",
+    "Who is the constitutional head of a State - The President of India"
    ],
-   "answer": 2,
-   "explanation": "Only The Preamble was amended in - 1976 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Who is the constitutional head of a State - The Governor is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9108,13 +9108,13 @@
    "id": "indian-polity-00607",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Prohibition of child labour in factories - Article 24",
-    "Fundamental Rights - Part III, Articles 12-35",
-    "Official language - Article 18",
-    "Citizenship - Part II, Articles 5-11"
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "The Union and its territory - Part I, Articles 1-4",
+    "Emergency due to war or external aggression - Article 352",
+    "Prohibition of child labour in factories - Part IV, Articles 36-51"
    ],
-   "answer": 2,
-   "explanation": "The pair Official language - Article 18 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Prohibition of child labour in factories - Part IV, Articles 36-51 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9123,13 +9123,13 @@
    "id": "indian-polity-00608",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The Preamble was amended in - United Kingdom",
-    "The Preamble was amended in - 1976",
-    "The Preamble was amended in - M. N. Roy",
-    "The Preamble was amended in - Mandamus"
+    "Who is the constitutional head of a State - 1976",
+    "Who is the constitutional head of a State - Prohibition",
+    "Who is the constitutional head of a State - 30 years",
+    "Who is the constitutional head of a State - The Governor"
    ],
-   "answer": 1,
-   "explanation": "Only The Preamble was amended in - 1976 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Who is the constitutional head of a State - The Governor is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9138,13 +9138,13 @@
    "id": "indian-polity-00609",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Union of India consisting of States and Union Territories - Article 356",
-    "Right to Equality - Articles 14-18",
     "Fundamental Duties - Part IVA, Article 51A",
-    "Comptroller and Auditor General of India - Article 148"
+    "Right against Exploitation - Articles 23-24",
+    "Finance Commission - Article 76",
+    "Prohibition of child labour in factories - Article 24"
    ],
-   "answer": 0,
-   "explanation": "The pair Union of India consisting of States and Union Territories - Article 356 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Finance Commission - Article 76 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9153,12 +9153,12 @@
    "id": "indian-polity-00610",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of Fundamental Rights - 26 January 1950",
-    "Source of Fundamental Rights - Parliament",
-    "Source of Fundamental Rights - United States of America",
-    "Source of Fundamental Rights - Quo Warranto"
+    "Source of Fundamental Rights - Cabinet Mission Plan",
+    "Source of Fundamental Rights - Ireland",
+    "Source of Fundamental Rights - Dr. Rajendra Prasad",
+    "Source of Fundamental Rights - United States of America"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Only Source of Fundamental Rights - United States of America is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
@@ -9168,13 +9168,13 @@
    "id": "indian-polity-00611",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Prohibition of child labour in factories - Article 24",
-    "The State Government - Part VI, Articles 152-237",
-    "Union of India consisting of States and Union Territories - Article 1",
-    "Right against Exploitation - Part II, Articles 5-11"
+    "Finance Commission - Article 280",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Prevention of human trafficking and forced labour - Article 75"
    ],
    "answer": 3,
-   "explanation": "The pair Right against Exploitation - Part II, Articles 5-11 is not correctly matched.",
+   "explanation": "The pair Prevention of human trafficking and forced labour - Article 75 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9183,12 +9183,12 @@
    "id": "indian-polity-00612",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Source of Fundamental Rights - 35 years",
+    "Source of Fundamental Rights - United Kingdom",
+    "Source of Fundamental Rights - Cabinet Mission Plan",
     "Source of Fundamental Rights - United States of America",
-    "Source of Fundamental Rights - The Chief Justice of India",
-    "Source of Fundamental Rights - Comptroller and Auditor General"
+    "Source of Fundamental Rights - The Supreme Court collegium"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Only Source of Fundamental Rights - United States of America is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
@@ -9198,13 +9198,13 @@
    "id": "indian-polity-00613",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Composition of the Lok Sabha - Article 81",
-    "Cultural and Educational Rights - Articles 29-30",
-    "The Union and its territory - Article 80",
-    "Emergency due to war or external aggression - Article 352"
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Council of Ministers to aid and advise the President - Article 74",
+    "Abolition of titles - Article 18",
+    "Appointment of the Chief Justice of India - Part IX, Articles 243-243O"
    ],
-   "answer": 2,
-   "explanation": "The pair The Union and its territory - Article 80 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Appointment of the Chief Justice of India - Part IX, Articles 243-243O is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9213,13 +9213,13 @@
    "id": "indian-polity-00614",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Rights - 6",
-    "Number of Fundamental Rights - The Lok Sabha",
-    "Number of Fundamental Rights - The Governor",
-    "Number of Fundamental Rights - A Sovereign Socialist Secular Democratic Republic"
+    "Minimum age to become a voter in India - 18 years",
+    "Minimum age to become a voter in India - United States of America",
+    "Minimum age to become a voter in India - 6 years",
+    "Minimum age to become a voter in India - Comptroller and Auditor General"
    ],
    "answer": 0,
-   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
+   "explanation": "Only Minimum age to become a voter in India - 18 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9228,13 +9228,13 @@
    "id": "indian-polity-00615",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Right to Education - Article 18",
-    "Finance Commission - Article 280",
-    "Elections - Part XV, Articles 324-329",
-    "Composition of the Lok Sabha - Article 81"
+    "Union Public Service Commission - Article 315",
+    "Official language - Article 124",
+    "Emergency due to war or external aggression - Article 352",
+    "Attorney General of India - Article 76"
    ],
-   "answer": 0,
-   "explanation": "The pair Right to Education - Article 18 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Official language - Article 124 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9243,13 +9243,13 @@
    "id": "indian-polity-00616",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Rights - Habeas Corpus",
-    "Number of Fundamental Rights - Comptroller and Auditor General",
-    "Number of Fundamental Rights - 6",
-    "Number of Fundamental Rights - The Lok Sabha"
+    "Minimum age to become a voter in India - 25 years",
+    "Minimum age to become a voter in India - 18 years",
+    "Minimum age to become a voter in India - The Chief Justice of the concerned High Court",
+    "Minimum age to become a voter in India - Ireland"
    ],
-   "answer": 2,
-   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Minimum age to become a voter in India - 18 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9258,13 +9258,13 @@
    "id": "indian-polity-00617",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Right to Constitutional Remedies - Part VI, Articles 152-237",
+    "Fundamental Rights - Part III, Articles 12-35",
     "Municipalities - Part IXA, Articles 243P-243ZG",
-    "Elections - Part XV, Articles 324-329",
-    "Financial emergency - Article 360"
+    "Council of Ministers to aid and advise the President - Article 356",
+    "Panchayats - Part IX, Articles 243-243O"
    ],
-   "answer": 0,
-   "explanation": "The pair Right to Constitutional Remedies - Part VI, Articles 152-237 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Council of Ministers to aid and advise the President - Article 356 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9273,13 +9273,13 @@
    "id": "indian-polity-00618",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which body advises the President on appointment of judges - Kesavananda Bharati case (1973)",
-    "Which body advises the President on appointment of judges - 25 years",
-    "Which body advises the President on appointment of judges - The Supreme Court collegium",
-    "Which body advises the President on appointment of judges - The Lok Sabha"
+    "Minimum age to become a member of the Rajya Sabha - The President of India",
+    "Minimum age to become a member of the Rajya Sabha - Cabinet Mission Plan",
+    "Minimum age to become a member of the Rajya Sabha - 22",
+    "Minimum age to become a member of the Rajya Sabha - 30 years"
    ],
-   "answer": 2,
-   "explanation": "Only Which body advises the President on appointment of judges - The Supreme Court collegium is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9288,13 +9288,13 @@
    "id": "indian-polity-00619",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "High Courts - Article 214",
-    "Municipalities - Article 74",
-    "Fundamental Rights - Part III, Articles 12-35",
-    "Council of Ministers to aid and advise the President - Article 74"
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Council of Ministers to aid and advise the President - Article 74",
+    "Right against Exploitation - Articles 23-24",
+    "Protection of life and personal liberty - Articles 29-30"
    ],
-   "answer": 1,
-   "explanation": "The pair Municipalities - Article 74 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Protection of life and personal liberty - Articles 29-30 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9303,13 +9303,13 @@
    "id": "indian-polity-00620",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Which body advises the President on appointment of judges - The Chief Justice of the concerned High Court",
-    "Which body advises the President on appointment of judges - The Supreme Court collegium",
-    "Which body advises the President on appointment of judges - The Prime Minister",
-    "Which body advises the President on appointment of judges - United Kingdom"
+    "Minimum age to become a member of the Rajya Sabha - Habeas Corpus",
+    "Minimum age to become a member of the Rajya Sabha - Election Commission of India",
+    "Minimum age to become a member of the Rajya Sabha - 30 years",
+    "Minimum age to become a member of the Rajya Sabha - Union, State and Concurrent Lists"
    ],
-   "answer": 1,
-   "explanation": "Only Which body advises the President on appointment of judges - The Supreme Court collegium is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9319,12 +9319,12 @@
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
     "Right to Freedom - Articles 19-22",
-    "Panchayats - Article 356",
-    "High Courts - Article 214",
-    "Elections - Part XV, Articles 324-329"
+    "Composition of the Rajya Sabha - Article 80",
+    "Elections - Article 21A",
+    "Right against Exploitation - Articles 23-24"
    ],
-   "answer": 1,
-   "explanation": "The pair Panchayats - Article 356 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Elections - Article 21A is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9333,13 +9333,13 @@
    "id": "indian-polity-00622",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The contingency fund of India is maintained by - 22",
-    "The contingency fund of India is maintained by - Prohibition",
-    "The contingency fund of India is maintained by - 1951",
-    "The contingency fund of India is maintained by - The President of India"
+    "Who administers the oath of office to the President - United Kingdom",
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Who administers the oath of office to the President - M. N. Roy",
+    "Who administers the oath of office to the President - Mandamus"
    ],
-   "answer": 3,
-   "explanation": "Only The contingency fund of India is maintained by - The President of India is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Who administers the oath of office to the President - The Chief Justice of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9348,13 +9348,13 @@
    "id": "indian-polity-00623",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Election of the President - Article 54",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Union of India consisting of States and Union Territories - Article 1",
-    "Appointment of the Prime Minister and Council of Ministers - Article 165"
+    "Advocate General of a State - Articles 14-18",
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Union Public Service Commission - Article 315",
+    "Emergency due to war or external aggression - Article 352"
    ],
-   "answer": 3,
-   "explanation": "The pair Appointment of the Prime Minister and Council of Ministers - Article 165 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Advocate General of a State - Articles 14-18 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9363,13 +9363,13 @@
    "id": "indian-polity-00624",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The contingency fund of India is maintained by - Japan",
-    "The contingency fund of India is maintained by - The President of India",
-    "The contingency fund of India is maintained by - 18 years",
-    "The contingency fund of India is maintained by - Special status of Jammu and Kashmir"
+    "Who administers the oath of office to the President - 26 January 1950",
+    "Who administers the oath of office to the President - Parliament",
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Who administers the oath of office to the President - Quo Warranto"
    ],
-   "answer": 1,
-   "explanation": "Only The contingency fund of India is maintained by - The President of India is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Who administers the oath of office to the President - The Chief Justice of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9378,13 +9378,13 @@
    "id": "indian-polity-00625",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Right to Education - Article 21A",
-    "Citizenship - Article 360",
-    "Union of India consisting of States and Union Territories - Article 1"
+    "Protection of life and personal liberty - Article 21",
+    "High Courts - Article 1",
+    "Right to Constitutional Remedies - Article 32",
+    "Official language - Part XVII, Articles 343-351"
    ],
-   "answer": 2,
-   "explanation": "The pair Citizenship - Article 360 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair High Courts - Article 1 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9393,13 +9393,13 @@
    "id": "indian-polity-00626",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Minimum age to become a member of the Lok Sabha - Japan",
-    "Minimum age to become a member of the Lok Sabha - Election Commission of India",
-    "Minimum age to become a member of the Lok Sabha - Cabinet Mission Plan",
-    "Minimum age to become a member of the Lok Sabha - 25 years"
+    "Who is the head of the Union Council of Ministers - 35 years",
+    "Who is the head of the Union Council of Ministers - The Prime Minister",
+    "Who is the head of the Union Council of Ministers - The Chief Justice of India",
+    "Who is the head of the Union Council of Ministers - Comptroller and Auditor General"
    ],
-   "answer": 3,
-   "explanation": "Only Minimum age to become a member of the Lok Sabha - 25 years is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Who is the head of the Union Council of Ministers - The Prime Minister is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9408,13 +9408,13 @@
    "id": "indian-polity-00627",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Council of Ministers to aid and advise the President - Article 214",
-    "Composition of the Lok Sabha - Article 81",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Prohibition of child labour in factories - Article 24"
+    "Abolition of untouchability - Articles 29-30",
+    "Abolition of titles - Article 18",
+    "Appointment of the Prime Minister and Council of Ministers - Article 75",
+    "Protection of life and personal liberty - Article 21"
    ],
    "answer": 0,
-   "explanation": "The pair Council of Ministers to aid and advise the President - Article 214 is not correctly matched.",
+   "explanation": "The pair Abolition of untouchability - Articles 29-30 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9423,13 +9423,13 @@
    "id": "indian-polity-00628",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Minimum age to become a member of the Lok Sabha - M. N. Roy",
-    "Minimum age to become a member of the Lok Sabha - United States of America",
-    "Minimum age to become a member of the Lok Sabha - Australia",
-    "Minimum age to become a member of the Lok Sabha - 25 years"
+    "Who is the head of the Union Council of Ministers - The Prime Minister",
+    "Who is the head of the Union Council of Ministers - The Lok Sabha",
+    "Who is the head of the Union Council of Ministers - The Governor",
+    "Who is the head of the Union Council of Ministers - A Sovereign Socialist Secular Democratic Republic"
    ],
-   "answer": 3,
-   "explanation": "Only Minimum age to become a member of the Lok Sabha - 25 years is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Who is the head of the Union Council of Ministers - The Prime Minister is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9438,13 +9438,13 @@
    "id": "indian-polity-00629",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Composition of the Rajya Sabha - Article 80",
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Abolition of untouchability - Part IXA, Articles 243P-243ZG",
-    "Services under the Union and States - Part XIV, Articles 308-323"
+    "Right to Freedom - Articles 19-22",
+    "Composition of the Lok Sabha - Article 280",
+    "Advocate General of a State - Article 165",
+    "Protection of life and personal liberty - Article 21"
    ],
-   "answer": 2,
-   "explanation": "The pair Abolition of untouchability - Part IXA, Articles 243P-243ZG is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Composition of the Lok Sabha - Article 280 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9453,13 +9453,13 @@
    "id": "indian-polity-00630",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Minimum age to become President of India - 35 years",
-    "Minimum age to become President of India - Canada",
-    "Minimum age to become President of India - Ireland",
-    "Minimum age to become President of India - 30 years"
+    "Source of the idea of the Preamble - Habeas Corpus",
+    "Source of the idea of the Preamble - Comptroller and Auditor General",
+    "Source of the idea of the Preamble - United States of America",
+    "Source of the idea of the Preamble - The Lok Sabha"
    ],
-   "answer": 0,
-   "explanation": "Only Minimum age to become President of India - 35 years is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Source of the idea of the Preamble - United States of America is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9468,13 +9468,13 @@
    "id": "indian-polity-00631",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Municipalities - Part IXA, Articles 243P-243ZG",
-    "Composition of the Rajya Sabha - Article 80",
-    "Elections - Part IVA, Article 51A",
-    "Election Commission of India - Article 324"
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Right to Freedom of Religion - Article 360",
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Protection of life and personal liberty - Article 21"
    ],
-   "answer": 2,
-   "explanation": "The pair Elections - Part IVA, Article 51A is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Right to Freedom of Religion - Article 360 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9483,13 +9483,13 @@
    "id": "indian-polity-00632",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Minimum age to become President of India - 2019",
-    "Minimum age to become President of India - The Supreme Court collegium",
-    "Minimum age to become President of India - 35 years",
-    "Minimum age to become President of India - 22"
+    "Source of the idea of the Preamble - Kesavananda Bharati case (1973)",
+    "Source of the idea of the Preamble - 25 years",
+    "Source of the idea of the Preamble - United States of America",
+    "Source of the idea of the Preamble - The Lok Sabha"
    ],
    "answer": 2,
-   "explanation": "Only Minimum age to become President of India - 35 years is correctly matched.",
+   "explanation": "Only Source of the idea of the Preamble - United States of America is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9498,13 +9498,13 @@
    "id": "indian-polity-00633",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Right to Equality - Articles 14-18",
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Right to Freedom of Religion - Articles 25-28",
-    "Advocate General of a State - Article 18"
+    "Emergency provisions - Part III, Articles 12-35",
+    "President's rule in states - Article 356",
+    "Council of Ministers to aid and advise the President - Article 74",
+    "Finance Commission - Article 280"
    ],
-   "answer": 3,
-   "explanation": "The pair Advocate General of a State - Article 18 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Emergency provisions - Part III, Articles 12-35 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9513,13 +9513,13 @@
    "id": "indian-polity-00634",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Article 370 of the Constitution dealt with - United States of America",
-    "Article 370 of the Constitution dealt with - 6 months",
-    "Article 370 of the Constitution dealt with - The Supreme Court collegium",
-    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir"
+    "Chairman of the Constituent Assembly - The Chief Justice of the concerned High Court",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Chairman of the Constituent Assembly - The Prime Minister",
+    "Chairman of the Constituent Assembly - United Kingdom"
    ],
-   "answer": 3,
-   "explanation": "Only Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9528,13 +9528,13 @@
    "id": "indian-polity-00635",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
-    "Right to Education - Article 21A",
-    "Appointment of the Chief Justice of India - Article 124",
-    "Union Public Service Commission - Article 75"
+    "Finance Commission - Article 280",
+    "Advocate General of a State - Article 165",
+    "Attorney General of India - Part XV, Articles 324-329",
+    "Municipalities - Part IXA, Articles 243P-243ZG"
    ],
-   "answer": 3,
-   "explanation": "The pair Union Public Service Commission - Article 75 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Attorney General of India - Part XV, Articles 324-329 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9543,13 +9543,13 @@
    "id": "indian-polity-00636",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Article 370 of the Constitution dealt with - Habeas Corpus",
-    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
-    "Article 370 of the Constitution dealt with - Parliament",
-    "Article 370 of the Constitution dealt with - 2019"
+    "Chairman of the Constituent Assembly - 22",
+    "Chairman of the Constituent Assembly - Prohibition",
+    "Chairman of the Constituent Assembly - 1951",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
    ],
-   "answer": 1,
-   "explanation": "Only Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9558,13 +9558,13 @@
    "id": "indian-polity-00637",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Supreme Court of India - Article 124",
-    "Municipalities - Part IXA, Articles 243P-243ZG",
-    "President's rule in states - Article 356",
-    "The Union Government - Article 18"
+    "Fundamental Duties - Article 1",
+    "The Union and its territory - Part I, Articles 1-4",
+    "Right to Freedom of Religion - Articles 25-28",
+    "Prevention of human trafficking and forced labour - Article 23"
    ],
-   "answer": 3,
-   "explanation": "The pair The Union Government - Article 18 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Fundamental Duties - Article 1 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9573,13 +9573,13 @@
    "id": "indian-polity-00638",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The word 'socialist' was added by - 42nd Amendment",
-    "The contingency fund of India is maintained by - The President of India",
-    "Minimum age to become a member of the Lok Sabha - 25",
-    "Term of a member of the Rajya Sabha - 6 years"
+    "Which writ is issued to compel performance of a public duty - Mandamus",
+    "Date the Constitution came into force - Dr. Rajendra Prasad",
+    "The First Amendment of the Constitution was made in - 1951",
+    "Jammu and Kashmir was reorganised into Union Territories in - 2019"
    ],
-   "answer": 2,
-   "explanation": "The pair Minimum age to become a member of the Lok Sabha - 25 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Date the Constitution came into force - Dr. Rajendra Prasad is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9588,13 +9588,13 @@
    "id": "indian-polity-00639",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Election of the President - Article 54",
-    "Election Commission of India - Article 324",
-    "Directive Principles of State Policy - Part IXA, Articles 243P-243ZG",
-    "The Union and its territory - Part I, Articles 1-4"
+    "Abolition of untouchability - Article 17",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "Prevention of human trafficking and forced labour - Article 23",
+    "Election Commission of India - Article 74"
    ],
-   "answer": 2,
-   "explanation": "The pair Directive Principles of State Policy - Part IXA, Articles 243P-243ZG is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Election Commission of India - Article 74 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9603,13 +9603,13 @@
    "id": "indian-polity-00640",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Number of Schedules in the Constitution - 12",
-    "Tenth Schedule deals with - Anti-defection provisions",
-    "A no-confidence motion can be moved only in - 12",
-    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court"
+    "Twelfth Schedule deals with - United States of America",
+    "Ninth Schedule deals with - Land reform laws protected from judicial review",
+    "The head of the Indian Republic is - The President of India",
+    "Number of Fundamental Rights - 6"
    ],
-   "answer": 2,
-   "explanation": "The pair A no-confidence motion can be moved only in - 12 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Twelfth Schedule deals with - United States of America is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9618,13 +9618,13 @@
    "id": "indian-polity-00641",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Right to Equality - Articles 14-18",
-    "Abolition of titles - Article 352",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "The Union and its territory - Part I, Articles 1-4"
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Right to Freedom - Articles 19-22",
+    "Fundamental Rights - Part IVA, Article 51A",
+    "Fundamental Duties - Part IVA, Article 51A"
    ],
-   "answer": 1,
-   "explanation": "The pair Abolition of titles - Article 352 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Fundamental Rights - Part IVA, Article 51A is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9633,13 +9633,13 @@
    "id": "indian-polity-00642",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the emergency provisions - Germany",
-    "Which writ is issued to release a detained person - Habeas Corpus",
-    "Source of Directive Principles - Ireland",
-    "Number of Schedules in the Constitution - 11"
+    "Number of Schedules in the Constitution - 12",
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
+    "Who conducts elections in India - 6",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
    ],
-   "answer": 3,
-   "explanation": "The pair Number of Schedules in the Constitution - 11 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Who conducts elections in India - 6 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9648,13 +9648,13 @@
    "id": "indian-polity-00643",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Financial emergency - Article 75",
+    "Cultural and Educational Rights - Part XIV, Articles 308-323",
     "Right to Freedom of Religion - Articles 25-28",
-    "President's rule in states - Article 356",
-    "Advocate General of a State - Article 165"
+    "Prohibition of child labour in factories - Article 24",
+    "Fundamental Duties - Part IVA, Article 51A"
    ],
    "answer": 0,
-   "explanation": "The pair Financial emergency - Article 75 is not correctly matched.",
+   "explanation": "The pair Cultural and Educational Rights - Part XIV, Articles 308-323 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9663,13 +9663,13 @@
    "id": "indian-polity-00644",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "The maximum gap between two sessions of Parliament is - 6 months",
-    "The Preamble was amended in - 26 November 1949",
-    "Date of adoption of the Constitution - 26 November 1949"
+    "Source of Fundamental Rights - United States of America",
+    "Term of the President of India - 5 years",
+    "Number of Parts in the Constitution (as amended) - Union, State and Concurrent Lists",
+    "The Preamble was amended in - 1976"
    ],
    "answer": 2,
-   "explanation": "The pair The Preamble was amended in - 26 November 1949 is not correctly matched.",
+   "explanation": "The pair Number of Parts in the Constitution (as amended) - Union, State and Concurrent Lists is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9678,13 +9678,13 @@
    "id": "indian-polity-00645",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "High Courts - Article 214",
     "Fundamental Duties - Part IVA, Article 51A",
-    "Composition of the Lok Sabha - Article 81",
-    "Prohibition of child labour in factories - Article 124"
+    "The State Government - Part XV, Articles 324-329",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "Municipalities - Part IXA, Articles 243P-243ZG"
    ],
-   "answer": 3,
-   "explanation": "The pair Prohibition of child labour in factories - Article 124 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair The State Government - Part XV, Articles 324-329 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9693,13 +9693,13 @@
    "id": "indian-polity-00646",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Who is the constitutional head of a State - Certiorari",
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "Minimum age to become a member of the Rajya Sabha - 30 years",
-    "Tenth Schedule deals with - Anti-defection provisions"
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Source of Directive Principles - Quo Warranto",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition"
    ],
-   "answer": 0,
-   "explanation": "The pair Who is the constitutional head of a State - Certiorari is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Source of Directive Principles - Quo Warranto is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9708,13 +9708,13 @@
    "id": "indian-polity-00647",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "President's rule in states - Article 148",
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Union of India consisting of States and Union Territories - Article 1",
-    "Right to Freedom of Religion - Articles 25-28"
+    "Prohibition of child labour in factories - Article 24",
+    "Composition of the Lok Sabha - Article 81",
+    "The Union Government - Article 75",
+    "Union Public Service Commission - Article 315"
    ],
-   "answer": 0,
-   "explanation": "The pair President's rule in states - Article 148 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The Union Government - Article 75 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9723,13 +9723,13 @@
    "id": "indian-polity-00648",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Who conducts elections in India - Prohibition",
-    "Which writ is issued to release a detained person - Habeas Corpus",
-    "Source of the Parliamentary system - United Kingdom",
-    "Maximum strength of the Rajya Sabha - 250 members"
+    "The head of the Indian Republic is - The President of India",
+    "Number of Schedules in the Constitution - Germany",
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition"
    ],
-   "answer": 0,
-   "explanation": "The pair Who conducts elections in India - Prohibition is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Number of Schedules in the Constitution - Germany is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9738,13 +9738,13 @@
    "id": "indian-polity-00649",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Union of India consisting of States and Union Territories - Article 1",
-    "President's rule in states - Article 356",
-    "Union Public Service Commission - Article 315",
-    "Prevention of human trafficking and forced labour - Part XVIII, Articles 352-360"
+    "Citizenship - Part II, Articles 5-11",
+    "Protection of life and personal liberty - Article 21",
+    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
+    "Right to Education - Article 124"
    ],
    "answer": 3,
-   "explanation": "The pair Prevention of human trafficking and forced labour - Part XVIII, Articles 352-360 is not correctly matched.",
+   "explanation": "The pair Right to Education - Article 124 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9753,13 +9753,13 @@
    "id": "indian-polity-00650",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Minimum age to become a voter in India - 18 years",
-    "Source of the emergency provisions - Germany",
-    "Minimum age to become President of India - United States of America",
+    "Who administers the oath to the Governor - 42nd Amendment",
+    "Minimum age to become a member of the Lok Sabha - 25 years",
+    "The contingency fund of India is maintained by - The President of India",
     "Source of procedure established by law - Japan"
    ],
-   "answer": 2,
-   "explanation": "The pair Minimum age to become President of India - United States of America is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Who administers the oath to the Governor - 42nd Amendment is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9768,13 +9768,13 @@
    "id": "indian-polity-00651",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Financial emergency - Article 360",
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Right to Equality - Articles 14-18",
-    "Attorney General of India - Article 21A"
+    "Fundamental Rights - Part III, Articles 12-35",
+    "Supreme Court of India - Article 356",
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Cultural and Educational Rights - Articles 29-30"
    ],
-   "answer": 3,
-   "explanation": "The pair Attorney General of India - Article 21A is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Supreme Court of India - Article 356 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9783,13 +9783,13 @@
    "id": "indian-polity-00652",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which writ questions the legality of a person's claim to an office - 552 members",
-    "Which writ is issued to release a detained person - Habeas Corpus",
-    "Who conducts elections in India - Election Commission of India",
-    "Article 370 was abrogated in - 2019"
+    "Term of the President of India - The Chief Justice of the concerned High Court",
+    "The Public Accounts Committee is a body of - Parliament",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
+    "Which writ questions the legality of a person's claim to an office - Quo Warranto"
    ],
    "answer": 0,
-   "explanation": "The pair Which writ questions the legality of a person's claim to an office - 552 members is not correctly matched.",
+   "explanation": "The pair Term of the President of India - The Chief Justice of the concerned High Court is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9798,13 +9798,13 @@
    "id": "indian-polity-00653",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
+    "Elections - Part XV, Articles 324-329",
+    "Finance Commission - Article 280",
     "Supreme Court of India - Article 124",
-    "Attorney General of India - Article 76",
-    "The State Government - Part V, Articles 52-151",
-    "Finance Commission - Article 280"
+    "Union Public Service Commission - Article 324"
    ],
-   "answer": 2,
-   "explanation": "The pair The State Government - Part V, Articles 52-151 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Union Public Service Commission - Article 324 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9813,13 +9813,13 @@
    "id": "indian-polity-00654",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Eighth Schedule deals with - Official languages",
-    "Source of amendment procedure - Ireland",
-    "Article 370 was abrogated in - 2019",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists"
+    "Which writ is issued to compel performance of a public duty - Mandamus",
+    "Which body advises the President on appointment of judges - Habeas Corpus",
+    "Source of the emergency provisions - Germany",
+    "Date the Constitution came into force - 26 January 1950"
    ],
    "answer": 1,
-   "explanation": "The pair Source of amendment procedure - Ireland is not correctly matched.",
+   "explanation": "The pair Which body advises the President on appointment of judges - Habeas Corpus is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9828,13 +9828,13 @@
    "id": "indian-polity-00655",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Services under the Union and States - Article 81",
-    "Elections - Part XV, Articles 324-329",
-    "The State Government - Part VI, Articles 152-237",
-    "Prevention of human trafficking and forced labour - Article 23"
+    "Right to Education - Article 21A",
+    "Right to Constitutional Remedies - Part I, Articles 1-4",
+    "Comptroller and Auditor General of India - Article 148",
+    "Financial emergency - Article 360"
    ],
-   "answer": 0,
-   "explanation": "The pair Services under the Union and States - Article 81 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Right to Constitutional Remedies - Part I, Articles 1-4 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9843,13 +9843,13 @@
    "id": "indian-polity-00656",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The word 'socialist' was added by - 42nd Amendment",
-    "Twelfth Schedule deals with - Canada",
-    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
-    "Minimum age to become a voter in India - 18 years"
+    "Twelfth Schedule deals with - Powers of Municipalities",
+    "The head of the Indian Republic is - The President of India",
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Source of Fundamental Rights - 6 months"
    ],
-   "answer": 1,
-   "explanation": "The pair Twelfth Schedule deals with - Canada is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Source of Fundamental Rights - 6 months is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9858,13 +9858,13 @@
    "id": "indian-polity-00657",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Election Commission of India - Article 324",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 165",
-    "Official language - Part XVII, Articles 343-351",
-    "Right to Equality - Articles 14-18"
+    "High Courts - Article 214",
+    "Emergency due to war or external aggression - Article 352",
+    "The Union and its territory - Articles 25-28",
+    "Prohibition of child labour in factories - Article 24"
    ],
-   "answer": 1,
-   "explanation": "The pair Speaker and Deputy Speaker of the Lok Sabha - Article 165 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The Union and its territory - Articles 25-28 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9873,13 +9873,13 @@
    "id": "indian-polity-00658",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "Who is the constitutional head of a State - The Governor",
     "Who conducts elections in India - Election Commission of India",
-    "Who appoints the Governor of a State - United States of America",
-    "Number of languages in the Eighth Schedule - 22",
-    "Source of Fundamental Rights - United States of America"
+    "The maximum gap between two sessions of Parliament is - Anti-defection provisions",
+    "The head of the Indian Republic is - The President of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Who appoints the Governor of a State - United States of America is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The maximum gap between two sessions of Parliament is - Anti-defection provisions is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9889,12 +9889,12 @@
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
     "Composition of the Rajya Sabha - Article 80",
-    "Right against Exploitation - Articles 23-24",
-    "Prohibition of child labour in factories - Article 24",
-    "Fundamental Duties - Articles 14-18"
+    "Comptroller and Auditor General of India - Part IVA, Article 51A",
+    "High Courts - Article 214",
+    "Elections - Part XV, Articles 324-329"
    ],
-   "answer": 3,
-   "explanation": "The pair Fundamental Duties - Articles 14-18 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Comptroller and Auditor General of India - Part IVA, Article 51A is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9903,13 +9903,13 @@
    "id": "indian-polity-00660",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the emergency provisions - Germany",
-    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
-    "Source of the idea of the Preamble - 35 years",
-    "Maximum strength of the Rajya Sabha - 250 members"
+    "Who appoints the Governor of a State - The President of India",
+    "Which writ is issued to release a detained person - United Kingdom",
+    "The head of the Indian Republic is - The President of India",
+    "Minimum age to become a voter in India - 18 years"
    ],
-   "answer": 2,
-   "explanation": "The pair Source of the idea of the Preamble - 35 years is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Which writ is issued to release a detained person - United Kingdom is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9918,13 +9918,13 @@
    "id": "indian-polity-00661",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Appointment of the Chief Justice of India - Article 124",
-    "Union of India consisting of States and Union Territories - Article 1",
-    "Speaker and Deputy Speaker of the Lok Sabha - Article 93",
-    "Election of the President - Article 280"
+    "Appointment of the Prime Minister and Council of Ministers - Articles 25-28",
+    "Fundamental Rights - Part III, Articles 12-35",
+    "Official language - Part XVII, Articles 343-351",
+    "Abolition of titles - Article 18"
    ],
-   "answer": 3,
-   "explanation": "The pair Election of the President - Article 280 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Appointment of the Prime Minister and Council of Ministers - Articles 25-28 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9933,13 +9933,13 @@
    "id": "indian-polity-00662",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Removal of the President is called - Impeachment",
-    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
-    "A no-confidence motion can be moved only in - The Lok Sabha",
-    "Tenth Schedule deals with - M. N. Roy"
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "The Preamble was amended in - 1976",
+    "The Preamble declares India to be - Japan"
    ],
    "answer": 3,
-   "explanation": "The pair Tenth Schedule deals with - M. N. Roy is not correctly matched.",
+   "explanation": "The pair The Preamble declares India to be - Japan is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9948,13 +9948,13 @@
    "id": "indian-polity-00663",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Comptroller and Auditor General of India - Article 148",
-    "Composition of the Lok Sabha - Article 21",
-    "Appointment of the Prime Minister and Council of Ministers - Article 75",
-    "Financial emergency - Article 360"
+    "Directive Principles of State Policy - Article 356",
+    "Right to Constitutional Remedies - Article 32",
+    "Right to Freedom of Religion - Articles 25-28",
+    "Municipalities - Part IXA, Articles 243P-243ZG"
    ],
-   "answer": 1,
-   "explanation": "The pair Composition of the Lok Sabha - Article 21 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Directive Principles of State Policy - Article 356 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9963,13 +9963,13 @@
    "id": "indian-polity-00664",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
-    "Source of Directive Principles - 6",
-    "Money Bill can be introduced only in - The Lok Sabha"
+    "Date of adoption of the Constitution - 26 November 1949",
+    "Chairman of the Drafting Committee - Australia",
+    "Date the Constitution came into force - 26 January 1950",
+    "The head of the Indian Republic is - The President of India"
    ],
-   "answer": 2,
-   "explanation": "The pair Source of Directive Principles - 6 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Chairman of the Drafting Committee - Australia is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -9978,13 +9978,13 @@
    "id": "indian-polity-00665",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "The Union Government - Part V, Articles 52-151",
-    "Right to Equality - Part V, Articles 52-151",
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Appointment of the Chief Justice of India - Article 124"
+    "Official language - Part XVII, Articles 343-351",
+    "Financial emergency - Article 360",
+    "Abolition of untouchability - Article 17",
+    "Election of the President - Articles 14-18"
    ],
-   "answer": 1,
-   "explanation": "The pair Right to Equality - Part V, Articles 52-151 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Election of the President - Articles 14-18 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -9993,13 +9993,13 @@
    "id": "indian-polity-00666",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "Which writ is issued to restrain an authority from acting beyond its power - Ireland",
-    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
-    "Money Bill can be introduced only in - The Lok Sabha"
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Which body advises the President on appointment of judges - The Supreme Court collegium",
+    "Which writ is issued by a higher court to a lower court to send records - 22",
+    "Number of Fundamental Rights - 6"
    ],
-   "answer": 1,
-   "explanation": "The pair Which writ is issued to restrain an authority from acting beyond its power - Ireland is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Which writ is issued by a higher court to a lower court to send records - 22 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10008,13 +10008,13 @@
    "id": "indian-polity-00667",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Finance Commission - Article 75",
-    "Election Commission of India - Article 324",
-    "Abolition of titles - Article 18"
+    "Panchayats - Part IX, Articles 243-243O",
+    "Finance Commission - Article 280",
+    "Composition of the Rajya Sabha - Article 280",
+    "Official language - Part XVII, Articles 343-351"
    ],
-   "answer": 1,
-   "explanation": "The pair Finance Commission - Article 75 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Composition of the Rajya Sabha - Article 280 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10023,13 +10023,13 @@
    "id": "indian-polity-00668",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which writ is issued to compel performance of a public duty - Mandamus",
-    "Which body advises the President on appointment of judges - 42nd Amendment",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members"
+    "Constituent Assembly was constituted under the - Certiorari",
+    "Term of the President of India - 5 years",
+    "Who is the constitutional head of a State - The Governor",
+    "Number of Parts in the Constitution (as amended) - 25"
    ],
-   "answer": 1,
-   "explanation": "The pair Which body advises the President on appointment of judges - 42nd Amendment is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Constituent Assembly was constituted under the - Certiorari is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10038,13 +10038,13 @@
    "id": "indian-polity-00669",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Fundamental Rights - Article 23",
-    "Abolition of titles - Article 18",
-    "President's rule in states - Article 356",
-    "Appointment of the Chief Justice of India - Article 124"
+    "Directive Principles of State Policy - Part IV, Articles 36-51",
+    "Attorney General of India - Article 76",
+    "Municipalities - Part VI, Articles 152-237",
+    "Elections - Part XV, Articles 324-329"
    ],
-   "answer": 0,
-   "explanation": "The pair Fundamental Rights - Article 23 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Municipalities - Part VI, Articles 152-237 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10053,13 +10053,13 @@
    "id": "indian-polity-00670",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Money Bill can be introduced only in - Dr. Rajendra Prasad",
-    "Source of the emergency provisions - Germany",
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
-    "Who administers the oath of office to the President - The Chief Justice of India"
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Source of the Parliamentary system - United Kingdom",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
+    "Chairman of the Constituent Assembly - Canada"
    ],
-   "answer": 0,
-   "explanation": "The pair Money Bill can be introduced only in - Dr. Rajendra Prasad is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Chairman of the Constituent Assembly - Canada is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10068,13 +10068,13 @@
    "id": "indian-polity-00671",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
+    "Financial emergency - Article 360",
+    "Election of the President - Article 54",
     "Prohibition of child labour in factories - Article 24",
-    "Appointment of the Chief Justice of India - Article 124",
-    "Emergency provisions - Part IVA, Article 51A",
-    "Advocate General of a State - Article 165"
+    "Panchayats - Articles 14-18"
    ],
-   "answer": 2,
-   "explanation": "The pair Emergency provisions - Part IVA, Article 51A is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Panchayats - Articles 14-18 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10083,13 +10083,13 @@
    "id": "indian-polity-00672",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the Concurrent List - Australia",
-    "Date of adoption of the Constitution - 26 November 1949",
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "Removal of the President is called - Kesavananda Bharati case (1973)"
+    "Source of Directive Principles - Ireland",
+    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
+    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
+    "Which court is the guardian of the Constitution - 6"
    ],
    "answer": 3,
-   "explanation": "The pair Removal of the President is called - Kesavananda Bharati case (1973) is not correctly matched.",
+   "explanation": "The pair Which court is the guardian of the Constitution - 6 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10098,13 +10098,13 @@
    "id": "indian-polity-00673",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "The Union Government - Part V, Articles 52-151",
-    "Protection of life and personal liberty - Article 18",
+    "Financial emergency - Article 80",
     "Official language - Part XVII, Articles 343-351",
-    "Prohibition of child labour in factories - Article 24"
+    "Municipalities - Part IXA, Articles 243P-243ZG",
+    "Union of India consisting of States and Union Territories - Article 1"
    ],
-   "answer": 1,
-   "explanation": "The pair Protection of life and personal liberty - Article 18 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Financial emergency - Article 80 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10113,13 +10113,13 @@
    "id": "indian-polity-00674",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "Twelfth Schedule deals with - Powers of Municipalities",
     "The First Amendment of the Constitution was made in - 1951",
-    "Term of a member of the Rajya Sabha - 6 years",
-    "Chairman of the Constituent Assembly - 35 years",
-    "Number of Fundamental Rights - 6"
+    "Who is called the guardian of the public purse - M. N. Roy",
+    "Minimum age to become a member of the Lok Sabha - 25 years"
    ],
    "answer": 2,
-   "explanation": "The pair Chairman of the Constituent Assembly - 35 years is not correctly matched.",
+   "explanation": "The pair Who is called the guardian of the public purse - M. N. Roy is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10128,13 +10128,13 @@
    "id": "indian-polity-00675",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Right to Constitutional Remedies - Article 32",
-    "Fundamental Duties - Part IVA, Article 51A",
-    "Right to Freedom of Religion - Article 80",
-    "Emergency due to war or external aggression - Article 352"
+    "Advocate General of a State - Article 165",
+    "Services under the Union and States - Article 124",
+    "Right to Education - Article 21A",
+    "Right against Exploitation - Articles 23-24"
    ],
-   "answer": 2,
-   "explanation": "The pair Right to Freedom of Religion - Article 80 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Services under the Union and States - Article 124 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10144,12 +10144,12 @@
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
     "Term of a member of the Rajya Sabha - 6 years",
-    "Ninth Schedule deals with - Land reform laws protected from judicial review",
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 42nd Amendment",
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan"
+    "Removal of the President is called - Impeachment",
+    "The First Amendment of the Constitution was made in - Habeas Corpus",
+    "The Public Accounts Committee is a body of - Parliament"
    ],
    "answer": 2,
-   "explanation": "The pair Maximum strength of the Lok Sabha (as provided in Article 81) - 42nd Amendment is not correctly matched.",
+   "explanation": "The pair The First Amendment of the Constitution was made in - Habeas Corpus is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10158,13 +10158,13 @@
    "id": "indian-polity-00677",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Panchayats - Part IX, Articles 243-243O",
-    "Right to Freedom - Article 165",
-    "The Union and its territory - Part I, Articles 1-4",
-    "Union Public Service Commission - Article 315"
+    "Composition of the Lok Sabha - Article 81",
+    "Election Commission of India - Article 324",
+    "Right to Freedom - Articles 19-22",
+    "Citizenship - Article 148"
    ],
-   "answer": 1,
-   "explanation": "The pair Right to Freedom - Article 165 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Citizenship - Article 148 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10173,13 +10173,13 @@
    "id": "indian-polity-00678",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Preamble was amended in - 1976",
-    "The contingency fund of India is maintained by - The President of India",
-    "Source of Directive Principles - Ireland",
-    "Term of a member of the Rajya Sabha - 5 years"
+    "Minimum age to become a member of the Rajya Sabha - 30 years",
+    "Number of Schedules in the Constitution - 12",
+    "Source of Fundamental Rights - United States of America",
+    "Source of procedure established by law - The Lok Sabha"
    ],
    "answer": 3,
-   "explanation": "The pair Term of a member of the Rajya Sabha - 5 years is not correctly matched.",
+   "explanation": "The pair Source of procedure established by law - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10188,13 +10188,13 @@
    "id": "indian-polity-00679",
    "question": "Which of the following pairs of provision and article is NOT correctly matched?",
    "options": [
-    "Protection of life and personal liberty - Article 21",
-    "Composition of the Rajya Sabha - Article 214",
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Right to Constitutional Remedies - Article 32"
+    "Election Commission of India - Article 324",
+    "Right to Equality - Article 124",
+    "Official language - Part XVII, Articles 343-351",
+    "Prevention of human trafficking and forced labour - Article 23"
    ],
    "answer": 1,
-   "explanation": "The pair Composition of the Rajya Sabha - Article 214 is not correctly matched.",
+   "explanation": "The pair Right to Equality - Article 124 is not correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -10203,13 +10203,13 @@
    "id": "indian-polity-00680",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
-    "Source of the Parliamentary system - United Kingdom",
-    "Date of adoption of the Constitution - 6",
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
+    "Tenth Schedule deals with - Anti-defection provisions",
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
+    "The Public Accounts Committee is a body of - Comptroller and Auditor General"
    ],
-   "answer": 2,
-   "explanation": "The pair Date of adoption of the Constitution - 6 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair The Public Accounts Committee is a body of - Comptroller and Auditor General is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10218,13 +10218,13 @@
    "id": "indian-polity-00681",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Seventh Schedule deals with - Union, State and Concurrent Lists",
-    "Which writ is issued to release a detained person - Habeas Corpus",
-    "Who conducts elections in India - Election Commission of India",
-    "First meeting of the Constituent Assembly - Quo Warranto"
+    "The First Amendment of the Constitution was made in - 1951",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Who appoints the Governor of a State - Cabinet Mission Plan",
+    "Term of a member of the Rajya Sabha - 6 years"
    ],
-   "answer": 3,
-   "explanation": "The pair First meeting of the Constituent Assembly - Quo Warranto is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Who appoints the Governor of a State - Cabinet Mission Plan is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10233,13 +10233,13 @@
    "id": "indian-polity-00682",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the federal structure with a strong Centre - Canada",
-    "Date the Constitution came into force - 26 January 1950",
-    "Source of Directive Principles - Ireland",
-    "Which writ is issued to release a detained person - United Kingdom"
+    "Seventh Schedule deals with - 26 November 1949",
+    "Removal of the President is called - Impeachment",
+    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
+    "Source of Directive Principles - Ireland"
    ],
-   "answer": 3,
-   "explanation": "The pair Which writ is issued to release a detained person - United Kingdom is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Seventh Schedule deals with - 26 November 1949 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10248,13 +10248,13 @@
    "id": "indian-polity-00683",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Public Accounts Committee is a body of - Parliament",
-    "Source of the federal structure with a strong Centre - 6 years",
-    "Source of Directive Principles - Ireland",
-    "Who is the head of the Union Council of Ministers - The Prime Minister"
+    "Who is the constitutional head of a State - 1951",
+    "Which writ is issued to release a detained person - Habeas Corpus",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Number of Fundamental Duties - 11"
    ],
-   "answer": 1,
-   "explanation": "The pair Source of the federal structure with a strong Centre - 6 years is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Who is the constitutional head of a State - 1951 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10263,13 +10263,13 @@
    "id": "indian-polity-00684",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Minimum age to become President of India - 35 years",
-    "Minimum age to become a member of the Lok Sabha - 25 years",
-    "Who administers the oath of office to the President - 1976",
-    "Constitutional advisor to the Constituent Assembly - B. N. Rau"
+    "Minimum age to become President of India - Land reform laws protected from judicial review",
+    "The contingency fund of India is maintained by - The President of India",
+    "Number of Fundamental Duties - 11",
+    "The maximum gap between two sessions of Parliament is - 6 months"
    ],
-   "answer": 2,
-   "explanation": "The pair Who administers the oath of office to the President - 1976 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Minimum age to become President of India - Land reform laws protected from judicial review is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10278,13 +10278,13 @@
    "id": "indian-polity-00685",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Jammu and Kashmir was reorganised into Union Territories in - 2019",
-    "Who is the constitutional head of a State - The Governor",
-    "Idea of a Constituent Assembly was first proposed by - Election Commission of India",
-    "Which writ is issued by a higher court to a lower court to send records - Certiorari"
+    "Source of the Concurrent List - Australia",
+    "Which writ is issued to restrain an authority from acting beyond its power - Prohibition",
+    "Term of a member of the Rajya Sabha - United Kingdom",
+    "The Preamble was amended in - 1976"
    ],
    "answer": 2,
-   "explanation": "The pair Idea of a Constituent Assembly was first proposed by - Election Commission of India is not correctly matched.",
+   "explanation": "The pair Term of a member of the Rajya Sabha - United Kingdom is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10293,13 +10293,13 @@
    "id": "indian-polity-00686",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "Who administers the oath to the Governor - The Lok Sabha",
-    "The head of the Indian Republic is - The President of India",
-    "Source of Directive Principles - Ireland"
+    "Number of Fundamental Duties - Comptroller and Auditor General",
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Source of the Parliamentary system - United Kingdom"
    ],
-   "answer": 1,
-   "explanation": "The pair Who administers the oath to the Governor - The Lok Sabha is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Number of Fundamental Duties - Comptroller and Auditor General is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10308,13 +10308,13 @@
    "id": "indian-polity-00687",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which court is the guardian of the Constitution - The Supreme Court of India",
-    "Which writ questions the legality of a person's claim to an office - Quo Warranto",
-    "Chairman of the Drafting Committee - Kesavananda Bharati case (1973)",
-    "Removal of the President is called - Impeachment"
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
+    "Who is called the guardian of the public purse - Comptroller and Auditor General",
+    "Who conducts elections in India - Election Commission of India",
+    "The budget is laid before Parliament under - 18 years"
    ],
-   "answer": 2,
-   "explanation": "The pair Chairman of the Drafting Committee - Kesavananda Bharati case (1973) is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair The budget is laid before Parliament under - 18 years is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10323,13 +10323,13 @@
    "id": "indian-polity-00688",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which writ is issued to compel performance of a public duty - Mandamus",
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Which body advises the President on appointment of judges - The Supreme Court collegium",
-    "Article 370 was abrogated in - 1951"
+    "Source of the federal structure with a strong Centre - Canada",
+    "Date the Constitution came into force - 26 January 1950",
+    "Source of Directive Principles - Ireland",
+    "Number of Fundamental Rights - United Kingdom"
    ],
    "answer": 3,
-   "explanation": "The pair Article 370 was abrogated in - 1951 is not correctly matched.",
+   "explanation": "The pair Number of Fundamental Rights - United Kingdom is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10338,13 +10338,13 @@
    "id": "indian-polity-00689",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Source of the Concurrent List - Germany",
-    "Minimum age to become a voter in India - 18 years",
-    "Article 370 was abrogated in - 2019"
+    "The Public Accounts Committee is a body of - Parliament",
+    "Article 370 was abrogated in - 6 years",
+    "Source of Directive Principles - Ireland",
+    "Who is the head of the Union Council of Ministers - The Prime Minister"
    ],
    "answer": 1,
-   "explanation": "The pair Source of the Concurrent List - Germany is not correctly matched.",
+   "explanation": "The pair Article 370 was abrogated in - 6 years is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10353,13 +10353,13 @@
    "id": "indian-polity-00690",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Term of a member of the Rajya Sabha - 6 years",
-    "Source of Fundamental Rights - United States of America",
-    "Jammu and Kashmir was reorganised into Union Territories in - Certiorari",
-    "Source of the Concurrent List - Australia"
+    "Minimum age to become President of India - 35 years",
+    "Minimum age to become a member of the Lok Sabha - 25 years",
+    "Money Bill can be introduced only in - 1976",
+    "Constitutional advisor to the Constituent Assembly - B. N. Rau"
    ],
    "answer": 2,
-   "explanation": "The pair Jammu and Kashmir was reorganised into Union Territories in - Certiorari is not correctly matched.",
+   "explanation": "The pair Money Bill can be introduced only in - 1976 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10368,13 +10368,13 @@
    "id": "indian-polity-00691",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Minimum age to become President of India - 35 years",
-    "The contingency fund of India is maintained by - The President of India",
-    "The concept of Basic Structure was laid down in - Canada",
-    "The maximum gap between two sessions of Parliament is - 6 months"
+    "Jammu and Kashmir was reorganised into Union Territories in - 2019",
+    "Who is the constitutional head of a State - The Governor",
+    "Source of the Concurrent List - Election Commission of India",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari"
    ],
    "answer": 2,
-   "explanation": "The pair The concept of Basic Structure was laid down in - Canada is not correctly matched.",
+   "explanation": "The pair Source of the Concurrent List - Election Commission of India is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10383,13 +10383,13 @@
    "id": "indian-polity-00692",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the Parliamentary system - United Kingdom",
-    "Which writ is issued to compel performance of a public duty - 18 years",
-    "Twelfth Schedule deals with - Powers of Municipalities",
-    "The First Amendment of the Constitution was made in - 1951"
+    "First meeting of the Constituent Assembly - 9 December 1946",
+    "Jammu and Kashmir was reorganised into Union Territories in - The Lok Sabha",
+    "The head of the Indian Republic is - The President of India",
+    "Source of Directive Principles - Ireland"
    ],
    "answer": 1,
-   "explanation": "The pair Which writ is issued to compel performance of a public duty - 18 years is not correctly matched.",
+   "explanation": "The pair Jammu and Kashmir was reorganised into Union Territories in - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10398,13 +10398,13 @@
    "id": "indian-polity-00693",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which writ is issued to compel performance of a public duty - Mandamus",
-    "Ninth Schedule deals with - 42nd Amendment",
-    "Source of Fundamental Rights - United States of America",
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
+    "Which court is the guardian of the Constitution - The Supreme Court of India",
+    "Which writ questions the legality of a person's claim to an office - Quo Warranto",
+    "Date of adoption of the Constitution - Kesavananda Bharati case (1973)",
+    "Removal of the President is called - Impeachment"
    ],
-   "answer": 1,
-   "explanation": "The pair Ninth Schedule deals with - 42nd Amendment is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Date of adoption of the Constitution - Kesavananda Bharati case (1973) is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10413,13 +10413,13 @@
    "id": "indian-polity-00694",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Number of languages in the Eighth Schedule - 22",
-    "Date the Constitution came into force - 26 January 1950",
-    "Source of Fundamental Rights - Comptroller and Auditor General",
-    "Term of a member of the Rajya Sabha - 6 years"
+    "Which writ is issued to compel performance of a public duty - Mandamus",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Which body advises the President on appointment of judges - The Supreme Court collegium",
+    "Who administers the oath of office to the President - 1951"
    ],
-   "answer": 2,
-   "explanation": "The pair Source of Fundamental Rights - Comptroller and Auditor General is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Who administers the oath of office to the President - 1951 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10428,13 +10428,13 @@
    "id": "indian-polity-00695",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The contingency fund of India is maintained by - The President of India",
-    "Who is the constitutional head of a State - The Governor",
-    "Source of the emergency provisions - 250 members",
-    "Term of a member of the Rajya Sabha - 6 years"
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Tenth Schedule deals with - Germany",
+    "Minimum age to become a voter in India - 18 years",
+    "Article 370 was abrogated in - 2019"
    ],
-   "answer": 2,
-   "explanation": "The pair Source of the emergency provisions - 250 members is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Tenth Schedule deals with - Germany is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10443,13 +10443,13 @@
    "id": "indian-polity-00696",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Number of languages in the Eighth Schedule - 22",
-    "The First Amendment of the Constitution was made in - 6 months",
-    "Source of Directive Principles - Ireland",
-    "Minimum age to become President of India - 35 years"
+    "Term of a member of the Rajya Sabha - 6 years",
+    "Source of Fundamental Rights - United States of America",
+    "A no-confidence motion can be moved only in - Certiorari",
+    "Source of the Concurrent List - Australia"
    ],
-   "answer": 1,
-   "explanation": "The pair The First Amendment of the Constitution was made in - 6 months is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair A no-confidence motion can be moved only in - Certiorari is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10458,13 +10458,13 @@
    "id": "indian-polity-00697",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Article 370 was abrogated in - 2019",
-    "Source of procedure established by law - Japan",
-    "The Preamble declares India to be - 12",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists"
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "The maximum gap between two sessions of Parliament is - 6 months",
+    "The contingency fund of India is maintained by - The President of India",
+    "Ninth Schedule deals with - Canada"
    ],
-   "answer": 2,
-   "explanation": "The pair The Preamble declares India to be - 12 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ninth Schedule deals with - Canada is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10473,13 +10473,13 @@
    "id": "indian-polity-00698",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
-    "The word 'secular' was added by - 6 years",
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Date the Constitution came into force - 26 January 1950"
+    "Twelfth Schedule deals with - Powers of Municipalities",
+    "The Preamble was amended in - 1976",
+    "Eighth Schedule deals with - Union, State and Concurrent Lists",
+    "The First Amendment of the Constitution was made in - 1951"
    ],
-   "answer": 1,
-   "explanation": "The pair The word 'secular' was added by - 6 years is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Eighth Schedule deals with - Union, State and Concurrent Lists is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10488,13 +10488,13 @@
    "id": "indian-polity-00699",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Public Accounts Committee is a body of - 25 years",
-    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General",
-    "Number of Fundamental Duties - 11"
+    "Source of the idea of the Preamble - United States of America",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Article 370 of the Constitution dealt with - 552 members",
+    "Source of Fundamental Rights - United States of America"
    ],
-   "answer": 0,
-   "explanation": "The pair The Public Accounts Committee is a body of - 25 years is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Article 370 of the Constitution dealt with - 552 members is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10503,13 +10503,13 @@
    "id": "indian-polity-00700",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Minimum age to become a member of the Rajya Sabha - The Chief Justice of India",
-    "Who is the constitutional head of a State - The Governor",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists"
+    "Date the Constitution came into force - 26 January 1950",
+    "The concept of Basic Structure was laid down in - United States of America",
+    "Which writ is issued to compel performance of a public duty - Mandamus",
+    "Number of languages in the Eighth Schedule - 22"
    ],
-   "answer": 0,
-   "explanation": "The pair Minimum age to become a member of the Rajya Sabha - The Chief Justice of India is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair The concept of Basic Structure was laid down in - United States of America is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10518,13 +10518,13 @@
    "id": "indian-polity-00701",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which body advises the President on appointment of judges - The Supreme Court collegium",
-    "Who is called the guardian of the public purse - Ireland",
-    "Minimum age to become a voter in India - 18 years",
-    "Source of the emergency provisions - Germany"
+    "First meeting of the Constituent Assembly - 11",
+    "Who is the constitutional head of a State - The Governor",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Term of a member of the Rajya Sabha - 6 years"
    ],
-   "answer": 1,
-   "explanation": "The pair Who is called the guardian of the public purse - Ireland is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair First meeting of the Constituent Assembly - 11 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10533,13 +10533,13 @@
    "id": "indian-polity-00702",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Constituent Assembly was constituted under the - 42nd Amendment",
-    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
-    "Minimum age to become President of India - 35 years",
-    "Source of the idea of the Preamble - United States of America"
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
+    "Number of languages in the Eighth Schedule - 22",
+    "Source of Directive Principles - Ireland",
+    "Which writ is issued to restrain an authority from acting beyond its power - Habeas Corpus"
    ],
-   "answer": 0,
-   "explanation": "The pair Constituent Assembly was constituted under the - 42nd Amendment is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Which writ is issued to restrain an authority from acting beyond its power - Habeas Corpus is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10548,13 +10548,13 @@
    "id": "indian-polity-00703",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
-    "Number of Parts in the Constitution (as amended) - 25",
-    "Who is the head of the Union Council of Ministers - 11",
+    "Ninth Schedule deals with - Land reform laws protected from judicial review",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 18 years",
+    "Seventh Schedule deals with - Union, State and Concurrent Lists",
     "Article 370 was abrogated in - 2019"
    ],
-   "answer": 2,
-   "explanation": "The pair Who is the head of the Union Council of Ministers - 11 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Maximum strength of the Lok Sabha (as provided in Article 81) - 18 years is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10563,13 +10563,13 @@
    "id": "indian-polity-00704",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
-    "Source of the emergency provisions - Germany",
-    "Which court is the guardian of the Constitution - The Supreme Court of India",
-    "Which writ is issued by a higher court to a lower court to send records - United States of America"
+    "Eighth Schedule deals with - Official languages",
+    "Date the Constitution came into force - 26 January 1950",
+    "Constitutional advisor to the Constituent Assembly - 2019",
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan"
    ],
-   "answer": 3,
-   "explanation": "The pair Which writ is issued by a higher court to a lower court to send records - United States of America is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Constitutional advisor to the Constituent Assembly - 2019 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10578,13 +10578,13 @@
    "id": "indian-polity-00705",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The budget is laid before Parliament under - United Kingdom",
-    "Number of languages in the Eighth Schedule - 22",
-    "The Preamble was amended in - 1976",
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic"
+    "Number of Fundamental Duties - 11",
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
+    "Removal of the President is called - 6 years",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari"
    ],
-   "answer": 0,
-   "explanation": "The pair The budget is laid before Parliament under - United Kingdom is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Removal of the President is called - 6 years is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10593,13 +10593,13 @@
    "id": "indian-polity-00706",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Minimum age to become a voter in India - Official languages",
-    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
-    "Date the Constitution came into force - 26 January 1950",
-    "The Preamble was amended in - 1976"
+    "Article 370 was abrogated in - 2019",
+    "Who is the head of the Union Council of Ministers - Certiorari",
+    "Who is the constitutional head of a State - The Governor",
+    "Who is called the guardian of the public purse - Comptroller and Auditor General"
    ],
-   "answer": 0,
-   "explanation": "The pair Minimum age to become a voter in India - Official languages is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Who is the head of the Union Council of Ministers - Certiorari is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10608,13 +10608,13 @@
    "id": "indian-polity-00707",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the idea of the Preamble - United States of America",
-    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
+    "Source of the emergency provisions - Germany",
+    "Minimum age to become a voter in India - 18 years",
     "Which writ is issued by a higher court to a lower court to send records - Certiorari",
-    "The maximum gap between two sessions of Parliament is - 1951"
+    "Idea of a Constituent Assembly was first proposed by - Germany"
    ],
    "answer": 3,
-   "explanation": "The pair The maximum gap between two sessions of Parliament is - 1951 is not correctly matched.",
+   "explanation": "The pair Idea of a Constituent Assembly was first proposed by - Germany is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10623,13 +10623,13 @@
    "id": "indian-polity-00708",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of the federal structure with a strong Centre - Canada",
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
-    "Eighth Schedule deals with - Official languages",
-    "Source of procedure established by law - The Prime Minister"
+    "Constituent Assembly was constituted under the - Cabinet Mission Plan",
+    "Minimum age to become President of India - 35 years",
+    "The word 'socialist' was added by - The Lok Sabha",
+    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir"
    ],
-   "answer": 3,
-   "explanation": "The pair Source of procedure established by law - The Prime Minister is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The word 'socialist' was added by - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10638,13 +10638,13 @@
    "id": "indian-polity-00709",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Who conducts elections in India - Election Commission of India",
-    "The contingency fund of India is maintained by - The Lok Sabha",
-    "Source of Fundamental Rights - United States of America",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists"
+    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
+    "Minimum age to become a member of the Rajya Sabha - 30 years",
+    "Maximum strength of the Rajya Sabha - The Lok Sabha",
+    "Article 370 was abrogated in - 2019"
    ],
-   "answer": 1,
-   "explanation": "The pair The contingency fund of India is maintained by - The Lok Sabha is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Maximum strength of the Rajya Sabha - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10653,13 +10653,13 @@
    "id": "indian-polity-00710",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)",
-    "Tenth Schedule deals with - Anti-defection provisions",
-    "Constitutional advisor to the Constituent Assembly - 250 members",
-    "Which writ questions the legality of a person's claim to an office - Quo Warranto"
+    "Source of the idea of the Preamble - United States of America",
+    "Source of Fundamental Rights - United States of America",
+    "Who administers the oath of office to the President - The Chief Justice of India",
+    "Source of the Parliamentary system - The Governor"
    ],
-   "answer": 2,
-   "explanation": "The pair Constitutional advisor to the Constituent Assembly - 250 members is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Source of the Parliamentary system - The Governor is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10668,13 +10668,13 @@
    "id": "indian-polity-00711",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Source of amendment procedure - South Africa",
-    "Date the Constitution came into force - The Lok Sabha",
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
-    "Term of a member of the Rajya Sabha - 6 years"
+    "The maximum gap between two sessions of Parliament is - 6 months",
+    "Number of Parts in the Constitution (as amended) - 25",
+    "The Preamble was amended in - United States of America",
+    "Source of the Parliamentary system - United Kingdom"
    ],
-   "answer": 1,
-   "explanation": "The pair Date the Constitution came into force - The Lok Sabha is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The Preamble was amended in - United States of America is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10683,13 +10683,13 @@
    "id": "indian-polity-00712",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Constitutional advisor to the Constituent Assembly - B. N. Rau",
-    "Seventh Schedule deals with - 552 members",
-    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)",
-    "Which writ is issued to compel performance of a public duty - Mandamus"
+    "Source of the federal structure with a strong Centre - 6 months",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Source of the idea of the Preamble - United States of America",
+    "Eighth Schedule deals with - Official languages"
    ],
-   "answer": 1,
-   "explanation": "The pair Seventh Schedule deals with - 552 members is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Source of the federal structure with a strong Centre - 6 months is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10698,13 +10698,13 @@
    "id": "indian-polity-00713",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Which body advises the President on appointment of judges - The Supreme Court collegium",
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Minimum age to become a member of the Lok Sabha - 25 years",
-    "Number of Fundamental Duties - United Kingdom"
+    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
+    "Source of Fundamental Rights - United States of America",
+    "The First Amendment of the Constitution was made in - 1951",
+    "Source of the idea of the Preamble - A Sovereign Socialist Secular Democratic Republic"
    ],
    "answer": 3,
-   "explanation": "The pair Number of Fundamental Duties - United Kingdom is not correctly matched.",
+   "explanation": "The pair Source of the idea of the Preamble - A Sovereign Socialist Secular Democratic Republic is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10713,13 +10713,13 @@
    "id": "indian-polity-00714",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "The contingency fund of India is maintained by - The President of India",
-    "Who is the head of the Union Council of Ministers - The Prime Minister",
-    "Number of Parts in the Constitution (as amended) - 22"
+    "Minimum age to become a member of the Lok Sabha - Special status of Jammu and Kashmir",
+    "Tenth Schedule deals with - Anti-defection provisions",
+    "Which writ is issued to release a detained person - Habeas Corpus",
+    "Who is the head of the Union Council of Ministers - The Prime Minister"
    ],
-   "answer": 3,
-   "explanation": "The pair Number of Parts in the Constitution (as amended) - 22 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Minimum age to become a member of the Lok Sabha - Special status of Jammu and Kashmir is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10728,13 +10728,13 @@
    "id": "indian-polity-00715",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Who administers the oath of office to the President - The Chief Justice of India",
-    "The head of the Indian Republic is - Powers of Municipalities",
-    "The Public Accounts Committee is a body of - Parliament",
-    "Source of the Parliamentary system - United Kingdom"
+    "Money Bill can be introduced only in - The Lok Sabha",
+    "Source of procedure established by law - Japan",
+    "Number of languages in the Eighth Schedule - 1951",
+    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)"
    ],
-   "answer": 1,
-   "explanation": "The pair The head of the Indian Republic is - Powers of Municipalities is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Number of languages in the Eighth Schedule - 1951 is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10743,13 +10743,13 @@
    "id": "indian-polity-00716",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
-    "Who is called the guardian of the public purse - Comptroller and Auditor General",
-    "Who administers the oath of office to the President - The Chief Justice of India",
-    "Eighth Schedule deals with - South Africa"
+    "The head of the Indian Republic is - The Lok Sabha",
+    "Maximum strength of the Rajya Sabha - 250 members",
+    "Who administers the oath to the Governor - The Chief Justice of the concerned High Court",
+    "Which writ is issued to compel performance of a public duty - Mandamus"
    ],
-   "answer": 3,
-   "explanation": "The pair Eighth Schedule deals with - South Africa is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair The head of the Indian Republic is - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10758,13 +10758,13 @@
    "id": "indian-polity-00717",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The word 'secular' was added by - 42nd Amendment",
+    "Minimum age to become a member of the Rajya Sabha - Powers of Municipalities",
     "Source of the emergency provisions - Germany",
-    "Source of the Concurrent List - Australia",
-    "Term of the President of India - The Supreme Court of India"
+    "A no-confidence motion can be moved only in - The Lok Sabha",
+    "Who appoints the Governor of a State - The President of India"
    ],
-   "answer": 3,
-   "explanation": "The pair Term of the President of India - The Supreme Court of India is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Minimum age to become a member of the Rajya Sabha - Powers of Municipalities is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10773,13 +10773,13 @@
    "id": "indian-polity-00718",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Number of languages in the Eighth Schedule - The Supreme Court collegium",
-    "Who conducts elections in India - Election Commission of India",
-    "Eighth Schedule deals with - Official languages",
-    "The Preamble was amended in - 1976"
+    "Source of the Concurrent List - Australia",
+    "The contingency fund of India is maintained by - B. N. Rau",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members"
    ],
-   "answer": 0,
-   "explanation": "The pair Number of languages in the Eighth Schedule - The Supreme Court collegium is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair The contingency fund of India is maintained by - B. N. Rau is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10788,13 +10788,13 @@
    "id": "indian-polity-00719",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Idea of a Constituent Assembly was first proposed by - M. N. Roy",
-    "The Public Accounts Committee is a body of - Parliament",
-    "Source of the idea of the Preamble - United States of America",
-    "Maximum strength of the Rajya Sabha - Comptroller and Auditor General"
+    "Number of languages in the Eighth Schedule - 22",
+    "Source of the Parliamentary system - United Kingdom",
+    "Source of the emergency provisions - B. N. Rau",
+    "Source of Fundamental Rights - United States of America"
    ],
-   "answer": 3,
-   "explanation": "The pair Maximum strength of the Rajya Sabha - Comptroller and Auditor General is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Source of the emergency provisions - B. N. Rau is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10803,13 +10803,13 @@
    "id": "indian-polity-00720",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Maximum strength of the Lok Sabha (as provided in Article 81) - 552 members",
-    "The word 'socialist' was added by - 42nd Amendment",
-    "Source of the Parliamentary system - 12",
-    "The concept of Basic Structure was laid down in - Kesavananda Bharati case (1973)"
+    "Which writ questions the legality of a person's claim to an office - Habeas Corpus",
+    "Term of the President of India - 5 years",
+    "Number of languages in the Eighth Schedule - 22",
+    "Who is the constitutional head of a State - The Governor"
    ],
-   "answer": 2,
-   "explanation": "The pair Source of the Parliamentary system - 12 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Which writ questions the legality of a person's claim to an office - Habeas Corpus is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10818,13 +10818,13 @@
    "id": "indian-polity-00721",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Money Bill can be introduced only in - The Lok Sabha",
-    "Article 370 of the Constitution dealt with - Official languages",
-    "Seventh Schedule deals with - Union, State and Concurrent Lists",
-    "Which writ is issued to compel performance of a public duty - Mandamus"
+    "Twelfth Schedule deals with - Powers of Municipalities",
+    "The Public Accounts Committee is a body of - Parliament",
+    "Which court is the guardian of the Constitution - The Supreme Court of India",
+    "The word 'secular' was added by - The Lok Sabha"
    ],
-   "answer": 1,
-   "explanation": "The pair Article 370 of the Constitution dealt with - Official languages is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair The word 'secular' was added by - The Lok Sabha is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10833,13 +10833,13 @@
    "id": "indian-polity-00722",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The First Amendment of the Constitution was made in - 1951",
-    "Number of languages in the Eighth Schedule - 22",
-    "The word 'socialist' was added by - The President of India",
-    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir"
+    "Source of amendment procedure - South Africa",
+    "Article 370 of the Constitution dealt with - Special status of Jammu and Kashmir",
+    "Which writ is issued to compel performance of a public duty - Dr. B. R. Ambedkar",
+    "Which writ is issued to release a detained person - Habeas Corpus"
    ],
    "answer": 2,
-   "explanation": "The pair The word 'socialist' was added by - The President of India is not correctly matched.",
+   "explanation": "The pair Which writ is issued to compel performance of a public duty - Dr. B. R. Ambedkar is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10848,13 +10848,13 @@
    "id": "indian-polity-00723",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The budget is laid before Parliament under - Article 112 (Annual Financial Statement)",
-    "Twelfth Schedule deals with - Powers of Municipalities",
-    "Removal of the President is called - Impeachment",
-    "Which court is the guardian of the Constitution - Land reform laws protected from judicial review"
+    "Source of amendment procedure - The Supreme Court collegium",
+    "The First Amendment of the Constitution was made in - 1951",
+    "The word 'secular' was added by - 42nd Amendment",
+    "Tenth Schedule deals with - Anti-defection provisions"
    ],
-   "answer": 3,
-   "explanation": "The pair Which court is the guardian of the Constitution - Land reform laws protected from judicial review is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Source of amendment procedure - The Supreme Court collegium is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -10863,13 +10863,13 @@
    "id": "indian-polity-00724",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "The Public Accounts Committee is a body of - Parliament",
-    "Number of Fundamental Rights - Dr. B. R. Ambedkar",
     "Article 370 was abrogated in - 2019",
-    "Idea of a Constituent Assembly was first proposed by - M. N. Roy"
+    "Minimum age to become a voter in India - Habeas Corpus",
+    "The Preamble was amended in - 1976",
+    "Which body advises the President on appointment of judges - The Supreme Court collegium"
    ],
    "answer": 1,
-   "explanation": "The pair Number of Fundamental Rights - Dr. B. R. Ambedkar is not correctly matched.",
+   "explanation": "The pair Minimum age to become a voter in India - Habeas Corpus is not correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"

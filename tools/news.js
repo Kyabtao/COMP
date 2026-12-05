@@ -28,8 +28,11 @@ const { CATEGORIES } = require("./core/spec");
 const { assertQuestion, questionErrors } = require("./core/question-schema");
 const { CURATED_NEWS_MCQS, NEWS_GROUPS } = require("./data/news-competition");
 const { SUBJECT_GROUPS, SUBJECT_TABLE_SPECS } = require("./data/subject-competition");
+const {
+  norm, stemOf, keyOf, seedFor, todayUTC, dailyDir, dailyFilePath, writeDailyFile, readBuiltBankState
+} = require("./core/daily-utils");
 
-const DAILY_DIR = process.env.DAILY_DIR || path.join(__dirname, "daily");
+const DAILY_DIR = dailyDir();
 const DEFAULT_COUNT = 100;
 const MAX_COUNT = 500;
 const VALID_SLUGS = new Set(CATEGORIES.map((c) => c.slug).filter((s) => s !== "gk-misc"));
@@ -218,21 +221,6 @@ const NEWS_SOURCES = [
   }
 ];
 
-const norm = (s) => String(s == null ? "" : s).toLowerCase().replace(/\s+/g, " ").trim();
-const stemOf = (question) => norm(question);
-const keyOf = (question, options) =>
-  norm(question) + "|" + norm((options || []).slice().sort().join("~"));
-
-/** FNV-1a hash: stable uint32 seed from any string. */
-function seedFor(text) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < text.length; i++) {
-    h ^= text.charCodeAt(i);
-    h = Math.imul(h, 0x01000193);
-  }
-  return h >>> 0;
-}
-
 /** Decode HTML entities and strip markup tags from RSS/Atom/JSON strings. */
 function cleanHtml(input) {
   if (input == null) return "";
@@ -339,7 +327,7 @@ function parseEmbeddedMcqs(rawText, defaultCategory, sourceName) {
     .replace(/<br\s*\/?>/gi, "\n")
     .replace(/<\/(p|div|li|h\d)>/gi, "\n")
     .replace(/<[^>]+>/g, " ");
-  const blockRe = /(?:^|\n)\s*(?:Q(?:\d+)?[\.\)\:]|\d+[\.\)])\s*([^\n\?]+\?)[\s\S]*?(?:\(?[A1][\.\)]\s*([^\n\(]+))\s*(?:\(?[B2][\.\)]\s*([^\n\(]+))\s*(?:\(?[C3][\.\)]\s*([^\n\(]+))\s*(?:\(?[D4][\.\)]\s*([^\n\(]+))\s*(?:Answer|Ans|Correct(?:\s+Answer)?)[\s\:\-]*([A-D1-4])(?:[\s\S]*?(?:Explanation|Solution|Note)[\s\:\-]*([^\n]+))?/gi;
+  const blockRe = /(?:^|\n)\s*(?:Q(?:\d+)?[\.\)\:]|\d+[\.\)])\s*([^\n\?]+\?)[\s\S]*?(?:\(?[A1][\.\)]\s*([^\n\(]+))\s*(?:\(?[B2][\.\)]\s*([^\n\(]+))\s*(?:\(?[C3][\.\)]\s*([^\n\(]+))\s*(?:\(?[D4][\.\)]\s*([^\n\(]+))\s*(?:Answer|Ans|Correct(?:\s+Answer)?)[\s\:\-]*([A-D1-4])(?:(?:[ \t]*\r?\n(?!\s*(?:Q(?:\d+)?[\.\)\:]|\d+[\.\)])))*[ \t]*(?:Explanation|Solution|Note)[\s\:\-]*([^\n]+))?/gi;
   let m;
   while ((m = blockRe.exec(text)) !== null) {
     const question = cleanHtml(m[1]);
@@ -419,13 +407,15 @@ function parseXmlFeed(xmlText, options) {
       : art.summary;
     if (shortSummary.toLowerCase().includes(art.title.toLowerCase().slice(0, 25))) {
       // Avoid giving away the exact headline inside the question stem
+      continue;
     }
     const built = buildOptions(rand, art.title, headlinePool, 4);
     if (!built) continue;
     const stem = 'Which current affairs development was reported regarding: "' + shortSummary + '"?';
     const explanation = art.title + " — " + shortSummary + (art.pubDate ? " (" + sourceName + ", " + art.pubDate + ")." : " (" + sourceName + ").");
+    const category = inferCategory(art.title + " " + shortSummary + " " + (art.catHint || ""), defaultCategory);
     const candidate = {
-      category: "current-affairs",
+      category,
       question: stem,
       options: built.opts,
       answer: built.ans,
@@ -449,6 +439,9 @@ function parseJsonFeed(data, options) {
   const sourceName = opts.sourceName || "Competition Feed";
   const rand = new Rand(seedFor("json:" + sourceName + ":" + (opts.dateStr || "")));
   const parsed = typeof data === "string" ? JSON.parse(data) : data;
+  if (parsed && typeof parsed === "object" && "response_code" in parsed && parsed.response_code !== 0) {
+    return [];
+  }
   const list = Array.isArray(parsed)
     ? parsed
     : Array.isArray(parsed && parsed.questions)
@@ -570,7 +563,7 @@ function buildPoolFromNewsData(dateStr, includeTableFallback) {
     const groupItems = [];
     const forms = group.forms.slice();
     // Add a reverse-lookup competition form when rows have distinct subjects in col 0 and descriptions in col 1
-    if (rows.length >= 6 && rows[0].length >= 3) {
+    if (rows.length >= 6 && rows[0].length >= 3 && !forms.some((fm) => fm.a === 0)) {
       forms.push({
         q: 'In the context of ' + group.topic + ', which of the following corresponds to: "{1}"?',
         a: 0,
@@ -578,13 +571,22 @@ function buildPoolFromNewsData(dateStr, includeTableFallback) {
       });
     }
     forms.forEach((form, fi) => {
+      const validByPrompt = new Map();
+      for (const r of rows) {
+        const pk = form.q.replace(/\{(\d+)\}/g, (_, col) => txt(r[Number(col)])).toLowerCase();
+        const pv = txt(r[form.a]).toLowerCase();
+        if (!pk || !pv) continue;
+        if (!validByPrompt.has(pk)) validByPrompt.set(pk, new Set());
+        validByPrompt.get(pk).add(pv);
+      }
       const candidates = rows.map((r) => txt(r[form.a]));
       const rowOrder = gRand.shuffle(rows.map((_, idx) => idx));
       rowOrder.forEach((ri) => {
         const row = rows[ri];
         const qText = form.q.replace(/\{(\d+)\}/g, (_, col) => txt(row[Number(col)]));
         const answerText = txt(row[form.a]);
-        const built = buildOptions(gRand, answerText, candidates, 4);
+        const valids = validByPrompt.get(qText.toLowerCase()) || new Set();
+        const built = buildOptions(gRand, answerText, candidates.filter((c) => !valids.has(c.toLowerCase())), 4);
         if (!built) return;
         const expText = form.exp.replace(/\{(\d+)\}/g, (_, col) => txt(row[Number(col)]));
         const cat = fi % 2 === 1 && group.secondaryCategory && VALID_SLUGS.has(group.secondaryCategory)
@@ -613,6 +615,14 @@ function buildPoolFromNewsData(dateStr, includeTableFallback) {
       if (rows.length < 4) return;
       const specItems = [];
       (subSpec.forms || []).forEach((form) => {
+        const validByPrompt = new Map();
+        for (const r of rows) {
+          const pk = form.q.replace(/\{(\d+)\}/g, (_, col) => txt(r[Number(col)])).toLowerCase();
+          const pv = txt(r[form.a]).toLowerCase();
+          if (!pk || !pv) continue;
+          if (!validByPrompt.has(pk)) validByPrompt.set(pk, new Set());
+          validByPrompt.get(pk).add(pv);
+        }
         const candidates = rows.map((r) => txt(r[form.a])).filter(Boolean);
         const rowOrder = sRand.shuffle(rows.map((_, idx) => idx));
         rowOrder.forEach((ri) => {
@@ -620,7 +630,8 @@ function buildPoolFromNewsData(dateStr, includeTableFallback) {
           const qText = form.q.replace(/\{(\d+)\}/g, (_, col) => txt(row[Number(col)]));
           const answerText = txt(row[form.a]);
           if (!qText || !answerText) return;
-          const built = buildOptions(sRand, answerText, candidates, 4);
+          const valids = validByPrompt.get(qText.toLowerCase()) || new Set();
+          const built = buildOptions(sRand, answerText, candidates.filter((c) => !valids.has(c.toLowerCase())), 4);
           if (!built) return;
           const expText = (form.exp || "{0} — {1}.").replace(/\{(\d+)\}/g, (_, col) => txt(row[Number(col)]));
           const item = {
@@ -683,30 +694,10 @@ function buildPoolFromNewsData(dateStr, includeTableFallback) {
  * built bank and stored daily files so no question is ever repeated.
  */
 function publishedBankState(dir) {
-  const keys = new Set();
-  const stems = new Set();
-  const manifestFile = path.join(__dirname, "categories", "index.js");
-  let complete = true;
-
-  if (fs.existsSync(manifestFile)) {
-    try {
-      const manifest = require(manifestFile);
-      for (const entry of manifest) {
-        const file = path.join(__dirname, "categories", entry.file + ".js");
-        try {
-          const data = require(file);
-          for (const q of data.questions || []) {
-            keys.add(keyOf(q.question, q.options));
-            stems.add(stemOf(q.question));
-          }
-        } catch (_) {
-          complete = false;
-        }
-      }
-    } catch (_) {
-      complete = false;
-    }
-  }
+  const state = readBuiltBankState();
+  const keys = state.keys;
+  const stems = state.stems;
+  const complete = state.complete;
 
   const target = dir || DAILY_DIR;
   if (fs.existsSync(target)) {
@@ -879,29 +870,50 @@ async function fetchLiveQuestions(options) {
       }
     }
   } else {
-    targets.push(...NEWS_SOURCES);
+    // Rotate one OpenTDB category per date so default runs stay well within OpenTDB's 1 req / 5s limit
+    const nonTdb = NEWS_SOURCES.filter((s) => s.format !== "opentdb");
+    const tdb = NEWS_SOURCES.filter((s) => s.format === "opentdb");
+    targets.push(...nonTdb);
+    if (tdb.length) {
+      const idx = opts.dateStr ? seedFor(opts.dateStr) % tdb.length : 0;
+      targets.push(tdb[idx]);
+    }
   }
 
   const timeoutMs = opts.timeoutMs || 2500;
-  const results = await Promise.allSettled(
-    targets.map(async (target) => {
-      const res = await fetch(target.url, {
-        signal: AbortSignal.timeout(timeoutMs),
-        headers: {
-          "User-Agent": "ExamSathi-QuestionBank-Updater/1.0",
-          Accept: "application/rss+xml, application/xml, application/atom+xml, application/json, text/xml, */*"
-        }
-      });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      const body = await res.text();
-      const parsed = parseFeedContent(body, {
-        category: target.category,
-        sourceName: target.name,
-        dateStr: opts.dateStr
-      });
-      return { source: target.id, name: target.name, questions: parsed };
-    })
-  );
+  const fetchOne = async (target) => {
+    const res = await fetch(target.url, {
+      signal: AbortSignal.timeout(timeoutMs),
+      headers: {
+        "User-Agent": "ExamSathi-QuestionBank-Updater/1.0",
+        Accept: "application/rss+xml, application/xml, application/atom+xml, application/json, text/xml, */*"
+      }
+    });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const body = await res.text();
+    const parsed = parseFeedContent(body, {
+      category: target.category,
+      sourceName: target.name,
+      dateStr: opts.dateStr
+    });
+    return { source: target.id, name: target.name, questions: parsed };
+  };
+
+  const parallelTargets = targets.filter((t) => t.format !== "opentdb");
+  const openTdbTargets = targets.filter((t) => t.format === "opentdb");
+
+  const results = await Promise.allSettled(parallelTargets.map(fetchOne));
+
+  for (let ti = 0; ti < openTdbTargets.length; ti++) {
+    if (ti > 0) await new Promise((r) => setTimeout(r, opts.openTdbDelayMs === undefined ? 5100 : opts.openTdbDelayMs));
+    try {
+      const value = await fetchOne(openTdbTargets[ti]);
+      results.push({ status: "fulfilled", value });
+    } catch (err) {
+      results.push({ status: "rejected", reason: err });
+      if (/429/.test(String(err && err.message))) break;
+    }
+  }
 
   const questions = [];
   const fetchedSources = [];
@@ -915,32 +927,11 @@ async function fetchLiveQuestions(options) {
 }
 
 function dailyFile(dateStr, dir) {
-  return path.join(dir || DAILY_DIR, dateStr + ".js");
+  return dailyFilePath(dateStr, dir || DAILY_DIR);
 }
 
 function saveNewsDaily(payload, dir) {
-  const target = dir || DAILY_DIR;
-  fs.mkdirSync(target, { recursive: true });
-  const file = dailyFile(payload.date, target);
-  const body = [
-    '"use strict";',
-    "/** Daily questions for " + payload.date + " — generated by tools/news.js. Do not edit by hand. */",
-    "(function () {",
-    "  var data = " + JSON.stringify(payload, null, 2) + ";",
-    "  if (typeof module !== \"undefined\" && module.exports) module.exports = data;",
-    "  if (typeof window !== \"undefined\") {",
-    "    window.QBANK_DAILY_SETS = window.QBANK_DAILY_SETS || {};",
-    "    window.QBANK_DAILY_SETS[data.date] = data;",
-    "  }",
-    "})();",
-    ""
-  ].join("\n");
-  fs.writeFileSync(file, body);
-  return file;
-}
-
-function todayUTC() {
-  return new Date().toISOString().slice(0, 10);
+  return writeDailyFile(payload, dir || DAILY_DIR, "tools/news.js");
 }
 
 function publishToBank() {
@@ -1049,10 +1040,10 @@ async function main(argv) {
       }
       return;
     }
-    if (opts.append) {
+    if (opts.append && !opts.force) {
       const existing = require(file);
       existingQuestions = Array.isArray(existing.questions) ? existing.questions : [];
-      if (existingQuestions.length >= opts.count && !opts.force) {
+      if (existingQuestions.length >= opts.count) {
         console.log("Daily file for " + opts.date + " already holds " + existingQuestions.length + " questions.");
         if (opts.build && !opts.dryRun) publishToBank();
         return;

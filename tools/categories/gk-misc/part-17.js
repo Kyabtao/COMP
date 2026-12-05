@@ -20,76 +20,76 @@
  "questions": [
   {
    "id": "gk-misc-p17-0001",
-   "question": "To which category of elements does Potassium belong?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alkaline earth metal",
-    "Post-transition metal",
-    "Transition metal",
-    "Alkali metal"
+    "To put a spoke in one's wheel - Speak plainly",
+    "To put a spoke in one's wheel - To obstruct a plan",
+    "To put a spoke in one's wheel - Solve a difficult problem",
+    "To put a spoke in one's wheel - A controversial issue"
    ],
-   "answer": 3,
-   "explanation": "Potassium is classified as a Alkali metal.",
-   "topic": "Periodic Table",
+   "answer": 1,
+   "explanation": "Only To put a spoke in one's wheel - To obstruct a plan is correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0002",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "World Nature Conservation Day - 28 July",
-    "Children's Day (India) - 14 November",
-    "World Polio Day - 17 November",
-    "World Hypertension Day - 17 May"
+    "A place where money is coined - Inimitable",
+    "A place where birds are kept - Aviary",
+    "Government by a king or queen - Monarchy",
+    "Something that lasts for a very short time - Ephemeral"
    ],
-   "answer": 2,
-   "explanation": "The pair World Polio Day - 17 November is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 0,
+   "explanation": "The pair A place where money is coined - Inimitable is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0003",
-   "question": "Describe is a synonym of which of the following words?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Innate",
-    "Tenacious",
-    "Delineate",
-    "Hypocrisy"
+    "LEO - Krishi Vigyan Kendra",
+    "LEO - Low Earth Orbit",
+    "LEO - Food Safety and Standards Authority of India",
+    "LEO - Border Security Force"
    ],
-   "answer": 2,
-   "explanation": "Describe is a synonym of Delineate.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 1,
+   "explanation": "Only LEO - Low Earth Orbit is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0004",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "The currency Won is used in which country?",
    "options": [
-    "Exonerate - Pessimistic",
-    "Exonerate - Blame",
-    "Exonerate - Strengthen",
-    "Exonerate - Rare"
+    "Serbia",
+    "Sri Lanka",
+    "North Korea",
+    "Jamaica"
    ],
-   "answer": 1,
-   "explanation": "Only Exonerate - Blame is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "Won is the currency of North Korea.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0005",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Bring to book - Confess fully",
-    "Bring to book - Punish",
-    "Bring to book - Something easily understood",
-    "Bring to book - Be ruined"
+    "10 - K",
+    "10 - Pa",
+    "10 - Ne",
+    "10 - Xe"
    ],
-   "answer": 1,
-   "explanation": "Only Bring to book - Punish is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 2,
+   "explanation": "Only 10 - Ne is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -97,14 +97,14 @@
    "id": "gk-misc-p17-0006",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "An imaginary place where everything is bad - Inaudible",
-    "An imaginary place where everything is bad - Misanthrope",
-    "An imaginary place where everything is bad - Cobbler",
-    "An imaginary place where everything is bad - Dystopia"
+    "Insolent - Rude",
+    "Insolent - Relieve",
+    "Insolent - Subservient",
+    "Insolent - Difficult"
    ],
-   "answer": 3,
-   "explanation": "Only An imaginary place where everything is bad - Dystopia is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 0,
+   "explanation": "Only Insolent - Rude is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -112,104 +112,104 @@
    "id": "gk-misc-p17-0007",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Threshold - Labratory",
-    "Threshold - Restaurent",
-    "Threshold - Arguement",
-    "Threshold - Threshhold"
+    "Predicament - Solution",
+    "Predicament - Active",
+    "Predicament - Steady",
+    "Predicament - Wealthy"
    ],
-   "answer": 3,
-   "explanation": "Only Threshold - Threshhold is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only Predicament - Solution is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0008",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "EMF - Shanghai Cooperation Organisation",
-    "EMF - Sports Authority of India",
-    "EMF - Electromotive Force",
-    "EMF - Polar Satellite Launch Vehicle"
+    "Laugh in one's sleeve - To shift responsibility",
+    "Feather one's nest - Make money selfishly",
+    "An open book - Something easily understood",
+    "In hot water - In trouble"
    ],
-   "answer": 2,
-   "explanation": "Only EMF - Electromotive Force is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "The pair Laugh in one's sleeve - To shift responsibility is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0009",
-   "question": "The currency Canadian Dollar is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Armenia",
-    "Japan",
-    "Canada",
-    "Ghana"
+    "A person who abstains from eating meat - Disinfectant",
+    "One who cannot be heard - Inaudible",
+    "A place where ships are repaired - Dockyard",
+    "A person employed to drive a car - Chauffeur"
    ],
-   "answer": 2,
-   "explanation": "Canadian Dollar is the currency of Canada.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 0,
+   "explanation": "The pair A person who abstains from eating meat - Disinfectant is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0010",
-   "question": "To which category of elements does Fluorine belong?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Halogen",
-    "Non-metal",
-    "Transition metal",
-    "Actinide"
+    "LEO - Direct Current",
+    "LEO - Low Earth Orbit",
+    "LEO - Punjab National Bank",
+    "LEO - National Payments Corporation of India"
    ],
-   "answer": 0,
-   "explanation": "Fluorine is classified as a Halogen.",
-   "topic": "Periodic Table",
+   "answer": 1,
+   "explanation": "Only LEO - Low Earth Orbit is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0011",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "The currency Kenyan Shilling is used in which country?",
    "options": [
-    "World Tourism Day - 27 September",
-    "Independence Day (India) - 15 August",
-    "World Radiography Day - 8 November",
-    "World Students' Day - 14 November"
+    "Japan",
+    "Kenya",
+    "Vatican City",
+    "Tonga"
    ],
-   "answer": 3,
-   "explanation": "The pair World Students' Day - 14 November is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 1,
+   "explanation": "Kenyan Shilling is the currency of Kenya.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0012",
-   "question": "Disagreement is a synonym of which of the following words?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Staunch",
-    "Dissent",
-    "Levity",
-    "Deference"
+    "103 - Ca",
+    "103 - Lr",
+    "103 - Sg",
+    "103 - Rb"
    ],
    "answer": 1,
-   "explanation": "Disagreement is a synonym of Dissent.",
-   "topic": "Synonyms",
-   "level": 2,
+   "explanation": "Only 103 - Lr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0013",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Penitent - Independent",
-    "Penitent - Unrepentant",
-    "Penitent - Original",
-    "Penitent - Hopeful"
+    "Apathy - Extravagant",
+    "Apathy - Learned",
+    "Apathy - Indifference",
+    "Apathy - Relieve"
    ],
-   "answer": 1,
-   "explanation": "Only Penitent - Unrepentant is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "Only Apathy - Indifference is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -217,44 +217,44 @@
    "id": "gk-misc-p17-0014",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Bring to book - Extremely happy",
-    "Bring to book - A narrow escape",
-    "Bring to book - Of the required standard",
-    "Bring to book - Punish"
+    "Futile - Rigid",
+    "Futile - Fruitful",
+    "Futile - Rare",
+    "Futile - Generosity"
    ],
-   "answer": 3,
-   "explanation": "Only Bring to book - Punish is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 1,
+   "explanation": "Only Futile - Fruitful is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0015",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who does not believe in God - Somniloquist",
-    "One who does not believe in God - Atheist",
-    "One who does not believe in God - Centenarian",
-    "One who does not believe in God - Mobocracy"
+    "Burn the midnight oil - Study or work late into the night",
+    "At the drop of a hat - Immediately",
+    "Green horn - A railway engine",
+    "To show the door - To ask someone to leave"
    ],
-   "answer": 1,
-   "explanation": "Only One who does not believe in God - Atheist is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 2,
+   "explanation": "The pair Green horn - A railway engine is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0016",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Transferring - Irresistable",
-    "Transferring - Convinient",
-    "Transferring - Suprise",
-    "Transferring - Transfering"
+    "A person who takes care of books in a library - Numismatist",
+    "A person who makes pots - Potter",
+    "A person who has just started learning something - Beginner",
+    "A place where animals are kept - Zoo"
    ],
-   "answer": 3,
-   "explanation": "Only Transferring - Transfering is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "The pair A person who takes care of books in a library - Numismatist is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
@@ -262,254 +262,254 @@
    "id": "gk-misc-p17-0017",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "RNA - Net Asset Value",
-    "RNA - Ribonucleic Acid",
-    "RNA - World Anti-Doping Agency",
-    "RNA - Asian Infrastructure Investment Bank"
+    "UNEP - Net National Product",
+    "UNEP - Asian Development Bank",
+    "UNEP - United Nations Environment Programme",
+    "UNEP - Out Patient Department"
    ],
-   "answer": 1,
-   "explanation": "Only RNA - Ribonucleic Acid is correctly matched.",
+   "answer": 2,
+   "explanation": "Only UNEP - United Nations Environment Programme is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0018",
-   "question": "The currency Dong is used in which country?",
+   "question": "The currency Peso is used in which country?",
    "options": [
-    "Liechtenstein",
-    "Chad",
-    "Venezuela",
-    "Vietnam"
+    "Philippines",
+    "Serbia",
+    "Brunei",
+    "Benin"
    ],
-   "answer": 3,
-   "explanation": "Dong is the currency of Vietnam.",
+   "answer": 0,
+   "explanation": "Peso is the currency of Philippines.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0019",
-   "question": "To which category of elements does Rhodium belong?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Alkaline earth metal",
-    "Metalloid",
-    "Noble gas",
-    "Transition metal"
+    "103 - I",
+    "103 - Bi",
+    "103 - Lr",
+    "103 - C"
    ],
-   "answer": 3,
-   "explanation": "Rhodium is classified as a Transition metal.",
+   "answer": 2,
+   "explanation": "Only 103 - Lr is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0020",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "World Diabetes Day - 14 November",
-    "World Kindness Day - 13 November",
-    "International Migrants Day - 14 December",
-    "World No Tobacco Day - 31 May"
+    "Apathy - Dilemma",
+    "Apathy - Diligent",
+    "Apathy - Strict",
+    "Apathy - Indifference"
    ],
-   "answer": 2,
-   "explanation": "The pair International Migrants Day - 14 December is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 3,
+   "explanation": "Only Apathy - Indifference is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0021",
-   "question": "Sensible is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Hostile",
-    "Augment",
-    "Judicious",
-    "Abundant"
+    "Futile - Fruitful",
+    "Futile - Stabilise",
+    "Futile - Favourable",
+    "Futile - Praise"
    ],
-   "answer": 2,
-   "explanation": "Sensible is a synonym of Judicious.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "Only Futile - Fruitful is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0022",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Penitent - Sorrowful",
-    "Penitent - Temporary",
-    "Penitent - Alert",
-    "Penitent - Unrepentant"
+    "A bolt from the blue - An unexpected event",
+    "Pull the wool over one's eyes - Deceive",
+    "Upset the apple cart - Be the dominant person",
+    "At sixes and sevens - In disorder"
    ],
-   "answer": 3,
-   "explanation": "Only Penitent - Unrepentant is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "The pair Upset the apple cart - Be the dominant person is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0023",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "At the eleventh hour - Make every effort",
-    "At the eleventh hour - Deceive",
-    "At the eleventh hour - At the last moment",
-    "At the eleventh hour - Do a pointless thing"
+    "Something that cannot be eaten - Inedible",
+    "One who is unable to pay his debts - Insolvent",
+    "One who loves books - Bibliophile",
+    "A person who is a source of annoyance - Amphibians"
    ],
-   "answer": 2,
-   "explanation": "Only At the eleventh hour - At the last moment is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 3,
+   "explanation": "The pair A person who is a source of annoyance - Amphibians is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0024",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who does not believe in God - Atheist",
-    "One who does not believe in God - Extempore",
-    "One who does not believe in God - Omnipresent",
-    "One who does not believe in God - Drunkard"
-   ],
-   "answer": 0,
-   "explanation": "Only One who does not believe in God - Atheist is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0025",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Transferring - Transfering",
-    "Transferring - Parliment",
-    "Transferring - Correspondance",
-    "Transferring - Personel"
-   ],
-   "answer": 0,
-   "explanation": "Only Transferring - Transfering is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0026",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "RNA - Deoxyribonucleic Acid",
-    "RNA - Ribonucleic Acid",
-    "RNA - Electrocardiogram",
-    "RNA - Gross National Product"
+    "UNEP - Airborne Warning and Control System",
+    "UNEP - United Nations Environment Programme",
+    "UNEP - National Council of Educational Research and Training",
+    "UNEP - Out Patient Department"
    ],
    "answer": 1,
-   "explanation": "Only RNA - Ribonucleic Acid is correctly matched.",
+   "explanation": "Only UNEP - United Nations Environment Programme is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0027",
-   "question": "The currency Kuwaiti Dinar is used in which country?",
+   "id": "gk-misc-p17-0025",
+   "question": "The currency Kip is used in which country?",
    "options": [
-    "Kuwait",
-    "Indonesia",
-    "Lithuania",
-    "South Korea"
+    "Laos",
+    "Mali",
+    "Guatemala",
+    "Thailand"
    ],
    "answer": 0,
-   "explanation": "Kuwaiti Dinar is the currency of Kuwait.",
+   "explanation": "Kip is the currency of Laos.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0028",
-   "question": "To which category of elements does Neon belong?",
+   "id": "gk-misc-p17-0026",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Actinide",
-    "Noble gas",
-    "Metalloid",
-    "Transition metal"
+    "22 - Ti",
+    "22 - Tc",
+    "22 - Bi",
+    "22 - Nb"
    ],
-   "answer": 1,
-   "explanation": "Neon is classified as a Noble gas.",
+   "answer": 0,
+   "explanation": "Only 22 - Ti is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0029",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "id": "gk-misc-p17-0027",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "International Mountain Day - 22 December",
-    "World Standards Day - 14 October",
-    "National Energy Conservation Day (India) - 14 December",
-    "World Animal Day - 4 October"
+    "Taciturn - Silent",
+    "Taciturn - Strict",
+    "Taciturn - Hinder",
+    "Taciturn - Draw out"
    ],
    "answer": 0,
-   "explanation": "The pair International Mountain Day - 22 December is not correctly matched.",
-   "topic": "Important Days",
+   "explanation": "Only Taciturn - Silent is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0030",
-   "question": "Irritable is a synonym of which of the following words?",
-   "options": [
-    "Itinerant",
-    "Thrifty",
-    "Irascible",
-    "Plight"
-   ],
-   "answer": 2,
-   "explanation": "Irritable is a synonym of Irascible.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0031",
+   "id": "gk-misc-p17-0028",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Fertile - Overturn",
-    "Fertile - Talkative",
-    "Fertile - Barren",
-    "Fertile - Lazy"
+    "Eminent - Weak",
+    "Eminent - Order",
+    "Eminent - Obscure",
+    "Eminent - Sorrowful"
    ],
    "answer": 2,
-   "explanation": "Only Fertile - Barren is correctly matched.",
+   "explanation": "Only Eminent - Obscure is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0032",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0029",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "At the eleventh hour - Relatives",
-    "At the eleventh hour - A person used by another",
-    "At the eleventh hour - At the last moment",
-    "At the eleventh hour - Make money selfishly"
+    "To keep one's fingers crossed - To hope for success",
+    "Behind the scenes - Solve a difficult problem",
+    "To go back on one's word - To break a promise",
+    "To turn a deaf ear - To ignore"
    ],
-   "answer": 2,
-   "explanation": "Only At the eleventh hour - At the last moment is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Behind the scenes - Solve a difficult problem is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0033",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0030",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Government by the nobility - Chauvinism",
-    "Government by the nobility - Matricide",
-    "Government by the nobility - Hermit",
-    "Government by the nobility - Aristocracy"
+    "One who cannot be heard - Hydrophobic",
+    "A place where fishes are kept - Aquarium",
+    "A person who mends clothes - Tailor",
+    "A person who makes pots - Potter"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who cannot be heard - Hydrophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0031",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NTA - Telecom Regulatory Authority of India",
+    "NTA - National Testing Agency",
+    "NTA - Ribonucleic Acid",
+    "NTA - Indian Institute of Management"
+   ],
+   "answer": 1,
+   "explanation": "Only NTA - National Testing Agency is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0032",
+   "question": "The currency Cordoba is used in which country?",
+   "options": [
+    "Serbia",
+    "Thailand",
+    "Samoa",
+    "Nicaragua"
    ],
    "answer": 3,
-   "explanation": "Only Government by the nobility - Aristocracy is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Cordoba is the currency of Nicaragua.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0033",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "22 - Ra",
+    "22 - Ti",
+    "22 - Hg",
+    "22 - U"
+   ],
+   "answer": 1,
+   "explanation": "Only 22 - Ti is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -517,99 +517,549 @@
    "id": "gk-misc-p17-0034",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Aggravate - Concieted",
-    "Aggravate - Anonimous",
-    "Aggravate - Concious",
-    "Aggravate - Aggrevate"
+    "Taciturn - Calm",
+    "Taciturn - Praise",
+    "Taciturn - Tendency",
+    "Taciturn - Silent"
    ],
    "answer": 3,
-   "explanation": "Only Aggravate - Aggrevate is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only Taciturn - Silent is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0035",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "ITBP - National Stock Exchange",
-    "ITBP - Sports Authority of India",
-    "ITBP - Indo-Tibetan Border Police",
-    "ITBP - Asian Development Bank"
+    "Eminent - Obscure",
+    "Eminent - Replenish",
+    "Eminent - Contradict",
+    "Eminent - Permanent"
    ],
-   "answer": 2,
-   "explanation": "Only ITBP - Indo-Tibetan Border Police is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "Only Eminent - Obscure is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0036",
-   "question": "The currency Chilean Peso is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Chile",
-    "Thailand",
-    "Belgium",
-    "New Zealand"
+    "Throw dust in one's eyes - Deceive",
+    "Bite the dust - Fail or be defeated",
+    "Make a clean breast of - Criticise",
+    "Over head and ears - Deeply involved"
    ],
-   "answer": 0,
-   "explanation": "Chilean Peso is the currency of Chile.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "The pair Make a clean breast of - Criticise is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0037",
-   "question": "To which category of elements does Californium belong?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Actinide",
-    "Non-metal",
-    "Transition metal",
-    "Post-transition metal"
+    "An imaginary place where everything is bad - Meteorologist",
+    "Something that can be easily broken - Fragile",
+    "A disease that spreads worldwide - Pandemic",
+    "One who is unable to pay his debts - Insolvent"
    ],
    "answer": 0,
-   "explanation": "Californium is classified as a Actinide.",
-   "topic": "Periodic Table",
+   "explanation": "The pair An imaginary place where everything is bad - Meteorologist is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0038",
-   "question": "Which of the following pairs of day and date is NOT correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "International Anti-Corruption Day - 12 January",
-    "National Education Day (India) - 11 November",
-    "World Health Day - 7 April",
-    "Independence Day (USA) - 4 July"
+    "NTA - International Maritime Organization",
+    "NTA - Border Security Force",
+    "NTA - National Testing Agency",
+    "NTA - North Atlantic Treaty Organization"
    ],
-   "answer": 0,
-   "explanation": "The pair International Anti-Corruption Day - 12 January is not correctly matched.",
-   "topic": "Important Days",
+   "answer": 2,
+   "explanation": "Only NTA - National Testing Agency is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0039",
-   "question": "Shy is a synonym of which of the following words?",
+   "question": "The currency Dong is used in which country?",
    "options": [
-    "Timid",
-    "Negligible",
-    "Hazardous",
-    "Surreptitious"
+    "Bolivia",
+    "Argentina",
+    "Vietnam",
+    "Mexico"
    ],
-   "answer": 0,
-   "explanation": "Shy is a synonym of Timid.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Dong is the currency of Vietnam.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0040",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "28 - Ni",
+    "28 - Mg",
+    "28 - Nh",
+    "28 - Yb"
+   ],
+   "answer": 0,
+   "explanation": "Only 28 - Ni is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0041",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Fertile - Increase",
-    "Fertile - Cowardice",
-    "Fertile - Intensify",
+    "Ostentatious - Unmanageable",
+    "Ostentatious - Threatening",
+    "Ostentatious - Showy",
+    "Ostentatious - Skill"
+   ],
+   "answer": 2,
+   "explanation": "Only Ostentatious - Showy is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0042",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Demise - Restless",
+    "Demise - Friendship",
+    "Demise - Blameworthy",
+    "Demise - Birth"
+   ],
+   "answer": 3,
+   "explanation": "Only Demise - Birth is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0043",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To have a finger in every pie - A comfortable situation",
+    "Beat about the bush - Talk without coming to the point",
+    "A lame duck - An ineffective person or government",
+    "Come to light - Become known"
+   ],
+   "answer": 0,
+   "explanation": "The pair To have a finger in every pie - A comfortable situation is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0044",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The murder of one's mother - Matricide",
+    "One who drinks too much alcohol - Xenophobic",
+    "A medicine that reduces pain - Analgesic",
+    "A disease that spreads worldwide - Pandemic"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who drinks too much alcohol - Xenophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0045",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IPL - Universal Postal Union",
+    "IPL - Food Safety and Standards Authority of India",
+    "IPL - Indian Space Research Organisation",
+    "IPL - Indian Premier League"
+   ],
+   "answer": 3,
+   "explanation": "Only IPL - Indian Premier League is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0046",
+   "question": "The currency Icelandic Krona is used in which country?",
+   "options": [
+    "Laos",
+    "Iceland",
+    "Somalia",
+    "Costa Rica"
+   ],
+   "answer": 1,
+   "explanation": "Icelandic Krona is the currency of Iceland.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0047",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "28 - Ni",
+    "28 - Zn",
+    "28 - Pb",
+    "28 - C"
+   ],
+   "answer": 0,
+   "explanation": "Only 28 - Ni is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0048",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ostentatious - Prudent",
+    "Ostentatious - Obedient",
+    "Ostentatious - Showy",
+    "Ostentatious - Possible"
+   ],
+   "answer": 2,
+   "explanation": "Only Ostentatious - Showy is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0049",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Demise - Provoke",
+    "Demise - Industrious",
+    "Demise - Disreputable",
+    "Demise - Birth"
+   ],
+   "answer": 3,
+   "explanation": "Only Demise - Birth is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0050",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Beyond the pale - Deceive",
+    "Black sheep - A disreputable member of a family",
+    "Without beating about the bush - Without wasting words",
+    "In the nick of time - Just in time"
+   ],
+   "answer": 0,
+   "explanation": "The pair Beyond the pale - Deceive is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0051",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who mends clothes - Tailor",
+    "One who studies the origin of words - Etymologist",
+    "One who does not know how to read and write - Linguist",
+    "One who talks too much - Garrulous"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who does not know how to read and write - Linguist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0052",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IPL - Indian Institute of Management",
+    "IPL - National Human Rights Commission",
+    "IPL - Indian Premier League",
+    "IPL - Closed Circuit Television"
+   ],
+   "answer": 2,
+   "explanation": "Only IPL - Indian Premier League is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0053",
+   "question": "The currency Belize Dollar is used in which country?",
+   "options": [
+    "Nicaragua",
+    "Belize",
+    "Bolivia",
+    "Armenia"
+   ],
+   "answer": 1,
+   "explanation": "Belize Dollar is the currency of Belize.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0054",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "89 - Pt",
+    "89 - Ho",
+    "89 - Ac",
+    "89 - Tl"
+   ],
+   "answer": 2,
+   "explanation": "Only 89 - Ac is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0055",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Indict - Flatterer",
+    "Indict - Productive",
+    "Indict - Charge",
+    "Indict - Stubborn"
+   ],
+   "answer": 2,
+   "explanation": "Only Indict - Charge is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0056",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Affable - Unfriendly",
+    "Affable - Timid",
+    "Affable - Modest",
+    "Affable - Barren"
+   ],
+   "answer": 0,
+   "explanation": "Only Affable - Unfriendly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0057",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The die is cast - A decision cannot be changed",
+    "Get down to brass tacks - Come to the essential point",
+    "Cut the Gordian knot - Solve a difficult problem",
+    "Steal a march - Fluency of speech"
+   ],
+   "answer": 3,
+   "explanation": "The pair Steal a march - Fluency of speech is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0058",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person employed to drive a car - Chauffeur",
+    "A person who cuts hair - Hydrophobic",
+    "One who is present everywhere - Omnipresent",
+    "A study of the human body - Anatomy"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who cuts hair - Hydrophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0059",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NEET - United Nations Environment Programme",
+    "NEET - Immediate Payment Service",
+    "NEET - National Eligibility cum Entrance Test",
+    "NEET - Low Earth Orbit"
+   ],
+   "answer": 2,
+   "explanation": "Only NEET - National Eligibility cum Entrance Test is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0060",
+   "question": "The currency Zloty is used in which country?",
+   "options": [
+    "Guatemala",
+    "Solomon Islands",
+    "Poland",
+    "Denmark"
+   ],
+   "answer": 2,
+   "explanation": "Zloty is the currency of Poland.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0061",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "89 - Ac",
+    "89 - Pb",
+    "89 - Fr",
+    "89 - Cr"
+   ],
+   "answer": 0,
+   "explanation": "Only 89 - Ac is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0062",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Indict - Vary",
+    "Indict - Charge",
+    "Indict - Calmness",
+    "Indict - Inactive"
+   ],
+   "answer": 1,
+   "explanation": "Only Indict - Charge is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0063",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Affable - Cowardly",
+    "Affable - Unfriendly",
+    "Affable - Rare",
+    "Affable - Solitary"
+   ],
+   "answer": 1,
+   "explanation": "Only Affable - Unfriendly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0064",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Give the devil his due - Acknowledge a rival's merits",
+    "Between the devil and the deep sea - Between two equal dangers",
+    "To move heaven and earth - Refuse to change one's stand",
+    "Have an axe to grind - Have a selfish motive"
+   ],
+   "answer": 2,
+   "explanation": "The pair To move heaven and earth - Refuse to change one's stand is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0065",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who cannot be heard - Inaudible",
+    "Government by the wealthy - Plutocracy",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "A disease that spreads worldwide - Blacksmith"
+   ],
+   "answer": 3,
+   "explanation": "The pair A disease that spreads worldwide - Blacksmith is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0066",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NEET - National Eligibility cum Entrance Test",
+    "NEET - Unmanned Aerial Vehicle",
+    "NEET - National Testing Agency",
+    "NEET - International Space Station"
+   ],
+   "answer": 0,
+   "explanation": "Only NEET - National Eligibility cum Entrance Test is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0067",
+   "question": "The currency US Dollar is used in which country?",
+   "options": [
+    "Mozambique",
+    "Hungary",
+    "United States of America",
+    "Turkmenistan"
+   ],
+   "answer": 2,
+   "explanation": "US Dollar is the currency of United States of America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0068",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "77 - Ca",
+    "77 - Se",
+    "77 - Ir",
+    "77 - Lu"
+   ],
+   "answer": 2,
+   "explanation": "Only 77 - Ir is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0069",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Dormant - Obedient",
+    "Dormant - Invent",
+    "Dormant - Persistent",
+    "Dormant - Inactive"
+   ],
+   "answer": 3,
+   "explanation": "Only Dormant - Inactive is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0070",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fertile - Timid",
+    "Fertile - Acquired",
+    "Fertile - Fearful",
     "Fertile - Barren"
    ],
    "answer": 3,
@@ -619,632 +1069,182 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0041",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beat about the bush - Invalid",
-    "Beat about the bush - Talk without coming to the point",
-    "Beat about the bush - Be ruined",
-    "Beat about the bush - In good and bad times"
-   ],
-   "answer": 1,
-   "explanation": "Only Beat about the bush - Talk without coming to the point is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0042",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by the nobility - Panacea",
-    "Government by the nobility - Polyandry",
-    "Government by the nobility - Aristocracy",
-    "Government by the nobility - Extempore"
-   ],
-   "answer": 2,
-   "explanation": "Only Government by the nobility - Aristocracy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0043",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Aggravate - Sacrafice",
-    "Aggravate - Collegue",
-    "Aggravate - Persistant",
-    "Aggravate - Aggrevate"
-   ],
-   "answer": 3,
-   "explanation": "Only Aggravate - Aggrevate is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0044",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ITBP - Indo-Tibetan Border Police",
-    "ITBP - Organisation for Economic Co-operation and Development",
-    "ITBP - International Securities Identification Number",
-    "ITBP - Unique Identification Authority of India"
-   ],
-   "answer": 0,
-   "explanation": "Only ITBP - Indo-Tibetan Border Police is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0045",
-   "question": "The currency Quetzal is used in which country?",
-   "options": [
-    "Albania",
-    "Guatemala",
-    "Zambia",
-    "Barbados"
-   ],
-   "answer": 1,
-   "explanation": "Quetzal is the currency of Guatemala.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0046",
-   "question": "To which category of elements does Nitrogen belong?",
-   "options": [
-    "Transition metal",
-    "Non-metal",
-    "Post-transition metal",
-    "Noble gas"
-   ],
-   "answer": 1,
-   "explanation": "Nitrogen is classified as a Non-metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0047",
-   "question": "Diligent is a synonym of which of the following words?",
-   "options": [
-    "Eminent",
-    "Assiduous",
-    "Garrulous",
-    "Extravagant"
-   ],
-   "answer": 1,
-   "explanation": "Diligent is a synonym of Assiduous.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0048",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pacify - Provoke",
-    "Pacify - Alert",
-    "Pacify - Energetic",
-    "Pacify - Wealthy"
-   ],
-   "answer": 0,
-   "explanation": "Only Pacify - Provoke is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0049",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beat about the bush - A selfish motive",
-    "Beat about the bush - A hidden enemy",
-    "Beat about the bush - Talk without coming to the point",
-    "Beat about the bush - Act in defiance of"
-   ],
-   "answer": 2,
-   "explanation": "Only Beat about the bush - Talk without coming to the point is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0050",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that is difficult to understand - Abstruse",
-    "Something that is difficult to understand - Contagious",
-    "Something that is difficult to understand - Bureaucracy",
-    "Something that is difficult to understand - Polygamy"
-   ],
-   "answer": 0,
-   "explanation": "Only Something that is difficult to understand - Abstruse is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0051",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Independence - Changable",
-    "Independence - Restaurent",
-    "Independence - Independance",
-    "Independence - Consience"
-   ],
-   "answer": 2,
-   "explanation": "Only Independence - Independance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0052",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NSE - Sashastra Seema Bal",
-    "NSE - Pradhan Mantri Fasal Bima Yojana",
-    "NSE - Electrocardiogram",
-    "NSE - National Stock Exchange"
-   ],
-   "answer": 3,
-   "explanation": "Only NSE - National Stock Exchange is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0053",
-   "question": "The currency Kwanza is used in which country?",
-   "options": [
-    "Hungary",
-    "Republic of the Congo",
-    "Angola",
-    "Mauritania"
-   ],
-   "answer": 2,
-   "explanation": "Kwanza is the currency of Angola.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0054",
-   "question": "To which category of elements does Beryllium belong?",
-   "options": [
-    "Lanthanide",
-    "Alkaline earth metal",
-    "Post-transition metal",
-    "Transition metal"
-   ],
-   "answer": 1,
-   "explanation": "Beryllium is classified as a Alkaline earth metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0055",
-   "question": "Indifference is a synonym of which of the following words?",
-   "options": [
-    "Banal",
-    "Innocuous",
-    "Vacillate",
-    "Apathy"
-   ],
-   "answer": 3,
-   "explanation": "Indifference is a synonym of Apathy.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0056",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pacify - Plentiful",
-    "Pacify - Irresolute",
-    "Pacify - Provoke",
-    "Pacify - Wealthy"
-   ],
-   "answer": 2,
-   "explanation": "Only Pacify - Provoke is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0057",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cut a sorry figure - Be ruined",
-    "Cut a sorry figure - To shift responsibility",
-    "Cut a sorry figure - Make a poor impression",
-    "Cut a sorry figure - Deliberately delaying"
-   ],
-   "answer": 2,
-   "explanation": "Only Cut a sorry figure - Make a poor impression is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0058",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Something that is difficult to understand - Genocide",
-    "Something that is difficult to understand - Abstruse",
-    "Something that is difficult to understand - Aviary",
-    "Something that is difficult to understand - Disinfectant"
-   ],
-   "answer": 1,
-   "explanation": "Only Something that is difficult to understand - Abstruse is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0059",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Independence - Independance",
-    "Independence - Aggrevate",
-    "Independence - Dissapoint",
-    "Independence - Beutiful"
-   ],
-   "answer": 0,
-   "explanation": "Only Independence - Independance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0060",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NSE - Personal Identification Number",
-    "NSE - Indian Standards Institution",
-    "NSE - National Stock Exchange",
-    "NSE - Commission for Agricultural Costs and Prices"
-   ],
-   "answer": 2,
-   "explanation": "Only NSE - National Stock Exchange is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0061",
-   "question": "The currency Metical is used in which country?",
-   "options": [
-    "Mozambique",
-    "Republic of the Congo",
-    "Greece",
-    "Kenya"
-   ],
-   "answer": 0,
-   "explanation": "Metical is the currency of Mozambique.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0062",
-   "question": "To which category of elements does Manganese belong?",
-   "options": [
-    "Alkali metal",
-    "Actinide",
-    "Transition metal",
-    "Non-metal"
-   ],
-   "answer": 2,
-   "explanation": "Manganese is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0063",
-   "question": "Fearless is a synonym of which of the following words?",
-   "options": [
-    "Debacle",
-    "Redundant",
-    "Servile",
-    "Intrepid"
-   ],
-   "answer": 3,
-   "explanation": "Fearless is a synonym of Intrepid.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0064",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Preposterous - Concise",
-    "Preposterous - Secure",
-    "Preposterous - Length",
-    "Preposterous - Sensible"
-   ],
-   "answer": 3,
-   "explanation": "Only Preposterous - Sensible is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0065",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cut a sorry figure - An achievement to be proud of",
-    "Cut a sorry figure - Make a poor impression",
-    "Cut a sorry figure - Lose self-control",
-    "Cut a sorry figure - In good and bad times"
-   ],
-   "answer": 1,
-   "explanation": "Only Cut a sorry figure - Make a poor impression is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0066",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by one person with absolute power - Anatomy",
-    "Government by one person with absolute power - Obsolete",
-    "Government by one person with absolute power - Autocracy",
-    "Government by one person with absolute power - Dystopia"
-   ],
-   "answer": 2,
-   "explanation": "Only Government by one person with absolute power - Autocracy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0067",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Anonymous - Medival",
-    "Anonymous - Anonimous",
-    "Anonymous - Idiosyncracy",
-    "Anonymous - Fourty"
-   ],
-   "answer": 1,
-   "explanation": "Only Anonymous - Anonimous is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0068",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ESOP - Global Positioning System",
-    "ESOP - Magnetic Resonance Imaging",
-    "ESOP - National Stock Exchange",
-    "ESOP - Employee Stock Option Plan"
-   ],
-   "answer": 3,
-   "explanation": "Only ESOP - Employee Stock Option Plan is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0069",
-   "question": "The currency Peso is used in which country?",
-   "options": [
-    "Qatar",
-    "Philippines",
-    "Eritrea",
-    "Ghana"
-   ],
-   "answer": 1,
-   "explanation": "Peso is the currency of Philippines.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0070",
-   "question": "To which category of elements does Dubnium belong?",
-   "options": [
-    "Alkali metal",
-    "Transition metal",
-    "Halogen",
-    "Alkaline earth metal"
-   ],
-   "answer": 1,
-   "explanation": "Dubnium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "gk-misc-p17-0071",
-   "question": "Difficult is a synonym of which of the following words?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Inundate",
-    "Arduous",
-    "Trivial",
-    "Nefarious"
+    "Pay through the nose - Pay too much",
+    "In hot water - Punish",
+    "Dragging one's feet - Deliberately delaying",
+    "Fly in the face of - Act in defiance of"
    ],
    "answer": 1,
-   "explanation": "Difficult is a synonym of Arduous.",
-   "topic": "Synonyms",
-   "level": 2,
+   "explanation": "The pair In hot water - Punish is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0072",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Preposterous - Permanent",
-    "Preposterous - Hopeful",
-    "Preposterous - Sensible",
-    "Preposterous - Essential"
+    "One who studies birds - Ornithologist",
+    "A disease that spreads by contact - Contagious",
+    "One who has an unreasonable fear of strangers - Xenophobic",
+    "Government by a king or queen - Insolvent"
    ],
-   "answer": 2,
-   "explanation": "Only Preposterous - Sensible is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "The pair Government by a king or queen - Insolvent is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0073",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To go back on one's word - A weak point",
-    "To go back on one's word - To be honest",
-    "To go back on one's word - Make a poor impression",
-    "To go back on one's word - To break a promise"
-   ],
-   "answer": 3,
-   "explanation": "Only To go back on one's word - To break a promise is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0074",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Government by one person with absolute power - Autocracy",
-    "Government by one person with absolute power - Gullible",
-    "Government by one person with absolute power - Cannibal",
-    "Government by one person with absolute power - Plutocracy"
-   ],
-   "answer": 0,
-   "explanation": "Only Government by one person with absolute power - Autocracy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0075",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Anonymous - Anonimous",
-    "Anonymous - Questionaire",
-    "Anonymous - Writting",
-    "Anonymous - Adolescant"
-   ],
-   "answer": 0,
-   "explanation": "Only Anonymous - Anonimous is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0076",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "ESOP - Employee Stock Option Plan",
-    "ESOP - Defence Research and Development Organisation",
-    "ESOP - Insurance Regulatory and Development Authority of India",
-    "ESOP - International Atomic Energy Agency"
+    "CCI - Comptroller and Auditor General",
+    "CCI - Indian Council of Agricultural Research",
+    "CCI - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "CCI - Competition Commission of India"
    ],
-   "answer": 0,
-   "explanation": "Only ESOP - Employee Stock Option Plan is correctly matched.",
+   "answer": 3,
+   "explanation": "Only CCI - Competition Commission of India is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0077",
-   "question": "The currency Shekel is used in which country?",
+   "id": "gk-misc-p17-0074",
+   "question": "The currency Pa'anga is used in which country?",
    "options": [
-    "Slovakia",
-    "Tanzania",
-    "Israel",
-    "Cuba"
+    "Tonga",
+    "Panama",
+    "Norway",
+    "Ghana"
    ],
-   "answer": 2,
-   "explanation": "Shekel is the currency of Israel.",
+   "answer": 0,
+   "explanation": "Pa'anga is the currency of Tonga.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0078",
-   "question": "To which category of elements does Holmium belong?",
+   "id": "gk-misc-p17-0075",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Noble gas",
-    "Actinide",
-    "Halogen",
-    "Lanthanide"
+    "77 - F",
+    "77 - Ir",
+    "77 - Ts",
+    "77 - Nb"
    ],
-   "answer": 3,
-   "explanation": "Holmium is classified as a Lanthanide.",
+   "answer": 1,
+   "explanation": "Only 77 - Ir is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0079",
-   "question": "Remorseful is a synonym of which of the following words?",
+   "id": "gk-misc-p17-0076",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Lethargic",
-    "Eccentric",
-    "Penitent",
-    "Resilient"
+    "Dormant - Obedient",
+    "Dormant - Astonishing",
+    "Dormant - Inactive",
+    "Dormant - Generous"
    ],
    "answer": 2,
-   "explanation": "Remorseful is a synonym of Penitent.",
+   "explanation": "Only Dormant - Inactive is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0080",
+   "id": "gk-misc-p17-0077",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Jubilant - Agitated",
-    "Jubilant - Yielding",
-    "Jubilant - Sorrowful",
-    "Jubilant - Safety"
+    "Fertile - Steady",
+    "Fertile - Clean",
+    "Fertile - Wasteful",
+    "Fertile - Barren"
    ],
-   "answer": 2,
-   "explanation": "Only Jubilant - Sorrowful is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Fertile - Barren is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0081",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0078",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "To go back on one's word - Occasionally",
-    "To go back on one's word - An inexperienced person",
-    "To go back on one's word - To break a promise",
-    "To go back on one's word - Occupy a less important position"
+    "Hang fire - Understand the hidden meaning",
+    "Green horn - An inexperienced person",
+    "Make a clean breast of - Confess fully",
+    "Out and out - Thoroughly"
    ],
-   "answer": 2,
-   "explanation": "Only To go back on one's word - To break a promise is correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Hang fire - Understand the hidden meaning is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0082",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0079",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "A person who sells flowers - Amphibians",
-    "A person who sells flowers - Omnipotent",
-    "A person who sells flowers - Centenarian",
-    "A person who sells flowers - Florist"
+    "A place where money is coined - Mint",
+    "One who does not believe in God - Atheist",
+    "One who does not know how to read and write - Illiterate",
+    "A person who makes pots - Chauffeur"
    ],
    "answer": 3,
-   "explanation": "Only A person who sells flowers - Florist is correctly matched.",
+   "explanation": "The pair A person who makes pots - Chauffeur is not correctly matched.",
    "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0080",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CCI - Central Board of Direct Taxes",
+    "CCI - International Monetary Fund",
+    "CCI - Competition Commission of India",
+    "CCI - Geostationary Earth Orbit"
+   ],
+   "answer": 2,
+   "explanation": "Only CCI - Competition Commission of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0081",
+   "question": "The currency Manat is used in which country?",
+   "options": [
+    "Chad",
+    "Lebanon",
+    "Turkmenistan",
+    "Bolivia"
+   ],
+   "answer": 2,
+   "explanation": "Manat is the currency of Turkmenistan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0082",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "107 - Bh",
+    "107 - Lv",
+    "107 - Ds",
+    "107 - Te"
+   ],
+   "answer": 0,
+   "explanation": "Only 107 - Bh is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -1252,104 +1252,104 @@
    "id": "gk-misc-p17-0083",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Conscience - Wenesday",
-    "Conscience - Ambasador",
-    "Conscience - Unforseen",
-    "Conscience - Consience"
+    "Abundant - Plentiful",
+    "Abundant - Pacify",
+    "Abundant - Cautious",
+    "Abundant - Opponent"
    ],
-   "answer": 3,
-   "explanation": "Only Conscience - Consience is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only Abundant - Plentiful is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0084",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NSG - Athletics track and field club naming",
-    "NSG - National Security Guard",
-    "NSG - Small Industries Development Bank of India",
-    "NSG - Sashastra Seema Bal"
-   ],
-   "answer": 1,
-   "explanation": "Only NSG - National Security Guard is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0085",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Austria",
-    "Tanzania",
-    "Tonga",
-    "Japan"
-   ],
-   "answer": 0,
-   "explanation": "Euro is the currency of Austria.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0086",
-   "question": "To which category of elements does Uranium belong?",
-   "options": [
-    "Non-metal",
-    "Noble gas",
-    "Actinide",
-    "Alkali metal"
-   ],
-   "answer": 2,
-   "explanation": "Uranium is classified as a Actinide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0087",
-   "question": "Implied is a synonym of which of the following words?",
-   "options": [
-    "Fortitude",
-    "Empathy",
-    "Magnanimous",
-    "Implicit"
-   ],
-   "answer": 3,
-   "explanation": "Implied is a synonym of Implicit.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0088",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Jubilant - Certain",
-    "Jubilant - Light",
-    "Jubilant - Rare",
-    "Jubilant - Sorrowful"
+    "Robust - Feeble",
+    "Robust - Reject",
+    "Robust - Luxurious",
+    "Robust - Foolish"
    ],
-   "answer": 3,
-   "explanation": "Only Jubilant - Sorrowful is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Robust - Feeble is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0089",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0085",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Drop a line - A decision cannot be changed",
-    "Drop a line - Show one's feelings openly",
-    "Drop a line - Send a short letter",
-    "Drop a line - Generally"
+    "Every inch - Completely",
+    "Bad blood - Ill feeling",
+    "Set the Thames on fire - To be in conflict",
+    "To have a finger in every pie - To be involved in everything"
    ],
    "answer": 2,
-   "explanation": "Only Drop a line - Send a short letter is correctly matched.",
+   "explanation": "The pair Set the Thames on fire - To be in conflict is not correctly matched.",
    "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0086",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A conversation between two people - Dialogue",
+    "A person who cuts hair - Barber",
+    "Animals that eat plants and flesh - Armoury",
+    "A person who is an expert in a field - Connoisseur"
+   ],
+   "answer": 2,
+   "explanation": "The pair Animals that eat plants and flesh - Armoury is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0087",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SI - Systeme International d'Unites",
+    "SI - Oral Rehydration Solution",
+    "SI - World Intellectual Property Organization",
+    "SI - Joint Entrance Examination"
+   ],
+   "answer": 0,
+   "explanation": "Only SI - Systeme International d'Unites is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0088",
+   "question": "The currency Uruguayan Peso is used in which country?",
+   "options": [
+    "Haiti",
+    "Lesotho",
+    "Uruguay",
+    "Japan"
+   ],
+   "answer": 2,
+   "explanation": "Uruguayan Peso is the currency of Uruguay.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0089",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "107 - Rn",
+    "107 - S",
+    "107 - Bh",
+    "107 - Dy"
+   ],
+   "answer": 2,
+   "explanation": "Only 107 - Bh is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -1357,14 +1357,14 @@
    "id": "gk-misc-p17-0090",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who sells flowers - Anatomy",
-    "A person who sells flowers - Ascetic",
-    "A person who sells flowers - Florist",
-    "A person who sells flowers - Sexagenarian"
+    "Abundant - Essential",
+    "Abundant - Hostility",
+    "Abundant - Plentiful",
+    "Abundant - Wordy"
    ],
    "answer": 2,
-   "explanation": "Only A person who sells flowers - Florist is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Abundant - Plentiful is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -1372,89 +1372,89 @@
    "id": "gk-misc-p17-0091",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Conscience - Consience",
-    "Conscience - Rythm",
-    "Conscience - Geniune",
-    "Conscience - Appropraite"
+    "Robust - Humble",
+    "Robust - Feeble",
+    "Robust - Active",
+    "Robust - Harmful"
    ],
-   "answer": 0,
-   "explanation": "Only Conscience - Consience is correctly matched.",
-   "topic": "Spellings",
+   "answer": 1,
+   "explanation": "Only Robust - Feeble is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0092",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "NSG - International Committee of the Red Cross",
-    "NSG - National Security Guard",
-    "NSG - Securities and Exchange Board of India",
-    "NSG - Bureau of Indian Standards"
+    "Pull one's socks up - Make an effort to improve",
+    "Bag and baggage - With all one's belongings",
+    "Speak volumes - Convey a great deal",
+    "To turn over a new leaf - Use every possible effort"
    ],
-   "answer": 1,
-   "explanation": "Only NSG - National Security Guard is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 3,
+   "explanation": "The pair To turn over a new leaf - Use every possible effort is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0093",
-   "question": "The currency Fijian Dollar is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Lesotho",
-    "Mexico",
-    "Colombia",
-    "Fiji"
+    "Something that is no longer in use - Obsolete",
+    "Government by one person with absolute power - Autocracy",
+    "One who cannot read or write - Hangar",
+    "Animals that live in groups - Gregarious"
    ],
-   "answer": 3,
-   "explanation": "Fijian Dollar is the currency of Fiji.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "The pair One who cannot read or write - Hangar is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0094",
-   "question": "To which category of elements does Osmium belong?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Post-transition metal",
-    "Lanthanide",
-    "Alkali metal",
-    "Transition metal"
+    "SI - Asian Infrastructure Investment Bank",
+    "SI - Public Distribution System",
+    "SI - Athletics track and field club naming",
+    "SI - Systeme International d'Unites"
    ],
    "answer": 3,
-   "explanation": "Osmium is classified as a Transition metal.",
-   "topic": "Periodic Table",
+   "explanation": "Only SI - Systeme International d'Unites is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0095",
-   "question": "Shy is a synonym of which of the following words?",
+   "question": "The currency Tenge is used in which country?",
    "options": [
-    "Feasible",
-    "Diffident",
-    "Negligible",
-    "Impede"
+    "Kyrgyzstan",
+    "Norway",
+    "Kazakhstan",
+    "Iceland"
    ],
-   "answer": 1,
-   "explanation": "Shy is a synonym of Diffident.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Tenge is the currency of Kazakhstan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0096",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Adversity - Intensify",
-    "Adversity - Wasteful",
-    "Adversity - Prosperity",
-    "Adversity - Rare"
+    "99 - Es",
+    "99 - Cs",
+    "99 - Ds",
+    "99 - Li"
    ],
-   "answer": 2,
-   "explanation": "Only Adversity - Prosperity is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "Only 99 - Es is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -1462,14 +1462,14 @@
    "id": "gk-misc-p17-0097",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Drop a line - To be involved in everything",
-    "Drop a line - Send a short letter",
-    "Drop a line - Under suspicion",
-    "Drop a line - Absence without permission"
+    "Immense - Widespread",
+    "Immense - Meticulous",
+    "Immense - Huge",
+    "Immense - Malicious"
    ],
-   "answer": 1,
-   "explanation": "Only Drop a line - Send a short letter is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 2,
+   "explanation": "Only Immense - Huge is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -1477,104 +1477,104 @@
    "id": "gk-misc-p17-0098",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One who talks too much - Zoo",
-    "One who talks too much - Gullible",
-    "One who talks too much - Goldsmith",
-    "One who talks too much - Garrulous"
+    "Formidable - Enthusiasm",
+    "Formidable - Replenish",
+    "Formidable - Abundance",
+    "Formidable - Weak"
    ],
    "answer": 3,
-   "explanation": "Only One who talks too much - Garrulous is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Formidable - Weak is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0099",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Tongue - Tounge",
-    "Tongue - Amatuer",
-    "Tongue - Facinate",
-    "Tongue - Hieght"
+    "To cool one's heels - Suspect something wrong",
+    "A snake in the grass - A hidden enemy",
+    "To bell the cat - To take the risk",
+    "An axe to grind - A selfish motive"
    ],
    "answer": 0,
-   "explanation": "Only Tongue - Tounge is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "The pair To cool one's heels - Suspect something wrong is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0100",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "UNICEF - Magnetic Resonance Imaging",
-    "UNICEF - Border Security Force",
-    "UNICEF - Foreign Direct Investment",
-    "UNICEF - United Nations Children's Fund"
+    "One who is more than one hundred years old - Centenarian",
+    "One who studies the origin of words - Etymologist",
+    "Plants that live for one season - Annuals",
+    "One who is unable to pay his debts - Numismatist"
    ],
    "answer": 3,
-   "explanation": "Only UNICEF - United Nations Children's Fund is correctly matched.",
-   "topic": "Abbreviations",
+   "explanation": "The pair One who is unable to pay his debts - Numismatist is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0101",
-   "question": "The currency Guarani is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Vietnam",
-    "Poland",
-    "Paraguay",
-    "Azerbaijan"
+    "ATK - Deoxyribonucleic Acid",
+    "ATK - State Bank of India",
+    "ATK - Athletics track and field club naming",
+    "ATK - International Court of Justice"
    ],
    "answer": 2,
-   "explanation": "Guarani is the currency of Paraguay.",
-   "topic": "Countries, Capitals and Currencies",
+   "explanation": "Only ATK - Athletics track and field club naming is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0102",
-   "question": "To which category of elements does Dysprosium belong?",
+   "question": "The currency Pula is used in which country?",
    "options": [
-    "Lanthanide",
-    "Transition metal",
-    "Actinide",
-    "Non-metal"
+    "Botswana",
+    "Cameroon",
+    "Libya",
+    "Liberia"
    ],
    "answer": 0,
-   "explanation": "Dysprosium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
+   "explanation": "Pula is the currency of Botswana.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0103",
-   "question": "Odd is a synonym of which of the following words?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Formidable",
-    "Deficient",
-    "Haughty",
-    "Eccentric"
+    "99 - Es",
+    "99 - Mt",
+    "99 - Pb",
+    "99 - Hg"
    ],
-   "answer": 3,
-   "explanation": "Odd is a synonym of Eccentric.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "Only 99 - Es is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0104",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Adversity - Restless",
-    "Adversity - Prosperity",
-    "Adversity - Clear",
-    "Adversity - Plenty"
+    "Immense - Irritable",
+    "Immense - Huge",
+    "Immense - Brief",
+    "Immense - Supreme"
    ],
    "answer": 1,
-   "explanation": "Only Adversity - Prosperity is correctly matched.",
-   "topic": "Antonyms",
+   "explanation": "Only Immense - Huge is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -1582,44 +1582,44 @@
    "id": "gk-misc-p17-0105",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "End in smoke - Absence without permission",
-    "End in smoke - Act so as to make retreat impossible",
-    "End in smoke - In a great hurry",
-    "End in smoke - Come to nothing"
+    "Formidable - Weak",
+    "Formidable - Serious",
+    "Formidable - Abundance",
+    "Formidable - Apathetic"
    ],
-   "answer": 3,
-   "explanation": "Only End in smoke - Come to nothing is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 0,
+   "explanation": "Only Formidable - Weak is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0106",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who talks too much - Septuagenarian",
-    "One who talks too much - Zoologist",
-    "One who talks too much - Garrulous",
-    "One who talks too much - Omnipotent"
+    "Ins and outs - Full details",
+    "Fall flat - Fail to have the intended effect",
+    "Hand in glove - In close partnership",
+    "Play second fiddle - Insincere grief"
    ],
-   "answer": 2,
-   "explanation": "Only One who talks too much - Garrulous is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 3,
+   "explanation": "The pair Play second fiddle - Insincere grief is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0107",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Tongue - Accesible",
-    "Tongue - Tounge",
-    "Tongue - Rememberance",
-    "Tongue - Hereditory"
+    "A person who is made to bear the blame for others - Scapegoat",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "Government by the nobility - Aristocracy",
+    "A strong dislike for foreigners - Octogenarian"
    ],
-   "answer": 1,
-   "explanation": "Only Tongue - Tounge is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "The pair A strong dislike for foreigners - Octogenarian is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
@@ -1627,505 +1627,130 @@
    "id": "gk-misc-p17-0108",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "UNICEF - Know Your Customer",
-    "UNICEF - Krishi Vigyan Kendra",
-    "UNICEF - United Nations Children's Fund",
-    "UNICEF - National Human Rights Commission"
+    "ATK - Minimum Support Price",
+    "ATK - Athletics track and field club naming",
+    "ATK - Food Corporation of India",
+    "ATK - Wholesale Price Index"
    ],
-   "answer": 2,
-   "explanation": "Only UNICEF - United Nations Children's Fund is correctly matched.",
+   "answer": 1,
+   "explanation": "Only ATK - Athletics track and field club naming is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0109",
-   "question": "The currency Costa Rican Colon is used in which country?",
+   "question": "The currency Tugrik is used in which country?",
    "options": [
-    "South Korea",
-    "Pakistan",
-    "Costa Rica",
-    "Slovakia"
+    "Mongolia",
+    "Austria",
+    "Ireland",
+    "Vietnam"
    ],
-   "answer": 2,
-   "explanation": "Costa Rican Colon is the currency of Costa Rica.",
+   "answer": 0,
+   "explanation": "Tugrik is the currency of Mongolia.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0110",
-   "question": "To which category of elements does Ruthenium belong?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Halogen",
-    "Metalloid",
-    "Transition metal",
-    "Noble gas"
+    "82 - Pb",
+    "82 - Ge",
+    "82 - Ga",
+    "82 - Yb"
    ],
-   "answer": 2,
-   "explanation": "Ruthenium is classified as a Transition metal.",
+   "answer": 0,
+   "explanation": "Only 82 - Pb is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0111",
-   "question": "Unmanageable is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Incorrigible",
-    "Elated",
-    "Debacle",
-    "Candid"
+    "Belittle - Disparage",
+    "Belittle - Sluggish",
+    "Belittle - Calm",
+    "Belittle - Fear"
    ],
    "answer": 0,
-   "explanation": "Unmanageable is a synonym of Incorrigible.",
+   "explanation": "Only Belittle - Disparage is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0112",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Thrifty - Conventional",
-    "Thrifty - Genuine",
-    "Thrifty - Apathetic",
-    "Thrifty - Wasteful"
+    "Mitigate - Restless",
+    "Mitigate - Intensify",
+    "Mitigate - Distant",
+    "Mitigate - Manifest"
    ],
-   "answer": 3,
-   "explanation": "Only Thrifty - Wasteful is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mitigate - Intensify is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0113",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "End in smoke - Make every effort",
-    "End in smoke - Come to nothing",
-    "End in smoke - A futile search",
-    "End in smoke - Remain undecided"
+    "To have a finger in every pie - To be involved in everything",
+    "Gift of the gab - Fluency of speech",
+    "Make a clean breast of - Confess fully",
+    "To make a mountain of a molehill - Deliberate indifference"
    ],
-   "answer": 1,
-   "explanation": "Only End in smoke - Come to nothing is correctly matched.",
+   "answer": 3,
+   "explanation": "The pair To make a mountain of a molehill - Deliberate indifference is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0114",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is not sure about God's existence - Epitaph",
-    "One who is not sure about God's existence - Author",
-    "One who is not sure about God's existence - Omnivores",
-    "One who is not sure about God's existence - Agnostic"
+    "Words written on a tomb - Epitaph",
+    "One who does not care about food or comfort - Omniscient",
+    "The murder of a human being - Homicide",
+    "One who speaks many languages - Polyglot"
    ],
-   "answer": 3,
-   "explanation": "Only One who is not sure about God's existence - Agnostic is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair One who does not care about food or comfort - Omniscient is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0115",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Category - Catagory",
-    "Category - Wellcome",
-    "Category - Minature",
-    "Category - Approxmate"
+    "ISRO - Gross National Product",
+    "ISRO - New Development Bank",
+    "ISRO - Indian Space Research Organisation",
+    "ISRO - Automated Teller Machine"
    ],
-   "answer": 0,
-   "explanation": "Only Category - Catagory is correctly matched.",
-   "topic": "Spellings",
+   "answer": 2,
+   "explanation": "Only ISRO - Indian Space Research Organisation is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0116",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "POS - International Telecommunication Union",
-    "POS - One Time Password",
-    "POS - International Monetary Fund",
-    "POS - Point of Sale"
-   ],
-   "answer": 3,
-   "explanation": "Only POS - Point of Sale is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0117",
-   "question": "The currency Rufiyaa is used in which country?",
-   "options": [
-    "Haiti",
-    "Maldives",
-    "Iran",
-    "Uruguay"
-   ],
-   "answer": 1,
-   "explanation": "Rufiyaa is the currency of Maldives.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0118",
-   "question": "To which category of elements does Tin belong?",
-   "options": [
-    "Lanthanide",
-    "Non-metal",
-    "Post-transition metal",
-    "Actinide"
-   ],
-   "answer": 2,
-   "explanation": "Tin is classified as a Post-transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0119",
-   "question": "Hasty is a synonym of which of the following words?",
-   "options": [
-    "Precipitate",
-    "Tranquil",
-    "Plight",
-    "Disparage"
-   ],
-   "answer": 0,
-   "explanation": "Hasty is a synonym of Precipitate.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0120",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Thrifty - Fearful",
-    "Thrifty - Wasteful",
-    "Thrifty - Neglect",
-    "Thrifty - Aggravate"
-   ],
-   "answer": 1,
-   "explanation": "Only Thrifty - Wasteful is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0121",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Come to light - Become known",
-    "Come to light - Take advantage of disturbance",
-    "Come to light - Act so as to make retreat impossible",
-    "Come to light - A person in an uncomfortable situation"
-   ],
-   "answer": 0,
-   "explanation": "Only Come to light - Become known is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0122",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who is not sure about God's existence - Etymologist",
-    "One who is not sure about God's existence - Agnostic",
-    "One who is not sure about God's existence - Mint",
-    "One who is not sure about God's existence - Soliloquy"
-   ],
-   "answer": 1,
-   "explanation": "Only One who is not sure about God's existence - Agnostic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0123",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Category - Emperior",
-    "Category - Interupt",
-    "Category - Catagory",
-    "Category - Enrollment"
-   ],
-   "answer": 2,
-   "explanation": "Only Category - Catagory is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0124",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "POS - National Aeronautics and Space Administration",
-    "POS - Employees' State Insurance",
-    "POS - Point of Sale",
-    "POS - Index of Industrial Production"
-   ],
-   "answer": 2,
-   "explanation": "Only POS - Point of Sale is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0125",
-   "question": "The currency Surinamese Dollar is used in which country?",
-   "options": [
-    "Mali",
-    "Suriname",
-    "Saudi Arabia",
-    "Germany"
-   ],
-   "answer": 1,
-   "explanation": "Surinamese Dollar is the currency of Suriname.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0126",
-   "question": "To which category of elements does Tennessine belong?",
-   "options": [
-    "Halogen",
-    "Post-transition metal",
-    "Transition metal",
-    "Lanthanide"
-   ],
-   "answer": 0,
-   "explanation": "Tennessine is classified as a Halogen.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0127",
-   "question": "Penniless is a synonym of which of the following words?",
-   "options": [
-    "Novice",
-    "Susceptible",
-    "Destitute",
-    "Incessant"
-   ],
-   "answer": 2,
-   "explanation": "Penniless is a synonym of Destitute.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0128",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Superfluous - Independent",
-    "Superfluous - Harmful",
-    "Superfluous - Necessary",
-    "Superfluous - Alert"
-   ],
-   "answer": 2,
-   "explanation": "Only Superfluous - Necessary is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0129",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Come to light - To act unfairly",
-    "Come to light - A feeling of resentment",
-    "Come to light - Come to the essential point",
-    "Come to light - Become known"
-   ],
-   "answer": 3,
-   "explanation": "Only Come to light - Become known is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0130",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A state of lawlessness - Apiary",
-    "A state of lawlessness - Botanist",
-    "A state of lawlessness - Anarchy",
-    "A state of lawlessness - Democracy"
-   ],
-   "answer": 2,
-   "explanation": "Only A state of lawlessness - Anarchy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0131",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Accommodation - Forth",
-    "Accommodation - Accomodation",
-    "Accommodation - Hunderd",
-    "Accommodation - Sincerly"
-   ],
-   "answer": 1,
-   "explanation": "Only Accommodation - Accomodation is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0132",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ASEAN - Digital Infrastructure for Knowledge Sharing",
-    "ASEAN - National Eligibility Test",
-    "ASEAN - Net National Product",
-    "ASEAN - Association of South East Asian Nations"
-   ],
-   "answer": 3,
-   "explanation": "Only ASEAN - Association of South East Asian Nations is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0133",
-   "question": "The currency Belarusian Ruble is used in which country?",
-   "options": [
-    "Peru",
-    "Belarus",
-    "Turkey",
-    "Qatar"
-   ],
-   "answer": 1,
-   "explanation": "Belarusian Ruble is the currency of Belarus.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0134",
-   "question": "To which category of elements does Chromium belong?",
-   "options": [
-    "Halogen",
-    "Actinide",
-    "Post-transition metal",
-    "Transition metal"
-   ],
-   "answer": 3,
-   "explanation": "Chromium is classified as a Transition metal.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0135",
-   "question": "Wandering is a synonym of which of the following words?",
-   "options": [
-    "Reprimand",
-    "Nomadic",
-    "Uphold",
-    "Preposterous"
-   ],
-   "answer": 1,
-   "explanation": "Wandering is a synonym of Nomadic.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0136",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Superfluous - Condemn",
-    "Superfluous - Necessary",
-    "Superfluous - Mild",
-    "Superfluous - Biased"
-   ],
-   "answer": 1,
-   "explanation": "Only Superfluous - Necessary is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0137",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tall talk - Completely",
-    "Tall talk - Die while working",
-    "Tall talk - Exaggerated speech",
-    "Tall talk - Invalid"
-   ],
-   "answer": 2,
-   "explanation": "Only Tall talk - Exaggerated speech is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0138",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A state of lawlessness - Anarchy",
-    "A state of lawlessness - Mint",
-    "A state of lawlessness - Author",
-    "A state of lawlessness - Scapegoat"
-   ],
-   "answer": 0,
-   "explanation": "Only A state of lawlessness - Anarchy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0139",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Accommodation - Independance",
-    "Accommodation - Accomodation",
-    "Accommodation - Explaination",
-    "Accommodation - Minature"
-   ],
-   "answer": 1,
-   "explanation": "Only Accommodation - Accomodation is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0140",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ASEAN - Pradhan Mantri Fasal Bima Yojana",
-    "ASEAN - Association of South East Asian Nations",
-    "ASEAN - International Maritime Organization",
-    "ASEAN - Brahmaputra Moscow missile"
-   ],
-   "answer": 1,
-   "explanation": "Only ASEAN - Association of South East Asian Nations is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0141",
    "question": "The currency New Zealand Dollar is used in which country?",
    "options": [
-    "Syria",
+    "Latvia",
     "New Zealand",
-    "Suriname",
-    "Nepal"
+    "Mongolia",
+    "Trinidad and Tobago"
    ],
    "answer": 1,
    "explanation": "New Zealand Dollar is the currency of New Zealand.",
@@ -2134,62 +1759,437 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0142",
-   "question": "To which category of elements does Promethium belong?",
+   "id": "gk-misc-p17-0117",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Non-metal",
-    "Transition metal",
-    "Noble gas",
-    "Lanthanide"
+    "82 - Ge",
+    "82 - Ir",
+    "82 - Pb",
+    "82 - Sb"
    ],
-   "answer": 3,
-   "explanation": "Promethium is classified as a Lanthanide.",
+   "answer": 2,
+   "explanation": "Only 82 - Pb is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0143",
-   "question": "Charity is a synonym of which of the following words?",
+   "id": "gk-misc-p17-0118",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Dissent",
-    "Philanthropy",
-    "Staunch",
-    "Inclination"
+    "Belittle - Disparage",
+    "Belittle - Relevant",
+    "Belittle - Pacify",
+    "Belittle - Unstable"
    ],
-   "answer": 1,
-   "explanation": "Charity is a synonym of Philanthropy.",
+   "answer": 0,
+   "explanation": "Only Belittle - Disparage is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0144",
+   "id": "gk-misc-p17-0119",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Plausible - Fruitful",
-    "Plausible - Liking",
-    "Plausible - Easy",
-    "Plausible - Implausible"
+    "Mitigate - Provoke",
+    "Mitigate - Intensify",
+    "Mitigate - Frugal",
+    "Mitigate - Confusing"
    ],
-   "answer": 3,
-   "explanation": "Only Plausible - Implausible is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mitigate - Intensify is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0145",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0120",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Tall talk - At the last moment",
-    "Tall talk - Act in defiance of",
-    "Tall talk - Something that seems bad but turns out to be good",
-    "Tall talk - Exaggerated speech"
+    "Dead letter - Of the required standard",
+    "To turn a deaf ear - To ignore",
+    "Beat about the bush - Talk without coming to the point",
+    "Laugh in one's sleeve - Laugh secretly"
+   ],
+   "answer": 0,
+   "explanation": "The pair Dead letter - Of the required standard is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0121",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A substance that destroys germs - Disinfectant",
+    "Plants that live for many years - Perennials",
+    "One who loves mankind - Linguist",
+    "One who loves collecting stamps - Philatelist"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who loves mankind - Linguist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0122",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ISRO - Closed Circuit Television",
+    "ISRO - United Nations Development Programme",
+    "ISRO - Indian Space Research Organisation",
+    "ISRO - International Maritime Organization"
+   ],
+   "answer": 2,
+   "explanation": "Only ISRO - Indian Space Research Organisation is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0123",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Yemen",
+    "Mozambique",
+    "Papua New Guinea",
+    "Finland"
    ],
    "answer": 3,
-   "explanation": "Only Tall talk - Exaggerated speech is correctly matched.",
+   "explanation": "Euro is the currency of Finland.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0124",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "16 - Ds",
+    "16 - Ni",
+    "16 - S",
+    "16 - U"
+   ],
+   "answer": 2,
+   "explanation": "Only 16 - S is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0125",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sumptuous - Lavish",
+    "Sumptuous - Opinionated",
+    "Sumptuous - Wicked",
+    "Sumptuous - Dangerous"
+   ],
+   "answer": 0,
+   "explanation": "Only Sumptuous - Lavish is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0126",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sagacious - Sensible",
+    "Sagacious - Significant",
+    "Sagacious - Foolish",
+    "Sagacious - Strengthen"
+   ],
+   "answer": 2,
+   "explanation": "Only Sagacious - Foolish is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0127",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Keep one's fingers crossed - An achievement to be proud of",
+    "Crocodile tears - Insincere grief",
+    "Fair-weather friend - A friend only in good times",
+    "Rule the roost - Be the dominant person"
+   ],
+   "answer": 0,
+   "explanation": "The pair Keep one's fingers crossed - An achievement to be proud of is not correctly matched.",
    "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0128",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where dead bodies are kept - Agnostic",
+    "Government by a king or queen - Monarchy",
+    "A person whose life story is written by another - Biographer",
+    "A person who walks in his sleep - Somnambulist"
+   ],
+   "answer": 0,
+   "explanation": "The pair A place where dead bodies are kept - Agnostic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0129",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SEBI - Securities and Exchange Board of India",
+    "SEBI - Enforcement Directorate",
+    "SEBI - Human Immunodeficiency Virus",
+    "SEBI - Public Distribution System"
+   ],
+   "answer": 0,
+   "explanation": "Only SEBI - Securities and Exchange Board of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0130",
+   "question": "The currency Manat is used in which country?",
+   "options": [
+    "South Korea",
+    "Azerbaijan",
+    "New Zealand",
+    "Eswatini"
+   ],
+   "answer": 1,
+   "explanation": "Manat is the currency of Azerbaijan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0131",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "16 - S",
+    "16 - Fl",
+    "16 - Sm",
+    "16 - Fr"
+   ],
+   "answer": 0,
+   "explanation": "Only 16 - S is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0132",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sumptuous - Lavish",
+    "Sumptuous - Useless",
+    "Sumptuous - Superfluous",
+    "Sumptuous - Self-satisfied"
+   ],
+   "answer": 0,
+   "explanation": "Only Sumptuous - Lavish is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0133",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sagacious - Disreputable",
+    "Sagacious - Biased",
+    "Sagacious - Scarce",
+    "Sagacious - Foolish"
+   ],
+   "answer": 3,
+   "explanation": "Only Sagacious - Foolish is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0134",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Dead letter - A law no longer observed",
+    "Beat about the bush - Talk without coming to the point",
+    "Sailing in the same boat - Secretly",
+    "To be at loggerheads - To be in conflict"
+   ],
+   "answer": 2,
+   "explanation": "The pair Sailing in the same boat - Secretly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0135",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that cannot be eaten - Inedible",
+    "One who cannot be heard - Inaudible",
+    "One who eats human flesh - Drunkard",
+    "A place where ships are repaired - Dockyard"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who eats human flesh - Drunkard is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0136",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SEBI - Union Public Service Commission",
+    "SEBI - Securities and Exchange Board of India",
+    "SEBI - National Aeronautics and Space Administration",
+    "SEBI - Medecins Sans Frontieres"
+   ],
+   "answer": 1,
+   "explanation": "Only SEBI - Securities and Exchange Board of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0137",
+   "question": "The currency Somali Shilling is used in which country?",
+   "options": [
+    "Somalia",
+    "Liechtenstein",
+    "Nicaragua",
+    "South Africa"
+   ],
+   "answer": 0,
+   "explanation": "Somali Shilling is the currency of Somalia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0138",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "18 - Sb",
+    "18 - Rn",
+    "18 - Ar",
+    "18 - C"
+   ],
+   "answer": 2,
+   "explanation": "Only 18 - Ar is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0139",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Laudable - Strict",
+    "Laudable - Praiseworthy",
+    "Laudable - Diligent",
+    "Laudable - Threatening"
+   ],
+   "answer": 1,
+   "explanation": "Only Laudable - Praiseworthy is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0140",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hazardous - Sorrowful",
+    "Hazardous - Safe",
+    "Hazardous - Improve",
+    "Hazardous - Retain"
+   ],
+   "answer": 1,
+   "explanation": "Only Hazardous - Safe is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0141",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Bed of roses - A comfortable situation",
+    "A blessing in disguise - Something that seems bad but turns out to be good",
+    "Cat's paw - A person used by another",
+    "For good - Face the main impact"
+   ],
+   "answer": 3,
+   "explanation": "The pair For good - Face the main impact is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0142",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A life story written by oneself - Autobiography",
+    "One who speaks very little - Taciturn",
+    "Words written on a tomb - Florist",
+    "One who never makes a mistake - Infallible"
+   ],
+   "answer": 2,
+   "explanation": "The pair Words written on a tomb - Florist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0143",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RNA - Indian Institute of Technology",
+    "RNA - Adenosine Triphosphate",
+    "RNA - International Court of Justice",
+    "RNA - Ribonucleic Acid"
+   ],
+   "answer": 3,
+   "explanation": "Only RNA - Ribonucleic Acid is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0144",
+   "question": "The currency Colombian Peso is used in which country?",
+   "options": [
+    "Colombia",
+    "Eswatini",
+    "Cyprus",
+    "Barbados"
+   ],
+   "answer": 0,
+   "explanation": "Colombian Peso is the currency of Colombia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0145",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "18 - Ar",
+    "18 - Lu",
+    "18 - P",
+    "18 - Au"
+   ],
+   "answer": 0,
+   "explanation": "Only 18 - Ar is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -2197,14 +2197,14 @@
    "id": "gk-misc-p17-0146",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A study of the human body - Ambidextrous",
-    "A study of the human body - Herbivores",
-    "A study of the human body - Disinfectant",
-    "A study of the human body - Anatomy"
+    "Laudable - Praiseworthy",
+    "Laudable - Shrewd",
+    "Laudable - Surrender",
+    "Laudable - Superfluous"
    ],
-   "answer": 3,
-   "explanation": "Only A study of the human body - Anatomy is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 0,
+   "explanation": "Only Laudable - Praiseworthy is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -2212,89 +2212,89 @@
    "id": "gk-misc-p17-0147",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Persistent - Persistant",
-    "Persistent - Wierd",
-    "Persistent - Definately",
-    "Persistent - Freind"
+    "Hazardous - Safe",
+    "Hazardous - Blame",
+    "Hazardous - Improve",
+    "Hazardous - Lengthy"
    ],
    "answer": 0,
-   "explanation": "Only Persistent - Persistant is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only Hazardous - Safe is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0148",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "SEZ - Oral Rehydration Solution",
-    "SEZ - Immediate Payment Service",
-    "SEZ - Special Economic Zone",
-    "SEZ - Athletics track and field club naming"
+    "A man of letters - A scholar",
+    "Blow one's own trumpet - Act so as to make retreat impossible",
+    "Come to light - Become known",
+    "Move heaven and earth - Make every effort"
    ],
-   "answer": 2,
-   "explanation": "Only SEZ - Special Economic Zone is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "The pair Blow one's own trumpet - Act so as to make retreat impossible is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0149",
-   "question": "The currency Icelandic Krona is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Tunisia",
-    "Iceland",
-    "Samoa",
-    "Eswatini"
+    "One who is between seventy and eighty years old - Omnipotent",
+    "One who studies plants - Botanist",
+    "A person who writes books - Author",
+    "One who does not care about food or comfort - Ascetic"
    ],
-   "answer": 1,
-   "explanation": "Icelandic Krona is the currency of Iceland.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 0,
+   "explanation": "The pair One who is between seventy and eighty years old - Omnipotent is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0150",
-   "question": "To which category of elements does Copernicium belong?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Transition metal",
-    "Actinide",
-    "Non-metal",
-    "Halogen"
+    "RNA - Ribonucleic Acid",
+    "RNA - Medecins Sans Frontieres",
+    "RNA - Competition Commission of India",
+    "RNA - International Monetary Fund"
    ],
    "answer": 0,
-   "explanation": "Copernicium is classified as a Transition metal.",
-   "topic": "Periodic Table",
+   "explanation": "Only RNA - Ribonucleic Acid is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0151",
-   "question": "Reduce is a synonym of which of the following words?",
+   "question": "The currency CFA Franc is used in which country?",
    "options": [
-    "Disdain",
-    "Apathy",
-    "Curtail",
-    "Fickle"
+    "Cameroon",
+    "Germany",
+    "South Sudan",
+    "Montenegro"
    ],
-   "answer": 2,
-   "explanation": "Reduce is a synonym of Curtail.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "CFA Franc is the currency of Cameroon.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0152",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Plausible - Implausible",
-    "Plausible - Timid",
-    "Plausible - Garrulous",
-    "Plausible - Lenient"
+    "58 - Ce",
+    "58 - Li",
+    "58 - Ru",
+    "58 - Lu"
    ],
    "answer": 0,
-   "explanation": "Only Plausible - Implausible is correctly matched.",
-   "topic": "Antonyms",
+   "explanation": "Only 58 - Ce is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -2302,14 +2302,14 @@
    "id": "gk-misc-p17-0153",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Cut the Gordian knot - To waste time",
-    "Cut the Gordian knot - To ask someone to leave",
-    "Cut the Gordian knot - Thoroughly",
-    "Cut the Gordian knot - Solve a difficult problem"
+    "Lament - Draw out",
+    "Lament - Charity",
+    "Lament - Mourn",
+    "Lament - Insignificant"
    ],
-   "answer": 3,
-   "explanation": "Only Cut the Gordian knot - Solve a difficult problem is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 2,
+   "explanation": "Only Lament - Mourn is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -2317,104 +2317,104 @@
    "id": "gk-misc-p17-0154",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A study of the human body - Anatomy",
-    "A study of the human body - Epitaph",
-    "A study of the human body - Polygamy",
-    "A study of the human body - Omniscient"
+    "Austere - Seriousness",
+    "Austere - Luxurious",
+    "Austere - Malevolent",
+    "Austere - Biased"
    ],
-   "answer": 0,
-   "explanation": "Only A study of the human body - Anatomy is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "Only Austere - Luxurious is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0155",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Persistent - Indispensible",
-    "Persistent - Persistant",
-    "Persistent - Paralell",
-    "Persistent - Definately"
+    "Show the white flag - Surrender",
+    "Break the ice - Begin a conversation",
+    "To make a mountain of a molehill - To exaggerate a small matter",
+    "Get down to brass tacks - Die while working"
    ],
-   "answer": 1,
-   "explanation": "Only Persistent - Persistant is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "The pair Get down to brass tacks - Die while working is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0156",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "SEZ - Indian Standards Institution",
-    "SEZ - Closed Circuit Television",
-    "SEZ - Special Economic Zone",
-    "SEZ - Goods and Services Tax"
+    "A medicine that kills bacteria - Antibiotic",
+    "One who is not sure about God's existence - Agnostic",
+    "A person who does not take any alcoholic drink - Teetotaller",
+    "A study of the human body - Invincible"
    ],
-   "answer": 2,
-   "explanation": "Only SEZ - Special Economic Zone is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 3,
+   "explanation": "The pair A study of the human body - Invincible is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0157",
-   "question": "The currency Euro is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Argentina",
-    "Andorra",
-    "Moldova",
-    "Guinea"
+    "SIM - Subscriber Identity Module",
+    "SIM - National Testing Agency",
+    "SIM - Union Public Service Commission",
+    "SIM - Indo-Tibetan Border Police"
    ],
-   "answer": 1,
-   "explanation": "Euro is the currency of Andorra.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 0,
+   "explanation": "Only SIM - Subscriber Identity Module is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0158",
-   "question": "To which category of elements does Platinum belong?",
+   "question": "The currency Brunei Dollar is used in which country?",
    "options": [
-    "Actinide",
-    "Transition metal",
-    "Metalloid",
-    "Non-metal"
+    "Guatemala",
+    "Nigeria",
+    "Brunei",
+    "Bangladesh"
    ],
-   "answer": 1,
-   "explanation": "Platinum is classified as a Transition metal.",
-   "topic": "Periodic Table",
+   "answer": 2,
+   "explanation": "Brunei Dollar is the currency of Brunei.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0159",
-   "question": "Watchful is a synonym of which of the following words?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Contempt",
-    "Vigilant",
-    "Irascible",
-    "Conspicuous"
+    "58 - Tc",
+    "58 - Ce",
+    "58 - Ac",
+    "58 - Ge"
    ],
    "answer": 1,
-   "explanation": "Watchful is a synonym of Vigilant.",
-   "topic": "Synonyms",
-   "level": 2,
+   "explanation": "Only 58 - Ce is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0160",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Peril - Virtuous",
-    "Peril - Safety",
-    "Peril - Lenient",
-    "Peril - Poor"
+    "Lament - Flatterer",
+    "Lament - Calm",
+    "Lament - Risky",
+    "Lament - Mourn"
    ],
-   "answer": 1,
-   "explanation": "Only Peril - Safety is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "Only Lament - Mourn is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -2422,44 +2422,44 @@
    "id": "gk-misc-p17-0161",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Cut the Gordian knot - Solve a difficult problem",
-    "Cut the Gordian knot - Unable to speak plainly",
-    "Cut the Gordian knot - Excessive official formality",
-    "Cut the Gordian knot - In disorder"
+    "Austere - Reject",
+    "Austere - Luxurious",
+    "Austere - Ignorant",
+    "Austere - Foolish"
    ],
-   "answer": 0,
-   "explanation": "Only Cut the Gordian knot - Solve a difficult problem is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 1,
+   "explanation": "Only Austere - Luxurious is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0162",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is all powerful - Connoisseur",
-    "One who is all powerful - Omnipotent",
-    "One who is all powerful - Biographer",
-    "One who is all powerful - Anarchy"
+    "Iron horse - Make every effort",
+    "Look before you leap - Think before acting",
+    "Give the devil his due - Acknowledge a rival's merits",
+    "A fish out of water - A person in an uncomfortable situation"
    ],
-   "answer": 1,
-   "explanation": "Only One who is all powerful - Omnipotent is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 0,
+   "explanation": "The pair Iron horse - Make every effort is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0163",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Truly - Truely",
-    "Truly - Ambasador",
-    "Truly - Phenomenan",
-    "Truly - Agressive"
+    "A substance that prevents infection - Antiseptic",
+    "A state of lawlessness - Contagious",
+    "A person who is made to bear the blame for others - Scapegoat",
+    "Plants that live for one season - Annuals"
    ],
-   "answer": 0,
-   "explanation": "Only Truly - Truely is correctly matched.",
-   "topic": "Spellings",
+   "answer": 1,
+   "explanation": "The pair A state of lawlessness - Contagious is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
@@ -2467,464 +2467,464 @@
    "id": "gk-misc-p17-0164",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "TDS - National Payments Corporation of India",
-    "TDS - World Intellectual Property Organization",
-    "TDS - Indian Military Academy",
-    "TDS - Tax Deducted at Source"
+    "SIM - Subscriber Identity Module",
+    "SIM - Minimum Support Price",
+    "SIM - Gross National Product",
+    "SIM - Railway Recruitment Board"
    ],
-   "answer": 3,
-   "explanation": "Only TDS - Tax Deducted at Source is correctly matched.",
+   "answer": 0,
+   "explanation": "Only SIM - Subscriber Identity Module is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0165",
-   "question": "The currency Euro is used in which country?",
+   "question": "The currency Bahraini Dinar is used in which country?",
    "options": [
-    "Saudi Arabia",
-    "Barbados",
-    "Zambia",
-    "Greece"
+    "Uganda",
+    "Bahrain",
+    "Kazakhstan",
+    "Niger"
    ],
-   "answer": 3,
-   "explanation": "Euro is the currency of Greece.",
+   "answer": 1,
+   "explanation": "Bahraini Dinar is the currency of Bahrain.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0166",
-   "question": "To which category of elements does Tantalum belong?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Alkaline earth metal",
-    "Transition metal",
-    "Non-metal",
-    "Noble gas"
+    "42 - Mn",
+    "42 - Er",
+    "42 - Sb",
+    "42 - Mo"
    ],
-   "answer": 1,
-   "explanation": "Tantalum is classified as a Transition metal.",
+   "answer": 3,
+   "explanation": "Only 42 - Mo is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0167",
-   "question": "Flexible is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Inundate",
-    "Cognizant",
-    "Resilient",
-    "Conceal"
+    "Judicious - Punish",
+    "Judicious - Unpredictable",
+    "Judicious - Essential",
+    "Judicious - Sensible"
    ],
-   "answer": 2,
-   "explanation": "Flexible is a synonym of Resilient.",
+   "answer": 3,
+   "explanation": "Only Judicious - Sensible is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0168",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Peril - Safety",
-    "Peril - Permanent",
-    "Peril - Pessimistic",
-    "Peril - Reticent"
+    "Torpid - Distant",
+    "Torpid - Permanent",
+    "Torpid - Active",
+    "Torpid - Counterfeit"
    ],
-   "answer": 0,
-   "explanation": "Only Peril - Safety is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Torpid - Active is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0169",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "As the crow flies - Noble birth",
-    "As the crow flies - Human nature",
-    "As the crow flies - Die",
-    "As the crow flies - In a straight line"
+    "A close-fisted person - A miser",
+    "To turn a deaf ear - To win a victory",
+    "Below the belt - Unfair",
+    "Dead letter - A law no longer observed"
    ],
-   "answer": 3,
-   "explanation": "Only As the crow flies - In a straight line is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair To turn a deaf ear - To win a victory is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0170",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is all powerful - Polyandry",
-    "One who is all powerful - Omnipotent",
-    "One who is all powerful - Aquarium",
-    "One who is all powerful - Somniloquist"
+    "A person who sells flowers - Florist",
+    "A person who abstains from eating meat - Vegetarian",
+    "The murder of a human being - Teetotaller",
+    "One who cannot be defeated - Invincible"
    ],
-   "answer": 1,
-   "explanation": "Only One who is all powerful - Omnipotent is correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The murder of a human being - Teetotaller is not correctly matched.",
    "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0171",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Truly - Threshhold",
-    "Truly - Yeild",
-    "Truly - Truely",
-    "Truly - Explaination"
+    "MICR - Magnetic Ink Character Recognition",
+    "MICR - Gross National Product",
+    "MICR - Railway Recruitment Board",
+    "MICR - International Space Station"
    ],
-   "answer": 2,
-   "explanation": "Only Truly - Truely is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only MICR - Magnetic Ink Character Recognition is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0172",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "The currency Costa Rican Colon is used in which country?",
    "options": [
-    "TDS - National Stock Exchange",
-    "TDS - Deoxyribonucleic Acid",
-    "TDS - World Anti-Doping Agency",
-    "TDS - Tax Deducted at Source"
+    "Costa Rica",
+    "Lebanon",
+    "Mongolia",
+    "France"
    ],
-   "answer": 3,
-   "explanation": "Only TDS - Tax Deducted at Source is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "Costa Rican Colon is the currency of Costa Rica.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0173",
-   "question": "The currency Loti is used in which country?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "India",
-    "Algeria",
-    "Lesotho",
-    "Dominican Republic"
+    "42 - As",
+    "42 - Mo",
+    "42 - Lu",
+    "42 - Es"
    ],
-   "answer": 2,
-   "explanation": "Loti is the currency of Lesotho.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 1,
+   "explanation": "Only 42 - Mo is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0174",
-   "question": "To which category of elements does Tellurium belong?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Transition metal",
-    "Actinide",
-    "Metalloid",
-    "Noble gas"
+    "Judicious - Beginner",
+    "Judicious - Inactive",
+    "Judicious - Hasty",
+    "Judicious - Sensible"
    ],
-   "answer": 2,
-   "explanation": "Tellurium is classified as a Metalloid.",
-   "topic": "Periodic Table",
+   "answer": 3,
+   "explanation": "Only Judicious - Sensible is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0175",
-   "question": "Embodiment is a synonym of which of the following words?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Fastidious",
-    "Epitome",
-    "Insolent",
-    "Obsolete"
+    "Torpid - Aggravate",
+    "Torpid - Scanty",
+    "Torpid - Active",
+    "Torpid - Extend"
    ],
-   "answer": 1,
-   "explanation": "Embodiment is a synonym of Epitome.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Only Torpid - Active is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0176",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Serene - Turbulent",
-    "Serene - Foolish",
-    "Serene - Increase",
-    "Serene - Divided"
+    "Red tape - Excessive official formality",
+    "Over head and ears - Deeply involved",
+    "A hot potato - Avoid",
+    "Die in harness - Die while working"
    ],
-   "answer": 0,
-   "explanation": "Only Serene - Turbulent is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 2,
+   "explanation": "The pair A hot potato - Avoid is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0177",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "As the crow flies - Take advantage of disturbance",
-    "As the crow flies - In a straight line",
-    "As the crow flies - Make a poor impression",
-    "As the crow flies - In bitter enmity"
+    "One who cannot read or write - Illiterate",
+    "One who is always hopeful - Optimist",
+    "One who does not know how to read and write - Illiterate",
+    "One who studies the stars - Disinfectant"
    ],
-   "answer": 1,
-   "explanation": "Only As the crow flies - In a straight line is correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 3,
+   "explanation": "The pair One who studies the stars - Disinfectant is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0178",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "The practice of having many wives - Omnipotent",
-    "The practice of having many wives - Contagious",
-    "The practice of having many wives - Drunkard",
-    "The practice of having many wives - Polygamy"
+    "MICR - National Cadet Corps",
+    "MICR - Pradhan Mantri Gram Sadak Yojana",
+    "MICR - Magnetic Ink Character Recognition",
+    "MICR - Study Webs of Active Learning for Young Aspiring Minds"
    ],
-   "answer": 3,
-   "explanation": "Only The practice of having many wives - Polygamy is correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 2,
+   "explanation": "Only MICR - Magnetic Ink Character Recognition is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0179",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "The currency Syrian Pound is used in which country?",
    "options": [
-    "Millennium - Independant",
-    "Millennium - Forth",
-    "Millennium - Millenium",
-    "Millennium - Febuary"
+    "Syria",
+    "Hungary",
+    "Morocco",
+    "Republic of the Congo"
    ],
-   "answer": 2,
-   "explanation": "Only Millennium - Millenium is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Syrian Pound is the currency of Syria.",
+   "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0180",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "WMO - Consumer Price Index",
-    "WMO - Automated Teller Machine",
-    "WMO - World Meteorological Organization",
-    "WMO - Pradhan Mantri Jan Dhan Yojana"
+    "75 - Re",
+    "75 - Co",
+    "75 - Cd",
+    "75 - Og"
    ],
-   "answer": 2,
-   "explanation": "Only WMO - World Meteorological Organization is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "Only 75 - Re is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0181",
-   "question": "The currency Gourde is used in which country?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Haiti",
-    "Costa Rica",
-    "Kazakhstan",
-    "Angola"
+    "Denounce - Careful",
+    "Denounce - Deep respect",
+    "Denounce - Condemn",
+    "Denounce - Outdated"
    ],
-   "answer": 0,
-   "explanation": "Gourde is the currency of Haiti.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "Only Denounce - Condemn is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0182",
-   "question": "To which category of elements does Oxygen belong?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Lanthanide",
-    "Non-metal",
-    "Actinide",
-    "Post-transition metal"
+    "Fastidious - Rigid",
+    "Fastidious - Decide",
+    "Fastidious - Careless",
+    "Fastidious - Hostile"
    ],
-   "answer": 1,
-   "explanation": "Oxygen is classified as a Non-metal.",
-   "topic": "Periodic Table",
+   "answer": 2,
+   "explanation": "Only Fastidious - Careless is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0183",
-   "question": "Make poor is a synonym of which of the following words?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Volatile",
-    "Myriad",
-    "Impoverish",
-    "Vengeance"
+    "A hard nut to crack - Show one's feelings openly",
+    "Red tape - Excessive official formality",
+    "Storm in a teacup - Great excitement over trifles",
+    "A storm in a teacup - Much excitement over a trivial matter"
    ],
-   "answer": 2,
-   "explanation": "Make poor is a synonym of Impoverish.",
-   "topic": "Synonyms",
-   "level": 2,
+   "answer": 0,
+   "explanation": "The pair A hard nut to crack - Show one's feelings openly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0184",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Serene - Careless",
-    "Serene - Replenish",
-    "Serene - Inarticulate",
-    "Serene - Turbulent"
+    "Something that is very obvious - Manifest",
+    "One who is all powerful - Misanthrope",
+    "One who has an unreasonable fear of heights - Acrophobic",
+    "Government by the wealthy - Plutocracy"
    ],
-   "answer": 3,
-   "explanation": "Only Serene - Turbulent is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 1,
+   "explanation": "The pair One who is all powerful - Misanthrope is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0185",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A bolt from the blue - Face the main impact",
-    "A bolt from the blue - With all one's belongings",
-    "A bolt from the blue - Be the dominant person",
-    "A bolt from the blue - An unexpected event"
-   ],
-   "answer": 3,
-   "explanation": "Only A bolt from the blue - An unexpected event is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0186",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "The practice of having many wives - Incorrigible",
-    "The practice of having many wives - Polygamy",
-    "The practice of having many wives - Patricide",
-    "The practice of having many wives - Matricide"
-   ],
-   "answer": 1,
-   "explanation": "Only The practice of having many wives - Polygamy is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0187",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Millennium - Sieze",
-    "Millennium - Millenium",
-    "Millennium - Separetly",
-    "Millennium - Supercede"
-   ],
-   "answer": 1,
-   "explanation": "Only Millennium - Millenium is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0188",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "WMO - World Meteorological Organization",
-    "WMO - Border Security Force",
-    "WMO - Food Safety and Standards Authority of India",
-    "WMO - Competition Commission of India"
+    "NCLT - Central Bureau of Investigation",
+    "NCLT - United Nations Children's Fund",
+    "NCLT - Indian Financial System Code",
+    "NCLT - National Company Law Tribunal"
    ],
-   "answer": 0,
-   "explanation": "Only WMO - World Meteorological Organization is correctly matched.",
+   "answer": 3,
+   "explanation": "Only NCLT - National Company Law Tribunal is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0189",
-   "question": "The currency Colombian Peso is used in which country?",
+   "id": "gk-misc-p17-0186",
+   "question": "The currency Convertible Mark is used in which country?",
    "options": [
     "Bosnia and Herzegovina",
-    "Colombia",
-    "Dominican Republic",
-    "Algeria"
+    "Haiti",
+    "Senegal",
+    "Kyrgyzstan"
    ],
-   "answer": 1,
-   "explanation": "Colombian Peso is the currency of Colombia.",
+   "answer": 0,
+   "explanation": "Convertible Mark is the currency of Bosnia and Herzegovina.",
    "topic": "Countries, Capitals and Currencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0190",
-   "question": "To which category of elements does Praseodymium belong?",
+   "id": "gk-misc-p17-0187",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Lanthanide",
-    "Post-transition metal",
-    "Actinide",
-    "Transition metal"
+    "75 - Mg",
+    "75 - Re",
+    "75 - Cl",
+    "75 - Se"
    ],
-   "answer": 0,
-   "explanation": "Praseodymium is classified as a Lanthanide.",
+   "answer": 1,
+   "explanation": "Only 75 - Re is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0191",
-   "question": "Compassion is a synonym of which of the following words?",
+   "id": "gk-misc-p17-0188",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Heresy",
-    "Empathy",
-    "Timid",
-    "Formidable"
+    "Denounce - Harmful",
+    "Denounce - Sensible",
+    "Denounce - Condemn",
+    "Denounce - Inherent"
    ],
-   "answer": 1,
-   "explanation": "Compassion is a synonym of Empathy.",
+   "answer": 2,
+   "explanation": "Only Denounce - Condemn is correctly matched.",
    "topic": "Synonyms",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0192",
+   "id": "gk-misc-p17-0189",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Sagacious - Original",
-    "Sagacious - Foolish",
-    "Sagacious - Conventional",
-    "Sagacious - Feeble"
+    "Fastidious - Careless",
+    "Fastidious - Obscure",
+    "Fastidious - Convict",
+    "Fastidious - Provoke"
    ],
-   "answer": 1,
-   "explanation": "Only Sagacious - Foolish is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Fastidious - Careless is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0193",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0190",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "A bolt from the blue - Be logically sound",
-    "A bolt from the blue - Remain undecided",
-    "A bolt from the blue - An unexpected event",
-    "A bolt from the blue - An ineffective person or government"
+    "Pull the wool over one's eyes - Deceive",
+    "See eye to eye - To be kept waiting",
+    "Up to the mark - Of the required standard",
+    "The die is cast - A decision cannot be changed"
    ],
-   "answer": 2,
-   "explanation": "Only A bolt from the blue - An unexpected event is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair See eye to eye - To be kept waiting is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0194",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0191",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "A person who has just started learning something - Carpenter",
-    "A person who has just started learning something - Beginner",
-    "A person who has just started learning something - Epidemic",
-    "A person who has just started learning something - Philanthropist"
+    "A long speech by one person in a group - Monologue",
+    "One who loves collecting stamps - Garrulous",
+    "A medicine that counteracts a poison - Antidote",
+    "A person who takes care of books in a library - Librarian"
    ],
    "answer": 1,
-   "explanation": "Only A person who has just started learning something - Beginner is correctly matched.",
+   "explanation": "The pair One who loves collecting stamps - Garrulous is not correctly matched.",
    "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0192",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NCLT - Acquired Immune Deficiency Syndrome",
+    "NCLT - Fiscal Responsibility and Budget Management",
+    "NCLT - Asian Development Bank",
+    "NCLT - National Company Law Tribunal"
+   ],
+   "answer": 3,
+   "explanation": "Only NCLT - National Company Law Tribunal is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0193",
+   "question": "The currency Real is used in which country?",
+   "options": [
+    "Denmark",
+    "Central African Republic",
+    "Brazil",
+    "Fiji"
+   ],
+   "answer": 2,
+   "explanation": "Real is the currency of Brazil.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0194",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "6 - Rn",
+    "6 - Fr",
+    "6 - C",
+    "6 - Rh"
+   ],
+   "answer": 2,
+   "explanation": "Only 6 - C is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -2932,104 +2932,104 @@
    "id": "gk-misc-p17-0195",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Repetition - Repitition",
-    "Repetition - Dissappear",
-    "Repetition - Wierd",
-    "Repetition - Ambitous"
+    "Empathy - Harmful",
+    "Empathy - Flood",
+    "Empathy - Daunting",
+    "Empathy - Compassion"
    ],
-   "answer": 0,
-   "explanation": "Only Repetition - Repitition is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "Only Empathy - Compassion is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0196",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "D-mat - National Payments Corporation of India",
-    "D-mat - Punjab National Bank",
-    "D-mat - National Eligibility Test",
-    "D-mat - Dematerialised account for shares"
-   ],
-   "answer": 3,
-   "explanation": "Only D-mat - Dematerialised account for shares is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0197",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Austria",
-    "Moldova",
-    "Iran",
-    "Cyprus"
-   ],
-   "answer": 3,
-   "explanation": "Euro is the currency of Cyprus.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0198",
-   "question": "To which category of elements does Cerium belong?",
-   "options": [
-    "Lanthanide",
-    "Transition metal",
-    "Alkali metal",
-    "Alkaline earth metal"
-   ],
-   "answer": 0,
-   "explanation": "Cerium is classified as a Lanthanide.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0199",
-   "question": "Prominent is a synonym of which of the following words?",
-   "options": [
-    "Nomadic",
-    "Salient",
-    "Debacle",
-    "Forbearance"
-   ],
-   "answer": 1,
-   "explanation": "Prominent is a synonym of Salient.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0200",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Sagacious - Foolish",
-    "Sagacious - Intermittent",
-    "Sagacious - Genuine",
-    "Sagacious - Disagree"
+    "Loquacious - Reticent",
+    "Loquacious - Hostile",
+    "Loquacious - Harmful",
+    "Loquacious - Assist"
    ],
    "answer": 0,
-   "explanation": "Only Sagacious - Foolish is correctly matched.",
+   "explanation": "Only Loquacious - Reticent is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0201",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p17-0197",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Put the cart before the horse - Without wasting words",
-    "Put the cart before the horse - Convey a great deal",
-    "Put the cart before the horse - Do things in the wrong order",
-    "Put the cart before the horse - To take the risk"
+    "Rule the roost - Be the dominant person",
+    "Beat about the bush - Make every effort",
+    "To fight a losing battle - To struggle without hope of success",
+    "To turn a deaf ear - To ignore"
    ],
-   "answer": 2,
-   "explanation": "Only Put the cart before the horse - Do things in the wrong order is correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Beat about the bush - Make every effort is not correctly matched.",
    "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0198",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Animals that eat only plants - Herbivores",
+    "One who never makes a mistake - Infallible",
+    "A place where bees are kept - Apiary",
+    "One who lives alone and avoids company - Demographer"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who lives alone and avoids company - Demographer is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0199",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "BCCI - Jan Dhan, Aadhaar and Mobile",
+    "BCCI - Board of Control for Cricket in India",
+    "BCCI - Joint Entrance Examination",
+    "BCCI - Indian Standards Institution"
+   ],
+   "answer": 1,
+   "explanation": "Only BCCI - Board of Control for Cricket in India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0200",
+   "question": "The currency Ugandan Shilling is used in which country?",
+   "options": [
+    "Uganda",
+    "Nepal",
+    "Mauritius",
+    "Denmark"
+   ],
+   "answer": 0,
+   "explanation": "Ugandan Shilling is the currency of Uganda.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0201",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "6 - Ga",
+    "6 - C",
+    "6 - Sn",
+    "6 - Sg"
+   ],
+   "answer": 1,
+   "explanation": "Only 6 - C is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -3037,14 +3037,14 @@
    "id": "gk-misc-p17-0202",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "A person who has just started learning something - Cannibal",
-    "A person who has just started learning something - Beginner",
-    "A person who has just started learning something - Aviary",
-    "A person who has just started learning something - Contagious"
+    "Empathy - Propriety",
+    "Empathy - Compassion",
+    "Empathy - Forsake",
+    "Empathy - Lawlessness"
    ],
    "answer": 1,
-   "explanation": "Only A person who has just started learning something - Beginner is correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Empathy - Compassion is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -3052,10359 +3052,69 @@
    "id": "gk-misc-p17-0203",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Repetition - Repitition",
-    "Repetition - Accesible",
-    "Repetition - Sargeant",
-    "Repetition - Harrass"
+    "Loquacious - Reticent",
+    "Loquacious - Clear",
+    "Loquacious - Soothe",
+    "Loquacious - Independent"
    ],
    "answer": 0,
-   "explanation": "Only Repetition - Repitition is correctly matched.",
-   "topic": "Spellings",
+   "explanation": "Only Loquacious - Reticent is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0204",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "D-mat - Out Patient Department",
-    "D-mat - Dematerialised account for shares",
-    "D-mat - Comptroller and Auditor General",
-    "D-mat - Asian Development Bank"
+    "Catch red-handed - Catch in the act of doing wrong",
+    "Kith and kin - Very rarely",
+    "To wash one's dirty linen in public - To discuss private matters openly",
+    "Break the ice - Begin a conversation"
    ],
    "answer": 1,
-   "explanation": "Only D-mat - Dematerialised account for shares is correctly matched.",
-   "topic": "Abbreviations",
+   "explanation": "The pair Kith and kin - Very rarely is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0205",
-   "question": "The currency Euro is used in which country?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Sierra Leone",
-    "Benin",
-    "Australia",
-    "Spain"
+    "One who does not know how to read and write - Illiterate",
+    "One who knows everything - Mint",
+    "A person who is made to bear the blame for others - Scapegoat",
+    "One who eats too much - Glutton"
    ],
-   "answer": 3,
-   "explanation": "Euro is the currency of Spain.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 1,
+   "explanation": "The pair One who knows everything - Mint is not correctly matched.",
+   "topic": "One Word Substitution",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0206",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "47 - Fe",
-    "47 - Ag",
-    "47 - Pr",
-    "47 - Hf"
+    "BCCI - Union Public Service Commission",
+    "BCCI - Board of Control for Cricket in India",
+    "BCCI - Institute of Banking Personnel Selection",
+    "BCCI - Comptroller and Auditor General"
    ],
    "answer": 1,
-   "explanation": "Only 47 - Ag is correctly matched.",
-   "topic": "Periodic Table",
+   "explanation": "Only BCCI - Board of Control for Cricket in India is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0207",
-   "question": "Peaceful is a synonym of which of the following words?",
-   "options": [
-    "Poignant",
-    "Tranquil",
-    "Heresy",
-    "Cryptic"
-   ],
-   "answer": 1,
-   "explanation": "Peaceful is a synonym of Tranquil.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0208",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tranquil - Praise",
-    "Tranquil - Malevolent",
-    "Tranquil - Restless",
-    "Tranquil - Polite"
-   ],
-   "answer": 2,
-   "explanation": "Only Tranquil - Restless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0209",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Put the cart before the horse - Do things in the wrong order",
-    "Put the cart before the horse - A person who can do many things but is expert at none",
-    "Put the cart before the horse - A person without influence",
-    "Put the cart before the horse - A constant source of trouble"
-   ],
-   "answer": 0,
-   "explanation": "Only Put the cart before the horse - Do things in the wrong order is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0210",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who knows everything - Omniscient",
-    "One who knows everything - Potter",
-    "One who knows everything - Blacksmith",
-    "One who knows everything - Meteorologist"
-   ],
-   "answer": 0,
-   "explanation": "Only One who knows everything - Omniscient is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0211",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Appropriate - Rememberance",
-    "Appropriate - Achievment",
-    "Appropriate - Gaurantee",
-    "Appropriate - Appropraite"
-   ],
-   "answer": 3,
-   "explanation": "Only Appropriate - Appropraite is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0212",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RAW - Research and Analysis Wing",
-    "RAW - Out Patient Department",
-    "RAW - National Council of Educational Research and Training",
-    "RAW - Launch Vehicle Mark 3"
-   ],
-   "answer": 0,
-   "explanation": "Only RAW - Research and Analysis Wing is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0213",
-   "question": "The currency Zambian Kwacha is used in which country?",
-   "options": [
-    "Luxembourg",
-    "Guinea",
-    "Zambia",
-    "Belgium"
-   ],
-   "answer": 2,
-   "explanation": "Zambian Kwacha is the currency of Zambia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0214",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "47 - O",
-    "47 - Bi",
-    "47 - Ag",
-    "47 - Be"
-   ],
-   "answer": 2,
-   "explanation": "Only 47 - Ag is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0215",
-   "question": "Concise is a synonym of which of the following words?",
-   "options": [
-    "Debilitate",
-    "Nomadic",
-    "Capitulate",
-    "Terse"
-   ],
-   "answer": 3,
-   "explanation": "Concise is a synonym of Terse.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0216",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tranquil - Frugal",
-    "Tranquil - Idealistic",
-    "Tranquil - Permanent",
-    "Tranquil - Restless"
-   ],
-   "answer": 3,
-   "explanation": "Only Tranquil - Restless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0217",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Out and out - Thoroughly",
-    "Out and out - Help in a difficult period",
-    "Out and out - Insincere grief",
-    "Out and out - To seek popular approval"
-   ],
-   "answer": 0,
-   "explanation": "Only Out and out - Thoroughly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0218",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "One who knows everything - Carnivores",
-    "One who knows everything - Illiterate",
-    "One who knows everything - Cannibal",
-    "One who knows everything - Omniscient"
-   ],
-   "answer": 3,
-   "explanation": "Only One who knows everything - Omniscient is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0219",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Appropriate - Carrage",
-    "Appropriate - Vaccum",
-    "Appropriate - Appropraite",
-    "Appropriate - Secratary"
-   ],
-   "answer": 2,
-   "explanation": "Only Appropriate - Appropraite is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0220",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RAW - Ribonucleic Acid",
-    "RAW - Telecom Regulatory Authority of India",
-    "RAW - United Nations Educational, Scientific and Cultural Organization",
-    "RAW - Research and Analysis Wing"
-   ],
-   "answer": 3,
-   "explanation": "Only RAW - Research and Analysis Wing is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0221",
-   "question": "The currency Bahraini Dinar is used in which country?",
-   "options": [
-    "Bahrain",
-    "Ukraine",
-    "Libya",
-    "Zambia"
-   ],
-   "answer": 0,
-   "explanation": "Bahraini Dinar is the currency of Bahrain.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0222",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "98 - Cn",
-    "98 - Hs",
-    "98 - Zr",
-    "98 - Cf"
-   ],
-   "answer": 3,
-   "explanation": "Only 98 - Cf is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0223",
-   "question": "Countless is a synonym of which of the following words?",
-   "options": [
-    "Gregarious",
-    "Vehement",
-    "Myriad",
-    "Fortitude"
-   ],
-   "answer": 2,
-   "explanation": "Countless is a synonym of Myriad.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0224",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Innate - Extravagant",
-    "Innate - Concealed",
-    "Innate - Condemn",
-    "Innate - Acquired"
-   ],
-   "answer": 3,
-   "explanation": "Only Innate - Acquired is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0225",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Out and out - Speak plainly",
-    "Out and out - Unable to speak plainly",
-    "Out and out - Thoroughly",
-    "Out and out - A disreputable member of a family"
-   ],
-   "answer": 2,
-   "explanation": "Only Out and out - Thoroughly is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0226",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A medicine that reduces pain - Septuagenarian",
-    "A medicine that reduces pain - Somnambulist",
-    "A medicine that reduces pain - Guide",
-    "A medicine that reduces pain - Analgesic"
-   ],
-   "answer": 3,
-   "explanation": "Only A medicine that reduces pain - Analgesic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0227",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Happiness - Emperior",
-    "Happiness - Desparate",
-    "Happiness - Hapiness",
-    "Happiness - Mispell"
-   ],
-   "answer": 2,
-   "explanation": "Only Happiness - Hapiness is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0228",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NPA - Border Security Force",
-    "NPA - Non Performing Asset",
-    "NPA - International Maritime Organization",
-    "NPA - Athletics track and field club naming"
-   ],
-   "answer": 1,
-   "explanation": "Only NPA - Non Performing Asset is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0229",
-   "question": "The currency Lempira is used in which country?",
-   "options": [
-    "Suriname",
-    "Honduras",
-    "Tanzania",
-    "Zimbabwe"
-   ],
-   "answer": 1,
-   "explanation": "Lempira is the currency of Honduras.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0230",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "98 - U",
-    "98 - Cf",
-    "98 - Tc",
-    "98 - Co"
-   ],
-   "answer": 1,
-   "explanation": "Only 98 - Cf is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0231",
-   "question": "Wordy is a synonym of which of the following words?",
-   "options": [
-    "Torpid",
-    "Castigate",
-    "Verbose",
-    "Disdain"
-   ],
-   "answer": 2,
-   "explanation": "Wordy is a synonym of Verbose.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0232",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Innate - Confirm",
-    "Innate - Obscure",
-    "Innate - Unruly",
-    "Innate - Acquired"
-   ],
-   "answer": 3,
-   "explanation": "Only Innate - Acquired is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0233",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Kick the bucket - Make an effort to improve",
-    "Kick the bucket - Die",
-    "Kick the bucket - Repeat the same point",
-    "Kick the bucket - Between two equal dangers"
-   ],
-   "answer": 1,
-   "explanation": "Only Kick the bucket - Die is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0234",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A medicine that reduces pain - Ephemeral",
-    "A medicine that reduces pain - Sociologist",
-    "A medicine that reduces pain - Beginner",
-    "A medicine that reduces pain - Analgesic"
-   ],
-   "answer": 3,
-   "explanation": "Only A medicine that reduces pain - Analgesic is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0235",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Happiness - Heros",
-    "Happiness - Supercede",
-    "Happiness - Guage",
-    "Happiness - Hapiness"
-   ],
-   "answer": 3,
-   "explanation": "Only Happiness - Hapiness is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0236",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NPA - Universal Postal Union",
-    "NPA - Non Performing Asset",
-    "NPA - Indian Space Research Organisation",
-    "NPA - Insurance Regulatory and Development Authority of India"
-   ],
-   "answer": 1,
-   "explanation": "Only NPA - Non Performing Asset is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0237",
-   "question": "The currency Manat is used in which country?",
-   "options": [
-    "Jamaica",
-    "Fiji",
-    "Georgia",
-    "Azerbaijan"
-   ],
-   "answer": 3,
-   "explanation": "Manat is the currency of Azerbaijan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0238",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "82 - Er",
-    "82 - No",
-    "82 - Pb",
-    "82 - Rg"
-   ],
-   "answer": 2,
-   "explanation": "Only 82 - Pb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0239",
-   "question": "Believable is a synonym of which of the following words?",
-   "options": [
-    "Reminisce",
-    "Antipathy",
-    "Plausible",
-    "Unanimous"
-   ],
-   "answer": 2,
-   "explanation": "Believable is a synonym of Plausible.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0240",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Somnolent - Praise",
-    "Somnolent - Incompetent",
-    "Somnolent - Alert",
-    "Somnolent - Extravagant"
-   ],
-   "answer": 2,
-   "explanation": "Only Somnolent - Alert is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0241",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Kick the bucket - Die",
-    "Kick the bucket - To shift responsibility",
-    "Kick the bucket - To be secretly amused",
-    "Kick the bucket - Rain heavily"
-   ],
-   "answer": 0,
-   "explanation": "Only Kick the bucket - Die is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0242",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where coins and stamps are made - Mint",
-    "A place where coins and stamps are made - Extempore",
-    "A place where coins and stamps are made - Optimist",
-    "A place where coins and stamps are made - Bibliophile"
-   ],
-   "answer": 0,
-   "explanation": "Only A place where coins and stamps are made - Mint is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0243",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pronunciation - Heros",
-    "Pronunciation - Adolescant",
-    "Pronunciation - Jealos",
-    "Pronunciation - Pronounciation"
-   ],
-   "answer": 3,
-   "explanation": "Only Pronunciation - Pronounciation is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0244",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IMF - Indian Institute of Management",
-    "IMF - Closed Circuit Television",
-    "IMF - International Monetary Fund",
-    "IMF - Automated Teller Machine"
-   ],
-   "answer": 2,
-   "explanation": "Only IMF - International Monetary Fund is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0245",
-   "question": "The currency Lari is used in which country?",
-   "options": [
-    "Bahamas",
-    "Liechtenstein",
-    "Thailand",
-    "Georgia"
-   ],
-   "answer": 3,
-   "explanation": "Lari is the currency of Georgia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0246",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "82 - Na",
-    "82 - Cf",
-    "82 - Pb",
-    "82 - Ds"
-   ],
-   "answer": 2,
-   "explanation": "Only 82 - Pb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0247",
-   "question": "Possible is a synonym of which of the following words?",
-   "options": [
-    "Feasible",
-    "Explicit",
-    "Notorious",
-    "Castigate"
-   ],
-   "answer": 0,
-   "explanation": "Possible is a synonym of Feasible.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0248",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Somnolent - Increase",
-    "Somnolent - Energetic",
-    "Somnolent - Replenish",
-    "Somnolent - Alert"
-   ],
-   "answer": 3,
-   "explanation": "Only Somnolent - Alert is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0249",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Black sheep - Without wasting words",
-    "Black sheep - Under suspicion",
-    "Black sheep - Much excitement over a trivial matter",
-    "Black sheep - A disreputable member of a family"
-   ],
-   "answer": 3,
-   "explanation": "Only Black sheep - A disreputable member of a family is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0250",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A place where coins and stamps are made - Mint",
-    "A place where coins and stamps are made - Antiseptic",
-    "A place where coins and stamps are made - Epidemic",
-    "A place where coins and stamps are made - Herbivores"
-   ],
-   "answer": 0,
-   "explanation": "Only A place where coins and stamps are made - Mint is correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0251",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pronunciation - Disatisfied",
-    "Pronunciation - Restaurent",
-    "Pronunciation - Vaccum",
-    "Pronunciation - Pronounciation"
-   ],
-   "answer": 3,
-   "explanation": "Only Pronunciation - Pronounciation is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0252",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IMF - United Nations Environment Programme",
-    "IMF - International Monetary Fund",
-    "IMF - Minimum Support Price",
-    "IMF - Immediate Payment Service"
-   ],
-   "answer": 1,
-   "explanation": "Only IMF - International Monetary Fund is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0253",
-   "question": "The currency Iraqi Dinar is used in which country?",
-   "options": [
-    "France",
-    "Italy",
-    "Iraq",
-    "China"
-   ],
-   "answer": 2,
-   "explanation": "Iraqi Dinar is the currency of Iraq.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0254",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "107 - Fr",
-    "107 - Cd",
-    "107 - Bh",
-    "107 - Og"
-   ],
-   "answer": 2,
-   "explanation": "Only 107 - Bh is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0255",
-   "question": "Calmness is a synonym of which of the following words?",
-   "options": [
-    "Profuse",
-    "Germane",
-    "Lethargic",
-    "Equanimity"
-   ],
-   "answer": 3,
-   "explanation": "Calmness is a synonym of Equanimity.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0256",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Staunch - Hostile",
-    "Staunch - Disloyal",
-    "Staunch - Fine",
-    "Staunch - Liking"
-   ],
-   "answer": 1,
-   "explanation": "Only Staunch - Disloyal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0257",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Black sheep - A disreputable member of a family",
-    "Black sheep - Be logically sound",
-    "Black sheep - A friend only in good times",
-    "Black sheep - Interfere"
-   ],
-   "answer": 0,
-   "explanation": "Only Black sheep - A disreputable member of a family is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0258",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who cannot be imitated - Inimitable",
-    "One who hates mankind - Hermit",
-    "The murder of a king - Regicide",
-    "One who never makes a mistake - Infallible"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who hates mankind - Hermit is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0259",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Liaison - Publically",
-    "Liaison - Yeild",
-    "Liaison - Amatuer",
-    "Liaison - Liason"
-   ],
-   "answer": 3,
-   "explanation": "Only Liaison - Liason is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0260",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "AIIB - Asian Infrastructure Investment Bank",
-    "AIIB - Unmanned Aerial Vehicle",
-    "AIIB - Non Performing Asset",
-    "AIIB - National Testing Agency"
-   ],
-   "answer": 0,
-   "explanation": "Only AIIB - Asian Infrastructure Investment Bank is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0261",
-   "question": "The currency Naira is used in which country?",
-   "options": [
-    "Netherlands",
-    "Uruguay",
-    "Liberia",
-    "Nigeria"
-   ],
-   "answer": 3,
-   "explanation": "Naira is the currency of Nigeria.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0262",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "107 - Se",
-    "107 - Nh",
-    "107 - C",
-    "107 - Bh"
-   ],
-   "answer": 3,
-   "explanation": "Only 107 - Bh is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0263",
-   "question": "Hide is a synonym of which of the following words?",
-   "options": [
-    "Impoverish",
-    "Concur",
-    "Capricious",
-    "Conceal"
-   ],
-   "answer": 3,
-   "explanation": "Hide is a synonym of Conceal.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0264",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Staunch - Decide",
-    "Staunch - Disloyal",
-    "Staunch - Luxurious",
-    "Staunch - Wealthy"
-   ],
-   "answer": 1,
-   "explanation": "Only Staunch - Disloyal is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0265",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Herculean task - A very short distance",
-    "Herculean task - Pay too much",
-    "Herculean task - A very difficult task",
-    "Herculean task - Destroy at an early stage"
-   ],
-   "answer": 2,
-   "explanation": "Only Herculean task - A very difficult task is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0266",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "An examination of a dead body - Post-mortem",
-    "Animals that eat plants and flesh - Omnivores",
-    "One who studies animals - Herbivores",
-    "A disease that spreads worldwide - Pandemic"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who studies animals - Herbivores is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0267",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Liaison - Woolen",
-    "Liaison - Liason",
-    "Liaison - Courgaeous",
-    "Liaison - Yeild"
-   ],
-   "answer": 1,
-   "explanation": "Only Liaison - Liason is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0268",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "AIIB - National Security Guard",
-    "AIIB - Asian Infrastructure Investment Bank",
-    "AIIB - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "AIIB - Comptroller and Auditor General"
-   ],
-   "answer": 1,
-   "explanation": "Only AIIB - Asian Infrastructure Investment Bank is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0269",
-   "question": "The currency Manat is used in which country?",
-   "options": [
-    "Turkmenistan",
-    "Guinea",
-    "Hungary",
-    "Liberia"
-   ],
-   "answer": 0,
-   "explanation": "Manat is the currency of Turkmenistan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0270",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "105 - Mc",
-    "105 - Cn",
-    "105 - Kr",
-    "105 - Db"
-   ],
-   "answer": 3,
-   "explanation": "Only 105 - Db is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0271",
-   "question": "Disparage is a synonym of which of the following words?",
-   "options": [
-    "Lucid",
-    "Belittle",
-    "Docile",
-    "Pacify"
-   ],
-   "answer": 1,
-   "explanation": "Disparage is a synonym of Belittle.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0272",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fickle - Constant",
-    "Fickle - Acquired",
-    "Fickle - Extraordinary",
-    "Fickle - Fine"
-   ],
-   "answer": 0,
-   "explanation": "Only Fickle - Constant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0273",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Herculean task - Keep away from",
-    "Herculean task - A friend only in good times",
-    "Herculean task - To take the risk",
-    "Herculean task - A very difficult task"
-   ],
-   "answer": 3,
-   "explanation": "Only Herculean task - A very difficult task is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0274",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is between seventy and eighty years old - Septuagenarian",
-    "A cure for all diseases - Panacea",
-    "One who loves collecting coins - Somnambulist",
-    "The murder of a human being - Homicide"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who loves collecting coins - Somnambulist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0275",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disappear - Innocense",
-    "Disappear - Ambitous",
-    "Disappear - Bicycal",
-    "Disappear - Dissappear"
-   ],
-   "answer": 3,
-   "explanation": "Only Disappear - Dissappear is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0276",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NDA - South Asian Association for Regional Cooperation",
-    "NDA - National Defence Academy",
-    "NDA - Geostationary Earth Orbit",
-    "NDA - Central Board of Direct Taxes"
-   ],
-   "answer": 1,
-   "explanation": "Only NDA - National Defence Academy is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0277",
-   "question": "The currency Moroccan Dirham is used in which country?",
-   "options": [
-    "Madagascar",
-    "Brunei",
-    "Morocco",
-    "Belgium"
-   ],
-   "answer": 2,
-   "explanation": "Moroccan Dirham is the currency of Morocco.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0278",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "105 - Sg",
-    "105 - Pd",
-    "105 - Db",
-    "105 - Ni"
-   ],
-   "answer": 2,
-   "explanation": "Only 105 - Db is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0279",
-   "question": "Hardworking is a synonym of which of the following words?",
-   "options": [
-    "Bewilder",
-    "Fabricate",
-    "Querulous",
-    "Diligent"
-   ],
-   "answer": 3,
-   "explanation": "Hardworking is a synonym of Diligent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0280",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fickle - Verbose",
-    "Fickle - Constant",
-    "Fickle - Ignorant",
-    "Fickle - Disloyal"
-   ],
-   "answer": 1,
-   "explanation": "Only Fickle - Constant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0281",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fall flat - Fail to have the intended effect",
-    "Fall flat - Daydreams",
-    "Fall flat - To be involved in everything",
-    "Fall flat - In disorder"
-   ],
-   "answer": 0,
-   "explanation": "Only Fall flat - Fail to have the intended effect is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0282",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Government by officials - Bureaucracy",
-    "One who is all powerful - Omniscient",
-    "One who is more than one hundred years old - Centenarian",
-    "A place where medicines are prepared - Pharmacy"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who is all powerful - Omniscient is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0283",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disappear - Begining",
-    "Disappear - Curtesy",
-    "Disappear - Dissappear",
-    "Disappear - Concious"
-   ],
-   "answer": 2,
-   "explanation": "Only Disappear - Dissappear is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0284",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NDA - Defence Research and Development Organisation",
-    "NDA - National Defence Academy",
-    "NDA - World Intellectual Property Organization",
-    "NDA - Oral Rehydration Solution"
-   ],
-   "answer": 1,
-   "explanation": "Only NDA - National Defence Academy is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0285",
-   "question": "The currency Barbadian Dollar is used in which country?",
-   "options": [
-    "Somalia",
-    "Guatemala",
-    "Barbados",
-    "Uzbekistan"
-   ],
-   "answer": 2,
-   "explanation": "Barbadian Dollar is the currency of Barbados.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0286",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "33 - In",
-    "33 - Li",
-    "33 - As",
-    "33 - Sr"
-   ],
-   "answer": 2,
-   "explanation": "Only 33 - As is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0287",
-   "question": "Draw out is a synonym of which of the following words?",
-   "options": [
-    "Esoteric",
-    "Elicit",
-    "Bewilder",
-    "Predicament"
-   ],
-   "answer": 1,
-   "explanation": "Draw out is a synonym of Elicit.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0288",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Condemn - Favourable",
-    "Condemn - Fragile",
-    "Condemn - Praise",
-    "Condemn - Significant"
-   ],
-   "answer": 2,
-   "explanation": "Only Condemn - Praise is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0289",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fall flat - A person without influence",
-    "Fall flat - Miscellaneous items",
-    "Fall flat - Fail to have the intended effect",
-    "Fall flat - Think before acting"
-   ],
-   "answer": 2,
-   "explanation": "Only Fall flat - Fail to have the intended effect is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0290",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A disease that occurs regularly in a region - Inimitable",
-    "A place where birds are kept - Aviary",
-    "Government by a king or queen - Monarchy",
-    "Something that lasts for a very short time - Ephemeral"
-   ],
-   "answer": 0,
-   "explanation": "The pair A disease that occurs regularly in a region - Inimitable is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0291",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acknowledgment - Aknowledgment",
-    "Acknowledgment - Labratory",
-    "Acknowledgment - Religous",
-    "Acknowledgment - Sacrafice"
-   ],
-   "answer": 0,
-   "explanation": "Only Acknowledgment - Aknowledgment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0292",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PSLV - Food and Agriculture Organization",
-    "PSLV - Polar Satellite Launch Vehicle",
-    "PSLV - Public Distribution System",
-    "PSLV - Light Emitting Diode"
-   ],
-   "answer": 1,
-   "explanation": "Only PSLV - Polar Satellite Launch Vehicle is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0293",
-   "question": "The currency Tugrik is used in which country?",
-   "options": [
-    "Angola",
-    "New Zealand",
-    "Rwanda",
-    "Mongolia"
-   ],
-   "answer": 3,
-   "explanation": "Tugrik is the currency of Mongolia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0294",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "33 - As",
-    "33 - Fl",
-    "33 - Ar",
-    "33 - Mn"
-   ],
-   "answer": 0,
-   "explanation": "Only 33 - As is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0295",
-   "question": "Forgive is a synonym of which of the following words?",
-   "options": [
-    "Condone",
-    "Vehement",
-    "Anarchy",
-    "Tedious"
-   ],
-   "answer": 0,
-   "explanation": "Forgive is a synonym of Condone.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0296",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Condemn - Praise",
-    "Condemn - Cowardly",
-    "Condemn - Conventional",
-    "Condemn - Rigid"
-   ],
-   "answer": 0,
-   "explanation": "Only Condemn - Praise is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0297",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A slap on the wrist - A mild punishment",
-    "A slap on the wrist - To take the risk",
-    "A slap on the wrist - To make every possible effort",
-    "A slap on the wrist - Avoid the main point"
-   ],
-   "answer": 0,
-   "explanation": "Only A slap on the wrist - A mild punishment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0298",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who cannot read or write - Disinfectant",
-    "One who cannot be heard - Inaudible",
-    "A place where ships are repaired - Dockyard",
-    "A person employed to drive a car - Chauffeur"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who cannot read or write - Disinfectant is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0299",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Acknowledgment - Threshhold",
-    "Acknowledgment - Coloumn",
-    "Acknowledgment - Aknowledgment",
-    "Acknowledgment - Recieve"
-   ],
-   "answer": 2,
-   "explanation": "Only Acknowledgment - Aknowledgment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0300",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PSLV - Polar Satellite Launch Vehicle",
-    "PSLV - International Court of Justice",
-    "PSLV - Immediate Payment Service",
-    "PSLV - Electrocardiogram"
-   ],
-   "answer": 0,
-   "explanation": "Only PSLV - Polar Satellite Launch Vehicle is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0301",
-   "question": "The currency Burundian Franc is used in which country?",
-   "options": [
-    "Vanuatu",
-    "Brazil",
-    "Burundi",
-    "Norway"
-   ],
-   "answer": 2,
-   "explanation": "Burundian Franc is the currency of Burundi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0302",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "110 - Pu",
-    "110 - Br",
-    "110 - Ds",
-    "110 - Sg"
-   ],
-   "answer": 2,
-   "explanation": "Only 110 - Ds is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0303",
-   "question": "Elation is a synonym of which of the following words?",
-   "options": [
-    "Ingenious",
-    "Euphoria",
-    "Prominent",
-    "Candid"
-   ],
-   "answer": 1,
-   "explanation": "Elation is a synonym of Euphoria.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0304",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Enmity - Clean",
-    "Enmity - Obedient",
-    "Enmity - Friendship",
-    "Enmity - Abundance"
-   ],
-   "answer": 2,
-   "explanation": "Only Enmity - Friendship is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0305",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A slap on the wrist - Repeat the same point",
-    "A slap on the wrist - Become known",
-    "A slap on the wrist - A mild punishment",
-    "A slap on the wrist - Criticise"
-   ],
-   "answer": 2,
-   "explanation": "Only A slap on the wrist - A mild punishment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0306",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who does not believe in God - Numismatist",
-    "A person who makes pots - Potter",
-    "A person who has just started learning something - Beginner",
-    "A place where animals are kept - Zoo"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who does not believe in God - Numismatist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0307",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Excellent - Fulfill",
-    "Excellent - Preferance",
-    "Excellent - Excelent",
-    "Excellent - Threshhold"
-   ],
-   "answer": 2,
-   "explanation": "Only Excellent - Excelent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0308",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "JAM - Gross National Product",
-    "JAM - Minimum Support Price",
-    "JAM - Jan Dhan, Aadhaar and Mobile",
-    "JAM - Wholesale Price Index"
-   ],
-   "answer": 2,
-   "explanation": "Only JAM - Jan Dhan, Aadhaar and Mobile is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0309",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Slovenia",
-    "France",
-    "Romania",
-    "Bahamas"
-   ],
-   "answer": 0,
-   "explanation": "Euro is the currency of Slovenia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0310",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "110 - Am",
-    "110 - Ds",
-    "110 - O",
-    "110 - Rb"
-   ],
-   "answer": 1,
-   "explanation": "Only 110 - Ds is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0311",
-   "question": "Frugal is a synonym of which of the following words?",
-   "options": [
-    "Uncanny",
-    "Conspicuous",
-    "Thrifty",
-    "Infamous"
-   ],
-   "answer": 2,
-   "explanation": "Frugal is a synonym of Thrifty.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0312",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Enmity - Necessary",
-    "Enmity - Friendship",
-    "Enmity - Foolish",
-    "Enmity - Abundance"
-   ],
-   "answer": 1,
-   "explanation": "Only Enmity - Friendship is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0313",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A chip on the shoulder - A feeling of resentment",
-    "A chip on the shoulder - To retract one's statement",
-    "A chip on the shoulder - A selfish motive",
-    "A chip on the shoulder - Have a selfish motive"
-   ],
-   "answer": 0,
-   "explanation": "Only A chip on the shoulder - A feeling of resentment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0314",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that cannot be eaten - Inedible",
-    "One who is unable to pay his debts - Insolvent",
-    "One who loves books - Bibliophile",
-    "A long speech by one person in a group - Amphibians"
-   ],
-   "answer": 3,
-   "explanation": "The pair A long speech by one person in a group - Amphibians is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0315",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Excellent - Excelent",
-    "Excellent - Exagerate",
-    "Excellent - Dilemna",
-    "Excellent - Managment"
-   ],
-   "answer": 0,
-   "explanation": "Only Excellent - Excelent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0316",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "JAM - Jan Dhan, Aadhaar and Mobile",
-    "JAM - Geosynchronous Satellite Launch Vehicle",
-    "JAM - New Development Bank",
-    "JAM - European Organization for Nuclear Research"
-   ],
-   "answer": 0,
-   "explanation": "Only JAM - Jan Dhan, Aadhaar and Mobile is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0317",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Jordan",
-    "Bangladesh",
-    "Monaco",
-    "Cambodia"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Monaco.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0318",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "85 - Fm",
-    "85 - Ne",
-    "85 - At",
-    "85 - H"
-   ],
-   "answer": 2,
-   "explanation": "Only 85 - At is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0319",
-   "question": "Unstable is a synonym of which of the following words?",
-   "options": [
-    "Volatile",
-    "Proficient",
-    "Pertinent",
-    "Deteriorate"
-   ],
-   "answer": 0,
-   "explanation": "Unstable is a synonym of Volatile.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0320",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Coarse - Unproductive",
-    "Coarse - Unrepentant",
-    "Coarse - Fine",
-    "Coarse - Intensify"
-   ],
-   "answer": 2,
-   "explanation": "Only Coarse - Fine is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0321",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A chip on the shoulder - Have a selfish motive",
-    "A chip on the shoulder - A feeling of resentment",
-    "A chip on the shoulder - A decision cannot be changed",
-    "A chip on the shoulder - Bear the consequences"
-   ],
-   "answer": 1,
-   "explanation": "Only A chip on the shoulder - A feeling of resentment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0322",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A speech made without preparation - Hydrophobic",
-    "A place where fishes are kept - Aquarium",
-    "A person who mends clothes - Tailor",
-    "A person who makes pots - Potter"
-   ],
-   "answer": 0,
-   "explanation": "The pair A speech made without preparation - Hydrophobic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0323",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Friend - Apparant",
-    "Friend - Commitee",
-    "Friend - Irresistable",
-    "Friend - Freind"
-   ],
-   "answer": 3,
-   "explanation": "Only Friend - Freind is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0324",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICMR - International Securities Identification Number",
-    "ICMR - Indian Council of Agricultural Research",
-    "ICMR - International Maritime Organization",
-    "ICMR - Indian Council of Medical Research"
-   ],
-   "answer": 3,
-   "explanation": "Only ICMR - Indian Council of Medical Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0325",
-   "question": "The currency Birr is used in which country?",
-   "options": [
-    "Paraguay",
-    "Bolivia",
-    "Qatar",
-    "Ethiopia"
-   ],
-   "answer": 3,
-   "explanation": "Birr is the currency of Ethiopia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0326",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "85 - Ru",
-    "85 - Tc",
-    "85 - N",
-    "85 - At"
-   ],
-   "answer": 3,
-   "explanation": "Only 85 - At is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0327",
-   "question": "Clear is a synonym of which of the following words?",
-   "options": [
-    "Lucid",
-    "Reverence",
-    "Resilient",
-    "Intrinsic"
-   ],
-   "answer": 0,
-   "explanation": "Clear is a synonym of Lucid.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0328",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Coarse - Fearful",
-    "Coarse - Malevolent",
-    "Coarse - Fine",
-    "Coarse - Occasional"
-   ],
-   "answer": 2,
-   "explanation": "Only Coarse - Fine is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0329",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Up to the mark - Be logically sound",
-    "Up to the mark - To be secretly amused",
-    "Up to the mark - Miscellaneous items",
-    "Up to the mark - Of the required standard"
-   ],
-   "answer": 3,
-   "explanation": "Only Up to the mark - Of the required standard is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0330",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that can be eaten - Meteorologist",
-    "Something that can be easily broken - Fragile",
-    "A disease that spreads worldwide - Pandemic",
-    "One who is unable to pay his debts - Insolvent"
-   ],
-   "answer": 0,
-   "explanation": "The pair Something that can be eaten - Meteorologist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0331",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Friend - Seperate",
-    "Friend - Hieght",
-    "Friend - Labratory",
-    "Friend - Freind"
-   ],
-   "answer": 3,
-   "explanation": "Only Friend - Freind is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0332",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ICMR - Telecom Regulatory Authority of India",
-    "ICMR - Sports Authority of India",
-    "ICMR - Indian Council of Medical Research",
-    "ICMR - Public Distribution System"
-   ],
-   "answer": 2,
-   "explanation": "Only ICMR - Indian Council of Medical Research is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0333",
-   "question": "The currency Tanzanian Shilling is used in which country?",
-   "options": [
-    "Portugal",
-    "Tunisia",
-    "Panama",
-    "Tanzania"
-   ],
-   "answer": 3,
-   "explanation": "Tanzanian Shilling is the currency of Tanzania.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0334",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "112 - Nh",
-    "112 - Ta",
-    "112 - Tl",
-    "112 - Cn"
-   ],
-   "answer": 3,
-   "explanation": "Only 112 - Cn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0335",
-   "question": "Unfriendly is a synonym of which of the following words?",
-   "options": [
-    "Hostile",
-    "Condone",
-    "Fickle",
-    "Indict"
-   ],
-   "answer": 0,
-   "explanation": "Unfriendly is a synonym of Hostile.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0336",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Formidable - Ignorant",
-    "Formidable - Prosperity",
-    "Formidable - Weak",
-    "Formidable - Assist"
-   ],
-   "answer": 2,
-   "explanation": "Only Formidable - Weak is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0337",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Up to the mark - Of the required standard",
-    "Up to the mark - Apologise humbly",
-    "Up to the mark - In disorder",
-    "Up to the mark - Convey a great deal"
-   ],
-   "answer": 0,
-   "explanation": "Only Up to the mark - Of the required standard is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0338",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "The murder of one's mother - Matricide",
-    "One who studies insects - Xenophobic",
-    "A medicine that reduces pain - Analgesic",
-    "A disease that spreads worldwide - Pandemic"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who studies insects - Xenophobic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0339",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Noticeable - Litereture",
-    "Noticeable - Harrass",
-    "Noticeable - Noticable",
-    "Noticeable - Succesful"
-   ],
-   "answer": 2,
-   "explanation": "Only Noticeable - Noticable is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0340",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "WIPO - World Intellectual Property Organization",
-    "WIPO - National Pension System",
-    "WIPO - International Hockey Federation",
-    "WIPO - National Aeronautics and Space Administration"
-   ],
-   "answer": 0,
-   "explanation": "Only WIPO - World Intellectual Property Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0341",
-   "question": "The currency Pound Sterling is used in which country?",
-   "options": [
-    "Sudan",
-    "United Kingdom",
-    "Colombia",
-    "Samoa"
-   ],
-   "answer": 1,
-   "explanation": "Pound Sterling is the currency of United Kingdom.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0342",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "112 - Ir",
-    "112 - Cr",
-    "112 - Ga",
-    "112 - Cn"
-   ],
-   "answer": 3,
-   "explanation": "Only 112 - Cn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0343",
-   "question": "Effectiveness is a synonym of which of the following words?",
-   "options": [
-    "Antipathy",
-    "Malevolent",
-    "Vengeance",
-    "Efficacy"
-   ],
-   "answer": 3,
-   "explanation": "Effectiveness is a synonym of Efficacy.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0344",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Formidable - Extrinsic",
-    "Formidable - Weak",
-    "Formidable - Retain",
-    "Formidable - Energetic"
-   ],
-   "answer": 1,
-   "explanation": "Only Formidable - Weak is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0345",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "See eye to eye - Do something remarkable",
-    "See eye to eye - Interfere",
-    "See eye to eye - Gain an advantage secretly",
-    "See eye to eye - Agree completely"
-   ],
-   "answer": 3,
-   "explanation": "Only See eye to eye - Agree completely is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0346",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who mends clothes - Tailor",
-    "One who studies the origin of words - Etymologist",
-    "The practice of having many wives - Linguist",
-    "One who talks too much - Garrulous"
-   ],
-   "answer": 2,
-   "explanation": "The pair The practice of having many wives - Linguist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0347",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Noticeable - Grammer",
-    "Noticeable - Noticable",
-    "Noticeable - Jewelery",
-    "Noticeable - Tounge"
-   ],
-   "answer": 1,
-   "explanation": "Only Noticeable - Noticable is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0348",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "WIPO - Airborne Warning and Control System",
-    "WIPO - Adenosine Triphosphate",
-    "WIPO - World Intellectual Property Organization",
-    "WIPO - Oral Rehydration Solution"
-   ],
-   "answer": 2,
-   "explanation": "Only WIPO - World Intellectual Property Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0349",
-   "question": "The currency Jordanian Dinar is used in which country?",
-   "options": [
-    "Belgium",
-    "Switzerland",
-    "Jordan",
-    "Moldova"
-   ],
-   "answer": 2,
-   "explanation": "Jordanian Dinar is the currency of Jordan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0350",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "103 - K",
-    "103 - B",
-    "103 - Zr",
-    "103 - Lr"
-   ],
-   "answer": 3,
-   "explanation": "Only 103 - Lr is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0351",
-   "question": "Hopeless is a synonym of which of the following words?",
-   "options": [
-    "Ignominy",
-    "Erudite",
-    "Despondent",
-    "Eminent"
-   ],
-   "answer": 2,
-   "explanation": "Hopeless is a synonym of Despondent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0352",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tentative - Praise",
-    "Tentative - Modern",
-    "Tentative - Permanent",
-    "Tentative - Definite"
-   ],
-   "answer": 3,
-   "explanation": "Only Tentative - Definite is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0353",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "See eye to eye - Without wasting words",
-    "See eye to eye - Agree completely",
-    "See eye to eye - A miser",
-    "See eye to eye - To make a fresh start"
-   ],
-   "answer": 1,
-   "explanation": "Only See eye to eye - Agree completely is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0354",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person employed to drive a car - Chauffeur",
-    "A speech made to oneself when alone - Hydrophobic",
-    "One who is present everywhere - Omnipresent",
-    "A study of the human body - Anatomy"
-   ],
-   "answer": 1,
-   "explanation": "The pair A speech made to oneself when alone - Hydrophobic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0355",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Indispensable - Interupt",
-    "Indispensable - Accidently",
-    "Indispensable - Indispensible",
-    "Indispensable - Beleive"
-   ],
-   "answer": 2,
-   "explanation": "Only Indispensable - Indispensible is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0356",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RBI - Reserve Bank of India",
-    "RBI - Pradhan Mantri Ujjwala Yojana",
-    "RBI - International Monetary Fund",
-    "RBI - Institute of Banking Personnel Selection"
-   ],
-   "answer": 0,
-   "explanation": "Only RBI - Reserve Bank of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0357",
-   "question": "The currency Solomon Islands Dollar is used in which country?",
-   "options": [
-    "Solomon Islands",
-    "Albania",
-    "Chad",
-    "France"
-   ],
-   "answer": 0,
-   "explanation": "Solomon Islands Dollar is the currency of Solomon Islands.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0358",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "103 - Bi",
-    "103 - Th",
-    "103 - Tl",
-    "103 - Lr"
-   ],
-   "answer": 3,
-   "explanation": "Only 103 - Lr is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0359",
-   "question": "Rude is a synonym of which of the following words?",
-   "options": [
-    "Disdain",
-    "Hypocrisy",
-    "Obstinate",
-    "Insolent"
-   ],
-   "answer": 3,
-   "explanation": "Rude is a synonym of Insolent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0360",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tentative - Lax",
-    "Tentative - Definite",
-    "Tentative - Favourable",
-    "Tentative - Extravagant"
-   ],
-   "answer": 1,
-   "explanation": "Only Tentative - Definite is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0361",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Play second fiddle - Take a subordinate role",
-    "Play second fiddle - Send a short letter",
-    "Play second fiddle - Bear the consequences",
-    "Play second fiddle - Make money selfishly"
-   ],
-   "answer": 0,
-   "explanation": "Only Play second fiddle - Take a subordinate role is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0362",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who cannot be heard - Inaudible",
-    "Government by the wealthy - Plutocracy",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "Government by a king or queen - Blacksmith"
-   ],
-   "answer": 3,
-   "explanation": "The pair Government by a king or queen - Blacksmith is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0363",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Indispensable - Indispensible",
-    "Indispensable - Ommision",
-    "Indispensable - Dependant",
-    "Indispensable - Gaurantee"
-   ],
-   "answer": 0,
-   "explanation": "Only Indispensable - Indispensible is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0364",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "RBI - Indo-Tibetan Border Police",
-    "RBI - Dematerialised account for shares",
-    "RBI - Reserve Bank of India",
-    "RBI - Permanent Account Number"
-   ],
-   "answer": 2,
-   "explanation": "Only RBI - Reserve Bank of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0365",
-   "question": "The currency Dinar is used in which country?",
-   "options": [
-    "Serbia",
-    "Austria",
-    "Czech Republic",
-    "Senegal"
-   ],
-   "answer": 0,
-   "explanation": "Dinar is the currency of Serbia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0366",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "92 - Pd",
-    "92 - Hs",
-    "92 - Sn",
-    "92 - U"
-   ],
-   "answer": 3,
-   "explanation": "Only 92 - U is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0367",
-   "question": "Lacking is a synonym of which of the following words?",
-   "options": [
-    "Euphoria",
-    "Indict",
-    "Deficient",
-    "Plausible"
-   ],
-   "answer": 2,
-   "explanation": "Lacking is a synonym of Deficient.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0368",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Prodigal - Thrifty",
-    "Prodigal - Convict",
-    "Prodigal - Barren",
-    "Prodigal - Talkative"
-   ],
-   "answer": 0,
-   "explanation": "Only Prodigal - Thrifty is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0369",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Play second fiddle - Be ruined",
-    "Play second fiddle - To ask someone to leave",
-    "Play second fiddle - Become known",
-    "Play second fiddle - Take a subordinate role"
-   ],
-   "answer": 3,
-   "explanation": "Only Play second fiddle - Take a subordinate role is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0370",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who studies birds - Ornithologist",
-    "A disease that spreads by contact - Contagious",
-    "One who has an unreasonable fear of strangers - Xenophobic",
-    "Government by one person with absolute power - Insolvent"
-   ],
-   "answer": 3,
-   "explanation": "The pair Government by one person with absolute power - Insolvent is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0371",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Restaurant - Apparant",
-    "Restaurant - Minature",
-    "Restaurant - Facinate",
-    "Restaurant - Restaurent"
-   ],
-   "answer": 3,
-   "explanation": "Only Restaurant - Restaurent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0372",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMJDY - European Organization for Nuclear Research",
-    "PMJDY - Dematerialised account for shares",
-    "PMJDY - Minimum Support Price",
-    "PMJDY - Pradhan Mantri Jan Dhan Yojana"
-   ],
-   "answer": 3,
-   "explanation": "Only PMJDY - Pradhan Mantri Jan Dhan Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0373",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Albania",
-    "Mauritania",
-    "Malta",
-    "Gambia"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Malta.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0374",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "92 - U",
-    "92 - Sb",
-    "92 - Tm",
-    "92 - Tb"
-   ],
-   "answer": 0,
-   "explanation": "Only 92 - U is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0375",
-   "question": "Calm is a synonym of which of the following words?",
-   "options": [
-    "Tentative",
-    "Prominent",
-    "Conspicuous",
-    "Placid"
-   ],
-   "answer": 3,
-   "explanation": "Calm is a synonym of Placid.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0376",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Prodigal - Cruel",
-    "Prodigal - Thrifty",
-    "Prodigal - Confirm",
-    "Prodigal - Agreement"
-   ],
-   "answer": 1,
-   "explanation": "Only Prodigal - Thrifty is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0377",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A thorn in one's flesh - A constant source of trouble",
-    "A thorn in one's flesh - Interfere",
-    "A thorn in one's flesh - To be kept waiting",
-    "A thorn in one's flesh - To be in conflict"
-   ],
-   "answer": 0,
-   "explanation": "Only A thorn in one's flesh - A constant source of trouble is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0378",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where money is coined - Mint",
-    "One who does not believe in God - Atheist",
-    "One who does not know how to read and write - Illiterate",
-    "One who studies plants - Chauffeur"
-   ],
-   "answer": 3,
-   "explanation": "The pair One who studies plants - Chauffeur is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0379",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Restaurant - Oportunity",
-    "Restaurant - Restaurent",
-    "Restaurant - Aquiesce",
-    "Restaurant - Fulfill"
-   ],
-   "answer": 1,
-   "explanation": "Only Restaurant - Restaurent is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0380",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMJDY - International Securities Identification Number",
-    "PMJDY - Pradhan Mantri Jan Dhan Yojana",
-    "PMJDY - Pradhan Mantri Fasal Bima Yojana",
-    "PMJDY - International Space Station"
-   ],
-   "answer": 1,
-   "explanation": "Only PMJDY - Pradhan Mantri Jan Dhan Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0381",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Qatar",
-    "Mali",
-    "United Kingdom",
-    "Vanuatu"
-   ],
-   "answer": 1,
-   "explanation": "CFA Franc is the currency of Mali.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0382",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "71 - Sn",
-    "71 - Rn",
-    "71 - Lu",
-    "71 - P"
-   ],
-   "answer": 2,
-   "explanation": "Only 71 - Lu is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0383",
-   "question": "Impending is a synonym of which of the following words?",
-   "options": [
-    "Enigma",
-    "Imminent",
-    "Penchant",
-    "Timid"
-   ],
-   "answer": 1,
-   "explanation": "Impending is a synonym of Imminent.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0384",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fallacy - Truth",
-    "Fallacy - Counterfeit",
-    "Fallacy - Necessary",
-    "Fallacy - Meagre"
-   ],
-   "answer": 0,
-   "explanation": "Only Fallacy - Truth is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0385",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "A thorn in one's flesh - Be the dominant person",
-    "A thorn in one's flesh - To win a victory",
-    "A thorn in one's flesh - An absurd and unlikely story",
-    "A thorn in one's flesh - A constant source of trouble"
-   ],
-   "answer": 3,
-   "explanation": "Only A thorn in one's flesh - A constant source of trouble is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0386",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A conversation between two people - Dialogue",
-    "A person who cuts hair - Barber",
-    "One who is always hopeful - Armoury",
-    "A person who is an expert in a field - Connoisseur"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who is always hopeful - Armoury is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0387",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ridiculous - Independance",
-    "Ridiculous - Relevent",
-    "Ridiculous - Ridiculos",
-    "Ridiculous - Inteligence"
-   ],
-   "answer": 2,
-   "explanation": "Only Ridiculous - Ridiculos is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0388",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMGSY - Pradhan Mantri Gram Sadak Yojana",
-    "PMGSY - Employees' Provident Fund",
-    "PMGSY - Study Webs of Active Learning for Young Aspiring Minds",
-    "PMGSY - Launch Vehicle Mark 3"
-   ],
-   "answer": 0,
-   "explanation": "Only PMGSY - Pradhan Mantri Gram Sadak Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0389",
-   "question": "The currency Convertible Mark is used in which country?",
-   "options": [
-    "Togo",
-    "Bosnia and Herzegovina",
-    "Switzerland",
-    "Lebanon"
-   ],
-   "answer": 1,
-   "explanation": "Convertible Mark is the currency of Bosnia and Herzegovina.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0390",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "71 - No",
-    "71 - Lu",
-    "71 - Ds",
-    "71 - Fm"
-   ],
-   "answer": 1,
-   "explanation": "Only 71 - Lu is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0391",
-   "question": "Relevant is a synonym of which of the following words?",
-   "options": [
-    "Pugnacious",
-    "Spurious",
-    "Fluctuate",
-    "Germane"
-   ],
-   "answer": 3,
-   "explanation": "Relevant is a synonym of Germane.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0392",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fallacy - Malevolent",
-    "Fallacy - Convict",
-    "Fallacy - Truth",
-    "Fallacy - Diminish"
-   ],
-   "answer": 2,
-   "explanation": "Only Fallacy - Truth is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0393",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Left-handed compliment - An ambiguous compliment",
-    "Left-handed compliment - Very rarely",
-    "Left-handed compliment - Agree completely",
-    "Left-handed compliment - To be in conflict"
-   ],
-   "answer": 0,
-   "explanation": "Only Left-handed compliment - An ambiguous compliment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0394",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that is no longer in use - Obsolete",
-    "Government by one person with absolute power - Autocracy",
-    "A person who eats only plants and no animal products - Hangar",
-    "Animals that live in groups - Gregarious"
-   ],
-   "answer": 2,
-   "explanation": "The pair A person who eats only plants and no animal products - Hangar is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0395",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ridiculous - Advantagous",
-    "Ridiculous - Convinient",
-    "Ridiculous - Exagerate",
-    "Ridiculous - Ridiculos"
-   ],
-   "answer": 3,
-   "explanation": "Only Ridiculous - Ridiculos is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0396",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMGSY - Pradhan Mantri Gram Sadak Yojana",
-    "PMGSY - United Nations Development Programme",
-    "PMGSY - Punjab National Bank",
-    "PMGSY - Indian Financial System Code"
-   ],
-   "answer": 0,
-   "explanation": "Only PMGSY - Pradhan Mantri Gram Sadak Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0397",
-   "question": "The currency Guinean Franc is used in which country?",
-   "options": [
-    "Guinea",
-    "Senegal",
-    "Thailand",
-    "Kenya"
-   ],
-   "answer": 0,
-   "explanation": "Guinean Franc is the currency of Guinea.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0398",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "29 - Os",
-    "29 - Np",
-    "29 - Am",
-    "29 - Cu"
-   ],
-   "answer": 3,
-   "explanation": "Only 29 - Cu is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0399",
-   "question": "Greedy is a synonym of which of the following words?",
-   "options": [
-    "Voracious",
-    "Reticent",
-    "Candid",
-    "Peril"
-   ],
-   "answer": 0,
-   "explanation": "Greedy is a synonym of Voracious.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0400",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vivacious - Pessimistic",
-    "Vivacious - Dull",
-    "Vivacious - Birth",
-    "Vivacious - Facilitate"
-   ],
-   "answer": 1,
-   "explanation": "Only Vivacious - Dull is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0401",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Left-handed compliment - A decision cannot be changed",
-    "Left-handed compliment - To retract one's statement",
-    "Left-handed compliment - Convey a great deal",
-    "Left-handed compliment - An ambiguous compliment"
-   ],
-   "answer": 3,
-   "explanation": "Only Left-handed compliment - An ambiguous compliment is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0402",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is more than one hundred years old - Centenarian",
-    "One who studies the origin of words - Etymologist",
-    "Plants that live for one season - Annuals",
-    "A person who writes books - Numismatist"
-   ],
-   "answer": 3,
-   "explanation": "The pair A person who writes books - Numismatist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0403",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Omission - Inteligence",
-    "Omission - Bureu",
-    "Omission - Villian",
-    "Omission - Ommision"
-   ],
-   "answer": 3,
-   "explanation": "Only Omission - Ommision is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0404",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NTA - Fiscal Responsibility and Budget Management",
-    "NTA - Pradhan Mantri Jan Arogya Yojana",
-    "NTA - National Eligibility Test",
-    "NTA - National Testing Agency"
-   ],
-   "answer": 3,
-   "explanation": "Only NTA - National Testing Agency is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0405",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "North Korea",
-    "Tanzania",
-    "Luxembourg",
-    "Qatar"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Luxembourg.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0406",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "29 - Cu",
-    "29 - Sb",
-    "29 - Md",
-    "29 - Al"
-   ],
-   "answer": 0,
-   "explanation": "Only 29 - Cu is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0407",
-   "question": "Poverty is a synonym of which of the following words?",
-   "options": [
-    "Sporadic",
-    "Indolent",
-    "Turbulent",
-    "Indigence"
-   ],
-   "answer": 3,
-   "explanation": "Poverty is a synonym of Indigence.",
-   "topic": "Synonyms",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0408",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vivacious - Dull",
-    "Vivacious - Significant",
-    "Vivacious - Praise",
-    "Vivacious - Facilitate"
-   ],
-   "answer": 0,
-   "explanation": "Only Vivacious - Dull is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0409",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Through thick and thin - Ill feeling",
-    "Through thick and thin - Unacceptable",
-    "Through thick and thin - To make every possible effort",
-    "Through thick and thin - In good and bad times"
-   ],
-   "answer": 3,
-   "explanation": "Only Through thick and thin - In good and bad times is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0410",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who is made to bear the blame for others - Scapegoat",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "Government by the nobility - Aristocracy",
-    "Government by officials - Octogenarian"
-   ],
-   "answer": 3,
-   "explanation": "The pair Government by officials - Octogenarian is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0411",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Omission - Achievment",
-    "Omission - Litereture",
-    "Omission - Concious",
-    "Omission - Ommision"
-   ],
-   "answer": 3,
-   "explanation": "Only Omission - Ommision is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0412",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NTA - Jan Dhan, Aadhaar and Mobile",
-    "NTA - Regional Rural Bank",
-    "NTA - National Testing Agency",
-    "NTA - Geosynchronous Satellite Launch Vehicle"
-   ],
-   "answer": 2,
-   "explanation": "Only NTA - National Testing Agency is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0413",
-   "question": "The currency Rupiah is used in which country?",
-   "options": [
-    "Tonga",
-    "Ireland",
-    "Indonesia",
-    "Iran"
-   ],
-   "answer": 2,
-   "explanation": "Rupiah is the currency of Indonesia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0414",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "4 - Be",
-    "4 - Ir",
-    "4 - In",
-    "4 - Ge"
-   ],
-   "answer": 0,
-   "explanation": "Only 4 - Be is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0415",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Complacent - Profitable",
-    "Complacent - Self-satisfied",
-    "Complacent - Agree",
-    "Complacent - Secret"
-   ],
-   "answer": 1,
-   "explanation": "Only Complacent - Self-satisfied is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0416",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Negligible - Essential",
-    "Negligible - Genuine",
-    "Negligible - Taciturn",
-    "Negligible - Significant"
-   ],
-   "answer": 3,
-   "explanation": "Only Negligible - Significant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0417",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Through thick and thin - In good and bad times",
-    "Through thick and thin - Relatives",
-    "Through thick and thin - Apologise humbly",
-    "Through thick and thin - To shift responsibility"
-   ],
-   "answer": 0,
-   "explanation": "Only Through thick and thin - In good and bad times is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0418",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Words written on a tomb - Epitaph",
-    "The murder of one's father - Omniscient",
-    "The murder of a human being - Homicide",
-    "One who speaks many languages - Polyglot"
-   ],
-   "answer": 1,
-   "explanation": "The pair The murder of one's father - Omniscient is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0419",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Proceed - Procede",
-    "Proceed - Personel",
-    "Proceed - Recieve",
-    "Proceed - Changable"
-   ],
-   "answer": 0,
-   "explanation": "Only Proceed - Procede is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0420",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ED - Launch Vehicle Mark 3",
-    "ED - Enforcement Directorate",
-    "ED - Medecins Sans Frontieres",
-    "ED - Comptroller and Auditor General"
-   ],
-   "answer": 1,
-   "explanation": "Only ED - Enforcement Directorate is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0421",
-   "question": "The currency US Dollar is used in which country?",
-   "options": [
-    "Peru",
-    "Australia",
-    "Slovakia",
-    "Ecuador"
-   ],
-   "answer": 3,
-   "explanation": "US Dollar is the currency of Ecuador.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0422",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "4 - Fr",
-    "4 - Ge",
-    "4 - Be",
-    "4 - Na"
-   ],
-   "answer": 2,
-   "explanation": "Only 4 - Be is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0423",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Complacent - Patience",
-    "Complacent - Inactive",
-    "Complacent - Deadlock",
-    "Complacent - Self-satisfied"
-   ],
-   "answer": 3,
-   "explanation": "Only Complacent - Self-satisfied is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0424",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Negligible - Significant",
-    "Negligible - Confidence",
-    "Negligible - Apathetic",
-    "Negligible - Scarce"
-   ],
-   "answer": 0,
-   "explanation": "Only Negligible - Significant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0425",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To cry over spilt milk - Facing the same difficulty",
-    "To cry over spilt milk - Under suspicion",
-    "To cry over spilt milk - A constant source of trouble",
-    "To cry over spilt milk - To lament what cannot be undone"
-   ],
-   "answer": 3,
-   "explanation": "Only To cry over spilt milk - To lament what cannot be undone is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0426",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A substance that destroys germs - Disinfectant",
-    "Plants that live for many years - Perennials",
-    "One who is between sixty and seventy years old - Linguist",
-    "One who loves collecting stamps - Philatelist"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who is between sixty and seventy years old - Linguist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0427",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Proceed - Collegue",
-    "Proceed - Beutiful",
-    "Proceed - Tounge",
-    "Proceed - Procede"
-   ],
-   "answer": 3,
-   "explanation": "Only Proceed - Procede is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0428",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ED - Minimum Support Price",
-    "ED - Liquid Crystal Display",
-    "ED - Enforcement Directorate",
-    "ED - Indian Premier League"
-   ],
-   "answer": 2,
-   "explanation": "Only ED - Enforcement Directorate is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0429",
-   "question": "The currency Pakistani Rupee is used in which country?",
-   "options": [
-    "Estonia",
-    "Costa Rica",
-    "Pakistan",
-    "Czech Republic"
-   ],
-   "answer": 2,
-   "explanation": "Pakistani Rupee is the currency of Pakistan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0430",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "37 - Cr",
-    "37 - Rb",
-    "37 - C",
-    "37 - Cu"
-   ],
-   "answer": 1,
-   "explanation": "Only 37 - Rb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0431",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Uncanny - Learned",
-    "Uncanny - Prominent",
-    "Uncanny - Sufficient",
-    "Uncanny - Strange"
-   ],
-   "answer": 3,
-   "explanation": "Only Uncanny - Strange is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0432",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Volatile - Agreement",
-    "Volatile - Blame",
-    "Volatile - Solution",
-    "Volatile - Stable"
-   ],
-   "answer": 3,
-   "explanation": "Only Volatile - Stable is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0433",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To cry over spilt milk - To lament what cannot be undone",
-    "To cry over spilt milk - In close partnership",
-    "To cry over spilt milk - Apologise humbly",
-    "To cry over spilt milk - Lose self-control"
-   ],
-   "answer": 0,
-   "explanation": "Only To cry over spilt milk - To lament what cannot be undone is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0434",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who works with iron - Agnostic",
-    "Government by a king or queen - Monarchy",
-    "A person whose life story is written by another - Biographer",
-    "A person who walks in his sleep - Somnambulist"
-   ],
-   "answer": 0,
-   "explanation": "The pair A person who works with iron - Agnostic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0435",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Medieval - Medival",
-    "Medieval - Dependant",
-    "Medieval - Carrage",
-    "Medieval - Religous"
-   ],
-   "answer": 0,
-   "explanation": "Only Medieval - Medival is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0436",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMFBY - Jan Dhan, Aadhaar and Mobile",
-    "PMFBY - Brazil, Russia, India, China and South Africa",
-    "PMFBY - Pradhan Mantri Fasal Bima Yojana",
-    "PMFBY - International Telecommunication Union"
-   ],
-   "answer": 2,
-   "explanation": "Only PMFBY - Pradhan Mantri Fasal Bima Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0437",
-   "question": "The currency Mexican Peso is used in which country?",
-   "options": [
-    "Vanuatu",
-    "Mexico",
-    "Ukraine",
-    "Mongolia"
-   ],
-   "answer": 1,
-   "explanation": "Mexican Peso is the currency of Mexico.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0438",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "37 - Rb",
-    "37 - Au",
-    "37 - H",
-    "37 - Fe"
-   ],
-   "answer": 0,
-   "explanation": "Only 37 - Rb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0439",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Uncanny - Generous",
-    "Uncanny - Everlasting",
-    "Uncanny - Strange",
-    "Uncanny - Filthy"
-   ],
-   "answer": 2,
-   "explanation": "Only Uncanny - Strange is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0440",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Volatile - Stable",
-    "Volatile - Counterfeit",
-    "Volatile - Unruly",
-    "Volatile - Scanty"
-   ],
-   "answer": 0,
-   "explanation": "Only Volatile - Stable is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0441",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To move heaven and earth - Much excitement over a trivial matter",
-    "To move heaven and earth - To make every possible effort",
-    "To move heaven and earth - Generally",
-    "To move heaven and earth - Extremely happy"
-   ],
-   "answer": 1,
-   "explanation": "Only To move heaven and earth - To make every possible effort is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0442",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that cannot be eaten - Inedible",
-    "One who cannot be heard - Inaudible",
-    "Words with the same meaning - Drunkard",
-    "A place where ships are repaired - Dockyard"
-   ],
-   "answer": 2,
-   "explanation": "The pair Words with the same meaning - Drunkard is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0443",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Medieval - Medival",
-    "Medieval - Enviroment",
-    "Medieval - Knowlege",
-    "Medieval - Managment"
-   ],
-   "answer": 0,
-   "explanation": "Only Medieval - Medival is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0444",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PMFBY - Pradhan Mantri Fasal Bima Yojana",
-    "PMFBY - International Committee of the Red Cross",
-    "PMFBY - Immediate Payment Service",
-    "PMFBY - Digital Infrastructure for Knowledge Sharing"
-   ],
-   "answer": 0,
-   "explanation": "Only PMFBY - Pradhan Mantri Fasal Bima Yojana is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0445",
-   "question": "The currency Rand is used in which country?",
-   "options": [
-    "Hungary",
-    "Egypt",
-    "South Africa",
-    "Ghana"
-   ],
-   "answer": 2,
-   "explanation": "Rand is the currency of South Africa.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0446",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "115 - Mc",
-    "115 - Lr",
-    "115 - Al",
-    "115 - Pa"
-   ],
-   "answer": 0,
-   "explanation": "Only 115 - Mc is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0447",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Lament - Mourn",
-    "Lament - Severe",
-    "Lament - Thin",
-    "Lament - Dreadful"
-   ],
-   "answer": 0,
-   "explanation": "Only Lament - Mourn is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0448",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Genuine - Counterfeit",
-    "Genuine - Cowardly",
-    "Genuine - Secure",
-    "Genuine - Diminish"
-   ],
-   "answer": 0,
-   "explanation": "Only Genuine - Counterfeit is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0449",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "To move heaven and earth - Much excitement over a trivial matter",
-    "To move heaven and earth - To make every possible effort",
-    "To move heaven and earth - Refuse to change one's stand",
-    "To move heaven and earth - Ill feeling"
-   ],
-   "answer": 1,
-   "explanation": "Only To move heaven and earth - To make every possible effort is correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0450",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A life story written by oneself - Autobiography",
-    "One who speaks very little - Taciturn",
-    "One who loves books - Florist",
-    "One who never makes a mistake - Infallible"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who loves books - Florist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0451",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Courtesy - Arguement",
-    "Courtesy - Beleive",
-    "Courtesy - Curtesy",
-    "Courtesy - Agressive"
-   ],
-   "answer": 2,
-   "explanation": "Only Courtesy - Curtesy is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0452",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CTET - International Atomic Energy Agency",
-    "CTET - Central Teacher Eligibility Test",
-    "CTET - Telecom Regulatory Authority of India",
-    "CTET - International Telecommunication Union"
-   ],
-   "answer": 1,
-   "explanation": "Only CTET - Central Teacher Eligibility Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0453",
-   "question": "The currency Cuban Peso is used in which country?",
-   "options": [
-    "Chad",
-    "Cuba",
-    "Burkina Faso",
-    "Seychelles"
-   ],
-   "answer": 1,
-   "explanation": "Cuban Peso is the currency of Cuba.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0454",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "115 - Hf",
-    "115 - Ce",
-    "115 - Mc",
-    "115 - He"
-   ],
-   "answer": 2,
-   "explanation": "Only 115 - Mc is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0455",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Lament - Mourn",
-    "Lament - Praise",
-    "Lament - Friendly",
-    "Lament - Skilled"
-   ],
-   "answer": 0,
-   "explanation": "Only Lament - Mourn is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0456",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Genuine - Counterfeit",
-    "Genuine - Secure",
-    "Genuine - Clear",
-    "Genuine - Blame"
-   ],
-   "answer": 0,
-   "explanation": "Only Genuine - Counterfeit is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0457",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Straw in the wind - A hint of future events",
-    "Hand in glove - In close partnership",
-    "Tall talk - Exaggerated speech",
-    "To bell the cat - A constant source of trouble"
-   ],
-   "answer": 3,
-   "explanation": "The pair To bell the cat - A constant source of trouble is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0458",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who studies the weather - Omnipotent",
-    "One who studies plants - Botanist",
-    "A person who writes books - Author",
-    "One who does not care about food or comfort - Ascetic"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who studies the weather - Omnipotent is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0459",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Courtesy - Dilemna",
-    "Courtesy - Indispensible",
-    "Courtesy - Curtesy",
-    "Courtesy - Amatuer"
-   ],
-   "answer": 2,
-   "explanation": "Only Courtesy - Curtesy is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0460",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CTET - National Stock Exchange",
-    "CTET - Reserve Bank of India",
-    "CTET - Polar Satellite Launch Vehicle",
-    "CTET - Central Teacher Eligibility Test"
-   ],
-   "answer": 3,
-   "explanation": "Only CTET - Central Teacher Eligibility Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0461",
-   "question": "The currency Indian Rupee is used in which country?",
-   "options": [
-    "India",
-    "Mauritania",
-    "Switzerland",
-    "Cameroon"
-   ],
-   "answer": 0,
-   "explanation": "Indian Rupee is the currency of India.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0462",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "99 - Th",
-    "99 - Es",
-    "99 - Pd",
-    "99 - H"
-   ],
-   "answer": 1,
-   "explanation": "Only 99 - Es is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0463",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impoverish - Optimistic",
-    "Impoverish - Make poor",
-    "Impoverish - Wealthy",
-    "Impoverish - Risky"
-   ],
-   "answer": 1,
-   "explanation": "Only Impoverish - Make poor is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0464",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impartial - Foolish",
-    "Impartial - Clear",
-    "Impartial - Biased",
-    "Impartial - Scanty"
-   ],
-   "answer": 2,
-   "explanation": "Only Impartial - Biased is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0465",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Head over heels - A miser",
-    "To have a finger in every pie - To be involved in everything",
-    "French leave - Absence without permission",
-    "In cold blood - Deliberately and without emotion"
-   ],
-   "answer": 0,
-   "explanation": "The pair Head over heels - A miser is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0466",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A medicine that kills bacteria - Antibiotic",
-    "One who is not sure about God's existence - Agnostic",
-    "A person who does not take any alcoholic drink - Teetotaller",
-    "One who cannot be heard - Invincible"
-   ],
-   "answer": 3,
-   "explanation": "The pair One who cannot be heard - Invincible is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0467",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Particularly - Relevent",
-    "Particularly - Particulary",
-    "Particularly - Existense",
-    "Particularly - Sufficent"
-   ],
-   "answer": 1,
-   "explanation": "Only Particularly - Particulary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0468",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "LVM3 - Central Teacher Eligibility Test",
-    "LVM3 - Launch Vehicle Mark 3",
-    "LVM3 - United Nations Environment Programme",
-    "LVM3 - Human Immunodeficiency Virus"
-   ],
-   "answer": 1,
-   "explanation": "Only LVM3 - Launch Vehicle Mark 3 is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0469",
-   "question": "The currency Brunei Dollar is used in which country?",
-   "options": [
-    "Luxembourg",
-    "Brunei",
-    "Peru",
-    "Denmark"
-   ],
-   "answer": 1,
-   "explanation": "Brunei Dollar is the currency of Brunei.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0470",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "99 - Es",
-    "99 - Ho",
-    "99 - Sm",
-    "99 - H"
-   ],
-   "answer": 0,
-   "explanation": "Only 99 - Es is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0471",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impoverish - Stop",
-    "Impoverish - Make poor",
-    "Impoverish - Decrease",
-    "Impoverish - Similarity"
-   ],
-   "answer": 1,
-   "explanation": "Only Impoverish - Make poor is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0472",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Impartial - Confirm",
-    "Impartial - Concealed",
-    "Impartial - Biased",
-    "Impartial - Significant"
-   ],
-   "answer": 2,
-   "explanation": "Only Impartial - Biased is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0473",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To wash one's dirty linen in public - A very short distance",
-    "Baker's dozen - Thirteen",
-    "To have a finger in every pie - To be involved in everything",
-    "Laugh in one's sleeve - Laugh secretly"
-   ],
-   "answer": 0,
-   "explanation": "The pair To wash one's dirty linen in public - A very short distance is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0474",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Plants that live for one season - Annuals",
-    "A person who is made to bear the blame for others - Scapegoat",
-    "A disease that spreads by contact - Demographer",
-    "A place where ships are repaired - Dockyard"
-   ],
-   "answer": 2,
-   "explanation": "The pair A disease that spreads by contact - Demographer is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0475",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Particularly - Sieze",
-    "Particularly - Anonimous",
-    "Particularly - Particulary",
-    "Particularly - Tounge"
-   ],
-   "answer": 2,
-   "explanation": "Only Particularly - Particulary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0476",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "LVM3 - Launch Vehicle Mark 3",
-    "LVM3 - Krishi Vigyan Kendra",
-    "LVM3 - Central Bureau of Investigation",
-    "LVM3 - World Wide Fund for Nature"
-   ],
-   "answer": 0,
-   "explanation": "Only LVM3 - Launch Vehicle Mark 3 is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0477",
-   "question": "The currency Congolese Franc is used in which country?",
-   "options": [
-    "San Marino",
-    "El Salvador",
-    "Papua New Guinea",
-    "Democratic Republic of the Congo"
-   ],
-   "answer": 3,
-   "explanation": "Congolese Franc is the currency of Democratic Republic of the Congo.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0478",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "41 - Cl",
-    "41 - Tc",
-    "41 - Nb",
-    "41 - Zr"
-   ],
-   "answer": 2,
-   "explanation": "Only 41 - Nb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0479",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disparage - Thin",
-    "Disparage - Shy",
-    "Disparage - Belittle",
-    "Disparage - Peaceful"
-   ],
-   "answer": 2,
-   "explanation": "Only Disparage - Belittle is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0480",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Haughty - Unruly",
-    "Haughty - Humble",
-    "Haughty - Friendship",
-    "Haughty - Secondary"
-   ],
-   "answer": 1,
-   "explanation": "Only Haughty - Humble is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0481",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Rule the roost - Be the dominant person",
-    "Head over heels - Completely",
-    "Close shave - To discuss private matters openly",
-    "Flesh and blood - Human nature"
-   ],
-   "answer": 2,
-   "explanation": "The pair Close shave - To discuss private matters openly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0482",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who abstains from eating meat - Vegetarian",
-    "The murder of one's father - Patricide",
-    "A person who sells flowers - Florist",
-    "A life story written by another person - Anarchy"
-   ],
-   "answer": 3,
-   "explanation": "The pair A life story written by another person - Anarchy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0483",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Adolescent - Dissapoint",
-    "Adolescent - Compitent",
-    "Adolescent - Curtesy",
-    "Adolescent - Adolescant"
-   ],
-   "answer": 3,
-   "explanation": "Only Adolescent - Adolescant is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0484",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PDS - Public Distribution System",
-    "PDS - Food Safety and Standards Authority of India",
-    "PDS - International Telecommunication Union",
-    "PDS - World Meteorological Organization"
-   ],
-   "answer": 0,
-   "explanation": "Only PDS - Public Distribution System is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0485",
-   "question": "The currency Sri Lankan Rupee is used in which country?",
-   "options": [
-    "France",
-    "Sri Lanka",
-    "United Kingdom",
-    "Oman"
-   ],
-   "answer": 1,
-   "explanation": "Sri Lankan Rupee is the currency of Sri Lanka.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0486",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "41 - Ca",
-    "41 - Nb",
-    "41 - Mo",
-    "41 - Pd"
-   ],
-   "answer": 1,
-   "explanation": "Only 41 - Nb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0487",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disparage - Praise",
-    "Disparage - Irritable",
-    "Disparage - Belittle",
-    "Disparage - Harmless"
-   ],
-   "answer": 2,
-   "explanation": "Only Disparage - Belittle is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0488",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Haughty - Clean",
-    "Haughty - Humble",
-    "Haughty - Bold",
-    "Haughty - Mild"
-   ],
-   "answer": 1,
-   "explanation": "Only Haughty - Humble is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0489",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Let the cat out of the bag - Reveal a secret",
-    "To be at loggerheads - To be in conflict",
-    "Feather one's nest - Make money selfishly",
-    "By and large - Unable to speak plainly"
-   ],
-   "answer": 3,
-   "explanation": "The pair By and large - Unable to speak plainly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0490",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is always hopeful - Optimist",
-    "A place where books are kept - Library",
-    "A person who is new to a profession - Edible",
-    "One who does not know how to read and write - Illiterate"
-   ],
-   "answer": 2,
-   "explanation": "The pair A person who is new to a profession - Edible is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0491",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Adolescent - Perseverence",
-    "Adolescent - Bureu",
-    "Adolescent - Adolescant",
-    "Adolescent - Seperate"
-   ],
-   "answer": 2,
-   "explanation": "Only Adolescent - Adolescant is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0492",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "PDS - Insolvency and Bankruptcy Code",
-    "PDS - National Payments Corporation of India",
-    "PDS - Public Distribution System",
-    "PDS - Wholesale Price Index"
-   ],
-   "answer": 2,
-   "explanation": "Only PDS - Public Distribution System is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0493",
-   "question": "The currency Som is used in which country?",
-   "options": [
-    "Solomon Islands",
-    "Oman",
-    "Uzbekistan",
-    "Monaco"
-   ],
-   "answer": 2,
-   "explanation": "Som is the currency of Uzbekistan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0494",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "83 - Nd",
-    "83 - O",
-    "83 - Bi",
-    "83 - Ra"
-   ],
-   "answer": 2,
-   "explanation": "Only 83 - Bi is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0495",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Assiduous - Diligent",
-    "Assiduous - Infamous",
-    "Assiduous - Strict",
-    "Assiduous - Courage"
-   ],
-   "answer": 0,
-   "explanation": "Only Assiduous - Diligent is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0496",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fluctuate - Respected",
-    "Fluctuate - Soothe",
-    "Fluctuate - Stabilise",
-    "Fluctuate - Industrious"
-   ],
-   "answer": 2,
-   "explanation": "Only Fluctuate - Stabilise is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0497",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Cat's paw - A person used by another",
-    "A man of straw - Under suspicion",
-    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
-    "Bed of roses - A comfortable situation"
-   ],
-   "answer": 1,
-   "explanation": "The pair A man of straw - Under suspicion is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0498",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is between eighty and ninety years old - Bureaucracy",
-    "Government by the wealthy - Plutocracy",
-    "Something that is very obvious - Manifest",
-    "A place where birds are kept - Aviary"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who is between eighty and ninety years old - Bureaucracy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0499",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Hygiene - Hygeine",
-    "Hygiene - Referance",
-    "Hygiene - Rememberance",
-    "Hygiene - Superintendant"
-   ],
-   "answer": 0,
-   "explanation": "Only Hygiene - Hygeine is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0500",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "OPEC - National Pension System",
-    "OPEC - Central Vigilance Commission",
-    "OPEC - Organization of the Petroleum Exporting Countries",
-    "OPEC - Pradhan Mantri Kisan Samman Nidhi"
-   ],
-   "answer": 2,
-   "explanation": "Only OPEC - Organization of the Petroleum Exporting Countries is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0501",
-   "question": "The currency South Sudanese Pound is used in which country?",
-   "options": [
-    "South Sudan",
-    "Monaco",
-    "Saudi Arabia",
-    "Lithuania"
-   ],
-   "answer": 0,
-   "explanation": "South Sudanese Pound is the currency of South Sudan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0502",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "83 - Br",
-    "83 - Pd",
-    "83 - Bi",
-    "83 - Si"
-   ],
-   "answer": 2,
-   "explanation": "Only 83 - Bi is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0503",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Assiduous - Diligent",
-    "Assiduous - Calm",
-    "Assiduous - Widespread",
-    "Assiduous - Temporary"
-   ],
-   "answer": 0,
-   "explanation": "Only Assiduous - Diligent is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0504",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Fluctuate - Unruly",
-    "Fluctuate - Lax",
-    "Fluctuate - Stabilise",
-    "Fluctuate - Begin"
-   ],
-   "answer": 2,
-   "explanation": "Only Fluctuate - Stabilise is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0505",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Go to the dogs - Be ruined",
-    "Carry coals to Newcastle - Do a pointless thing",
-    "Move heaven and earth - Make every effort",
-    "Poke one's nose - Lose self-control"
-   ],
-   "answer": 3,
-   "explanation": "The pair Poke one's nose - Lose self-control is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0506",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A medicine that counteracts a poison - Antidote",
-    "The practice of having many husbands - Mortuary",
-    "A person who takes care of books in a library - Librarian",
-    "One who never makes a mistake - Infallible"
-   ],
-   "answer": 1,
-   "explanation": "The pair The practice of having many husbands - Mortuary is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0507",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Hygiene - Freind",
-    "Hygiene - Hygeine",
-    "Hygiene - Unforseen",
-    "Hygiene - Sieze"
-   ],
-   "answer": 1,
-   "explanation": "Only Hygiene - Hygeine is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0508",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "OPEC - Consumer Price Index",
-    "OPEC - Tuberculosis",
-    "OPEC - International Space Station",
-    "OPEC - Organization of the Petroleum Exporting Countries"
-   ],
-   "answer": 3,
-   "explanation": "Only OPEC - Organization of the Petroleum Exporting Countries is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0509",
-   "question": "The currency Bahamian Dollar is used in which country?",
-   "options": [
-    "Togo",
-    "Bahamas",
-    "Rwanda",
-    "Tonga"
-   ],
-   "answer": 1,
-   "explanation": "Bahamian Dollar is the currency of Bahamas.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0510",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "5 - Mo",
-    "5 - V",
-    "5 - Cd",
-    "5 - B"
-   ],
-   "answer": 3,
-   "explanation": "Only 5 - B is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0511",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Flagrant - Unharmed",
-    "Flagrant - Stop",
-    "Flagrant - Glaring",
-    "Flagrant - Compassion"
-   ],
-   "answer": 2,
-   "explanation": "Only Flagrant - Glaring is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0512",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Detrimental - Rare",
-    "Detrimental - Even-tempered",
-    "Detrimental - Diminish",
-    "Detrimental - Beneficial"
-   ],
-   "answer": 3,
-   "explanation": "Only Detrimental - Beneficial is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0513",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A dark horse - An unexpected winner",
-    "Catch red-handed - Catch in the act of doing wrong",
-    "A hard nut to crack - To ask someone to leave",
-    "Show the white flag - Surrender"
-   ],
-   "answer": 2,
-   "explanation": "The pair A hard nut to crack - To ask someone to leave is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0514",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where fishes are kept - Antibiotic",
-    "Animals that eat only plants - Herbivores",
-    "A place where bees are kept - Apiary",
-    "An imaginary place where everything is bad - Dystopia"
-   ],
-   "answer": 0,
-   "explanation": "The pair A place where fishes are kept - Antibiotic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0515",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disappoint - Hygeine",
-    "Disappoint - Calender",
-    "Disappoint - Dissapoint",
-    "Disappoint - Consience"
-   ],
-   "answer": 2,
-   "explanation": "Only Disappoint - Dissapoint is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0516",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IUCN - Central Industrial Security Force",
-    "IUCN - Bureau of Indian Standards",
-    "IUCN - International Union for Conservation of Nature",
-    "IUCN - Indian Council of Medical Research"
-   ],
-   "answer": 2,
-   "explanation": "Only IUCN - International Union for Conservation of Nature is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0517",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Benin",
-    "Lesotho",
-    "Greece",
-    "Estonia"
-   ],
-   "answer": 3,
-   "explanation": "Euro is the currency of Estonia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0518",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "5 - Nh",
-    "5 - Tm",
-    "5 - Ba",
-    "5 - B"
-   ],
-   "answer": 3,
-   "explanation": "Only 5 - B is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0519",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Flagrant - Prominent",
-    "Flagrant - Glaring",
-    "Flagrant - Joy",
-    "Flagrant - Infamous"
-   ],
-   "answer": 1,
-   "explanation": "Only Flagrant - Glaring is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0520",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Detrimental - Significant",
-    "Detrimental - Certain",
-    "Detrimental - Inarticulate",
-    "Detrimental - Beneficial"
-   ],
-   "answer": 3,
-   "explanation": "Only Detrimental - Beneficial is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0521",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To go back on one's word - Destroy at an early stage",
-    "Look before you leap - Think before acting",
-    "Pull the wool over one's eyes - Deceive",
-    "Off and on - Occasionally"
-   ],
-   "answer": 0,
-   "explanation": "The pair To go back on one's word - Destroy at an early stage is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0522",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where weapons are stored - Geologist",
-    "One who eats too much - Glutton",
-    "A life story written by another person - Biography",
-    "A person who is made to bear the blame for others - Scapegoat"
-   ],
-   "answer": 0,
-   "explanation": "The pair A place where weapons are stored - Geologist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0523",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Disappoint - Occurence",
-    "Disappoint - Referance",
-    "Disappoint - Dissapoint",
-    "Disappoint - Catagory"
-   ],
-   "answer": 2,
-   "explanation": "Only Disappoint - Dissapoint is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0524",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IUCN - Employees' State Insurance",
-    "IUCN - Indian Space Research Organisation",
-    "IUCN - Central Board of Indirect Taxes and Customs",
-    "IUCN - International Union for Conservation of Nature"
-   ],
-   "answer": 3,
-   "explanation": "Only IUCN - International Union for Conservation of Nature is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0525",
-   "question": "The currency Renminbi is used in which country?",
-   "options": [
-    "Netherlands",
-    "San Marino",
-    "Greece",
-    "China"
-   ],
-   "answer": 3,
-   "explanation": "Renminbi is the currency of China.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0526",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "26 - Fe",
-    "26 - Cr",
-    "26 - Nd",
-    "26 - Ne"
-   ],
-   "answer": 0,
-   "explanation": "Only 26 - Fe is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0527",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Unscathed - Generous",
-    "Unscathed - Unharmed",
-    "Unscathed - Unnecessary",
-    "Unscathed - Clear"
-   ],
-   "answer": 1,
-   "explanation": "Only Unscathed - Unharmed is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0528",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Incessant - Scarce",
-    "Incessant - Petty",
-    "Incessant - Intermittent",
-    "Incessant - Plentiful"
-   ],
-   "answer": 2,
-   "explanation": "Only Incessant - Intermittent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0529",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A cock and bull story - An unexpected winner",
-    "Green horn - An inexperienced person",
-    "A close-fisted person - A miser",
-    "Set the Thames on fire - Do something remarkable"
-   ],
-   "answer": 0,
-   "explanation": "The pair A cock and bull story - An unexpected winner is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0530",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who does not care about food or comfort - Monarchy",
-    "One who is between eighty and ninety years old - Octogenarian",
-    "A long speech by one person in a group - Monologue",
-    "A place where coins and stamps are made - Mint"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who does not care about food or comfort - Monarchy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0531",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Preference - Goverment",
-    "Preference - Preferance",
-    "Preference - Superintendant",
-    "Preference - Foriegn"
-   ],
-   "answer": 1,
-   "explanation": "Only Preference - Preferance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0532",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NATO - Oral Rehydration Solution",
-    "NATO - United Nations Educational, Scientific and Cultural Organization",
-    "NATO - North Atlantic Treaty Organization",
-    "NATO - Indian Military Academy"
-   ],
-   "answer": 2,
-   "explanation": "Only NATO - North Atlantic Treaty Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0533",
-   "question": "The currency Swiss Franc is used in which country?",
-   "options": [
-    "Costa Rica",
-    "Switzerland",
-    "Bahamas",
-    "Sudan"
-   ],
-   "answer": 1,
-   "explanation": "Swiss Franc is the currency of Switzerland.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0534",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "26 - Fe",
-    "26 - Y",
-    "26 - Ce",
-    "26 - Xe"
-   ],
-   "answer": 0,
-   "explanation": "Only 26 - Fe is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0535",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Unscathed - Strict",
-    "Unscathed - Worsen",
-    "Unscathed - Unharmed",
-    "Unscathed - Travelling"
-   ],
-   "answer": 2,
-   "explanation": "Only Unscathed - Unharmed is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0536",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Incessant - Intermittent",
-    "Incessant - Timid",
-    "Incessant - Rare",
-    "Incessant - Ignorant"
-   ],
-   "answer": 0,
-   "explanation": "Only Incessant - Intermittent is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0537",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Tall talk - Suspect something wrong",
-    "Pull the wool over one's eyes - Deceive",
-    "Die in harness - Die while working",
-    "Catch red-handed - Catch in the act of doing wrong"
-   ],
-   "answer": 0,
-   "explanation": "The pair Tall talk - Suspect something wrong is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0538",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Government by a king or queen - Monarchy",
-    "The killing of a whole race of people - Zoologist",
-    "One who studies birds - Ornithologist",
-    "Words with the same meaning - Synonyms"
-   ],
-   "answer": 1,
-   "explanation": "The pair The killing of a whole race of people - Zoologist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0539",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Preference - Withold",
-    "Preference - Preferance",
-    "Preference - Gaurantee",
-    "Preference - Secratary"
-   ],
-   "answer": 1,
-   "explanation": "Only Preference - Preferance is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0540",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NATO - Deoxyribonucleic Acid",
-    "NATO - North Atlantic Treaty Organization",
-    "NATO - Micro, Small and Medium Enterprises",
-    "NATO - Consumer Price Index"
-   ],
-   "answer": 1,
-   "explanation": "Only NATO - North Atlantic Treaty Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0541",
-   "question": "The currency Lilangeni is used in which country?",
-   "options": [
-    "Gambia",
-    "Russia",
-    "Nepal",
-    "Eswatini"
-   ],
-   "answer": 3,
-   "explanation": "Lilangeni is the currency of Eswatini.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0542",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "109 - Be",
-    "109 - Hs",
-    "109 - Cu",
-    "109 - Mt"
-   ],
-   "answer": 3,
-   "explanation": "Only 109 - Mt is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0543",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Formidable - Wealthy",
-    "Formidable - Provisional",
-    "Formidable - Daunting",
-    "Formidable - Embodiment"
-   ],
-   "answer": 2,
-   "explanation": "Only Formidable - Daunting is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0544",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Torpid - Easy",
-    "Torpid - Reveal",
-    "Torpid - Humble",
-    "Torpid - Active"
-   ],
-   "answer": 3,
-   "explanation": "Only Torpid - Active is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0545",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Every inch - Be dismissed from a job",
-    "Through thick and thin - In good and bad times",
-    "Smell a rat - Suspect something wrong",
-    "Red tape - Excessive official formality"
-   ],
-   "answer": 0,
-   "explanation": "The pair Every inch - Be dismissed from a job is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0546",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where money is coined - Mint",
-    "A person who works with iron - Blacksmith",
-    "One who studies rocks - Insolvent",
-    "One who cannot read or write - Illiterate"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who studies rocks - Insolvent is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0547",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Villain - Concieted",
-    "Villain - Villian",
-    "Villain - Expedetion",
-    "Villain - Medival"
-   ],
-   "answer": 1,
-   "explanation": "Only Villain - Villian is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0548",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UNEP - Micro, Small and Medium Enterprises",
-    "UNEP - International Securities Identification Number",
-    "UNEP - United Nations Environment Programme",
-    "UNEP - Sashastra Seema Bal"
-   ],
-   "answer": 2,
-   "explanation": "Only UNEP - United Nations Environment Programme is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0549",
-   "question": "The currency Qatari Riyal is used in which country?",
-   "options": [
-    "Gabon",
-    "Qatar",
-    "Trinidad and Tobago",
-    "Burkina Faso"
-   ],
-   "answer": 1,
-   "explanation": "Qatari Riyal is the currency of Qatar.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0550",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "109 - Y",
-    "109 - Mt",
-    "109 - P",
-    "109 - U"
-   ],
-   "answer": 1,
-   "explanation": "Only 109 - Mt is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0551",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Formidable - Daunting",
-    "Formidable - Opinionated",
-    "Formidable - Misfortune",
-    "Formidable - Dilemma"
-   ],
-   "answer": 0,
-   "explanation": "Only Formidable - Daunting is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0552",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Torpid - Generosity",
-    "Torpid - Active",
-    "Torpid - Lax",
-    "Torpid - Humble"
-   ],
-   "answer": 1,
-   "explanation": "Only Torpid - Active is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0553",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Move heaven and earth - Fail or be defeated",
-    "A leopard cannot change its spots - One's nature cannot be changed",
-    "Head over heels - Completely",
-    "Pull the wool over one's eyes - Deceive"
-   ],
-   "answer": 0,
-   "explanation": "The pair Move heaven and earth - Fail or be defeated is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0554",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who cannot be defeated - Invincible",
-    "A study of the human body - Anatomy",
-    "Plants that live for many years - Omniscient",
-    "A life story written by oneself - Autobiography"
-   ],
-   "answer": 2,
-   "explanation": "The pair Plants that live for many years - Omniscient is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0555",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Villain - Withold",
-    "Villain - Courgaeous",
-    "Villain - Occurence",
-    "Villain - Villian"
-   ],
-   "answer": 3,
-   "explanation": "Only Villain - Villian is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0556",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UNEP - Food Corporation of India",
-    "UNEP - Tuberculosis",
-    "UNEP - Intensive Care Unit",
-    "UNEP - United Nations Environment Programme"
-   ],
-   "answer": 3,
-   "explanation": "Only UNEP - United Nations Environment Programme is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0557",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Montenegro",
-    "Moldova",
-    "Vatican City",
-    "Syria"
-   ],
-   "answer": 0,
-   "explanation": "Euro is the currency of Montenegro.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0558",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "73 - Nd",
-    "73 - O",
-    "73 - Ta",
-    "73 - Fr"
-   ],
-   "answer": 2,
-   "explanation": "Only 73 - Ta is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0559",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plight - Acquit",
-    "Plight - Opponent",
-    "Plight - Predicament",
-    "Plight - Danger"
-   ],
-   "answer": 2,
-   "explanation": "Only Plight - Predicament is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0560",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Predicament - Unruly",
-    "Predicament - Solution",
-    "Predicament - Malevolent",
-    "Predicament - Explicit"
-   ],
-   "answer": 1,
-   "explanation": "Only Predicament - Solution is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0561",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Mealy-mouthed - Unable to speak plainly",
-    "Come to light - Confess fully",
-    "Rule the roost - Be the dominant person",
-    "To make a mountain of a molehill - To exaggerate a small matter"
-   ],
-   "answer": 1,
-   "explanation": "The pair Come to light - Confess fully is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0562",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who believes in the existence of God - Theist",
-    "One who eats too much - Agnostic",
-    "The murder of a king - Regicide",
-    "A disease that spreads worldwide - Pandemic"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who eats too much - Agnostic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0563",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Definitely - Achievment",
-    "Definitely - Begining",
-    "Definitely - Definately",
-    "Definitely - Hieght"
-   ],
-   "answer": 2,
-   "explanation": "Only Definitely - Definately is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0564",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "OTP - Atal Pension Yojana",
-    "OTP - One Time Password",
-    "OTP - University Grants Commission",
-    "OTP - International Maritime Organization"
-   ],
-   "answer": 1,
-   "explanation": "Only OTP - One Time Password is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0565",
-   "question": "The currency Leone is used in which country?",
-   "options": [
-    "Equatorial Guinea",
-    "Kyrgyzstan",
-    "Sierra Leone",
-    "Nigeria"
-   ],
-   "answer": 2,
-   "explanation": "Leone is the currency of Sierra Leone.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0566",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "73 - Rn",
-    "73 - Br",
-    "73 - Ta",
-    "73 - Cr"
-   ],
-   "answer": 2,
-   "explanation": "Only 73 - Ta is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0567",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Plight - Condemn",
-    "Plight - Predicament",
-    "Plight - Charge",
-    "Plight - Harmful"
-   ],
-   "answer": 1,
-   "explanation": "Only Plight - Predicament is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0568",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Predicament - Solution",
-    "Predicament - Delay",
-    "Predicament - Explicit",
-    "Predicament - Reject"
-   ],
-   "answer": 0,
-   "explanation": "Only Predicament - Solution is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0569",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To cool one's heels - In close partnership",
-    "Behind the scenes - Secretly",
-    "Beat about the bush - Talk without coming to the point",
-    "To wash one's dirty linen in public - To discuss private matters openly"
-   ],
-   "answer": 0,
-   "explanation": "The pair To cool one's heels - In close partnership is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0570",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Plants that live for one season - Annuals",
-    "One who has an unreasonable fear of water - Hydrophobic",
-    "A state of lawlessness - Manifest",
-    "One who studies the origin of words - Etymologist"
-   ],
-   "answer": 2,
-   "explanation": "The pair A state of lawlessness - Manifest is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0571",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Definitely - Begining",
-    "Definitely - Definately",
-    "Definitely - Tommorow",
-    "Definitely - Accesible"
-   ],
-   "answer": 1,
-   "explanation": "Only Definitely - Definately is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0572",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "OTP - One Time Password",
-    "OTP - International Hockey Federation",
-    "OTP - Gross Domestic Product",
-    "OTP - Regional Rural Bank"
-   ],
-   "answer": 0,
-   "explanation": "Only OTP - One Time Password is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0573",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Uruguay",
-    "Honduras",
-    "Uzbekistan",
-    "Senegal"
-   ],
-   "answer": 3,
-   "explanation": "CFA Franc is the currency of Senegal.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0574",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "97 - Au",
-    "97 - Bk",
-    "97 - Tm",
-    "97 - Ca"
-   ],
-   "answer": 1,
-   "explanation": "Only 97 - Bk is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0575",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pertinent - Prominent",
-    "Pertinent - Sociable",
-    "Pertinent - Agree",
-    "Pertinent - Relevant"
-   ],
-   "answer": 3,
-   "explanation": "Only Pertinent - Relevant is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0576",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Wary - Strengthen",
-    "Wary - Enthusiasm",
-    "Wary - Careless",
-    "Wary - Irrelevant"
-   ],
-   "answer": 2,
-   "explanation": "Only Wary - Careless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0577",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To play to the gallery - To seek popular approval",
-    "To keep one's fingers crossed - To hope for success",
-    "Run amuck - Treat harshly",
-    "Beyond the pale - Unacceptable"
-   ],
-   "answer": 2,
-   "explanation": "The pair Run amuck - Treat harshly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0578",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who can use both hands equally well - Ambidextrous",
-    "One who studies plants - Botanist",
-    "Something that can be eaten - Edible",
-    "A person who abstains from eating meat - Mobocracy"
-   ],
-   "answer": 3,
-   "explanation": "The pair A person who abstains from eating meat - Mobocracy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0579",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Column - Coloumn",
-    "Column - Mischievious",
-    "Column - Sieze",
-    "Column - Separetly"
-   ],
-   "answer": 0,
-   "explanation": "Only Column - Coloumn is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0580",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "FCI - Food Corporation of India",
-    "FCI - Direct Benefit Transfer",
-    "FCI - Medecins Sans Frontieres",
-    "FCI - National Testing Agency"
-   ],
-   "answer": 0,
-   "explanation": "Only FCI - Food Corporation of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0581",
-   "question": "The currency Zimbabwean Dollar is used in which country?",
-   "options": [
-    "Suriname",
-    "Bahrain",
-    "Zimbabwe",
-    "Canada"
-   ],
-   "answer": 2,
-   "explanation": "Zimbabwean Dollar is the currency of Zimbabwe.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0582",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "97 - Li",
-    "97 - Ho",
-    "97 - Yb",
-    "97 - Bk"
-   ],
-   "answer": 3,
-   "explanation": "Only 97 - Bk is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0583",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pertinent - Flatterer",
-    "Pertinent - Forceful",
-    "Pertinent - Relevant",
-    "Pertinent - Omnipresent"
-   ],
-   "answer": 2,
-   "explanation": "Only Pertinent - Relevant is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0584",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Wary - Energetic",
-    "Wary - Careless",
-    "Wary - Occasional",
-    "Wary - Friendship"
-   ],
-   "answer": 1,
-   "explanation": "Only Wary - Careless is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0585",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Play second fiddle - Take a subordinate role",
-    "Odds and ends - Die",
-    "Beyond the pale - Unacceptable",
-    "At the drop of a hat - Immediately"
-   ],
-   "answer": 1,
-   "explanation": "The pair Odds and ends - Die is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0586",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A conversation between two people - Dialogue",
-    "One who is not sure about God's existence - Agnostic",
-    "A person who does not take any alcoholic drink - Teetotaller",
-    "The murder of a human being - Obsolete"
-   ],
-   "answer": 3,
-   "explanation": "The pair The murder of a human being - Obsolete is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0587",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Column - Coloumn",
-    "Column - Hieght",
-    "Column - Jewelery",
-    "Column - Goverment"
-   ],
-   "answer": 0,
-   "explanation": "Only Column - Coloumn is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0588",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "FCI - National Eligibility cum Entrance Test",
-    "FCI - Food Corporation of India",
-    "FCI - Know Your Customer",
-    "FCI - Organization of the Petroleum Exporting Countries"
-   ],
-   "answer": 1,
-   "explanation": "Only FCI - Food Corporation of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0589",
-   "question": "The currency Yemeni Rial is used in which country?",
-   "options": [
-    "Yemen",
-    "Myanmar",
-    "Uganda",
-    "Ethiopia"
-   ],
-   "answer": 0,
-   "explanation": "Yemeni Rial is the currency of Yemen.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0590",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "20 - Rg",
-    "20 - Cr",
-    "20 - C",
-    "20 - Ca"
-   ],
-   "answer": 3,
-   "explanation": "Only 20 - Ca is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0591",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Brevity - Shortness",
-    "Brevity - Provisional",
-    "Brevity - Disprove",
-    "Brevity - Lacking"
-   ],
-   "answer": 0,
-   "explanation": "Only Brevity - Shortness is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0592",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Flagrant - Concealed",
-    "Flagrant - Temporary",
-    "Flagrant - Delay",
-    "Flagrant - Avoidable"
-   ],
-   "answer": 0,
-   "explanation": "Only Flagrant - Concealed is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0593",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Few and far between - Die while working",
-    "A slap on the wrist - A mild punishment",
-    "Call a spade a spade - Speak plainly",
-    "To see red - To become very angry"
-   ],
-   "answer": 0,
-   "explanation": "The pair Few and far between - Die while working is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0594",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who is made to bear the blame for others - Scapegoat",
-    "A person who makes pots - Potter",
-    "One who eats human flesh - Hermit",
-    "A place where coins and stamps are made - Mint"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who eats human flesh - Hermit is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0595",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Battalion - Bureu",
-    "Battalion - Battalian",
-    "Battalion - Medival",
-    "Battalion - Buisness"
-   ],
-   "answer": 1,
-   "explanation": "Only Battalion - Battalian is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0596",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IBC - One Time Password",
-    "IBC - Joint Entrance Examination",
-    "IBC - Insolvency and Bankruptcy Code",
-    "IBC - Shanghai Cooperation Organisation"
-   ],
-   "answer": 2,
-   "explanation": "Only IBC - Insolvency and Bankruptcy Code is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0597",
-   "question": "The currency Saudi Riyal is used in which country?",
-   "options": [
-    "Croatia",
-    "Saudi Arabia",
-    "Andorra",
-    "Turkey"
-   ],
-   "answer": 1,
-   "explanation": "Saudi Riyal is the currency of Saudi Arabia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0598",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "20 - Sc",
-    "20 - Ta",
-    "20 - Ca",
-    "20 - Ce"
-   ],
-   "answer": 2,
-   "explanation": "Only 20 - Ca is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0599",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Brevity - Shortness",
-    "Brevity - Surrender",
-    "Brevity - Propriety",
-    "Brevity - Justify"
-   ],
-   "answer": 0,
-   "explanation": "Only Brevity - Shortness is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0600",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Flagrant - Rare",
-    "Flagrant - Truth",
-    "Flagrant - Confirm",
-    "Flagrant - Concealed"
-   ],
-   "answer": 3,
-   "explanation": "Only Flagrant - Concealed is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0601",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Keep one's fingers crossed - Hope for a good result",
-    "Fair-weather friend - A friend only in good times",
-    "At daggers drawn - In bitter enmity",
-    "Burn the midnight oil - A difficult problem"
-   ],
-   "answer": 3,
-   "explanation": "The pair Burn the midnight oil - A difficult problem is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0602",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Excessive love for one's own country - Panacea",
-    "A place where birds are kept - Aviary",
-    "One who has an unreasonable fear of heights - Acrophobic",
-    "Something that is no longer in use - Obsolete"
-   ],
-   "answer": 0,
-   "explanation": "The pair Excessive love for one's own country - Panacea is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0603",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Battalion - Persue",
-    "Battalion - Battalian",
-    "Battalion - Paralell",
-    "Battalion - Withold"
-   ],
-   "answer": 1,
-   "explanation": "Only Battalion - Battalian is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0604",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IBC - Digital Infrastructure for Knowledge Sharing",
-    "IBC - International Hockey Federation",
-    "IBC - All India Council for Technical Education",
-    "IBC - Insolvency and Bankruptcy Code"
-   ],
-   "answer": 3,
-   "explanation": "Only IBC - Insolvency and Bankruptcy Code is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0605",
-   "question": "The currency Omani Rial is used in which country?",
-   "options": [
-    "Egypt",
-    "Nigeria",
-    "Oman",
-    "Albania"
-   ],
-   "answer": 2,
-   "explanation": "Omani Rial is the currency of Oman.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0606",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "50 - Cf",
-    "50 - Ba",
-    "50 - Sn",
-    "50 - Si"
-   ],
-   "answer": 2,
-   "explanation": "Only 50 - Sn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0607",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Candid - Subservient",
-    "Candid - Equivalent",
-    "Candid - Similarity",
-    "Candid - Frank"
-   ],
-   "answer": 3,
-   "explanation": "Only Candid - Frank is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0608",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Frugal - Inconspicuous",
-    "Frugal - Implicit",
-    "Frugal - Extravagant",
-    "Frugal - Significant"
-   ],
-   "answer": 2,
-   "explanation": "Only Frugal - Extravagant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0609",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To turn over a new leaf - To make a fresh start",
-    "Spill the beans - Reveal secret information",
-    "Move heaven and earth - Make every effort",
-    "Let the cat out of the bag - Uncomfortable"
-   ],
-   "answer": 3,
-   "explanation": "The pair Let the cat out of the bag - Uncomfortable is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0610",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A substance that prevents infection - Antiseptic",
-    "The practice of having many husbands - Polyandry",
-    "One who speaks many languages - Polyglot",
-    "One who drinks too much alcohol - Post-mortem"
-   ],
-   "answer": 3,
-   "explanation": "The pair One who drinks too much alcohol - Post-mortem is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0611",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Attendance - Agressive",
-    "Attendance - Publically",
-    "Attendance - Attendence",
-    "Attendance - Hereditory"
-   ],
-   "answer": 2,
-   "explanation": "Only Attendance - Attendence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0612",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NEFT - Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "NEFT - Non Performing Asset",
-    "NEFT - Micro, Small and Medium Enterprises",
-    "NEFT - National Electronic Funds Transfer"
-   ],
-   "answer": 3,
-   "explanation": "Only NEFT - National Electronic Funds Transfer is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0613",
-   "question": "The currency Tunisian Dinar is used in which country?",
-   "options": [
-    "Tunisia",
-    "United Arab Emirates",
-    "Ethiopia",
-    "Slovakia"
-   ],
-   "answer": 0,
-   "explanation": "Tunisian Dinar is the currency of Tunisia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0614",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "50 - Og",
-    "50 - Db",
-    "50 - Np",
-    "50 - Sn"
-   ],
-   "answer": 3,
-   "explanation": "Only 50 - Sn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0615",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Candid - Calm",
-    "Candid - Deadlock",
-    "Candid - Frank",
-    "Candid - Surrender"
-   ],
-   "answer": 2,
-   "explanation": "Only Candid - Frank is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0616",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Frugal - Overturn",
-    "Frugal - Respected",
-    "Frugal - Extravagant",
-    "Frugal - Barren"
-   ],
-   "answer": 2,
-   "explanation": "Only Frugal - Extravagant is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0617",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To carry the day - Begin a conversation",
-    "Ins and outs - Full details",
-    "Set the Thames on fire - Do something remarkable",
-    "In the nick of time - Just in time"
-   ],
-   "answer": 0,
-   "explanation": "The pair To carry the day - Begin a conversation is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0618",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Government by the people - Hermit",
-    "A person who sells flowers - Florist",
-    "A place where medicines are prepared - Pharmacy",
-    "Animals that eat only plants - Herbivores"
-   ],
-   "answer": 0,
-   "explanation": "The pair Government by the people - Hermit is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0619",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Attendance - Anonimous",
-    "Attendance - Attendence",
-    "Attendance - Pronounciation",
-    "Attendance - Preferance"
-   ],
-   "answer": 1,
-   "explanation": "Only Attendance - Attendence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0620",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NEFT - Athletics track and field club naming",
-    "NEFT - National Electronic Funds Transfer",
-    "NEFT - Enforcement Directorate",
-    "NEFT - Acquired Immune Deficiency Syndrome"
-   ],
-   "answer": 1,
-   "explanation": "Only NEFT - National Electronic Funds Transfer is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0621",
-   "question": "The currency Australian Dollar is used in which country?",
-   "options": [
-    "Laos",
-    "Australia",
-    "Kazakhstan",
-    "Malta"
-   ],
-   "answer": 1,
-   "explanation": "Australian Dollar is the currency of Australia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0622",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "56 - Ce",
-    "56 - Ba",
-    "56 - Dy",
-    "56 - I"
-   ],
-   "answer": 1,
-   "explanation": "Only 56 - Ba is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0623",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reticent - Conscientious",
-    "Reticent - Learned",
-    "Reticent - Reserved",
-    "Reticent - Respect"
-   ],
-   "answer": 2,
-   "explanation": "Only Reticent - Reserved is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0624",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Audacious - Truth",
-    "Audacious - Timid",
-    "Audacious - Open",
-    "Audacious - Careless"
-   ],
-   "answer": 1,
-   "explanation": "Only Audacious - Timid is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0625",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To see red - To become very angry",
-    "A man of letters - A scholar",
-    "A thorn in one's flesh - Become known",
-    "To keep one's fingers crossed - To hope for success"
-   ],
-   "answer": 2,
-   "explanation": "The pair A thorn in one's flesh - Become known is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0626",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place of perfect happiness - Cobbler",
-    "Something that is no longer in use - Obsolete",
-    "A speech made without preparation - Extempore",
-    "Animals that live both on land and in water - Amphibians"
-   ],
-   "answer": 0,
-   "explanation": "The pair A place of perfect happiness - Cobbler is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0627",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Professor - Proffesor",
-    "Professor - Cemetry",
-    "Professor - Wenesday",
-    "Professor - Sincerly"
-   ],
-   "answer": 0,
-   "explanation": "Only Professor - Proffesor is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0628",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BrahMos - Special Economic Zone",
-    "BrahMos - Bhabha Atomic Research Centre",
-    "BrahMos - Wholesale Price Index",
-    "BrahMos - Brahmaputra Moscow missile"
-   ],
-   "answer": 3,
-   "explanation": "Only BrahMos - Brahmaputra Moscow missile is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0629",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Oman",
-    "Guatemala",
-    "Andorra",
-    "Croatia"
-   ],
-   "answer": 3,
-   "explanation": "Euro is the currency of Croatia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0630",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "56 - Dy",
-    "56 - Tb",
-    "56 - Pu",
-    "56 - Ba"
-   ],
-   "answer": 3,
-   "explanation": "Only 56 - Ba is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0631",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Reticent - Courage",
-    "Reticent - Reserved",
-    "Reticent - Rebuke",
-    "Reticent - Charge"
-   ],
-   "answer": 1,
-   "explanation": "Only Reticent - Reserved is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0632",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Audacious - Disagree",
-    "Audacious - Foolish",
-    "Audacious - Unrepentant",
-    "Audacious - Timid"
-   ],
-   "answer": 3,
-   "explanation": "Only Audacious - Timid is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0633",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To turn a deaf ear - To ignore",
-    "Find fault with - Criticise",
-    "Through thick and thin - Completely",
-    "High and dry - Stranded"
-   ],
-   "answer": 2,
-   "explanation": "The pair Through thick and thin - Completely is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0634",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person employed to drive a car - Chauffeur",
-    "A substance that destroys germs - Disinfectant",
-    "A place where books are kept - Chauffeur",
-    "The practice of having many husbands - Polyandry"
-   ],
-   "answer": 2,
-   "explanation": "The pair A place where books are kept - Chauffeur is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0635",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Professor - Proffesor",
-    "Professor - Agressive",
-    "Professor - Jealos",
-    "Professor - Parliment"
-   ],
-   "answer": 0,
-   "explanation": "Only Professor - Proffesor is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0636",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BrahMos - Central Statistics Office",
-    "BrahMos - National Defence Academy",
-    "BrahMos - Human Immunodeficiency Virus",
-    "BrahMos - Brahmaputra Moscow missile"
-   ],
-   "answer": 3,
-   "explanation": "Only BrahMos - Brahmaputra Moscow missile is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0637",
-   "question": "The currency Forint is used in which country?",
-   "options": [
-    "Solomon Islands",
-    "Hungary",
-    "Barbados",
-    "Indonesia"
-   ],
-   "answer": 1,
-   "explanation": "Forint is the currency of Hungary.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0638",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "25 - Yb",
-    "25 - Zn",
-    "25 - Mn",
-    "25 - Na"
-   ],
-   "answer": 2,
-   "explanation": "Only 25 - Mn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0639",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Refute - Meticulous",
-    "Refute - Disprove",
-    "Refute - Greed",
-    "Refute - Joy"
-   ],
-   "answer": 1,
-   "explanation": "Only Refute - Disprove is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0640",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laconic - Rare",
-    "Laconic - Modern",
-    "Laconic - Verbose",
-    "Laconic - Inconspicuous"
-   ],
-   "answer": 2,
-   "explanation": "Only Laconic - Verbose is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0641",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Gift of the gab - Fluency of speech",
-    "Let the cat out of the bag - Reveal a secret",
-    "A snake in the grass - Make a poor impression",
-    "A slap on the wrist - A mild punishment"
-   ],
-   "answer": 2,
-   "explanation": "The pair A snake in the grass - Make a poor impression is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0642",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who talks in his sleep - Somniloquist",
-    "A substance that destroys germs - Disinfectant",
-    "One who cannot be corrected - Atheist",
-    "One who cannot be imitated - Inimitable"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who cannot be corrected - Atheist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0643",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Publicly - Collegue",
-    "Publicly - Tommorow",
-    "Publicly - Aggrevate",
-    "Publicly - Publically"
-   ],
-   "answer": 3,
-   "explanation": "Only Publicly - Publically is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0644",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CLAT - Regional Rural Bank",
-    "CLAT - Common Law Admission Test",
-    "CLAT - Public Private Partnership",
-    "CLAT - Brazil, Russia, India, China and South Africa"
-   ],
-   "answer": 1,
-   "explanation": "Only CLAT - Common Law Admission Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0645",
-   "question": "The currency Dalasi is used in which country?",
-   "options": [
-    "Gambia",
-    "Poland",
-    "Yemen",
-    "Armenia"
-   ],
-   "answer": 0,
-   "explanation": "Dalasi is the currency of Gambia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0646",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "25 - Fe",
-    "25 - Tl",
-    "25 - Mn",
-    "25 - Ca"
-   ],
-   "answer": 2,
-   "explanation": "Only 25 - Mn is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0647",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Refute - Hardworking",
-    "Refute - Calmness",
-    "Refute - Disprove",
-    "Refute - Practical"
-   ],
-   "answer": 2,
-   "explanation": "Only Refute - Disprove is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0648",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laconic - Verbose",
-    "Laconic - Seriousness",
-    "Laconic - Scarce",
-    "Laconic - Peaceable"
-   ],
-   "answer": 0,
-   "explanation": "Only Laconic - Verbose is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0649",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Feather one's nest - Make money selfishly",
-    "A dark horse - An unexpected winner",
-    "Play second fiddle - Take a subordinate role",
-    "Bring to book - Full details"
-   ],
-   "answer": 3,
-   "explanation": "The pair Bring to book - Full details is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0650",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who takes care of books in a library - Librarian",
-    "A person who works with iron - Blacksmith",
-    "One who loves mankind - Philanthropist",
-    "A medicine that kills bacteria - Dystopia"
-   ],
-   "answer": 3,
-   "explanation": "The pair A medicine that kills bacteria - Dystopia is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0651",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Publicly - Medival",
-    "Publicly - Religous",
-    "Publicly - Transfering",
-    "Publicly - Publically"
-   ],
-   "answer": 3,
-   "explanation": "Only Publicly - Publically is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0652",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CLAT - Minimum Support Price",
-    "CLAT - Gross National Product",
-    "CLAT - European Organization for Nuclear Research",
-    "CLAT - Common Law Admission Test"
-   ],
-   "answer": 3,
-   "explanation": "Only CLAT - Common Law Admission Test is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0653",
-   "question": "The currency Libyan Dinar is used in which country?",
-   "options": [
-    "Romania",
-    "Trinidad and Tobago",
-    "Libya",
-    "Fiji"
-   ],
-   "answer": 2,
-   "explanation": "Libyan Dinar is the currency of Libya.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0654",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "64 - Gd",
-    "64 - Xe",
-    "64 - U",
-    "64 - At"
-   ],
-   "answer": 0,
-   "explanation": "Only 64 - Gd is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0655",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Despondent - Wise",
-    "Despondent - Waver",
-    "Despondent - Hopeless",
-    "Despondent - Poverty"
-   ],
-   "answer": 2,
-   "explanation": "Only Despondent - Hopeless is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0656",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dissent - Extraordinary",
-    "Dissent - Agreement",
-    "Dissent - Easy",
-    "Dissent - Thrifty"
-   ],
-   "answer": 1,
-   "explanation": "Only Dissent - Agreement is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0657",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Beyond the pale - Unacceptable",
-    "A chip on the shoulder - Show one's feelings openly",
-    "To bell the cat - To take the risk",
-    "In the teeth of - In direct opposition to"
-   ],
-   "answer": 1,
-   "explanation": "The pair A chip on the shoulder - Show one's feelings openly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0658",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who lives a simple life without possessions - Recluse",
-    "Government by a king or queen - Monarchy",
-    "A person who is made to bear the blame for others - Theocracy",
-    "A person who eats only plants and no animal products - Vegan"
-   ],
-   "answer": 2,
-   "explanation": "The pair A person who is made to bear the blame for others - Theocracy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0659",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tendency - Repitition",
-    "Tendency - Hygeine",
-    "Tendency - Seperate",
-    "Tendency - Tendancy"
-   ],
-   "answer": 3,
-   "explanation": "Only Tendency - Tendancy is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0660",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIM - National Council of Educational Research and Training",
-    "IIM - Indian Institute of Management",
-    "IIM - Enforcement Directorate",
-    "IIM - Athletics track and field club naming"
-   ],
-   "answer": 1,
-   "explanation": "Only IIM - Indian Institute of Management is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0661",
-   "question": "The currency Won is used in which country?",
-   "options": [
-    "North Korea",
-    "Finland",
-    "Belize",
-    "Italy"
-   ],
-   "answer": 0,
-   "explanation": "Won is the currency of North Korea.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0662",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "64 - Rh",
-    "64 - Gd",
-    "64 - Na",
-    "64 - Ag"
-   ],
-   "answer": 1,
-   "explanation": "Only 64 - Gd is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0663",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Despondent - Hopeless",
-    "Despondent - Everlasting",
-    "Despondent - Secret",
-    "Despondent - Calm"
-   ],
-   "answer": 0,
-   "explanation": "Only Despondent - Hopeless is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0664",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Dissent - Agreement",
-    "Dissent - Industrious",
-    "Dissent - Overturn",
-    "Dissent - Provoke"
-   ],
-   "answer": 0,
-   "explanation": "Only Dissent - Agreement is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0665",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Hit the nail on the head - Do or say the right thing",
-    "Straw in the wind - A weak point",
-    "With flying colours - With great success",
-    "A dark horse - An unexpected winner"
-   ],
-   "answer": 1,
-   "explanation": "The pair Straw in the wind - A weak point is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0666",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who writes about his own life - Homicide",
-    "A medicine that kills bacteria - Antibiotic",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "One who speaks very little - Taciturn"
-   ],
-   "answer": 0,
-   "explanation": "The pair A person who writes about his own life - Homicide is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0667",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tendency - Tendancy",
-    "Tendency - Concieted",
-    "Tendency - Accesible",
-    "Tendency - Desparate"
-   ],
-   "answer": 0,
-   "explanation": "Only Tendency - Tendancy is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0668",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IIM - Direct Benefit Transfer",
-    "IIM - Indian Institute of Management",
-    "IIM - Board of Control for Cricket in India",
-    "IIM - National Education Policy"
-   ],
-   "answer": 1,
-   "explanation": "Only IIM - Indian Institute of Management is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0669",
-   "question": "The currency Lek is used in which country?",
-   "options": [
-    "Moldova",
-    "Italy",
-    "Albania",
-    "Latvia"
-   ],
-   "answer": 2,
-   "explanation": "Lek is the currency of Albania.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0670",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "35 - Tm",
-    "35 - Hf",
-    "35 - Te",
-    "35 - Br"
-   ],
-   "answer": 3,
-   "explanation": "Only 35 - Br is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0671",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Incipient - Praise",
-    "Incipient - Scorn",
-    "Incipient - Elation",
-    "Incipient - Beginning"
-   ],
-   "answer": 3,
-   "explanation": "Only Incipient - Beginning is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0672",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Precarious - Intensify",
-    "Precarious - Liking",
-    "Precarious - Secure",
-    "Precarious - Reject"
-   ],
-   "answer": 2,
-   "explanation": "Only Precarious - Secure is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0673",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Without beating about the bush - An ambiguous compliment",
-    "A storm in a teacup - Much excitement over a trivial matter",
-    "Black sheep - A disreputable member of a family",
-    "Cut a sorry figure - Make a poor impression"
-   ],
-   "answer": 0,
-   "explanation": "The pair Without beating about the bush - An ambiguous compliment is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0674",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A disease that spreads by contact - Contagious",
-    "Something that lasts for a very short time - Ephemeral",
-    "A place where money is coined - Philatelist",
-    "A person who repairs shoes - Cobbler"
-   ],
-   "answer": 2,
-   "explanation": "The pair A place where money is coined - Philatelist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0675",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Knowledge - Eigth",
-    "Knowledge - Collegue",
-    "Knowledge - Disatisfied",
-    "Knowledge - Knowlege"
-   ],
-   "answer": 3,
-   "explanation": "Only Knowledge - Knowlege is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0676",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SSC - South Asian Association for Regional Cooperation",
-    "SSC - Geostationary Earth Orbit",
-    "SSC - Automated Teller Machine",
-    "SSC - Staff Selection Commission"
-   ],
-   "answer": 3,
-   "explanation": "Only SSC - Staff Selection Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0677",
-   "question": "The currency Vatu is used in which country?",
-   "options": [
-    "Bahrain",
-    "Uruguay",
-    "Botswana",
-    "Vanuatu"
-   ],
-   "answer": 3,
-   "explanation": "Vatu is the currency of Vanuatu.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0678",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "35 - V",
-    "35 - Th",
-    "35 - Br",
-    "35 - Pr"
-   ],
-   "answer": 2,
-   "explanation": "Only 35 - Br is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0679",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Incipient - Filthy",
-    "Incipient - Destroy",
-    "Incipient - Beginning",
-    "Incipient - Greedy"
-   ],
-   "answer": 2,
-   "explanation": "Only Incipient - Beginning is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0680",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Precarious - Clean",
-    "Precarious - Barren",
-    "Precarious - Plenty",
-    "Precarious - Secure"
-   ],
-   "answer": 3,
-   "explanation": "Only Precarious - Secure is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0681",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "An apple of discord - A cause of quarrel",
-    "A dark horse - Be ruined",
-    "Let the cat out of the bag - Reveal a secret",
-    "A man of straw - A person of no substance"
-   ],
-   "answer": 1,
-   "explanation": "The pair A dark horse - Be ruined is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0682",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who lives a simple life without possessions - Recluse",
-    "Animals that live both on land and in water - Herbivores",
-    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
-    "A place where books are kept - Library"
-   ],
-   "answer": 1,
-   "explanation": "The pair Animals that live both on land and in water - Herbivores is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0683",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Knowledge - Knowlege",
-    "Knowledge - Hereditory",
-    "Knowledge - Questionaire",
-    "Knowledge - Hunderd"
-   ],
-   "answer": 0,
-   "explanation": "Only Knowledge - Knowlege is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0684",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SSC - Brahmaputra Moscow missile",
-    "SSC - Ribonucleic Acid",
-    "SSC - Public Distribution System",
-    "SSC - Staff Selection Commission"
-   ],
-   "answer": 3,
-   "explanation": "Only SSC - Staff Selection Commission is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0685",
-   "question": "The currency Nepalese Rupee is used in which country?",
-   "options": [
-    "Central African Republic",
-    "Nepal",
-    "Brunei",
-    "South Africa"
-   ],
-   "answer": 1,
-   "explanation": "Nepalese Rupee is the currency of Nepal.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0686",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "13 - Te",
-    "13 - Al",
-    "13 - Ar",
-    "13 - Tm"
-   ],
-   "answer": 1,
-   "explanation": "Only 13 - Al is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0687",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Latent - Lavish",
-    "Latent - Inactive",
-    "Latent - Unavoidable",
-    "Latent - Hidden"
-   ],
-   "answer": 3,
-   "explanation": "Only Latent - Hidden is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0688",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Infamous - Unproductive",
-    "Infamous - Reputable",
-    "Infamous - Secondary",
-    "Infamous - Modern"
-   ],
-   "answer": 1,
-   "explanation": "Only Infamous - Reputable is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0689",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Feather one's nest - Make money selfishly",
-    "At the drop of a hat - Immediately",
-    "Take a back seat - To be honest",
-    "A chip on the shoulder - A feeling of resentment"
-   ],
-   "answer": 2,
-   "explanation": "The pair Take a back seat - To be honest is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0690",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of heights - Acrophobic",
-    "A disease that spreads worldwide - Utopia",
-    "One who hates mankind - Misanthrope",
-    "A person whose life story is written by another - Biographer"
-   ],
-   "answer": 1,
-   "explanation": "The pair A disease that spreads worldwide - Utopia is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0691",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Guidance - Guidence",
-    "Guidance - Relevent",
-    "Guidance - Dependant",
-    "Guidance - Independance"
-   ],
-   "answer": 0,
-   "explanation": "Only Guidance - Guidence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0692",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CACP - Unified Payments Interface",
-    "CACP - Commission for Agricultural Costs and Prices",
-    "CACP - Border Security Force",
-    "CACP - Public Distribution System"
-   ],
-   "answer": 1,
-   "explanation": "Only CACP - Commission for Agricultural Costs and Prices is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0693",
-   "question": "The currency Mauritian Rupee is used in which country?",
-   "options": [
-    "Bangladesh",
-    "Mauritius",
-    "Afghanistan",
-    "Lithuania"
-   ],
-   "answer": 1,
-   "explanation": "Mauritian Rupee is the currency of Mauritius.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0694",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "13 - Nd",
-    "13 - Lu",
-    "13 - Al",
-    "13 - Mg"
-   ],
-   "answer": 2,
-   "explanation": "Only 13 - Al is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0695",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Latent - Impending",
-    "Latent - Hidden",
-    "Latent - Lawlessness",
-    "Latent - Secret"
-   ],
-   "answer": 1,
-   "explanation": "Only Latent - Hidden is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0696",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Infamous - Increase",
-    "Infamous - Explicit",
-    "Infamous - Divided",
-    "Infamous - Reputable"
-   ],
-   "answer": 3,
-   "explanation": "Only Infamous - Reputable is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0697",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Play second fiddle - Take a subordinate role",
-    "An open book - Something easily understood",
-    "Harp on the same string - Repeat the same point",
-    "Feather one's nest - Uncomfortable"
-   ],
-   "answer": 3,
-   "explanation": "The pair Feather one's nest - Uncomfortable is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0698",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who lives alone and avoids company - Hermit",
-    "Something that is difficult to understand - Manifest",
-    "Animals that live in groups - Gregarious",
-    "A word formed from the initial letters of other words - Acronym"
-   ],
-   "answer": 1,
-   "explanation": "The pair Something that is difficult to understand - Manifest is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0699",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Guidance - Explaination",
-    "Guidance - Guidence",
-    "Guidance - Phenomenan",
-    "Guidance - Grammer"
-   ],
-   "answer": 1,
-   "explanation": "Only Guidance - Guidence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0700",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CACP - Commission for Agricultural Costs and Prices",
-    "CACP - Border Security Force",
-    "CACP - Out Patient Department",
-    "CACP - National Education Policy"
-   ],
-   "answer": 0,
-   "explanation": "Only CACP - Commission for Agricultural Costs and Prices is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0701",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Malawi",
-    "Finland",
-    "Croatia",
-    "Bulgaria"
-   ],
-   "answer": 1,
-   "explanation": "Euro is the currency of Finland.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0702",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "48 - Ac",
-    "48 - Cd",
-    "48 - Ga",
-    "48 - Lv"
-   ],
-   "answer": 1,
-   "explanation": "Only 48 - Cd is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0703",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Inexorable - Draw out",
-    "Inexorable - Punish",
-    "Inexorable - Commonplace",
-    "Inexorable - Relentless"
-   ],
-   "answer": 3,
-   "explanation": "Only Inexorable - Relentless is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0704",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Equanimity - Agitation",
-    "Equanimity - Permanent",
-    "Equanimity - Turbulent",
-    "Equanimity - Secondary"
-   ],
-   "answer": 0,
-   "explanation": "Only Equanimity - Agitation is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0705",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Make both ends meet - Unable to speak plainly",
-    "A blessing in disguise - Something that seems bad but turns out to be good",
-    "To turn a deaf ear - To ignore",
-    "A chip on the shoulder - A feeling of resentment"
-   ],
-   "answer": 0,
-   "explanation": "The pair Make both ends meet - Unable to speak plainly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0706",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where books are kept - Library",
-    "One who cannot be imitated - Pharmacy",
-    "A person employed to drive a car - Chauffeur",
-    "A word formed from the initial letters of other words - Acronym"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who cannot be imitated - Pharmacy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0707",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Embarrass - Febuary",
-    "Embarrass - Sieze",
-    "Embarrass - Embarass",
-    "Embarrass - Guidence"
-   ],
-   "answer": 2,
-   "explanation": "Only Embarrass - Embarass is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0708",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IBPS - Institute of Banking Personnel Selection",
-    "IBPS - Deoxyribonucleic Acid",
-    "IBPS - United Nations Development Programme",
-    "IBPS - Union Public Service Commission"
-   ],
-   "answer": 0,
-   "explanation": "Only IBPS - Institute of Banking Personnel Selection is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0709",
-   "question": "The currency Trinidad and Tobago Dollar is used in which country?",
-   "options": [
-    "Trinidad and Tobago",
-    "Kazakhstan",
-    "Kyrgyzstan",
-    "Somalia"
-   ],
-   "answer": 0,
-   "explanation": "Trinidad and Tobago Dollar is the currency of Trinidad and Tobago.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0710",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "48 - Cd",
-    "48 - Sn",
-    "48 - Sg",
-    "48 - Kr"
-   ],
-   "answer": 0,
-   "explanation": "Only 48 - Cd is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0711",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Inexorable - Mutual",
-    "Inexorable - Relentless",
-    "Inexorable - Embodiment",
-    "Inexorable - Obvious"
-   ],
-   "answer": 1,
-   "explanation": "Only Inexorable - Relentless is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0712",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Equanimity - Length",
-    "Equanimity - Restless",
-    "Equanimity - Agitation",
-    "Equanimity - Hopeful"
-   ],
-   "answer": 2,
-   "explanation": "Only Equanimity - Agitation is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0713",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Read between the lines - Understand the hidden meaning",
-    "Wear one's heart on one's sleeve - Praise oneself",
-    "Pull one's socks up - Make an effort to improve",
-    "Green horn - An inexperienced person"
-   ],
-   "answer": 1,
-   "explanation": "The pair Wear one's heart on one's sleeve - Praise oneself is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0714",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that is no longer in use - Obsolete",
-    "One who is not sure about God's existence - Agnostic",
-    "A place where dead bodies are kept - Baker",
-    "Animals that eat only flesh - Carnivores"
-   ],
-   "answer": 2,
-   "explanation": "The pair A place where dead bodies are kept - Baker is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0715",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Embarrass - Procede",
-    "Embarrass - Accidently",
-    "Embarrass - Recieve",
-    "Embarrass - Embarass"
-   ],
-   "answer": 3,
-   "explanation": "Only Embarrass - Embarass is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0716",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IBPS - Organisation for Economic Co-operation and Development",
-    "IBPS - Regional Rural Bank",
-    "IBPS - Institute of Banking Personnel Selection",
-    "IBPS - Airborne Warning and Control System"
-   ],
-   "answer": 2,
-   "explanation": "Only IBPS - Institute of Banking Personnel Selection is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0717",
-   "question": "The currency Kina is used in which country?",
-   "options": [
-    "Vanuatu",
-    "Papua New Guinea",
-    "Russia",
-    "Sri Lanka"
-   ],
-   "answer": 1,
-   "explanation": "Kina is the currency of Papua New Guinea.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0718",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "21 - Sc",
-    "21 - Re",
-    "21 - Ag",
-    "21 - Sr"
-   ],
-   "answer": 0,
-   "explanation": "Only 21 - Sc is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0719",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cease - Enthusiastic",
-    "Cease - Gap",
-    "Cease - Penniless",
-    "Cease - Stop"
-   ],
-   "answer": 3,
-   "explanation": "Only Cease - Stop is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0720",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Stringent - Genuine",
-    "Stringent - Plenty",
-    "Stringent - Clean",
-    "Stringent - Lax"
-   ],
-   "answer": 3,
-   "explanation": "Only Stringent - Lax is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0721",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To fight a losing battle - To struggle without hope of success",
-    "Run amuck - Act wildly",
-    "Stand by - A scholar",
-    "High and dry - Stranded"
-   ],
-   "answer": 2,
-   "explanation": "The pair Stand by - A scholar is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0722",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is always hopeful - Optimist",
-    "One who cannot be imitated - Inimitable",
-    "One who knows everything - Monarchy",
-    "A substance that prevents infection - Antiseptic"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who knows everything - Monarchy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0723",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occurrence - Hereditory",
-    "Occurrence - Enviroment",
-    "Occurrence - Occurence",
-    "Occurrence - Sacrafice"
-   ],
-   "answer": 2,
-   "explanation": "Only Occurrence - Occurence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0724",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "GEO - Geostationary Earth Orbit",
-    "GEO - International Organization for Standardization",
-    "GEO - Federation Internationale de Football Association",
-    "GEO - Point of Sale"
-   ],
-   "answer": 0,
-   "explanation": "Only GEO - Geostationary Earth Orbit is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0725",
-   "question": "The currency Rwandan Franc is used in which country?",
-   "options": [
-    "Mauritania",
-    "Libya",
-    "Malawi",
-    "Rwanda"
-   ],
-   "answer": 3,
-   "explanation": "Rwandan Franc is the currency of Rwanda.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0726",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "21 - Bi",
-    "21 - Ds",
-    "21 - Ts",
-    "21 - Sc"
-   ],
-   "answer": 3,
-   "explanation": "Only 21 - Sc is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0727",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Cease - Dreadful",
-    "Cease - Forsake",
-    "Cease - Vague",
-    "Cease - Stop"
-   ],
-   "answer": 3,
-   "explanation": "Only Cease - Stop is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0728",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Stringent - Thrifty",
-    "Stringent - Lax",
-    "Stringent - Sufficient",
-    "Stringent - Descend"
-   ],
-   "answer": 1,
-   "explanation": "Only Stringent - Lax is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0729",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Hang fire - Remain undecided",
-    "To laugh up one's sleeve - Deceive",
-    "In cold blood - Deliberately and without emotion",
-    "Against the clock - In a great hurry"
-   ],
-   "answer": 1,
-   "explanation": "The pair To laugh up one's sleeve - Deceive is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0730",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Something that is no longer in use - Inedible",
-    "A place where animals are kept - Zoo",
-    "A place of perfect happiness - Utopia",
-    "One who cannot read or write - Illiterate"
-   ],
-   "answer": 0,
-   "explanation": "The pair Something that is no longer in use - Inedible is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0731",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Occurrence - Occurence",
-    "Occurrence - Calender",
-    "Occurrence - Paralell",
-    "Occurrence - Truely"
-   ],
-   "answer": 0,
-   "explanation": "Only Occurrence - Occurence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0732",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "GEO - International Union for Conservation of Nature",
-    "GEO - Employees' Provident Fund",
-    "GEO - Shanghai Cooperation Organisation",
-    "GEO - Geostationary Earth Orbit"
-   ],
-   "answer": 3,
-   "explanation": "Only GEO - Geostationary Earth Orbit is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0733",
-   "question": "The currency Liberian Dollar is used in which country?",
-   "options": [
-    "Liberia",
-    "Slovakia",
-    "Ethiopia",
-    "Guyana"
-   ],
-   "answer": 0,
-   "explanation": "Liberian Dollar is the currency of Liberia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0734",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "96 - Al",
-    "96 - Cm",
-    "96 - Gd",
-    "96 - Ho"
-   ],
-   "answer": 1,
-   "explanation": "Only 96 - Cm is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0735",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Onerous - Meticulous",
-    "Onerous - Disgrace",
-    "Onerous - Burdensome",
-    "Onerous - Supreme"
-   ],
-   "answer": 2,
-   "explanation": "Only Onerous - Burdensome is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0736",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vindicate - Condemn",
-    "Vindicate - Petty",
-    "Vindicate - Satisfied",
-    "Vindicate - Sufficient"
-   ],
-   "answer": 0,
-   "explanation": "Only Vindicate - Condemn is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0737",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Hit the nail on the head - Do or say the right thing",
-    "Rest on one's laurels - Be satisfied with past achievements",
-    "Beyond the pale - To face danger boldly",
-    "An open book - Something easily understood"
-   ],
-   "answer": 2,
-   "explanation": "The pair Beyond the pale - To face danger boldly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0738",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who has just started learning something - Beginner",
-    "A substance that destroys germs - Glutton",
-    "One who knows everything - Omniscient",
-    "One who is unable to pay his debts - Insolvent"
-   ],
-   "answer": 1,
-   "explanation": "The pair A substance that destroys germs - Glutton is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0739",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tomorrow - Definately",
-    "Tomorrow - Parliment",
-    "Tomorrow - Tommorow",
-    "Tomorrow - Labratory"
-   ],
-   "answer": 2,
-   "explanation": "Only Tomorrow - Tommorow is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0740",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UPU - Dematerialised account for shares",
-    "UPU - Comptroller and Auditor General",
-    "UPU - Universal Postal Union",
-    "UPU - National Security Guard"
-   ],
-   "answer": 2,
-   "explanation": "Only UPU - Universal Postal Union is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0741",
-   "question": "The currency Argentine Peso is used in which country?",
-   "options": [
-    "Argentina",
-    "Burkina Faso",
-    "Liberia",
-    "Turkmenistan"
-   ],
-   "answer": 0,
-   "explanation": "Argentine Peso is the currency of Argentina.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0742",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "96 - Lu",
-    "96 - Tc",
-    "96 - Cm",
-    "96 - Ds"
-   ],
-   "answer": 2,
-   "explanation": "Only 96 - Cm is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0743",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Onerous - Forceful",
-    "Onerous - Shy",
-    "Onerous - Flood",
-    "Onerous - Burdensome"
-   ],
-   "answer": 3,
-   "explanation": "Only Onerous - Burdensome is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0744",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vindicate - Foolish",
-    "Vindicate - Condemn",
-    "Vindicate - Alert",
-    "Vindicate - Inarticulate"
-   ],
-   "answer": 1,
-   "explanation": "Only Vindicate - Condemn is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0745",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To wash one's dirty linen in public - To discuss private matters openly",
-    "Harp on the same string - Lose one's temper suddenly",
-    "A slap on the wrist - A mild punishment",
-    "Have an axe to grind - Have a selfish motive"
-   ],
-   "answer": 1,
-   "explanation": "The pair Harp on the same string - Lose one's temper suddenly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0746",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "The murder of one's brother - Hermit",
-    "Words with opposite meanings - Antonyms",
-    "Something that can be easily broken - Fragile",
-    "A study of the human body - Anatomy"
-   ],
-   "answer": 0,
-   "explanation": "The pair The murder of one's brother - Hermit is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0747",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tomorrow - Preceeding",
-    "Tomorrow - Emperior",
-    "Tomorrow - Desparate",
-    "Tomorrow - Tommorow"
-   ],
-   "answer": 3,
-   "explanation": "Only Tomorrow - Tommorow is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0748",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "UPU - National Testing Agency",
-    "UPU - Digital Infrastructure for Knowledge Sharing",
-    "UPU - International Cricket Council",
-    "UPU - Universal Postal Union"
-   ],
-   "answer": 3,
-   "explanation": "Only UPU - Universal Postal Union is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0749",
-   "question": "The currency Balboa is used in which country?",
-   "options": [
-    "Argentina",
-    "Cuba",
-    "Panama",
-    "Myanmar"
-   ],
-   "answer": 2,
-   "explanation": "Balboa is the currency of Panama.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0750",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "53 - Pt",
-    "53 - Cn",
-    "53 - I",
-    "53 - Cr"
-   ],
-   "answer": 2,
-   "explanation": "Only 53 - I is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0751",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Extravagant - Plentiful",
-    "Extravagant - Fluent",
-    "Extravagant - Mysterious",
-    "Extravagant - Wasteful"
-   ],
-   "answer": 3,
-   "explanation": "Only Extravagant - Wasteful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0752",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tedious - Acquired",
-    "Tedious - Fragile",
-    "Tedious - Impossible",
-    "Tedious - Interesting"
-   ],
-   "answer": 3,
-   "explanation": "Only Tedious - Interesting is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0753",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Fly in the face of - Act in defiance of",
-    "Set the Thames on fire - Facing the same difficulty",
-    "To laugh up one's sleeve - To be secretly amused",
-    "Leave no stone unturned - Use every possible effort"
-   ],
-   "answer": 1,
-   "explanation": "The pair Set the Thames on fire - Facing the same difficulty is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0754",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Government by the wealthy - Plutocracy",
-    "One who speaks very little - Taciturn",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "A cure for all diseases - Barber"
-   ],
-   "answer": 3,
-   "explanation": "The pair A cure for all diseases - Barber is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0755",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sincerely - Maintainance",
-    "Sincerely - Begining",
-    "Sincerely - Embarass",
-    "Sincerely - Sincerly"
-   ],
-   "answer": 3,
-   "explanation": "Only Sincerely - Sincerly is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0756",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CSO - Central Statistics Office",
-    "CSO - Indian Council of Medical Research",
-    "CSO - Universal Postal Union",
-    "CSO - National Service Scheme"
-   ],
-   "answer": 0,
-   "explanation": "Only CSO - Central Statistics Office is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0757",
-   "question": "The currency Czech Koruna is used in which country?",
-   "options": [
-    "Malta",
-    "Liberia",
-    "Egypt",
-    "Czech Republic"
-   ],
-   "answer": 3,
-   "explanation": "Czech Koruna is the currency of Czech Republic.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0758",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "53 - Bi",
-    "53 - Ag",
-    "53 - Ar",
-    "53 - I"
-   ],
-   "answer": 3,
-   "explanation": "Only 53 - I is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0759",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Extravagant - Approve",
-    "Extravagant - Friendly",
-    "Extravagant - Wasteful",
-    "Extravagant - Patience"
-   ],
-   "answer": 2,
-   "explanation": "Only Extravagant - Wasteful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0760",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tedious - Careless",
-    "Tedious - Alert",
-    "Tedious - Interesting",
-    "Tedious - Fruitful"
-   ],
-   "answer": 2,
-   "explanation": "Only Tedious - Interesting is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0761",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A cock and bull story - An absurd and unlikely story",
-    "To let the grass grow under one's feet - To waste time",
-    "On cloud nine - Deeply involved",
-    "Make both ends meet - Manage within one's income"
-   ],
-   "answer": 2,
-   "explanation": "The pair On cloud nine - Deeply involved is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0762",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A speech made to oneself when alone - Soliloquy",
-    "One who does not know how to read and write - Mint",
-    "A place of perfect happiness - Utopia",
-    "One who studies birds - Ornithologist"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who does not know how to read and write - Mint is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0763",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sincerely - Sincerly",
-    "Sincerely - Greatful",
-    "Sincerely - Occurence",
-    "Sincerely - Aknowledgment"
-   ],
-   "answer": 0,
-   "explanation": "Only Sincerely - Sincerly is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0764",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CSO - Central Statistics Office",
-    "CSO - Indian Council of Agricultural Research",
-    "CSO - Pradhan Mantri Ujjwala Yojana",
-    "CSO - International Cricket Council"
-   ],
-   "answer": 0,
-   "explanation": "Only CSO - Central Statistics Office is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0765",
-   "question": "The currency Real is used in which country?",
-   "options": [
-    "Brazil",
-    "Andorra",
-    "Guatemala",
-    "Ivory Coast"
-   ],
-   "answer": 0,
-   "explanation": "Real is the currency of Brazil.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0766",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "32 - Sn",
-    "32 - H",
-    "32 - Ge",
-    "32 - V"
-   ],
-   "answer": 2,
-   "explanation": "Only 32 - Ge is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0767",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Perplex - Remorseful",
-    "Perplex - Self-satisfied",
-    "Perplex - Confuse",
-    "Perplex - Rebuke"
-   ],
-   "answer": 2,
-   "explanation": "Only Perplex - Confuse is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0768",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Succinct - Solitary",
-    "Succinct - Talkative",
-    "Succinct - Lengthy",
-    "Succinct - Irresolute"
-   ],
-   "answer": 2,
-   "explanation": "Only Succinct - Lengthy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0769",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Odds and ends - Miscellaneous items",
-    "Kick the bucket - Do or say the right thing",
-    "Out and out - Thoroughly",
-    "Hand in glove - In close partnership"
-   ],
-   "answer": 1,
-   "explanation": "The pair Kick the bucket - Do or say the right thing is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0770",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where medicines are prepared - Inaudible",
-    "One who hates mankind - Misanthrope",
-    "One who has an unreasonable fear of heights - Acrophobic",
-    "A conversation between two people - Dialogue"
-   ],
-   "answer": 0,
-   "explanation": "The pair A place where medicines are prepared - Inaudible is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0771",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Colleague - Febuary",
-    "Colleague - Collegue",
-    "Colleague - Liesure",
-    "Colleague - Guage"
-   ],
-   "answer": 1,
-   "explanation": "Only Colleague - Collegue is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0772",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SIDBI - Small Industries Development Bank of India",
-    "SIDBI - Enforcement Directorate",
-    "SIDBI - Magnetic Ink Character Recognition",
-    "SIDBI - Central Board of Indirect Taxes and Customs"
-   ],
-   "answer": 0,
-   "explanation": "Only SIDBI - Small Industries Development Bank of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0773",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Sierra Leone",
-    "Israel",
-    "Slovakia",
-    "Canada"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Slovakia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0774",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "32 - Ge",
-    "32 - Te",
-    "32 - Md",
-    "32 - Ba"
-   ],
-   "answer": 0,
-   "explanation": "Only 32 - Ge is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0775",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Perplex - Confuse",
-    "Perplex - Continuous",
-    "Perplex - Calm",
-    "Perplex - Unmanageable"
-   ],
-   "answer": 0,
-   "explanation": "Only Perplex - Confuse is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0776",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Succinct - Begin",
-    "Succinct - Drought",
-    "Succinct - Dull",
-    "Succinct - Lengthy"
-   ],
-   "answer": 3,
-   "explanation": "Only Succinct - Lengthy is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0777",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Spill the beans - Reveal secret information",
-    "To turn a deaf ear - To ignore",
-    "A feather in one's cap - An achievement to be proud of",
-    "The die is cast - Live a miserable life"
-   ],
-   "answer": 3,
-   "explanation": "The pair The die is cast - Live a miserable life is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0778",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "The murder of one's father - Patricide",
-    "A person who is new to a profession - Novice",
-    "One who eats human flesh - Cannibal",
-    "A person who repairs shoes - Autobiography"
-   ],
-   "answer": 3,
-   "explanation": "The pair A person who repairs shoes - Autobiography is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0779",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Colleague - Hapiness",
-    "Colleague - Collegue",
-    "Colleague - Knowlege",
-    "Colleague - Phenomenan"
-   ],
-   "answer": 1,
-   "explanation": "Only Colleague - Collegue is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0780",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SIDBI - Small Industries Development Bank of India",
-    "SIDBI - Gross Domestic Product",
-    "SIDBI - Asian Infrastructure Investment Bank",
-    "SIDBI - Central Board of Indirect Taxes and Customs"
-   ],
-   "answer": 0,
-   "explanation": "Only SIDBI - Small Industries Development Bank of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0781",
-   "question": "The currency Danish Krone is used in which country?",
-   "options": [
-    "Ecuador",
-    "Malawi",
-    "Denmark",
-    "Netherlands"
-   ],
-   "answer": 2,
-   "explanation": "Danish Krone is the currency of Denmark.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0782",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "114 - Fl",
-    "114 - Pm",
-    "114 - S",
-    "114 - Pa"
-   ],
-   "answer": 0,
-   "explanation": "Only 114 - Fl is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0783",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vehement - Decrease",
-    "Vehement - Strict",
-    "Vehement - Dreadful",
-    "Vehement - Forceful"
-   ],
-   "answer": 3,
-   "explanation": "Only Vehement - Forceful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0784",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pragmatic - Careless",
-    "Pragmatic - Delay",
-    "Pragmatic - Idealistic",
-    "Pragmatic - Sorrowful"
-   ],
-   "answer": 2,
-   "explanation": "Only Pragmatic - Idealistic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0785",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Few and far between - Rare",
-    "Pay through the nose - Pay too much",
-    "Cold shoulder - A selfish motive",
-    "Dead letter - A law no longer observed"
-   ],
-   "answer": 2,
-   "explanation": "The pair Cold shoulder - A selfish motive is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0786",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Animals that live in groups - Cobbler",
-    "One who has an unreasonable fear of strangers - Xenophobic",
-    "A person who does not take any alcoholic drink - Teetotaller",
-    "One who is all powerful - Omnipotent"
-   ],
-   "answer": 0,
-   "explanation": "The pair Animals that live in groups - Cobbler is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0787",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Believe - Beleive",
-    "Believe - Villiage",
-    "Believe - Dilemna",
-    "Believe - Jealos"
-   ],
-   "answer": 0,
-   "explanation": "Only Believe - Beleive is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0788",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IRDAI - Consumer Price Index",
-    "IRDAI - Insurance Regulatory and Development Authority of India",
-    "IRDAI - Securities and Exchange Board of India",
-    "IRDAI - Gross National Product"
-   ],
-   "answer": 1,
-   "explanation": "Only IRDAI - Insurance Regulatory and Development Authority of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0789",
-   "question": "The currency Bolivar is used in which country?",
-   "options": [
-    "Venezuela",
-    "Uruguay",
-    "Suriname",
-    "Norway"
-   ],
-   "answer": 0,
-   "explanation": "Bolivar is the currency of Venezuela.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0790",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "114 - B",
-    "114 - H",
-    "114 - Fl",
-    "114 - As"
-   ],
-   "answer": 2,
-   "explanation": "Only 114 - Fl is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0791",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Vehement - Confuse",
-    "Vehement - Forceful",
-    "Vehement - Compassionate",
-    "Vehement - Equivalent"
-   ],
-   "answer": 1,
-   "explanation": "Only Vehement - Forceful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0792",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pragmatic - Confident",
-    "Pragmatic - Stingy",
-    "Pragmatic - Idealistic",
-    "Pragmatic - Light"
-   ],
-   "answer": 2,
-   "explanation": "Only Pragmatic - Idealistic is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0793",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "By hook or by crook - Facing the same difficulty",
-    "Laugh in one's sleeve - Laugh secretly",
-    "Cut a sorry figure - Make a poor impression",
-    "Kick the bucket - Die"
-   ],
-   "answer": 0,
-   "explanation": "The pair By hook or by crook - Facing the same difficulty is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0794",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who studies birds - Democracy",
-    "One who studies society - Sociologist",
-    "A person who works with wood - Carpenter",
-    "The murder of one's father - Patricide"
-   ],
-   "answer": 0,
-   "explanation": "The pair One who studies birds - Democracy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0795",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Believe - Hygeine",
-    "Believe - Freind",
-    "Believe - Noticable",
-    "Believe - Beleive"
-   ],
-   "answer": 3,
-   "explanation": "Only Believe - Beleive is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0796",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "IRDAI - International Monetary Fund",
-    "IRDAI - Polar Satellite Launch Vehicle",
-    "IRDAI - International Labour Organization",
-    "IRDAI - Insurance Regulatory and Development Authority of India"
-   ],
-   "answer": 3,
-   "explanation": "Only IRDAI - Insurance Regulatory and Development Authority of India is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0797",
-   "question": "The currency Lev is used in which country?",
-   "options": [
-    "Montenegro",
-    "United Kingdom",
-    "Bulgaria",
-    "Greece"
-   ],
-   "answer": 2,
-   "explanation": "Lev is the currency of Bulgaria.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0798",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "69 - Ni",
-    "69 - Rb",
-    "69 - Tm",
-    "69 - Am"
-   ],
-   "answer": 2,
-   "explanation": "Only 69 - Tm is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0799",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Castigate - Punish",
-    "Castigate - Confirm",
-    "Castigate - Glaring",
-    "Castigate - Sluggish"
-   ],
-   "answer": 0,
-   "explanation": "Only Castigate - Punish is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0800",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Hamper - Assist",
-    "Hamper - Serious",
-    "Hamper - Careless",
-    "Hamper - Sensible"
-   ],
-   "answer": 0,
-   "explanation": "Only Hamper - Assist is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0801",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A gala day - Keep away from",
-    "Burn one's boats - Act so as to make retreat impossible",
-    "Cut a sorry figure - Make a poor impression",
-    "Pull one's socks up - Make an effort to improve"
-   ],
-   "answer": 0,
-   "explanation": "The pair A gala day - Keep away from is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0802",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is between seventy and eighty years old - Septuagenarian",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "Plants that live for one season - Annuals",
-    "A place where coins and stamps are made - Xenophobic"
-   ],
-   "answer": 3,
-   "explanation": "The pair A place where coins and stamps are made - Xenophobic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0803",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Changeable - Humerous",
-    "Changeable - Writting",
-    "Changeable - Changable",
-    "Changeable - Occured"
-   ],
-   "answer": 2,
-   "explanation": "Only Changeable - Changable is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0804",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NDB - New Development Bank",
-    "NDB - Central Board of Indirect Taxes and Customs",
-    "NDB - Gross National Product",
-    "NDB - Magnetic Resonance Imaging"
-   ],
-   "answer": 0,
-   "explanation": "Only NDB - New Development Bank is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0805",
-   "question": "The currency Belize Dollar is used in which country?",
-   "options": [
-    "Andorra",
-    "Belize",
-    "Jordan",
-    "Hungary"
-   ],
-   "answer": 1,
-   "explanation": "Belize Dollar is the currency of Belize.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0806",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "69 - Fm",
-    "69 - Tm",
-    "69 - Zn",
-    "69 - Tb"
-   ],
-   "answer": 1,
-   "explanation": "Only 69 - Tm is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0807",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Castigate - Ordinary",
-    "Castigate - Infamous",
-    "Castigate - Weaken",
-    "Castigate - Punish"
-   ],
-   "answer": 3,
-   "explanation": "Only Castigate - Punish is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0808",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Hamper - Avoidable",
-    "Hamper - Assist",
-    "Hamper - Praise",
-    "Hamper - Feeble"
-   ],
-   "answer": 1,
-   "explanation": "Only Hamper - Assist is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0809",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Fly in the face of - To lament what cannot be undone",
-    "Hand in glove - In close partnership",
-    "To let the grass grow under one's feet - To waste time",
-    "Out and out - Thoroughly"
-   ],
-   "answer": 0,
-   "explanation": "The pair Fly in the face of - To lament what cannot be undone is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0810",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
-    "A person who takes care of books in a library - Librarian",
-    "One who drinks too much alcohol - Drunkard",
-    "A person who does not take any alcoholic drink - Dystopia"
-   ],
-   "answer": 3,
-   "explanation": "The pair A person who does not take any alcoholic drink - Dystopia is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0811",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Changeable - Expedetion",
-    "Changeable - Persistant",
-    "Changeable - Hygeine",
-    "Changeable - Changable"
-   ],
-   "answer": 3,
-   "explanation": "Only Changeable - Changable is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0812",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "NDB - Small Industries Development Bank of India",
-    "NDB - New Development Bank",
-    "NDB - Foreign Portfolio Investment",
-    "NDB - Comptroller and Auditor General"
-   ],
-   "answer": 1,
-   "explanation": "Only NDB - New Development Bank is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0813",
-   "question": "The currency Kip is used in which country?",
-   "options": [
-    "Laos",
-    "Romania",
-    "Bahamas",
-    "Angola"
-   ],
-   "answer": 0,
-   "explanation": "Kip is the currency of Laos.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0814",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "57 - Eu",
-    "57 - Cm",
-    "57 - La",
-    "57 - U"
-   ],
-   "answer": 2,
-   "explanation": "Only 57 - La is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0815",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Bewilder - Obvious",
-    "Bewilder - Forgive",
-    "Bewilder - Confuse",
-    "Bewilder - Concise"
-   ],
-   "answer": 2,
-   "explanation": "Only Bewilder - Confuse is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0816",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Condone - Soothe",
-    "Condone - Condemn",
-    "Condone - Truth",
-    "Condone - Birth"
-   ],
-   "answer": 1,
-   "explanation": "Only Condone - Condemn is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0817",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "All in all - Most important",
-    "To turn over a new leaf - Unfair",
-    "Set the Thames on fire - Do something remarkable",
-    "Take a back seat - Occupy a less important position"
-   ],
-   "answer": 1,
-   "explanation": "The pair To turn over a new leaf - Unfair is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0818",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who loves books - Bibliophile",
-    "One who is between sixty and seventy years old - Sexagenarian",
-    "Plants that live for two seasons - Biennials",
-    "A person who takes care of books in a library - Abstruse"
-   ],
-   "answer": 3,
-   "explanation": "The pair A person who takes care of books in a library - Abstruse is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0819",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Religious - Comparision",
-    "Religious - Mischievious",
-    "Religious - Sophistocated",
-    "Religious - Religous"
-   ],
-   "answer": 3,
-   "explanation": "Only Religious - Religous is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0820",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "AIDS - Sports Authority of India",
-    "AIDS - Know Your Customer",
-    "AIDS - Pradhan Mantri Jan Arogya Yojana",
-    "AIDS - Acquired Immune Deficiency Syndrome"
-   ],
-   "answer": 3,
-   "explanation": "Only AIDS - Acquired Immune Deficiency Syndrome is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0821",
-   "question": "The currency Kenyan Shilling is used in which country?",
-   "options": [
-    "Philippines",
-    "Estonia",
-    "Japan",
-    "Kenya"
-   ],
-   "answer": 3,
-   "explanation": "Kenyan Shilling is the currency of Kenya.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0822",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "57 - La",
-    "57 - Ta",
-    "57 - Cr",
-    "57 - O"
-   ],
-   "answer": 0,
-   "explanation": "Only 57 - La is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0823",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Bewilder - Mystery",
-    "Bewilder - Astonishing",
-    "Bewilder - Irritable",
-    "Bewilder - Confuse"
-   ],
-   "answer": 3,
-   "explanation": "Only Bewilder - Confuse is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0824",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Condone - Humble",
-    "Condone - Permanent",
-    "Condone - Condemn",
-    "Condone - Liking"
-   ],
-   "answer": 2,
-   "explanation": "Only Condone - Condemn is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0825",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Cut a sorry figure - Make a poor impression",
-    "Give a wide berth - Die while working",
-    "To bell the cat - To take the risk",
-    "Find fault with - Criticise"
-   ],
-   "answer": 1,
-   "explanation": "The pair Give a wide berth - Die while working is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0826",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where coins and stamps are made - Mint",
-    "A person who works with wood - Armoury",
-    "One who studies population - Demographer",
-    "One who looks at the dark side of things - Pessimist"
-   ],
-   "answer": 1,
-   "explanation": "The pair A person who works with wood - Armoury is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0827",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Religious - Wellcome",
-    "Religious - Dissapoint",
-    "Religious - Courgaeous",
-    "Religious - Religous"
-   ],
-   "answer": 3,
-   "explanation": "Only Religious - Religous is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0828",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "AIDS - Acquired Immune Deficiency Syndrome",
-    "AIDS - Union Public Service Commission",
-    "AIDS - Brahmaputra Moscow missile",
-    "AIDS - International Olympic Committee"
-   ],
-   "answer": 0,
-   "explanation": "Only AIDS - Acquired Immune Deficiency Syndrome is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0829",
-   "question": "The currency Leu is used in which country?",
-   "options": [
-    "Cuba",
-    "Romania",
-    "Senegal",
-    "Israel"
-   ],
-   "answer": 1,
-   "explanation": "Leu is the currency of Romania.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0830",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "88 - Ra",
-    "88 - Y",
-    "88 - No",
-    "88 - Pt"
-   ],
-   "answer": 0,
-   "explanation": "Only 88 - Ra is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0831",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Punctilious - Meticulous",
-    "Punctilious - Pliable",
-    "Punctilious - Wandering",
-    "Punctilious - Inactive"
-   ],
-   "answer": 0,
-   "explanation": "Only Punctilious - Meticulous is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0832",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ratify - Talkative",
-    "Ratify - Blame",
-    "Ratify - Reject",
-    "Ratify - Dissatisfied"
-   ],
-   "answer": 2,
-   "explanation": "Only Ratify - Reject is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0833",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Up to the mark - Of the required standard",
-    "Put the cart before the horse - Do things in the wrong order",
-    "Dead letter - A law no longer observed",
-    "Go to the dogs - Reveal a secret"
-   ],
-   "answer": 3,
-   "explanation": "The pair Go to the dogs - Reveal a secret is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0834",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who has an unreasonable fear of strangers - Xenophobic",
-    "A life story written by oneself - Entomologist",
-    "A person whose life story is written by another - Biographer",
-    "Government by a king or queen - Monarchy"
-   ],
-   "answer": 1,
-   "explanation": "The pair A life story written by oneself - Entomologist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0835",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Misspell - Vaccum",
-    "Misspell - Minature",
-    "Misspell - Abundence",
-    "Misspell - Mispell"
-   ],
-   "answer": 3,
-   "explanation": "Only Misspell - Mispell is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0836",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ILO - Organisation for Economic Co-operation and Development",
-    "ILO - Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "ILO - Goods and Services Tax",
-    "ILO - International Labour Organization"
-   ],
-   "answer": 3,
-   "explanation": "Only ILO - International Labour Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0837",
-   "question": "The currency US Dollar is used in which country?",
-   "options": [
-    "United Arab Emirates",
-    "Latvia",
-    "United States of America",
-    "Turkey"
-   ],
-   "answer": 2,
-   "explanation": "US Dollar is the currency of United States of America.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0838",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "88 - Pt",
-    "88 - Ra",
-    "88 - Rf",
-    "88 - Ru"
-   ],
-   "answer": 1,
-   "explanation": "Only 88 - Ra is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0839",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Punctilious - Meticulous",
-    "Punctilious - Self-satisfied",
-    "Punctilious - Flatterer",
-    "Punctilious - Distinguished"
-   ],
-   "answer": 0,
-   "explanation": "Only Punctilious - Meticulous is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0840",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Ratify - Sorrowful",
-    "Ratify - Frugal",
-    "Ratify - Reject",
-    "Ratify - Satisfied"
-   ],
-   "answer": 2,
-   "explanation": "Only Ratify - Reject is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0841",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Eat humble pie - Apologise humbly",
-    "Dodge the issue - Deliberately and without emotion",
-    "Go to the dogs - Be ruined",
-    "Odds and ends - Miscellaneous items"
-   ],
-   "answer": 1,
-   "explanation": "The pair Dodge the issue - Deliberately and without emotion is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0842",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who knows everything - Omniscient",
-    "Rule by a mob - Acrophobic",
-    "A disease that spreads over a large area - Epidemic",
-    "One who has an unreasonable fear of water - Hydrophobic"
-   ],
-   "answer": 1,
-   "explanation": "The pair Rule by a mob - Acrophobic is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0843",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Misspell - Mispell",
-    "Misspell - Concious",
-    "Misspell - Apparant",
-    "Misspell - Quanity"
-   ],
-   "answer": 0,
-   "explanation": "Only Misspell - Mispell is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0844",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "ILO - International Labour Organization",
-    "ILO - Real Time Gross Settlement",
-    "ILO - Polar Satellite Launch Vehicle",
-    "ILO - Central Statistics Office"
-   ],
-   "answer": 0,
-   "explanation": "Only ILO - International Labour Organization is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0845",
-   "question": "The currency Tenge is used in which country?",
-   "options": [
-    "Brazil",
-    "Ecuador",
-    "Australia",
-    "Kazakhstan"
-   ],
-   "answer": 3,
-   "explanation": "Tenge is the currency of Kazakhstan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0846",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "51 - Mo",
-    "51 - Sb",
-    "51 - Pu",
-    "51 - He"
-   ],
-   "answer": 1,
-   "explanation": "Only 51 - Sb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0847",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Abundant - Plentiful",
-    "Abundant - Flexible",
-    "Abundant - Shrewd",
-    "Abundant - Travelling"
-   ],
-   "answer": 0,
-   "explanation": "Only Abundant - Plentiful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0848",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Scrupulous - Unscrupulous",
-    "Scrupulous - Intermittent",
-    "Scrupulous - Scanty",
-    "Scrupulous - Birth"
-   ],
-   "answer": 0,
-   "explanation": "Only Scrupulous - Unscrupulous is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0849",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Let the cat out of the bag - Reveal a secret",
-    "Make both ends meet - Manage within one's income",
-    "Read between the lines - Deeply involved",
-    "Rule the roost - Be the dominant person"
-   ],
-   "answer": 2,
-   "explanation": "The pair Read between the lines - Deeply involved is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0850",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Government by a king or queen - Monarchy",
-    "One who drinks too much alcohol - Drunkard",
-    "One who looks at the dark side of things - Atheist",
-    "Government by the nobility - Aristocracy"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who looks at the dark side of things - Atheist is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0851",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Surprise - Suprise",
-    "Surprise - Perseverence",
-    "Surprise - Superintendant",
-    "Surprise - Hereditory"
-   ],
-   "answer": 0,
-   "explanation": "Only Surprise - Suprise is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0852",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BIS - Asian Infrastructure Investment Bank",
-    "BIS - Bureau of Indian Standards",
-    "BIS - Consumer Price Index",
-    "BIS - United Nations High Commissioner for Refugees"
-   ],
-   "answer": 1,
-   "explanation": "Only BIS - Bureau of Indian Standards is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0853",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "United States of America",
-    "Barbados",
-    "Italy",
-    "Kazakhstan"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Italy.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0854",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "51 - Pt",
-    "51 - Tb",
-    "51 - Au",
-    "51 - Sb"
-   ],
-   "answer": 3,
-   "explanation": "Only 51 - Sb is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0855",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Abundant - Talkative",
-    "Abundant - Plentiful",
-    "Abundant - Distinguished",
-    "Abundant - Uniform"
-   ],
-   "answer": 1,
-   "explanation": "Only Abundant - Plentiful is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0856",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Scrupulous - Impossible",
-    "Scrupulous - Polite",
-    "Scrupulous - Unscrupulous",
-    "Scrupulous - Thrifty"
-   ],
-   "answer": 2,
-   "explanation": "Only Scrupulous - Unscrupulous is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0857",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To keep one's fingers crossed - To hope for success",
-    "Like a fish out of water - Uncomfortable",
-    "Cat's paw - Fail to have the intended effect",
-    "Get the sack - Be dismissed from a job"
-   ],
-   "answer": 2,
-   "explanation": "The pair Cat's paw - Fail to have the intended effect is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0858",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who drinks too much alcohol - Drunkard",
-    "The murder of one's father - Patricide",
-    "One who cannot be imitated - Inimitable",
-    "Something that lasts for a very short time - Autocracy"
-   ],
-   "answer": 3,
-   "explanation": "The pair Something that lasts for a very short time - Autocracy is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0859",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Surprise - Suprise",
-    "Surprise - Curtesy",
-    "Surprise - Accidently",
-    "Surprise - Ambitous"
-   ],
-   "answer": 0,
-   "explanation": "Only Surprise - Suprise is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0860",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "BIS - Bureau of Indian Standards",
-    "BIS - Federation Internationale de Football Association",
-    "BIS - Railway Recruitment Board",
-    "BIS - Pradhan Mantri Jan Dhan Yojana"
-   ],
-   "answer": 0,
-   "explanation": "Only BIS - Bureau of Indian Standards is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0861",
-   "question": "The currency Cedi is used in which country?",
-   "options": [
-    "Serbia",
-    "Central African Republic",
-    "Malaysia",
-    "Ghana"
-   ],
-   "answer": 3,
-   "explanation": "Cedi is the currency of Ghana.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0862",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "44 - Zr",
-    "44 - Ru",
-    "44 - In",
-    "44 - Pb"
-   ],
-   "answer": 1,
-   "explanation": "Only 44 - Ru is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0863",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenacious - Persistent",
-    "Tenacious - Prudent",
-    "Tenacious - Disprove",
-    "Tenacious - Conspicuous"
-   ],
-   "answer": 0,
-   "explanation": "Only Tenacious - Persistent is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0864",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Irascible - Even-tempered",
-    "Irascible - Diminish",
-    "Irascible - Biased",
-    "Irascible - Avoidable"
-   ],
-   "answer": 0,
-   "explanation": "Only Irascible - Even-tempered is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0865",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Keep one's fingers crossed - Be satisfied with past achievements",
-    "Call a spade a spade - Speak plainly",
-    "Wear one's heart on one's sleeve - Show one's feelings openly",
-    "Speak volumes - Convey a great deal"
-   ],
-   "answer": 0,
-   "explanation": "The pair Keep one's fingers crossed - Be satisfied with past achievements is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0866",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is easily deceived - Gullible",
-    "One who is more than one hundred years old - Aquarium",
-    "Something that is very obvious - Manifest",
-    "A person who mends clothes - Tailor"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who is more than one hundred years old - Aquarium is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0867",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Appearance - Idiosyncracy",
-    "Appearance - Achievment",
-    "Appearance - Yeild",
-    "Appearance - Appearence"
-   ],
-   "answer": 3,
-   "explanation": "Only Appearance - Appearence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0868",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SAARC - South Asian Association for Regional Cooperation",
-    "SAARC - Indian Standards Institution",
-    "SAARC - Organization of the Petroleum Exporting Countries",
-    "SAARC - Group of Twenty major economies"
-   ],
-   "answer": 0,
-   "explanation": "Only SAARC - South Asian Association for Regional Cooperation is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0869",
-   "question": "The currency Euro is used in which country?",
-   "options": [
-    "Paraguay",
-    "Cameroon",
-    "Germany",
-    "Eritrea"
-   ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Germany.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0870",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "44 - Zr",
-    "44 - Ru",
-    "44 - Md",
-    "44 - Sc"
-   ],
-   "answer": 1,
-   "explanation": "Only 44 - Ru is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0871",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenacious - Patience",
-    "Tenacious - Plentiful",
-    "Tenacious - Persistent",
-    "Tenacious - Flexible"
-   ],
-   "answer": 2,
-   "explanation": "Only Tenacious - Persistent is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0872",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Irascible - Provoke",
-    "Irascible - Even-tempered",
-    "Irascible - Confidence",
-    "Irascible - Permanent"
-   ],
-   "answer": 1,
-   "explanation": "Only Irascible - Even-tempered is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0873",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Mealy-mouthed - Punish",
-    "End in smoke - Come to nothing",
-    "Feather one's nest - Make money selfishly",
-    "Rain cats and dogs - Rain heavily"
-   ],
-   "answer": 0,
-   "explanation": "The pair Mealy-mouthed - Punish is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0874",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who cannot be corrected - Incorrigible",
-    "Something that can be easily broken - Fragile",
-    "A place where aircraft are kept - Abstruse",
-    "A person who abstains from eating meat - Vegetarian"
-   ],
-   "answer": 2,
-   "explanation": "The pair A place where aircraft are kept - Abstruse is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0875",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Appearance - Sincerly",
-    "Appearance - Aquaintance",
-    "Appearance - Desparate",
-    "Appearance - Appearence"
-   ],
-   "answer": 3,
-   "explanation": "Only Appearance - Appearence is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0876",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "SAARC - All India Council for Technical Education",
-    "SAARC - International Committee of the Red Cross",
-    "SAARC - Securities and Exchange Board of India",
-    "SAARC - South Asian Association for Regional Cooperation"
-   ],
-   "answer": 3,
-   "explanation": "Only SAARC - South Asian Association for Regional Cooperation is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0877",
-   "question": "The currency CFA Franc is used in which country?",
-   "options": [
-    "Iceland",
-    "Liechtenstein",
-    "Ukraine",
-    "Gabon"
-   ],
-   "answer": 3,
-   "explanation": "CFA Franc is the currency of Gabon.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0878",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "59 - Pr",
-    "59 - P",
-    "59 - Xe",
-    "59 - Te"
-   ],
-   "answer": 0,
-   "explanation": "Only 59 - Pr is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0879",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laconic - Failure",
-    "Laconic - Confuse",
-    "Laconic - Severe",
-    "Laconic - Brief"
-   ],
-   "answer": 3,
-   "explanation": "Only Laconic - Brief is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0880",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Demise - Birth",
-    "Demise - Extend",
-    "Demise - Hostile",
-    "Demise - Permanent"
-   ],
-   "answer": 0,
-   "explanation": "Only Demise - Birth is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0881",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Make both ends meet - Manage within one's income",
-    "Close shave - A narrow escape",
-    "At the eleventh hour - To retract one's statement",
-    "A dark horse - An unexpected winner"
-   ],
-   "answer": 2,
-   "explanation": "The pair At the eleventh hour - To retract one's statement is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0882",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who is more than one hundred years old - Centenarian",
-    "One who studies animals - Zoologist",
-    "One who speaks many languages - Polyglot",
-    "A medicine that reduces pain - Novice"
-   ],
-   "answer": 3,
-   "explanation": "The pair A medicine that reduces pain - Novice is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0883",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pursue - Cheif",
-    "Pursue - Wellcome",
-    "Pursue - Ridiculos",
-    "Pursue - Persue"
-   ],
-   "answer": 3,
-   "explanation": "Only Pursue - Persue is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0884",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBSE - Indian Institute of Management",
-    "CBSE - Federation Internationale de Football Association",
-    "CBSE - Foreign Direct Investment",
-    "CBSE - Central Board of Secondary Education"
-   ],
-   "answer": 3,
-   "explanation": "Only CBSE - Central Board of Secondary Education is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0885",
-   "question": "The currency Kyat is used in which country?",
-   "options": [
-    "Myanmar",
-    "China",
-    "United Kingdom",
-    "Germany"
-   ],
-   "answer": 0,
-   "explanation": "Kyat is the currency of Myanmar.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0886",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
-   "options": [
-    "59 - Bi",
-    "59 - Pr",
-    "59 - He",
-    "59 - W"
-   ],
-   "answer": 1,
-   "explanation": "Only 59 - Pr is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0887",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Laconic - Occasional",
-    "Laconic - Brief",
-    "Laconic - Vague",
-    "Laconic - Propriety"
-   ],
-   "answer": 1,
-   "explanation": "Only Laconic - Brief is correctly matched.",
-   "topic": "Synonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0888",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Demise - Evasive",
-    "Demise - Neglect",
-    "Demise - Birth",
-    "Demise - Permanent"
-   ],
-   "answer": 2,
-   "explanation": "Only Demise - Birth is correctly matched.",
-   "topic": "Antonyms",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0889",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Carry coals to Newcastle - Do a pointless thing",
-    "To keep one's fingers crossed - Thoroughly",
-    "Pull one's socks up - Make an effort to improve",
-    "Run amuck - Act wildly"
-   ],
-   "answer": 1,
-   "explanation": "The pair To keep one's fingers crossed - Thoroughly is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0890",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A person who repairs shoes - Cobbler",
-    "One who can use both hands equally well - Inevitable",
-    "One who loves collecting stamps - Philatelist",
-    "A conversation between two people - Dialogue"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who can use both hands equally well - Inevitable is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0891",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Pursue - Priviledge",
-    "Pursue - Referance",
-    "Pursue - Persue",
-    "Pursue - Personel"
-   ],
-   "answer": 2,
-   "explanation": "Only Pursue - Persue is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0892",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
-   "options": [
-    "CBSE - Central Board of Secondary Education",
-    "CBSE - Central Teacher Eligibility Test",
-    "CBSE - Foreign Direct Investment",
-    "CBSE - Central Board of Direct Taxes"
-   ],
-   "answer": 0,
-   "explanation": "Only CBSE - Central Board of Secondary Education is correctly matched.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0893",
    "question": "The currency Iranian Rial is used in which country?",
    "options": [
-    "Ukraine",
-    "San Marino",
-    "Montenegro",
+    "Djibouti",
+    "Tunisia",
+    "Bulgaria",
     "Iran"
    ],
    "answer": 3,
@@ -13414,77 +3124,10367 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0894",
+   "id": "gk-misc-p17-0208",
    "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "17 - Ir",
-    "17 - Cs",
-    "17 - Cl",
-    "17 - Br"
+    "65 - Ag",
+    "65 - Fm",
+    "65 - Tb",
+    "65 - Sm"
    ],
    "answer": 2,
+   "explanation": "Only 65 - Tb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0209",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Transient - Weaken",
+    "Transient - Temporary",
+    "Transient - Predicament",
+    "Transient - Useless"
+   ],
+   "answer": 1,
+   "explanation": "Only Transient - Temporary is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0210",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Apathy - Enthusiasm",
+    "Apathy - Confirm",
+    "Apathy - Dissatisfied",
+    "Apathy - Disreputable"
+   ],
+   "answer": 0,
+   "explanation": "Only Apathy - Enthusiasm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0211",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A wild goose chase - A futile search",
+    "On cloud nine - Extremely happy",
+    "To play to the gallery - To seek popular approval",
+    "By and large - Act in defiance of"
+   ],
+   "answer": 3,
+   "explanation": "The pair By and large - Act in defiance of is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0212",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who makes and sells bread - Baker",
+    "A long speech by one person in a group - Monologue",
+    "One who is between eighty and ninety years old - Octogenarian",
+    "One who is between sixty and seventy years old - Inedible"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who is between sixty and seventy years old - Inedible is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0213",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NSE - Indian Premier League",
+    "NSE - Intensive Care Unit",
+    "NSE - Board of Control for Cricket in India",
+    "NSE - National Stock Exchange"
+   ],
+   "answer": 3,
+   "explanation": "Only NSE - National Stock Exchange is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0214",
+   "question": "The currency Leu is used in which country?",
+   "options": [
+    "Moldova",
+    "Sri Lanka",
+    "North Korea",
+    "South Sudan"
+   ],
+   "answer": 0,
+   "explanation": "Leu is the currency of Moldova.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0215",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "65 - Tb",
+    "65 - Ni",
+    "65 - Cf",
+    "65 - Pm"
+   ],
+   "answer": 0,
+   "explanation": "Only 65 - Tb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0216",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Transient - Daunting",
+    "Transient - Arrogant",
+    "Transient - Confirm",
+    "Transient - Temporary"
+   ],
+   "answer": 3,
+   "explanation": "Only Transient - Temporary is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0217",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Apathy - Peaceable",
+    "Apathy - Sincerity",
+    "Apathy - Stingy",
+    "Apathy - Enthusiasm"
+   ],
+   "answer": 3,
+   "explanation": "Only Apathy - Enthusiasm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0218",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A lame duck - In a great hurry",
+    "At the drop of a hat - Immediately",
+    "Burn one's boats - Act so as to make retreat impossible",
+    "Set the Thames on fire - Do something remarkable"
+   ],
+   "answer": 0,
+   "explanation": "The pair A lame duck - In a great hurry is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0219",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies birds - Ornithologist",
+    "Words with the same meaning - Synonyms",
+    "A person who is made to bear the blame for others - Aquarium",
+    "One who has an unreasonable fear of strangers - Xenophobic"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who is made to bear the blame for others - Aquarium is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0220",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NSE - Point of Sale",
+    "NSE - Magnetic Ink Character Recognition",
+    "NSE - National Stock Exchange",
+    "NSE - International Telecommunication Union"
+   ],
+   "answer": 2,
+   "explanation": "Only NSE - National Stock Exchange is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0221",
+   "question": "The currency US Dollar is used in which country?",
+   "options": [
+    "Ecuador",
+    "Uruguay",
+    "Pakistan",
+    "Mali"
+   ],
+   "answer": 0,
+   "explanation": "US Dollar is the currency of Ecuador.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0222",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "74 - Au",
+    "74 - W",
+    "74 - Cf",
+    "74 - At"
+   ],
+   "answer": 1,
+   "explanation": "Only 74 - W is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0223",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ample - Risky",
+    "Ample - Sufficient",
+    "Ample - Reserved",
+    "Ample - Unmanageable"
+   ],
+   "answer": 1,
+   "explanation": "Only Ample - Sufficient is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0224",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discreet - Birth",
+    "Discreet - Cruel",
+    "Discreet - Delay",
+    "Discreet - Careless"
+   ],
+   "answer": 3,
+   "explanation": "Only Discreet - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0225",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Call a spade a spade - To be involved in everything",
+    "Face the music - Bear the consequences",
+    "A slap on the wrist - A mild punishment",
+    "Give the devil his due - Acknowledge a rival's merits"
+   ],
+   "answer": 0,
+   "explanation": "The pair Call a spade a spade - To be involved in everything is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0226",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who is new to a profession - Nuisance",
+    "One who cannot read or write - Illiterate",
+    "A speech made without preparation - Extempore",
+    "A place where money is coined - Mint"
+   ],
+   "answer": 0,
+   "explanation": "The pair A person who is new to a profession - Nuisance is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0227",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PPP - Immediate Payment Service",
+    "PPP - Public Private Partnership",
+    "PPP - Railway Recruitment Board",
+    "PPP - Launch Vehicle Mark 3"
+   ],
+   "answer": 1,
+   "explanation": "Only PPP - Public Private Partnership is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0228",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Luxembourg",
+    "Paraguay",
+    "Peru",
+    "Burkina Faso"
+   ],
+   "answer": 3,
+   "explanation": "CFA Franc is the currency of Burkina Faso.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0229",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "74 - W",
+    "74 - S",
+    "74 - Xe",
+    "74 - Bh"
+   ],
+   "answer": 0,
+   "explanation": "Only 74 - W is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0230",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ample - Charge",
+    "Ample - Sufficient",
+    "Ample - Liking",
+    "Ample - Threatening"
+   ],
+   "answer": 1,
+   "explanation": "Only Ample - Sufficient is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0231",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discreet - Open",
+    "Discreet - Careless",
+    "Discreet - Foolish",
+    "Discreet - Malevolent"
+   ],
+   "answer": 1,
+   "explanation": "Only Discreet - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0232",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Fair-weather friend - A friend only in good times",
+    "Rest on one's laurels - Be satisfied with past achievements",
+    "By and large - Generally",
+    "As the crow flies - A miser"
+   ],
+   "answer": 3,
+   "explanation": "The pair As the crow flies - A miser is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0233",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies plants - Somniloquist",
+    "A life story written by oneself - Autobiography",
+    "A life story written by another person - Biography",
+    "A study of the human body - Anatomy"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who studies plants - Somniloquist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0234",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PPP - Automated Teller Machine",
+    "PPP - Association of South East Asian Nations",
+    "PPP - International Atomic Energy Agency",
+    "PPP - Public Private Partnership"
+   ],
+   "answer": 3,
+   "explanation": "Only PPP - Public Private Partnership is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0235",
+   "question": "The currency US Dollar is used in which country?",
+   "options": [
+    "Oman",
+    "Belize",
+    "Andorra",
+    "El Salvador"
+   ],
+   "answer": 3,
+   "explanation": "US Dollar is the currency of El Salvador.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0236",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "118 - Og",
+    "118 - Sr",
+    "118 - Sb",
+    "118 - Dy"
+   ],
+   "answer": 0,
+   "explanation": "Only 118 - Og is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0237",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Indolent - Silent",
+    "Indolent - Lazy",
+    "Indolent - Remorseful",
+    "Indolent - Wealthy"
+   ],
+   "answer": 1,
+   "explanation": "Only Indolent - Lazy is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0238",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hypocrisy - Frequent",
+    "Hypocrisy - Sincerity",
+    "Hypocrisy - Extrinsic",
+    "Hypocrisy - Convict"
+   ],
+   "answer": 1,
+   "explanation": "Only Hypocrisy - Sincerity is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0239",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Spill the beans - Reveal secret information",
+    "Off and on - Criticise",
+    "Speak volumes - Convey a great deal",
+    "In the nick of time - Just in time"
+   ],
+   "answer": 1,
+   "explanation": "The pair Off and on - Criticise is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0240",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who hates mankind - Misanthrope",
+    "The murder of a king - Inimitable",
+    "A disease that spreads worldwide - Pandemic",
+    "One who believes in the existence of God - Theist"
+   ],
+   "answer": 1,
+   "explanation": "The pair The murder of a king - Inimitable is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0241",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CERN - European Organization for Nuclear Research",
+    "CERN - Reserve Bank of India",
+    "CERN - Indian Standards Institution",
+    "CERN - Organisation for Economic Co-operation and Development"
+   ],
+   "answer": 0,
+   "explanation": "Only CERN - European Organization for Nuclear Research is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0242",
+   "question": "The currency Cuban Peso is used in which country?",
+   "options": [
+    "Poland",
+    "Cuba",
+    "Solomon Islands",
+    "Nepal"
+   ],
+   "answer": 1,
+   "explanation": "Cuban Peso is the currency of Cuba.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0243",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "118 - Og",
+    "118 - Am",
+    "118 - Rb",
+    "118 - Ar"
+   ],
+   "answer": 0,
+   "explanation": "Only 118 - Og is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0244",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Indolent - Lazy",
+    "Indolent - Severe",
+    "Indolent - Ease",
+    "Indolent - Unharmed"
+   ],
+   "answer": 0,
+   "explanation": "Only Indolent - Lazy is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0245",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hypocrisy - Scarce",
+    "Hypocrisy - Lenient",
+    "Hypocrisy - Sincerity",
+    "Hypocrisy - Hopeful"
+   ],
+   "answer": 2,
+   "explanation": "Only Hypocrisy - Sincerity is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0246",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
+    "To let the grass grow under one's feet - To waste time",
+    "Ins and outs - Full details",
+    "A man of letters - Do a pointless thing"
+   ],
+   "answer": 3,
+   "explanation": "The pair A man of letters - Do a pointless thing is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0247",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who has an unreasonable fear of water - Hydrophobic",
+    "Rule by a mob - Anarchy",
+    "One who studies the origin of words - Etymologist",
+    "Words with the same meaning - Synonyms"
+   ],
+   "answer": 1,
+   "explanation": "The pair Rule by a mob - Anarchy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0248",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CERN - Employees' Provident Fund",
+    "CERN - Competition Commission of India",
+    "CERN - Human Immunodeficiency Virus",
+    "CERN - European Organization for Nuclear Research"
+   ],
+   "answer": 3,
+   "explanation": "Only CERN - European Organization for Nuclear Research is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0249",
+   "question": "The currency South Sudanese Pound is used in which country?",
+   "options": [
+    "Sierra Leone",
+    "South Sudan",
+    "Mozambique",
+    "Ghana"
+   ],
+   "answer": 1,
+   "explanation": "South Sudanese Pound is the currency of South Sudan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0250",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "105 - Db",
+    "105 - Ga",
+    "105 - Pr",
+    "105 - Bh"
+   ],
+   "answer": 0,
+   "explanation": "Only 105 - Db is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0251",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Frivolous - Trivial",
+    "Frivolous - Malicious",
+    "Frivolous - Beginner",
+    "Frivolous - Irritable"
+   ],
+   "answer": 0,
+   "explanation": "Only Frivolous - Trivial is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0252",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Inveterate - Fruitful",
+    "Inveterate - Interesting",
+    "Inveterate - Birth",
+    "Inveterate - Occasional"
+   ],
+   "answer": 3,
+   "explanation": "Only Inveterate - Occasional is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0253",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A feather in one's cap - An achievement to be proud of",
+    "A wolf in sheep's clothing - Unacceptable",
+    "To keep one's fingers crossed - To hope for success",
+    "Castles in the air - Daydreams"
+   ],
+   "answer": 1,
+   "explanation": "The pair A wolf in sheep's clothing - Unacceptable is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0254",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who can use both hands equally well - Ambidextrous",
+    "A person who writes books - Extempore",
+    "One who is not sure about God's existence - Agnostic",
+    "One who studies plants - Botanist"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who writes books - Extempore is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0255",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "APY - Atal Pension Yojana",
+    "APY - Krishi Vigyan Kendra",
+    "APY - Research and Analysis Wing",
+    "APY - Pension Fund Regulatory and Development Authority"
+   ],
+   "answer": 0,
+   "explanation": "Only APY - Atal Pension Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0256",
+   "question": "The currency Som is used in which country?",
+   "options": [
+    "Myanmar",
+    "Cuba",
+    "Cameroon",
+    "Uzbekistan"
+   ],
+   "answer": 3,
+   "explanation": "Som is the currency of Uzbekistan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0257",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "105 - Cm",
+    "105 - Ts",
+    "105 - As",
+    "105 - Db"
+   ],
+   "answer": 3,
+   "explanation": "Only 105 - Db is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0258",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Frivolous - Sluggish",
+    "Frivolous - Thorough",
+    "Frivolous - Vulnerable",
+    "Frivolous - Trivial"
+   ],
+   "answer": 3,
+   "explanation": "Only Frivolous - Trivial is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0259",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Inveterate - Reticent",
+    "Inveterate - Lax",
+    "Inveterate - Occasional",
+    "Inveterate - Expert"
+   ],
+   "answer": 2,
+   "explanation": "Only Inveterate - Occasional is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0260",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Hang fire - Remain undecided",
+    "At the eleventh hour - Die while working",
+    "Null and void - Invalid",
+    "Find fault with - Criticise"
+   ],
+   "answer": 1,
+   "explanation": "The pair At the eleventh hour - Die while working is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0261",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the origin of words - Etymologist",
+    "One who is not sure about God's existence - Agnostic",
+    "A word formed from the initial letters of other words - Fragile",
+    "A person who does not take any alcoholic drink - Teetotaller"
+   ],
+   "answer": 2,
+   "explanation": "The pair A word formed from the initial letters of other words - Fragile is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0262",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "APY - Indian Institute of Management",
+    "APY - Personal Identification Number",
+    "APY - Atal Pension Yojana",
+    "APY - World Meteorological Organization"
+   ],
+   "answer": 2,
+   "explanation": "Only APY - Atal Pension Yojana is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0263",
+   "question": "The currency Zimbabwean Dollar is used in which country?",
+   "options": [
+    "Zimbabwe",
+    "Colombia",
+    "Sweden",
+    "Mozambique"
+   ],
+   "answer": 0,
+   "explanation": "Zimbabwean Dollar is the currency of Zimbabwe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0264",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "109 - Hf",
+    "109 - Bh",
+    "109 - Mt",
+    "109 - Zn"
+   ],
+   "answer": 2,
+   "explanation": "Only 109 - Mt is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0265",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Demise - Quarrelsome",
+    "Demise - Frank",
+    "Demise - Death",
+    "Demise - United"
+   ],
+   "answer": 2,
+   "explanation": "Only Demise - Death is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0266",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gregarious - Reveal",
+    "Gregarious - Solitary",
+    "Gregarious - Stingy",
+    "Gregarious - Disloyal"
+   ],
+   "answer": 1,
+   "explanation": "Only Gregarious - Solitary is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0267",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Between the devil and the deep sea - Between two equal dangers",
+    "Live from hand to mouth - Daydreams",
+    "Let the cat out of the bag - Reveal a secret",
+    "Bite the dust - Fail or be defeated"
+   ],
+   "answer": 1,
+   "explanation": "The pair Live from hand to mouth - Daydreams is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0268",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is very obvious - Manifest",
+    "A life story written by oneself - Library",
+    "A place where coins and stamps are made - Mint",
+    "A person who is made to bear the blame for others - Scapegoat"
+   ],
+   "answer": 1,
+   "explanation": "The pair A life story written by oneself - Library is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0269",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NIA - Insolvency and Bankruptcy Code",
+    "NIA - Federation Internationale de Football Association",
+    "NIA - National Investigation Agency",
+    "NIA - National Defence Academy"
+   ],
+   "answer": 2,
+   "explanation": "Only NIA - National Investigation Agency is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0270",
+   "question": "The currency Kina is used in which country?",
+   "options": [
+    "Zambia",
+    "Papua New Guinea",
+    "Russia",
+    "Ukraine"
+   ],
+   "answer": 1,
+   "explanation": "Kina is the currency of Papua New Guinea.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0271",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "109 - Mt",
+    "109 - Pu",
+    "109 - Ac",
+    "109 - Sr"
+   ],
+   "answer": 0,
+   "explanation": "Only 109 - Mt is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0272",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Demise - Death",
+    "Demise - Joy",
+    "Demise - Wandering",
+    "Demise - Travelling"
+   ],
+   "answer": 0,
+   "explanation": "Only Demise - Death is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0273",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gregarious - Humble",
+    "Gregarious - Disloyal",
+    "Gregarious - Fragile",
+    "Gregarious - Solitary"
+   ],
+   "answer": 3,
+   "explanation": "Only Gregarious - Solitary is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0274",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Show the white flag - A person in an uncomfortable situation",
+    "Feather one's nest - Make money selfishly",
+    "Bad blood - Ill feeling",
+    "Spill the beans - Reveal secret information"
+   ],
+   "answer": 0,
+   "explanation": "The pair Show the white flag - A person in an uncomfortable situation is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0275",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is no longer in use - Pharmacy",
+    "A place where birds are kept - Aviary",
+    "One who has an unreasonable fear of heights - Acrophobic",
+    "A word formed from the initial letters of other words - Acronym"
+   ],
+   "answer": 0,
+   "explanation": "The pair Something that is no longer in use - Pharmacy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0276",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NIA - Alternating Current",
+    "NIA - National Investigation Agency",
+    "NIA - Computed Tomography",
+    "NIA - Central Vigilance Commission"
+   ],
+   "answer": 1,
+   "explanation": "Only NIA - National Investigation Agency is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0277",
+   "question": "The currency Barbadian Dollar is used in which country?",
+   "options": [
+    "Barbados",
+    "Bahamas",
+    "Republic of the Congo",
+    "Venezuela"
+   ],
+   "answer": 0,
+   "explanation": "Barbadian Dollar is the currency of Barbados.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0278",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "7 - Cm",
+    "7 - Ac",
+    "7 - Rb",
+    "7 - N"
+   ],
+   "answer": 3,
+   "explanation": "Only 7 - N is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0279",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Notorious - Careful",
+    "Notorious - Calm",
+    "Notorious - Courage",
+    "Notorious - Infamous"
+   ],
+   "answer": 3,
+   "explanation": "Only Notorious - Infamous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0280",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tentative - Foolish",
+    "Tentative - Definite",
+    "Tentative - Manifest",
+    "Tentative - Interesting"
+   ],
+   "answer": 1,
+   "explanation": "Only Tentative - Definite is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0281",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Dragging one's feet - A very difficult task",
+    "To bell the cat - To take the risk",
+    "Hold water - Be logically sound",
+    "Like a fish out of water - Uncomfortable"
+   ],
+   "answer": 0,
+   "explanation": "The pair Dragging one's feet - A very difficult task is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0282",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A substance that prevents infection - Antiseptic",
+    "The practice of having many husbands - Polyandry",
+    "One who speaks many languages - Polyglot",
+    "Words with opposite meanings - Post-mortem"
+   ],
+   "answer": 3,
+   "explanation": "The pair Words with opposite meanings - Post-mortem is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0283",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NET - National Eligibility Test",
+    "NET - United Nations High Commissioner for Refugees",
+    "NET - Consumer Price Index",
+    "NET - National Defence Academy"
+   ],
+   "answer": 0,
+   "explanation": "Only NET - National Eligibility Test is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0284",
+   "question": "The currency Dirham is used in which country?",
+   "options": [
+    "Myanmar",
+    "Greece",
+    "Malta",
+    "United Arab Emirates"
+   ],
+   "answer": 3,
+   "explanation": "Dirham is the currency of United Arab Emirates.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0285",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "7 - N",
+    "7 - Th",
+    "7 - Pu",
+    "7 - Ba"
+   ],
+   "answer": 0,
+   "explanation": "Only 7 - N is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0286",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Notorious - Inborn",
+    "Notorious - Infamous",
+    "Notorious - Clear",
+    "Notorious - Annoy"
+   ],
+   "answer": 1,
+   "explanation": "Only Notorious - Infamous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0287",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tentative - Definite",
+    "Tentative - Cowardly",
+    "Tentative - Agreement",
+    "Tentative - Assist"
+   ],
+   "answer": 0,
+   "explanation": "Only Tentative - Definite is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0288",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To keep one's fingers crossed - To shift responsibility",
+    "Upset the apple cart - Spoil a plan",
+    "Odds and ends - Miscellaneous items",
+    "With flying colours - With great success"
+   ],
+   "answer": 0,
+   "explanation": "The pair To keep one's fingers crossed - To shift responsibility is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0289",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who does not believe in God - Hermit",
+    "A person who sells flowers - Florist",
+    "A place where medicines are prepared - Pharmacy",
+    "Animals that eat only plants - Herbivores"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who does not believe in God - Hermit is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0290",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NET - Gross National Product",
+    "NET - National Eligibility Test",
+    "NET - Bureau of Indian Standards",
+    "NET - Central Teacher Eligibility Test"
+   ],
+   "answer": 1,
+   "explanation": "Only NET - National Eligibility Test is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0291",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Liberia",
+    "Guinea",
+    "Lithuania",
+    "Belize"
+   ],
+   "answer": 2,
+   "explanation": "Euro is the currency of Lithuania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0292",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "37 - Np",
+    "37 - Rb",
+    "37 - Zn",
+    "37 - Bk"
+   ],
+   "answer": 1,
+   "explanation": "Only 37 - Rb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0293",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Paramount - Supreme",
+    "Paramount - Hidden",
+    "Paramount - Changeable",
+    "Paramount - Scarcity"
+   ],
+   "answer": 0,
+   "explanation": "Only Paramount - Supreme is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0294",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adversity - Enthusiasm",
+    "Adversity - Prosperity",
+    "Adversity - Truth",
+    "Adversity - Extrinsic"
+   ],
+   "answer": 1,
+   "explanation": "Only Adversity - Prosperity is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0295",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Cut a sorry figure - Make a poor impression",
+    "To see red - To become very angry",
+    "A cock and bull story - A cause of quarrel",
+    "Live from hand to mouth - Barely manage to survive"
+   ],
+   "answer": 2,
+   "explanation": "The pair A cock and bull story - A cause of quarrel is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0296",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is very obvious - Cobbler",
+    "Something that is no longer in use - Obsolete",
+    "A speech made without preparation - Extempore",
+    "Animals that live both on land and in water - Amphibians"
+   ],
+   "answer": 0,
+   "explanation": "The pair Something that is very obvious - Cobbler is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0297",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AWACS - Automated Teller Machine",
+    "AWACS - Airborne Warning and Control System",
+    "AWACS - Central Board of Indirect Taxes and Customs",
+    "AWACS - Micro, Small and Medium Enterprises"
+   ],
+   "answer": 1,
+   "explanation": "Only AWACS - Airborne Warning and Control System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0298",
+   "question": "The currency Saudi Riyal is used in which country?",
+   "options": [
+    "Portugal",
+    "Saudi Arabia",
+    "Belgium",
+    "Tonga"
+   ],
+   "answer": 1,
+   "explanation": "Saudi Riyal is the currency of Saudi Arabia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0299",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "37 - Rb",
+    "37 - Cm",
+    "37 - F",
+    "37 - Tl"
+   ],
+   "answer": 0,
+   "explanation": "Only 37 - Rb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0300",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Paramount - Practical",
+    "Paramount - Unstable",
+    "Paramount - Supreme",
+    "Paramount - Hasten"
+   ],
+   "answer": 2,
+   "explanation": "Only Paramount - Supreme is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0301",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adversity - Hopeful",
+    "Adversity - Prosperity",
+    "Adversity - Scarce",
+    "Adversity - Significant"
+   ],
+   "answer": 1,
+   "explanation": "Only Adversity - Prosperity is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0302",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Let the cat out of the bag - Reveal a secret",
+    "To move heaven and earth - To make every possible effort",
+    "Stand by - To retract one's statement",
+    "A snake in the grass - A hidden enemy"
+   ],
+   "answer": 2,
+   "explanation": "The pair Stand by - To retract one's statement is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0303",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person employed to drive a car - Chauffeur",
+    "A substance that destroys germs - Disinfectant",
+    "A conversation between two people - Chauffeur",
+    "The practice of having many husbands - Polyandry"
+   ],
+   "answer": 2,
+   "explanation": "The pair A conversation between two people - Chauffeur is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0304",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AWACS - Bureau of Indian Standards",
+    "AWACS - National Electronic Funds Transfer",
+    "AWACS - Oral Rehydration Solution",
+    "AWACS - Airborne Warning and Control System"
+   ],
+   "answer": 3,
+   "explanation": "Only AWACS - Airborne Warning and Control System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0305",
+   "question": "The currency Yen is used in which country?",
+   "options": [
+    "Japan",
+    "Philippines",
+    "Laos",
+    "Botswana"
+   ],
+   "answer": 0,
+   "explanation": "Yen is the currency of Japan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0306",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "72 - No",
+    "72 - Hf",
+    "72 - Tl",
+    "72 - Pu"
+   ],
+   "answer": 1,
+   "explanation": "Only 72 - Hf is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0307",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Feasible - Possible",
+    "Feasible - Support",
+    "Feasible - Wise",
+    "Feasible - Distinguished"
+   ],
+   "answer": 0,
+   "explanation": "Only Feasible - Possible is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0308",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Reticent - Fearful",
+    "Reticent - Decide",
+    "Reticent - Fragile",
+    "Reticent - Talkative"
+   ],
+   "answer": 3,
+   "explanation": "Only Reticent - Talkative is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0309",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Make both ends meet - Manage within one's income",
+    "Bring to book - To ignore",
+    "To laugh up one's sleeve - To be secretly amused",
+    "Feather one's nest - Make money selfishly"
+   ],
+   "answer": 1,
+   "explanation": "The pair Bring to book - To ignore is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0310",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who talks in his sleep - Somniloquist",
+    "A substance that destroys germs - Disinfectant",
+    "A person who has just started learning something - Atheist",
+    "One who cannot be imitated - Inimitable"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who has just started learning something - Atheist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0311",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "OECD - Organisation for Economic Co-operation and Development",
+    "OECD - Deoxyribonucleic Acid",
+    "OECD - South Asian Association for Regional Cooperation",
+    "OECD - Unified Payments Interface"
+   ],
+   "answer": 0,
+   "explanation": "Only OECD - Organisation for Economic Co-operation and Development is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0312",
+   "question": "The currency Dinar is used in which country?",
+   "options": [
+    "Serbia",
+    "Liechtenstein",
+    "Colombia",
+    "France"
+   ],
+   "answer": 0,
+   "explanation": "Dinar is the currency of Serbia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0313",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "72 - Fl",
+    "72 - No",
+    "72 - Mc",
+    "72 - Hf"
+   ],
+   "answer": 3,
+   "explanation": "Only 72 - Hf is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0314",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Feasible - Possible",
+    "Feasible - Brief",
+    "Feasible - Productive",
+    "Feasible - Quarrelsome"
+   ],
+   "answer": 0,
+   "explanation": "Only Feasible - Possible is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0315",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Reticent - Frequent",
+    "Reticent - Talkative",
+    "Reticent - Verbose",
+    "Reticent - Lax"
+   ],
+   "answer": 1,
+   "explanation": "Only Reticent - Talkative is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0316",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Smell a rat - Do a pointless thing",
+    "Lead a dog's life - Live a miserable life",
+    "An open book - Something easily understood",
+    "Lose one's head - Lose self-control"
+   ],
+   "answer": 0,
+   "explanation": "The pair Smell a rat - Do a pointless thing is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0317",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who takes care of books in a library - Librarian",
+    "A person who works with iron - Blacksmith",
+    "One who loves mankind - Philanthropist",
+    "One who studies the weather - Dystopia"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who studies the weather - Dystopia is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0318",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "OECD - Personal Identification Number",
+    "OECD - Organisation for Economic Co-operation and Development",
+    "OECD - International Monetary Fund",
+    "OECD - International Securities Identification Number"
+   ],
+   "answer": 1,
+   "explanation": "Only OECD - Organisation for Economic Co-operation and Development is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0319",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Zambia",
+    "Hungary",
+    "Niger",
+    "South Korea"
+   ],
+   "answer": 2,
+   "explanation": "CFA Franc is the currency of Niger.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0320",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "36 - V",
+    "36 - U",
+    "36 - Rg",
+    "36 - Kr"
+   ],
+   "answer": 3,
+   "explanation": "Only 36 - Kr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0321",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Benevolent - Sturdy",
+    "Benevolent - Kind",
+    "Benevolent - Filthy",
+    "Benevolent - Relevant"
+   ],
+   "answer": 1,
+   "explanation": "Only Benevolent - Kind is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0322",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Docile - Provoke",
+    "Docile - Unruly",
+    "Docile - Careless",
+    "Docile - Sorrowful"
+   ],
+   "answer": 1,
+   "explanation": "Only Docile - Unruly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0323",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A blessing in disguise - Unable to speak plainly",
+    "Spill the beans - Reveal secret information",
+    "To turn a deaf ear - To ignore",
+    "A chip on the shoulder - A feeling of resentment"
+   ],
+   "answer": 0,
+   "explanation": "The pair A blessing in disguise - Unable to speak plainly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0324",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who lives a simple life without possessions - Recluse",
+    "Government by a king or queen - Monarchy",
+    "One who cannot be corrected - Theocracy",
+    "A person who eats only plants and no animal products - Vegan"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who cannot be corrected - Theocracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0325",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NEP - International Union for Conservation of Nature",
+    "NEP - National Investigation Agency",
+    "NEP - Tuberculosis",
+    "NEP - National Education Policy"
+   ],
+   "answer": 3,
+   "explanation": "Only NEP - National Education Policy is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0326",
+   "question": "The currency Afghani is used in which country?",
+   "options": [
+    "Afghanistan",
+    "South Africa",
+    "Sierra Leone",
+    "South Sudan"
+   ],
+   "answer": 0,
+   "explanation": "Afghani is the currency of Afghanistan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0327",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "36 - Kr",
+    "36 - Gd",
+    "36 - Db",
+    "36 - Tc"
+   ],
+   "answer": 0,
+   "explanation": "Only 36 - Kr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0328",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Benevolent - Abundant",
+    "Benevolent - Overjoyed",
+    "Benevolent - Kind",
+    "Benevolent - Stormy"
+   ],
+   "answer": 2,
+   "explanation": "Only Benevolent - Kind is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0329",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Docile - Scarce",
+    "Docile - Active",
+    "Docile - Confident",
+    "Docile - Unruly"
+   ],
+   "answer": 3,
+   "explanation": "Only Docile - Unruly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0330",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Pull one's socks up - Make an effort to improve",
+    "Green horn - An inexperienced person",
+    "To go back on one's word - Praise oneself",
+    "Wear one's heart on one's sleeve - Show one's feelings openly"
+   ],
+   "answer": 2,
+   "explanation": "The pair To go back on one's word - Praise oneself is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0331",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The murder of one's father - Homicide",
+    "A medicine that kills bacteria - Antibiotic",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "One who speaks very little - Taciturn"
+   ],
+   "answer": 0,
+   "explanation": "The pair The murder of one's father - Homicide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0332",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NEP - National Eligibility Test",
+    "NEP - Atal Pension Yojana",
+    "NEP - National Education Policy",
+    "NEP - Point of Sale"
+   ],
+   "answer": 2,
+   "explanation": "Only NEP - National Education Policy is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0333",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Republic of the Congo",
+    "Guyana",
+    "San Marino",
+    "Monaco"
+   ],
+   "answer": 0,
+   "explanation": "CFA Franc is the currency of Republic of the Congo.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0334",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "110 - Ca",
+    "110 - Au",
+    "110 - Ds",
+    "110 - Cf"
+   ],
+   "answer": 2,
+   "explanation": "Only 110 - Ds is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0335",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Divulge - Pretence",
+    "Divulge - Harmful",
+    "Divulge - Reveal",
+    "Divulge - Hostility"
+   ],
+   "answer": 2,
+   "explanation": "Only Divulge - Reveal is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0336",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Copious - Scanty",
+    "Copious - Insufficient",
+    "Copious - Modern",
+    "Copious - Constant"
+   ],
+   "answer": 0,
+   "explanation": "Only Copious - Scanty is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0337",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "High and dry - Stranded",
+    "Under a cloud - Under suspicion",
+    "Run amuck - Act wildly",
+    "Through thick and thin - Rain heavily"
+   ],
+   "answer": 3,
+   "explanation": "The pair Through thick and thin - Rain heavily is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0338",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A disease that spreads by contact - Contagious",
+    "Something that lasts for a very short time - Ephemeral",
+    "One who looks at the dark side of things - Philatelist",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who looks at the dark side of things - Philatelist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0339",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NNP - Small Industries Development Bank of India",
+    "NNP - Gross Domestic Product",
+    "NNP - International Cricket Council",
+    "NNP - Net National Product"
+   ],
+   "answer": 3,
+   "explanation": "Only NNP - Net National Product is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0340",
+   "question": "The currency Tunisian Dinar is used in which country?",
+   "options": [
+    "Russia",
+    "Tunisia",
+    "Italy",
+    "Cameroon"
+   ],
+   "answer": 1,
+   "explanation": "Tunisian Dinar is the currency of Tunisia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0341",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "110 - Ds",
+    "110 - Rn",
+    "110 - Fr",
+    "110 - Sc"
+   ],
+   "answer": 0,
+   "explanation": "Only 110 - Ds is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0342",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Divulge - Condemn",
+    "Divulge - Self-satisfied",
+    "Divulge - Loyal",
+    "Divulge - Reveal"
+   ],
+   "answer": 3,
+   "explanation": "Only Divulge - Reveal is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0343",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Copious - Unscrupulous",
+    "Copious - Feeble",
+    "Copious - Essential",
+    "Copious - Scanty"
+   ],
+   "answer": 3,
+   "explanation": "Only Copious - Scanty is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0344",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Against the clock - In a great hurry",
+    "To bell the cat - Lose one's temper suddenly",
+    "Iron horse - A railway engine",
+    "In cold blood - Deliberately and without emotion"
+   ],
+   "answer": 1,
+   "explanation": "The pair To bell the cat - Lose one's temper suddenly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0345",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who lives a simple life without possessions - Recluse",
+    "One who studies birds - Herbivores",
+    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
+    "A place where books are kept - Library"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who studies birds - Herbivores is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0346",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NNP - Net National Product",
+    "NNP - Medecins Sans Frontieres",
+    "NNP - Alternating Current",
+    "NNP - Dematerialised account for shares"
+   ],
+   "answer": 0,
+   "explanation": "Only NNP - Net National Product is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0347",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Moldova",
+    "Belgium",
+    "North Korea",
+    "Madagascar"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Belgium.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0348",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "8 - He",
+    "8 - Hg",
+    "8 - O",
+    "8 - Ba"
+   ],
+   "answer": 2,
+   "explanation": "Only 8 - O is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0349",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fastidious - Harmless",
+    "Fastidious - Severe",
+    "Fastidious - Flood",
+    "Fastidious - Meticulous"
+   ],
+   "answer": 3,
+   "explanation": "Only Fastidious - Meticulous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0350",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Anarchy - Occasional",
+    "Anarchy - Hostile",
+    "Anarchy - Careless",
+    "Anarchy - Order"
+   ],
+   "answer": 3,
+   "explanation": "Only Anarchy - Order is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0351",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Make both ends meet - Manage within one's income",
+    "Rest on one's laurels - Be satisfied with past achievements",
+    "Hit the nail on the head - Do or say the right thing",
+    "Harp on the same string - Insincere grief"
+   ],
+   "answer": 3,
+   "explanation": "The pair Harp on the same string - Insincere grief is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0352",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who has an unreasonable fear of heights - Acrophobic",
+    "One who is present everywhere - Omnipresent",
+    "A person whose life story is written by another - Utopia",
+    "One who hates mankind - Misanthrope"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person whose life story is written by another - Utopia is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0353",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IUCN - International Union for Conservation of Nature",
+    "IUCN - Fiscal Responsibility and Budget Management",
+    "IUCN - Automated Teller Machine",
+    "IUCN - Organization of the Petroleum Exporting Countries"
+   ],
+   "answer": 0,
+   "explanation": "Only IUCN - International Union for Conservation of Nature is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0354",
+   "question": "The currency Vatu is used in which country?",
+   "options": [
+    "Zambia",
+    "Vanuatu",
+    "Tanzania",
+    "United States of America"
+   ],
+   "answer": 1,
+   "explanation": "Vatu is the currency of Vanuatu.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0355",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "8 - O",
+    "8 - Po",
+    "8 - Rh",
+    "8 - Ac"
+   ],
+   "answer": 0,
+   "explanation": "Only 8 - O is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0356",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fastidious - Arrogant",
+    "Fastidious - Hostility",
+    "Fastidious - Strange",
+    "Fastidious - Meticulous"
+   ],
+   "answer": 3,
+   "explanation": "Only Fastidious - Meticulous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0357",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Anarchy - Careless",
+    "Anarchy - Neglect",
+    "Anarchy - Sincerity",
+    "Anarchy - Order"
+   ],
+   "answer": 3,
+   "explanation": "Only Anarchy - Order is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0358",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Have an axe to grind - Have a selfish motive",
+    "As the crow flies - In a straight line",
+    "To wash one's dirty linen in public - To discuss private matters openly",
+    "An open book - To retract one's statement"
+   ],
+   "answer": 3,
+   "explanation": "The pair An open book - To retract one's statement is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0359",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The killing of a whole race of people - Genocide",
+    "Something that can be eaten - Omnipresent",
+    "A place where birds are kept - Aviary",
+    "One who lives alone and avoids company - Hermit"
+   ],
+   "answer": 1,
+   "explanation": "The pair Something that can be eaten - Omnipresent is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0360",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IUCN - Joint Entrance Examination",
+    "IUCN - Jan Dhan, Aadhaar and Mobile",
+    "IUCN - International Union for Conservation of Nature",
+    "IUCN - Central Teacher Eligibility Test"
+   ],
+   "answer": 2,
+   "explanation": "Only IUCN - International Union for Conservation of Nature is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0361",
+   "question": "The currency Mauritian Rupee is used in which country?",
+   "options": [
+    "Mauritius",
+    "Costa Rica",
+    "Mozambique",
+    "Niger"
+   ],
+   "answer": 0,
+   "explanation": "Mauritian Rupee is the currency of Mauritius.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0362",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "17 - Ag",
+    "17 - Er",
+    "17 - Mc",
+    "17 - Cl"
+   ],
+   "answer": 3,
    "explanation": "Only 17 - Cl is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0895",
+   "id": "gk-misc-p17-0363",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Clandestine - Short-lived",
-    "Clandestine - Outrageous",
-    "Clandestine - Kind",
-    "Clandestine - Secret"
+    "Ubiquitous - Dislike",
+    "Ubiquitous - Omnipresent",
+    "Ubiquitous - Ease",
+    "Ubiquitous - Destroy"
    ],
-   "answer": 3,
-   "explanation": "Only Clandestine - Secret is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ubiquitous - Omnipresent is correctly matched.",
    "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0896",
+   "id": "gk-misc-p17-0364",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Humane - Malevolent",
-    "Humane - Improve",
-    "Humane - Certain",
-    "Humane - Cruel"
+    "Squalid - Energetic",
+    "Squalid - Foolish",
+    "Squalid - Clean",
+    "Squalid - Acquired"
    ],
-   "answer": 3,
-   "explanation": "Only Humane - Cruel is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Squalid - Clean is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0897",
+   "id": "gk-misc-p17-0365",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "To show the door - Something that seems bad but turns out to be good",
-    "Hand in glove - In close partnership",
-    "Rest on one's laurels - Be satisfied with past achievements",
-    "End in smoke - Come to nothing"
+    "Throw dust in one's eyes - Deceive",
+    "To hit below the belt - A scholar",
+    "Set the Thames on fire - Do something remarkable",
+    "Fly in the face of - Act in defiance of"
    ],
-   "answer": 0,
-   "explanation": "The pair To show the door - Something that seems bad but turns out to be good is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair To hit below the belt - A scholar is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0898",
+   "id": "gk-misc-p17-0366",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person employed to drive a car - Chauffeur",
+    "One who studies languages - Linguist",
+    "One who hates mankind - Perennials",
+    "A person who works with gold - Goldsmith"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who hates mankind - Perennials is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0367",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NPA - Non Performing Asset",
+    "NPA - Electrocardiogram",
+    "NPA - Digital Infrastructure for Knowledge Sharing",
+    "NPA - Krishi Vigyan Kendra"
+   ],
+   "answer": 0,
+   "explanation": "Only NPA - Non Performing Asset is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0368",
+   "question": "The currency Czech Koruna is used in which country?",
+   "options": [
+    "Oman",
+    "Sweden",
+    "Bulgaria",
+    "Czech Republic"
+   ],
+   "answer": 3,
+   "explanation": "Czech Koruna is the currency of Czech Republic.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0369",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "17 - Pr",
+    "17 - Cl",
+    "17 - Tm",
+    "17 - Tb"
+   ],
+   "answer": 1,
+   "explanation": "Only 17 - Cl is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0370",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ubiquitous - Omnipresent",
+    "Ubiquitous - Thrifty",
+    "Ubiquitous - Greed",
+    "Ubiquitous - Forceful"
+   ],
+   "answer": 0,
+   "explanation": "Only Ubiquitous - Omnipresent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0371",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Squalid - Evasive",
+    "Squalid - Clean",
+    "Squalid - Mild",
+    "Squalid - Overturn"
+   ],
+   "answer": 1,
+   "explanation": "Only Squalid - Clean is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0372",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Kith and kin - Relatives",
+    "Hand in glove - In close partnership",
+    "An apple of discord - Apologise humbly",
+    "Make both ends meet - Manage within one's income"
+   ],
+   "answer": 2,
+   "explanation": "The pair An apple of discord - Apologise humbly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0373",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the origin of words - Etymologist",
+    "Words with opposite meanings - Antonyms",
+    "One who studies the human mind - Omniscient",
+    "Animals that eat only flesh - Carnivores"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who studies the human mind - Omniscient is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0374",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NPA - Micro, Small and Medium Enterprises",
+    "NPA - Net Asset Value",
+    "NPA - Central Reserve Police Force",
+    "NPA - Non Performing Asset"
+   ],
+   "answer": 3,
+   "explanation": "Only NPA - Non Performing Asset is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0375",
+   "question": "The currency Boliviano is used in which country?",
+   "options": [
+    "Philippines",
+    "Trinidad and Tobago",
+    "Bolivia",
+    "Tonga"
+   ],
+   "answer": 2,
+   "explanation": "Boliviano is the currency of Bolivia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0376",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "90 - P",
+    "90 - Cn",
+    "90 - Th",
+    "90 - Ag"
+   ],
+   "answer": 2,
+   "explanation": "Only 90 - Th is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0377",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sedulous - Support",
+    "Sedulous - Diligent",
+    "Sedulous - Peaceful",
+    "Sedulous - Secret"
+   ],
+   "answer": 1,
+   "explanation": "Only Sedulous - Diligent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0378",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Intrinsic - Fearful",
+    "Intrinsic - Occasional",
+    "Intrinsic - Extrinsic",
+    "Intrinsic - Constant"
+   ],
+   "answer": 2,
+   "explanation": "Only Intrinsic - Extrinsic is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0379",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A feather in one's cap - An achievement to be proud of",
+    "Out and out - Thoroughly",
+    "Mealy-mouthed - Occasionally",
+    "Few and far between - Rare"
+   ],
+   "answer": 2,
+   "explanation": "The pair Mealy-mouthed - Occasionally is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0380",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Animals that live both on land and in water - Plutocracy",
+    "A substance that prevents infection - Antiseptic",
+    "A speech made without preparation - Extempore",
+    "One who cannot be imitated - Inimitable"
+   ],
+   "answer": 0,
+   "explanation": "The pair Animals that live both on land and in water - Plutocracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0381",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FIH - Sports Authority of India",
+    "FIH - Athletics track and field club naming",
+    "FIH - International Hockey Federation",
+    "FIH - National Cadet Corps"
+   ],
+   "answer": 2,
+   "explanation": "Only FIH - International Hockey Federation is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0382",
+   "question": "The currency Sri Lankan Rupee is used in which country?",
+   "options": [
+    "Zambia",
+    "Bolivia",
+    "Sri Lanka",
+    "Libya"
+   ],
+   "answer": 2,
+   "explanation": "Sri Lankan Rupee is the currency of Sri Lanka.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0383",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "90 - Th",
+    "90 - B",
+    "90 - Er",
+    "90 - Ga"
+   ],
+   "answer": 0,
+   "explanation": "Only 90 - Th is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0384",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sedulous - Reduce",
+    "Sedulous - Mourn",
+    "Sedulous - Diligent",
+    "Sedulous - Belittle"
+   ],
+   "answer": 2,
+   "explanation": "Only Sedulous - Diligent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0385",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Intrinsic - Virtuous",
+    "Intrinsic - Lax",
+    "Intrinsic - Cowardice",
+    "Intrinsic - Extrinsic"
+   ],
+   "answer": 3,
+   "explanation": "Only Intrinsic - Extrinsic is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0386",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Take a back seat - A futile search",
+    "To turn a deaf ear - To ignore",
+    "Feather one's nest - Make money selfishly",
+    "Dragging one's feet - Deliberately delaying"
+   ],
+   "answer": 0,
+   "explanation": "The pair Take a back seat - A futile search is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0387",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where animals are kept - Zoo",
+    "An examination of a dead body - Post-mortem",
+    "A disease that occurs regularly in a region - Barber",
+    "A place of perfect happiness - Utopia"
+   ],
+   "answer": 2,
+   "explanation": "The pair A disease that occurs regularly in a region - Barber is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0388",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FIH - South Asian Association for Regional Cooperation",
+    "FIH - Special Economic Zone",
+    "FIH - Central Board of Secondary Education",
+    "FIH - International Hockey Federation"
+   ],
+   "answer": 3,
+   "explanation": "Only FIH - International Hockey Federation is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0389",
+   "question": "The currency Dalasi is used in which country?",
+   "options": [
+    "Iraq",
+    "North Korea",
+    "Gabon",
+    "Gambia"
+   ],
+   "answer": 3,
+   "explanation": "Dalasi is the currency of Gambia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0390",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "100 - Fm",
+    "100 - Lv",
+    "100 - Pr",
+    "100 - Sm"
+   ],
+   "answer": 0,
+   "explanation": "Only 100 - Fm is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0391",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bewilder - Waver",
+    "Bewilder - Dislike",
+    "Bewilder - Sluggish",
+    "Bewilder - Confuse"
+   ],
+   "answer": 3,
+   "explanation": "Only Bewilder - Confuse is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0392",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fluctuate - Evasive",
+    "Fluctuate - Permanent",
+    "Fluctuate - Stabilise",
+    "Fluctuate - Hopeful"
+   ],
+   "answer": 2,
+   "explanation": "Only Fluctuate - Stabilise is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0393",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "With flying colours - With great success",
+    "Hand in glove - To shift responsibility",
+    "Leave no stone unturned - Use every possible effort",
+    "An axe to grind - A selfish motive"
+   ],
+   "answer": 1,
+   "explanation": "The pair Hand in glove - To shift responsibility is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0394",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who has an unreasonable fear of water - Hydrophobic",
+    "A person who has just started learning something - Beginner",
+    "A person who mends clothes - Claustrophobic",
+    "One who knows everything - Omniscient"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who mends clothes - Claustrophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0395",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NPS - National Pension System",
+    "NPS - Human Immunodeficiency Virus",
+    "NPS - International Securities Identification Number",
+    "NPS - Mahatma Gandhi National Rural Employment Guarantee Scheme"
+   ],
+   "answer": 0,
+   "explanation": "Only NPS - National Pension System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0396",
+   "question": "The currency Ruble is used in which country?",
+   "options": [
+    "Cambodia",
+    "Philippines",
+    "Russia",
+    "Bolivia"
+   ],
+   "answer": 2,
+   "explanation": "Ruble is the currency of Russia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0397",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "100 - Zr",
+    "100 - Md",
+    "100 - Fm",
+    "100 - Ge"
+   ],
+   "answer": 2,
+   "explanation": "Only 100 - Fm is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0398",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bewilder - Confuse",
+    "Bewilder - Confirm",
+    "Bewilder - Watchful",
+    "Bewilder - Distinguished"
+   ],
+   "answer": 0,
+   "explanation": "Only Bewilder - Confuse is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0399",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fluctuate - Unproductive",
+    "Fluctuate - Secondary",
+    "Fluctuate - Stabilise",
+    "Fluctuate - Rare"
+   ],
+   "answer": 2,
+   "explanation": "Only Fluctuate - Stabilise is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0400",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Below the belt - Rare",
+    "Lead a dog's life - Live a miserable life",
+    "Sailing in the same boat - Facing the same difficulty",
+    "To feather one's nest - To enrich oneself"
+   ],
+   "answer": 0,
+   "explanation": "The pair Below the belt - Rare is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0401",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A study of the human body - Anatomy",
+    "Something that can be easily broken - Fragile",
+    "One who talks too much - Garrulous",
+    "One who eats too much - Linguist"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who eats too much - Linguist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0402",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NPS - National Pension System",
+    "NPS - Brazil, Russia, India, China and South Africa",
+    "NPS - Securities and Exchange Board of India",
+    "NPS - Indian Institute of Management"
+   ],
+   "answer": 0,
+   "explanation": "Only NPS - National Pension System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0403",
+   "question": "The currency Zambian Kwacha is used in which country?",
+   "options": [
+    "Belarus",
+    "Zambia",
+    "Croatia",
+    "Eritrea"
+   ],
+   "answer": 1,
+   "explanation": "Zambian Kwacha is the currency of Zambia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0404",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "94 - Tb",
+    "94 - Pu",
+    "94 - Cr",
+    "94 - Mn"
+   ],
+   "answer": 1,
+   "explanation": "Only 94 - Pu is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0405",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extravagant - Agree",
+    "Extravagant - Compassion",
+    "Extravagant - Wasteful",
+    "Extravagant - Secret"
+   ],
+   "answer": 2,
+   "explanation": "Only Extravagant - Wasteful is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0406",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pragmatic - Evasive",
+    "Pragmatic - Idealistic",
+    "Pragmatic - Extrinsic",
+    "Pragmatic - Birth"
+   ],
+   "answer": 1,
+   "explanation": "Only Pragmatic - Idealistic is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0407",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Give a wide berth - Keep away from",
+    "At the eleventh hour - At the last moment",
+    "Tide over - An important day",
+    "Face the music - Bear the consequences"
+   ],
+   "answer": 2,
+   "explanation": "The pair Tide over - An important day is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0408",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A strong dislike for foreigners - Xenophobia",
+    "One who believes in the existence of God - Connoisseur",
+    "Government by the wealthy - Plutocracy",
+    "One who speaks very little - Taciturn"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who believes in the existence of God - Connoisseur is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0409",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PDS - Institute of Banking Personnel Selection",
+    "PDS - Intensive Care Unit",
+    "PDS - Public Distribution System",
+    "PDS - Gross National Product"
+   ],
+   "answer": 2,
+   "explanation": "Only PDS - Public Distribution System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0410",
+   "question": "The currency Som is used in which country?",
+   "options": [
+    "Libya",
+    "Kyrgyzstan",
+    "Thailand",
+    "Central African Republic"
+   ],
+   "answer": 1,
+   "explanation": "Som is the currency of Kyrgyzstan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0411",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "94 - Pu",
+    "94 - Sb",
+    "94 - Pm",
+    "94 - Zn"
+   ],
+   "answer": 0,
+   "explanation": "Only 94 - Pu is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0412",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extravagant - Wasteful",
+    "Extravagant - Patience",
+    "Extravagant - Recall",
+    "Extravagant - Deadlock"
+   ],
+   "answer": 0,
+   "explanation": "Only Extravagant - Wasteful is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0413",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pragmatic - Idealistic",
+    "Pragmatic - Scarce",
+    "Pragmatic - Depressed",
+    "Pragmatic - Implicit"
+   ],
+   "answer": 0,
+   "explanation": "Only Pragmatic - Idealistic is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0414",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Pull one's socks up - Make an effort to improve",
+    "To cry over spilt milk - To lament what cannot be undone",
+    "Call a spade a spade - Speak plainly",
+    "Read between the lines - Come to nothing"
+   ],
+   "answer": 3,
+   "explanation": "The pair Read between the lines - Come to nothing is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0415",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A substance that destroys germs - Disinfectant",
+    "One who speaks many languages - Botanist",
+    "A place of perfect happiness - Utopia",
+    "A speech made to oneself when alone - Soliloquy"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who speaks many languages - Botanist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0416",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "PDS - Public Distribution System",
+    "PDS - Small Industries Development Bank of India",
+    "PDS - National Council of Educational Research and Training",
+    "PDS - National Cadet Corps"
+   ],
+   "answer": 0,
+   "explanation": "Only PDS - Public Distribution System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0417",
+   "question": "The currency Trinidad and Tobago Dollar is used in which country?",
+   "options": [
+    "Trinidad and Tobago",
+    "Montenegro",
+    "Romania",
+    "Nepal"
+   ],
+   "answer": 0,
+   "explanation": "Trinidad and Tobago Dollar is the currency of Trinidad and Tobago.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0418",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "113 - Nh",
+    "113 - Re",
+    "113 - Sm",
+    "113 - Fr"
+   ],
+   "answer": 0,
+   "explanation": "Only 113 - Nh is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0419",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discreet - Prudent",
+    "Discreet - Prominent",
+    "Discreet - Incite",
+    "Discreet - Learned"
+   ],
+   "answer": 0,
+   "explanation": "Only Discreet - Prudent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0420",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Perpetual - Temporary",
+    "Perpetual - Confident",
+    "Perpetual - Independent",
+    "Perpetual - Agitation"
+   ],
+   "answer": 0,
+   "explanation": "Only Perpetual - Temporary is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0421",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A fish out of water - A person in an uncomfortable situation",
+    "Below the belt - Unfair",
+    "Flesh and blood - Human nature",
+    "Dodge the issue - Die while working"
+   ],
+   "answer": 3,
+   "explanation": "The pair Dodge the issue - Die while working is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0422",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who hates mankind - Misanthrope",
+    "Words with the same meaning - Psychologist",
+    "A disease that spreads by contact - Contagious",
+    "A conversation between two people - Dialogue"
+   ],
+   "answer": 1,
+   "explanation": "The pair Words with the same meaning - Psychologist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0423",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NIT - National Institute of Technology",
+    "NIT - National Cadet Corps",
+    "NIT - Pradhan Mantri Kisan Samman Nidhi",
+    "NIT - Board of Control for Cricket in India"
+   ],
+   "answer": 0,
+   "explanation": "Only NIT - National Institute of Technology is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0424",
+   "question": "The currency Rufiyaa is used in which country?",
+   "options": [
+    "Lebanon",
+    "Ecuador",
+    "Hungary",
+    "Maldives"
+   ],
+   "answer": 3,
+   "explanation": "Rufiyaa is the currency of Maldives.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0425",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "113 - Rf",
+    "113 - Nh",
+    "113 - Ni",
+    "113 - Pb"
+   ],
+   "answer": 1,
+   "explanation": "Only 113 - Nh is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0426",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discreet - Filthy",
+    "Discreet - Prudent",
+    "Discreet - Burdensome",
+    "Discreet - Silent"
+   ],
+   "answer": 1,
+   "explanation": "Only Discreet - Prudent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0427",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Perpetual - Clean",
+    "Perpetual - Temporary",
+    "Perpetual - Careless",
+    "Perpetual - Stingy"
+   ],
+   "answer": 1,
+   "explanation": "Only Perpetual - Temporary is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0428",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Once in a blue moon - Very rarely",
+    "Iron horse - A railway engine",
+    "Throw dust in one's eyes - Stranded",
+    "Die in harness - Die while working"
+   ],
+   "answer": 2,
+   "explanation": "The pair Throw dust in one's eyes - Stranded is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0429",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who eats human flesh - Cannibal",
+    "The murder of one's father - Patricide",
+    "Government by a king or queen - Monarchy",
+    "Animals that eat only flesh - Cannibal"
+   ],
+   "answer": 3,
+   "explanation": "The pair Animals that eat only flesh - Cannibal is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0430",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NIT - United Nations Educational, Scientific and Cultural Organization",
+    "NIT - National Institute of Technology",
+    "NIT - Geostationary Earth Orbit",
+    "NIT - Alternating Current"
+   ],
+   "answer": 1,
+   "explanation": "Only NIT - National Institute of Technology is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0431",
+   "question": "The currency Forint is used in which country?",
+   "options": [
+    "Myanmar",
+    "Hungary",
+    "Mozambique",
+    "Italy"
+   ],
+   "answer": 1,
+   "explanation": "Forint is the currency of Hungary.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0432",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "79 - La",
+    "79 - He",
+    "79 - Y",
+    "79 - Au"
+   ],
+   "answer": 3,
+   "explanation": "Only 79 - Au is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0433",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Scrupulous - Dilemma",
+    "Scrupulous - Dreadful",
+    "Scrupulous - Unmanageable",
+    "Scrupulous - Conscientious"
+   ],
+   "answer": 3,
+   "explanation": "Only Scrupulous - Conscientious is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0434",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Famine - Lazy",
+    "Famine - Plenty",
+    "Famine - Acquired",
+    "Famine - Disreputable"
+   ],
+   "answer": 1,
+   "explanation": "Only Famine - Plenty is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0435",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Like a fish out of water - Uncomfortable",
+    "Let the cat out of the bag - Reveal a secret",
+    "To give a piece of one's mind - To rebuke frankly",
+    "A wild goose chase - In a straight line"
+   ],
+   "answer": 3,
+   "explanation": "The pair A wild goose chase - In a straight line is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0436",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who is all powerful - Omnipotent",
+    "One who has an unreasonable fear of water - Scapegoat",
+    "A person who does not take any alcoholic drink - Teetotaller",
+    "One who has an unreasonable fear of strangers - Xenophobic"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who has an unreasonable fear of water - Scapegoat is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0437",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MSME - Brahmaputra Moscow missile",
+    "MSME - National Pension System",
+    "MSME - Micro, Small and Medium Enterprises",
+    "MSME - International Committee of the Red Cross"
+   ],
+   "answer": 2,
+   "explanation": "Only MSME - Micro, Small and Medium Enterprises is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0438",
+   "question": "The currency Malawian Kwacha is used in which country?",
+   "options": [
+    "Guatemala",
+    "Afghanistan",
+    "Malawi",
+    "Oman"
+   ],
+   "answer": 2,
+   "explanation": "Malawian Kwacha is the currency of Malawi.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0439",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "79 - Au",
+    "79 - Ir",
+    "79 - Br",
+    "79 - I"
+   ],
+   "answer": 0,
+   "explanation": "Only 79 - Au is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0440",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Scrupulous - Weak",
+    "Scrupulous - Skilled",
+    "Scrupulous - Conscientious",
+    "Scrupulous - Uniform"
+   ],
+   "answer": 2,
+   "explanation": "Only Scrupulous - Conscientious is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0441",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Famine - Industrious",
+    "Famine - Plenty",
+    "Famine - Soothe",
+    "Famine - Diminish"
+   ],
+   "answer": 1,
+   "explanation": "Only Famine - Plenty is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0442",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "All ears - Listening attentively",
+    "In cold blood - Deliberately and without emotion",
+    "Over head and ears - Deeply involved",
+    "Kick the bucket - To get into trouble"
+   ],
+   "answer": 3,
+   "explanation": "The pair Kick the bucket - To get into trouble is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0443",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The murder of one's father - Patricide",
+    "One who does not know how to read and write - Illiterate",
+    "One who studies rocks - Aristocracy",
+    "One who studies society - Sociologist"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who studies rocks - Aristocracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0444",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MSME - European Organization for Nuclear Research",
+    "MSME - Border Security Force",
+    "MSME - Micro, Small and Medium Enterprises",
+    "MSME - Immediate Payment Service"
+   ],
+   "answer": 2,
+   "explanation": "Only MSME - Micro, Small and Medium Enterprises is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0445",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Italy",
+    "Liechtenstein",
+    "Germany",
+    "Gabon"
+   ],
+   "answer": 3,
+   "explanation": "CFA Franc is the currency of Gabon.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0446",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "23 - Y",
+    "23 - V",
+    "23 - Zn",
+    "23 - Fl"
+   ],
+   "answer": 1,
+   "explanation": "Only 23 - V is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0447",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Loquacious - Compassion",
+    "Loquacious - Clear",
+    "Loquacious - Talkative",
+    "Loquacious - Optimistic"
+   ],
+   "answer": 2,
+   "explanation": "Only Loquacious - Talkative is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0448",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Profuse - Occasional",
+    "Profuse - Unrepentant",
+    "Profuse - Scarce",
+    "Profuse - Disagree"
+   ],
+   "answer": 2,
+   "explanation": "Only Profuse - Scarce is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0449",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Over head and ears - Deeply involved",
+    "Hold water - Be logically sound",
+    "To put a spoke in one's wheel - With all one's belongings",
+    "Blue blood - Noble birth"
+   ],
+   "answer": 2,
+   "explanation": "The pair To put a spoke in one's wheel - With all one's belongings is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0450",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "Plants that live for one season - Annuals",
+    "A person who works with wood - Carpenter",
+    "One who cannot be defeated - Vegan"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who cannot be defeated - Vegan is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0451",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AIDS - Gross Domestic Product",
+    "AIDS - Direct Current",
+    "AIDS - Acquired Immune Deficiency Syndrome",
+    "AIDS - Out Patient Department"
+   ],
+   "answer": 2,
+   "explanation": "Only AIDS - Acquired Immune Deficiency Syndrome is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0452",
+   "question": "The currency Guarani is used in which country?",
+   "options": [
+    "Lesotho",
+    "Barbados",
+    "Paraguay",
+    "Russia"
+   ],
+   "answer": 2,
+   "explanation": "Guarani is the currency of Paraguay.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0453",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "23 - Fm",
+    "23 - V",
+    "23 - Er",
+    "23 - Rb"
+   ],
+   "answer": 1,
+   "explanation": "Only 23 - V is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0454",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Loquacious - Similarity",
+    "Loquacious - Decrease",
+    "Loquacious - Talkative",
+    "Loquacious - Disparage"
+   ],
+   "answer": 2,
+   "explanation": "Only Loquacious - Talkative is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0455",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Profuse - Scarce",
+    "Profuse - Peaceable",
+    "Profuse - Interesting",
+    "Profuse - Cruel"
+   ],
+   "answer": 0,
+   "explanation": "Only Profuse - Scarce is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0456",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Like a fish out of water - Cowardly",
+    "Hand in glove - In close partnership",
+    "Blue blood - Noble birth",
+    "Fall flat - Fail to have the intended effect"
+   ],
+   "answer": 0,
+   "explanation": "The pair Like a fish out of water - Cowardly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0457",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Government by a small group of people - Carpenter",
+    "One who drinks too much alcohol - Drunkard",
+    "One who has an unreasonable fear of being in closed spaces - Claustrophobic",
+    "A disease that occurs regularly in a region - Endemic"
+   ],
+   "answer": 0,
+   "explanation": "The pair Government by a small group of people - Carpenter is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0458",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AIDS - Central Industrial Security Force",
+    "AIDS - Acquired Immune Deficiency Syndrome",
+    "AIDS - Point of Sale",
+    "AIDS - Deoxyribonucleic Acid"
+   ],
+   "answer": 1,
+   "explanation": "Only AIDS - Acquired Immune Deficiency Syndrome is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0459",
+   "question": "The currency Riel is used in which country?",
+   "options": [
+    "Estonia",
+    "Cambodia",
+    "Uruguay",
+    "Romania"
+   ],
+   "answer": 1,
+   "explanation": "Riel is the currency of Cambodia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0460",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "50 - Cn",
+    "50 - Mo",
+    "50 - S",
+    "50 - Sn"
+   ],
+   "answer": 3,
+   "explanation": "Only 50 - Sn is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0461",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Disparage - Touching",
+    "Disparage - Arrogant",
+    "Disparage - Belittle",
+    "Disparage - Shy"
+   ],
+   "answer": 2,
+   "explanation": "Only Disparage - Belittle is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0462",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Eccentric - Conventional",
+    "Eccentric - Modest",
+    "Eccentric - Constant",
+    "Eccentric - Even-tempered"
+   ],
+   "answer": 0,
+   "explanation": "Only Eccentric - Conventional is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0463",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Man of straw - A person without influence",
+    "A leopard cannot change its spots - Unable to speak plainly",
+    "Rest on one's laurels - Be satisfied with past achievements",
+    "Get the sack - Be dismissed from a job"
+   ],
+   "answer": 1,
+   "explanation": "The pair A leopard cannot change its spots - Unable to speak plainly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0464",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A life story written by oneself - Autobiography",
+    "One who loves books - Bibliophile",
+    "The practice of having many husbands - Hangar",
+    "Plants that live for two seasons - Biennials"
+   ],
+   "answer": 2,
+   "explanation": "The pair The practice of having many husbands - Hangar is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0465",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WIPO - Food and Agriculture Organization",
+    "WIPO - International Maritime Organization",
+    "WIPO - Organisation for Economic Co-operation and Development",
+    "WIPO - World Intellectual Property Organization"
+   ],
+   "answer": 3,
+   "explanation": "Only WIPO - World Intellectual Property Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0466",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Latvia",
+    "Venezuela",
+    "Central African Republic",
+    "Benin"
+   ],
+   "answer": 0,
+   "explanation": "Euro is the currency of Latvia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0467",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "50 - Sn",
+    "50 - Cm",
+    "50 - Tc",
+    "50 - Ne"
+   ],
+   "answer": 0,
+   "explanation": "Only 50 - Sn is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0468",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Disparage - Glaring",
+    "Disparage - Irritable",
+    "Disparage - Belittle",
+    "Disparage - Notorious"
+   ],
+   "answer": 2,
+   "explanation": "Only Disparage - Belittle is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0469",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Eccentric - Genuine",
+    "Eccentric - Plenty",
+    "Eccentric - Conventional",
+    "Eccentric - Improve"
+   ],
+   "answer": 2,
+   "explanation": "Only Eccentric - Conventional is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0470",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Bring to book - Punish",
+    "With flying colours - With great success",
+    "Rain cats and dogs - Praise oneself",
+    "A lame duck - An ineffective person or government"
+   ],
+   "answer": 2,
+   "explanation": "The pair Rain cats and dogs - Praise oneself is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0471",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who looks at the dark side of things - Pessimist",
+    "A place where coins and stamps are made - Mint",
+    "A person employed to drive a car - Omniscient",
+    "One who believes in the existence of God - Theist"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person employed to drive a car - Omniscient is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0472",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WIPO - Federation Internationale de Football Association",
+    "WIPO - Institute of Banking Personnel Selection",
+    "WIPO - World Intellectual Property Organization",
+    "WIPO - Insurance Regulatory and Development Authority of India"
+   ],
+   "answer": 2,
+   "explanation": "Only WIPO - World Intellectual Property Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0473",
+   "question": "The currency Ouguiya is used in which country?",
+   "options": [
+    "Mauritania",
+    "Sierra Leone",
+    "Luxembourg",
+    "Solomon Islands"
+   ],
+   "answer": 0,
+   "explanation": "Ouguiya is the currency of Mauritania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0474",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "114 - Tl",
+    "114 - Am",
+    "114 - Fl",
+    "114 - Ge"
+   ],
+   "answer": 2,
+   "explanation": "Only 114 - Fl is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0475",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Implicit - Watchful",
+    "Implicit - Inactive",
+    "Implicit - Implied",
+    "Implicit - Infamous"
+   ],
+   "answer": 2,
+   "explanation": "Only Implicit - Implied is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0476",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Resilient - Fragile",
+    "Resilient - Foolish",
+    "Resilient - Extravagant",
+    "Resilient - Taciturn"
+   ],
+   "answer": 0,
+   "explanation": "Only Resilient - Fragile is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0477",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Burn one's boats - Act so as to make retreat impossible",
+    "At the eleventh hour - At the last moment",
+    "Bad blood - Study or work late into the night",
+    "To eat one's words - To retract one's statement"
+   ],
+   "answer": 2,
+   "explanation": "The pair Bad blood - Study or work late into the night is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0478",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who walks in his sleep - Meteorologist",
+    "A person whose life story is written by another - Biographer",
+    "Government by a king or queen - Monarchy",
+    "One who drinks too much alcohol - Drunkard"
+   ],
+   "answer": 0,
+   "explanation": "The pair A person who walks in his sleep - Meteorologist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0479",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FIFA - Federation Internationale de Football Association",
+    "FIFA - Gross National Product",
+    "FIFA - International Union for Conservation of Nature",
+    "FIFA - Employees' Provident Fund"
+   ],
+   "answer": 0,
+   "explanation": "Only FIFA - Federation Internationale de Football Association is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0480",
+   "question": "The currency Mexican Peso is used in which country?",
+   "options": [
+    "Mexico",
+    "Italy",
+    "Tonga",
+    "Vatican City"
+   ],
+   "answer": 0,
+   "explanation": "Mexican Peso is the currency of Mexico.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0481",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "114 - F",
+    "114 - Cl",
+    "114 - Fl",
+    "114 - Nh"
+   ],
+   "answer": 2,
+   "explanation": "Only 114 - Fl is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0482",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Implicit - Obvious",
+    "Implicit - Widespread",
+    "Implicit - Unstable",
+    "Implicit - Implied"
+   ],
+   "answer": 3,
+   "explanation": "Only Implicit - Implied is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0483",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Resilient - Fragile",
+    "Resilient - Obscure",
+    "Resilient - Generosity",
+    "Resilient - Petty"
+   ],
+   "answer": 0,
+   "explanation": "Only Resilient - Fragile is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0484",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Once in a blue moon - Very rarely",
+    "Out and out - Thoroughly",
+    "Blue blood - Human nature",
+    "Under a cloud - Under suspicion"
+   ],
+   "answer": 2,
+   "explanation": "The pair Blue blood - Human nature is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0485",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A disease that spreads over a large area - Epidemic",
+    "Something that can be easily broken - Democracy",
+    "One who knows everything - Omniscient",
+    "Excessive love for one's own country - Chauvinism"
+   ],
+   "answer": 1,
+   "explanation": "The pair Something that can be easily broken - Democracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0486",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FIFA - Federation Internationale de Football Association",
+    "FIFA - Dematerialised account for shares",
+    "FIFA - United Nations Environment Programme",
+    "FIFA - United Nations Educational, Scientific and Cultural Organization"
+   ],
+   "answer": 0,
+   "explanation": "Only FIFA - Federation Internationale de Football Association is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0487",
+   "question": "The currency Congolese Franc is used in which country?",
+   "options": [
+    "Democratic Republic of the Congo",
+    "Sierra Leone",
+    "Namibia",
+    "Romania"
+   ],
+   "answer": 0,
+   "explanation": "Congolese Franc is the currency of Democratic Republic of the Congo.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0488",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "25 - Mo",
+    "25 - Mn",
+    "25 - N",
+    "25 - P"
+   ],
+   "answer": 1,
+   "explanation": "Only 25 - Mn is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0489",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adversity - Unharmed",
+    "Adversity - Agree",
+    "Adversity - Misfortune",
+    "Adversity - Respect"
+   ],
+   "answer": 2,
+   "explanation": "Only Adversity - Misfortune is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0490",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Succinct - Lengthy",
+    "Succinct - Obscure",
+    "Succinct - Suppress",
+    "Succinct - Concealed"
+   ],
+   "answer": 0,
+   "explanation": "Only Succinct - Lengthy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0491",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A blessing in disguise - Something that seems bad but turns out to be good",
+    "Flesh and blood - Gain an advantage secretly",
+    "To cool one's heels - To be kept waiting",
+    "Against the clock - In a great hurry"
+   ],
+   "answer": 1,
+   "explanation": "The pair Flesh and blood - Gain an advantage secretly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0492",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Government by the nobility - Aristocracy",
+    "A study of the human body - Anatomy",
+    "One who studies animals - Monologue",
+    "Government by a king or queen - Monarchy"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who studies animals - Monologue is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0493",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LVM3 - World Meteorological Organization",
+    "LVM3 - National Testing Agency",
+    "LVM3 - Launch Vehicle Mark 3",
+    "LVM3 - National Aeronautics and Space Administration"
+   ],
+   "answer": 2,
+   "explanation": "Only LVM3 - Launch Vehicle Mark 3 is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0494",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Brunei",
+    "Benin",
+    "Kuwait",
+    "South Africa"
+   ],
+   "answer": 1,
+   "explanation": "CFA Franc is the currency of Benin.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0495",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "25 - Mn",
+    "25 - Mt",
+    "25 - Sm",
+    "25 - P"
+   ],
+   "answer": 0,
+   "explanation": "Only 25 - Mn is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0496",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adversity - Reveal",
+    "Adversity - Misfortune",
+    "Adversity - Gap",
+    "Adversity - Prominent"
+   ],
+   "answer": 1,
+   "explanation": "Only Adversity - Misfortune is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0497",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Succinct - Lengthy",
+    "Succinct - Obscure",
+    "Succinct - Reticent",
+    "Succinct - Decide"
+   ],
+   "answer": 0,
+   "explanation": "Only Succinct - Lengthy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0498",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Show the white flag - Surrender",
+    "Pay through the nose - Pay too much",
+    "Stand by - Support",
+    "At daggers drawn - Repeat the same point"
+   ],
+   "answer": 3,
+   "explanation": "The pair At daggers drawn - Repeat the same point is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0499",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who drinks too much alcohol - Drunkard",
+    "A person who eats only plants and no animal products - Zoologist",
+    "Plants that live for many years - Perennials",
+    "One who cannot be imitated - Inimitable"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who eats only plants and no animal products - Zoologist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0500",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LVM3 - National Service Scheme",
+    "LVM3 - Comptroller and Auditor General",
+    "LVM3 - European Space Agency",
+    "LVM3 - Launch Vehicle Mark 3"
+   ],
+   "answer": 3,
+   "explanation": "Only LVM3 - Launch Vehicle Mark 3 is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0501",
+   "question": "The currency Jamaican Dollar is used in which country?",
+   "options": [
+    "Jamaica",
+    "North Korea",
+    "Afghanistan",
+    "Vatican City"
+   ],
+   "answer": 0,
+   "explanation": "Jamaican Dollar is the currency of Jamaica.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0502",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "53 - I",
+    "53 - H",
+    "53 - Y",
+    "53 - Au"
+   ],
+   "answer": 0,
+   "explanation": "Only 53 - I is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0503",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pragmatic - Hostility",
+    "Pragmatic - Unnecessary",
+    "Pragmatic - Practical",
+    "Pragmatic - Dislike"
+   ],
+   "answer": 2,
+   "explanation": "Only Pragmatic - Practical is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0504",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adamant - Suppress",
+    "Adamant - Peaceable",
+    "Adamant - Flexible",
+    "Adamant - Truth"
+   ],
+   "answer": 2,
+   "explanation": "Only Adamant - Flexible is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0505",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Beyond the pale - Unacceptable",
+    "Take to task - A person of no substance",
+    "A storm in a teacup - Much excitement over a trivial matter",
+    "Catch red-handed - Catch in the act of doing wrong"
+   ],
+   "answer": 1,
+   "explanation": "The pair Take to task - A person of no substance is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0506",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who talks too much - Garrulous",
+    "One who is easily deceived - Gullible",
+    "A person who mends clothes - Tailor",
+    "One who speaks very little - Tailor"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who speaks very little - Tailor is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0507",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "DIKSHA - Digital Infrastructure for Knowledge Sharing",
+    "DIKSHA - Pradhan Mantri Jan Dhan Yojana",
+    "DIKSHA - Geostationary Earth Orbit",
+    "DIKSHA - Indian Council of Agricultural Research"
+   ],
+   "answer": 0,
+   "explanation": "Only DIKSHA - Digital Infrastructure for Knowledge Sharing is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0508",
+   "question": "The currency Djiboutian Franc is used in which country?",
+   "options": [
+    "Brunei",
+    "Djibouti",
+    "Monaco",
+    "Botswana"
+   ],
+   "answer": 1,
+   "explanation": "Djiboutian Franc is the currency of Djibouti.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0509",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "53 - S",
+    "53 - Be",
+    "53 - Hf",
+    "53 - I"
+   ],
+   "answer": 3,
+   "explanation": "Only 53 - I is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0510",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Pragmatic - Original",
+    "Pragmatic - Travelling",
+    "Pragmatic - Danger",
+    "Pragmatic - Practical"
+   ],
+   "answer": 3,
+   "explanation": "Only Pragmatic - Practical is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0511",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adamant - Temporary",
+    "Adamant - Flexible",
+    "Adamant - Sufficient",
+    "Adamant - Disreputable"
+   ],
+   "answer": 1,
+   "explanation": "Only Adamant - Flexible is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0512",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Chicken-hearted - Study or work late into the night",
+    "A slap on the wrist - A mild punishment",
+    "Pull one's socks up - Make an effort to improve",
+    "To go back on one's word - To break a promise"
+   ],
+   "answer": 0,
+   "explanation": "The pair Chicken-hearted - Study or work late into the night is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0513",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Animals that eat only plants - Obsolete",
+    "A place where weapons are stored - Armoury",
+    "One who cannot be corrected - Incorrigible",
+    "Something that can be easily broken - Fragile"
+   ],
+   "answer": 0,
+   "explanation": "The pair Animals that eat only plants - Obsolete is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0514",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "DIKSHA - Association of Mutual Funds in India",
+    "DIKSHA - Enforcement Directorate",
+    "DIKSHA - Food Corporation of India",
+    "DIKSHA - Digital Infrastructure for Knowledge Sharing"
+   ],
+   "answer": 3,
+   "explanation": "Only DIKSHA - Digital Infrastructure for Knowledge Sharing is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0515",
+   "question": "The currency Metical is used in which country?",
+   "options": [
+    "Slovakia",
+    "Kyrgyzstan",
+    "Mozambique",
+    "Nepal"
+   ],
+   "answer": 2,
+   "explanation": "Metical is the currency of Mozambique.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0516",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "33 - F",
+    "33 - Np",
+    "33 - Th",
+    "33 - As"
+   ],
+   "answer": 3,
+   "explanation": "Only 33 - As is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0517",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vigilant - Embodiment",
+    "Vigilant - Revenge",
+    "Vigilant - Obscure",
+    "Vigilant - Watchful"
+   ],
+   "answer": 3,
+   "explanation": "Only Vigilant - Watchful is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0518",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Refute - Extrinsic",
+    "Refute - Modern",
+    "Refute - Confirm",
+    "Refute - Unproductive"
+   ],
+   "answer": 2,
+   "explanation": "Only Refute - Confirm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0519",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Burn the midnight oil - Study or work late into the night",
+    "Smell a rat - Suspect something wrong",
+    "Up to the mark - Keep away from",
+    "An apple of discord - A cause of quarrel"
+   ],
+   "answer": 2,
+   "explanation": "The pair Up to the mark - Keep away from is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0520",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Plants that live for two seasons - Genocide",
+    "Something that can be easily broken - Fragile",
+    "One who speaks many languages - Polyglot",
+    "One who is more than one hundred years old - Centenarian"
+   ],
+   "answer": 0,
+   "explanation": "The pair Plants that live for two seasons - Genocide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0521",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IIT - Indian Institute of Technology",
+    "IIT - Central Board of Indirect Taxes and Customs",
+    "IIT - Employees' State Insurance",
+    "IIT - Association of Mutual Funds in India"
+   ],
+   "answer": 0,
+   "explanation": "Only IIT - Indian Institute of Technology is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0522",
+   "question": "The currency Seychellois Rupee is used in which country?",
+   "options": [
+    "Bahamas",
+    "Honduras",
+    "Ethiopia",
+    "Seychelles"
+   ],
+   "answer": 3,
+   "explanation": "Seychellois Rupee is the currency of Seychelles.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0523",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "33 - Be",
+    "33 - As",
+    "33 - Y",
+    "33 - Dy"
+   ],
+   "answer": 1,
+   "explanation": "Only 33 - As is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0524",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vigilant - Watchful",
+    "Vigilant - Sluggish",
+    "Vigilant - Opinionated",
+    "Vigilant - Condemn"
+   ],
+   "answer": 0,
+   "explanation": "Only Vigilant - Watchful is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0525",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Refute - Replenish",
+    "Refute - Confirm",
+    "Refute - Cowardice",
+    "Refute - Harmful"
+   ],
+   "answer": 1,
+   "explanation": "Only Refute - Confirm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0526",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To see red - A very difficult task",
+    "To put a spoke in one's wheel - To obstruct a plan",
+    "Ins and outs - Full details",
+    "Hold water - Be logically sound"
+   ],
+   "answer": 0,
+   "explanation": "The pair To see red - A very difficult task is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0527",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is difficult to understand - Omnipresent",
+    "Government by the nobility - Aristocracy",
+    "A person who repairs shoes - Cobbler",
+    "A conversation between two people - Dialogue"
+   ],
+   "answer": 0,
+   "explanation": "The pair Something that is difficult to understand - Omnipresent is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0528",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IIT - Indian Institute of Technology",
+    "IIT - Insurance Regulatory and Development Authority of India",
+    "IIT - Intensive Care Unit",
+    "IIT - Consumer Price Index"
+   ],
+   "answer": 0,
+   "explanation": "Only IIT - Indian Institute of Technology is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0529",
+   "question": "The currency Lek is used in which country?",
+   "options": [
+    "Malawi",
+    "Albania",
+    "Benin",
+    "Niger"
+   ],
+   "answer": 1,
+   "explanation": "Lek is the currency of Albania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0530",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "43 - Au",
+    "43 - Tc",
+    "43 - O",
+    "43 - Sg"
+   ],
+   "answer": 1,
+   "explanation": "Only 43 - Tc is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0531",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fabricate - Shrewd",
+    "Fabricate - Respect",
+    "Fabricate - Invent",
+    "Fabricate - Opponent"
+   ],
+   "answer": 2,
+   "explanation": "Only Fabricate - Invent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0532",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Innate - Implausible",
+    "Innate - Acquired",
+    "Innate - Stable",
+    "Innate - Original"
+   ],
+   "answer": 1,
+   "explanation": "Only Innate - Acquired is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0533",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Against the clock - In a great hurry",
+    "To pass the buck - To shift responsibility",
+    "A bolt from the blue - Take advantage of disturbance",
+    "See eye to eye - Agree completely"
+   ],
+   "answer": 2,
+   "explanation": "The pair A bolt from the blue - Take advantage of disturbance is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0534",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that cannot be eaten - Dialogue",
+    "One who cannot be avoided - Inevitable",
+    "A person whose life story is written by another - Biographer",
+    "A word formed from the initial letters of other words - Acronym"
+   ],
+   "answer": 0,
+   "explanation": "The pair Something that cannot be eaten - Dialogue is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0535",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "EMF - Group of Twenty major economies",
+    "EMF - International Monetary Fund",
+    "EMF - Electromotive Force",
+    "EMF - National Company Law Tribunal"
+   ],
+   "answer": 2,
+   "explanation": "Only EMF - Electromotive Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0536",
+   "question": "The currency Guinean Franc is used in which country?",
+   "options": [
+    "Angola",
+    "Vatican City",
+    "Guinea",
+    "Egypt"
+   ],
+   "answer": 2,
+   "explanation": "Guinean Franc is the currency of Guinea.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0537",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "43 - P",
+    "43 - Sg",
+    "43 - Tc",
+    "43 - Cu"
+   ],
+   "answer": 2,
+   "explanation": "Only 43 - Tc is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0538",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fabricate - Practical",
+    "Fabricate - Harmful",
+    "Fabricate - Invent",
+    "Fabricate - Clear"
+   ],
+   "answer": 2,
+   "explanation": "Only Fabricate - Invent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0539",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Innate - Rigid",
+    "Innate - Acquired",
+    "Innate - Agitation",
+    "Innate - Confidence"
+   ],
+   "answer": 1,
+   "explanation": "Only Innate - Acquired is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0540",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A wild goose chase - A futile search",
+    "High and dry - To enrich oneself",
+    "Sailing in the same boat - Facing the same difficulty",
+    "The die is cast - A decision cannot be changed"
+   ],
+   "answer": 1,
+   "explanation": "The pair High and dry - To enrich oneself is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0541",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who sells flowers - Florist",
+    "A person who takes care of books in a library - Librarian",
+    "One who does not know how to read and write - Illiterate",
+    "One who loves collecting coins - Bureaucracy"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who loves collecting coins - Bureaucracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0542",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "EMF - Central Board of Indirect Taxes and Customs",
+    "EMF - Electromotive Force",
+    "EMF - International Labour Organization",
+    "EMF - Foreign Direct Investment"
+   ],
+   "answer": 1,
+   "explanation": "Only EMF - Electromotive Force is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0543",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Ethiopia",
+    "Uganda",
+    "Vietnam",
+    "Germany"
+   ],
+   "answer": 3,
+   "explanation": "Euro is the currency of Germany.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0544",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "108 - Hs",
+    "108 - Kr",
+    "108 - Cm",
+    "108 - Tc"
+   ],
+   "answer": 0,
+   "explanation": "Only 108 - Hs is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0545",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fallacy - Misfortune",
+    "Fallacy - Sociable",
+    "Fallacy - Error",
+    "Fallacy - Trivial"
+   ],
+   "answer": 2,
+   "explanation": "Only Fallacy - Error is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0546",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Feasible - Safety",
+    "Feasible - Retain",
+    "Feasible - Impossible",
+    "Feasible - Truth"
+   ],
+   "answer": 2,
+   "explanation": "Only Feasible - Impossible is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0547",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Smell a rat - Suspect something wrong",
+    "High and dry - Stranded",
+    "To cry over spilt milk - To lament what cannot be undone",
+    "To burn one's fingers - Face the main impact"
+   ],
+   "answer": 3,
+   "explanation": "The pair To burn one's fingers - Face the main impact is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0548",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where money is coined - Mint",
+    "A study of the human body - Anatomy",
+    "A person who writes about his own life - Utopia",
+    "One who studies society - Sociologist"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who writes about his own life - Utopia is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0549",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NABARD - Tuberculosis",
+    "NABARD - National Bank for Agriculture and Rural Development",
+    "NABARD - Foreign Portfolio Investment",
+    "NABARD - Unified Payments Interface"
+   ],
+   "answer": 1,
+   "explanation": "Only NABARD - National Bank for Agriculture and Rural Development is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0550",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Bosnia and Herzegovina",
+    "Luxembourg",
+    "Trinidad and Tobago",
+    "Russia"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Luxembourg.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0551",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "108 - Sm",
+    "108 - As",
+    "108 - Co",
+    "108 - Hs"
+   ],
+   "answer": 3,
+   "explanation": "Only 108 - Hs is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0552",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fallacy - Unavoidable",
+    "Fallacy - Error",
+    "Fallacy - Watchful",
+    "Fallacy - Forceful"
+   ],
+   "answer": 1,
+   "explanation": "Only Fallacy - Error is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0553",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Feasible - Impossible",
+    "Feasible - Confidence",
+    "Feasible - Aggravate",
+    "Feasible - Order"
+   ],
+   "answer": 0,
+   "explanation": "Only Feasible - Impossible is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0554",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To show the door - To ask someone to leave",
+    "To be above board - Destroy at an early stage",
+    "A gala day - A day of festivity",
+    "A stone's throw - A very short distance"
+   ],
+   "answer": 1,
+   "explanation": "The pair To be above board - Destroy at an early stage is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0555",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where coins and stamps are made - Nuisance",
+    "A person who guides tourists - Guide",
+    "Words with the same meaning - Synonyms",
+    "A place where animals are kept - Zoo"
+   ],
+   "answer": 0,
+   "explanation": "The pair A place where coins and stamps are made - Nuisance is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0556",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NABARD - Indian Institute of Technology",
+    "NABARD - Commission for Agricultural Costs and Prices",
+    "NABARD - Sports Authority of India",
+    "NABARD - National Bank for Agriculture and Rural Development"
+   ],
+   "answer": 3,
+   "explanation": "Only NABARD - National Bank for Agriculture and Rural Development is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0557",
+   "question": "The currency Norwegian Krone is used in which country?",
+   "options": [
+    "Nicaragua",
+    "Egypt",
+    "Norway",
+    "Guyana"
+   ],
+   "answer": 2,
+   "explanation": "Norwegian Krone is the currency of Norway.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0558",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "70 - Ge",
+    "70 - Rb",
+    "70 - I",
+    "70 - Yb"
+   ],
+   "answer": 3,
+   "explanation": "Only 70 - Yb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0559",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Onerous - Provisional",
+    "Onerous - Widespread",
+    "Onerous - Possible",
+    "Onerous - Burdensome"
+   ],
+   "answer": 3,
+   "explanation": "Only Onerous - Burdensome is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0560",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Exorbitant - Reasonable",
+    "Exorbitant - Light",
+    "Exorbitant - Respected",
+    "Exorbitant - Easy"
+   ],
+   "answer": 0,
+   "explanation": "Only Exorbitant - Reasonable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0561",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Die in harness - Die while working",
+    "Storm in a teacup - In a straight line",
+    "Pay through the nose - Pay too much",
+    "To turn over a new leaf - To make a fresh start"
+   ],
+   "answer": 1,
+   "explanation": "The pair Storm in a teacup - In a straight line is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0562",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Rule by a mob - Mobocracy",
+    "The murder of one's father - Patricide",
+    "One who studies society - Regicide",
+    "A person who works with wood - Carpenter"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who studies society - Regicide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0563",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FCI - Food Corporation of India",
+    "FCI - Navigation with Indian Constellation",
+    "FCI - Board of Control for Cricket in India",
+    "FCI - Union Public Service Commission"
+   ],
+   "answer": 0,
+   "explanation": "Only FCI - Food Corporation of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0564",
+   "question": "The currency Rwandan Franc is used in which country?",
+   "options": [
+    "Malta",
+    "Gambia",
+    "Nicaragua",
+    "Rwanda"
+   ],
+   "answer": 3,
+   "explanation": "Rwandan Franc is the currency of Rwanda.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0565",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "70 - Og",
+    "70 - Yb",
+    "70 - Ho",
+    "70 - Au"
+   ],
+   "answer": 1,
+   "explanation": "Only 70 - Yb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0566",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Onerous - Inborn",
+    "Onerous - Surrender",
+    "Onerous - Burdensome",
+    "Onerous - Hidden"
+   ],
+   "answer": 2,
+   "explanation": "Only Onerous - Burdensome is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0567",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Exorbitant - Reasonable",
+    "Exorbitant - Blame",
+    "Exorbitant - Industrious",
+    "Exorbitant - Thrifty"
+   ],
+   "answer": 0,
+   "explanation": "Only Exorbitant - Reasonable is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0568",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To cry over spilt milk - To lament what cannot be undone",
+    "Herculean task - A very difficult task",
+    "A fish out of water - Act so as to make retreat impossible",
+    "Through thick and thin - In good and bad times"
+   ],
+   "answer": 2,
+   "explanation": "The pair A fish out of water - Act so as to make retreat impossible is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0569",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where coins and stamps are made - Mint",
+    "One who studies the origin of words - Etymologist",
+    "A cure for all diseases - Panacea",
+    "Government by officials - Omnipresent"
+   ],
+   "answer": 3,
+   "explanation": "The pair Government by officials - Omnipresent is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0570",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FCI - Food Corporation of India",
+    "FCI - Goods and Services Tax",
+    "FCI - National Eligibility Test",
+    "FCI - National Institution for Transforming India"
+   ],
+   "answer": 0,
+   "explanation": "Only FCI - Food Corporation of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0571",
+   "question": "The currency CFA Franc is used in which country?",
+   "options": [
+    "Japan",
+    "Vatican City",
+    "Senegal",
+    "Poland"
+   ],
+   "answer": 2,
+   "explanation": "CFA Franc is the currency of Senegal.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0572",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "41 - Lu",
+    "41 - Nb",
+    "41 - Nh",
+    "41 - Pa"
+   ],
+   "answer": 1,
+   "explanation": "Only 41 - Nb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0573",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Flippant - Vague",
+    "Flippant - Mourn",
+    "Flippant - Equivalent",
+    "Flippant - Frivolous"
+   ],
+   "answer": 3,
+   "explanation": "Only Flippant - Frivolous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0574",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Placid - Modest",
+    "Placid - Agitated",
+    "Placid - Poor",
+    "Placid - Scarce"
+   ],
+   "answer": 1,
+   "explanation": "Only Placid - Agitated is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0575",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To pass the buck - Act in defiance of",
+    "All ears - Listening attentively",
+    "Pull one's socks up - Make an effort to improve",
+    "In hot water - In trouble"
+   ],
+   "answer": 0,
+   "explanation": "The pair To pass the buck - Act in defiance of is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0576",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who does not know how to read and write - Illiterate",
+    "One who studies plants - Botanist",
+    "One who cannot read or write - Illiterate",
+    "One who lives a simple life without possessions - Aquarium"
+   ],
+   "answer": 3,
+   "explanation": "The pair One who lives a simple life without possessions - Aquarium is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0577",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SAARC - Polar Satellite Launch Vehicle",
+    "SAARC - Enforcement Directorate",
+    "SAARC - Indian Premier League",
+    "SAARC - South Asian Association for Regional Cooperation"
+   ],
+   "answer": 3,
+   "explanation": "Only SAARC - South Asian Association for Regional Cooperation is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0578",
+   "question": "The currency Rupiah is used in which country?",
+   "options": [
+    "Burkina Faso",
+    "Afghanistan",
+    "Indonesia",
+    "South Africa"
+   ],
+   "answer": 2,
+   "explanation": "Rupiah is the currency of Indonesia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0579",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "41 - Nb",
+    "41 - Cn",
+    "41 - Ni",
+    "41 - Mg"
+   ],
+   "answer": 0,
+   "explanation": "Only 41 - Nb is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0580",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Flippant - Denounce",
+    "Flippant - Frivolous",
+    "Flippant - Outdated",
+    "Flippant - Calm"
+   ],
+   "answer": 1,
+   "explanation": "Only Flippant - Frivolous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0581",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Placid - Confirm",
+    "Placid - Accept",
+    "Placid - Agitation",
+    "Placid - Agitated"
+   ],
+   "answer": 3,
+   "explanation": "Only Placid - Agitated is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0582",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Kith and kin - Relatives",
+    "An axe to grind - Of the required standard",
+    "Stick to one's guns - Refuse to change one's stand",
+    "Behind the scenes - Secretly"
+   ],
+   "answer": 1,
+   "explanation": "The pair An axe to grind - Of the required standard is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0583",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Animals that eat plants and flesh - Omnivores",
+    "The practice of having many wives - Polygamy",
+    "A person who talks in his sleep - Somniloquist",
+    "A place where aircraft are kept - Epitaph"
+   ],
+   "answer": 3,
+   "explanation": "The pair A place where aircraft are kept - Epitaph is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0584",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "SAARC - South Asian Association for Regional Cooperation",
+    "SAARC - National Human Rights Commission",
+    "SAARC - Asian Infrastructure Investment Bank",
+    "SAARC - Telecom Regulatory Authority of India"
+   ],
+   "answer": 0,
+   "explanation": "Only SAARC - South Asian Association for Regional Cooperation is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0585",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Poland",
+    "United States of America",
+    "Lebanon",
+    "Malta"
+   ],
+   "answer": 3,
+   "explanation": "Euro is the currency of Malta.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0586",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "45 - Rh",
+    "45 - H",
+    "45 - Cu",
+    "45 - Sr"
+   ],
+   "answer": 0,
+   "explanation": "Only 45 - Rh is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0587",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extol - Learned",
+    "Extol - Praise",
+    "Extol - Respect",
+    "Extol - Unbiased"
+   ],
+   "answer": 1,
+   "explanation": "Only Extol - Praise is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0588",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bold - Cowardly",
+    "Bold - Necessary",
+    "Bold - Active",
+    "Bold - Rare"
+   ],
+   "answer": 0,
+   "explanation": "Only Bold - Cowardly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0589",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Herculean task - A very difficult task",
+    "A gala day - Reveal secret information",
+    "To take the bull by the horns - To face danger boldly",
+    "Bring to book - Punish"
+   ],
+   "answer": 1,
+   "explanation": "The pair A gala day - Reveal secret information is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0590",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "The murder of a human being - Homicide",
+    "One who has an unreasonable fear of heights - Annuals",
+    "A life story written by another person - Biography",
+    "One who studies population - Demographer"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who has an unreasonable fear of heights - Annuals is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0591",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NDA - Joint Entrance Examination",
+    "NDA - International Union for Conservation of Nature",
+    "NDA - Federation Internationale de Football Association",
+    "NDA - National Defence Academy"
+   ],
+   "answer": 3,
+   "explanation": "Only NDA - National Defence Academy is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0592",
+   "question": "The currency Liberian Dollar is used in which country?",
+   "options": [
+    "United States of America",
+    "Malaysia",
+    "Seychelles",
+    "Liberia"
+   ],
+   "answer": 3,
+   "explanation": "Liberian Dollar is the currency of Liberia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0593",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "45 - Os",
+    "45 - Ce",
+    "45 - Ir",
+    "45 - Rh"
+   ],
+   "answer": 3,
+   "explanation": "Only 45 - Rh is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0594",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Extol - Mourn",
+    "Extol - Increase",
+    "Extol - Charge",
+    "Extol - Praise"
+   ],
+   "answer": 3,
+   "explanation": "Only Extol - Praise is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0595",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bold - Cowardly",
+    "Bold - Flowing",
+    "Bold - Length",
+    "Bold - Plentiful"
+   ],
+   "answer": 0,
+   "explanation": "Only Bold - Cowardly is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0596",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Bear the brunt - A mild punishment",
+    "A chip on the shoulder - A feeling of resentment",
+    "Hang fire - Remain undecided",
+    "To burn one's fingers - To get into trouble"
+   ],
+   "answer": 0,
+   "explanation": "The pair Bear the brunt - A mild punishment is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0597",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Government by one person with absolute power - Chauvinism",
+    "A medicine that reduces pain - Analgesic",
+    "A disease that spreads worldwide - Pandemic",
+    "A place where bees are kept - Apiary"
+   ],
+   "answer": 0,
+   "explanation": "The pair Government by one person with absolute power - Chauvinism is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0598",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NDA - All India Council for Technical Education",
+    "NDA - National Defence Academy",
+    "NDA - Organization of the Petroleum Exporting Countries",
+    "NDA - Geostationary Earth Orbit"
+   ],
+   "answer": 1,
+   "explanation": "Only NDA - National Defence Academy is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0599",
+   "question": "The currency Lari is used in which country?",
+   "options": [
+    "Morocco",
+    "Costa Rica",
+    "Georgia",
+    "Nepal"
+   ],
+   "answer": 2,
+   "explanation": "Lari is the currency of Georgia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0600",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "76 - Os",
+    "76 - Zr",
+    "76 - Po",
+    "76 - Rb"
+   ],
+   "answer": 0,
+   "explanation": "Only 76 - Os is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0601",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vindicate - Justify",
+    "Vindicate - Travelling",
+    "Vindicate - Excessive",
+    "Vindicate - Meticulous"
+   ],
+   "answer": 0,
+   "explanation": "Only Vindicate - Justify is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0602",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deficient - Energetic",
+    "Deficient - Sufficient",
+    "Deficient - Ignorant",
+    "Deficient - Significant"
+   ],
+   "answer": 1,
+   "explanation": "Only Deficient - Sufficient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0603",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Without beating about the bush - Extremely happy",
+    "Have an axe to grind - Have a selfish motive",
+    "At the drop of a hat - Immediately",
+    "Lead a dog's life - Live a miserable life"
+   ],
+   "answer": 0,
+   "explanation": "The pair Without beating about the bush - Extremely happy is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0604",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who is between seventy and eighty years old - Septuagenarian",
+    "Something that lasts for a very short time - Theocracy",
+    "One who is always hopeful - Optimist",
+    "A place where weapons are stored - Armoury"
+   ],
+   "answer": 1,
+   "explanation": "The pair Something that lasts for a very short time - Theocracy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0605",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "G20 - National Council of Educational Research and Training",
+    "G20 - International Committee of the Red Cross",
+    "G20 - Group of Twenty major economies",
+    "G20 - Organization of the Petroleum Exporting Countries"
+   ],
+   "answer": 2,
+   "explanation": "Only G20 - Group of Twenty major economies is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0606",
+   "question": "The currency Euro is used in which country?",
+   "options": [
+    "Azerbaijan",
+    "Slovakia",
+    "Syria",
+    "Maldives"
+   ],
+   "answer": 1,
+   "explanation": "Euro is the currency of Slovakia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0607",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "76 - B",
+    "76 - Ba",
+    "76 - Os",
+    "76 - Ho"
+   ],
+   "answer": 2,
+   "explanation": "Only 76 - Os is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0608",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vindicate - Justify",
+    "Vindicate - Hardworking",
+    "Vindicate - Make poor",
+    "Vindicate - Hopeless"
+   ],
+   "answer": 0,
+   "explanation": "Only Vindicate - Justify is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0609",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deficient - Clean",
+    "Deficient - Sufficient",
+    "Deficient - Unruly",
+    "Deficient - Ignorant"
+   ],
+   "answer": 1,
+   "explanation": "Only Deficient - Sufficient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0610",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A thorn in one's flesh - A constant source of trouble",
+    "Read between the lines - Understand the hidden meaning",
+    "Dead letter - A law no longer observed",
+    "Have an axe to grind - To make every possible effort"
+   ],
+   "answer": 3,
+   "explanation": "The pair Have an axe to grind - To make every possible effort is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0611",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who loves collecting coins - Numismatist",
+    "A place where fishes are kept - Monologue",
+    "An imaginary place where everything is bad - Dystopia",
+    "A person who walks in his sleep - Somnambulist"
+   ],
+   "answer": 1,
+   "explanation": "The pair A place where fishes are kept - Monologue is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0612",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "G20 - Indian Institute of Management",
+    "G20 - Union Public Service Commission",
+    "G20 - Intensive Care Unit",
+    "G20 - Group of Twenty major economies"
+   ],
+   "answer": 3,
+   "explanation": "Only G20 - Group of Twenty major economies is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0613",
+   "question": "In which continent is Kenya located?",
+   "options": [
+    "Europe",
+    "Asia",
+    "Africa",
+    "Oceania"
+   ],
+   "answer": 2,
+   "explanation": "Kenya is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0614",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "97 - Y",
+    "97 - Fe",
+    "97 - Bk",
+    "97 - Gd"
+   ],
+   "answer": 2,
+   "explanation": "Only 97 - Bk is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0615",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Quiescent - Astonishing",
+    "Quiescent - Frivolity",
+    "Quiescent - Waver",
+    "Quiescent - Inactive"
+   ],
+   "answer": 3,
+   "explanation": "Only Quiescent - Inactive is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0616",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Diligent - Reveal",
+    "Diligent - Solitary",
+    "Diligent - Lazy",
+    "Diligent - Secondary"
+   ],
+   "answer": 2,
+   "explanation": "Only Diligent - Lazy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0617",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To put the cart before the horse - To reverse the proper order",
+    "A close-fisted person - Great excitement over trifles",
+    "A wild goose chase - A futile search",
+    "To take the bull by the horns - To face danger boldly"
+   ],
+   "answer": 1,
+   "explanation": "The pair A close-fisted person - Great excitement over trifles is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0618",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Plants that live for one season - Annuals",
+    "A place where birds are kept - Aviary",
+    "One who is easily deceived - Theist",
+    "A disease that spreads by contact - Contagious"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who is easily deceived - Theist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0619",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LCD - Navigation with Indian Constellation",
+    "LCD - Central Teacher Eligibility Test",
+    "LCD - Minimum Support Price",
+    "LCD - Liquid Crystal Display"
+   ],
+   "answer": 3,
+   "explanation": "Only LCD - Liquid Crystal Display is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0620",
+   "question": "In which continent is Samoa located?",
+   "options": [
+    "Europe",
+    "Oceania",
+    "Asia",
+    "Africa"
+   ],
+   "answer": 1,
+   "explanation": "Samoa is located in Oceania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0621",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "97 - F",
+    "97 - Rh",
+    "97 - Ir",
+    "97 - Bk"
+   ],
+   "answer": 3,
+   "explanation": "Only 97 - Bk is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0622",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Quiescent - Everlasting",
+    "Quiescent - Sensible",
+    "Quiescent - Decrease",
+    "Quiescent - Inactive"
+   ],
+   "answer": 3,
+   "explanation": "Only Quiescent - Inactive is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0623",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Diligent - Lazy",
+    "Diligent - Flowing",
+    "Diligent - Prosperity",
+    "Diligent - Conventional"
+   ],
+   "answer": 0,
+   "explanation": "Only Diligent - Lazy is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0624",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Herculean task - To act unfairly",
+    "With flying colours - With great success",
+    "A fish out of water - A person in an uncomfortable situation",
+    "Throw dust in one's eyes - Deceive"
+   ],
+   "answer": 0,
+   "explanation": "The pair Herculean task - To act unfairly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0625",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that can be easily broken - Fragile",
+    "One who studies population - Glutton",
+    "A person who writes books - Author",
+    "Something that is no longer in use - Obsolete"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who studies population - Glutton is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0626",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "LCD - Indian Council of Medical Research",
+    "LCD - National Electronic Funds Transfer",
+    "LCD - Liquid Crystal Display",
+    "LCD - Adenosine Triphosphate"
+   ],
+   "answer": 2,
+   "explanation": "Only LCD - Liquid Crystal Display is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0627",
+   "question": "In which continent is Bahrain located?",
+   "options": [
+    "North America",
+    "Africa",
+    "Europe",
+    "Asia"
+   ],
+   "answer": 3,
+   "explanation": "Bahrain is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0628",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "66 - Fe",
+    "66 - Pd",
+    "66 - Cl",
+    "66 - Dy"
+   ],
+   "answer": 3,
+   "explanation": "Only 66 - Dy is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0629",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prudent - Reprimand",
+    "Prudent - Cautious",
+    "Prudent - Abandon",
+    "Prudent - Scorn"
+   ],
+   "answer": 1,
+   "explanation": "Only Prudent - Cautious is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0630",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Garrulous - Respect",
+    "Garrulous - Satisfied",
+    "Garrulous - Inarticulate",
+    "Garrulous - Taciturn"
+   ],
+   "answer": 3,
+   "explanation": "Only Garrulous - Taciturn is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0631",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A storm in a teacup - Much excitement over a trivial matter",
+    "Bring to book - Punish",
+    "Castles in the air - A friend only in good times",
+    "Off and on - Occasionally"
+   ],
+   "answer": 2,
+   "explanation": "The pair Castles in the air - A friend only in good times is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0632",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where animals are kept - Zoo",
+    "One who speaks very little - Taciturn",
+    "One who is between eighty and ninety years old - Optimist",
+    "A person who makes and sells bread - Baker"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who is between eighty and ninety years old - Optimist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0633",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ADB - Asian Development Bank",
+    "ADB - Pradhan Mantri Gram Sadak Yojana",
+    "ADB - Geostationary Earth Orbit",
+    "ADB - United Nations Development Programme"
+   ],
+   "answer": 0,
+   "explanation": "Only ADB - Asian Development Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0634",
+   "question": "In which continent is Nicaragua located?",
+   "options": [
+    "Africa",
+    "North America",
+    "Europe",
+    "Asia"
+   ],
+   "answer": 1,
+   "explanation": "Nicaragua is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0635",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "66 - Dy",
+    "66 - Na",
+    "66 - As",
+    "66 - Ge"
+   ],
+   "answer": 0,
+   "explanation": "Only 66 - Dy is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0636",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prudent - Death",
+    "Prudent - Cautious",
+    "Prudent - Peculiarity",
+    "Prudent - Destroy"
+   ],
+   "answer": 1,
+   "explanation": "Only Prudent - Cautious is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0637",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Garrulous - Respect",
+    "Garrulous - Taciturn",
+    "Garrulous - Conventional",
+    "Garrulous - Depressed"
+   ],
+   "answer": 1,
+   "explanation": "Only Garrulous - Taciturn is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0638",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To turn a deaf ear - To ignore",
+    "Cut the Gordian knot - Solve a difficult problem",
+    "Let the cat out of the bag - To struggle without hope of success",
+    "Under a cloud - Under suspicion"
+   ],
+   "answer": 2,
+   "explanation": "The pair Let the cat out of the bag - To struggle without hope of success is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0639",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who has an unreasonable fear of strangers - Astronomer",
+    "A place where weapons are stored - Armoury",
+    "One who is more than one hundred years old - Centenarian",
+    "One who is between eighty and ninety years old - Octogenarian"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who has an unreasonable fear of strangers - Astronomer is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0640",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ADB - Tuberculosis",
+    "ADB - Point of Sale",
+    "ADB - Magnetic Ink Character Recognition",
+    "ADB - Asian Development Bank"
+   ],
+   "answer": 3,
+   "explanation": "Only ADB - Asian Development Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0641",
+   "question": "In which continent is Pakistan located?",
+   "options": [
+    "South America",
+    "Europe",
+    "North America",
+    "Asia"
+   ],
+   "answer": 3,
+   "explanation": "Pakistan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0642",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "26 - K",
+    "26 - As",
+    "26 - Fe",
+    "26 - Db"
+   ],
+   "answer": 2,
+   "explanation": "Only 26 - Fe is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0643",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bizarre - Beginning",
+    "Bizarre - Unavoidable",
+    "Bizarre - United",
+    "Bizarre - Strange"
+   ],
+   "answer": 3,
+   "explanation": "Only Bizarre - Strange is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0644",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Appease - Insufficient",
+    "Appease - Provoke",
+    "Appease - Clean",
+    "Appease - Stingy"
+   ],
+   "answer": 1,
+   "explanation": "Only Appease - Provoke is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0645",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
+    "To be above board - To be honest",
+    "To fight a losing battle - To make every possible effort",
+    "Over head and ears - Deeply involved"
+   ],
+   "answer": 2,
+   "explanation": "The pair To fight a losing battle - To make every possible effort is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0646",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A disease that occurs regularly in a region - Endemic",
+    "One who is between sixty and seventy years old - Sexagenarian",
+    "A person who does not take any alcoholic drink - Hermit",
+    "A person who is a source of annoyance - Nuisance"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who does not take any alcoholic drink - Hermit is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0647",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FSSAI - International Atomic Energy Agency",
+    "FSSAI - Public Distribution System",
+    "FSSAI - Central Statistics Office",
+    "FSSAI - Food Safety and Standards Authority of India"
+   ],
+   "answer": 3,
+   "explanation": "Only FSSAI - Food Safety and Standards Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0648",
+   "question": "In which continent is Mauritania located?",
+   "options": [
+    "Europe",
+    "Africa",
+    "Asia",
+    "North America"
+   ],
+   "answer": 1,
+   "explanation": "Mauritania is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0649",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "26 - Si",
+    "26 - Be",
+    "26 - Fe",
+    "26 - Pa"
+   ],
+   "answer": 2,
+   "explanation": "Only 26 - Fe is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0650",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Bizarre - Acquit",
+    "Bizarre - Strange",
+    "Bizarre - Frugal",
+    "Bizarre - Lawlessness"
+   ],
+   "answer": 1,
+   "explanation": "Only Bizarre - Strange is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0651",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Appease - Careless",
+    "Appease - Provoke",
+    "Appease - Humble",
+    "Appease - Intensify"
+   ],
+   "answer": 1,
+   "explanation": "Only Appease - Provoke is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0652",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Face the music - To win a victory",
+    "To see red - To become very angry",
+    "Through thick and thin - In good and bad times",
+    "All ears - Listening attentively"
+   ],
+   "answer": 0,
+   "explanation": "The pair Face the music - To win a victory is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0653",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A speech made to oneself when alone - Polygamy",
+    "A person who works with iron - Blacksmith",
+    "Words written on a tomb - Epitaph",
+    "Plants that live for one season - Annuals"
+   ],
+   "answer": 0,
+   "explanation": "The pair A speech made to oneself when alone - Polygamy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0654",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "FSSAI - Public Distribution System",
+    "FSSAI - Pradhan Mantri Fasal Bima Yojana",
+    "FSSAI - Food Safety and Standards Authority of India",
+    "FSSAI - Central Statistics Office"
+   ],
+   "answer": 2,
+   "explanation": "Only FSSAI - Food Safety and Standards Authority of India is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0655",
+   "question": "In which continent is Malta located?",
+   "options": [
+    "Europe",
+    "North America",
+    "South America",
+    "Asia"
+   ],
+   "answer": 0,
+   "explanation": "Malta is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0656",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "24 - Cr",
+    "24 - Mn",
+    "24 - Ti",
+    "24 - Pr"
+   ],
+   "answer": 0,
+   "explanation": "Only 24 - Cr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0657",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Futile - Useless",
+    "Futile - Draw out",
+    "Futile - Flexible",
+    "Futile - Showy"
+   ],
+   "answer": 0,
+   "explanation": "Only Futile - Useless is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0658",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ubiquitous - Bold",
+    "Ubiquitous - Rare",
+    "Ubiquitous - Open",
+    "Ubiquitous - Prosperity"
+   ],
+   "answer": 1,
+   "explanation": "Only Ubiquitous - Rare is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0659",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Feather one's nest - Make money selfishly",
+    "Hand in glove - In close partnership",
+    "To wash one's dirty linen in public - Take a subordinate role",
+    "Bed of roses - A comfortable situation"
+   ],
+   "answer": 2,
+   "explanation": "The pair To wash one's dirty linen in public - Take a subordinate role is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0660",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who is present everywhere - Teetotaller",
+    "A place where animals are kept - Zoo",
+    "Words written on a tomb - Epitaph",
+    "A place of perfect happiness - Utopia"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who is present everywhere - Teetotaller is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0661",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICU - Sashastra Seema Bal",
+    "ICU - Intensive Care Unit",
+    "ICU - National Stock Exchange",
+    "ICU - Jan Dhan, Aadhaar and Mobile"
+   ],
+   "answer": 1,
+   "explanation": "Only ICU - Intensive Care Unit is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0662",
+   "question": "In which continent is Mexico located?",
+   "options": [
+    "Asia",
+    "North America",
+    "Africa",
+    "Europe"
+   ],
+   "answer": 1,
+   "explanation": "Mexico is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0663",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "24 - Lv",
+    "24 - N",
+    "24 - Sb",
+    "24 - Cr"
+   ],
+   "answer": 3,
+   "explanation": "Only 24 - Cr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0664",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Futile - Embodiment",
+    "Futile - Burdensome",
+    "Futile - Useless",
+    "Futile - Implied"
+   ],
+   "answer": 2,
+   "explanation": "Only Futile - Useless is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0665",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ubiquitous - Order",
+    "Ubiquitous - Rare",
+    "Ubiquitous - Significant",
+    "Ubiquitous - Strengthen"
+   ],
+   "answer": 1,
+   "explanation": "Only Ubiquitous - Rare is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0666",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Bring to book - Punish",
+    "At sixes and sevens - In disorder",
+    "All in all - Most important",
+    "Spill the beans - Apologise humbly"
+   ],
+   "answer": 3,
+   "explanation": "The pair Spill the beans - Apologise humbly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0667",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies plants - Botanist",
+    "Animals that eat plants and flesh - Omnivores",
+    "Excessive love for one's own country - Pessimist",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 2,
+   "explanation": "The pair Excessive love for one's own country - Pessimist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0668",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ICU - Intensive Care Unit",
+    "ICU - Commission for Agricultural Costs and Prices",
+    "ICU - United Nations Development Programme",
+    "ICU - Jan Dhan, Aadhaar and Mobile"
+   ],
+   "answer": 0,
+   "explanation": "Only ICU - Intensive Care Unit is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0669",
+   "question": "In which continent is Albania located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "North America"
+   ],
+   "answer": 1,
+   "explanation": "Albania is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0670",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "44 - F",
+    "44 - Ru",
+    "44 - Ge",
+    "44 - P"
+   ],
+   "answer": 1,
+   "explanation": "Only 44 - Ru is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0671",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adamant - Uniform",
+    "Adamant - Reject",
+    "Adamant - Stubborn",
+    "Adamant - Gap"
+   ],
+   "answer": 2,
+   "explanation": "Only Adamant - Stubborn is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0672",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Cordial - Active",
+    "Cordial - Secure",
+    "Cordial - Hostile",
+    "Cordial - Independent"
+   ],
+   "answer": 2,
+   "explanation": "Only Cordial - Hostile is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0673",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A storm in a teacup - Something easily understood",
+    "Under a cloud - Under suspicion",
+    "Bed of roses - A comfortable situation",
+    "Rest on one's laurels - Be satisfied with past achievements"
+   ],
+   "answer": 0,
+   "explanation": "The pair A storm in a teacup - Something easily understood is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0674",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Government by one person with absolute power - Autocracy",
+    "Animals that live in groups - Gregarious",
+    "Plants that live for many years - Biographer",
+    "Something that is very obvious - Manifest"
+   ],
+   "answer": 2,
+   "explanation": "The pair Plants that live for many years - Biographer is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0675",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MSP - Bhabha Atomic Research Centre",
+    "MSP - Minimum Support Price",
+    "MSP - Group of Twenty major economies",
+    "MSP - Closed Circuit Television"
+   ],
+   "answer": 1,
+   "explanation": "Only MSP - Minimum Support Price is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0676",
+   "question": "In which continent is Liberia located?",
+   "options": [
+    "Oceania",
+    "Africa",
+    "Asia",
+    "North America"
+   ],
+   "answer": 1,
+   "explanation": "Liberia is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0677",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "44 - U",
+    "44 - Ru",
+    "44 - Lr",
+    "44 - Zr"
+   ],
+   "answer": 1,
+   "explanation": "Only 44 - Ru is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0678",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Adamant - Waver",
+    "Adamant - Stubborn",
+    "Adamant - Vague",
+    "Adamant - Irritable"
+   ],
+   "answer": 1,
+   "explanation": "Only Adamant - Stubborn is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0679",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Cordial - Satisfied",
+    "Cordial - Careless",
+    "Cordial - Familiar",
+    "Cordial - Hostile"
+   ],
+   "answer": 3,
+   "explanation": "Only Cordial - Hostile is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0680",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To show the door - To ask someone to leave",
+    "Achilles' heel - To win a victory",
+    "A hot potato - A controversial issue",
+    "Carry coals to Newcastle - Do a pointless thing"
+   ],
+   "answer": 1,
+   "explanation": "The pair Achilles' heel - To win a victory is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0681",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place of perfect happiness - Apiary",
+    "A person who is an expert in a field - Connoisseur",
+    "A speech made without preparation - Extempore",
+    "Plants that live for one season - Annuals"
+   ],
+   "answer": 0,
+   "explanation": "The pair A place of perfect happiness - Apiary is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0682",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "MSP - Association of South East Asian Nations",
+    "MSP - Computed Tomography",
+    "MSP - Minimum Support Price",
+    "MSP - Indian Premier League"
+   ],
+   "answer": 2,
+   "explanation": "Only MSP - Minimum Support Price is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0683",
+   "question": "In which continent is Saudi Arabia located?",
+   "options": [
+    "Africa",
+    "Asia",
+    "South America",
+    "Europe"
+   ],
+   "answer": 1,
+   "explanation": "Saudi Arabia is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0684",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "15 - P",
+    "15 - Be",
+    "15 - Gd",
+    "15 - Ag"
+   ],
+   "answer": 0,
+   "explanation": "Only 15 - P is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0685",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Trivial - Meticulous",
+    "Trivial - Generous",
+    "Trivial - Insignificant",
+    "Trivial - Equivalent"
+   ],
+   "answer": 2,
+   "explanation": "Only Trivial - Insignificant is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0686",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Opulent - Fearful",
+    "Opulent - Reasonable",
+    "Opulent - Poor",
+    "Opulent - Stabilise"
+   ],
+   "answer": 2,
+   "explanation": "Only Opulent - Poor is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0687",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "On cloud nine - Extremely happy",
+    "Tall talk - Help in a difficult period",
+    "To go back on one's word - To break a promise",
+    "To cool one's heels - To be kept waiting"
+   ],
+   "answer": 1,
+   "explanation": "The pair Tall talk - Help in a difficult period is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0688",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who believes in the existence of God - Theist",
+    "A strong dislike for foreigners - Xenophobia",
+    "One who studies languages - Optimist",
+    "Government by the people - Democracy"
+   ],
+   "answer": 2,
+   "explanation": "The pair One who studies languages - Optimist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0689",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GDP - Central Teacher Eligibility Test",
+    "GDP - Comptroller and Auditor General",
+    "GDP - Gross Domestic Product",
+    "GDP - Navigation with Indian Constellation"
+   ],
+   "answer": 2,
+   "explanation": "Only GDP - Gross Domestic Product is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0690",
+   "question": "In which continent is Netherlands located?",
+   "options": [
+    "Europe",
+    "Asia",
+    "Africa",
+    "Oceania"
+   ],
+   "answer": 0,
+   "explanation": "Netherlands is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0691",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "15 - P",
+    "15 - Cl",
+    "15 - V",
+    "15 - Fr"
+   ],
+   "answer": 0,
+   "explanation": "Only 15 - P is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0692",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Trivial - Insignificant",
+    "Trivial - Shy",
+    "Trivial - Skill",
+    "Trivial - Strange"
+   ],
+   "answer": 0,
+   "explanation": "Only Trivial - Insignificant is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0693",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Opulent - Wealthy",
+    "Opulent - Poor",
+    "Opulent - Secondary",
+    "Opulent - Bold"
+   ],
+   "answer": 1,
+   "explanation": "Only Opulent - Poor is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0694",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To bell the cat - To take the risk",
+    "Have an axe to grind - Have a selfish motive",
+    "Cold shoulder - Thirteen",
+    "Dragging one's feet - Deliberately delaying"
+   ],
+   "answer": 2,
+   "explanation": "The pair Cold shoulder - Thirteen is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0695",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A person who has just started learning something - Beginner",
+    "One who is not sure about God's existence - Antidote",
+    "One who knows everything - Omniscient",
+    "One who cannot read or write - Illiterate"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who is not sure about God's existence - Antidote is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0696",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GDP - Magnetic Resonance Imaging",
+    "GDP - Electromotive Force",
+    "GDP - Common Law Admission Test",
+    "GDP - Gross Domestic Product"
+   ],
+   "answer": 3,
+   "explanation": "Only GDP - Gross Domestic Product is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0697",
+   "question": "In which continent is Costa Rica located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "North America",
+    "Oceania"
+   ],
+   "answer": 2,
+   "explanation": "Costa Rica is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0698",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "56 - Ar",
+    "56 - Rg",
+    "56 - Ba",
+    "56 - At"
+   ],
+   "answer": 2,
+   "explanation": "Only 56 - Ba is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0699",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Negligible - Shortness",
+    "Negligible - Strict",
+    "Negligible - Fluent",
+    "Negligible - Insignificant"
+   ],
+   "answer": 3,
+   "explanation": "Only Negligible - Insignificant is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0700",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Brevity - Fearful",
+    "Brevity - Respected",
+    "Brevity - Lenient",
+    "Brevity - Length"
+   ],
+   "answer": 3,
+   "explanation": "Only Brevity - Length is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0701",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Harp on the same string - Repeat the same point",
+    "To wash one's dirty linen in public - To discuss private matters openly",
+    "Every inch - Completely",
+    "To give a piece of one's mind - To reverse the proper order"
+   ],
+   "answer": 3,
+   "explanation": "The pair To give a piece of one's mind - To reverse the proper order is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0702",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the weather - Meteorologist",
+    "One who studies animals - Zoologist",
+    "A place where birds are kept - Polygamy",
+    "A disease that spreads by contact - Contagious"
+   ],
+   "answer": 2,
+   "explanation": "The pair A place where birds are kept - Polygamy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0703",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WHO - National Investigation Agency",
+    "WHO - World Health Organization",
+    "WHO - Enforcement Directorate",
+    "WHO - Intelligence Bureau"
+   ],
+   "answer": 1,
+   "explanation": "Only WHO - World Health Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0704",
+   "question": "In which continent is Brunei located?",
+   "options": [
+    "Oceania",
+    "North America",
+    "Asia",
+    "Africa"
+   ],
+   "answer": 2,
+   "explanation": "Brunei is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0705",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "56 - Tc",
+    "56 - Ba",
+    "56 - Bh",
+    "56 - Mc"
+   ],
+   "answer": 1,
+   "explanation": "Only 56 - Ba is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0706",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Negligible - Invent",
+    "Negligible - Friendly",
+    "Negligible - Dilemma",
+    "Negligible - Insignificant"
+   ],
+   "answer": 3,
+   "explanation": "Only Negligible - Insignificant is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0707",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Brevity - Modern",
+    "Brevity - Careless",
+    "Brevity - Length",
+    "Brevity - Concise"
+   ],
+   "answer": 2,
+   "explanation": "Only Brevity - Length is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0708",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "At daggers drawn - In bitter enmity",
+    "Poke one's nose - Absence without permission",
+    "Blow one's own trumpet - Praise oneself",
+    "Herculean task - A very difficult task"
+   ],
+   "answer": 1,
+   "explanation": "The pair Poke one's nose - Absence without permission is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0709",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where birds are kept - Aviary",
+    "One who is more than one hundred years old - Abstruse",
+    "Something that is difficult to understand - Abstruse",
+    "One who does not care about food or comfort - Ascetic"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who is more than one hundred years old - Abstruse is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0710",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WHO - National Defence Academy",
+    "WHO - World Health Organization",
+    "WHO - Joint Entrance Examination",
+    "WHO - Central Bureau of Investigation"
+   ],
+   "answer": 1,
+   "explanation": "Only WHO - World Health Organization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0711",
+   "question": "In which continent is Spain located?",
+   "options": [
+    "North America",
+    "South America",
+    "Africa",
+    "Europe"
+   ],
+   "answer": 3,
+   "explanation": "Spain is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0712",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "3 - Tc",
+    "3 - Li",
+    "3 - Fe",
+    "3 - Co"
+   ],
+   "answer": 1,
+   "explanation": "Only 3 - Li is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0713",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tenacious - Self-satisfied",
+    "Tenacious - Frivolous",
+    "Tenacious - Persistent",
+    "Tenacious - Inactive"
+   ],
+   "answer": 2,
+   "explanation": "Only Tenacious - Persistent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0714",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Serene - Luxurious",
+    "Serene - Truth",
+    "Serene - Secure",
+    "Serene - Turbulent"
+   ],
+   "answer": 3,
+   "explanation": "Only Serene - Turbulent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0715",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Rule the roost - Be the dominant person",
+    "A chip on the shoulder - A feeling of resentment",
+    "Storm in a teacup - Great excitement over trifles",
+    "Fly in the face of - Under suspicion"
+   ],
+   "answer": 3,
+   "explanation": "The pair Fly in the face of - Under suspicion is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0716",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the origin of words - Xenophobic",
+    "One who loves books - Bibliophile",
+    "A long speech by one person in a group - Monologue",
+    "A person who sells flowers - Florist"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who studies the origin of words - Xenophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0717",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RRB (Railways) - Railway Recruitment Board",
+    "RRB (Railways) - Insolvency and Bankruptcy Code",
+    "RRB (Railways) - Foreign Direct Investment",
+    "RRB (Railways) - Public Distribution System"
+   ],
+   "answer": 0,
+   "explanation": "Only RRB (Railways) - Railway Recruitment Board is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0718",
+   "question": "In which continent is Cuba located?",
+   "options": [
+    "North America",
+    "Europe",
+    "Africa",
+    "Asia"
+   ],
+   "answer": 0,
+   "explanation": "Cuba is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0719",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "3 - Ra",
+    "3 - Cm",
+    "3 - Li",
+    "3 - Zn"
+   ],
+   "answer": 2,
+   "explanation": "Only 3 - Li is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0720",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Tenacious - Persistent",
+    "Tenacious - Calm",
+    "Tenacious - Deceitful",
+    "Tenacious - Reprimand"
+   ],
+   "answer": 0,
+   "explanation": "Only Tenacious - Persistent is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0721",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Serene - Evasive",
+    "Serene - Turbulent",
+    "Serene - Unruly",
+    "Serene - Reckless"
+   ],
+   "answer": 1,
+   "explanation": "Only Serene - Turbulent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0722",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Without beating about the bush - Without wasting words",
+    "Rest on one's laurels - To be secretly amused",
+    "Carry coals to Newcastle - Do a pointless thing",
+    "Make a clean breast of - Confess fully"
+   ],
+   "answer": 1,
+   "explanation": "The pair Rest on one's laurels - To be secretly amused is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0723",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the human mind - Psychologist",
+    "One who is always hopeful - Claustrophobic",
+    "A life story written by oneself - Autobiography",
+    "A person who mends clothes - Tailor"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who is always hopeful - Claustrophobic is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0724",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "RRB (Railways) - European Space Agency",
+    "RRB (Railways) - National Aeronautics and Space Administration",
+    "RRB (Railways) - Railway Recruitment Board",
+    "RRB (Railways) - International Securities Identification Number"
+   ],
+   "answer": 2,
+   "explanation": "Only RRB (Railways) - Railway Recruitment Board is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0725",
+   "question": "In which continent is Belgium located?",
+   "options": [
+    "Europe",
+    "Asia",
+    "Africa",
+    "Oceania"
+   ],
+   "answer": 0,
+   "explanation": "Belgium is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0726",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "73 - Na",
+    "73 - Ta",
+    "73 - Sm",
+    "73 - Br"
+   ],
+   "answer": 1,
+   "explanation": "Only 73 - Ta is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0727",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Nefarious - Supreme",
+    "Nefarious - Justify",
+    "Nefarious - Dreadful",
+    "Nefarious - Wicked"
+   ],
+   "answer": 3,
+   "explanation": "Only Nefarious - Wicked is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0728",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Recalcitrant - Unscrupulous",
+    "Recalcitrant - Careless",
+    "Recalcitrant - Obedient",
+    "Recalcitrant - Respect"
+   ],
+   "answer": 2,
+   "explanation": "Only Recalcitrant - Obedient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0729",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "All ears - Listening attentively",
+    "A snake in the grass - A hidden enemy",
+    "In the teeth of - Die while working",
+    "Dragging one's feet - Deliberately delaying"
+   ],
+   "answer": 2,
+   "explanation": "The pair In the teeth of - Die while working is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0730",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where dead bodies are kept - Mortuary",
+    "One who cannot be avoided - Illiterate",
+    "An imaginary place where everything is bad - Dystopia",
+    "A long speech by one person in a group - Monologue"
+   ],
+   "answer": 1,
+   "explanation": "The pair One who cannot be avoided - Illiterate is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0731",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AICTE - Micro, Small and Medium Enterprises",
+    "AICTE - All India Council for Technical Education",
+    "AICTE - Pradhan Mantri Jan Dhan Yojana",
+    "AICTE - United Nations Educational, Scientific and Cultural Organization"
+   ],
+   "answer": 1,
+   "explanation": "Only AICTE - All India Council for Technical Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0732",
+   "question": "In which continent is Croatia located?",
+   "options": [
+    "Europe",
+    "North America",
+    "Asia",
+    "Africa"
+   ],
+   "answer": 0,
+   "explanation": "Croatia is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0733",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "73 - Kr",
+    "73 - Ta",
+    "73 - Fr",
+    "73 - Ba"
+   ],
+   "answer": 1,
+   "explanation": "Only 73 - Ta is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0734",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Nefarious - Flatterer",
+    "Nefarious - Respected",
+    "Nefarious - Compassionate",
+    "Nefarious - Wicked"
+   ],
+   "answer": 3,
+   "explanation": "Only Nefarious - Wicked is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0735",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Recalcitrant - Obedient",
+    "Recalcitrant - Rare",
+    "Recalcitrant - Confident",
+    "Recalcitrant - Liking"
+   ],
+   "answer": 0,
+   "explanation": "Only Recalcitrant - Obedient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0736",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Face the music - Bear the consequences",
+    "To give a piece of one's mind - To rebuke frankly",
+    "Hang fire - Remain undecided",
+    "To be at loggerheads - A person of no substance"
+   ],
+   "answer": 3,
+   "explanation": "The pair To be at loggerheads - A person of no substance is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0737",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A medicine that counteracts a poison - Guide",
+    "One who has an unreasonable fear of strangers - Xenophobic",
+    "One who has an unreasonable fear of heights - Acrophobic",
+    "Government by a small group of people - Oligarchy"
+   ],
+   "answer": 0,
+   "explanation": "The pair A medicine that counteracts a poison - Guide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0738",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "AICTE - National Investigation Agency",
+    "AICTE - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "AICTE - Food and Agriculture Organization",
+    "AICTE - All India Council for Technical Education"
+   ],
+   "answer": 3,
+   "explanation": "Only AICTE - All India Council for Technical Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0739",
+   "question": "In which continent is Mauritius located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "North America",
+    "Africa"
+   ],
+   "answer": 3,
+   "explanation": "Mauritius is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0740",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "69 - Tm",
+    "69 - Es",
+    "69 - Hf",
+    "69 - Os"
+   ],
+   "answer": 0,
+   "explanation": "Only 69 - Tm is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0741",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deficient - Sluggish",
+    "Deficient - Lacking",
+    "Deficient - Fake",
+    "Deficient - Vague"
+   ],
+   "answer": 1,
+   "explanation": "Only Deficient - Lacking is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0742",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fickle - Manifest",
+    "Fickle - Aggravate",
+    "Fickle - Foolish",
+    "Fickle - Constant"
+   ],
+   "answer": 3,
+   "explanation": "Only Fickle - Constant is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0743",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A dark horse - Keep away from",
+    "Burn the midnight oil - Study or work late into the night",
+    "Kick the bucket - Die",
+    "Up to the mark - Of the required standard"
+   ],
+   "answer": 0,
+   "explanation": "The pair A dark horse - Keep away from is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0744",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Excessive love for one's own country - Chauvinism",
+    "A person who writes books - Author",
+    "One who believes in the existence of God - Theist",
+    "A life story written by another person - Synonyms"
+   ],
+   "answer": 3,
+   "explanation": "The pair A life story written by another person - Synonyms is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0745",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NDB - New Development Bank",
+    "NDB - South Asian Association for Regional Cooperation",
+    "NDB - Permanent Account Number",
+    "NDB - Pradhan Mantri Jan Arogya Yojana"
+   ],
+   "answer": 0,
+   "explanation": "Only NDB - New Development Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0746",
+   "question": "In which continent is Colombia located?",
+   "options": [
+    "Europe",
+    "Oceania",
+    "South America",
+    "Africa"
+   ],
+   "answer": 2,
+   "explanation": "Colombia is located in South America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0747",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "69 - Si",
+    "69 - Tb",
+    "69 - Sg",
+    "69 - Tm"
+   ],
+   "answer": 3,
+   "explanation": "Only 69 - Tm is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0748",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Deficient - Lacking",
+    "Deficient - Unmanageable",
+    "Deficient - Weaken",
+    "Deficient - Thin"
+   ],
+   "answer": 0,
+   "explanation": "Only Deficient - Lacking is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0749",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fickle - Polite",
+    "Fickle - Constant",
+    "Fickle - Unrepentant",
+    "Fickle - Insufficient"
+   ],
+   "answer": 1,
+   "explanation": "Only Fickle - Constant is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0750",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Odds and ends - Miscellaneous items",
+    "Tide over - Help in a difficult period",
+    "Rain cats and dogs - Rain heavily",
+    "Burn one's boats - Exaggerated speech"
+   ],
+   "answer": 3,
+   "explanation": "The pair Burn one's boats - Exaggerated speech is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0751",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where bees are kept - Apiary",
+    "A person who works with iron - Psychologist",
+    "Something that is very obvious - Manifest",
+    "One who is more than one hundred years old - Centenarian"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who works with iron - Psychologist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0752",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NDB - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "NDB - United Nations Environment Programme",
+    "NDB - Research and Analysis Wing",
+    "NDB - New Development Bank"
+   ],
+   "answer": 3,
+   "explanation": "Only NDB - New Development Bank is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0753",
+   "question": "In which continent is Ukraine located?",
+   "options": [
+    "North America",
+    "Europe",
+    "Africa",
+    "South America"
+   ],
+   "answer": 1,
+   "explanation": "Ukraine is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0754",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "83 - Lr",
+    "83 - Sg",
+    "83 - Sn",
+    "83 - Bi"
+   ],
+   "answer": 3,
+   "explanation": "Only 83 - Bi is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0755",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vengeance - Weaken",
+    "Vengeance - Revenge",
+    "Vengeance - Prudent",
+    "Vengeance - Obvious"
+   ],
+   "answer": 1,
+   "explanation": "Only Vengeance - Revenge is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0756",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fallacy - Significant",
+    "Fallacy - Neglect",
+    "Fallacy - Hostile",
+    "Fallacy - Truth"
+   ],
+   "answer": 3,
+   "explanation": "Only Fallacy - Truth is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0757",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A wolf in sheep's clothing - A dangerous person pretending to be harmless",
+    "Break the ice - Begin a conversation",
+    "All in all - A cause of quarrel",
+    "In hot water - In trouble"
+   ],
+   "answer": 2,
+   "explanation": "The pair All in all - A cause of quarrel is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0758",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where ships are repaired - Oligarchy",
+    "A person who abstains from eating meat - Vegetarian",
+    "One who studies animals - Zoologist",
+    "A place where birds are kept - Aviary"
+   ],
+   "answer": 0,
+   "explanation": "The pair A place where ships are repaired - Oligarchy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0759",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WWF - Study Webs of Active Learning for Young Aspiring Minds",
+    "WWF - Public Private Partnership",
+    "WWF - World Wide Fund for Nature",
+    "WWF - Indian Premier League"
+   ],
+   "answer": 2,
+   "explanation": "Only WWF - World Wide Fund for Nature is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0760",
+   "question": "In which continent is Portugal located?",
+   "options": [
+    "Oceania",
+    "Africa",
+    "Asia",
+    "Europe"
+   ],
+   "answer": 3,
+   "explanation": "Portugal is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0761",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "83 - Db",
+    "83 - Yb",
+    "83 - Bi",
+    "83 - Au"
+   ],
+   "answer": 2,
+   "explanation": "Only 83 - Bi is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0762",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Vengeance - Unmanageable",
+    "Vengeance - Revenge",
+    "Vengeance - Mystery",
+    "Vengeance - Risky"
+   ],
+   "answer": 1,
+   "explanation": "Only Vengeance - Revenge is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0763",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fallacy - Truth",
+    "Fallacy - Intensify",
+    "Fallacy - Stabilise",
+    "Fallacy - Inarticulate"
+   ],
+   "answer": 0,
+   "explanation": "Only Fallacy - Truth is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0764",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Left-handed compliment - An ambiguous compliment",
+    "Read between the lines - Understand the hidden meaning",
+    "Give the devil his due - Acknowledge a rival's merits",
+    "A red letter day - Reveal secret information"
+   ],
+   "answer": 3,
+   "explanation": "The pair A red letter day - Reveal secret information is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0765",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "An examination of a dead body - Post-mortem",
+    "A person who repairs shoes - Recluse",
+    "One who has an unreasonable fear of water - Hydrophobic",
+    "A word formed from the initial letters of other words - Acronym"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who repairs shoes - Recluse is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0766",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "WWF - Employee Stock Option Plan",
+    "WWF - World Wide Fund for Nature",
+    "WWF - Pradhan Mantri Kisan Samman Nidhi",
+    "WWF - International Civil Aviation Organization"
+   ],
+   "answer": 1,
+   "explanation": "Only WWF - World Wide Fund for Nature is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0767",
+   "question": "In which continent is Iraq located?",
+   "options": [
+    "South America",
+    "Europe",
+    "Oceania",
+    "Asia"
+   ],
+   "answer": 3,
+   "explanation": "Iraq is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0768",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "64 - Gd",
+    "64 - In",
+    "64 - Fe",
+    "64 - Mo"
+   ],
+   "answer": 0,
+   "explanation": "Only 64 - Gd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0769",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prominent - Harmless",
+    "Prominent - Wandering",
+    "Prominent - Shy",
+    "Prominent - Conspicuous"
+   ],
+   "answer": 3,
+   "explanation": "Only Prominent - Conspicuous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0770",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Meticulous - Stable",
+    "Meticulous - Obedient",
+    "Meticulous - Careless",
+    "Meticulous - Barren"
+   ],
+   "answer": 2,
+   "explanation": "Only Meticulous - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0771",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ride roughshod - A short-lived sensation",
+    "Get the sack - Be dismissed from a job",
+    "A blessing in disguise - Something that seems bad but turns out to be good",
+    "Cat's paw - A person used by another"
+   ],
+   "answer": 0,
+   "explanation": "The pair Ride roughshod - A short-lived sensation is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0772",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who hates mankind - Misanthrope",
+    "A place where bees are kept - Somniloquist",
+    "One who lives a simple life without possessions - Recluse",
+    "A long speech by one person in a group - Monologue"
+   ],
+   "answer": 1,
+   "explanation": "The pair A place where bees are kept - Somniloquist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0773",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CBSE - Bureau of Indian Standards",
+    "CBSE - National Eligibility cum Entrance Test",
+    "CBSE - Central Board of Secondary Education",
+    "CBSE - International Committee of the Red Cross"
+   ],
+   "answer": 2,
+   "explanation": "Only CBSE - Central Board of Secondary Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0774",
+   "question": "In which continent is Paraguay located?",
+   "options": [
+    "Africa",
+    "Europe",
+    "Asia",
+    "South America"
+   ],
+   "answer": 3,
+   "explanation": "Paraguay is located in South America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0775",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "64 - Fl",
+    "64 - Gd",
+    "64 - B",
+    "64 - Fr"
+   ],
+   "answer": 1,
+   "explanation": "Only 64 - Gd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0776",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Prominent - Conspicuous",
+    "Prominent - Self-satisfied",
+    "Prominent - Strange",
+    "Prominent - Increase"
+   ],
+   "answer": 0,
+   "explanation": "Only Prominent - Conspicuous is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0777",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Meticulous - Birth",
+    "Meticulous - Careless",
+    "Meticulous - Verbose",
+    "Meticulous - Poor"
+   ],
+   "answer": 1,
+   "explanation": "Only Meticulous - Careless is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0778",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Beat about the bush - Talk without coming to the point",
+    "A bolt from the blue - An unexpected event",
+    "Kith and kin - Relatives",
+    "Eat humble pie - Gain an advantage secretly"
+   ],
+   "answer": 3,
+   "explanation": "The pair Eat humble pie - Gain an advantage secretly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0779",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Government by the people - Abstruse",
+    "A life story written by oneself - Autobiography",
+    "Words with opposite meanings - Antonyms",
+    "A person who has just started learning something - Beginner"
+   ],
+   "answer": 0,
+   "explanation": "The pair Government by the people - Abstruse is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0780",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CBSE - Central Board of Secondary Education",
+    "CBSE - Union Public Service Commission",
+    "CBSE - World Health Organization",
+    "CBSE - Food and Agriculture Organization"
+   ],
+   "answer": 0,
+   "explanation": "Only CBSE - Central Board of Secondary Education is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0781",
+   "question": "In which continent is Thailand located?",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "Oceania"
+   ],
+   "answer": 1,
+   "explanation": "Thailand is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0782",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "67 - Cd",
+    "67 - Ho",
+    "67 - Kr",
+    "67 - Po"
+   ],
+   "answer": 1,
+   "explanation": "Only 67 - Ho is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0783",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discern - Perceive",
+    "Discern - Flexible",
+    "Discern - Deep respect",
+    "Discern - Hide"
+   ],
+   "answer": 0,
+   "explanation": "Only Discern - Perceive is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0784",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ambiguous - Clear",
+    "Ambiguous - Stable",
+    "Ambiguous - Enthusiasm",
+    "Ambiguous - Counterfeit"
+   ],
+   "answer": 0,
+   "explanation": "Only Ambiguous - Clear is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0785",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Dodge the issue - Avoid the main point",
+    "A close-fisted person - A miser",
+    "Find fault with - At the last moment",
+    "Play second fiddle - Take a subordinate role"
+   ],
+   "answer": 2,
+   "explanation": "The pair Find fault with - At the last moment is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0786",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Words with the same meaning - Synonyms",
+    "One who knows everything - Omniscient",
+    "One who never makes a mistake - Infallible",
+    "The murder of one's brother - Herbivores"
+   ],
+   "answer": 3,
+   "explanation": "The pair The murder of one's brother - Herbivores is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0787",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NCC - World Wide Fund for Nature",
+    "NCC - Insurance Regulatory and Development Authority of India",
+    "NCC - National Cadet Corps",
+    "NCC - Alternating Current"
+   ],
+   "answer": 2,
+   "explanation": "Only NCC - National Cadet Corps is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0788",
+   "question": "In which continent is Andorra located?",
+   "options": [
+    "North America",
+    "Africa",
+    "Asia",
+    "Europe"
+   ],
+   "answer": 3,
+   "explanation": "Andorra is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0789",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "67 - Hg",
+    "67 - Zr",
+    "67 - Ho",
+    "67 - Cs"
+   ],
+   "answer": 2,
+   "explanation": "Only 67 - Ho is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0790",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Discern - Opinionated",
+    "Discern - Talkative",
+    "Discern - Perceive",
+    "Discern - Glaring"
+   ],
+   "answer": 2,
+   "explanation": "Only Discern - Perceive is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0791",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Ambiguous - Sincerity",
+    "Ambiguous - Constant",
+    "Ambiguous - Flexible",
+    "Ambiguous - Clear"
+   ],
+   "answer": 3,
+   "explanation": "Only Ambiguous - Clear is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0792",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Pull one's socks up - Make an effort to improve",
+    "With flying colours - With great success",
+    "Die in harness - Die while working",
+    "To take the bull by the horns - Reveal a secret"
+   ],
+   "answer": 3,
+   "explanation": "The pair To take the bull by the horns - Reveal a secret is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0793",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is no longer in use - Obsolete",
+    "A disease that spreads over a large area - Epidemic",
+    "A long speech by one person in a group - Monologue",
+    "The practice of having many wives - Anarchy"
+   ],
+   "answer": 3,
+   "explanation": "The pair The practice of having many wives - Anarchy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0794",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NCC - National Cadet Corps",
+    "NCC - Atal Pension Yojana",
+    "NCC - National Service Scheme",
+    "NCC - Asian Infrastructure Investment Bank"
+   ],
+   "answer": 0,
+   "explanation": "Only NCC - National Cadet Corps is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0795",
+   "question": "In which continent is Tajikistan located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "South America"
+   ],
+   "answer": 0,
+   "explanation": "Tajikistan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0796",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "46 - Pr",
+    "46 - Y",
+    "46 - Pd",
+    "46 - Hf"
+   ],
+   "answer": 2,
+   "explanation": "Only 46 - Pd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0797",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Perpetual - Everlasting",
+    "Perpetual - Disprove",
+    "Perpetual - Thrifty",
+    "Perpetual - Belittle"
+   ],
+   "answer": 0,
+   "explanation": "Only Perpetual - Everlasting is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0798",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rigorous - Polite",
+    "Rigorous - Lenient",
+    "Rigorous - Cowardly",
+    "Rigorous - Significant"
+   ],
+   "answer": 1,
+   "explanation": "Only Rigorous - Lenient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0799",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Harp on the same string - Repeat the same point",
+    "Get down to brass tacks - Come to the essential point",
+    "End in smoke - Come to nothing",
+    "Go to the dogs - Under suspicion"
+   ],
+   "answer": 3,
+   "explanation": "The pair Go to the dogs - Under suspicion is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0800",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
     "Something that cannot be eaten - Inedible",
-    "A place where fishes are kept - Aquarium",
-    "A word formed from the initial letters of other words - Acronym",
-    "One who studies languages - Omnivores"
+    "Something that is no longer in use - Obsolete",
+    "A person who guides tourists - Biennials",
+    "One who cannot read or write - Illiterate"
+   ],
+   "answer": 2,
+   "explanation": "The pair A person who guides tourists - Biennials is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0801",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ISO - International Organization for Standardization",
+    "ISO - Central Board of Secondary Education",
+    "ISO - Magnetic Resonance Imaging",
+    "ISO - Intensive Care Unit"
+   ],
+   "answer": 0,
+   "explanation": "Only ISO - International Organization for Standardization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0802",
+   "question": "In which continent is Afghanistan located?",
+   "options": [
+    "South America",
+    "Asia",
+    "Europe",
+    "Africa"
+   ],
+   "answer": 1,
+   "explanation": "Afghanistan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0803",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "46 - B",
+    "46 - In",
+    "46 - Zn",
+    "46 - Pd"
    ],
    "answer": 3,
-   "explanation": "The pair One who studies languages - Omnivores is not correctly matched.",
+   "explanation": "Only 46 - Pd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0804",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Perpetual - Everlasting",
+    "Perpetual - Acquit",
+    "Perpetual - Patience",
+    "Perpetual - Reduce"
+   ],
+   "answer": 0,
+   "explanation": "Only Perpetual - Everlasting is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0805",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rigorous - Rare",
+    "Rigorous - Agony",
+    "Rigorous - Retain",
+    "Rigorous - Lenient"
+   ],
+   "answer": 3,
+   "explanation": "Only Rigorous - Lenient is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0806",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Upset the apple cart - Spoil a plan",
+    "Every inch - Completely",
+    "Fair-weather friend - To retract one's statement",
+    "A snake in the grass - A hidden enemy"
+   ],
+   "answer": 2,
+   "explanation": "The pair Fair-weather friend - To retract one's statement is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0807",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who cannot be heard - Inaudible",
+    "A place where animals are kept - Cannibal",
+    "The killing of a whole race of people - Genocide",
+    "A person who works with gold - Goldsmith"
+   ],
+   "answer": 1,
+   "explanation": "The pair A place where animals are kept - Cannibal is not correctly matched.",
    "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0808",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ISO - International Organization for Standardization",
+    "ISO - Central Vigilance Commission",
+    "ISO - Personal Identification Number",
+    "ISO - National Defence Academy"
+   ],
+   "answer": 0,
+   "explanation": "Only ISO - International Organization for Standardization is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0809",
+   "question": "In which continent is Kazakhstan located?",
+   "options": [
+    "Africa",
+    "Europe",
+    "Oceania",
+    "Asia"
+   ],
+   "answer": 3,
+   "explanation": "Kazakhstan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0810",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "29 - Ne",
+    "29 - Ge",
+    "29 - Tb",
+    "29 - Cu"
+   ],
+   "answer": 3,
+   "explanation": "Only 29 - Cu is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0811",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hamper - Failure",
+    "Hamper - Inborn",
+    "Hamper - Hinder",
+    "Hamper - Glaring"
+   ],
+   "answer": 2,
+   "explanation": "Only Hamper - Hinder is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0812",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Foment - Suppress",
+    "Foment - Permanent",
+    "Foment - Essential",
+    "Foment - Provoke"
+   ],
+   "answer": 0,
+   "explanation": "Only Foment - Suppress is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0813",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Fall flat - Fail to have the intended effect",
+    "At daggers drawn - In bitter enmity",
+    "Once in a blue moon - Laugh secretly",
+    "Lose one's head - Lose self-control"
+   ],
+   "answer": 2,
+   "explanation": "The pair Once in a blue moon - Laugh secretly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0814",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where medicines are prepared - Regicide",
+    "A person who is an expert in a field - Connoisseur",
+    "A place where ships are repaired - Dockyard",
+    "A substance that destroys germs - Disinfectant"
+   ],
+   "answer": 0,
+   "explanation": "The pair A place where medicines are prepared - Regicide is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0815",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ECG - Asian Infrastructure Investment Bank",
+    "ECG - Joint Entrance Examination",
+    "ECG - Electrocardiogram",
+    "ECG - Insurance Regulatory and Development Authority of India"
+   ],
+   "answer": 2,
+   "explanation": "Only ECG - Electrocardiogram is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0816",
+   "question": "In which continent is Kuwait located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "North America",
+    "Africa"
+   ],
+   "answer": 0,
+   "explanation": "Kuwait is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0817",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "29 - O",
+    "29 - Cu",
+    "29 - F",
+    "29 - Ir"
+   ],
+   "answer": 1,
+   "explanation": "Only 29 - Cu is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0818",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Hamper - Reveal",
+    "Hamper - Occasional",
+    "Hamper - Hinder",
+    "Hamper - Exhaust"
+   ],
+   "answer": 2,
+   "explanation": "Only Hamper - Hinder is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0819",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Foment - Luxurious",
+    "Foment - Fearful",
+    "Foment - Suppress",
+    "Foment - Significant"
+   ],
+   "answer": 2,
+   "explanation": "Only Foment - Suppress is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0820",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "By and large - Generally",
+    "Hang fire - Remain undecided",
+    "Die in harness - Die while working",
+    "To show the door - Live a miserable life"
+   ],
+   "answer": 3,
+   "explanation": "The pair To show the door - Live a miserable life is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0821",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Something that is no longer in use - Obsolete",
+    "A state of lawlessness - Anarchy",
+    "A disease that spreads over a large area - Blacksmith",
+    "A place where ships are repaired - Dockyard"
+   ],
+   "answer": 2,
+   "explanation": "The pair A disease that spreads over a large area - Blacksmith is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0822",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "ECG - Central Teacher Eligibility Test",
+    "ECG - Wholesale Price Index",
+    "ECG - National Council of Educational Research and Training",
+    "ECG - Electrocardiogram"
+   ],
+   "answer": 3,
+   "explanation": "Only ECG - Electrocardiogram is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0823",
+   "question": "In which continent is Jamaica located?",
+   "options": [
+    "Africa",
+    "North America",
+    "Europe",
+    "Asia"
+   ],
+   "answer": 1,
+   "explanation": "Jamaica is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0824",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "95 - Am",
+    "95 - La",
+    "95 - W",
+    "95 - Np"
+   ],
+   "answer": 0,
+   "explanation": "Only 95 - Am is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0825",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fluctuate - Vary",
+    "Fluctuate - Outrageous",
+    "Fluctuate - Disgrace",
+    "Fluctuate - Notorious"
+   ],
+   "answer": 0,
+   "explanation": "Only Fluctuate - Vary is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0826",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sporadic - Calm",
+    "Sporadic - Frequent",
+    "Sporadic - Safety",
+    "Sporadic - Active"
+   ],
+   "answer": 1,
+   "explanation": "Only Sporadic - Frequent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0827",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "In cold blood - Deliberately and without emotion",
+    "Go through fire and water - Face any danger",
+    "Left-handed compliment - An ambiguous compliment",
+    "Gift of the gab - A railway engine"
+   ],
+   "answer": 3,
+   "explanation": "The pair Gift of the gab - A railway engine is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0828",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who studies the stars - Astronomer",
+    "One who studies population - Demographer",
+    "Government by religious leaders - Aviary",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 2,
+   "explanation": "The pair Government by religious leaders - Aviary is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0829",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NSS - National Service Scheme",
+    "NSS - Dematerialised account for shares",
+    "NSS - Central Bureau of Investigation",
+    "NSS - Pradhan Mantri Fasal Bima Yojana"
+   ],
+   "answer": 0,
+   "explanation": "Only NSS - National Service Scheme is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0830",
+   "question": "In which continent is Senegal located?",
+   "options": [
+    "Africa",
+    "South America",
+    "Europe",
+    "Asia"
+   ],
+   "answer": 0,
+   "explanation": "Senegal is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0831",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "95 - Am",
+    "95 - Nd",
+    "95 - Te",
+    "95 - Se"
+   ],
+   "answer": 0,
+   "explanation": "Only 95 - Am is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0832",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Fluctuate - Superfluous",
+    "Fluctuate - Vary",
+    "Fluctuate - Meticulous",
+    "Fluctuate - Mourn"
+   ],
+   "answer": 1,
+   "explanation": "Only Fluctuate - Vary is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0833",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Sporadic - Alert",
+    "Sporadic - Cowardice",
+    "Sporadic - Frequent",
+    "Sporadic - Acquired"
+   ],
+   "answer": 2,
+   "explanation": "Only Sporadic - Frequent is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0834",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To cry over spilt milk - Live a miserable life",
+    "Beat about the bush - Talk without coming to the point",
+    "Mealy-mouthed - Unable to speak plainly",
+    "A man of straw - A person of no substance"
+   ],
+   "answer": 0,
+   "explanation": "The pair To cry over spilt milk - Live a miserable life is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0835",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who eats human flesh - Cannibal",
+    "A person who sells flowers - Atheist",
+    "A medicine that kills bacteria - Antibiotic",
+    "A person who repairs shoes - Cobbler"
+   ],
+   "answer": 1,
+   "explanation": "The pair A person who sells flowers - Atheist is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0836",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "NSS - Closed Circuit Television",
+    "NSS - Regional Rural Bank",
+    "NSS - National Service Scheme",
+    "NSS - Small Industries Development Bank of India"
+   ],
+   "answer": 2,
+   "explanation": "Only NSS - National Service Scheme is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0837",
+   "question": "In which continent is Tanzania located?",
+   "options": [
+    "Europe",
+    "Asia",
+    "Africa",
+    "North America"
+   ],
+   "answer": 2,
+   "explanation": "Tanzania is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0838",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "115 - Er",
+    "115 - Sc",
+    "115 - H",
+    "115 - Mc"
+   ],
+   "answer": 3,
+   "explanation": "Only 115 - Mc is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0839",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Complacent - Self-satisfied",
+    "Complacent - Annoy",
+    "Complacent - Greed",
+    "Complacent - Loyal"
+   ],
+   "answer": 0,
+   "explanation": "Only Complacent - Self-satisfied is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0840",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rebuke - Lazy",
+    "Rebuke - Scanty",
+    "Rebuke - Careless",
+    "Rebuke - Praise"
+   ],
+   "answer": 3,
+   "explanation": "Only Rebuke - Praise is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0841",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Jack of all trades - A person who can do many things but is expert at none",
+    "Wear one's heart on one's sleeve - Show one's feelings openly",
+    "Blow one's own trumpet - Praise oneself",
+    "To play to the gallery - Noble birth"
+   ],
+   "answer": 3,
+   "explanation": "The pair To play to the gallery - Noble birth is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0842",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A substance that destroys germs - Goldsmith",
+    "Animals that live in groups - Gregarious",
+    "A medicine that kills bacteria - Antibiotic",
+    "One who cannot read or write - Illiterate"
+   ],
+   "answer": 0,
+   "explanation": "The pair A substance that destroys germs - Goldsmith is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0843",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GPS - Joint Entrance Examination",
+    "GPS - Adenosine Triphosphate",
+    "GPS - Pension Fund Regulatory and Development Authority",
+    "GPS - Global Positioning System"
+   ],
+   "answer": 3,
+   "explanation": "Only GPS - Global Positioning System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0844",
+   "question": "In which continent is Republic of the Congo located?",
+   "options": [
+    "North America",
+    "Africa",
+    "South America",
+    "Asia"
+   ],
+   "answer": 1,
+   "explanation": "Republic of the Congo is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0845",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "115 - Mt",
+    "115 - W",
+    "115 - Sc",
+    "115 - Mc"
+   ],
+   "answer": 3,
+   "explanation": "Only 115 - Mc is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0846",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Complacent - Greed",
+    "Complacent - Friendly",
+    "Complacent - Self-satisfied",
+    "Complacent - Filthy"
+   ],
+   "answer": 2,
+   "explanation": "Only Complacent - Self-satisfied is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0847",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Rebuke - Concise",
+    "Rebuke - Drought",
+    "Rebuke - Praise",
+    "Rebuke - Verbose"
+   ],
+   "answer": 2,
+   "explanation": "Only Rebuke - Praise is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0848",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Without beating about the bush - Without wasting words",
+    "Under a cloud - Under suspicion",
+    "Odds and ends - Do or say the right thing",
+    "In hot water - In trouble"
+   ],
+   "answer": 2,
+   "explanation": "The pair Odds and ends - Do or say the right thing is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0849",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who has an unreasonable fear of being in closed spaces - Monarchy",
+    "A person who repairs shoes - Cobbler",
+    "Government by a small group of people - Oligarchy",
+    "A conversation between two people - Dialogue"
+   ],
+   "answer": 0,
+   "explanation": "The pair One who has an unreasonable fear of being in closed spaces - Monarchy is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0850",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "GPS - All India Council for Technical Education",
+    "GPS - World Trade Organization",
+    "GPS - International Maritime Organization",
+    "GPS - Global Positioning System"
+   ],
+   "answer": 3,
+   "explanation": "Only GPS - Global Positioning System is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0851",
+   "question": "In which continent is Benin located?",
+   "options": [
+    "North America",
+    "Asia",
+    "Europe",
+    "Africa"
+   ],
+   "answer": 3,
+   "explanation": "Benin is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0852",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "48 - Cd",
+    "48 - Cs",
+    "48 - Mt",
+    "48 - Fe"
+   ],
+   "answer": 0,
+   "explanation": "Only 48 - Cd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0853",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gregarious - Greed",
+    "Gregarious - Charity",
+    "Gregarious - Sociable",
+    "Gregarious - Lively"
+   ],
+   "answer": 2,
+   "explanation": "Only Gregarious - Sociable is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0854",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Conceal - Safe",
+    "Conceal - Fearful",
+    "Conceal - Reveal",
+    "Conceal - Praise"
+   ],
+   "answer": 2,
+   "explanation": "Only Conceal - Reveal is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0855",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "As the crow flies - In a straight line",
+    "Behind the scenes - Secretly",
+    "Cut the Gordian knot - To ask someone to leave",
+    "A nine days' wonder - A short-lived sensation"
+   ],
+   "answer": 2,
+   "explanation": "The pair Cut the Gordian knot - To ask someone to leave is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0856",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who never makes a mistake - Infallible",
+    "Plants that live for one season - Annuals",
+    "A medicine that kills bacteria - Baker",
+    "One who is not sure about God's existence - Agnostic"
+   ],
+   "answer": 2,
+   "explanation": "The pair A medicine that kills bacteria - Baker is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0857",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "UGC - International Court of Justice",
+    "UGC - Reserve Bank of India",
+    "UGC - National Service Scheme",
+    "UGC - University Grants Commission"
+   ],
+   "answer": 3,
+   "explanation": "Only UGC - University Grants Commission is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0858",
+   "question": "In which continent is Niger located?",
+   "options": [
+    "Asia",
+    "Africa",
+    "South America",
+    "North America"
+   ],
+   "answer": 1,
+   "explanation": "Niger is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0859",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "48 - Nh",
+    "48 - Rh",
+    "48 - Cd",
+    "48 - Es"
+   ],
+   "answer": 2,
+   "explanation": "Only 48 - Cd is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0860",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gregarious - Compel",
+    "Gregarious - Friendly",
+    "Gregarious - Sociable",
+    "Gregarious - Deadlock"
+   ],
+   "answer": 2,
+   "explanation": "Only Gregarious - Sociable is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0861",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Conceal - Independent",
+    "Conceal - Reveal",
+    "Conceal - Explicit",
+    "Conceal - Modern"
+   ],
+   "answer": 1,
+   "explanation": "Only Conceal - Reveal is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0862",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A stone's throw - A very short distance",
+    "For good - Permanently",
+    "Have an axe to grind - Have a selfish motive",
+    "A man of straw - Lose self-control"
+   ],
+   "answer": 3,
+   "explanation": "The pair A man of straw - Lose self-control is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0863",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "One who believes in the existence of God - Theist",
+    "Something that can be eaten - Edible",
+    "A person employed to drive a car - Chauffeur",
+    "A place where books are kept - Biographer"
+   ],
+   "answer": 3,
+   "explanation": "The pair A place where books are kept - Biographer is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0864",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "UGC - Indian Institute of Technology",
+    "UGC - Medecins Sans Frontieres",
+    "UGC - Joint Entrance Examination",
+    "UGC - University Grants Commission"
+   ],
+   "answer": 3,
+   "explanation": "Only UGC - University Grants Commission is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0865",
+   "question": "In which continent is Bhutan located?",
+   "options": [
+    "Asia",
+    "Europe",
+    "Africa",
+    "South America"
+   ],
+   "answer": 0,
+   "explanation": "Bhutan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0866",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "11 - Hg",
+    "11 - Eu",
+    "11 - Ts",
+    "11 - Na"
+   ],
+   "answer": 3,
+   "explanation": "Only 11 - Na is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0867",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Quandary - Praise",
+    "Quandary - Dilemma",
+    "Quandary - Hesitate",
+    "Quandary - Mystery"
+   ],
+   "answer": 1,
+   "explanation": "Only Quandary - Dilemma is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0868",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Turbulent - Thrifty",
+    "Turbulent - Calm",
+    "Turbulent - Wealthy",
+    "Turbulent - Hopeful"
+   ],
+   "answer": 1,
+   "explanation": "Only Turbulent - Calm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0869",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "To hit below the belt - To act unfairly",
+    "To put a spoke in one's wheel - To obstruct a plan",
+    "Make both ends meet - Manage within one's income",
+    "Above board - Completely"
+   ],
+   "answer": 3,
+   "explanation": "The pair Above board - Completely is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0870",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "A place where aircraft are kept - Hangar",
+    "One who is between seventy and eighty years old - Septuagenarian",
+    "The killing of a whole race of people - Autobiographer",
+    "One who eats too much - Glutton"
+   ],
+   "answer": 2,
+   "explanation": "The pair The killing of a whole race of people - Autobiographer is not correctly matched.",
+   "topic": "One Word Substitution",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0871",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "DC - South Asian Association for Regional Cooperation",
+    "DC - Direct Current",
+    "DC - Indian Institute of Technology",
+    "DC - Real Time Gross Settlement"
+   ],
+   "answer": 1,
+   "explanation": "Only DC - Direct Current is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0872",
+   "question": "In which continent is Bosnia and Herzegovina located?",
+   "options": [
+    "Europe",
+    "South America",
+    "Oceania",
+    "Africa"
+   ],
+   "answer": 0,
+   "explanation": "Bosnia and Herzegovina is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0873",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "11 - Og",
+    "11 - Na",
+    "11 - Pt",
+    "11 - Ru"
+   ],
+   "answer": 1,
+   "explanation": "Only 11 - Na is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0874",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Quandary - Thin",
+    "Quandary - Meticulous",
+    "Quandary - Pliable",
+    "Quandary - Dilemma"
+   ],
+   "answer": 3,
+   "explanation": "Only Quandary - Dilemma is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0875",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Turbulent - Calm",
+    "Turbulent - Drought",
+    "Turbulent - Active",
+    "Turbulent - Easy"
+   ],
+   "answer": 0,
+   "explanation": "Only Turbulent - Calm is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0876",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Baker's dozen - At the last moment",
+    "By hook or by crook - By fair or unfair means",
+    "Like a fish out of water - Uncomfortable",
+    "Odds and ends - Miscellaneous items"
+   ],
+   "answer": 0,
+   "explanation": "The pair Baker's dozen - At the last moment is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0877",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "DC - Asian Development Bank",
+    "DC - Airborne Warning and Control System",
+    "DC - United Nations High Commissioner for Refugees",
+    "DC - Direct Current"
+   ],
+   "answer": 3,
+   "explanation": "Only DC - Direct Current is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0878",
+   "question": "In which continent is South Korea located?",
+   "options": [
+    "Asia",
+    "South America",
+    "Africa",
+    "North America"
+   ],
+   "answer": 0,
+   "explanation": "South Korea is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0879",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "59 - Pr",
+    "59 - In",
+    "59 - Br",
+    "59 - Er"
+   ],
+   "answer": 0,
+   "explanation": "Only 59 - Pr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0880",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Coerce - Greed",
+    "Coerce - Relentless",
+    "Coerce - Compassion",
+    "Coerce - Compel"
+   ],
+   "answer": 3,
+   "explanation": "Only Coerce - Compel is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0881",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Levity - Facilitate",
+    "Levity - Careless",
+    "Levity - Seriousness",
+    "Levity - Irresolute"
+   ],
+   "answer": 2,
+   "explanation": "Only Levity - Seriousness is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0882",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Fly in the face of - Act in defiance of",
+    "Come to light - Become known",
+    "Carry coals to Newcastle - Do things in the wrong order",
+    "Tall talk - Exaggerated speech"
+   ],
+   "answer": 2,
+   "explanation": "The pair Carry coals to Newcastle - Do things in the wrong order is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0883",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IMPS - Pradhan Mantri Kisan Samman Nidhi",
+    "IMPS - International Space Station",
+    "IMPS - Immediate Payment Service",
+    "IMPS - Institute of Banking Personnel Selection"
+   ],
+   "answer": 2,
+   "explanation": "Only IMPS - Immediate Payment Service is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0884",
+   "question": "In which continent is Indonesia located?",
+   "options": [
+    "Asia",
+    "Oceania",
+    "Europe",
+    "Africa"
+   ],
+   "answer": 0,
+   "explanation": "Indonesia is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0885",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "59 - S",
+    "59 - Cs",
+    "59 - Pr",
+    "59 - Bk"
+   ],
+   "answer": 2,
+   "explanation": "Only 59 - Pr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0886",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Coerce - Changeable",
+    "Coerce - Showy",
+    "Coerce - Compel",
+    "Coerce - Praise"
+   ],
+   "answer": 2,
+   "explanation": "Only Coerce - Compel is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0887",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Levity - Inarticulate",
+    "Levity - Seriousness",
+    "Levity - Liking",
+    "Levity - Generosity"
+   ],
+   "answer": 1,
+   "explanation": "Only Levity - Seriousness is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0888",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Between the devil and the deep sea - Between two equal dangers",
+    "Take to task - Reprimand",
+    "Leave no stone unturned - Apologise humbly",
+    "A wild goose chase - A futile search"
+   ],
+   "answer": 2,
+   "explanation": "The pair Leave no stone unturned - Apologise humbly is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0889",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "IMPS - Tuberculosis",
+    "IMPS - Athletics track and field club naming",
+    "IMPS - National Council of Educational Research and Training",
+    "IMPS - Immediate Payment Service"
+   ],
+   "answer": 3,
+   "explanation": "Only IMPS - Immediate Payment Service is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0890",
+   "question": "In which continent is Solomon Islands located?",
+   "options": [
+    "Africa",
+    "North America",
+    "Oceania",
+    "Asia"
+   ],
+   "answer": 2,
+   "explanation": "Solomon Islands is located in Oceania.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0891",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "87 - Ta",
+    "87 - Fr",
+    "87 - Eu",
+    "87 - Cl"
+   ],
+   "answer": 1,
+   "explanation": "Only 87 - Fr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0892",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Epitome - Relieve",
+    "Epitome - Implied",
+    "Epitome - Disparage",
+    "Epitome - Embodiment"
+   ],
+   "answer": 3,
+   "explanation": "Only Epitome - Embodiment is correctly matched.",
+   "topic": "Synonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0893",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Relinquish - Extend",
+    "Relinquish - Extrinsic",
+    "Relinquish - Energetic",
+    "Relinquish - Retain"
+   ],
+   "answer": 3,
+   "explanation": "Only Relinquish - Retain is correctly matched.",
+   "topic": "Antonyms",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0894",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "All in all - Most important",
+    "Face the music - Bear the consequences",
+    "Jack of all trades - Rain heavily",
+    "Keep one's fingers crossed - Hope for a good result"
+   ],
+   "answer": 2,
+   "explanation": "The pair Jack of all trades - Rain heavily is not correctly matched.",
+   "topic": "Idioms and Phrases",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0895",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "options": [
+    "CCTV - Non Performing Asset",
+    "CCTV - Wholesale Price Index",
+    "CCTV - Closed Circuit Television",
+    "CCTV - European Organization for Nuclear Research"
+   ],
+   "answer": 2,
+   "explanation": "Only CCTV - Closed Circuit Television is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0896",
+   "question": "In which continent is Finland located?",
+   "options": [
+    "Europe",
+    "Africa",
+    "Asia",
+    "South America"
+   ],
+   "answer": 0,
+   "explanation": "Finland is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0897",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "87 - Al",
+    "87 - Tc",
+    "87 - Pt",
+    "87 - Fr"
+   ],
+   "answer": 3,
+   "explanation": "Only 87 - Fr is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0898",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Epitome - Self-satisfied",
+    "Epitome - Disprove",
+    "Epitome - Supreme",
+    "Epitome - Embodiment"
+   ],
+   "answer": 3,
+   "explanation": "Only Epitome - Embodiment is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13492,74 +13492,74 @@
    "id": "gk-misc-p17-0899",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Jewellery - Jewelery",
-    "Jewellery - Woolen",
-    "Jewellery - Interupt",
-    "Jewellery - Accomodation"
+    "Relinquish - Beneficial",
+    "Relinquish - Foolish",
+    "Relinquish - Retain",
+    "Relinquish - Careless"
    ],
-   "answer": 0,
-   "explanation": "Only Jewellery - Jewelery is correctly matched.",
-   "topic": "Spellings",
+   "answer": 2,
+   "explanation": "Only Relinquish - Retain is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0900",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "GNP - National Electronic Funds Transfer",
-    "GNP - Food and Agriculture Organization",
-    "GNP - Bureau of Indian Standards",
-    "GNP - Gross National Product"
+    "Take to task - Reprimand",
+    "Move heaven and earth - To be involved in everything",
+    "Show the white flag - Surrender",
+    "Dead letter - A law no longer observed"
    ],
-   "answer": 3,
-   "explanation": "Only GNP - Gross National Product is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 1,
+   "explanation": "The pair Move heaven and earth - To be involved in everything is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0901",
-   "question": "The currency Euro is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Turkmenistan",
-    "Australia",
-    "France",
-    "Sweden"
+    "CCTV - Alternating Current",
+    "CCTV - Closed Circuit Television",
+    "CCTV - Federation Internationale de Football Association",
+    "CCTV - Public Distribution System"
    ],
-   "answer": 2,
-   "explanation": "Euro is the currency of France.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 1,
+   "explanation": "Only CCTV - Closed Circuit Television is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0902",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "In which continent is Gabon located?",
    "options": [
-    "17 - Ho",
-    "17 - Sr",
-    "17 - Cl",
-    "17 - Al"
+    "Asia",
+    "Africa",
+    "Oceania",
+    "Europe"
    ],
-   "answer": 2,
-   "explanation": "Only 17 - Cl is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "answer": 1,
+   "explanation": "Gabon is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0903",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Clandestine - Meticulous",
-    "Clandestine - Risky",
-    "Clandestine - Secret",
-    "Clandestine - Superfluous"
+    "116 - Ds",
+    "116 - La",
+    "116 - Xe",
+    "116 - Lv"
    ],
-   "answer": 2,
-   "explanation": "Only Clandestine - Secret is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 3,
+   "explanation": "Only 116 - Lv is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -13567,29 +13567,29 @@
    "id": "gk-misc-p17-0904",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Humane - Favourable",
-    "Humane - Careless",
-    "Humane - Cruel",
-    "Humane - Genuine"
+    "Susceptible - Useless",
+    "Susceptible - Vulnerable",
+    "Susceptible - Forgive",
+    "Susceptible - Inherent"
    ],
-   "answer": 2,
-   "explanation": "Only Humane - Cruel is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 1,
+   "explanation": "Only Susceptible - Vulnerable is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0905",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Green horn - An inexperienced person",
-    "Show the white flag - A railway engine",
-    "Fly in the face of - Act in defiance of",
-    "A fish out of water - A person in an uncomfortable situation"
+    "Trivial - Obedient",
+    "Trivial - Significant",
+    "Trivial - Industrious",
+    "Trivial - Favourable"
    ],
    "answer": 1,
-   "explanation": "The pair Show the white flag - A railway engine is not correctly matched.",
-   "topic": "Idioms and Phrases",
+   "explanation": "Only Trivial - Significant is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13597,74 +13597,74 @@
    "id": "gk-misc-p17-0906",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who does not know how to read and write - Illiterate",
-    "A person who takes care of books in a library - Librarian",
-    "A person who sells flowers - Florist",
-    "Government by religious leaders - Antonyms"
+    "See eye to eye - Agree completely",
+    "A stone's throw - At the last moment",
+    "Ins and outs - Full details",
+    "Go to the dogs - Be ruined"
    ],
-   "answer": 3,
-   "explanation": "The pair Government by religious leaders - Antonyms is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "The pair A stone's throw - At the last moment is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0907",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Jewellery - Yeild",
-    "Jewellery - Posession",
-    "Jewellery - Jewelery",
-    "Jewellery - Febuary"
-   ],
-   "answer": 2,
-   "explanation": "Only Jewellery - Jewelery is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0908",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "GNP - Pradhan Mantri Gram Sadak Yojana",
-    "GNP - Gross National Product",
-    "GNP - Pradhan Mantri Jan Arogya Yojana",
-    "GNP - International Maritime Organization"
+    "BIS - World Anti-Doping Agency",
+    "BIS - Insolvency and Bankruptcy Code",
+    "BIS - Bureau of Indian Standards",
+    "BIS - Automated Teller Machine"
    ],
-   "answer": 1,
-   "explanation": "Only GNP - Gross National Product is correctly matched.",
+   "answer": 2,
+   "explanation": "Only BIS - Bureau of Indian Standards is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0909",
-   "question": "The currency Cordoba is used in which country?",
+   "id": "gk-misc-p17-0908",
+   "question": "In which continent is Uzbekistan located?",
    "options": [
-    "Chad",
-    "Hungary",
-    "Nicaragua",
-    "Nepal"
+    "North America",
+    "Europe",
+    "Asia",
+    "South America"
    ],
    "answer": 2,
-   "explanation": "Cordoba is the currency of Nicaragua.",
+   "explanation": "Uzbekistan is located in Asia.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0909",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "116 - Bh",
+    "116 - H",
+    "116 - Bi",
+    "116 - Lv"
+   ],
+   "answer": 3,
+   "explanation": "Only 116 - Lv is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0910",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "84 - Po",
-    "84 - Ag",
-    "84 - Bi",
-    "84 - La"
+    "Susceptible - Mysterious",
+    "Susceptible - Concise",
+    "Susceptible - Vulnerable",
+    "Susceptible - Shy"
    ],
-   "answer": 0,
-   "explanation": "Only 84 - Po is correctly matched.",
-   "topic": "Periodic Table",
+   "answer": 2,
+   "explanation": "Only Susceptible - Vulnerable is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13672,179 +13672,179 @@
    "id": "gk-misc-p17-0911",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Trivial - Charity",
-    "Trivial - Insignificant",
-    "Trivial - Annoy",
-    "Trivial - Obscure"
+    "Trivial - Significant",
+    "Trivial - Ignorant",
+    "Trivial - Sincerity",
+    "Trivial - Agitated"
    ],
-   "answer": 1,
-   "explanation": "Only Trivial - Insignificant is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 0,
+   "explanation": "Only Trivial - Significant is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0912",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Cordial - Suppress",
-    "Cordial - Definite",
-    "Cordial - Hostile",
-    "Cordial - Lenient"
+    "Up to the mark - Of the required standard",
+    "Fight shy of - Avoid",
+    "Break the ice - Begin a conversation",
+    "On cloud nine - Lose one's temper suddenly"
    ],
-   "answer": 2,
-   "explanation": "Only Cordial - Hostile is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "The pair On cloud nine - Lose one's temper suddenly is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0913",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Few and far between - Rare",
-    "To smell a rat - To suspect foul play",
-    "Null and void - Invalid",
-    "All in all - Much excitement over a trivial matter"
-   ],
-   "answer": 3,
-   "explanation": "The pair All in all - Much excitement over a trivial matter is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0914",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where money is coined - Mint",
-    "A study of the human body - Anatomy",
-    "One who never makes a mistake - Utopia",
-    "One who studies society - Sociologist"
-   ],
-   "answer": 2,
-   "explanation": "The pair One who never makes a mistake - Utopia is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0915",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Management - Pronounciation",
-    "Management - Wenesday",
-    "Management - Cemetry",
-    "Management - Managment"
-   ],
-   "answer": 3,
-   "explanation": "Only Management - Managment is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0916",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "SSB - Know Your Customer",
-    "SSB - Sashastra Seema Bal",
-    "SSB - Magnetic Ink Character Recognition",
-    "SSB - National Eligibility cum Entrance Test"
+    "BIS - Bureau of Indian Standards",
+    "BIS - Research and Analysis Wing",
+    "BIS - Systeme International d'Unites",
+    "BIS - Index of Industrial Production"
    ],
-   "answer": 1,
-   "explanation": "Only SSB - Sashastra Seema Bal is correctly matched.",
+   "answer": 0,
+   "explanation": "Only BIS - Bureau of Indian Standards is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0917",
-   "question": "The currency Hryvnia is used in which country?",
+   "id": "gk-misc-p17-0914",
+   "question": "In which continent is Bangladesh located?",
    "options": [
-    "Malta",
-    "Luxembourg",
-    "Tunisia",
-    "Ukraine"
+    "North America",
+    "Africa",
+    "Asia",
+    "South America"
    ],
-   "answer": 3,
-   "explanation": "Hryvnia is the currency of Ukraine.",
+   "answer": 2,
+   "explanation": "Bangladesh is located in Asia.",
    "topic": "Countries, Capitals and Currencies",
-   "level": 3,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0918",
+   "id": "gk-misc-p17-0915",
    "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "84 - Po",
-    "84 - Mg",
-    "84 - Rn",
-    "84 - Cl"
+    "93 - Tm",
+    "93 - Np",
+    "93 - Fe",
+    "93 - N"
    ],
-   "answer": 0,
-   "explanation": "Only 84 - Po is correctly matched.",
+   "answer": 1,
+   "explanation": "Only 93 - Np is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0919",
+   "id": "gk-misc-p17-0916",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Trivial - Insignificant",
-    "Trivial - Prominent",
-    "Trivial - Filthy",
-    "Trivial - Pliable"
+    "Plausible - Believable",
+    "Plausible - Brief",
+    "Plausible - Confirm",
+    "Plausible - Failure"
    ],
    "answer": 0,
-   "explanation": "Only Trivial - Insignificant is correctly matched.",
+   "explanation": "Only Plausible - Believable is correctly matched.",
    "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0920",
+   "id": "gk-misc-p17-0917",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Cordial - Contradict",
-    "Cordial - Careless",
-    "Cordial - Hostile",
-    "Cordial - Original"
+    "Pertinent - Suppress",
+    "Pertinent - Agony",
+    "Pertinent - Irrelevant",
+    "Pertinent - Independent"
    ],
    "answer": 2,
-   "explanation": "Only Cordial - Hostile is correctly matched.",
+   "explanation": "Only Pertinent - Irrelevant is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0921",
+   "id": "gk-misc-p17-0918",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "An open book - Something easily understood",
-    "Fall flat - Fail to have the intended effect",
-    "Dragging one's feet - Deliberately delaying",
-    "At the drop of a hat - To break a promise"
+    "Get the sack - Be dismissed from a job",
+    "Lead a dog's life - Live a miserable life",
+    "Crocodile tears - Be logically sound",
+    "At the drop of a hat - Immediately"
    ],
-   "answer": 3,
-   "explanation": "The pair At the drop of a hat - To break a promise is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Crocodile tears - Be logically sound is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0922",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "id": "gk-misc-p17-0919",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "The murder of a king - Nuisance",
-    "A person who guides tourists - Guide",
-    "Words with the same meaning - Synonyms",
-    "A place where animals are kept - Zoo"
+    "BrahMos - Shanghai Cooperation Organisation",
+    "BrahMos - Unified Payments Interface",
+    "BrahMos - Direct Benefit Transfer",
+    "BrahMos - Brahmaputra Moscow missile"
+   ],
+   "answer": 3,
+   "explanation": "Only BrahMos - Brahmaputra Moscow missile is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0920",
+   "question": "In which continent is Guatemala located?",
+   "options": [
+    "North America",
+    "Asia",
+    "Africa",
+    "South America"
    ],
    "answer": 0,
-   "explanation": "The pair The murder of a king - Nuisance is not correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Guatemala is located in North America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0921",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "93 - Np",
+    "93 - Lu",
+    "93 - No",
+    "93 - Mt"
+   ],
+   "answer": 0,
+   "explanation": "Only 93 - Np is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0922",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Plausible - Reject",
+    "Plausible - Sensible",
+    "Plausible - Acquit",
+    "Plausible - Believable"
+   ],
+   "answer": 3,
+   "explanation": "Only Plausible - Believable is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13852,74 +13852,74 @@
    "id": "gk-misc-p17-0923",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Management - Transfering",
-    "Management - Managment",
-    "Management - Concieted",
-    "Management - Neccessary"
+    "Pertinent - Pessimistic",
+    "Pertinent - Obscure",
+    "Pertinent - Lenient",
+    "Pertinent - Irrelevant"
    ],
-   "answer": 1,
-   "explanation": "Only Management - Managment is correctly matched.",
-   "topic": "Spellings",
+   "answer": 3,
+   "explanation": "Only Pertinent - Irrelevant is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0924",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "SSB - Central Statistics Office",
-    "SSB - Electromotive Force",
-    "SSB - Food and Agriculture Organization",
-    "SSB - Sashastra Seema Bal"
+    "To play to the gallery - To seek popular approval",
+    "A hot potato - A controversial issue",
+    "Head over heels - A narrow escape",
+    "To hit below the belt - To act unfairly"
    ],
-   "answer": 3,
-   "explanation": "Only SSB - Sashastra Seema Bal is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 2,
+   "explanation": "The pair Head over heels - A narrow escape is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0925",
-   "question": "The currency Ariary is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Montenegro",
-    "Madagascar",
-    "Estonia",
-    "Mauritania"
+    "BrahMos - Atal Pension Yojana",
+    "BrahMos - Pradhan Mantri Ujjwala Yojana",
+    "BrahMos - Pradhan Mantri Kisan Samman Nidhi",
+    "BrahMos - Brahmaputra Moscow missile"
    ],
-   "answer": 1,
-   "explanation": "Ariary is the currency of Madagascar.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 3,
+   "explanation": "Only BrahMos - Brahmaputra Moscow missile is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0926",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "In which continent is Czech Republic located?",
    "options": [
-    "113 - Nd",
-    "113 - Er",
-    "113 - Cn",
-    "113 - Nh"
+    "Europe",
+    "Asia",
+    "Africa",
+    "Oceania"
    ],
-   "answer": 3,
-   "explanation": "Only 113 - Nh is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "answer": 0,
+   "explanation": "Czech Republic is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0927",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Astute - Learned",
-    "Astute - Shrewd",
-    "Astute - Describe",
-    "Astute - Greed"
+    "85 - At",
+    "85 - Fm",
+    "85 - He",
+    "85 - I"
    ],
-   "answer": 1,
-   "explanation": "Only Astute - Shrewd is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 0,
+   "explanation": "Only 85 - At is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -13927,29 +13927,29 @@
    "id": "gk-misc-p17-0928",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Imminent - Respected",
-    "Imminent - Flowing",
-    "Imminent - Distant",
-    "Imminent - Plenty"
+    "Egregious - Provisional",
+    "Egregious - Wise",
+    "Egregious - Frugal",
+    "Egregious - Outrageous"
    ],
-   "answer": 2,
-   "explanation": "Only Imminent - Distant is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "Only Egregious - Outrageous is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0929",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Lose one's head - Lose self-control",
-    "Rule the roost - Be the dominant person",
-    "Come to light - Become known",
-    "Up to the mark - Study or work late into the night"
+    "Vindicate - Condemn",
+    "Vindicate - Foolish",
+    "Vindicate - Careless",
+    "Vindicate - Safety"
    ],
-   "answer": 3,
-   "explanation": "The pair Up to the mark - Study or work late into the night is not correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 0,
+   "explanation": "Only Vindicate - Condemn is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -13957,74 +13957,74 @@
    "id": "gk-misc-p17-0930",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Rule by a mob - Mobocracy",
-    "The murder of one's father - Patricide",
-    "One who lives alone and avoids company - Regicide",
-    "A person who works with wood - Carpenter"
+    "To give a piece of one's mind - To rebuke frankly",
+    "In cold blood - An unexpected event",
+    "Bag and baggage - With all one's belongings",
+    "Play second fiddle - Take a subordinate role"
    ],
-   "answer": 2,
-   "explanation": "The pair One who lives alone and avoids company - Regicide is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "The pair In cold blood - An unexpected event is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0931",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "February - Changable",
-    "February - Indispensible",
-    "February - Febuary",
-    "February - Lightening"
-   ],
-   "answer": 2,
-   "explanation": "Only February - Febuary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0932",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "RRB - Regional Rural Bank",
-    "RRB - Pradhan Mantri Fasal Bima Yojana",
-    "RRB - World Intellectual Property Organization",
-    "RRB - Special Economic Zone"
+    "JAM - Know Your Customer",
+    "JAM - Jan Dhan, Aadhaar and Mobile",
+    "JAM - Index of Industrial Production",
+    "JAM - Commission for Agricultural Costs and Prices"
    ],
-   "answer": 0,
-   "explanation": "Only RRB - Regional Rural Bank is correctly matched.",
+   "answer": 1,
+   "explanation": "Only JAM - Jan Dhan, Aadhaar and Mobile is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0933",
-   "question": "The currency Seychellois Rupee is used in which country?",
+   "id": "gk-misc-p17-0932",
+   "question": "In which continent is Guyana located?",
    "options": [
-    "Mongolia",
-    "Portugal",
-    "Seychelles",
-    "Mexico"
+    "North America",
+    "Africa",
+    "Asia",
+    "South America"
    ],
-   "answer": 2,
-   "explanation": "Seychellois Rupee is the currency of Seychelles.",
+   "answer": 3,
+   "explanation": "Guyana is located in South America.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0933",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "85 - At",
+    "85 - B",
+    "85 - Ds",
+    "85 - Mo"
+   ],
+   "answer": 0,
+   "explanation": "Only 85 - At is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0934",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "113 - Bh",
-    "113 - Ar",
-    "113 - Nh",
-    "113 - W"
+    "Egregious - Dangerous",
+    "Egregious - Charity",
+    "Egregious - Hardworking",
+    "Egregious - Outrageous"
    ],
-   "answer": 2,
-   "explanation": "Only 113 - Nh is correctly matched.",
-   "topic": "Periodic Table",
+   "answer": 3,
+   "explanation": "Only Egregious - Outrageous is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14032,179 +14032,179 @@
    "id": "gk-misc-p17-0935",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Astute - Skilled",
-    "Astute - Shrewd",
-    "Astute - Compel",
-    "Astute - Subservient"
+    "Vindicate - Energetic",
+    "Vindicate - Unproductive",
+    "Vindicate - Weak",
+    "Vindicate - Condemn"
    ],
-   "answer": 1,
-   "explanation": "Only Astute - Shrewd is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 3,
+   "explanation": "Only Vindicate - Condemn is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0936",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Imminent - Distant",
-    "Imminent - Increase",
-    "Imminent - Manifest",
-    "Imminent - Respect"
+    "Castles in the air - Daydreams",
+    "Smell a rat - Suspect something wrong",
+    "By hook or by crook - By fair or unfair means",
+    "Fight shy of - A disreputable member of a family"
    ],
-   "answer": 0,
-   "explanation": "Only Imminent - Distant is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "The pair Fight shy of - A disreputable member of a family is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0937",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "To turn a deaf ear - To ignore",
-    "To fight a losing battle - To struggle without hope of success",
-    "A dark horse - An unexpected winner",
-    "Sailing in the same boat - Reprimand"
-   ],
-   "answer": 3,
-   "explanation": "The pair Sailing in the same boat - Reprimand is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0938",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "A place where coins and stamps are made - Mint",
-    "One who studies the origin of words - Etymologist",
-    "A cure for all diseases - Panacea",
-    "Words written on a tomb - Omnipresent"
-   ],
-   "answer": 3,
-   "explanation": "The pair Words written on a tomb - Omnipresent is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0939",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "February - Catagory",
-    "February - Febuary",
-    "February - Aquaintance",
-    "February - Gaurantee"
-   ],
-   "answer": 1,
-   "explanation": "Only February - Febuary is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0940",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "RRB - Regional Rural Bank",
-    "RRB - United Nations High Commissioner for Refugees",
-    "RRB - Goods and Services Tax",
-    "RRB - National Stock Exchange"
+    "JAM - Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "JAM - Indian Institute of Technology",
+    "JAM - Jan Dhan, Aadhaar and Mobile",
+    "JAM - Indian Space Research Organisation"
    ],
-   "answer": 0,
-   "explanation": "Only RRB - Regional Rural Bank is correctly matched.",
+   "answer": 2,
+   "explanation": "Only JAM - Jan Dhan, Aadhaar and Mobile is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0941",
-   "question": "The currency Namibian Dollar is used in which country?",
+   "id": "gk-misc-p17-0938",
+   "question": "In which continent is Mozambique located?",
    "options": [
-    "Brunei",
-    "Kazakhstan",
-    "Democratic Republic of the Congo",
-    "Namibia"
+    "North America",
+    "Asia",
+    "Africa",
+    "Europe"
    ],
-   "answer": 3,
-   "explanation": "Namibian Dollar is the currency of Namibia.",
+   "answer": 2,
+   "explanation": "Mozambique is located in Africa.",
    "topic": "Countries, Capitals and Currencies",
-   "level": 3,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0942",
+   "id": "gk-misc-p17-0939",
    "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "45 - Pm",
-    "45 - Eu",
-    "45 - Rh",
-    "45 - Kr"
+    "32 - Ge",
+    "32 - Np",
+    "32 - Rg",
+    "32 - Nd"
    ],
-   "answer": 2,
-   "explanation": "Only 45 - Rh is correctly matched.",
+   "answer": 0,
+   "explanation": "Only 32 - Ge is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0943",
+   "id": "gk-misc-p17-0940",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Expedite - Hasten",
-    "Expedite - Flood",
-    "Expedite - Generous",
-    "Expedite - Mystery"
+    "Enigma - Mystery",
+    "Enigma - Secret",
+    "Enigma - Rude",
+    "Enigma - Lavish"
    ],
    "answer": 0,
-   "explanation": "Only Expedite - Hasten is correctly matched.",
+   "explanation": "Only Enigma - Mystery is correctly matched.",
    "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0944",
+   "id": "gk-misc-p17-0941",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Erudite - Extraordinary",
-    "Erudite - Fearful",
-    "Erudite - Fragile",
-    "Erudite - Ignorant"
+    "Servile - Scanty",
+    "Servile - Independent",
+    "Servile - Thrifty",
+    "Servile - Rigid"
    ],
-   "answer": 3,
-   "explanation": "Only Erudite - Ignorant is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Servile - Independent is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0945",
+   "id": "gk-misc-p17-0942",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "By hook or by crook - By fair or unfair means",
-    "Tide over - Help in a difficult period",
-    "Dragging one's feet - Deliberately delaying",
-    "Hand in glove - Apologise humbly"
+    "Lead a dog's life - Between two equal dangers",
+    "Blue blood - Noble birth",
+    "A bolt from the blue - An unexpected event",
+    "Kith and kin - Relatives"
    ],
-   "answer": 3,
-   "explanation": "The pair Hand in glove - Apologise humbly is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Lead a dog's life - Between two equal dangers is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0946",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "id": "gk-misc-p17-0943",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "One who does not know how to read and write - Illiterate",
-    "One who studies plants - Botanist",
-    "One who cannot read or write - Illiterate",
-    "A substance that prevents infection - Aquarium"
+    "CSR - Corporate Social Responsibility",
+    "CSR - North Atlantic Treaty Organization",
+    "CSR - Net Asset Value",
+    "CSR - Indian Premier League"
    ],
-   "answer": 3,
-   "explanation": "The pair A substance that prevents infection - Aquarium is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 0,
+   "explanation": "Only CSR - Corporate Social Responsibility is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0944",
+   "question": "In which continent is Burkina Faso located?",
+   "options": [
+    "Asia",
+    "Africa",
+    "North America",
+    "Europe"
+   ],
+   "answer": 1,
+   "explanation": "Burkina Faso is located in Africa.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0945",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "32 - Ts",
+    "32 - Ge",
+    "32 - Ar",
+    "32 - Pu"
+   ],
+   "answer": 1,
+   "explanation": "Only 32 - Ge is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0946",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Enigma - Widespread",
+    "Enigma - Shrewd",
+    "Enigma - Mystery",
+    "Enigma - Invent"
+   ],
+   "answer": 2,
+   "explanation": "Only Enigma - Mystery is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14212,74 +14212,74 @@
    "id": "gk-misc-p17-0947",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Supersede - Supercede",
-    "Supersede - Heros",
-    "Supersede - Repitition",
-    "Supersede - Fulfill"
+    "Servile - Careless",
+    "Servile - Solution",
+    "Servile - Independent",
+    "Servile - Cowardly"
    ],
-   "answer": 0,
-   "explanation": "Only Supersede - Supercede is correctly matched.",
-   "topic": "Spellings",
+   "answer": 2,
+   "explanation": "Only Servile - Independent is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0948",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "FRBM - Commission for Agricultural Costs and Prices",
-    "FRBM - Punjab National Bank",
-    "FRBM - Fiscal Responsibility and Budget Management",
-    "FRBM - Deoxyribonucleic Acid"
+    "To carry the day - A mild punishment",
+    "A thorn in one's flesh - A constant source of trouble",
+    "To turn a deaf ear - To ignore",
+    "Let the cat out of the bag - Reveal a secret"
    ],
-   "answer": 2,
-   "explanation": "Only FRBM - Fiscal Responsibility and Budget Management is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "The pair To carry the day - A mild punishment is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0949",
-   "question": "The currency CFA Franc is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Burkina Faso",
-    "Mexico",
-    "Uzbekistan",
-    "Somalia"
+    "CSR - Pension Fund Regulatory and Development Authority",
+    "CSR - Employees' State Insurance",
+    "CSR - Corporate Social Responsibility",
+    "CSR - Mahatma Gandhi National Rural Employment Guarantee Scheme"
    ],
-   "answer": 0,
-   "explanation": "CFA Franc is the currency of Burkina Faso.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "Only CSR - Corporate Social Responsibility is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0950",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "In which continent is Mongolia located?",
    "options": [
-    "45 - Rh",
-    "45 - H",
-    "45 - Mc",
-    "45 - Fl"
+    "Oceania",
+    "Asia",
+    "South America",
+    "Europe"
    ],
-   "answer": 0,
-   "explanation": "Only 45 - Rh is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "answer": 1,
+   "explanation": "Mongolia is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0951",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Expedite - Dilemma",
-    "Expedite - Hasten",
-    "Expedite - Thin",
-    "Expedite - Stubborn"
+    "38 - Pt",
+    "38 - Fm",
+    "38 - Sr",
+    "38 - Pr"
    ],
-   "answer": 1,
-   "explanation": "Only Expedite - Hasten is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 2,
+   "explanation": "Only 38 - Sr is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -14287,29 +14287,29 @@
    "id": "gk-misc-p17-0952",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Erudite - Improve",
-    "Erudite - Blame",
-    "Erudite - Ignorant",
-    "Erudite - Safe"
+    "Exhaustive - Hopeless",
+    "Exhaustive - Thorough",
+    "Exhaustive - Notorious",
+    "Exhaustive - Flood"
    ],
-   "answer": 2,
-   "explanation": "Only Erudite - Ignorant is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 1,
+   "explanation": "Only Exhaustive - Thorough is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0953",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "At sixes and sevens - In disorder",
-    "Cold shoulder - Deliberate indifference",
-    "Rest on one's laurels - To shift responsibility",
-    "A red letter day - An important day"
+    "Malleable - Retain",
+    "Malleable - Enthusiasm",
+    "Malleable - Careless",
+    "Malleable - Rigid"
    ],
-   "answer": 2,
-   "explanation": "The pair Rest on one's laurels - To shift responsibility is not correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 3,
+   "explanation": "Only Malleable - Rigid is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14317,74 +14317,74 @@
    "id": "gk-misc-p17-0954",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Animals that eat plants and flesh - Omnivores",
-    "The practice of having many wives - Polygamy",
-    "A person who talks in his sleep - Somniloquist",
-    "One who loves mankind - Epitaph"
+    "Pull one's socks up - In disorder",
+    "A hot potato - A controversial issue",
+    "A man of straw - A person of no substance",
+    "Every inch - Completely"
    ],
-   "answer": 3,
-   "explanation": "The pair One who loves mankind - Epitaph is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 0,
+   "explanation": "The pair Pull one's socks up - In disorder is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0955",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Supersede - Supercede",
-    "Supersede - Referance",
-    "Supersede - Sargeant",
-    "Supersede - Relevent"
-   ],
-   "answer": 0,
-   "explanation": "Only Supersede - Supercede is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0956",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "FRBM - Association of Mutual Funds in India",
-    "FRBM - Bhabha Atomic Research Centre",
-    "FRBM - Fiscal Responsibility and Budget Management",
-    "FRBM - Geostationary Earth Orbit"
+    "GSLV - Subscriber Identity Module",
+    "GSLV - Employees' State Insurance",
+    "GSLV - Geosynchronous Satellite Launch Vehicle",
+    "GSLV - Gross Domestic Product"
    ],
    "answer": 2,
-   "explanation": "Only FRBM - Fiscal Responsibility and Budget Management is correctly matched.",
+   "explanation": "Only GSLV - Geosynchronous Satellite Launch Vehicle is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0957",
-   "question": "The currency Somoni is used in which country?",
+   "id": "gk-misc-p17-0956",
+   "question": "In which continent is Eritrea located?",
    "options": [
-    "Saudi Arabia",
-    "Latvia",
-    "Tajikistan",
-    "Madagascar"
+    "Africa",
+    "Europe",
+    "South America",
+    "Oceania"
    ],
-   "answer": 2,
-   "explanation": "Somoni is the currency of Tajikistan.",
+   "answer": 0,
+   "explanation": "Eritrea is located in Africa.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0957",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "38 - Mt",
+    "38 - I",
+    "38 - Ga",
+    "38 - Sr"
+   ],
+   "answer": 3,
+   "explanation": "Only 38 - Sr is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0958",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "54 - Xe",
-    "54 - Au",
-    "54 - Mo",
-    "54 - Tb"
+    "Exhaustive - Thorough",
+    "Exhaustive - Vary",
+    "Exhaustive - Nurture",
+    "Exhaustive - Arrogant"
    ],
    "answer": 0,
-   "explanation": "Only 54 - Xe is correctly matched.",
-   "topic": "Periodic Table",
+   "explanation": "Only Exhaustive - Thorough is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14392,179 +14392,179 @@
    "id": "gk-misc-p17-0959",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Innovative - Greed",
-    "Innovative - Original",
-    "Innovative - Predicament",
-    "Innovative - Excessive"
+    "Malleable - Rigid",
+    "Malleable - Retain",
+    "Malleable - Turbulent",
+    "Malleable - Taciturn"
    ],
-   "answer": 1,
-   "explanation": "Only Innovative - Original is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 0,
+   "explanation": "Only Malleable - Rigid is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0960",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Spurious - Divided",
-    "Spurious - Genuine",
-    "Spurious - Beneficial",
-    "Spurious - Original"
+    "Run amuck - Begin a conversation",
+    "Take to task - Reprimand",
+    "Take a back seat - Occupy a less important position",
+    "End in smoke - Come to nothing"
    ],
-   "answer": 1,
-   "explanation": "Only Spurious - Genuine is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "The pair Run amuck - Begin a conversation is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0961",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "All in all - Most important",
-    "To put a spoke in one's wheel - To obstruct a plan",
-    "Once in a blue moon - A narrow escape",
-    "Dodge the issue - Avoid the main point"
-   ],
-   "answer": 2,
-   "explanation": "The pair Once in a blue moon - A narrow escape is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0962",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "The murder of a human being - Homicide",
-    "One who lives a simple life without possessions - Annuals",
-    "A life story written by another person - Biography",
-    "One who studies population - Demographer"
-   ],
-   "answer": 1,
-   "explanation": "The pair One who lives a simple life without possessions - Annuals is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0963",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Lightning - Anonimous",
-    "Lightning - Geniune",
-    "Lightning - Lightening",
-    "Lightning - Phenomenan"
-   ],
-   "answer": 2,
-   "explanation": "Only Lightning - Lightening is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0964",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "IFSC - Indian Financial System Code",
-    "IFSC - Asian Development Bank",
-    "IFSC - European Organization for Nuclear Research",
-    "IFSC - Association of South East Asian Nations"
+    "GSLV - Geosynchronous Satellite Launch Vehicle",
+    "GSLV - Tax Deducted at Source",
+    "GSLV - Indian Council of Medical Research",
+    "GSLV - Fiscal Responsibility and Budget Management"
    ],
    "answer": 0,
-   "explanation": "Only IFSC - Indian Financial System Code is correctly matched.",
+   "explanation": "Only GSLV - Geosynchronous Satellite Launch Vehicle is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0965",
-   "question": "The currency Euro is used in which country?",
+   "id": "gk-misc-p17-0962",
+   "question": "In which continent is Belarus located?",
    "options": [
-    "Japan",
-    "Austria",
-    "Vatican City",
-    "Republic of the Congo"
+    "North America",
+    "Asia",
+    "Africa",
+    "Europe"
    ],
-   "answer": 2,
-   "explanation": "Euro is the currency of Vatican City.",
+   "answer": 3,
+   "explanation": "Belarus is located in Europe.",
    "topic": "Countries, Capitals and Currencies",
-   "level": 3,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0966",
+   "id": "gk-misc-p17-0963",
    "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "54 - Xe",
-    "54 - Tc",
-    "54 - U",
-    "54 - Mg"
+    "13 - Al",
+    "13 - Tm",
+    "13 - W",
+    "13 - Au"
    ],
    "answer": 0,
-   "explanation": "Only 54 - Xe is correctly matched.",
+   "explanation": "Only 13 - Al is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0967",
+   "id": "gk-misc-p17-0964",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Innovative - Changeable",
-    "Innovative - Original",
-    "Innovative - Trivial",
-    "Innovative - Superfluous"
+    "Condemn - Denounce",
+    "Condemn - Secret",
+    "Condemn - Abundant",
+    "Condemn - Thrifty"
    ],
-   "answer": 1,
-   "explanation": "Only Innovative - Original is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Condemn - Denounce is correctly matched.",
    "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0968",
+   "id": "gk-misc-p17-0965",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Spurious - Reveal",
-    "Spurious - Lengthy",
-    "Spurious - Intermittent",
-    "Spurious - Genuine"
+    "Incessant - Intermittent",
+    "Incessant - Thrifty",
+    "Incessant - Luxurious",
+    "Incessant - Implicit"
    ],
-   "answer": 3,
-   "explanation": "Only Spurious - Genuine is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Incessant - Intermittent is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0969",
+   "id": "gk-misc-p17-0966",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Fly off the handle - Lose one's temper suddenly",
-    "For good - Permanently",
-    "To play to the gallery - Be ruined",
-    "Wear one's heart on one's sleeve - Show one's feelings openly"
+    "Look before you leap - Occupy a less important position",
+    "In the nick of time - Just in time",
+    "Hang fire - Remain undecided",
+    "A hard nut to crack - A difficult problem"
    ],
-   "answer": 2,
-   "explanation": "The pair To play to the gallery - Be ruined is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Look before you leap - Occupy a less important position is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0970",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "id": "gk-misc-p17-0967",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "One who believes in the existence of God - Chauvinism",
-    "A medicine that reduces pain - Analgesic",
-    "A disease that spreads worldwide - Pandemic",
-    "A place where bees are kept - Apiary"
+    "OTP - All India Council for Technical Education",
+    "OTP - One Time Password",
+    "OTP - Central Teacher Eligibility Test",
+    "OTP - National Pension System"
    ],
-   "answer": 0,
-   "explanation": "The pair One who believes in the existence of God - Chauvinism is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 1,
+   "explanation": "Only OTP - One Time Password is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0968",
+   "question": "In which continent is Lithuania located?",
+   "options": [
+    "Asia",
+    "Africa",
+    "Oceania",
+    "Europe"
+   ],
+   "answer": 3,
+   "explanation": "Lithuania is located in Europe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0969",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "13 - Hf",
+    "13 - Pt",
+    "13 - Rg",
+    "13 - Al"
+   ],
+   "answer": 3,
+   "explanation": "Only 13 - Al is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0970",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Condemn - Compassion",
+    "Condemn - Denounce",
+    "Condemn - Condemn",
+    "Condemn - Rant"
+   ],
+   "answer": 1,
+   "explanation": "Only Condemn - Denounce is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14572,74 +14572,74 @@
    "id": "gk-misc-p17-0971",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Lightning - Accesible",
-    "Lightning - Lightening",
-    "Lightning - Oportunity",
-    "Lightning - Unforseen"
+    "Incessant - Intermittent",
+    "Incessant - Solitary",
+    "Incessant - Irresolute",
+    "Incessant - Garrulous"
    ],
-   "answer": 1,
-   "explanation": "Only Lightning - Lightening is correctly matched.",
-   "topic": "Spellings",
+   "answer": 0,
+   "explanation": "Only Incessant - Intermittent is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0972",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "IFSC - Intelligence Bureau",
-    "IFSC - Indian Financial System Code",
-    "IFSC - Pradhan Mantri Ujjwala Yojana",
-    "IFSC - Central Teacher Eligibility Test"
+    "Keep one's fingers crossed - Hope for a good result",
+    "Beyond the pale - Unacceptable",
+    "Break the ice - Begin a conversation",
+    "Every inch - Just in time"
    ],
-   "answer": 1,
-   "explanation": "Only IFSC - Indian Financial System Code is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 3,
+   "explanation": "The pair Every inch - Just in time is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0973",
-   "question": "The currency Swiss Franc is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Andorra",
-    "Tanzania",
-    "Romania",
-    "Liechtenstein"
+    "OTP - Intelligence Bureau",
+    "OTP - National Eligibility Test",
+    "OTP - One Time Password",
+    "OTP - Group of Twenty major economies"
    ],
-   "answer": 3,
-   "explanation": "Swiss Franc is the currency of Liechtenstein.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 2,
+   "explanation": "Only OTP - One Time Password is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0974",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "In which continent is Japan located?",
    "options": [
-    "15 - Rh",
-    "15 - Bi",
-    "15 - Au",
-    "15 - P"
+    "Europe",
+    "Africa",
+    "Asia",
+    "North America"
    ],
-   "answer": 3,
-   "explanation": "Only 15 - P is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "answer": 2,
+   "explanation": "Japan is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0975",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Indolent - Sensible",
-    "Indolent - Lazy",
-    "Indolent - Anger",
-    "Indolent - Disparage"
+    "101 - Fm",
+    "101 - Md",
+    "101 - Br",
+    "101 - Sg"
    ],
    "answer": 1,
-   "explanation": "Only Indolent - Lazy is correctly matched.",
-   "topic": "Synonyms",
+   "explanation": "Only 101 - Md is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -14647,29 +14647,29 @@
    "id": "gk-misc-p17-0976",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ominous - Plentiful",
-    "Ominous - Original",
-    "Ominous - Favourable",
-    "Ominous - Lax"
+    "Detrimental - Harmful",
+    "Detrimental - Relevant",
+    "Detrimental - Unharmed",
+    "Detrimental - Trivial"
    ],
-   "answer": 2,
-   "explanation": "Only Ominous - Favourable is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "Only Detrimental - Harmful is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0977",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Above board - Honest and open",
-    "An open book - Something easily understood",
-    "Pay through the nose - A controversial issue",
-    "By and large - Generally"
+    "Superfluous - Neglect",
+    "Superfluous - Constant",
+    "Superfluous - Luxurious",
+    "Superfluous - Necessary"
    ],
-   "answer": 2,
-   "explanation": "The pair Pay through the nose - A controversial issue is not correctly matched.",
-   "topic": "Idioms and Phrases",
+   "answer": 3,
+   "explanation": "Only Superfluous - Necessary is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14677,74 +14677,74 @@
    "id": "gk-misc-p17-0978",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "One who is between seventy and eighty years old - Septuagenarian",
-    "Plants that live for one season - Theocracy",
-    "One who is always hopeful - Optimist",
-    "A place where weapons are stored - Armoury"
+    "At the drop of a hat - Immediately",
+    "Go to the dogs - Be ruined",
+    "To see red - To become very angry",
+    "To smell a rat - Begin a conversation"
    ],
-   "answer": 1,
-   "explanation": "The pair Plants that live for one season - Theocracy is not correctly matched.",
-   "topic": "One Word Substitution",
+   "answer": 3,
+   "explanation": "The pair To smell a rat - Begin a conversation is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0979",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beginning - Enrollment",
-    "Beginning - Agressive",
-    "Beginning - Enviroment",
-    "Beginning - Begining"
-   ],
-   "answer": 3,
-   "explanation": "Only Beginning - Begining is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0980",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "UNDP - Electromotive Force",
-    "UNDP - Universal Postal Union",
-    "UNDP - Institute of Banking Personnel Selection",
-    "UNDP - United Nations Development Programme"
+    "JEE - Joint Entrance Examination",
+    "JEE - Union Public Service Commission",
+    "JEE - Bombay Stock Exchange",
+    "JEE - Reserve Bank of India"
    ],
-   "answer": 3,
-   "explanation": "Only UNDP - United Nations Development Programme is correctly matched.",
+   "answer": 0,
+   "explanation": "Only JEE - Joint Entrance Examination is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0981",
-   "question": "The currency Euro is used in which country?",
+   "id": "gk-misc-p17-0980",
+   "question": "In which continent is Jordan located?",
    "options": [
-    "Eswatini",
-    "Slovenia",
-    "Netherlands",
-    "France"
+    "South America",
+    "Africa",
+    "Asia",
+    "North America"
    ],
    "answer": 2,
-   "explanation": "Euro is the currency of Netherlands.",
+   "explanation": "Jordan is located in Asia.",
    "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0981",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "101 - Ac",
+    "101 - Ir",
+    "101 - Hg",
+    "101 - Md"
+   ],
+   "answer": 3,
+   "explanation": "Only 101 - Md is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0982",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "15 - P",
-    "15 - Rf",
-    "15 - Cs",
-    "15 - Dy"
+    "Detrimental - Harmful",
+    "Detrimental - Concise",
+    "Detrimental - Unintentional",
+    "Detrimental - Confuse"
    ],
    "answer": 0,
-   "explanation": "Only 15 - P is correctly matched.",
-   "topic": "Periodic Table",
+   "explanation": "Only Detrimental - Harmful is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14752,179 +14752,179 @@
    "id": "gk-misc-p17-0983",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Indolent - Lazy",
-    "Indolent - Starvation",
-    "Indolent - Disprove",
-    "Indolent - Respected"
+    "Superfluous - Diminish",
+    "Superfluous - Necessary",
+    "Superfluous - Truth",
+    "Superfluous - Counterfeit"
    ],
-   "answer": 0,
-   "explanation": "Only Indolent - Lazy is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 1,
+   "explanation": "Only Superfluous - Necessary is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0984",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ominous - Unruly",
-    "Ominous - Favourable",
-    "Ominous - Idealistic",
-    "Ominous - Abundance"
+    "Black sheep - Act so as to make retreat impossible",
+    "With flying colours - With great success",
+    "Sailing in the same boat - Facing the same difficulty",
+    "In the teeth of - In direct opposition to"
    ],
-   "answer": 1,
-   "explanation": "Only Ominous - Favourable is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 0,
+   "explanation": "The pair Black sheep - Act so as to make retreat impossible is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0985",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Go through fire and water - In a great hurry",
-    "Live from hand to mouth - Barely manage to survive",
-    "To turn a deaf ear - To ignore",
-    "Green horn - An inexperienced person"
-   ],
-   "answer": 0,
-   "explanation": "The pair Go through fire and water - In a great hurry is not correctly matched.",
-   "topic": "Idioms and Phrases",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0986",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "One who loves collecting coins - Numismatist",
-    "A person who has just started learning something - Monologue",
-    "An imaginary place where everything is bad - Dystopia",
-    "A person who walks in his sleep - Somnambulist"
-   ],
-   "answer": 1,
-   "explanation": "The pair A person who has just started learning something - Monologue is not correctly matched.",
-   "topic": "One Word Substitution",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0987",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Beginning - Appropraite",
-    "Beginning - Embarass",
-    "Beginning - Interupt",
-    "Beginning - Begining"
-   ],
-   "answer": 3,
-   "explanation": "Only Beginning - Begining is correctly matched.",
-   "topic": "Spellings",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p17-0988",
    "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "UNDP - Enforcement Directorate",
-    "UNDP - National Defence Academy",
-    "UNDP - Telecom Regulatory Authority of India",
-    "UNDP - United Nations Development Programme"
+    "JEE - Point of Sale",
+    "JEE - Foreign Direct Investment",
+    "JEE - Joint Entrance Examination",
+    "JEE - Alternating Current"
    ],
-   "answer": 3,
-   "explanation": "Only UNDP - United Nations Development Programme is correctly matched.",
+   "answer": 2,
+   "explanation": "Only JEE - Joint Entrance Examination is correctly matched.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0989",
-   "question": "The currency CFA Franc is used in which country?",
+   "id": "gk-misc-p17-0986",
+   "question": "In which continent is South Africa located?",
    "options": [
-    "Cameroon",
-    "Nepal",
-    "Jamaica",
-    "Fiji"
+    "South America",
+    "Asia",
+    "Europe",
+    "Africa"
    ],
-   "answer": 0,
-   "explanation": "CFA Franc is the currency of Cameroon.",
+   "answer": 3,
+   "explanation": "South Africa is located in Africa.",
    "topic": "Countries, Capitals and Currencies",
-   "level": 3,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0990",
+   "id": "gk-misc-p17-0987",
    "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "66 - Es",
-    "66 - Dy",
-    "66 - Tm",
-    "66 - Er"
+    "104 - Ho",
+    "104 - As",
+    "104 - Rf",
+    "104 - Al"
    ],
-   "answer": 1,
-   "explanation": "Only 66 - Dy is correctly matched.",
+   "answer": 2,
+   "explanation": "Only 104 - Rf is correctly matched.",
    "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0991",
+   "id": "gk-misc-p17-0988",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Paucity - Inherent",
-    "Paucity - Scarcity",
-    "Paucity - Hidden",
-    "Paucity - Shy"
+    "Profuse - Commonplace",
+    "Profuse - Error",
+    "Profuse - Describe",
+    "Profuse - Abundant"
    ],
-   "answer": 1,
-   "explanation": "Only Paucity - Scarcity is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Profuse - Abundant is correctly matched.",
    "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0992",
+   "id": "gk-misc-p17-0989",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Sporadic - Frequent",
-    "Sporadic - Sensible",
-    "Sporadic - Reveal",
-    "Sporadic - Scarce"
+    "Destitute - Sufficient",
+    "Destitute - Wealthy",
+    "Destitute - Overturn",
+    "Destitute - Neglect"
    ],
-   "answer": 0,
-   "explanation": "Only Sporadic - Frequent is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Destitute - Wealthy is correctly matched.",
    "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0993",
+   "id": "gk-misc-p17-0990",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "To have a finger in every pie - To be involved in everything",
-    "Have an axe to grind - Have a selfish motive",
-    "Tide over - Help in a difficult period",
-    "Fair-weather friend - Speak plainly"
+    "A feather in one's cap - Listening attentively",
+    "French leave - Absence without permission",
+    "Rest on one's laurels - Be satisfied with past achievements",
+    "Dragging one's feet - Deliberately delaying"
    ],
-   "answer": 3,
-   "explanation": "The pair Fair-weather friend - Speak plainly is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair A feather in one's cap - Listening attentively is not correctly matched.",
    "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p17-0994",
-   "question": "Which of the following pairs is NOT correctly matched?",
+   "id": "gk-misc-p17-0991",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Plants that live for one season - Annuals",
-    "A place where birds are kept - Aviary",
-    "One who studies the origin of words - Theist",
-    "A disease that spreads by contact - Contagious"
+    "UPSC - Indian Institute of Management",
+    "UPSC - Union Public Service Commission",
+    "UPSC - United Nations Children's Fund",
+    "UPSC - Central Board of Secondary Education"
+   ],
+   "answer": 1,
+   "explanation": "Only UPSC - Union Public Service Commission is correctly matched.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0992",
+   "question": "In which continent is Turkey located?",
+   "options": [
+    "Asia",
+    "North America",
+    "Africa",
+    "Europe"
+   ],
+   "answer": 0,
+   "explanation": "Turkey is located in Asia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0993",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "options": [
+    "104 - Rf",
+    "104 - B",
+    "104 - Tc",
+    "104 - Na"
+   ],
+   "answer": 0,
+   "explanation": "Only 104 - Rf is correctly matched.",
+   "topic": "Periodic Table",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p17-0994",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Profuse - Lazy",
+    "Profuse - Hinder",
+    "Profuse - Abundant",
+    "Profuse - Forsake"
    ],
    "answer": 2,
-   "explanation": "The pair One who studies the origin of words - Theist is not correctly matched.",
-   "topic": "One Word Substitution",
+   "explanation": "Only Profuse - Abundant is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   },
@@ -14932,74 +14932,74 @@
    "id": "gk-misc-p17-0995",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Immediate - Immediat",
-    "Immediate - Procede",
-    "Immediate - Religous",
-    "Immediate - Cemetry"
+    "Destitute - Expert",
+    "Destitute - Wealthy",
+    "Destitute - Cowardly",
+    "Destitute - Strengthen"
    ],
-   "answer": 0,
-   "explanation": "Only Immediate - Immediat is correctly matched.",
-   "topic": "Spellings",
+   "answer": 1,
+   "explanation": "Only Destitute - Wealthy is correctly matched.",
+   "topic": "Antonyms",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0996",
-   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
+   "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "ATP - National Human Rights Commission",
-    "ATP - National Defence Academy",
-    "ATP - Institute of Banking Personnel Selection",
-    "ATP - Adenosine Triphosphate"
+    "In the nick of time - In close partnership",
+    "To laugh up one's sleeve - To be secretly amused",
+    "To turn a deaf ear - To ignore",
+    "High and dry - Stranded"
    ],
-   "answer": 3,
-   "explanation": "Only ATP - Adenosine Triphosphate is correctly matched.",
-   "topic": "Abbreviations",
+   "answer": 0,
+   "explanation": "The pair In the nick of time - In close partnership is not correctly matched.",
+   "topic": "Idioms and Phrases",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0997",
-   "question": "The currency Nakfa is used in which country?",
+   "question": "Which of the following pairs of abbreviation and full form is correctly matched?",
    "options": [
-    "Ukraine",
-    "Jamaica",
-    "Eritrea",
-    "Barbados"
+    "UPSC - Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "UPSC - World Trade Organization",
+    "UPSC - Net Asset Value",
+    "UPSC - Union Public Service Commission"
    ],
-   "answer": 2,
-   "explanation": "Nakfa is the currency of Eritrea.",
-   "topic": "Countries, Capitals and Currencies",
+   "answer": 3,
+   "explanation": "Only UPSC - Union Public Service Commission is correctly matched.",
+   "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0998",
-   "question": "Which of the following pairs of element and symbol is correctly matched?",
+   "question": "In which continent is Uruguay located?",
    "options": [
-    "66 - Dy",
-    "66 - Er",
-    "66 - Ts",
-    "66 - Be"
+    "South America",
+    "Africa",
+    "North America",
+    "Asia"
    ],
    "answer": 0,
-   "explanation": "Only 66 - Dy is correctly matched.",
-   "topic": "Periodic Table",
-   "level": 3,
+   "explanation": "Uruguay is located in South America.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "gk-misc-p17-0999",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which of the following pairs of element and symbol is correctly matched?",
    "options": [
-    "Paucity - Scarcity",
-    "Paucity - Greed",
-    "Paucity - Concise",
-    "Paucity - Absurd"
+    "27 - Ac",
+    "27 - Co",
+    "27 - Ts",
+    "27 - Sr"
    ],
-   "answer": 0,
-   "explanation": "Only Paucity - Scarcity is correctly matched.",
-   "topic": "Synonyms",
+   "answer": 1,
+   "explanation": "Only 27 - Co is correctly matched.",
+   "topic": "Periodic Table",
    "level": 3,
    "source": "generated"
   },
@@ -15007,14 +15007,14 @@
    "id": "gk-misc-p17-1000",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Sporadic - Frequent",
-    "Sporadic - Explicit",
-    "Sporadic - Rare",
-    "Sporadic - Decide"
+    "Enmity - Supreme",
+    "Enmity - Embodiment",
+    "Enmity - Sufficient",
+    "Enmity - Hostility"
    ],
-   "answer": 0,
-   "explanation": "Only Sporadic - Frequent is correctly matched.",
-   "topic": "Antonyms",
+   "answer": 3,
+   "explanation": "Only Enmity - Hostility is correctly matched.",
+   "topic": "Synonyms",
    "level": 3,
    "source": "generated"
   }

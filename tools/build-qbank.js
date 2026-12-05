@@ -75,13 +75,18 @@ const keyOf = (q) => norm(q.q) + "|" + norm((q.opts || []).slice().sort().join("
 function loadAuthored(slug) {
   const f = path.join(AUTHORED, slug + ".js");
   if (!fs.existsSync(f)) return [];
-  return require(f).map((q, index) => {
+  const out = [];
+  require(f).forEach((q, index) => {
     assertQuestion(q, slug + " authored question " + (index + 1));
-    return {
+    const key = keyOf({ q: q.question, opts: q.options });
+    if (seenQuestions.has(key)) return;
+    seenQuestions.add(key);
+    out.push({
       question: q.question, options: q.options, answer: q.answer, explanation: q.explanation,
       topic: q.topic || "Curated", level: q.level === undefined ? 1 : q.level, source: "curated"
-    };
+    });
   });
+  return out;
 }
 
 /**
@@ -216,7 +221,7 @@ const PART_CHUNK_SIZE = 1000;
  * site footer can display the version based on the merge count.
  */
 function detectMergeInfo() {
-  let prevCount = 12;
+  let prevCount = 13;
   let prevMergeSha = null;
   try {
     if (fs.existsSync(SUMMARY)) {

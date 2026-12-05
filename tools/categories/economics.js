@@ -377,12 +377,12 @@
    "id": "economics-00025",
    "question": "The scheme Atmanirbhar Bharat Abhiyan was launched with which objective?",
    "options": [
-    "Piped drinking water to every rural household",
+    "Digital health ecosystem for India",
+    "Working capital loans for street vendors",
     "Self-reliant India initiative",
-    "Irrigation coverage and water use efficiency",
-    "Cleaning and conservation of the Ganga"
+    "Improving nutrition among children and women"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Atmanirbhar Bharat Abhiyan — Self-reliant India initiative.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -407,10 +407,10 @@
    "id": "economics-00027",
    "question": "The scheme PM Janjatiya Unnat Gram Abhiyan was launched with which objective?",
    "options": [
-    "Safety and empowerment of women",
+    "Piped drinking water to every rural household",
     "Income support of six thousand rupees to small farmers",
     "Development of tribal villages",
-    "Piped drinking water to every rural household"
+    "Crop insurance for farmers"
    ],
    "answer": 2,
    "explanation": "PM Janjatiya Unnat Gram Abhiyan — Development of tribal villages.",
@@ -437,12 +437,12 @@
    "id": "economics-00029",
    "question": "The scheme Ujjwala 2.0 was launched with which objective?",
    "options": [
-    "Extension of free LPG connections to migrant families",
-    "Food grain self-sufficiency",
-    "Upgraded health and wellness centres",
-    "Promoting startups and innovation"
+    "Building a semiconductor ecosystem in India",
+    "Digital health records and health infrastructure",
+    "Reform of school and higher education in India",
+    "Extension of free LPG connections to migrant families"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ujjwala 2.0 — Extension of free LPG connections to migrant families.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -467,12 +467,12 @@
    "id": "economics-00031",
    "question": "The scheme National Food Security Act was launched with which objective?",
    "options": [
+    "Irrigation coverage and water use efficiency",
+    "Development of fisheries and aquaculture",
     "Subsidised food grains to two-thirds of the population",
-    "Online national agriculture market for farmers",
-    "Universal immunisation of children",
-    "Self-reliant India initiative"
+    "Conservation and development of indigenous cattle"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "National Food Security Act — Subsidised food grains to two-thirds of the population.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -498,9 +498,9 @@
    "question": "The scheme Pradhan Mantri Awas Yojana was launched with which objective?",
    "options": [
     "Housing for all",
-    "Promoting manufacturing and investment in India",
-    "All-weather roads for rural areas",
-    "Improving nutrition among children and women"
+    "Pension for workers in the unorganised sector",
+    "Welfare and education of the girl child",
+    "Digital delivery of services and digital literacy"
    ],
    "answer": 0,
    "explanation": "Pradhan Mantri Awas Yojana — Housing for all.",
@@ -527,12 +527,12 @@
    "id": "economics-00035",
    "question": "The scheme One Nation One Ration Card was launched with which objective?",
    "options": [
-    "Safety and empowerment of women",
-    "Free food grains to the poor",
-    "Promotion of electric and hybrid vehicles",
-    "Portable food entitlements across states"
+    "Emergency relief during the COVID-19 pandemic",
+    "Portable food entitlements across states",
+    "Day care facilities for working mothers",
+    "Production and use of green hydrogen"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "One Nation One Ration Card — Portable food entitlements across states.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -557,12 +557,12 @@
    "id": "economics-00037",
    "question": "The scheme Pradhan Mantri Matru Vandana Yojana was launched with which objective?",
    "options": [
-    "Self-reliance in oilseed production",
     "Working capital loans for street vendors",
     "Cash incentive for pregnant and lactating mothers",
-    "Digital health records and health infrastructure"
+    "Development of tribal villages",
+    "Collateral-free loans for micro enterprises"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Pradhan Mantri Matru Vandana Yojana — Cash incentive for pregnant and lactating mothers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "economics-00039",
    "question": "The scheme Jal Jeevan Mission was launched with which objective?",
    "options": [
+    "Promoting startups and innovation",
+    "Portable food entitlements across states",
     "Piped drinking water to every rural household",
-    "Cleaning and conservation of the Ganga",
-    "Upgraded health and wellness centres",
-    "Self-reliance in edible oil production"
+    "India's central bank digital currency pilot"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Jal Jeevan Mission — Piped drinking water to every rural household.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -617,12 +617,12 @@
    "id": "economics-00041",
    "question": "The scheme Mahatma Gandhi National Rural Employment Guarantee Scheme was launched with which objective?",
    "options": [
-    "Small savings scheme for the girl child",
-    "Cleanliness and sanitation for all",
     "Guaranteed wage employment in rural areas",
-    "Online national agriculture market for farmers"
+    "Self-reliant India initiative",
+    "Cash incentive for pregnant and lactating mothers",
+    "Income support of six thousand rupees to small farmers"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Mahatma Gandhi National Rural Employment Guarantee Scheme — Guaranteed wage employment in rural areas.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -647,12 +647,12 @@
    "id": "economics-00043",
    "question": "The scheme Pradhan Mantri Fasal Bima Yojana was launched with which objective?",
    "options": [
-    "Development of tribal villages",
-    "Integrated infrastructure planning platform",
-    "Crop insurance for farmers",
-    "Collateral-free loans for micro enterprises"
+    "Cleanliness and sanitation for all",
+    "Financial inclusion through zero balance bank accounts",
+    "Promoting manufacturing and investment in India",
+    "Crop insurance for farmers"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Pradhan Mantri Fasal Bima Yojana — Crop insurance for farmers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -677,12 +677,12 @@
    "id": "economics-00045",
    "question": "The scheme White Revolution 2.0 was launched with which objective?",
    "options": [
-    "Support to traditional artisans and craftspeople",
-    "Cooperative development of the dairy sector",
+    "Promoting startups and innovation",
     "Pension for workers in the unorganised sector",
-    "Soil testing and nutrient recommendations"
+    "Cooperative development of the dairy sector",
+    "Self-reliance in oilseed production"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "White Revolution 2.0 — Cooperative development of the dairy sector.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -707,10 +707,10 @@
    "id": "economics-00047",
    "question": "The scheme Mission Shakti was launched with which objective?",
    "options": [
-    "India's central bank digital currency pilot",
-    "Skill certification of youth",
+    "Day care facilities for working mothers",
+    "Irrigation coverage and water use efficiency",
     "Safety and empowerment of women",
-    "Cleanliness and sanitation for all"
+    "Crop insurance for farmers"
    ],
    "answer": 2,
    "explanation": "Mission Shakti — Safety and empowerment of women.",
@@ -737,12 +737,12 @@
    "id": "economics-00049",
    "question": "The scheme Pradhan Mantri Ujjwala Yojana was launched with which objective?",
    "options": [
-    "Digital health ecosystem for India",
-    "Food grain self-sufficiency",
+    "Skill certification of youth",
     "Free LPG connections to women from poor households",
-    "Collateral-free loans for micro enterprises"
+    "Promoting startups and innovation",
+    "Income support of six thousand rupees to small farmers"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Pradhan Mantri Ujjwala Yojana — Free LPG connections to women from poor households.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -768,9 +768,9 @@
    "question": "The scheme PM Gati Shakti was launched with which objective?",
    "options": [
     "Integrated infrastructure planning platform",
-    "Free food grains to the poor",
-    "Building a semiconductor ecosystem in India",
-    "India's central bank digital currency pilot"
+    "Universal immunisation of children",
+    "Production and use of green hydrogen",
+    "Conservation and development of indigenous cattle"
    ],
    "answer": 0,
    "explanation": "PM Gati Shakti — Integrated infrastructure planning platform.",
@@ -797,12 +797,12 @@
    "id": "economics-00053",
    "question": "The scheme Skill India Mission was launched with which objective?",
    "options": [
+    "Rooftop solar power for households",
+    "Self-reliance in oilseed production",
     "Skill development and employability of youth",
-    "Universal immunisation of children",
-    "Working capital loans for street vendors",
-    "Health insurance cover of five lakh rupees per family"
+    "Portable food entitlements across states"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Skill India Mission — Skill development and employability of youth.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -827,10 +827,10 @@
    "id": "economics-00055",
    "question": "The scheme Ayushman Arogya Mandir was launched with which objective?",
    "options": [
-    "Soil testing and nutrient recommendations",
-    "Cleaning and conservation of the Ganga",
+    "Digital health records and health infrastructure",
+    "Safety and empowerment of women",
     "Upgraded health and wellness centres",
-    "Promotion of electric and hybrid vehicles"
+    "Improving nutrition among children and women"
    ],
    "answer": 2,
    "explanation": "Ayushman Arogya Mandir — Upgraded health and wellness centres.",
@@ -857,10 +857,10 @@
    "id": "economics-00057",
    "question": "The scheme PM CARES Fund was launched with which objective?",
    "options": [
-    "Income support of six thousand rupees to small farmers",
+    "Pension for workers in the unorganised sector",
     "Emergency relief during the COVID-19 pandemic",
-    "Sustainable and citizen friendly urban development",
-    "Incentives to boost manufacturing across sectors"
+    "Piped drinking water to every rural household",
+    "Development of fisheries and aquaculture"
    ],
    "answer": 1,
    "explanation": "PM CARES Fund — Emergency relief during the COVID-19 pandemic.",
@@ -887,12 +887,12 @@
    "id": "economics-00059",
    "question": "The scheme Namami Gange was launched with which objective?",
    "options": [
-    "Improving nutrition among children and women",
-    "Soil testing and nutrient recommendations",
-    "Extension of free LPG connections to migrant families",
-    "Cleaning and conservation of the Ganga"
+    "Cleaning and conservation of the Ganga",
+    "Rooftop solar power for households",
+    "Skill development and employability of youth",
+    "Soil testing and nutrient recommendations"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Namami Gange — Cleaning and conservation of the Ganga.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -917,12 +917,12 @@
    "id": "economics-00061",
    "question": "The scheme e-NAM was launched with which objective?",
    "options": [
-    "Promotion of electric and hybrid vehicles",
+    "Financial inclusion through zero balance bank accounts",
+    "Universal immunisation of children",
     "Online national agriculture market for farmers",
-    "Safety and empowerment of women",
-    "Skill development and employability of youth"
+    "Guaranteed wage employment in rural areas"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "e-NAM — Online national agriculture market for farmers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -947,12 +947,12 @@
    "id": "economics-00063",
    "question": "The scheme PM Surya Ghar Muft Bijli Yojana was launched with which objective?",
    "options": [
+    "Portable food entitlements across states",
     "Rooftop solar power for households",
-    "Development of horticulture",
-    "Subsidised food grains to two-thirds of the population",
-    "Working capital loans for street vendors"
+    "Free food grains to the poor",
+    "Self-reliance in oilseed production"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "PM Surya Ghar Muft Bijli Yojana — Rooftop solar power for households.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -977,12 +977,12 @@
    "id": "economics-00065",
    "question": "The scheme Kisan Credit Card was launched with which objective?",
    "options": [
-    "Building a semiconductor ecosystem in India",
-    "Guaranteed wage employment in rural areas",
-    "Self-reliance in edible oil production",
-    "Credit facility for farmers"
+    "Production and use of green hydrogen",
+    "Credit facility for farmers",
+    "Reform of school and higher education in India",
+    "Upgraded health and wellness centres"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Kisan Credit Card — Credit facility for farmers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1007,12 +1007,12 @@
    "id": "economics-00067",
    "question": "The scheme Swachh Bharat Mission was launched with which objective?",
    "options": [
-    "Subsidised food grains to two-thirds of the population",
-    "Self-reliant India initiative",
-    "Rapid transformation of backward districts",
-    "Cleanliness and sanitation for all"
+    "Housing for all",
+    "Cleanliness and sanitation for all",
+    "Conservation and development of indigenous cattle",
+    "Working capital loans for street vendors"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Swachh Bharat Mission — Cleanliness and sanitation for all.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1037,12 +1037,12 @@
    "id": "economics-00069",
    "question": "The scheme National Digital Health Mission was launched with which objective?",
    "options": [
-    "Self-reliance in edible oil production",
+    "India's central bank digital currency pilot",
+    "All-weather roads for rural areas",
     "Digital health ecosystem for India",
-    "Loans to women and scheduled caste entrepreneurs",
-    "Financial inclusion through zero balance bank accounts"
+    "Self-reliance in edible oil production"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "National Digital Health Mission — Digital health ecosystem for India.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1067,12 +1067,12 @@
    "id": "economics-00071",
    "question": "The scheme Aspirational Districts Programme was launched with which objective?",
    "options": [
+    "Skill certification of youth",
     "Rapid transformation of backward districts",
-    "Self-reliance in oilseed production",
-    "Upgraded health and wellness centres",
-    "Food grain self-sufficiency"
+    "Cash incentive for pregnant and lactating mothers",
+    "Conservation and development of indigenous cattle"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Aspirational Districts Programme — Rapid transformation of backward districts.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1097,12 +1097,12 @@
    "id": "economics-00073",
    "question": "The scheme Rashtriya Gokul Mission was launched with which objective?",
    "options": [
-    "Small savings scheme for the girl child",
-    "Self-reliance in edible oil production",
-    "Portable food entitlements across states",
-    "Conservation and development of indigenous cattle"
+    "Self-reliance in oilseed production",
+    "Development of tribal villages",
+    "Conservation and development of indigenous cattle",
+    "Extension of free LPG connections to migrant families"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Rashtriya Gokul Mission — Conservation and development of indigenous cattle.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1127,8 +1127,8 @@
    "id": "economics-00075",
    "question": "The scheme Green Revolution was launched with which objective?",
    "options": [
-    "Safety and empowerment of women",
-    "Universal immunisation of children",
+    "Conservation and development of indigenous cattle",
+    "Irrigation coverage and water use efficiency",
     "Integrated infrastructure planning platform",
     "Food grain self-sufficiency"
    ],
@@ -1157,9 +1157,9 @@
    "id": "economics-00077",
    "question": "The scheme e-Rupee was launched with which objective?",
    "options": [
-    "Extension of free LPG connections to migrant families",
-    "Income support of six thousand rupees to small farmers",
-    "Integrated infrastructure planning platform",
+    "Sustainable and citizen friendly urban development",
+    "Day care facilities for working mothers",
+    "Self-reliance in edible oil production",
     "India's central bank digital currency pilot"
    ],
    "answer": 3,
@@ -1187,12 +1187,12 @@
    "id": "economics-00079",
    "question": "The scheme Pradhan Mantri Mudra Yojana was launched with which objective?",
    "options": [
-    "Welfare and education of the girl child",
     "Collateral-free loans for micro enterprises",
-    "Emergency relief during the COVID-19 pandemic",
-    "Digital delivery of services and digital literacy"
+    "Piped drinking water to every rural household",
+    "Production and use of green hydrogen",
+    "Support to traditional artisans and craftspeople"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Pradhan Mantri Mudra Yojana — Collateral-free loans for micro enterprises.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1217,12 +1217,12 @@
    "id": "economics-00081",
    "question": "The scheme Smart Cities Mission was launched with which objective?",
    "options": [
-    "Development of horticulture",
-    "Integrated infrastructure planning platform",
-    "All-weather roads for rural areas",
-    "Sustainable and citizen friendly urban development"
+    "Pension for workers in the unorganised sector",
+    "Skill development and employability of youth",
+    "Sustainable and citizen friendly urban development",
+    "Development of horticulture"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Smart Cities Mission — Sustainable and citizen friendly urban development.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1247,12 +1247,12 @@
    "id": "economics-00083",
    "question": "The scheme Atal Pension Yojana was launched with which objective?",
    "options": [
+    "Self-reliant India initiative",
     "Pension for workers in the unorganised sector",
-    "Skill certification of youth",
-    "Free food grains to the poor",
-    "Digital health records and health infrastructure"
+    "Collateral-free loans for micro enterprises",
+    "Guaranteed wage employment in rural areas"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Atal Pension Yojana — Pension for workers in the unorganised sector.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1263,8 +1263,8 @@
    "question": "Which is the apex bank of India?",
    "options": [
     "Federal Reserve",
-    "GST",
-    "Pradhan Mantri Mudra Yojana",
+    "Washington, D.C.",
+    "Article 280",
     "Reserve Bank of India"
    ],
    "answer": 3,
@@ -1277,12 +1277,12 @@
    "id": "economics-00085",
    "question": "The scheme FAME India Scheme was launched with which objective?",
    "options": [
+    "Development of fisheries and aquaculture",
     "Promotion of electric and hybrid vehicles",
-    "Credit facility for farmers",
-    "Incentives to boost manufacturing across sectors",
-    "Day care facilities for working mothers"
+    "Development of tribal villages",
+    "Cash incentive for pregnant and lactating mothers"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "FAME India Scheme — Promotion of electric and hybrid vehicles.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1292,10 +1292,10 @@
    "id": "economics-00086",
    "question": "Which bank was created from the Imperial Bank of India?",
    "options": [
-    "1982",
-    "Verghese Kurien",
+    "Primary deficit",
+    "Lending rate",
     "State Bank of India",
-    "Karl Marx"
+    "Oligopoly"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -1307,12 +1307,12 @@
    "id": "economics-00087",
    "question": "The scheme PM Vishwakarma Yojana was launched with which objective?",
    "options": [
-    "Support to traditional artisans and craftspeople",
-    "Safety and empowerment of women",
-    "Day care facilities for working mothers",
-    "Guaranteed wage employment in rural areas"
+    "Integrated infrastructure planning platform",
+    "Digital health records and health infrastructure",
+    "Cleaning and conservation of the Ganga",
+    "Support to traditional artisans and craftspeople"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "PM Vishwakarma Yojana — Support to traditional artisans and craftspeople.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1322,12 +1322,12 @@
    "id": "economics-00088",
    "question": "Where is the headquarters of the New Development Bank?",
    "options": [
-    "Shanghai",
-    "D. Udaya Kumar",
-    "1992",
-    "TRAI"
+    "GST",
+    "Bank of Japan",
+    "Manufacturing",
+    "Shanghai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1337,12 +1337,12 @@
    "id": "economics-00089",
    "question": "The scheme Digital India was launched with which objective?",
    "options": [
-    "Self-reliance in oilseed production",
-    "Digital delivery of services and digital literacy",
-    "Promoting manufacturing and investment in India",
-    "Health insurance cover of five lakh rupees per family"
+    "Development of tribal villages",
+    "Soil testing and nutrient recommendations",
+    "Support to traditional artisans and craftspeople",
+    "Digital delivery of services and digital literacy"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Digital India — Digital delivery of services and digital literacy.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1352,12 +1352,12 @@
    "id": "economics-00090",
    "question": "Which currency is used by most countries of the European Union?",
    "options": [
-    "Euro",
+    "Lala Lajpat Rai",
     "2017",
-    "Customs duty",
-    "Narasimham Committee"
+    "Wholesale Price Index",
+    "Euro"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1367,12 +1367,12 @@
    "id": "economics-00091",
    "question": "The scheme Make in India was launched with which objective?",
    "options": [
-    "Sustainable and citizen friendly urban development",
-    "Soil testing and nutrient recommendations",
+    "Day care facilities for working mothers",
     "Promoting manufacturing and investment in India",
-    "Cleaning and conservation of the Ganga"
+    "Self-reliant India initiative",
+    "Digital delivery of services and digital literacy"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Make in India — Promoting manufacturing and investment in India.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1382,12 +1382,12 @@
    "id": "economics-00092",
    "question": "Who is known as the father of modern economics?",
    "options": [
+    "Osborne Smith",
     "Adam Smith",
-    "Unified Payments Interface",
-    "Goods and Services Tax",
-    "Bank rate"
+    "Cash Reserve Ratio",
+    "Liberalisation, Privatisation and Globalisation"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1397,12 +1397,12 @@
    "id": "economics-00093",
    "question": "The scheme Ayushman Bharat Vay Vandana Card was launched with which objective?",
    "options": [
-    "Crop insurance for farmers",
-    "Extension of free LPG connections to migrant families",
+    "Self-reliance in edible oil production",
     "Free health cover for senior citizens above seventy",
-    "Portable food entitlements across states"
+    "India's central bank digital currency pilot",
+    "Day care facilities for working mothers"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ayushman Bharat Vay Vandana Card — Free health cover for senior citizens above seventy.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1412,12 +1412,12 @@
    "id": "economics-00094",
    "question": "In which year was the Bombay Stock Exchange established?",
    "options": [
+    "Gross Domestic Product",
+    "Bank of Baroda",
     "1875",
-    "NITI Aayog",
-    "Euro",
-    "Rupee symbol"
+    "Six"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1427,9 +1427,9 @@
    "id": "economics-00095",
    "question": "The scheme Ayushman Bharat was launched with which objective?",
    "options": [
-    "Promoting startups and innovation",
-    "Cooperative development of the dairy sector",
-    "Development of tribal villages",
+    "Development of horticulture",
+    "Irrigation coverage and water use efficiency",
+    "India's central bank digital currency pilot",
     "Health insurance cover of five lakh rupees per family"
    ],
    "answer": 3,
@@ -1442,9 +1442,9 @@
    "id": "economics-00096",
    "question": "Which committee recommended the monetary policy framework in India?",
    "options": [
-    "Income inequality",
-    "101st Amendment",
-    "People's Bank of China",
+    "Agriculture and allied activities",
+    "1995",
+    "Gross Domestic Product",
     "Urjit Patel Committee"
    ],
    "answer": 3,
@@ -1457,12 +1457,12 @@
    "id": "economics-00097",
    "question": "The scheme Pradhan Mantri Jan Dhan Yojana was launched with which objective?",
    "options": [
-    "Financial inclusion through zero balance bank accounts",
-    "Loans to women and scheduled caste entrepreneurs",
-    "Income support of six thousand rupees to small farmers",
-    "Development of horticulture"
+    "Promoting manufacturing and investment in India",
+    "Online national agriculture market for farmers",
+    "Digital health ecosystem for India",
+    "Financial inclusion through zero balance bank accounts"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pradhan Mantri Jan Dhan Yojana — Financial inclusion through zero balance bank accounts.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1472,12 +1472,12 @@
    "id": "economics-00098",
    "question": "Which mission promotes manufacturing in India?",
    "options": [
-    "1951",
     "Make in India",
-    "General Agreement on Tariffs and Trade",
-    "Silver Revolution"
+    "Article 279A",
+    "Urjit Patel Committee",
+    "Consolidated Fund of India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1487,12 +1487,12 @@
    "id": "economics-00099",
    "question": "The scheme India Semiconductor Mission was launched with which objective?",
    "options": [
-    "Promotion of electric and hybrid vehicles",
-    "Digital health ecosystem for India",
-    "Free LPG connections to women from poor households",
-    "Building a semiconductor ecosystem in India"
+    "Building a semiconductor ecosystem in India",
+    "Promoting manufacturing and investment in India",
+    "Housing for all",
+    "Production and use of green hydrogen"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "India Semiconductor Mission — Building a semiconductor ecosystem in India.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1502,9 +1502,9 @@
    "id": "economics-00100",
    "question": "Which bank is known as the BRICS bank?",
    "options": [
-    "Privatisation",
-    "CACP",
-    "Payment bank",
+    "Statutory Liquidity Ratio",
+    "GST Council and CBIC",
+    "Net National Product",
     "New Development Bank"
    ],
    "answer": 3,
@@ -1517,12 +1517,12 @@
    "id": "economics-00101",
    "question": "The scheme Soil Health Card Scheme was launched with which objective?",
    "options": [
-    "Working capital loans for street vendors",
-    "Incentives to boost manufacturing across sectors",
-    "Health insurance cover of five lakh rupees per family",
-    "Soil testing and nutrient recommendations"
+    "Crop insurance for farmers",
+    "Soil testing and nutrient recommendations",
+    "Conservation and development of indigenous cattle",
+    "Production and use of green hydrogen"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Soil Health Card Scheme — Soil testing and nutrient recommendations.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1532,10 +1532,10 @@
    "id": "economics-00102",
    "question": "What is the interest rate at which banks lend to their best customers called?",
    "options": [
-    "Special Drawing Rights",
+    "GST Council and CBIC",
     "Prime lending rate",
-    "Adam Smith",
-    "Four"
+    "White Revolution",
+    "Per capita income"
    ],
    "answer": 1,
    "explanation": "Economics and banking fact.",
@@ -1547,12 +1547,12 @@
    "id": "economics-00103",
    "question": "The scheme Golden Revolution was launched with which objective?",
    "options": [
-    "Extension of free LPG connections to migrant families",
+    "Housing for all",
+    "Credit facility for farmers",
     "Development of horticulture",
-    "Welfare and education of the girl child",
-    "Promotion of electric and hybrid vehicles"
+    "Digital delivery of services and digital literacy"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Golden Revolution — Development of horticulture.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1562,12 +1562,12 @@
    "id": "economics-00104",
    "question": "Which body decides monetary policy in India?",
    "options": [
-    "Monopoly",
-    "Pradhan Mantri Mudra Yojana",
-    "Microeconomics",
-    "Monetary Policy Committee"
+    "Goods and Services Tax",
+    "Monetary Policy Committee",
+    "M. S. Swaminathan",
+    "2017"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1577,12 +1577,12 @@
    "id": "economics-00105",
    "question": "The scheme Pradhan Mantri Kisan Samman Nidhi was launched with which objective?",
    "options": [
-    "Income support of six thousand rupees to small farmers",
-    "Portable food entitlements across states",
-    "Skill certification of youth",
-    "Housing for all"
+    "Reform of school and higher education in India",
+    "Universal immunisation of children",
+    "Promoting startups and innovation",
+    "Income support of six thousand rupees to small farmers"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pradhan Mantri Kisan Samman Nidhi — Income support of six thousand rupees to small farmers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1592,12 +1592,12 @@
    "id": "economics-00106",
    "question": "What is a sustained fall in the general price level called?",
    "options": [
-    "1992",
-    "2010",
-    "Deflation",
-    "A price at which the government buys crops from farmers"
+    "Pradhan Mantri Mudra Yojana",
+    "Yellow Revolution",
+    "US Dollar",
+    "Deflation"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1607,12 +1607,12 @@
    "id": "economics-00107",
    "question": "The scheme Beti Bachao Beti Padhao was launched with which objective?",
    "options": [
-    "Incentives to boost manufacturing across sectors",
     "Welfare and education of the girl child",
-    "Upgraded health and wellness centres",
-    "Free health cover for senior citizens above seventy"
+    "Income support of six thousand rupees to small farmers",
+    "Day care facilities for working mothers",
+    "Irrigation coverage and water use efficiency"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Beti Bachao Beti Padhao — Welfare and education of the girl child.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1622,12 +1622,12 @@
    "id": "economics-00108",
    "question": "In which year was The Wealth of Nations published?",
    "options": [
-    "Services sector",
     "1776",
-    "C. D. Deshmukh",
-    "US Dollar"
+    "Osborne Smith",
+    "101st Amendment",
+    "PFRDA"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1637,9 +1637,9 @@
    "id": "economics-00109",
    "question": "The scheme Yellow Revolution was launched with which objective?",
    "options": [
-    "Welfare and education of the girl child",
-    "Emergency relief during the COVID-19 pandemic",
-    "Portable food entitlements across states",
+    "Cleanliness and sanitation for all",
+    "Pension for workers in the unorganised sector",
+    "Promoting manufacturing and investment in India",
     "Self-reliance in oilseed production"
    ],
    "answer": 3,
@@ -1652,12 +1652,12 @@
    "id": "economics-00110",
    "question": "Who was the first Indian Governor of the Reserve Bank of India?",
    "options": [
-    "C. D. Deshmukh",
-    "Oligopoly",
-    "Pradhan Mantri Mudra Yojana",
-    "Statutory Liquidity Ratio"
+    "Washington, D.C.",
+    "1944",
+    "Pradhan Mantri Jan Dhan Yojana",
+    "C. D. Deshmukh"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1668,8 +1668,8 @@
    "question": "The scheme Sukanya Samriddhi Yojana was launched with which objective?",
    "options": [
     "Development of tribal villages",
+    "Skill development and employability of youth",
     "Housing for all",
-    "Income support of six thousand rupees to small farmers",
     "Small savings scheme for the girl child"
    ],
    "answer": 3,
@@ -1682,12 +1682,12 @@
    "id": "economics-00112",
    "question": "Which body replaced the Planning Commission of India?",
    "options": [
-    "Blue Revolution",
-    "Consolidated Fund of India",
     "NITI Aayog",
-    "Fiscal deficit"
+    "Stagflation",
+    "Lala Lajpat Rai",
+    "Food Corporation of India"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1697,12 +1697,12 @@
    "id": "economics-00113",
    "question": "The scheme Blue Revolution was launched with which objective?",
    "options": [
-    "Cooperative development of the dairy sector",
-    "Safety and empowerment of women",
-    "Development of fisheries and aquaculture",
-    "Guaranteed wage employment in rural areas"
+    "Rapid transformation of backward districts",
+    "Integrated infrastructure planning platform",
+    "Support to traditional artisans and craftspeople",
+    "Development of fisheries and aquaculture"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Blue Revolution — Development of fisheries and aquaculture.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1712,10 +1712,10 @@
    "id": "economics-00114",
    "question": "Which scheme provides loans to micro-enterprises in India?",
    "options": [
-    "Mumbai",
-    "Consumer Price Index",
+    "Rupee symbol",
+    "Prime Minister of India",
     "Pradhan Mantri Mudra Yojana",
-    "State Bank of India"
+    "1966"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -1727,12 +1727,12 @@
    "id": "economics-00115",
    "question": "The scheme Pradhan Mantri Krishi Sinchayee Yojana was launched with which objective?",
    "options": [
-    "Portable food entitlements across states",
-    "Day care facilities for working mothers",
     "Irrigation coverage and water use efficiency",
-    "Cleaning and conservation of the Ganga"
+    "Rooftop solar power for households",
+    "Building a semiconductor ecosystem in India",
+    "Development of fisheries and aquaculture"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Pradhan Mantri Krishi Sinchayee Yojana — Irrigation coverage and water use efficiency.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1742,12 +1742,12 @@
    "id": "economics-00116",
    "question": "In which year was the rupee symbol adopted?",
    "options": [
-    "2010",
-    "Special Drawing Rights",
-    "Savings bank rate",
-    "Fiscal federalism"
+    "1966",
+    "Washington, D.C.",
+    "Prime Minister of India",
+    "2010"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1757,12 +1757,12 @@
    "id": "economics-00117",
    "question": "The scheme National Green Hydrogen Mission was launched with which objective?",
    "options": [
-    "Incentives to boost manufacturing across sectors",
-    "Development of tribal villages",
     "Production and use of green hydrogen",
-    "Promoting manufacturing and investment in India"
+    "Promoting manufacturing and investment in India",
+    "Day care facilities for working mothers",
+    "Improving nutrition among children and women"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "National Green Hydrogen Mission — Production and use of green hydrogen.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1772,12 +1772,12 @@
    "id": "economics-00118",
    "question": "How many major banks were nationalised in India in 1969?",
    "options": [
-    "US Dollar",
     "1776",
-    "Balance of payments",
-    "Fourteen"
+    "Fourteen",
+    "Abolition of intermediaries",
+    "Insolvency and Bankruptcy Code, 2016"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1787,12 +1787,12 @@
    "id": "economics-00119",
    "question": "The scheme Pradhan Mantri Gram Sadak Yojana was launched with which objective?",
    "options": [
+    "Day care facilities for working mothers",
+    "Income support of six thousand rupees to small farmers",
     "All-weather roads for rural areas",
-    "Promoting manufacturing and investment in India",
-    "Digital delivery of services and digital literacy",
-    "Free LPG connections to women from poor households"
+    "Digital delivery of services and digital literacy"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Pradhan Mantri Gram Sadak Yojana — All-weather roads for rural areas.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1802,12 +1802,12 @@
    "id": "economics-00120",
    "question": "Which is the insurance company set up by the Government of India in 1956?",
    "options": [
+    "General Agreement on Tariffs and Trade",
+    "101st Amendment",
     "Life Insurance Corporation of India",
-    "1935",
-    "SEBI",
-    "Manmohan Singh"
+    "One lakh rupees"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1817,12 +1817,12 @@
    "id": "economics-00121",
    "question": "The scheme Pradhan Mantri Garib Kalyan Anna Yojana was launched with which objective?",
    "options": [
-    "Free food grains to the poor",
-    "Rooftop solar power for households",
-    "Loans to women and scheduled caste entrepreneurs",
-    "Working capital loans for street vendors"
+    "Housing for all",
+    "Credit facility for farmers",
+    "Development of fisheries and aquaculture",
+    "Free food grains to the poor"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pradhan Mantri Garib Kalyan Anna Yojana — Free food grains to the poor.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1832,12 +1832,12 @@
    "id": "economics-00122",
    "question": "Which body regulates the pension sector in India?",
    "options": [
-    "Abolition of intermediaries",
+    "Karl Marx",
+    "2011-12",
     "PFRDA",
-    "Reverse repo rate",
-    "NITI Aayog"
+    "Payment bank"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1847,10 +1847,10 @@
    "id": "economics-00123",
    "question": "The scheme National Education Policy 2020 was launched with which objective?",
    "options": [
-    "Working capital loans for street vendors",
+    "Guaranteed wage employment in rural areas",
     "Reform of school and higher education in India",
-    "Extension of free LPG connections to migrant families",
-    "Development of tribal villages"
+    "Working capital loans for street vendors",
+    "Digital health records and health infrastructure"
    ],
    "answer": 1,
    "explanation": "National Education Policy 2020 — Reform of school and higher education in India.",
@@ -1862,12 +1862,12 @@
    "id": "economics-00124",
    "question": "Which is the most widely traded currency in the world?",
    "options": [
+    "Narasimham Committee",
+    "Insolvency and Bankruptcy Code, 2016",
     "US Dollar",
-    "Green Revolution",
-    "Bank rate",
-    "Prime Minister of India"
+    "Contingency Fund"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1877,12 +1877,12 @@
    "id": "economics-00125",
    "question": "The scheme National Creche Scheme was launched with which objective?",
    "options": [
-    "Rooftop solar power for households",
-    "Day care facilities for working mothers",
-    "Self-reliance in oilseed production",
-    "Income support of six thousand rupees to small farmers"
+    "Development of fisheries and aquaculture",
+    "Free food grains to the poor",
+    "India's central bank digital currency pilot",
+    "Day care facilities for working mothers"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "National Creche Scheme — Day care facilities for working mothers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1892,12 +1892,12 @@
    "id": "economics-00126",
    "question": "Which index measures wholesale price changes in India?",
    "options": [
-    "Adam Smith",
-    "Bank of Japan",
+    "2016",
     "Wholesale Price Index",
-    "Twelfth Five Year Plan"
+    "Adam Smith",
+    "Consumer Price Index"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1907,12 +1907,12 @@
    "id": "economics-00127",
    "question": "The scheme Startup India was launched with which objective?",
    "options": [
-    "Incentives to boost manufacturing across sectors",
-    "All-weather roads for rural areas",
-    "Free food grains to the poor",
-    "Promoting startups and innovation"
+    "Promoting startups and innovation",
+    "Self-reliance in edible oil production",
+    "Day care facilities for working mothers",
+    "Universal immunisation of children"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Startup India — Promoting startups and innovation.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1922,10 +1922,10 @@
    "id": "economics-00128",
    "question": "Which scheme provides subsidised food grains to the poor?",
    "options": [
-    "Bank rate",
-    "Reserve Bank of India",
+    "UNDP",
+    "5 per cent",
     "Public Distribution System",
-    "1951"
+    "Bank of England"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -1937,10 +1937,10 @@
    "id": "economics-00129",
    "question": "The scheme Mission Indradhanush was launched with which objective?",
    "options": [
-    "Building a semiconductor ecosystem in India",
+    "Incentives to boost manufacturing across sectors",
     "Universal immunisation of children",
-    "Self-reliance in oilseed production",
-    "Soil testing and nutrient recommendations"
+    "Cleaning and conservation of the Ganga",
+    "Promoting startups and innovation"
    ],
    "answer": 1,
    "explanation": "Mission Indradhanush — Universal immunisation of children.",
@@ -1952,12 +1952,12 @@
    "id": "economics-00130",
    "question": "Who is the chairman of NITI Aayog?",
    "options": [
-    "General Agreement on Tariffs and Trade",
     "Prime Minister of India",
-    "Karl Marx",
-    "Kandla"
+    "2010",
+    "Bank of Hindustan",
+    "Amartya Sen"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1967,10 +1967,10 @@
    "id": "economics-00131",
    "question": "The scheme Production Linked Incentive Scheme was launched with which objective?",
    "options": [
-    "Soil testing and nutrient recommendations",
+    "Financial inclusion through zero balance bank accounts",
     "Incentives to boost manufacturing across sectors",
-    "Collateral-free loans for micro enterprises",
-    "Development of tribal villages"
+    "Pension for workers in the unorganised sector",
+    "Integrated infrastructure planning platform"
    ],
    "answer": 1,
    "explanation": "Production Linked Incentive Scheme — Incentives to boost manufacturing across sectors.",
@@ -1982,12 +1982,12 @@
    "id": "economics-00132",
    "question": "What is the record of all economic transactions of a country called?",
    "options": [
+    "Manufacturing",
+    "NITI Aayog",
     "Balance of payments",
-    "1944",
-    "Amartya Sen",
-    "Balance of trade"
+    "2017"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -1997,10 +1997,10 @@
    "id": "economics-00133",
    "question": "The scheme National Mission on Edible Oils was launched with which objective?",
    "options": [
-    "Development of horticulture",
+    "Portable food entitlements across states",
     "Self-reliance in edible oil production",
-    "Piped drinking water to every rural household",
-    "Promoting manufacturing and investment in India"
+    "Rapid transformation of backward districts",
+    "Food grain self-sufficiency"
    ],
    "answer": 1,
    "explanation": "National Mission on Edible Oils — Self-reliance in edible oil production.",
@@ -2012,12 +2012,12 @@
    "id": "economics-00134",
    "question": "Which body administers the collection of direct taxes in India?",
    "options": [
+    "Deflation",
+    "Urjit Patel Committee",
     "Central Board of Direct Taxes",
-    "Washington, D.C.",
-    "1949",
-    "New Development Bank"
+    "State Bank of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2027,12 +2027,12 @@
    "id": "economics-00135",
    "question": "The scheme Pradhan Mantri Kaushal Vikas Yojana was launched with which objective?",
    "options": [
-    "Crop insurance for farmers",
-    "Welfare and education of the girl child",
-    "Promoting manufacturing and investment in India",
-    "Skill certification of youth"
+    "Emergency relief during the COVID-19 pandemic",
+    "Skill certification of youth",
+    "Digital health ecosystem for India",
+    "Online national agriculture market for farmers"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Pradhan Mantri Kaushal Vikas Yojana — Skill certification of youth.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2042,12 +2042,12 @@
    "id": "economics-00136",
    "question": "What is the gap between government expenditure and revenue called?",
    "options": [
-    "Food Corporation of India",
-    "Urjit Patel Committee",
     "Fiscal deficit",
-    "Manila"
+    "2015",
+    "State Bank of India",
+    "Balance of trade"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2057,10 +2057,10 @@
    "id": "economics-00137",
    "question": "The scheme Poshan Abhiyaan was launched with which objective?",
    "options": [
-    "Rapid transformation of backward districts",
+    "Soil testing and nutrient recommendations",
     "Improving nutrition among children and women",
-    "Digital delivery of services and digital literacy",
-    "Day care facilities for working mothers"
+    "Self-reliance in edible oil production",
+    "Credit facility for farmers"
    ],
    "answer": 1,
    "explanation": "Poshan Abhiyaan — Improving nutrition among children and women.",
@@ -2072,9 +2072,9 @@
    "id": "economics-00138",
    "question": "Which is a direct tax in India?",
    "options": [
-    "Fourteen",
     "2017",
-    "Prime Minister of India",
+    "Oligopoly",
+    "NPCI",
     "Income tax"
    ],
    "answer": 3,
@@ -2087,12 +2087,12 @@
    "id": "economics-00139",
    "question": "The scheme PM SVANidhi was launched with which objective?",
    "options": [
-    "Improving nutrition among children and women",
+    "Digital health ecosystem for India",
+    "Soil testing and nutrient recommendations",
     "Working capital loans for street vendors",
-    "Upgraded health and wellness centres",
-    "Production and use of green hydrogen"
+    "Promoting startups and innovation"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "PM SVANidhi — Working capital loans for street vendors.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2102,12 +2102,12 @@
    "id": "economics-00140",
    "question": "What is the rate at which the RBI absorbs liquidity from banks called?",
    "options": [
-    "Reverse repo rate",
-    "Manila",
-    "Beijing",
-    "Central Board of Indirect Taxes and Customs"
+    "1776",
+    "Central Board of Direct Taxes",
+    "CACP",
+    "Reverse repo rate"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2117,12 +2117,12 @@
    "id": "economics-00141",
    "question": "The scheme Ayushman Bharat Digital Mission was launched with which objective?",
    "options": [
-    "Support to traditional artisans and craftspeople",
-    "Crop insurance for farmers",
-    "Safety and empowerment of women",
-    "Digital health records and health infrastructure"
+    "Digital health records and health infrastructure",
+    "Development of tribal villages",
+    "Day care facilities for working mothers",
+    "Promotion of electric and hybrid vehicles"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Ayushman Bharat Digital Mission — Digital health records and health infrastructure.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2132,12 +2132,12 @@
    "id": "economics-00142",
    "question": "Which article provides for the Finance Commission?",
    "options": [
-    "Abolition of intermediaries",
-    "Deposit insurance",
-    "Small finance bank",
-    "Article 280"
+    "Fiscal deficit",
+    "Article 280",
+    "Union Finance Minister",
+    "Microeconomics"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2147,12 +2147,12 @@
    "id": "economics-00143",
    "question": "The scheme Stand Up India was launched with which objective?",
    "options": [
-    "Digital health ecosystem for India",
-    "Portable food entitlements across states",
-    "Sustainable and citizen friendly urban development",
-    "Loans to women and scheduled caste entrepreneurs"
+    "Subsidised food grains to two-thirds of the population",
+    "Emergency relief during the COVID-19 pandemic",
+    "Loans to women and scheduled caste entrepreneurs",
+    "Credit facility for farmers"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Stand Up India — Loans to women and scheduled caste entrepreneurs.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2162,12 +2162,12 @@
    "id": "economics-00144",
    "question": "What is a tax that takes a larger share of income from the poor called?",
    "options": [
-    "Primary deficit",
-    "Rupee symbol",
-    "Union Finance Minister",
-    "Regressive tax"
+    "2000 rupees",
+    "Regressive tax",
+    "1991",
+    "Agriculture sector"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2175,15 +2175,15 @@
   },
   {
    "id": "economics-00145",
-   "question": "Which scheme is described as: Housing for all?",
+   "question": "Which scheme is described as: Promoting startups and innovation?",
    "options": [
-    "PM Surya Ghar Muft Bijli Yojana",
-    "Jal Jeevan Mission",
-    "Pradhan Mantri Awas Yojana",
-    "Sukanya Samriddhi Yojana"
+    "Startup India",
+    "National Food Security Act",
+    "Ayushman Bharat Vay Vandana Card",
+    "Blue Revolution"
    ],
-   "answer": 2,
-   "explanation": "Housing for all describes Pradhan Mantri Awas Yojana.",
+   "answer": 0,
+   "explanation": "Promoting startups and innovation describes Startup India.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2192,12 +2192,12 @@
    "id": "economics-00146",
    "question": "Which scheme provides a pension to unorganised sector workers in India?",
    "options": [
-    "Income tax",
-    "State Bank of India",
     "Atal Pension Yojana",
-    "Lending rate"
+    "Insolvency and Bankruptcy Code, 2016",
+    "Mumbai",
+    "One lakh rupees"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2205,15 +2205,15 @@
   },
   {
    "id": "economics-00147",
-   "question": "Which scheme is described as: India's central bank digital currency pilot?",
+   "question": "Which scheme is described as: Piped drinking water to every rural household?",
    "options": [
-    "India Semiconductor Mission",
-    "e-NAM",
-    "Green Revolution",
-    "e-Rupee"
+    "FAME India Scheme",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Jal Jeevan Mission",
+    "Sukanya Samriddhi Yojana"
    ],
-   "answer": 3,
-   "explanation": "India's central bank digital currency pilot describes e-Rupee.",
+   "answer": 2,
+   "explanation": "Piped drinking water to every rural household describes Jal Jeevan Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2222,12 +2222,12 @@
    "id": "economics-00148",
    "question": "Which body recommends minimum support prices in India?",
    "options": [
-    "NPCI",
-    "2016",
-    "CACP",
-    "5 per cent"
+    "White Revolution",
+    "Central Board of Direct Taxes",
+    "Open market operations",
+    "CACP"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2235,15 +2235,15 @@
   },
   {
    "id": "economics-00149",
-   "question": "Which scheme is described as: Credit facility for farmers?",
+   "question": "Which scheme is described as: India's central bank digital currency pilot?",
    "options": [
-    "White Revolution 2.0",
-    "Green Revolution",
-    "National Digital Health Mission",
-    "Kisan Credit Card"
+    "Pradhan Mantri Matru Vandana Yojana",
+    "e-Rupee",
+    "Atal Pension Yojana",
+    "Yellow Revolution"
    ],
-   "answer": 3,
-   "explanation": "Credit facility for farmers describes Kisan Credit Card.",
+   "answer": 1,
+   "explanation": "India's central bank digital currency pilot describes e-Rupee.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2252,12 +2252,12 @@
    "id": "economics-00150",
    "question": "Which was India's first export processing zone?",
    "options": [
-    "Agriculture and allied activities",
-    "Services",
+    "Punjab National Bank",
     "Kandla",
-    "Inflation"
+    "Finance Commission",
+    "International Development Association"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2265,15 +2265,15 @@
   },
   {
    "id": "economics-00151",
-   "question": "Which scheme is described as: Piped drinking water to every rural household?",
+   "question": "Which scheme is described as: Improving nutrition among children and women?",
    "options": [
-    "PM Gati Shakti",
-    "Jal Jeevan Mission",
-    "Rashtriya Gokul Mission",
-    "Ujjwala 2.0"
+    "Poshan Abhiyaan",
+    "Kisan Credit Card",
+    "Pradhan Mantri Garib Kalyan Anna Yojana",
+    "Pradhan Mantri Gram Sadak Yojana"
    ],
-   "answer": 1,
-   "explanation": "Piped drinking water to every rural household describes Jal Jeevan Mission.",
+   "answer": 0,
+   "explanation": "Improving nutrition among children and women describes Poshan Abhiyaan.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2283,9 +2283,9 @@
    "question": "In which year was the Reserve Bank of India established?",
    "options": [
     "1935",
-    "NABARD",
-    "Microeconomics",
-    "Net National Product"
+    "Narasimham Committee",
+    "RBI Act, 1934",
+    "Balance of payments"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -2295,15 +2295,15 @@
   },
   {
    "id": "economics-00153",
-   "question": "Which scheme is described as: Reform of school and higher education in India?",
+   "question": "Which scheme is described as: Financial inclusion through zero balance bank accounts?",
    "options": [
-    "Pradhan Mantri Matru Vandana Yojana",
-    "Pradhan Mantri Ujjwala Yojana",
-    "National Education Policy 2020",
-    "Ayushman Bharat"
+    "Digital India",
+    "Pradhan Mantri Jan Dhan Yojana",
+    "National Digital Health Mission",
+    "Pradhan Mantri Krishi Sinchayee Yojana"
    ],
-   "answer": 2,
-   "explanation": "Reform of school and higher education in India describes National Education Policy 2020.",
+   "answer": 1,
+   "explanation": "Financial inclusion through zero balance bank accounts describes Pradhan Mantri Jan Dhan Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2312,10 +2312,10 @@
    "id": "economics-00154",
    "question": "What is the maximum deposit allowed per customer in a payment bank?",
    "options": [
-    "Article 279A",
-    "Non-performing asset",
+    "Euro",
+    "1951",
     "One lakh rupees",
-    "Reserve Bank of India"
+    "NITI Aayog"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -2325,15 +2325,15 @@
   },
   {
    "id": "economics-00155",
-   "question": "Which scheme is described as: Support to traditional artisans and craftspeople?",
+   "question": "Which scheme is described as: Cleaning and conservation of the Ganga?",
    "options": [
+    "PM Surya Ghar Muft Bijli Yojana",
     "PM Vishwakarma Yojana",
-    "National Green Hydrogen Mission",
-    "Mission Shakti",
-    "Ayushman Bharat Digital Mission"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Namami Gange"
    ],
-   "answer": 0,
-   "explanation": "Support to traditional artisans and craftspeople describes PM Vishwakarma Yojana.",
+   "answer": 3,
+   "explanation": "Cleaning and conservation of the Ganga describes Namami Gange.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2342,12 +2342,12 @@
    "id": "economics-00156",
    "question": "Which act governs the issue of banknotes in India?",
    "options": [
-    "Gross National Product",
+    "Union Finance Minister",
+    "Six",
     "RBI Act, 1934",
-    "2017",
-    "Union Finance Minister"
+    "Balance of trade"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2355,15 +2355,15 @@
   },
   {
    "id": "economics-00157",
-   "question": "Which scheme is described as: Cash incentive for pregnant and lactating mothers?",
+   "question": "Which scheme is described as: Development of fisheries and aquaculture?",
    "options": [
-    "Yellow Revolution",
-    "One Nation One Ration Card",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Pradhan Mantri Matru Vandana Yojana"
+    "Kisan Credit Card",
+    "Blue Revolution",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "Aspirational Districts Programme"
    ],
-   "answer": 3,
-   "explanation": "Cash incentive for pregnant and lactating mothers describes Pradhan Mantri Matru Vandana Yojana.",
+   "answer": 1,
+   "explanation": "Development of fisheries and aquaculture describes Blue Revolution.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2372,12 +2372,12 @@
    "id": "economics-00158",
    "question": "What is the cost of the next best alternative forgone called?",
    "options": [
-    "Microeconomics",
-    "Per capita income",
-    "Insolvency and Bankruptcy Code, 2016",
-    "Opportunity cost"
+    "Punjab National Bank",
+    "Opportunity cost",
+    "Abolition of intermediaries",
+    "Dumping"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2385,15 +2385,15 @@
   },
   {
    "id": "economics-00159",
-   "question": "Which scheme is described as: Day care facilities for working mothers?",
+   "question": "Which scheme is described as: Self-reliance in edible oil production?",
    "options": [
-    "Sukanya Samriddhi Yojana",
-    "Smart Cities Mission",
-    "Pradhan Mantri Mudra Yojana",
-    "National Creche Scheme"
+    "National Food Security Act",
+    "National Mission on Edible Oils",
+    "National Creche Scheme",
+    "e-Rupee"
    ],
-   "answer": 3,
-   "explanation": "Day care facilities for working mothers describes National Creche Scheme.",
+   "answer": 1,
+   "explanation": "Self-reliance in edible oil production describes National Mission on Edible Oils.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2402,9 +2402,9 @@
    "id": "economics-00160",
    "question": "What is a loan that is not being repaid called?",
    "options": [
-    "Bank of Japan",
-    "Statutory Liquidity Ratio",
-    "Make in India",
+    "Washington, D.C.",
+    "2011-12",
+    "US Dollar",
     "Non-performing asset"
    ],
    "answer": 3,
@@ -2415,15 +2415,15 @@
   },
   {
    "id": "economics-00161",
-   "question": "Which scheme is described as: Self-reliance in oilseed production?",
+   "question": "Which scheme is described as: Digital health records and health infrastructure?",
    "options": [
-    "PM Janjatiya Unnat Gram Abhiyan",
-    "Yellow Revolution",
-    "Atal Pension Yojana",
-    "National Digital Health Mission"
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "Ayushman Bharat Digital Mission",
+    "Mission Shakti",
+    "Atal Pension Yojana"
    ],
    "answer": 1,
-   "explanation": "Self-reliance in oilseed production describes Yellow Revolution.",
+   "explanation": "Digital health records and health infrastructure describes Ayushman Bharat Digital Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2432,12 +2432,12 @@
    "id": "economics-00162",
    "question": "Which type of bank accepts deposits but cannot lend?",
    "options": [
-    "Gross Domestic Product",
-    "Make in India",
-    "Services sector",
-    "Payment bank"
+    "Payment bank",
+    "Customs duty",
+    "Call money rate",
+    "ICAR"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2445,15 +2445,15 @@
   },
   {
    "id": "economics-00163",
-   "question": "Which scheme is described as: Food grain self-sufficiency?",
+   "question": "Which scheme is described as: Cooperative development of the dairy sector?",
    "options": [
-    "Green Revolution",
-    "Pradhan Mantri Fasal Bima Yojana",
-    "e-NAM",
-    "Blue Revolution"
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "White Revolution 2.0",
+    "PM SVANidhi"
    ],
-   "answer": 0,
-   "explanation": "Food grain self-sufficiency describes Green Revolution.",
+   "answer": 2,
+   "explanation": "Cooperative development of the dairy sector describes White Revolution 2.0.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2462,12 +2462,12 @@
    "id": "economics-00164",
    "question": "Which agreement preceded the World Trade Organization?",
    "options": [
-    "Verghese Kurien",
-    "Payment bank",
-    "Excise duty",
-    "General Agreement on Tariffs and Trade"
+    "A price at which the government buys crops from farmers",
+    "General Agreement on Tariffs and Trade",
+    "1992",
+    "Deposit insurance"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2475,15 +2475,15 @@
   },
   {
    "id": "economics-00165",
-   "question": "Which scheme is described as: Safety and empowerment of women?",
+   "question": "Which scheme is described as: Collateral-free loans for micro enterprises?",
    "options": [
-    "Mission Shakti",
-    "National Green Hydrogen Mission",
-    "PM CARES Fund",
-    "One Nation One Ration Card"
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Pradhan Mantri Mudra Yojana",
+    "Golden Revolution",
+    "Mission Shakti"
    ],
-   "answer": 0,
-   "explanation": "Safety and empowerment of women describes Mission Shakti.",
+   "answer": 1,
+   "explanation": "Collateral-free loans for micro enterprises describes Pradhan Mantri Mudra Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2492,12 +2492,12 @@
    "id": "economics-00166",
    "question": "In which year was the Reserve Bank of India nationalised?",
    "options": [
-    "Silver Fibre Revolution",
-    "Adam Smith",
-    "Small finance bank",
-    "1949"
+    "1949",
+    "Article 112",
+    "Monetary Policy Committee",
+    "1995"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2505,15 +2505,15 @@
   },
   {
    "id": "economics-00167",
-   "question": "Which scheme is described as: Promotion of electric and hybrid vehicles?",
+   "question": "Which scheme is described as: Free LPG connections to women from poor households?",
    "options": [
-    "e-NAM",
-    "FAME India Scheme",
-    "Jal Jeevan Mission",
-    "National Digital Health Mission"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Beti Bachao Beti Padhao",
+    "Atal Pension Yojana",
+    "Blue Revolution"
    ],
-   "answer": 1,
-   "explanation": "Promotion of electric and hybrid vehicles describes FAME India Scheme.",
+   "answer": 0,
+   "explanation": "Free LPG connections to women from poor households describes Pradhan Mantri Ujjwala Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2523,9 +2523,9 @@
    "question": "What is a market with a single seller called?",
    "options": [
     "Monopoly",
-    "US Dollar",
-    "CACP",
-    "1975"
+    "New Development Bank",
+    "State Bank of India",
+    "Sensex"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -2535,15 +2535,15 @@
   },
   {
    "id": "economics-00169",
-   "question": "Which scheme is described as: Development of horticulture?",
+   "question": "Which scheme is described as: Promoting manufacturing and investment in India?",
    "options": [
-    "Golden Revolution",
-    "Blue Revolution",
+    "National Education Policy 2020",
     "Make in India",
-    "India Semiconductor Mission"
+    "PM Vishwakarma Yojana",
+    "Atal Pension Yojana"
    ],
-   "answer": 0,
-   "explanation": "Development of horticulture describes Golden Revolution.",
+   "answer": 1,
+   "explanation": "Promoting manufacturing and investment in India describes Make in India.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2552,12 +2552,12 @@
    "id": "economics-00170",
    "question": "Who developed the Human Development Index?",
    "options": [
-    "The Wealth of Nations",
-    "Mahbub ul Haq",
-    "Dumping",
-    "Microeconomics"
+    "Mumbai",
+    "28 per cent",
+    "Marginal Standing Facility rate",
+    "Mahbub ul Haq"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2565,15 +2565,15 @@
   },
   {
    "id": "economics-00171",
-   "question": "Which scheme is described as: Cleaning and conservation of the Ganga?",
+   "question": "Which scheme is described as: Guaranteed wage employment in rural areas?",
    "options": [
-    "Namami Gange",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Jal Jeevan Mission",
-    "Pradhan Mantri Krishi Sinchayee Yojana"
+    "e-Rupee",
+    "Poshan Abhiyaan",
+    "Pradhan Mantri Awas Yojana",
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme"
    ],
-   "answer": 0,
-   "explanation": "Cleaning and conservation of the Ganga describes Namami Gange.",
+   "answer": 3,
+   "explanation": "Guaranteed wage employment in rural areas describes Mahatma Gandhi National Rural Employment Guarantee Scheme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2582,12 +2582,12 @@
    "id": "economics-00172",
    "question": "Which type of bank was introduced in India to serve small businesses?",
    "options": [
-    "State Bank of India",
     "Small finance bank",
-    "Mumbai",
-    "PFRDA"
+    "Cash Reserve Ratio",
+    "1991",
+    "Fiscal federalism"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2595,15 +2595,15 @@
   },
   {
    "id": "economics-00173",
-   "question": "Which scheme is described as: Collateral-free loans for micro enterprises?",
+   "question": "Which scheme is described as: Skill certification of youth?",
    "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Soil Health Card Scheme",
-    "India Semiconductor Mission",
-    "e-NAM"
+    "FAME India Scheme",
+    "PM CARES Fund",
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "Jal Jeevan Mission"
    ],
-   "answer": 0,
-   "explanation": "Collateral-free loans for micro enterprises describes Pradhan Mantri Mudra Yojana.",
+   "answer": 2,
+   "explanation": "Skill certification of youth describes Pradhan Mantri Kaushal Vikas Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2612,12 +2612,12 @@
    "id": "economics-00174",
    "question": "Where is the headquarters of the Reserve Bank of India?",
    "options": [
-    "Statutory Liquidity Ratio",
-    "Mumbai",
-    "Foreign Direct Investment",
-    "Insolvency and Bankruptcy Code, 2016"
+    "1776",
+    "Rupee symbol",
+    "Income inequality",
+    "Mumbai"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2625,15 +2625,15 @@
   },
   {
    "id": "economics-00175",
-   "question": "Which scheme is described as: Skill certification of youth?",
+   "question": "Which scheme is described as: Universal immunisation of children?",
    "options": [
-    "Ayushman Arogya Mandir",
-    "Pradhan Mantri Kaushal Vikas Yojana",
-    "Blue Revolution",
-    "Digital India"
+    "Startup India",
+    "Mission Indradhanush",
+    "White Revolution 2.0",
+    "Pradhan Mantri Mudra Yojana"
    ],
    "answer": 1,
-   "explanation": "Skill certification of youth describes Pradhan Mantri Kaushal Vikas Yojana.",
+   "explanation": "Universal immunisation of children describes Mission Indradhanush.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2642,12 +2642,12 @@
    "id": "economics-00176",
    "question": "Which revolution is associated with fish production?",
    "options": [
-    "NITI Aayog",
     "Blue Revolution",
-    "Article 280",
-    "1975"
+    "Nifty",
+    "Kelkar Committee",
+    "Prime lending rate"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2655,15 +2655,15 @@
   },
   {
    "id": "economics-00177",
-   "question": "Which scheme is described as: Rapid transformation of backward districts?",
+   "question": "Which scheme is described as: Safety and empowerment of women?",
    "options": [
-    "FAME India Scheme",
-    "Soil Health Card Scheme",
-    "Green Revolution",
-    "Aspirational Districts Programme"
+    "Pradhan Mantri Jan Dhan Yojana",
+    "e-Rupee",
+    "Mission Shakti",
+    "National Mission on Edible Oils"
    ],
-   "answer": 3,
-   "explanation": "Rapid transformation of backward districts describes Aspirational Districts Programme.",
+   "answer": 2,
+   "explanation": "Safety and empowerment of women describes Mission Shakti.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2672,12 +2672,12 @@
    "id": "economics-00178",
    "question": "What is the insurance scheme for bank deposits in India called?",
    "options": [
-    "Beijing",
-    "Government of India",
-    "ICAR",
-    "Deposit insurance"
+    "Opportunity cost",
+    "28 per cent",
+    "Deposit insurance",
+    "Progressive tax"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2685,15 +2685,15 @@
   },
   {
    "id": "economics-00179",
-   "question": "Which scheme is described as: Extension of free LPG connections to migrant families?",
+   "question": "Which scheme is described as: Rooftop solar power for households?",
    "options": [
-    "Ujjwala 2.0",
+    "National Green Hydrogen Mission",
     "PM Janjatiya Unnat Gram Abhiyan",
-    "National Digital Health Mission",
-    "India Semiconductor Mission"
+    "One Nation One Ration Card",
+    "PM Surya Ghar Muft Bijli Yojana"
    ],
-   "answer": 0,
-   "explanation": "Extension of free LPG connections to migrant families describes Ujjwala 2.0.",
+   "answer": 3,
+   "explanation": "Rooftop solar power for households describes PM Surya Ghar Muft Bijli Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2702,12 +2702,12 @@
    "id": "economics-00180",
    "question": "Which body is responsible for collecting GST?",
    "options": [
-    "Unified Payments Interface",
-    "Shanghai",
-    "Public Distribution System",
-    "GST Council and CBIC"
+    "Agriculture and allied activities",
+    "Yellow Revolution",
+    "GST Council and CBIC",
+    "Pradhan Mantri Jan Dhan Yojana"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2715,15 +2715,15 @@
   },
   {
    "id": "economics-00181",
-   "question": "Which scheme is described as: Crop insurance for farmers?",
+   "question": "Which scheme is described as: Digital delivery of services and digital literacy?",
    "options": [
-    "National Digital Health Mission",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "Ayushman Bharat Digital Mission",
-    "Pradhan Mantri Fasal Bima Yojana"
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "Digital India",
+    "Ayushman Bharat"
    ],
-   "answer": 3,
-   "explanation": "Crop insurance for farmers describes Pradhan Mantri Fasal Bima Yojana.",
+   "answer": 2,
+   "explanation": "Digital delivery of services and digital literacy describes Digital India.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2732,12 +2732,12 @@
    "id": "economics-00182",
    "question": "Which is the first bank established in India?",
    "options": [
-    "2011-12",
-    "Bank of Hindustan",
-    "State Bank of India",
-    "Privatisation"
+    "Monetary Policy Committee",
+    "People's Bank of China",
+    "Net National Product",
+    "Bank of Hindustan"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2745,15 +2745,15 @@
   },
   {
    "id": "economics-00183",
-   "question": "Which scheme is described as: Self-reliant India initiative?",
+   "question": "Which scheme is described as: Building a semiconductor ecosystem in India?",
    "options": [
-    "Pradhan Mantri Jan Dhan Yojana",
-    "Atmanirbhar Bharat Abhiyan",
-    "Skill India Mission",
-    "One Nation One Ration Card"
+    "India Semiconductor Mission",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Pradhan Mantri Awas Yojana",
+    "Beti Bachao Beti Padhao"
    ],
-   "answer": 1,
-   "explanation": "Self-reliant India initiative describes Atmanirbhar Bharat Abhiyan.",
+   "answer": 0,
+   "explanation": "Building a semiconductor ecosystem in India describes India Semiconductor Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2762,12 +2762,12 @@
    "id": "economics-00184",
    "question": "In which year was the Goods and Services Tax introduced in India?",
    "options": [
-    "1949",
     "2017",
-    "Reserve Bank of India",
-    "Bank of Baroda"
+    "Bretton Woods Conference",
+    "White Revolution",
+    "Excise duty"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2775,15 +2775,15 @@
   },
   {
    "id": "economics-00185",
-   "question": "Which scheme is described as: Building a semiconductor ecosystem in India?",
+   "question": "Which scheme is described as: Soil testing and nutrient recommendations?",
    "options": [
-    "Yellow Revolution",
-    "Beti Bachao Beti Padhao",
-    "Atal Pension Yojana",
-    "India Semiconductor Mission"
+    "Green Revolution",
+    "National Digital Health Mission",
+    "Mission Shakti",
+    "Soil Health Card Scheme"
    ],
    "answer": 3,
-   "explanation": "Building a semiconductor ecosystem in India describes India Semiconductor Mission.",
+   "explanation": "Soil testing and nutrient recommendations describes Soil Health Card Scheme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2793,9 +2793,9 @@
    "question": "Which institution operates retail payment systems like UPI in India?",
    "options": [
     "NPCI",
-    "Balance of payments",
-    "SEBI",
-    "Bombay Stock Exchange"
+    "Green Revolution",
+    "Reserve Bank of India",
+    "Punjab National Bank"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -2805,15 +2805,15 @@
   },
   {
    "id": "economics-00187",
-   "question": "Which scheme is described as: Welfare and education of the girl child?",
+   "question": "Which scheme is described as: Digital health ecosystem for India?",
    "options": [
-    "Beti Bachao Beti Padhao",
-    "PM Janjatiya Unnat Gram Abhiyan",
-    "Smart Cities Mission",
-    "Aspirational Districts Programme"
+    "Pradhan Mantri Mudra Yojana",
+    "National Digital Health Mission",
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "e-Rupee"
    ],
-   "answer": 0,
-   "explanation": "Welfare and education of the girl child describes Beti Bachao Beti Padhao.",
+   "answer": 1,
+   "explanation": "Digital health ecosystem for India describes National Digital Health Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2822,12 +2822,12 @@
    "id": "economics-00188",
    "question": "Which Constitutional amendment introduced GST in India?",
    "options": [
-    "Nifty",
-    "Disinvestment",
-    "101st Amendment",
-    "Bretton Woods Conference"
+    "Stagflation",
+    "Foreign exchange reserves",
+    "Gross National Product",
+    "101st Amendment"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2835,15 +2835,15 @@
   },
   {
    "id": "economics-00189",
-   "question": "Which scheme is described as: Promoting startups and innovation?",
+   "question": "Which scheme is described as: Day care facilities for working mothers?",
    "options": [
-    "National Education Policy 2020",
-    "PM Surya Ghar Muft Bijli Yojana",
-    "Startup India",
-    "One Nation One Ration Card"
+    "Stand Up India",
+    "Digital India",
+    "PM Gati Shakti",
+    "National Creche Scheme"
    ],
-   "answer": 2,
-   "explanation": "Promoting startups and innovation describes Startup India.",
+   "answer": 3,
+   "explanation": "Day care facilities for working mothers describes National Creche Scheme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2852,12 +2852,12 @@
    "id": "economics-00190",
    "question": "Which revolution is associated with milk production?",
    "options": [
-    "Amartya Sen",
-    "Repo rate",
-    "Minimum reserve system",
-    "White Revolution"
+    "Reserve Bank of India",
+    "White Revolution",
+    "Geneva",
+    "State Bank of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2868,9 +2868,9 @@
    "question": "Which scheme is described as: Online national agriculture market for farmers?",
    "options": [
     "e-NAM",
-    "Green Revolution",
     "Pradhan Mantri Gram Sadak Yojana",
-    "Skill India Mission"
+    "Sukanya Samriddhi Yojana",
+    "Poshan Abhiyaan"
    ],
    "answer": 0,
    "explanation": "Online national agriculture market for farmers describes e-NAM.",
@@ -2882,12 +2882,12 @@
    "id": "economics-00192",
    "question": "Where is the headquarters of the World Bank?",
    "options": [
-    "Savings bank rate",
-    "Manila",
-    "Ten",
-    "Washington, D.C."
+    "NPCI",
+    "Washington, D.C.",
+    "Call money rate",
+    "IRDAI"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2895,15 +2895,15 @@
   },
   {
    "id": "economics-00193",
-   "question": "Which scheme is described as: Universal immunisation of children?",
+   "question": "Which scheme is described as: Reform of school and higher education in India?",
    "options": [
-    "Swachh Bharat Mission",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Mission Indradhanush",
-    "Make in India"
+    "Soil Health Card Scheme",
+    "Pradhan Mantri Ujjwala Yojana",
+    "National Education Policy 2020",
+    "Namami Gange"
    ],
    "answer": 2,
-   "explanation": "Universal immunisation of children describes Mission Indradhanush.",
+   "explanation": "Reform of school and higher education in India describes National Education Policy 2020.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2912,10 +2912,10 @@
    "id": "economics-00194",
    "question": "Which corporation provides deposit insurance in India?",
    "options": [
-    "Minimum reserve system",
+    "Special Drawing Rights",
     "DICGC",
-    "1975",
-    "Union Budget"
+    "1776",
+    "State Bank of India"
    ],
    "answer": 1,
    "explanation": "Economics and banking fact.",
@@ -2925,15 +2925,15 @@
   },
   {
    "id": "economics-00195",
-   "question": "Which scheme is described as: Conservation and development of indigenous cattle?",
+   "question": "Which scheme is described as: Pension for workers in the unorganised sector?",
    "options": [
-    "National Digital Health Mission",
-    "PM CARES Fund",
-    "Rashtriya Gokul Mission",
-    "Mission Indradhanush"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Namami Gange",
+    "Ayushman Bharat Vay Vandana Card",
+    "Atal Pension Yojana"
    ],
-   "answer": 2,
-   "explanation": "Conservation and development of indigenous cattle describes Rashtriya Gokul Mission.",
+   "answer": 3,
+   "explanation": "Pension for workers in the unorganised sector describes Atal Pension Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2942,12 +2942,12 @@
    "id": "economics-00196",
    "question": "In which year did SEBI become a statutory body?",
    "options": [
-    "Per capita income",
-    "Dumping",
     "1992",
-    "Progressive tax"
+    "Bombay Stock Exchange",
+    "Reverse repo rate",
+    "2010"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2955,15 +2955,15 @@
   },
   {
    "id": "economics-00197",
-   "question": "Which scheme is described as: Free health cover for senior citizens above seventy?",
+   "question": "Which scheme is described as: All-weather roads for rural areas?",
    "options": [
-    "National Education Policy 2020",
-    "PM Vishwakarma Yojana",
-    "Ayushman Bharat Vay Vandana Card",
-    "Pradhan Mantri Awas Yojana"
+    "National Food Security Act",
+    "Ayushman Bharat",
+    "Soil Health Card Scheme",
+    "Pradhan Mantri Gram Sadak Yojana"
    ],
-   "answer": 2,
-   "explanation": "Free health cover for senior citizens above seventy describes Ayushman Bharat Vay Vandana Card.",
+   "answer": 3,
+   "explanation": "All-weather roads for rural areas describes Pradhan Mantri Gram Sadak Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -2973,9 +2973,9 @@
    "question": "Which scheme abolished the zamindari system in India?",
    "options": [
     "Abolition of intermediaries",
-    "Adam Smith",
-    "Amartya Sen",
-    "Reverse repo"
+    "Geneva",
+    "SEBI",
+    "An area with special economic regulations to promote exports"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -2985,15 +2985,15 @@
   },
   {
    "id": "economics-00199",
-   "question": "Which scheme is described as: Development of fisheries and aquaculture?",
+   "question": "Which scheme is described as: Cash incentive for pregnant and lactating mothers?",
    "options": [
-    "Ayushman Bharat Digital Mission",
-    "PM CARES Fund",
-    "National Creche Scheme",
-    "Blue Revolution"
+    "Pradhan Mantri Matru Vandana Yojana",
+    "Beti Bachao Beti Padhao",
+    "White Revolution 2.0",
+    "Golden Revolution"
    ],
-   "answer": 3,
-   "explanation": "Development of fisheries and aquaculture describes Blue Revolution.",
+   "answer": 0,
+   "explanation": "Cash incentive for pregnant and lactating mothers describes Pradhan Mantri Matru Vandana Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3002,12 +3002,12 @@
    "id": "economics-00200",
    "question": "What is a tax whose rate rises with income called?",
    "options": [
-    "Punjab National Bank",
-    "Six",
+    "1776",
     "Progressive tax",
-    "Bank rate"
+    "IRDAI",
+    "Bank of England"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3015,15 +3015,15 @@
   },
   {
    "id": "economics-00201",
-   "question": "Which scheme is described as: Promoting manufacturing and investment in India?",
+   "question": "Which scheme is described as: Promotion of electric and hybrid vehicles?",
    "options": [
-    "National Creche Scheme",
-    "Make in India",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Yellow Revolution"
+    "PM SVANidhi",
+    "PM Surya Ghar Muft Bijli Yojana",
+    "FAME India Scheme",
+    "Smart Cities Mission"
    ],
-   "answer": 1,
-   "explanation": "Promoting manufacturing and investment in India describes Make in India.",
+   "answer": 2,
+   "explanation": "Promotion of electric and hybrid vehicles describes FAME India Scheme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3032,12 +3032,12 @@
    "id": "economics-00202",
    "question": "Which revolution is associated with oilseeds production?",
    "options": [
+    "Reserve Bank of India",
+    "Gross Domestic Product",
     "Yellow Revolution",
-    "Monetary Policy Committee",
-    "1776",
-    "Yen"
+    "Open market operations"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3045,15 +3045,15 @@
   },
   {
    "id": "economics-00203",
-   "question": "Which scheme is described as: Loans to women and scheduled caste entrepreneurs?",
+   "question": "Which scheme is described as: Rapid transformation of backward districts?",
    "options": [
-    "Jal Jeevan Mission",
-    "Stand Up India",
-    "Ayushman Arogya Mandir",
-    "Pradhan Mantri Matru Vandana Yojana"
+    "Beti Bachao Beti Padhao",
+    "e-Rupee",
+    "Aspirational Districts Programme",
+    "Rashtriya Gokul Mission"
    ],
-   "answer": 1,
-   "explanation": "Loans to women and scheduled caste entrepreneurs describes Stand Up India.",
+   "answer": 2,
+   "explanation": "Rapid transformation of backward districts describes Aspirational Districts Programme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3062,12 +3062,12 @@
    "id": "economics-00204",
    "question": "Which organ of the World Bank lends to the private sector?",
    "options": [
-    "1995",
+    "Foreign Direct Investment",
+    "Article 279A",
     "International Finance Corporation",
-    "Atal Pension Yojana",
-    "Opportunity cost"
+    "1944"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3075,15 +3075,15 @@
   },
   {
    "id": "economics-00205",
-   "question": "Which scheme is described as: Free LPG connections to women from poor households?",
+   "question": "Which scheme is described as: Skill development and employability of youth?",
    "options": [
-    "Green Revolution",
+    "Soil Health Card Scheme",
+    "National Food Security Act",
     "Pradhan Mantri Ujjwala Yojana",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "Pradhan Mantri Awas Yojana"
+    "Skill India Mission"
    ],
-   "answer": 1,
-   "explanation": "Free LPG connections to women from poor households describes Pradhan Mantri Ujjwala Yojana.",
+   "answer": 3,
+   "explanation": "Skill development and employability of youth describes Skill India Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3092,12 +3092,12 @@
    "id": "economics-00206",
    "question": "In which year was NITI Aayog constituted?",
    "options": [
-    "Euro",
-    "2015",
-    "Repo rate",
-    "Union Budget"
+    "Consumer Price Index",
+    "Contingency Fund",
+    "Silver Fibre Revolution",
+    "2015"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3105,15 +3105,15 @@
   },
   {
    "id": "economics-00207",
-   "question": "Which scheme is described as: All-weather roads for rural areas?",
+   "question": "Which scheme is described as: Production and use of green hydrogen?",
    "options": [
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Atmanirbhar Bharat Abhiyan",
-    "Smart Cities Mission"
+    "Ayushman Arogya Mandir",
+    "Green Revolution",
+    "Blue Revolution",
+    "National Green Hydrogen Mission"
    ],
-   "answer": 0,
-   "explanation": "All-weather roads for rural areas describes Pradhan Mantri Gram Sadak Yojana.",
+   "answer": 3,
+   "explanation": "Production and use of green hydrogen describes National Green Hydrogen Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3122,12 +3122,12 @@
    "id": "economics-00208",
    "question": "Who is known as the father of the White Revolution in India?",
    "options": [
-    "NITI Aayog",
-    "Finance Commission",
     "Verghese Kurien",
-    "2011-12"
+    "Statutory Liquidity Ratio",
+    "Washington, D.C.",
+    "Primary deficit"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3135,15 +3135,15 @@
   },
   {
    "id": "economics-00209",
-   "question": "Which scheme is described as: Improving nutrition among children and women?",
+   "question": "Which scheme is described as: Crop insurance for farmers?",
    "options": [
-    "Poshan Abhiyaan",
-    "Yellow Revolution",
-    "Namami Gange",
-    "Ayushman Bharat Vay Vandana Card"
+    "Swachh Bharat Mission",
+    "Green Revolution",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Mission Indradhanush"
    ],
-   "answer": 0,
-   "explanation": "Improving nutrition among children and women describes Poshan Abhiyaan.",
+   "answer": 2,
+   "explanation": "Crop insurance for farmers describes Pradhan Mantri Fasal Bima Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3152,40 +3152,10 @@
    "id": "economics-00210",
    "question": "Which is the largest source of revenue for the Union Government?",
    "options": [
-    "NABARD",
+    "Regressive tax",
+    "Osborne Smith",
     "Goods and Services Tax",
-    "Euro",
-    "Union Finance Minister"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00211",
-   "question": "Which scheme is described as: Pension for workers in the unorganised sector?",
-   "options": [
-    "Poshan Abhiyaan",
-    "Atal Pension Yojana",
-    "India Semiconductor Mission",
-    "Ayushman Bharat"
-   ],
-   "answer": 1,
-   "explanation": "Pension for workers in the unorganised sector describes Atal Pension Yojana.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00212",
-   "question": "What is a sustained rise in the general price level called?",
-   "options": [
-    "Reserve Bank of India",
-    "Special Drawing Rights",
-    "Inflation",
-    "IRDAI"
+    "2010"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -3194,16 +3164,46 @@
    "source": "generated"
   },
   {
-   "id": "economics-00213",
-   "question": "Which scheme is described as: Cleanliness and sanitation for all?",
+   "id": "economics-00211",
+   "question": "Which scheme is described as: Upgraded health and wellness centres?",
    "options": [
-    "Swachh Bharat Mission",
-    "PM SVANidhi",
-    "e-NAM",
-    "Soil Health Card Scheme"
+    "Rashtriya Gokul Mission",
+    "Pradhan Mantri Krishi Sinchayee Yojana",
+    "Ayushman Arogya Mandir",
+    "National Creche Scheme"
+   ],
+   "answer": 2,
+   "explanation": "Upgraded health and wellness centres describes Ayushman Arogya Mandir.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00212",
+   "question": "What is a sustained rise in the general price level called?",
+   "options": [
+    "Inflation",
+    "US Dollar",
+    "Geneva",
+    "Net National Product"
    ],
    "answer": 0,
-   "explanation": "Cleanliness and sanitation for all describes Swachh Bharat Mission.",
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00213",
+   "question": "Which scheme is described as: Conservation and development of indigenous cattle?",
+   "options": [
+    "Rashtriya Gokul Mission",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Pradhan Mantri Awas Yojana",
+    "PM Gati Shakti"
+   ],
+   "answer": 0,
+   "explanation": "Conservation and development of indigenous cattle describes Rashtriya Gokul Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3212,9 +3212,9 @@
    "id": "economics-00214",
    "question": "Which document presents the government's annual receipts and expenditure?",
    "options": [
-    "Pradhan Mantri Jan Dhan Yojana",
-    "Lorenz curve",
-    "Insolvency and Bankruptcy Code, 2016",
+    "1776",
+    "101st Amendment",
+    "Bank rate",
     "Union Budget"
    ],
    "answer": 3,
@@ -3225,15 +3225,15 @@
   },
   {
    "id": "economics-00215",
-   "question": "Which scheme is described as: Working capital loans for street vendors?",
+   "question": "Which scheme is described as: Irrigation coverage and water use efficiency?",
    "options": [
-    "PM Vishwakarma Yojana",
-    "Pradhan Mantri Matru Vandana Yojana",
-    "PM SVANidhi",
-    "PM Surya Ghar Muft Bijli Yojana"
+    "PM Surya Ghar Muft Bijli Yojana",
+    "Pradhan Mantri Krishi Sinchayee Yojana",
+    "Green Revolution",
+    "India Semiconductor Mission"
    ],
-   "answer": 2,
-   "explanation": "Working capital loans for street vendors describes PM SVANidhi.",
+   "answer": 1,
+   "explanation": "Irrigation coverage and water use efficiency describes Pradhan Mantri Krishi Sinchayee Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3242,12 +3242,12 @@
    "id": "economics-00216",
    "question": "What is the combination of high inflation and high unemployment called?",
    "options": [
-    "Stagflation",
-    "Ten",
-    "1875",
-    "Nifty"
+    "D. Udaya Kumar",
+    "Minimum reserve system",
+    "5 per cent",
+    "Stagflation"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3255,15 +3255,15 @@
   },
   {
    "id": "economics-00217",
-   "question": "Which scheme is described as: Sustainable and citizen friendly urban development?",
+   "question": "Which scheme is described as: Welfare and education of the girl child?",
    "options": [
-    "e-NAM",
-    "Smart Cities Mission",
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Ayushman Bharat"
+    "Beti Bachao Beti Padhao",
+    "Ayushman Bharat",
+    "India Semiconductor Mission",
+    "Ayushman Arogya Mandir"
    ],
-   "answer": 1,
-   "explanation": "Sustainable and citizen friendly urban development describes Smart Cities Mission.",
+   "answer": 0,
+   "explanation": "Welfare and education of the girl child describes Beti Bachao Beti Padhao.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3272,12 +3272,12 @@
    "id": "economics-00218",
    "question": "In which year was the World Trade Organization established?",
    "options": [
-    "Silver Revolution",
-    "Insolvency and Bankruptcy Code, 2016",
-    "FRBM Act, 2003",
-    "1995"
+    "Bank of Hindustan",
+    "1995",
+    "Central Board of Indirect Taxes and Customs",
+    "DICGC"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3285,15 +3285,15 @@
   },
   {
    "id": "economics-00219",
-   "question": "Which scheme is described as: Subsidised food grains to two-thirds of the population?",
+   "question": "Which scheme is described as: Incentives to boost manufacturing across sectors?",
    "options": [
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Mission Indradhanush",
-    "National Food Security Act",
-    "Ayushman Arogya Mandir"
+    "Namami Gange",
+    "Soil Health Card Scheme",
+    "Production Linked Incentive Scheme",
+    "Ayushman Bharat Digital Mission"
    ],
    "answer": 2,
-   "explanation": "Subsidised food grains to two-thirds of the population describes National Food Security Act.",
+   "explanation": "Incentives to boost manufacturing across sectors describes Production Linked Incentive Scheme.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3302,12 +3302,12 @@
    "id": "economics-00220",
    "question": "In which year were regional rural banks established in India?",
    "options": [
+    "Pradhan Mantri Jan Dhan Yojana",
     "1975",
-    "Manufacturing",
-    "Fourth Five Year Plan",
-    "Central Board of Direct Taxes"
+    "Insolvency and Bankruptcy Code, 2016",
+    "DICGC"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3315,15 +3315,15 @@
   },
   {
    "id": "economics-00221",
-   "question": "Which scheme is described as: Small savings scheme for the girl child?",
+   "question": "Which scheme is described as: Food grain self-sufficiency?",
    "options": [
-    "Sukanya Samriddhi Yojana",
-    "Atmanirbhar Bharat Abhiyan",
-    "Pradhan Mantri Awas Yojana",
-    "Pradhan Mantri Kaushal Vikas Yojana"
+    "Green Revolution",
+    "Ayushman Arogya Mandir",
+    "FAME India Scheme",
+    "Pradhan Mantri Ujjwala Yojana"
    ],
    "answer": 0,
-   "explanation": "Small savings scheme for the girl child describes Sukanya Samriddhi Yojana.",
+   "explanation": "Food grain self-sufficiency describes Green Revolution.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3332,12 +3332,12 @@
    "id": "economics-00222",
    "question": "In which year was the Food Corporation of India established?",
    "options": [
+    "Contingency Fund",
+    "Twelfth Five Year Plan",
     "1965",
-    "Goods and Services Tax",
-    "Sensex",
-    "Central Board of Indirect Taxes and Customs"
+    "Consolidated Fund of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3345,15 +3345,15 @@
   },
   {
    "id": "economics-00223",
-   "question": "Which scheme is described as: Income support of six thousand rupees to small farmers?",
+   "question": "Which scheme is described as: Subsidised food grains to two-thirds of the population?",
    "options": [
-    "Yellow Revolution",
-    "PM Vishwakarma Yojana",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "National Mission on Edible Oils"
+    "Jal Jeevan Mission",
+    "Atmanirbhar Bharat Abhiyan",
+    "National Food Security Act",
+    "Ujjwala 2.0"
    ],
    "answer": 2,
-   "explanation": "Income support of six thousand rupees to small farmers describes Pradhan Mantri Kisan Samman Nidhi.",
+   "explanation": "Subsidised food grains to two-thirds of the population describes National Food Security Act.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3362,12 +3362,12 @@
    "id": "economics-00224",
    "question": "Which corporation handles food procurement and distribution in India?",
    "options": [
-    "Make in India",
-    "Article 279A",
-    "White Revolution",
-    "Food Corporation of India"
+    "An area with special economic regulations to promote exports",
+    "Food Corporation of India",
+    "Liberalisation, Privatisation and Globalisation",
+    "SIDBI"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3375,15 +3375,15 @@
   },
   {
    "id": "economics-00225",
-   "question": "Which scheme is described as: Financial inclusion through zero balance bank accounts?",
+   "question": "Which scheme is described as: Small savings scheme for the girl child?",
    "options": [
-    "Pradhan Mantri Jan Dhan Yojana",
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Green Revolution",
-    "National Food Security Act"
+    "Pradhan Mantri Krishi Sinchayee Yojana",
+    "Ayushman Bharat Digital Mission",
+    "Sukanya Samriddhi Yojana",
+    "Pradhan Mantri Garib Kalyan Anna Yojana"
    ],
-   "answer": 0,
-   "explanation": "Financial inclusion through zero balance bank accounts describes Pradhan Mantri Jan Dhan Yojana.",
+   "answer": 2,
+   "explanation": "Small savings scheme for the girl child describes Sukanya Samriddhi Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3392,12 +3392,12 @@
    "id": "economics-00226",
    "question": "Which institution provides finance to small industries in India?",
    "options": [
+    "1951",
     "SIDBI",
-    "Reserve Bank of India",
-    "Twelfth Five Year Plan",
-    "Fourth Five Year Plan"
+    "2017",
+    "Manmohan Singh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3405,15 +3405,15 @@
   },
   {
    "id": "economics-00227",
-   "question": "Which scheme is described as: Soil testing and nutrient recommendations?",
+   "question": "Which scheme is described as: Support to traditional artisans and craftspeople?",
    "options": [
-    "Soil Health Card Scheme",
-    "Ayushman Bharat",
-    "Atmanirbhar Bharat Abhiyan",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+    "Blue Revolution",
+    "PM Gati Shakti",
+    "PM Vishwakarma Yojana",
+    "Yellow Revolution"
    ],
-   "answer": 0,
-   "explanation": "Soil testing and nutrient recommendations describes Soil Health Card Scheme.",
+   "answer": 2,
+   "explanation": "Support to traditional artisans and craftspeople describes PM Vishwakarma Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3422,70 +3422,10 @@
    "id": "economics-00228",
    "question": "Which code deals with insolvency resolution in India?",
    "options": [
-    "Insolvency and Bankruptcy Code, 2016",
-    "Pradhan Mantri Mudra Yojana",
-    "FRBM Act, 2003",
-    "1991"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00229",
-   "question": "Which scheme is described as: Rooftop solar power for households?",
-   "options": [
-    "e-NAM",
-    "PM Vishwakarma Yojana",
-    "PM Surya Ghar Muft Bijli Yojana",
-    "India Semiconductor Mission"
-   ],
-   "answer": 2,
-   "explanation": "Rooftop solar power for households describes PM Surya Ghar Muft Bijli Yojana.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00230",
-   "question": "Where is the headquarters of the Life Insurance Corporation of India?",
-   "options": [
-    "Mumbai",
-    "Lending rate",
-    "1875",
-    "Silver Revolution"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00231",
-   "question": "Which scheme is described as: Self-reliance in edible oil production?",
-   "options": [
-    "Smart Cities Mission",
-    "National Mission on Edible Oils",
-    "Ayushman Bharat Vay Vandana Card",
-    "Ayushman Arogya Mandir"
-   ],
-   "answer": 1,
-   "explanation": "Self-reliance in edible oil production describes National Mission on Edible Oils.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00232",
-   "question": "Which index represents the National Stock Exchange?",
-   "options": [
-    "Agriculture sector",
-    "Wholesale Price Index",
-    "Reverse repo",
-    "Nifty"
+    "Reserve Bank of India",
+    "Balance of payments",
+    "SARFAESI Act, 2002",
+    "Insolvency and Bankruptcy Code, 2016"
    ],
    "answer": 3,
    "explanation": "Economics and banking fact.",
@@ -3494,16 +3434,76 @@
    "source": "generated"
   },
   {
-   "id": "economics-00233",
-   "question": "Which scheme is described as: Development of tribal villages?",
+   "id": "economics-00229",
+   "question": "Which scheme is described as: Income support of six thousand rupees to small farmers?",
    "options": [
-    "Green Revolution",
-    "Ayushman Bharat",
-    "PM Janjatiya Unnat Gram Abhiyan",
-    "National Creche Scheme"
+    "Ayushman Arogya Mandir",
+    "Yellow Revolution",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "Pradhan Mantri Gram Sadak Yojana"
    ],
    "answer": 2,
-   "explanation": "Development of tribal villages describes PM Janjatiya Unnat Gram Abhiyan.",
+   "explanation": "Income support of six thousand rupees to small farmers describes Pradhan Mantri Kisan Samman Nidhi.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00230",
+   "question": "Where is the headquarters of the Life Insurance Corporation of India?",
+   "options": [
+    "Bank of England",
+    "Mahbub ul Haq",
+    "Mumbai",
+    "Primary deficit"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00231",
+   "question": "Which scheme is described as: Self-reliance in oilseed production?",
+   "options": [
+    "Yellow Revolution",
+    "Green Revolution",
+    "PM Janjatiya Unnat Gram Abhiyan",
+    "Pradhan Mantri Kisan Samman Nidhi"
+   ],
+   "answer": 0,
+   "explanation": "Self-reliance in oilseed production describes Yellow Revolution.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00232",
+   "question": "Which index represents the National Stock Exchange?",
+   "options": [
+    "Nifty",
+    "Stagflation",
+    "Mumbai",
+    "GST"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00233",
+   "question": "Which scheme is described as: Health insurance cover of five lakh rupees per family?",
+   "options": [
+    "National Creche Scheme",
+    "Ayushman Bharat",
+    "Mission Indradhanush",
+    "India Semiconductor Mission"
+   ],
+   "answer": 1,
+   "explanation": "Health insurance cover of five lakh rupees per family describes Ayushman Bharat.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3512,9 +3512,9 @@
    "id": "economics-00234",
    "question": "Which was the last Five Year Plan of India?",
    "options": [
-    "Statutory Liquidity Ratio",
-    "Deposit insurance",
-    "Lorenz curve",
+    "People's Bank of China",
+    "One lakh rupees",
+    "Kelkar Committee",
     "Twelfth Five Year Plan"
    ],
    "answer": 3,
@@ -3525,15 +3525,15 @@
   },
   {
    "id": "economics-00235",
-   "question": "Which scheme is described as: Digital health ecosystem for India?",
+   "question": "Which scheme is described as: Sustainable and citizen friendly urban development?",
    "options": [
-    "Atal Pension Yojana",
-    "Rashtriya Gokul Mission",
-    "National Digital Health Mission",
-    "National Green Hydrogen Mission"
+    "Sukanya Samriddhi Yojana",
+    "Digital India",
+    "Make in India",
+    "Smart Cities Mission"
    ],
-   "answer": 2,
-   "explanation": "Digital health ecosystem for India describes National Digital Health Mission.",
+   "answer": 3,
+   "explanation": "Sustainable and citizen friendly urban development describes Smart Cities Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3542,9 +3542,9 @@
    "id": "economics-00236",
    "question": "Which act deals with the recovery of debts by banks in India?",
    "options": [
-    "Call money rate",
-    "International Finance Corporation",
-    "Mahbub ul Haq",
+    "Deflation",
+    "Oligopoly",
+    "1949",
     "SARFAESI Act, 2002"
    ],
    "answer": 3,
@@ -3555,15 +3555,15 @@
   },
   {
    "id": "economics-00237",
-   "question": "Which scheme is described as: Cooperative development of the dairy sector?",
+   "question": "Which scheme is described as: Free health cover for senior citizens above seventy?",
    "options": [
-    "India Semiconductor Mission",
+    "Ayushman Bharat Vay Vandana Card",
+    "National Education Policy 2020",
     "Pradhan Mantri Awas Yojana",
-    "PM CARES Fund",
-    "White Revolution 2.0"
+    "Green Revolution"
    ],
-   "answer": 3,
-   "explanation": "Cooperative development of the dairy sector describes White Revolution 2.0.",
+   "answer": 0,
+   "explanation": "Free health cover for senior citizens above seventy describes Ayushman Bharat Vay Vandana Card.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3572,12 +3572,12 @@
    "id": "economics-00238",
    "question": "What is the fiscal deficit minus interest payments called?",
    "options": [
-    "DICGC",
-    "Lending rate",
-    "Special Drawing Rights",
-    "Primary deficit"
+    "Union Finance Minister",
+    "Primary deficit",
+    "Monopoly",
+    "Consumer Price Index"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3585,15 +3585,15 @@
   },
   {
    "id": "economics-00239",
-   "question": "Which scheme is described as: Emergency relief during the COVID-19 pandemic?",
+   "question": "Which scheme is described as: Housing for all?",
    "options": [
-    "Pradhan Mantri Fasal Bima Yojana",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "PM CARES Fund",
-    "National Creche Scheme"
+    "Blue Revolution",
+    "Pradhan Mantri Ujjwala Yojana",
+    "Atmanirbhar Bharat Abhiyan",
+    "Pradhan Mantri Awas Yojana"
    ],
-   "answer": 2,
-   "explanation": "Emergency relief during the COVID-19 pandemic describes PM CARES Fund.",
+   "answer": 3,
+   "explanation": "Housing for all describes Pradhan Mantri Awas Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3602,12 +3602,12 @@
    "id": "economics-00240",
    "question": "Who founded the Punjab National Bank?",
    "options": [
-    "Food Corporation of India",
-    "Deflation",
     "Lala Lajpat Rai",
-    "Federal Reserve"
+    "D. Udaya Kumar",
+    "Green Revolution",
+    "Union Finance Minister"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3615,15 +3615,15 @@
   },
   {
    "id": "economics-00241",
-   "question": "Which scheme is described as: Health insurance cover of five lakh rupees per family?",
+   "question": "Which scheme is described as: Development of tribal villages?",
    "options": [
-    "Soil Health Card Scheme",
-    "Pradhan Mantri Ujjwala Yojana",
-    "Ayushman Bharat",
-    "Ayushman Bharat Vay Vandana Card"
+    "Startup India",
+    "Mission Shakti",
+    "PM Janjatiya Unnat Gram Abhiyan",
+    "Pradhan Mantri Garib Kalyan Anna Yojana"
    ],
    "answer": 2,
-   "explanation": "Health insurance cover of five lakh rupees per family describes Ayushman Bharat.",
+   "explanation": "Development of tribal villages describes PM Janjatiya Unnat Gram Abhiyan.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3632,12 +3632,12 @@
    "id": "economics-00242",
    "question": "What does LPG stand for in the context of economic reforms?",
    "options": [
-    "1935",
-    "101st Amendment",
-    "Union Finance Minister",
-    "Liberalisation, Privatisation and Globalisation"
+    "EXIM Bank",
+    "Savings bank rate",
+    "Liberalisation, Privatisation and Globalisation",
+    "Net National Product"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3645,101 +3645,11 @@
   },
   {
    "id": "economics-00243",
-   "question": "Which scheme is described as: Incentives to boost manufacturing across sectors?",
-   "options": [
-    "Startup India",
-    "National Green Hydrogen Mission",
-    "Production Linked Incentive Scheme",
-    "National Education Policy 2020"
-   ],
-   "answer": 2,
-   "explanation": "Incentives to boost manufacturing across sectors describes Production Linked Incentive Scheme.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00244",
-   "question": "Which committee recommended the establishment of regional rural banks?",
-   "options": [
-    "A price at which the government buys crops from farmers",
-    "C. D. Deshmukh",
-    "Progressive tax",
-    "Narasimham Committee"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00245",
-   "question": "Which scheme is described as: Digital health records and health infrastructure?",
-   "options": [
-    "Ayushman Bharat Digital Mission",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Namami Gange"
-   ],
-   "answer": 0,
-   "explanation": "Digital health records and health infrastructure describes Ayushman Bharat Digital Mission.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00246",
-   "question": "In which year was the State Bank of India established?",
-   "options": [
-    "D. Udaya Kumar",
-    "New Development Bank",
-    "1955",
-    "Green Revolution"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00247",
-   "question": "Which scheme is described as: Irrigation coverage and water use efficiency?",
-   "options": [
-    "Rashtriya Gokul Mission",
-    "Pradhan Mantri Jan Dhan Yojana",
-    "Yellow Revolution",
-    "Pradhan Mantri Krishi Sinchayee Yojana"
-   ],
-   "answer": 3,
-   "explanation": "Irrigation coverage and water use efficiency describes Pradhan Mantri Krishi Sinchayee Yojana.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00248",
-   "question": "Which body recommends the distribution of taxes between the Centre and States?",
-   "options": [
-    "1944",
-    "Per capita income",
-    "Services",
-    "Finance Commission"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00249",
    "question": "Which scheme is described as: Free food grains to the poor?",
    "options": [
-    "Yellow Revolution",
-    "Startup India",
-    "Atal Pension Yojana",
+    "Pradhan Mantri Mudra Yojana",
+    "National Mission on Edible Oils",
+    "PM Surya Ghar Muft Bijli Yojana",
     "Pradhan Mantri Garib Kalyan Anna Yojana"
    ],
    "answer": 3,
@@ -3749,15 +3659,105 @@
    "source": "generated"
   },
   {
+   "id": "economics-00244",
+   "question": "Which committee recommended the establishment of regional rural banks?",
+   "options": [
+    "RBI Act, 1934",
+    "Narasimham Committee",
+    "Twelfth Five Year Plan",
+    "Government of India"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00245",
+   "question": "Which scheme is described as: Working capital loans for street vendors?",
+   "options": [
+    "PM SVANidhi",
+    "One Nation One Ration Card",
+    "Kisan Credit Card",
+    "Digital India"
+   ],
+   "answer": 0,
+   "explanation": "Working capital loans for street vendors describes PM SVANidhi.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00246",
+   "question": "In which year was the State Bank of India established?",
+   "options": [
+    "Silver Fibre Revolution",
+    "Macroeconomics",
+    "1955",
+    "Non-performing asset"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00247",
+   "question": "Which scheme is described as: Credit facility for farmers?",
+   "options": [
+    "Kisan Credit Card",
+    "Pradhan Mantri Jan Dhan Yojana",
+    "Pradhan Mantri Matru Vandana Yojana",
+    "FAME India Scheme"
+   ],
+   "answer": 0,
+   "explanation": "Credit facility for farmers describes Kisan Credit Card.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00248",
+   "question": "Which body recommends the distribution of taxes between the Centre and States?",
+   "options": [
+    "Pradhan Mantri Jan Dhan Yojana",
+    "State Bank of India",
+    "Finance Commission",
+    "Silver Fibre Revolution"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00249",
+   "question": "Which scheme is described as: Cleanliness and sanitation for all?",
+   "options": [
+    "e-Rupee",
+    "Rashtriya Gokul Mission",
+    "Swachh Bharat Mission",
+    "e-NAM"
+   ],
+   "answer": 2,
+   "explanation": "Cleanliness and sanitation for all describes Swachh Bharat Mission.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "economics-00250",
    "question": "What is the minimum percentage of deposits banks must keep in liquid assets?",
    "options": [
+    "Consumer Price Index",
+    "2000 rupees",
     "Statutory Liquidity Ratio",
-    "SIDBI",
-    "1995",
-    "Six"
+    "Verghese Kurien"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3765,15 +3765,15 @@
   },
   {
    "id": "economics-00251",
-   "question": "Which scheme is described as: Upgraded health and wellness centres?",
+   "question": "Which scheme is described as: Emergency relief during the COVID-19 pandemic?",
    "options": [
-    "Startup India",
-    "Ayushman Arogya Mandir",
-    "Ayushman Bharat Vay Vandana Card",
-    "Yellow Revolution"
+    "Pradhan Mantri Jan Dhan Yojana",
+    "Golden Revolution",
+    "National Education Policy 2020",
+    "PM CARES Fund"
    ],
-   "answer": 1,
-   "explanation": "Upgraded health and wellness centres describes Ayushman Arogya Mandir.",
+   "answer": 3,
+   "explanation": "Emergency relief during the COVID-19 pandemic describes PM CARES Fund.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3782,12 +3782,12 @@
    "id": "economics-00252",
    "question": "What is the rate at which the RBI lends money to banks for the long term called?",
    "options": [
-    "Bretton Woods Conference",
-    "Monetary Policy Committee",
+    "Microeconomics",
     "Bank rate",
-    "Services"
+    "US Dollar",
+    "Insolvency and Bankruptcy Code, 2016"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3797,12 +3797,12 @@
    "id": "economics-00253",
    "question": "Which scheme is described as: Portable food entitlements across states?",
    "options": [
-    "Green Revolution",
     "One Nation One Ration Card",
-    "Kisan Credit Card",
-    "Skill India Mission"
+    "National Food Security Act",
+    "Pradhan Mantri Mudra Yojana",
+    "Mission Shakti"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Portable food entitlements across states describes One Nation One Ration Card.",
    "topic": "Schemes and Programmes",
    "level": 3,
@@ -3812,12 +3812,12 @@
    "id": "economics-00254",
    "question": "Which is the largest public sector bank of India by assets?",
    "options": [
+    "Small finance bank",
+    "1992",
     "State Bank of India",
-    "Lala Lajpat Rai",
-    "Adam Smith",
-    "Pradhan Mantri Mudra Yojana"
+    "Reserve Bank of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3825,15 +3825,15 @@
   },
   {
    "id": "economics-00255",
-   "question": "Which scheme is described as: Skill development and employability of youth?",
+   "question": "Which scheme is described as: Self-reliant India initiative?",
    "options": [
-    "Swachh Bharat Mission",
-    "Sukanya Samriddhi Yojana",
-    "Skill India Mission",
-    "PM Gati Shakti"
+    "Poshan Abhiyaan",
+    "FAME India Scheme",
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "Atmanirbhar Bharat Abhiyan"
    ],
-   "answer": 2,
-   "explanation": "Skill development and employability of youth describes Skill India Mission.",
+   "answer": 3,
+   "explanation": "Self-reliant India initiative describes Atmanirbhar Bharat Abhiyan.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3842,12 +3842,12 @@
    "id": "economics-00256",
    "question": "In which year was the International Monetary Fund established?",
    "options": [
-    "Deflation",
-    "2010",
-    "Blue Revolution",
-    "1944"
+    "1944",
+    "General Agreement on Tariffs and Trade",
+    "Shanghai",
+    "Make in India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3855,15 +3855,15 @@
   },
   {
    "id": "economics-00257",
-   "question": "Which scheme is described as: Production and use of green hydrogen?",
+   "question": "Which scheme is described as: Extension of free LPG connections to migrant families?",
    "options": [
-    "Jal Jeevan Mission",
-    "Kisan Credit Card",
-    "National Green Hydrogen Mission",
-    "Ayushman Arogya Mandir"
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Ujjwala 2.0",
+    "Pradhan Mantri Awas Yojana",
+    "Mission Indradhanush"
    ],
-   "answer": 2,
-   "explanation": "Production and use of green hydrogen describes National Green Hydrogen Mission.",
+   "answer": 1,
+   "explanation": "Extension of free LPG connections to migrant families describes Ujjwala 2.0.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3872,12 +3872,12 @@
    "id": "economics-00258",
    "question": "Which curve depicts income distribution?",
    "options": [
-    "Balance of trade",
+    "Oligopoly",
+    "1966",
     "Lorenz curve",
-    "2017",
-    "General Agreement on Tariffs and Trade"
+    "Food Corporation of India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3887,12 +3887,12 @@
    "id": "economics-00259",
    "question": "Which scheme is described as: Integrated infrastructure planning platform?",
    "options": [
-    "Green Revolution",
-    "PM CARES Fund",
-    "White Revolution 2.0",
-    "PM Gati Shakti"
+    "Golden Revolution",
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "PM Gati Shakti",
+    "Beti Bachao Beti Padhao"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Integrated infrastructure planning platform describes PM Gati Shakti.",
    "topic": "Schemes and Programmes",
    "level": 3,
@@ -3902,12 +3902,12 @@
    "id": "economics-00260",
    "question": "What is the term for the sharing of power between the Centre and States?",
    "options": [
-    "Fiscal federalism",
-    "1951",
-    "Fiscal deficit",
-    "Reverse repo"
+    "Consolidated Fund of India",
+    "Agriculture and allied activities",
+    "Reverse repo rate",
+    "Fiscal federalism"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3915,15 +3915,15 @@
   },
   {
    "id": "economics-00261",
-   "question": "Which scheme is described as: Digital delivery of services and digital literacy?",
+   "question": "Which scheme is described as: Loans to women and scheduled caste entrepreneurs?",
    "options": [
-    "Make in India",
-    "National Digital Health Mission",
-    "Pradhan Mantri Awas Yojana",
-    "Digital India"
+    "Stand Up India",
+    "Atal Pension Yojana",
+    "e-NAM",
+    "Pradhan Mantri Ujjwala Yojana"
    ],
-   "answer": 3,
-   "explanation": "Digital delivery of services and digital literacy describes Digital India.",
+   "answer": 0,
+   "explanation": "Loans to women and scheduled caste entrepreneurs describes Stand Up India.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3932,12 +3932,12 @@
    "id": "economics-00262",
    "question": "In which year was the first Five Year Plan launched in India?",
    "options": [
+    "Ten",
     "1951",
-    "2000 rupees",
-    "Stagflation",
-    "Shanghai"
+    "Green Revolution",
+    "Deposit insurance"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3945,15 +3945,15 @@
   },
   {
    "id": "economics-00263",
-   "question": "Which scheme is described as: Guaranteed wage employment in rural areas?",
+   "question": "Which scheme is described as: Development of horticulture?",
    "options": [
-    "National Creche Scheme",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Stand Up India",
-    "PM Surya Ghar Muft Bijli Yojana"
+    "Production Linked Incentive Scheme",
+    "Pradhan Mantri Ujjwala Yojana",
+    "e-Rupee",
+    "Golden Revolution"
    ],
-   "answer": 1,
-   "explanation": "Guaranteed wage employment in rural areas describes Mahatma Gandhi National Rural Employment Guarantee Scheme.",
+   "answer": 3,
+   "explanation": "Development of horticulture describes Golden Revolution.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3962,12 +3962,12 @@
    "id": "economics-00264",
    "question": "Which index represents the Bombay Stock Exchange?",
    "options": [
-    "Narasimham Committee",
-    "Monopoly",
     "Sensex",
-    "Bank of Hindustan"
+    "2000 rupees",
+    "Geneva",
+    "Foreign Direct Investment"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3977,13 +3977,13 @@
    "id": "economics-00265",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One Nation One Ration Card - Promoting startups and innovation",
-    "One Nation One Ration Card - Food grain self-sufficiency",
-    "One Nation One Ration Card - Portable food entitlements across states",
-    "One Nation One Ration Card - Digital health records and health infrastructure"
+    "Smart Cities Mission - Sustainable and citizen friendly urban development",
+    "Smart Cities Mission - Free health cover for senior citizens above seventy",
+    "Smart Cities Mission - Housing for all",
+    "Smart Cities Mission - Emergency relief during the COVID-19 pandemic"
    ],
-   "answer": 2,
-   "explanation": "Only One Nation One Ration Card - Portable food entitlements across states is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Smart Cities Mission - Sustainable and citizen friendly urban development is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -3993,9 +3993,9 @@
    "question": "What is the minimum number of persons required to start a cooperative bank?",
    "options": [
     "Ten",
-    "Article 112",
-    "1966",
-    "One lakh rupees"
+    "FRBM Act, 2003",
+    "State Bank of India",
+    "Union Finance Minister"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -4007,39 +4007,9 @@
    "id": "economics-00267",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "One Nation One Ration Card - Production and use of green hydrogen",
-    "One Nation One Ration Card - Portable food entitlements across states",
-    "One Nation One Ration Card - Free health cover for senior citizens above seventy",
-    "One Nation One Ration Card - Subsidised food grains to two-thirds of the population"
-   ],
-   "answer": 1,
-   "explanation": "Only One Nation One Ration Card - Portable food entitlements across states is correctly matched.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00268",
-   "question": "What is the rate that banks charge each other for short-term funds called?",
-   "options": [
-    "Call money rate",
-    "An area with special economic regulations to promote exports",
-    "Bank of Baroda",
-    "Consolidated Fund of India"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "economics-00269",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Smart Cities Mission - Loans to women and scheduled caste entrepreneurs",
-    "Smart Cities Mission - Collateral-free loans for micro enterprises",
-    "Smart Cities Mission - Promoting startups and innovation",
+    "Smart Cities Mission - Support to traditional artisans and craftspeople",
+    "Smart Cities Mission - Promotion of electric and hybrid vehicles",
+    "Smart Cities Mission - Incentives to boost manufacturing across sectors",
     "Smart Cities Mission - Sustainable and citizen friendly urban development"
    ],
    "answer": 3,
@@ -4049,15 +4019,45 @@
    "source": "generated"
   },
   {
+   "id": "economics-00268",
+   "question": "What is the rate that banks charge each other for short-term funds called?",
+   "options": [
+    "Article 279A",
+    "Consolidated Fund of India",
+    "Call money rate",
+    "Article 112"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "economics-00269",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Stand Up India - Loans to women and scheduled caste entrepreneurs",
+    "Stand Up India - Extension of free LPG connections to migrant families",
+    "Stand Up India - Digital health records and health infrastructure",
+    "Stand Up India - Free health cover for senior citizens above seventy"
+   ],
+   "answer": 0,
+   "explanation": "Only Stand Up India - Loans to women and scheduled caste entrepreneurs is correctly matched.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "economics-00270",
    "question": "Which book is considered the foundation of classical economics?",
    "options": [
-    "Article 280",
-    "Reserve Bank of India",
     "The Wealth of Nations",
-    "Adam Smith"
+    "Monopoly",
+    "Balance of trade",
+    "Fourteen"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -4067,13 +4067,13 @@
    "id": "economics-00271",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Smart Cities Mission - Universal immunisation of children",
-    "Smart Cities Mission - Sustainable and citizen friendly urban development",
-    "Smart Cities Mission - Cash incentive for pregnant and lactating mothers",
-    "Smart Cities Mission - India's central bank digital currency pilot"
+    "Stand Up India - Day care facilities for working mothers",
+    "Stand Up India - Building a semiconductor ecosystem in India",
+    "Stand Up India - Collateral-free loans for micro enterprises",
+    "Stand Up India - Loans to women and scheduled caste entrepreneurs"
    ],
-   "answer": 1,
-   "explanation": "Only Smart Cities Mission - Sustainable and citizen friendly urban development is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Stand Up India - Loans to women and scheduled caste entrepreneurs is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -4082,9 +4082,9 @@
    "id": "economics-00272",
    "question": "Which organisation publishes the Human Development Index?",
    "options": [
-    "Net National Product",
-    "Six",
-    "SARFAESI Act, 2002",
+    "1965",
+    "Balance of payments",
+    "US Dollar",
     "UNDP"
    ],
    "answer": 3,
@@ -4097,13 +4097,13 @@
    "id": "economics-00273",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Pradhan Mantri Mudra Yojana - Incentives to boost manufacturing across sectors",
-    "Pradhan Mantri Mudra Yojana - All-weather roads for rural areas",
-    "Pradhan Mantri Mudra Yojana - Self-reliance in oilseed production",
-    "Pradhan Mantri Mudra Yojana - Collateral-free loans for micro enterprises"
+    "Pradhan Mantri Jan Dhan Yojana - Financial inclusion through zero balance bank accounts",
+    "Pradhan Mantri Jan Dhan Yojana - Free health cover for senior citizens above seventy",
+    "Pradhan Mantri Jan Dhan Yojana - Working capital loans for street vendors",
+    "Pradhan Mantri Jan Dhan Yojana - Digital health ecosystem for India"
    ],
-   "answer": 3,
-   "explanation": "Only Pradhan Mantri Mudra Yojana - Collateral-free loans for micro enterprises is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Pradhan Mantri Jan Dhan Yojana - Financial inclusion through zero balance bank accounts is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -4112,12 +4112,12 @@
    "id": "economics-00274",
    "question": "Where is the headquarters of the International Monetary Fund?",
    "options": [
-    "Government of India",
-    "Blue Revolution",
     "Washington, D.C.",
-    "Geneva"
+    "1991",
+    "Kandla",
+    "Balance of trade"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -4127,13 +4127,13 @@
    "id": "economics-00275",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Pradhan Mantri Mudra Yojana - Subsidised food grains to two-thirds of the population",
-    "Pradhan Mantri Mudra Yojana - Irrigation coverage and water use efficiency",
-    "Pradhan Mantri Mudra Yojana - Collateral-free loans for micro enterprises",
-    "Pradhan Mantri Mudra Yojana - Food grain self-sufficiency"
+    "Pradhan Mantri Jan Dhan Yojana - Skill development and employability of youth",
+    "Pradhan Mantri Jan Dhan Yojana - Safety and empowerment of women",
+    "Pradhan Mantri Jan Dhan Yojana - Cleaning and conservation of the Ganga",
+    "Pradhan Mantri Jan Dhan Yojana - Financial inclusion through zero balance bank accounts"
    ],
-   "answer": 2,
-   "explanation": "Only Pradhan Mantri Mudra Yojana - Collateral-free loans for micro enterprises is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Pradhan Mantri Jan Dhan Yojana - Financial inclusion through zero balance bank accounts is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -4142,12 +4142,12 @@
    "id": "economics-00276",
    "question": "Which base year is used for India's current GDP series?",
    "options": [
-    "1949",
-    "2011-12",
-    "Contingency Fund",
-    "Excise duty"
+    "1995",
+    "Green Revolution",
+    "Bank of Hindustan",
+    "2011-12"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -4157,13 +4157,13 @@
    "id": "economics-00277",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Jal Jeevan Mission - Improving nutrition among children and women",
-    "Jal Jeevan Mission - Upgraded health and wellness centres",
-    "Jal Jeevan Mission - Collateral-free loans for micro enterprises",
-    "Jal Jeevan Mission - Piped drinking water to every rural household"
+    "Skill India Mission - Free LPG connections to women from poor households",
+    "Skill India Mission - Health insurance cover of five lakh rupees per family",
+    "Skill India Mission - Cooperative development of the dairy sector",
+    "Skill India Mission - Skill development and employability of youth"
    ],
    "answer": 3,
-   "explanation": "Only Jal Jeevan Mission - Piped drinking water to every rural household is correctly matched.",
+   "explanation": "Only Skill India Mission - Skill development and employability of youth is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -4172,10 +4172,10 @@
    "id": "economics-00278",
    "question": "Which is the central bank of Japan?",
    "options": [
-    "Federal Reserve",
-    "Bank of Japan",
     "Manufacturing",
-    "Government of India"
+    "Bank of Japan",
+    "Bank of India",
+    "Six"
    ],
    "answer": 1,
    "explanation": "Economics and banking fact.",
@@ -4187,13 +4187,13 @@
    "id": "economics-00279",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Jal Jeevan Mission - Income support of six thousand rupees to small farmers",
-    "Jal Jeevan Mission - Free food grains to the poor",
-    "Jal Jeevan Mission - Piped drinking water to every rural household",
-    "Jal Jeevan Mission - Rooftop solar power for households"
+    "Skill India Mission - Pension for workers in the unorganised sector",
+    "Skill India Mission - Skill development and employability of youth",
+    "Skill India Mission - Piped drinking water to every rural household",
+    "Skill India Mission - Collateral-free loans for micro enterprises"
    ],
-   "answer": 2,
-   "explanation": "Only Jal Jeevan Mission - Piped drinking water to every rural household is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Skill India Mission - Skill development and employability of youth is correctly matched.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
@@ -4202,12 +4202,12 @@
    "id": "economics-00280",
    "question": "What is the transfer of ownership from government to private hands called?",
    "options": [
-    "Privatisation",
-    "Income inequality",
-    "Punjab National Bank",
-    "101st Amendment"
+    "Opportunity cost",
+    "Insolvency and Bankruptcy Code, 2016",
+    "Sensex",
+    "Privatisation"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,

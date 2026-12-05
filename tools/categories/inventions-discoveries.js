@@ -347,12 +347,12 @@
    "id": "inventions-discoveries-00023",
    "question": "Who is credited with Electric generator?",
    "options": [
-    "Gregor Mendel",
+    "Willis Carrier",
+    "Rene Laennec",
     "Michael Faraday",
-    "Marie Curie",
-    "Rudolf Diesel"
+    "Charles Darwin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Electric generator — Michael Faraday.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -362,12 +362,12 @@
    "id": "inventions-discoveries-00024",
    "question": "Who is credited with Stethoscope?",
    "options": [
+    "Charles Babbage",
+    "Joseph Lister",
     "Rene Laennec",
-    "John Bardeen and colleagues",
-    "Johannes Kepler",
-    "Alexander Graham Bell"
+    "Niels Bohr"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Stethoscope — Rene Laennec.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -377,10 +377,10 @@
    "id": "inventions-discoveries-00025",
    "question": "Who is credited with Antiseptic surgery?",
    "options": [
-    "Tim Berners-Lee",
+    "Guglielmo Marconi",
     "Joseph Lister",
-    "George Cayley",
-    "James Watt"
+    "William Harvey",
+    "Antonie van Leeuwenhoek"
    ],
    "answer": 1,
    "explanation": "Antiseptic surgery — Joseph Lister.",
@@ -392,10 +392,10 @@
    "id": "inventions-discoveries-00026",
    "question": "Who is credited with X-ray?",
    "options": [
-    "Rene Laennec",
-    "Daniel Gabriel Fahrenheit",
+    "Charles Darwin",
+    "Antonie van Leeuwenhoek",
     "Wilhelm Roentgen",
-    "Michael Faraday"
+    "Marie Curie"
    ],
    "answer": 2,
    "explanation": "X-ray — Wilhelm Roentgen.",
@@ -407,9 +407,9 @@
    "id": "inventions-discoveries-00027",
    "question": "Who is credited with Smallpox vaccine (modern)?",
    "options": [
-    "Willis Carrier",
+    "Theodore Maiman",
     "Edward Jenner",
-    "Charles Darwin",
+    "Rudolf Diesel",
     "Rene Laennec"
    ],
    "answer": 1,
@@ -422,12 +422,12 @@
    "id": "inventions-discoveries-00028",
    "question": "Who is credited with Theory of relativity?",
    "options": [
-    "Theodore Maiman",
-    "Daniel Rutherford",
-    "Henry Cavendish",
-    "Albert Einstein"
+    "Jacob Perkins",
+    "John Logie Baird",
+    "Albert Einstein",
+    "Charles Babbage"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Theory of relativity — Albert Einstein.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -437,9 +437,9 @@
    "id": "inventions-discoveries-00029",
    "question": "Who is credited with Oxygen?",
    "options": [
-    "John Logie Baird",
-    "Dmitri Mendeleev",
-    "John Bardeen and colleagues",
+    "Michael Faraday",
+    "Ernest Rutherford",
+    "Wilhelm Roentgen",
     "Joseph Priestley"
    ],
    "answer": 3,
@@ -452,12 +452,12 @@
    "id": "inventions-discoveries-00030",
    "question": "Who is credited with Telescope (astronomical use)?",
    "options": [
-    "Gregor Mendel",
-    "Ernest Rutherford",
+    "Thomas Alva Edison",
     "Galileo Galilei",
-    "Charles Darwin"
+    "Daniel Rutherford",
+    "Willis Carrier"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Telescope (astronomical use) — Galileo Galilei.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -467,12 +467,12 @@
    "id": "inventions-discoveries-00031",
    "question": "Who is credited with Law of planetary motion?",
    "options": [
-    "Henry Cavendish",
-    "John Logie Baird",
     "Johannes Kepler",
-    "Theodore Maiman"
+    "Johannes Gutenberg",
+    "Daniel Rutherford",
+    "Frank Whittle"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Law of planetary motion — Johannes Kepler.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -482,12 +482,12 @@
    "id": "inventions-discoveries-00032",
    "question": "Who is credited with Radium?",
    "options": [
-    "Marie Curie",
-    "Johannes Gutenberg",
-    "Karl Benz",
-    "John Logie Baird"
+    "Albert Einstein",
+    "Karl von Drais",
+    "Alexander Graham Bell",
+    "Marie Curie"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Radium — Marie Curie.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -497,12 +497,12 @@
    "id": "inventions-discoveries-00033",
    "question": "Who is credited with Radio?",
    "options": [
+    "Rene Laennec",
+    "Thomas Alva Edison",
     "Guglielmo Marconi",
-    "Henry Cavendish",
-    "Galileo Galilei",
-    "Jonas Salk"
+    "Frank Whittle"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Radio — Guglielmo Marconi.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -512,12 +512,12 @@
    "id": "inventions-discoveries-00034",
    "question": "Who is credited with Thermometer (mercury)?",
    "options": [
-    "Edward Jenner",
-    "Willis Carrier",
-    "Daniel Gabriel Fahrenheit",
-    "Antonie van Leeuwenhoek"
+    "Henry Cavendish",
+    "Karl Landsteiner",
+    "Niels Bohr",
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Thermometer (mercury) — Daniel Gabriel Fahrenheit.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -528,9 +528,9 @@
    "question": "Who is credited with World Wide Web?",
    "options": [
     "Tim Berners-Lee",
-    "James Watt",
-    "Alexander Fleming",
-    "Charles Darwin"
+    "James Chadwick",
+    "Guglielmo Marconi",
+    "Michael Faraday"
    ],
    "answer": 0,
    "explanation": "World Wide Web — Tim Berners-Lee.",
@@ -542,10 +542,10 @@
    "id": "inventions-discoveries-00036",
    "question": "Who is credited with Aeroplane?",
    "options": [
-    "Marie Curie",
-    "Alexander Fleming",
+    "Michael Faraday",
+    "Karl Benz",
     "Wright Brothers",
-    "Max Planck"
+    "Willis Carrier"
    ],
    "answer": 2,
    "explanation": "Aeroplane — Wright Brothers.",
@@ -557,12 +557,12 @@
    "id": "inventions-discoveries-00037",
    "question": "Who is credited with Periodic table?",
    "options": [
+    "Joseph Lister",
+    "Galileo Galilei",
     "Dmitri Mendeleev",
-    "Niels Bohr",
-    "Rene Laennec",
-    "Antonie van Leeuwenhoek"
+    "Tim Berners-Lee"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Periodic table — Dmitri Mendeleev.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -572,12 +572,12 @@
    "id": "inventions-discoveries-00038",
    "question": "Who is credited with Gravity?",
    "options": [
-    "Wilhelm Roentgen",
+    "John Logie Baird",
+    "Johannes Gutenberg",
     "Isaac Newton",
-    "James Chadwick",
-    "Tim Berners-Lee"
+    "J. J. Thomson"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Gravity — Isaac Newton.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "inventions-discoveries-00039",
    "question": "Who is credited with Vaccination against smallpox?",
    "options": [
-    "Thomas Alva Edison",
-    "Watson and Crick",
-    "William Harvey",
-    "Edward Jenner"
+    "Daniel Gabriel Fahrenheit",
+    "Dmitri Mendeleev",
+    "Edward Jenner",
+    "Niels Bohr"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Vaccination against smallpox — Edward Jenner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -603,9 +603,9 @@
    "question": "Who is credited with Air conditioner?",
    "options": [
     "Willis Carrier",
-    "Joseph Priestley",
-    "James Watt",
-    "J. J. Thomson"
+    "Jonas Salk",
+    "Karl Benz",
+    "William Harvey"
    ],
    "answer": 0,
    "explanation": "Air conditioner — Willis Carrier.",
@@ -617,12 +617,12 @@
    "id": "inventions-discoveries-00041",
    "question": "Who is credited with Hydrogen?",
    "options": [
+    "James Watt",
     "Henry Cavendish",
-    "Gregor Mendel",
-    "Theodore Maiman",
-    "Alfred Nobel"
+    "John Bardeen and colleagues",
+    "Niels Bohr"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Hydrogen — Henry Cavendish.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -632,12 +632,12 @@
    "id": "inventions-discoveries-00042",
    "question": "Who is credited with Circulation of blood?",
    "options": [
+    "Galileo Galilei",
     "Edward Jenner",
-    "Watson and Crick",
-    "William Harvey",
-    "Frank Whittle"
+    "Thomas Alva Edison",
+    "William Harvey"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Circulation of blood — William Harvey.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -647,12 +647,12 @@
    "id": "inventions-discoveries-00043",
    "question": "Who is credited with Evolution by natural selection?",
    "options": [
+    "J. J. Thomson",
     "Charles Darwin",
-    "Thomas Alva Edison",
-    "Edward Jenner",
-    "Niels Bohr"
+    "James Young Simpson",
+    "Wright Brothers"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Evolution by natural selection — Charles Darwin.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -662,12 +662,12 @@
    "id": "inventions-discoveries-00044",
    "question": "Who is credited with Polio vaccine?",
    "options": [
-    "Michael Faraday",
-    "Jonas Salk",
-    "Dmitri Mendeleev",
-    "Wilhelm Roentgen"
+    "Daniel Gabriel Fahrenheit",
+    "James Chadwick",
+    "William Harvey",
+    "Jonas Salk"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Polio vaccine — Jonas Salk.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -677,12 +677,12 @@
    "id": "inventions-discoveries-00045",
    "question": "Who is credited with Dynamite?",
    "options": [
+    "John Bardeen and colleagues",
     "Alfred Nobel",
-    "George Cayley",
-    "Galileo Galilei",
-    "Marie Curie"
+    "Johannes Kepler",
+    "Karl von Drais"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dynamite — Alfred Nobel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -692,12 +692,12 @@
    "id": "inventions-discoveries-00046",
    "question": "Who is credited with Telephone?",
    "options": [
-    "Alfred Nobel",
-    "Max Planck",
-    "Ernest Rutherford",
-    "Alexander Graham Bell"
+    "Niels Bohr",
+    "Johannes Kepler",
+    "Alexander Graham Bell",
+    "Alexander Fleming"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Telephone — Alexander Graham Bell.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -708,9 +708,9 @@
    "question": "Who is credited with Nitrogen?",
    "options": [
     "Daniel Rutherford",
-    "Dmitri Mendeleev",
-    "Guglielmo Marconi",
-    "Thomas Alva Edison"
+    "Watson and Crick",
+    "Joseph Priestley",
+    "Michael Faraday"
    ],
    "answer": 0,
    "explanation": "Nitrogen — Daniel Rutherford.",
@@ -722,12 +722,12 @@
    "id": "inventions-discoveries-00048",
    "question": "Who is credited with Refrigerator?",
    "options": [
-    "Max Planck",
-    "Jacob Perkins",
-    "Antonie van Leeuwenhoek",
-    "James Chadwick"
+    "Thomas Alva Edison",
+    "Johannes Kepler",
+    "Edward Jenner",
+    "Jacob Perkins"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Refrigerator — Jacob Perkins.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -737,12 +737,12 @@
    "id": "inventions-discoveries-00049",
    "question": "Who is credited with Atom (nuclear model)?",
    "options": [
-    "Tim Berners-Lee",
+    "Dmitri Mendeleev",
+    "Edward Jenner",
     "Niels Bohr",
-    "George Cayley",
-    "Thomas Alva Edison"
+    "Albert Einstein"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Atom (nuclear model) — Niels Bohr.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -752,12 +752,12 @@
    "id": "inventions-discoveries-00050",
    "question": "Who is credited with Diesel engine?",
    "options": [
-    "Edward Jenner",
-    "Thomas Alva Edison",
-    "Johannes Gutenberg",
-    "Rudolf Diesel"
+    "Watson and Crick",
+    "Rudolf Diesel",
+    "Max Planck",
+    "Joseph Lister"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Diesel engine — Rudolf Diesel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -767,12 +767,12 @@
    "id": "inventions-discoveries-00051",
    "question": "Who is credited with Motor car?",
    "options": [
-    "George Cayley",
-    "Isaac Newton",
-    "Karl Benz",
-    "Willis Carrier"
+    "Wright Brothers",
+    "Alexander Fleming",
+    "James Chadwick",
+    "Karl Benz"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Motor car — Karl Benz.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -782,12 +782,12 @@
    "id": "inventions-discoveries-00052",
    "question": "Who is credited with Bicycle?",
    "options": [
-    "Alexander Fleming",
-    "Joseph Lister",
-    "Alfred Nobel",
-    "Karl von Drais"
+    "Alexander Graham Bell",
+    "Albert Einstein",
+    "Karl von Drais",
+    "Rudolf Diesel"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Bicycle — Karl von Drais.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -797,12 +797,12 @@
    "id": "inventions-discoveries-00053",
    "question": "Who is credited with Quantum theory?",
    "options": [
-    "John Logie Baird",
-    "Theodore Maiman",
-    "J. J. Thomson",
-    "Max Planck"
+    "James Young Simpson",
+    "Max Planck",
+    "Watson and Crick",
+    "Isaac Newton"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Quantum theory — Max Planck.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -812,12 +812,12 @@
    "id": "inventions-discoveries-00054",
    "question": "Who is credited with Computer (analytical engine)?",
    "options": [
-    "Isaac Newton",
-    "Alexander Graham Bell",
     "Charles Babbage",
-    "Joseph Lister"
+    "Alfred Nobel",
+    "Galileo Galilei",
+    "William Harvey"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Computer (analytical engine) — Charles Babbage.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -827,10 +827,10 @@
    "id": "inventions-discoveries-00055",
    "question": "Who is credited with Electric bulb?",
    "options": [
-    "Isaac Newton",
-    "Alexander Graham Bell",
+    "Edward Jenner",
+    "Karl Landsteiner",
     "Thomas Alva Edison",
-    "Alexander Fleming"
+    "Michael Faraday"
    ],
    "answer": 2,
    "explanation": "Electric bulb — Thomas Alva Edison.",
@@ -842,12 +842,12 @@
    "id": "inventions-discoveries-00056",
    "question": "Who is credited with Law of heredity?",
    "options": [
-    "Wilhelm Roentgen",
     "Gregor Mendel",
-    "John Bardeen and colleagues",
-    "J. J. Thomson"
+    "Thomas Alva Edison",
+    "Max Planck",
+    "Henry Cavendish"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Law of heredity — Gregor Mendel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -857,9 +857,9 @@
    "id": "inventions-discoveries-00057",
    "question": "Who is credited with Jet engine?",
    "options": [
-    "Isaac Newton",
-    "Charles Darwin",
+    "Johannes Gutenberg",
     "Ernest Rutherford",
+    "Edward Jenner",
     "Frank Whittle"
    ],
    "answer": 3,
@@ -872,10 +872,10 @@
    "id": "inventions-discoveries-00058",
    "question": "Who is credited with Neutron?",
    "options": [
-    "Max Planck",
+    "Edward Jenner",
     "James Chadwick",
-    "Michael Faraday",
-    "Gregor Mendel"
+    "Max Planck",
+    "Joseph Priestley"
    ],
    "answer": 1,
    "explanation": "Neutron — James Chadwick.",
@@ -887,12 +887,12 @@
    "id": "inventions-discoveries-00059",
    "question": "Who is credited with Proton?",
    "options": [
-    "Albert Einstein",
+    "Tim Berners-Lee",
+    "Jacob Perkins",
     "Ernest Rutherford",
-    "Daniel Rutherford",
-    "J. J. Thomson"
+    "Johannes Kepler"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Proton — Ernest Rutherford.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -902,12 +902,12 @@
    "id": "inventions-discoveries-00060",
    "question": "Who is credited with Transistor?",
    "options": [
-    "Guglielmo Marconi",
-    "Watson and Crick",
-    "John Bardeen and colleagues",
-    "Theodore Maiman"
+    "Gregor Mendel",
+    "Daniel Rutherford",
+    "Thomas Alva Edison",
+    "John Bardeen and colleagues"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Transistor — John Bardeen and colleagues.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -917,12 +917,12 @@
    "id": "inventions-discoveries-00061",
    "question": "Who is credited with Aerodynamics and flight principles?",
    "options": [
-    "J. J. Thomson",
+    "Gregor Mendel",
+    "Wilhelm Roentgen",
     "George Cayley",
-    "Wright Brothers",
-    "Willis Carrier"
+    "J. J. Thomson"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Aerodynamics and flight principles — George Cayley.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -932,12 +932,12 @@
    "id": "inventions-discoveries-00062",
    "question": "Who is credited with Penicillin?",
    "options": [
-    "Albert Einstein",
     "Alexander Fleming",
-    "Henry Cavendish",
-    "Johannes Kepler"
+    "Thomas Alva Edison",
+    "Gregor Mendel",
+    "Johannes Gutenberg"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Penicillin — Alexander Fleming.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -947,12 +947,12 @@
    "id": "inventions-discoveries-00063",
    "question": "Who is credited with Television?",
    "options": [
-    "Theodore Maiman",
-    "John Logie Baird",
-    "Jacob Perkins",
-    "Watson and Crick"
+    "Galileo Galilei",
+    "Max Planck",
+    "Karl von Drais",
+    "John Logie Baird"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Television — John Logie Baird.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -962,12 +962,12 @@
    "id": "inventions-discoveries-00064",
    "question": "Who is credited with Chloroform as anaesthetic?",
    "options": [
-    "Edward Jenner",
-    "James Young Simpson",
-    "Willis Carrier",
-    "Rudolf Diesel"
+    "Jacob Perkins",
+    "Alfred Nobel",
+    "John Logie Baird",
+    "James Young Simpson"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Chloroform as anaesthetic — James Young Simpson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -978,11 +978,11 @@
    "question": "Who is credited with Electron?",
    "options": [
     "John Logie Baird",
-    "J. J. Thomson",
-    "Isaac Newton",
-    "Edward Jenner"
+    "Antonie van Leeuwenhoek",
+    "Charles Darwin",
+    "J. J. Thomson"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Electron — J. J. Thomson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -992,12 +992,12 @@
    "id": "inventions-discoveries-00066",
    "question": "Who is credited with Microscope?",
    "options": [
-    "Willis Carrier",
-    "Watson and Crick",
+    "Guglielmo Marconi",
     "Antonie van Leeuwenhoek",
-    "Alfred Nobel"
+    "Michael Faraday",
+    "Frank Whittle"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Microscope — Antonie van Leeuwenhoek.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1007,10 +1007,10 @@
    "id": "inventions-discoveries-00067",
    "question": "Who is credited with Electromagnetic induction?",
    "options": [
-    "Niels Bohr",
+    "John Bardeen and colleagues",
     "Charles Darwin",
     "Michael Faraday",
-    "J. J. Thomson"
+    "Joseph Lister"
    ],
    "answer": 2,
    "explanation": "Electromagnetic induction — Michael Faraday.",
@@ -1022,12 +1022,12 @@
    "id": "inventions-discoveries-00068",
    "question": "Who is credited with DNA double helix structure?",
    "options": [
+    "Galileo Galilei",
     "Watson and Crick",
-    "Charles Babbage",
-    "Rudolf Diesel",
-    "Rene Laennec"
+    "William Harvey",
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "DNA double helix structure — Watson and Crick.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1037,12 +1037,12 @@
    "id": "inventions-discoveries-00069",
    "question": "Who is credited with Blood groups?",
    "options": [
+    "Henry Cavendish",
+    "Charles Darwin",
     "Karl Landsteiner",
-    "Watson and Crick",
-    "J. J. Thomson",
-    "Ernest Rutherford"
+    "Tim Berners-Lee"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Blood groups — Karl Landsteiner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1052,12 +1052,12 @@
    "id": "inventions-discoveries-00070",
    "question": "Who is credited with Steam engine?",
    "options": [
-    "Frank Whittle",
     "James Watt",
-    "Charles Darwin",
-    "Karl von Drais"
+    "Joseph Lister",
+    "James Chadwick",
+    "Niels Bohr"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Steam engine — James Watt.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1068,9 +1068,9 @@
    "question": "Who is credited with Laser?",
    "options": [
     "Theodore Maiman",
-    "Tim Berners-Lee",
-    "Guglielmo Marconi",
-    "Willis Carrier"
+    "Charles Babbage",
+    "James Watt",
+    "Marie Curie"
    ],
    "answer": 0,
    "explanation": "Laser — Theodore Maiman.",
@@ -1082,12 +1082,12 @@
    "id": "inventions-discoveries-00072",
    "question": "Who is credited with Printing press?",
    "options": [
-    "George Cayley",
-    "Frank Whittle",
     "Johannes Gutenberg",
-    "Rene Laennec"
+    "Michael Faraday",
+    "Ernest Rutherford",
+    "Guglielmo Marconi"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Printing press — Johannes Gutenberg.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1095,135 +1095,135 @@
   },
   {
    "id": "inventions-discoveries-00073",
-   "question": "Joseph Priestley is associated with which of the following?",
+   "question": "Isaac Newton is associated with which of the following?",
    "options": [
-    "Quantum theory",
-    "Oxygen",
-    "Telephone",
-    "Aeroplane"
+    "Motor car",
+    "Jet engine",
+    "Computer (analytical engine)",
+    "Gravity"
    ],
-   "answer": 1,
-   "explanation": "Joseph Priestley is associated with Oxygen.",
+   "answer": 3,
+   "explanation": "Isaac Newton is associated with Gravity.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00074",
-   "question": "Max Planck is associated with which of the following?",
+   "question": "John Bardeen and colleagues is associated with which of the following?",
    "options": [
-    "Microscope",
-    "Theory of relativity",
-    "Computer (analytical engine)",
-    "Quantum theory"
+    "Telephone",
+    "Aeroplane",
+    "Hydrogen",
+    "Transistor"
    ],
    "answer": 3,
-   "explanation": "Max Planck is associated with Quantum theory.",
+   "explanation": "John Bardeen and colleagues is associated with Transistor.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00075",
-   "question": "Daniel Rutherford is associated with which of the following?",
-   "options": [
-    "Circulation of blood",
-    "Electron",
-    "Gravity",
-    "Nitrogen"
-   ],
-   "answer": 3,
-   "explanation": "Daniel Rutherford is associated with Nitrogen.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00076",
-   "question": "Edward Jenner is associated with which of the following?",
-   "options": [
-    "Air conditioner",
-    "Transistor",
-    "Smallpox vaccine (modern)",
-    "Stethoscope"
-   ],
-   "answer": 2,
-   "explanation": "Edward Jenner is associated with Smallpox vaccine (modern).",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00077",
    "question": "Guglielmo Marconi is associated with which of the following?",
    "options": [
-    "Diesel engine",
-    "Penicillin",
-    "Electric bulb",
-    "Radio"
+    "Blood groups",
+    "Radio",
+    "Aeroplane",
+    "Microscope"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Guglielmo Marconi is associated with Radio.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00078",
-   "question": "Niels Bohr is associated with which of the following?",
+   "id": "inventions-discoveries-00076",
+   "question": "Daniel Gabriel Fahrenheit is associated with which of the following?",
    "options": [
-    "Atom (nuclear model)",
-    "Theory of relativity",
-    "Diesel engine",
-    "Bicycle"
+    "DNA double helix structure",
+    "Transistor",
+    "Jet engine",
+    "Thermometer (mercury)"
    ],
-   "answer": 0,
-   "explanation": "Niels Bohr is associated with Atom (nuclear model).",
+   "answer": 3,
+   "explanation": "Daniel Gabriel Fahrenheit is associated with Thermometer (mercury).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00077",
+   "question": "Joseph Lister is associated with which of the following?",
+   "options": [
+    "Microscope",
+    "Stethoscope",
+    "Radio",
+    "Antiseptic surgery"
+   ],
+   "answer": 3,
+   "explanation": "Joseph Lister is associated with Antiseptic surgery.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00078",
+   "question": "Wright Brothers is associated with which of the following?",
+   "options": [
+    "Nitrogen",
+    "Aeroplane",
+    "Microscope",
+    "Diesel engine"
+   ],
+   "answer": 1,
+   "explanation": "Wright Brothers is associated with Aeroplane.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00079",
-   "question": "J. J. Thomson is associated with which of the following?",
+   "question": "Rudolf Diesel is associated with which of the following?",
    "options": [
-    "Vaccination against smallpox",
+    "Diesel engine",
+    "Thermometer (mercury)",
     "Computer (analytical engine)",
-    "Electron",
-    "Motor car"
+    "Blood groups"
    ],
-   "answer": 2,
-   "explanation": "J. J. Thomson is associated with Electron.",
+   "answer": 0,
+   "explanation": "Rudolf Diesel is associated with Diesel engine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00080",
-   "question": "Henry Cavendish is associated with which of the following?",
+   "question": "Jonas Salk is associated with which of the following?",
    "options": [
     "Hydrogen",
-    "Stethoscope",
-    "Laser",
-    "Circulation of blood"
+    "Evolution by natural selection",
+    "Polio vaccine",
+    "Bicycle"
    ],
-   "answer": 0,
-   "explanation": "Henry Cavendish is associated with Hydrogen.",
+   "answer": 2,
+   "explanation": "Jonas Salk is associated with Polio vaccine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00081",
-   "question": "Alexander Fleming is associated with which of the following?",
+   "question": "William Harvey is associated with which of the following?",
    "options": [
-    "Antiseptic surgery",
-    "Chloroform as anaesthetic",
-    "Computer (analytical engine)",
-    "Penicillin"
+    "Circulation of blood",
+    "Radium",
+    "World Wide Web",
+    "Nitrogen"
    ],
-   "answer": 3,
-   "explanation": "Alexander Fleming is associated with Penicillin.",
+   "answer": 0,
+   "explanation": "William Harvey is associated with Circulation of blood.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1232,12 +1232,12 @@
    "id": "inventions-discoveries-00082",
    "question": "Michael Faraday is associated with which of the following?",
    "options": [
-    "Electromagnetic induction",
     "Evolution by natural selection",
-    "Dynamite",
-    "Stethoscope"
+    "Aerodynamics and flight principles",
+    "Atom (nuclear model)",
+    "Electromagnetic induction"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Michael Faraday is associated with Electromagnetic induction.",
    "topic": "Inventions and Discoveries",
    "level": 3,
@@ -1245,27 +1245,102 @@
   },
   {
    "id": "inventions-discoveries-00083",
-   "question": "Dmitri Mendeleev is associated with which of the following?",
+   "question": "Edward Jenner is associated with which of the following?",
    "options": [
-    "Radio",
-    "Periodic table",
-    "Atom (nuclear model)",
-    "Aerodynamics and flight principles"
+    "Bicycle",
+    "Smallpox vaccine (modern)",
+    "Chloroform as anaesthetic",
+    "Telescope (astronomical use)"
    ],
    "answer": 1,
-   "explanation": "Dmitri Mendeleev is associated with Periodic table.",
+   "explanation": "Edward Jenner is associated with Smallpox vaccine (modern).",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00084",
+   "question": "Johannes Kepler is associated with which of the following?",
+   "options": [
+    "Telescope (astronomical use)",
+    "Law of planetary motion",
+    "Electromagnetic induction",
+    "Quantum theory"
+   ],
+   "answer": 1,
+   "explanation": "Johannes Kepler is associated with Law of planetary motion.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00085",
+   "question": "Watson and Crick is associated with which of the following?",
+   "options": [
+    "DNA double helix structure",
+    "Aeroplane",
+    "Bicycle",
+    "Telephone"
+   ],
+   "answer": 0,
+   "explanation": "Watson and Crick is associated with DNA double helix structure.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00086",
+   "question": "Niels Bohr is associated with which of the following?",
+   "options": [
+    "Air conditioner",
+    "Atom (nuclear model)",
+    "X-ray",
+    "Television"
+   ],
+   "answer": 1,
+   "explanation": "Niels Bohr is associated with Atom (nuclear model).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00087",
+   "question": "George Cayley is associated with which of the following?",
+   "options": [
+    "X-ray",
+    "Aerodynamics and flight principles",
+    "Electric generator",
+    "Antiseptic surgery"
+   ],
+   "answer": 1,
+   "explanation": "George Cayley is associated with Aerodynamics and flight principles.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00088",
+   "question": "Charles Babbage is associated with which of the following?",
+   "options": [
+    "Radium",
+    "Periodic table",
+    "Computer (analytical engine)",
+    "Penicillin"
+   ],
+   "answer": 2,
+   "explanation": "Charles Babbage is associated with Computer (analytical engine).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00089",
    "question": "Theodore Maiman is associated with which of the following?",
    "options": [
-    "Dynamite",
+    "Telescope (astronomical use)",
     "Laser",
-    "Electric bulb",
-    "Telephone"
+    "Thermometer (mercury)",
+    "Quantum theory"
    ],
    "answer": 1,
    "explanation": "Theodore Maiman is associated with Laser.",
@@ -1274,12 +1349,162 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00085",
+   "id": "inventions-discoveries-00090",
+   "question": "Wilhelm Roentgen is associated with which of the following?",
+   "options": [
+    "Computer (analytical engine)",
+    "Microscope",
+    "Antiseptic surgery",
+    "X-ray"
+   ],
+   "answer": 3,
+   "explanation": "Wilhelm Roentgen is associated with X-ray.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00091",
+   "question": "Marie Curie is associated with which of the following?",
+   "options": [
+    "Telescope (astronomical use)",
+    "Smallpox vaccine (modern)",
+    "Radium",
+    "Television"
+   ],
+   "answer": 2,
+   "explanation": "Marie Curie is associated with Radium.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00092",
+   "question": "Willis Carrier is associated with which of the following?",
+   "options": [
+    "Air conditioner",
+    "Circulation of blood",
+    "Radio",
+    "Vaccination against smallpox"
+   ],
+   "answer": 0,
+   "explanation": "Willis Carrier is associated with Air conditioner.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00093",
+   "question": "Alfred Nobel is associated with which of the following?",
+   "options": [
+    "Gravity",
+    "Computer (analytical engine)",
+    "Dynamite",
+    "Evolution by natural selection"
+   ],
+   "answer": 2,
+   "explanation": "Alfred Nobel is associated with Dynamite.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00094",
+   "question": "Ernest Rutherford is associated with which of the following?",
+   "options": [
+    "Diesel engine",
+    "Proton",
+    "Theory of relativity",
+    "Gravity"
+   ],
+   "answer": 1,
+   "explanation": "Ernest Rutherford is associated with Proton.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00095",
+   "question": "Michael Faraday is associated with which of the following?",
+   "options": [
+    "Transistor",
+    "Electric generator",
+    "Thermometer (mercury)",
+    "X-ray"
+   ],
+   "answer": 1,
+   "explanation": "Michael Faraday is associated with Electric generator.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00096",
+   "question": "Galileo Galilei is associated with which of the following?",
+   "options": [
+    "Printing press",
+    "Computer (analytical engine)",
+    "Telescope (astronomical use)",
+    "Air conditioner"
+   ],
+   "answer": 2,
+   "explanation": "Galileo Galilei is associated with Telescope (astronomical use).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00097",
+   "question": "Daniel Rutherford is associated with which of the following?",
+   "options": [
+    "Laser",
+    "Nitrogen",
+    "Radio",
+    "Printing press"
+   ],
+   "answer": 1,
+   "explanation": "Daniel Rutherford is associated with Nitrogen.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00098",
+   "question": "Dmitri Mendeleev is associated with which of the following?",
+   "options": [
+    "Electric bulb",
+    "Motor car",
+    "Printing press",
+    "Periodic table"
+   ],
+   "answer": 3,
+   "explanation": "Dmitri Mendeleev is associated with Periodic table.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00099",
+   "question": "Charles Darwin is associated with which of the following?",
+   "options": [
+    "Printing press",
+    "Radio",
+    "Proton",
+    "Evolution by natural selection"
+   ],
+   "answer": 3,
+   "explanation": "Charles Darwin is associated with Evolution by natural selection.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00100",
    "question": "Karl Landsteiner is associated with which of the following?",
    "options": [
-    "Proton",
-    "Law of heredity",
-    "Motor car",
+    "Oxygen",
+    "Antiseptic surgery",
+    "Electromagnetic induction",
     "Blood groups"
    ],
    "answer": 3,
@@ -1289,387 +1514,147 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00086",
-   "question": "Isaac Newton is associated with which of the following?",
-   "options": [
-    "Thermometer (mercury)",
-    "Aeroplane",
-    "Gravity",
-    "Proton"
-   ],
-   "answer": 2,
-   "explanation": "Isaac Newton is associated with Gravity.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00087",
-   "question": "Charles Babbage is associated with which of the following?",
-   "options": [
-    "Electric generator",
-    "Polio vaccine",
-    "X-ray",
-    "Computer (analytical engine)"
-   ],
-   "answer": 3,
-   "explanation": "Charles Babbage is associated with Computer (analytical engine).",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00088",
-   "question": "Jacob Perkins is associated with which of the following?",
-   "options": [
-    "Refrigerator",
-    "Bicycle",
-    "World Wide Web",
-    "Dynamite"
-   ],
-   "answer": 0,
-   "explanation": "Jacob Perkins is associated with Refrigerator.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00089",
-   "question": "Frank Whittle is associated with which of the following?",
+   "id": "inventions-discoveries-00101",
+   "question": "Edward Jenner is associated with which of the following?",
    "options": [
     "Jet engine",
-    "Telephone",
-    "Radio",
-    "Television"
-   ],
-   "answer": 0,
-   "explanation": "Frank Whittle is associated with Jet engine.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00090",
-   "question": "Albert Einstein is associated with which of the following?",
-   "options": [
-    "Gravity",
-    "Theory of relativity",
-    "X-ray",
-    "Law of heredity"
-   ],
-   "answer": 1,
-   "explanation": "Albert Einstein is associated with Theory of relativity.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00091",
-   "question": "Ernest Rutherford is associated with which of the following?",
-   "options": [
-    "Proton",
     "Vaccination against smallpox",
-    "Telephone",
-    "Jet engine"
-   ],
-   "answer": 0,
-   "explanation": "Ernest Rutherford is associated with Proton.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00092",
-   "question": "John Logie Baird is associated with which of the following?",
-   "options": [
-    "Television",
-    "Refrigerator",
-    "Radio",
-    "Electric generator"
-   ],
-   "answer": 0,
-   "explanation": "John Logie Baird is associated with Television.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00093",
-   "question": "Johannes Kepler is associated with which of the following?",
-   "options": [
-    "Bicycle",
-    "Oxygen",
-    "World Wide Web",
-    "Law of planetary motion"
-   ],
-   "answer": 3,
-   "explanation": "Johannes Kepler is associated with Law of planetary motion.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00094",
-   "question": "Willis Carrier is associated with which of the following?",
-   "options": [
-    "Theory of relativity",
-    "Atom (nuclear model)",
-    "Air conditioner",
-    "Dynamite"
-   ],
-   "answer": 2,
-   "explanation": "Willis Carrier is associated with Air conditioner.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00095",
-   "question": "Wilhelm Roentgen is associated with which of the following?",
-   "options": [
-    "Air conditioner",
-    "X-ray",
-    "Neutron",
-    "Law of heredity"
+    "Dynamite",
+    "X-ray"
    ],
    "answer": 1,
-   "explanation": "Wilhelm Roentgen is associated with X-ray.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00096",
-   "question": "Charles Darwin is associated with which of the following?",
-   "options": [
-    "Blood groups",
-    "Evolution by natural selection",
-    "Electromagnetic induction",
-    "Air conditioner"
-   ],
-   "answer": 1,
-   "explanation": "Charles Darwin is associated with Evolution by natural selection.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00097",
-   "question": "Marie Curie is associated with which of the following?",
-   "options": [
-    "Laser",
-    "Radium",
-    "Antiseptic surgery",
-    "Oxygen"
-   ],
-   "answer": 1,
-   "explanation": "Marie Curie is associated with Radium.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00098",
-   "question": "Rene Laennec is associated with which of the following?",
-   "options": [
-    "Stethoscope",
-    "Oxygen",
-    "Electric generator",
-    "Smallpox vaccine (modern)"
-   ],
-   "answer": 0,
-   "explanation": "Rene Laennec is associated with Stethoscope.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00099",
-   "question": "Alexander Graham Bell is associated with which of the following?",
-   "options": [
-    "Telescope (astronomical use)",
-    "Circulation of blood",
-    "Telephone",
-    "Jet engine"
-   ],
-   "answer": 2,
-   "explanation": "Alexander Graham Bell is associated with Telephone.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00100",
-   "question": "Thomas Alva Edison is associated with which of the following?",
-   "options": [
-    "Telescope (astronomical use)",
-    "Electric bulb",
-    "Hydrogen",
-    "Steam engine"
-   ],
-   "answer": 1,
-   "explanation": "Thomas Alva Edison is associated with Electric bulb.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00101",
-   "question": "Jonas Salk is associated with which of the following?",
-   "options": [
-    "Polio vaccine",
-    "Nitrogen",
-    "DNA double helix structure",
-    "Electron"
-   ],
-   "answer": 0,
-   "explanation": "Jonas Salk is associated with Polio vaccine.",
+   "explanation": "Edward Jenner is associated with Vaccination against smallpox.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00102",
-   "question": "William Harvey is associated with which of the following?",
+   "question": "Henry Cavendish is associated with which of the following?",
    "options": [
-    "Computer (analytical engine)",
     "Circulation of blood",
-    "Penicillin",
-    "Radio"
+    "Hydrogen",
+    "Chloroform as anaesthetic",
+    "Motor car"
    ],
    "answer": 1,
-   "explanation": "William Harvey is associated with Circulation of blood.",
+   "explanation": "Henry Cavendish is associated with Hydrogen.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00103",
-   "question": "Daniel Gabriel Fahrenheit is associated with which of the following?",
+   "question": "Frank Whittle is associated with which of the following?",
    "options": [
-    "Thermometer (mercury)",
-    "Steam engine",
-    "DNA double helix structure",
-    "Printing press"
+    "Electric bulb",
+    "Evolution by natural selection",
+    "Printing press",
+    "Jet engine"
    ],
-   "answer": 0,
-   "explanation": "Daniel Gabriel Fahrenheit is associated with Thermometer (mercury).",
+   "answer": 3,
+   "explanation": "Frank Whittle is associated with Jet engine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00104",
-   "question": "Johannes Gutenberg is associated with which of the following?",
+   "question": "Antonie van Leeuwenhoek is associated with which of the following?",
    "options": [
-    "Microscope",
+    "World Wide Web",
     "Polio vaccine",
-    "Laser",
-    "Printing press"
+    "Circulation of blood",
+    "Microscope"
    ],
    "answer": 3,
-   "explanation": "Johannes Gutenberg is associated with Printing press.",
+   "explanation": "Antonie van Leeuwenhoek is associated with Microscope.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00105",
-   "question": "Watson and Crick is associated with which of the following?",
+   "question": "Joseph Priestley is associated with which of the following?",
    "options": [
-    "DNA double helix structure",
-    "Transistor",
-    "Law of heredity",
-    "Bicycle"
+    "Oxygen",
+    "Electric generator",
+    "Smallpox vaccine (modern)",
+    "Computer (analytical engine)"
    ],
    "answer": 0,
-   "explanation": "Watson and Crick is associated with DNA double helix structure.",
+   "explanation": "Joseph Priestley is associated with Oxygen.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00106",
-   "question": "Karl Benz is associated with which of the following?",
+   "question": "Johannes Gutenberg is associated with which of the following?",
    "options": [
-    "Transistor",
-    "Bicycle",
-    "Chloroform as anaesthetic",
-    "Motor car"
+    "Nitrogen",
+    "Printing press",
+    "Electron",
+    "Transistor"
    ],
-   "answer": 3,
-   "explanation": "Karl Benz is associated with Motor car.",
+   "answer": 1,
+   "explanation": "Johannes Gutenberg is associated with Printing press.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00107",
-   "question": "James Young Simpson is associated with which of the following?",
+   "question": "J. J. Thomson is associated with which of the following?",
    "options": [
-    "Smallpox vaccine (modern)",
-    "Nitrogen",
-    "DNA double helix structure",
-    "Chloroform as anaesthetic"
+    "Computer (analytical engine)",
+    "Periodic table",
+    "Electron",
+    "Telescope (astronomical use)"
    ],
-   "answer": 3,
-   "explanation": "James Young Simpson is associated with Chloroform as anaesthetic.",
+   "answer": 2,
+   "explanation": "J. J. Thomson is associated with Electron.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00108",
-   "question": "Gregor Mendel is associated with which of the following?",
+   "question": "Alexander Fleming is associated with which of the following?",
    "options": [
-    "Microscope",
-    "Stethoscope",
-    "Law of heredity",
-    "X-ray"
+    "Electric generator",
+    "Penicillin",
+    "Printing press",
+    "Theory of relativity"
    ],
-   "answer": 2,
-   "explanation": "Gregor Mendel is associated with Law of heredity.",
+   "answer": 1,
+   "explanation": "Alexander Fleming is associated with Penicillin.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00109",
-   "question": "Alfred Nobel is associated with which of the following?",
+   "question": "James Young Simpson is associated with which of the following?",
    "options": [
-    "Dynamite",
-    "Computer (analytical engine)",
-    "Blood groups",
-    "Penicillin"
+    "Electron",
+    "Chloroform as anaesthetic",
+    "Electromagnetic induction",
+    "Telescope (astronomical use)"
    ],
-   "answer": 0,
-   "explanation": "Alfred Nobel is associated with Dynamite.",
+   "answer": 1,
+   "explanation": "James Young Simpson is associated with Chloroform as anaesthetic.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00110",
-   "question": "Wright Brothers is associated with which of the following?",
-   "options": [
-    "Vaccination against smallpox",
-    "Aeroplane",
-    "Chloroform as anaesthetic",
-    "Jet engine"
-   ],
-   "answer": 1,
-   "explanation": "Wright Brothers is associated with Aeroplane.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00111",
    "question": "Tim Berners-Lee is associated with which of the following?",
    "options": [
-    "Neutron",
-    "Steam engine",
+    "Gravity",
     "Law of heredity",
+    "Atom (nuclear model)",
     "World Wide Web"
    ],
    "answer": 3,
@@ -1679,166 +1664,181 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00112",
-   "question": "Karl von Drais is associated with which of the following?",
+   "id": "inventions-discoveries-00111",
+   "question": "Karl Benz is associated with which of the following?",
    "options": [
-    "Electric bulb",
-    "Law of heredity",
-    "Telephone",
-    "Bicycle"
+    "Motor car",
+    "Radium",
+    "Neutron",
+    "Transistor"
    ],
-   "answer": 3,
-   "explanation": "Karl von Drais is associated with Bicycle.",
+   "answer": 0,
+   "explanation": "Karl Benz is associated with Motor car.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00112",
+   "question": "Max Planck is associated with which of the following?",
+   "options": [
+    "Gravity",
+    "Proton",
+    "Quantum theory",
+    "Aerodynamics and flight principles"
+   ],
+   "answer": 2,
+   "explanation": "Max Planck is associated with Quantum theory.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00113",
-   "question": "Edward Jenner is associated with which of the following?",
+   "question": "John Logie Baird is associated with which of the following?",
    "options": [
-    "Evolution by natural selection",
     "Electric generator",
-    "Vaccination against smallpox",
-    "X-ray"
+    "Jet engine",
+    "Television",
+    "Microscope"
    ],
    "answer": 2,
-   "explanation": "Edward Jenner is associated with Vaccination against smallpox.",
+   "explanation": "John Logie Baird is associated with Television.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00114",
-   "question": "Antonie van Leeuwenhoek is associated with which of the following?",
+   "question": "Thomas Alva Edison is associated with which of the following?",
    "options": [
-    "Electron",
-    "Microscope",
-    "Neutron",
-    "Electromagnetic induction"
+    "Electric bulb",
+    "Telephone",
+    "Penicillin",
+    "Microscope"
    ],
-   "answer": 1,
-   "explanation": "Antonie van Leeuwenhoek is associated with Microscope.",
+   "answer": 0,
+   "explanation": "Thomas Alva Edison is associated with Electric bulb.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00115",
-   "question": "Michael Faraday is associated with which of the following?",
+   "question": "Jacob Perkins is associated with which of the following?",
    "options": [
-    "Oxygen",
-    "Penicillin",
-    "Electric generator",
-    "Atom (nuclear model)"
+    "Aeroplane",
+    "Computer (analytical engine)",
+    "Refrigerator",
+    "Microscope"
    ],
    "answer": 2,
-   "explanation": "Michael Faraday is associated with Electric generator.",
+   "explanation": "Jacob Perkins is associated with Refrigerator.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00116",
-   "question": "Joseph Lister is associated with which of the following?",
+   "question": "Rene Laennec is associated with which of the following?",
    "options": [
-    "Electric bulb",
-    "Antiseptic surgery",
-    "Evolution by natural selection",
-    "Smallpox vaccine (modern)"
+    "Stethoscope",
+    "Television",
+    "Steam engine",
+    "Electron"
    ],
-   "answer": 1,
-   "explanation": "Joseph Lister is associated with Antiseptic surgery.",
+   "answer": 0,
+   "explanation": "Rene Laennec is associated with Stethoscope.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00117",
-   "question": "Galileo Galilei is associated with which of the following?",
-   "options": [
-    "Neutron",
-    "Dynamite",
-    "Atom (nuclear model)",
-    "Telescope (astronomical use)"
-   ],
-   "answer": 3,
-   "explanation": "Galileo Galilei is associated with Telescope (astronomical use).",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00118",
    "question": "James Watt is associated with which of the following?",
    "options": [
-    "Telephone",
+    "Electromagnetic induction",
     "Antiseptic surgery",
-    "Telescope (astronomical use)",
-    "Steam engine"
+    "Steam engine",
+    "Chloroform as anaesthetic"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "James Watt is associated with Steam engine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00119",
-   "question": "James Chadwick is associated with which of the following?",
+   "id": "inventions-discoveries-00118",
+   "question": "Karl von Drais is associated with which of the following?",
    "options": [
-    "Transistor",
-    "Television",
-    "Neutron",
-    "Law of heredity"
+    "Electric bulb",
+    "Bicycle",
+    "Evolution by natural selection",
+    "Hydrogen"
    ],
-   "answer": 2,
-   "explanation": "James Chadwick is associated with Neutron.",
+   "answer": 1,
+   "explanation": "Karl von Drais is associated with Bicycle.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00119",
+   "question": "Albert Einstein is associated with which of the following?",
+   "options": [
+    "Theory of relativity",
+    "Thermometer (mercury)",
+    "Diesel engine",
+    "Nitrogen"
+   ],
+   "answer": 0,
+   "explanation": "Albert Einstein is associated with Theory of relativity.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00120",
-   "question": "George Cayley is associated with which of the following?",
+   "question": "Alexander Graham Bell is associated with which of the following?",
    "options": [
-    "Proton",
-    "Electron",
-    "Diesel engine",
-    "Aerodynamics and flight principles"
+    "Telephone",
+    "Steam engine",
+    "Refrigerator",
+    "Radium"
    ],
-   "answer": 3,
-   "explanation": "George Cayley is associated with Aerodynamics and flight principles.",
+   "answer": 0,
+   "explanation": "Alexander Graham Bell is associated with Telephone.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00121",
-   "question": "John Bardeen and colleagues is associated with which of the following?",
+   "question": "Gregor Mendel is associated with which of the following?",
    "options": [
-    "Air conditioner",
-    "Evolution by natural selection",
-    "Transistor",
+    "Radio",
+    "Television",
+    "Law of heredity",
     "Chloroform as anaesthetic"
    ],
    "answer": 2,
-   "explanation": "John Bardeen and colleagues is associated with Transistor.",
+   "explanation": "Gregor Mendel is associated with Law of heredity.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "inventions-discoveries-00122",
-   "question": "Rudolf Diesel is associated with which of the following?",
+   "question": "James Chadwick is associated with which of the following?",
    "options": [
-    "Air conditioner",
-    "Diesel engine",
-    "Periodic table",
-    "Hydrogen"
+    "Theory of relativity",
+    "Neutron",
+    "Printing press",
+    "Electromagnetic induction"
    ],
    "answer": 1,
-   "explanation": "Rudolf Diesel is associated with Diesel engine.",
+   "explanation": "James Chadwick is associated with Neutron.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1847,13 +1847,13 @@
    "id": "inventions-discoveries-00123",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Radium - Wilhelm Roentgen",
-    "Radium - John Bardeen and colleagues",
-    "Radium - Marie Curie",
-    "Radium - Albert Einstein"
+    "Refrigerator - Jacob Perkins",
+    "Refrigerator - Michael Faraday",
+    "Refrigerator - Alexander Fleming",
+    "Refrigerator - Max Planck"
    ],
-   "answer": 2,
-   "explanation": "Only Radium - Marie Curie is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Refrigerator - Jacob Perkins is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1862,13 +1862,13 @@
    "id": "inventions-discoveries-00124",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Radium - John Logie Baird",
-    "Radium - Henry Cavendish",
-    "Radium - Marie Curie",
-    "Radium - Wright Brothers"
+    "Refrigerator - Jacob Perkins",
+    "Refrigerator - Antonie van Leeuwenhoek",
+    "Refrigerator - Rudolf Diesel",
+    "Refrigerator - Guglielmo Marconi"
    ],
-   "answer": 2,
-   "explanation": "Only Radium - Marie Curie is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Refrigerator - Jacob Perkins is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1877,13 +1877,13 @@
    "id": "inventions-discoveries-00125",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Polio vaccine - Jonas Salk",
-    "Polio vaccine - Karl von Drais",
-    "Polio vaccine - Theodore Maiman",
-    "Polio vaccine - Willis Carrier"
+    "Aeroplane - Galileo Galilei",
+    "Aeroplane - Ernest Rutherford",
+    "Aeroplane - Karl von Drais",
+    "Aeroplane - Wright Brothers"
    ],
-   "answer": 0,
-   "explanation": "Only Polio vaccine - Jonas Salk is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Aeroplane - Wright Brothers is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1892,13 +1892,13 @@
    "id": "inventions-discoveries-00126",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Polio vaccine - Jonas Salk",
-    "Polio vaccine - Rene Laennec",
-    "Polio vaccine - James Chadwick",
-    "Polio vaccine - Jacob Perkins"
+    "Aeroplane - Theodore Maiman",
+    "Aeroplane - Alexander Graham Bell",
+    "Aeroplane - Max Planck",
+    "Aeroplane - Wright Brothers"
    ],
-   "answer": 0,
-   "explanation": "Only Polio vaccine - Jonas Salk is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Aeroplane - Wright Brothers is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1907,13 +1907,13 @@
    "id": "inventions-discoveries-00127",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Vaccination against smallpox - Johannes Kepler",
-    "Vaccination against smallpox - Antonie van Leeuwenhoek",
-    "Vaccination against smallpox - Edward Jenner",
-    "Vaccination against smallpox - Henry Cavendish"
+    "Neutron - Alexander Fleming",
+    "Neutron - Theodore Maiman",
+    "Neutron - Rudolf Diesel",
+    "Neutron - James Chadwick"
    ],
-   "answer": 2,
-   "explanation": "Only Vaccination against smallpox - Edward Jenner is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Neutron - James Chadwick is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1922,13 +1922,13 @@
    "id": "inventions-discoveries-00128",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Vaccination against smallpox - John Bardeen and colleagues",
-    "Vaccination against smallpox - Edward Jenner",
-    "Vaccination against smallpox - George Cayley",
-    "Vaccination against smallpox - Joseph Priestley"
+    "Neutron - William Harvey",
+    "Neutron - James Chadwick",
+    "Neutron - George Cayley",
+    "Neutron - Galileo Galilei"
    ],
    "answer": 1,
-   "explanation": "Only Vaccination against smallpox - Edward Jenner is correctly matched.",
+   "explanation": "Only Neutron - James Chadwick is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1937,13 +1937,13 @@
    "id": "inventions-discoveries-00129",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Atom (nuclear model) - Niels Bohr",
-    "Atom (nuclear model) - Karl Benz",
-    "Atom (nuclear model) - Daniel Gabriel Fahrenheit",
-    "Atom (nuclear model) - Edward Jenner"
+    "Printing press - Charles Darwin",
+    "Printing press - John Bardeen and colleagues",
+    "Printing press - Johannes Gutenberg",
+    "Printing press - Frank Whittle"
    ],
-   "answer": 0,
-   "explanation": "Only Atom (nuclear model) - Niels Bohr is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Printing press - Johannes Gutenberg is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1952,13 +1952,13 @@
    "id": "inventions-discoveries-00130",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Atom (nuclear model) - Alexander Graham Bell",
-    "Atom (nuclear model) - Frank Whittle",
-    "Atom (nuclear model) - Karl Landsteiner",
-    "Atom (nuclear model) - Niels Bohr"
+    "Printing press - Johannes Gutenberg",
+    "Printing press - Joseph Lister",
+    "Printing press - Karl Benz",
+    "Printing press - Albert Einstein"
    ],
-   "answer": 3,
-   "explanation": "Only Atom (nuclear model) - Niels Bohr is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Printing press - Johannes Gutenberg is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1967,13 +1967,13 @@
    "id": "inventions-discoveries-00131",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Proton - Ernest Rutherford",
-    "Proton - James Young Simpson",
-    "Proton - Thomas Alva Edison",
-    "Proton - Max Planck"
+    "Dynamite - Jacob Perkins",
+    "Dynamite - Alfred Nobel",
+    "Dynamite - Edward Jenner",
+    "Dynamite - Thomas Alva Edison"
    ],
-   "answer": 0,
-   "explanation": "Only Proton - Ernest Rutherford is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Dynamite - Alfred Nobel is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1982,13 +1982,13 @@
    "id": "inventions-discoveries-00132",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Proton - Rene Laennec",
-    "Proton - Charles Darwin",
-    "Proton - Dmitri Mendeleev",
-    "Proton - Ernest Rutherford"
+    "Dynamite - Edward Jenner",
+    "Dynamite - Alfred Nobel",
+    "Dynamite - John Bardeen and colleagues",
+    "Dynamite - Daniel Rutherford"
    ],
-   "answer": 3,
-   "explanation": "Only Proton - Ernest Rutherford is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Dynamite - Alfred Nobel is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -1997,13 +1997,13 @@
    "id": "inventions-discoveries-00133",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Periodic table - Ernest Rutherford",
-    "Periodic table - Joseph Priestley",
-    "Periodic table - Dmitri Mendeleev",
-    "Periodic table - Albert Einstein"
+    "Thermometer (mercury) - Daniel Gabriel Fahrenheit",
+    "Thermometer (mercury) - William Harvey",
+    "Thermometer (mercury) - John Logie Baird",
+    "Thermometer (mercury) - Henry Cavendish"
    ],
-   "answer": 2,
-   "explanation": "Only Periodic table - Dmitri Mendeleev is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Thermometer (mercury) - Daniel Gabriel Fahrenheit is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -2012,13 +2012,13 @@
    "id": "inventions-discoveries-00134",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Periodic table - Galileo Galilei",
-    "Periodic table - Dmitri Mendeleev",
-    "Periodic table - William Harvey",
-    "Periodic table - James Young Simpson"
+    "Thermometer (mercury) - Daniel Gabriel Fahrenheit",
+    "Thermometer (mercury) - Daniel Rutherford",
+    "Thermometer (mercury) - Karl von Drais",
+    "Thermometer (mercury) - Johannes Kepler"
    ],
-   "answer": 1,
-   "explanation": "Only Periodic table - Dmitri Mendeleev is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Thermometer (mercury) - Daniel Gabriel Fahrenheit is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -2027,13 +2027,13 @@
    "id": "inventions-discoveries-00135",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Air conditioner - Tim Berners-Lee",
-    "Air conditioner - Willis Carrier",
-    "Air conditioner - Jacob Perkins",
-    "Air conditioner - Henry Cavendish"
+    "Microscope - Guglielmo Marconi",
+    "Microscope - Antonie van Leeuwenhoek",
+    "Microscope - Jacob Perkins",
+    "Microscope - James Chadwick"
    ],
    "answer": 1,
-   "explanation": "Only Air conditioner - Willis Carrier is correctly matched.",
+   "explanation": "Only Microscope - Antonie van Leeuwenhoek is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -2042,249 +2042,9 @@
    "id": "inventions-discoveries-00136",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Air conditioner - Willis Carrier",
-    "Air conditioner - Rene Laennec",
-    "Air conditioner - Daniel Rutherford",
-    "Air conditioner - Niels Bohr"
-   ],
-   "answer": 0,
-   "explanation": "Only Air conditioner - Willis Carrier is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00137",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Refrigerator - Karl von Drais",
-    "Refrigerator - Niels Bohr",
-    "Refrigerator - Albert Einstein",
-    "Refrigerator - Jacob Perkins"
-   ],
-   "answer": 3,
-   "explanation": "Only Refrigerator - Jacob Perkins is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00138",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Refrigerator - Charles Babbage",
-    "Refrigerator - Isaac Newton",
-    "Refrigerator - Jacob Perkins",
-    "Refrigerator - Niels Bohr"
-   ],
-   "answer": 2,
-   "explanation": "Only Refrigerator - Jacob Perkins is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00139",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Bicycle - Isaac Newton",
-    "Bicycle - James Watt",
-    "Bicycle - Jacob Perkins",
-    "Bicycle - Karl von Drais"
-   ],
-   "answer": 3,
-   "explanation": "Only Bicycle - Karl von Drais is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00140",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Bicycle - Antonie van Leeuwenhoek",
-    "Bicycle - Karl von Drais",
-    "Bicycle - Joseph Priestley",
-    "Bicycle - Jacob Perkins"
-   ],
-   "answer": 1,
-   "explanation": "Only Bicycle - Karl von Drais is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00141",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Antiseptic surgery - Michael Faraday",
-    "Antiseptic surgery - Joseph Lister",
-    "Antiseptic surgery - George Cayley",
-    "Antiseptic surgery - Jonas Salk"
-   ],
-   "answer": 1,
-   "explanation": "Only Antiseptic surgery - Joseph Lister is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00142",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Antiseptic surgery - Henry Cavendish",
-    "Antiseptic surgery - Joseph Lister",
-    "Antiseptic surgery - Michael Faraday",
-    "Antiseptic surgery - Thomas Alva Edison"
-   ],
-   "answer": 1,
-   "explanation": "Only Antiseptic surgery - Joseph Lister is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00143",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Smallpox vaccine (modern) - Edward Jenner",
-    "Smallpox vaccine (modern) - Daniel Rutherford",
-    "Smallpox vaccine (modern) - Dmitri Mendeleev",
-    "Smallpox vaccine (modern) - Karl Landsteiner"
-   ],
-   "answer": 0,
-   "explanation": "Only Smallpox vaccine (modern) - Edward Jenner is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00144",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Smallpox vaccine (modern) - J. J. Thomson",
-    "Smallpox vaccine (modern) - Wright Brothers",
-    "Smallpox vaccine (modern) - Edward Jenner",
-    "Smallpox vaccine (modern) - Johannes Gutenberg"
-   ],
-   "answer": 2,
-   "explanation": "Only Smallpox vaccine (modern) - Edward Jenner is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00145",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Transistor - Charles Babbage",
-    "Transistor - John Bardeen and colleagues",
-    "Transistor - Rene Laennec",
-    "Transistor - John Logie Baird"
-   ],
-   "answer": 1,
-   "explanation": "Only Transistor - John Bardeen and colleagues is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00146",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Transistor - John Bardeen and colleagues",
-    "Transistor - Ernest Rutherford",
-    "Transistor - Michael Faraday",
-    "Transistor - Charles Darwin"
-   ],
-   "answer": 0,
-   "explanation": "Only Transistor - John Bardeen and colleagues is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00147",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Television - Wright Brothers",
-    "Television - John Logie Baird",
-    "Television - Karl Landsteiner",
-    "Television - Theodore Maiman"
-   ],
-   "answer": 1,
-   "explanation": "Only Television - John Logie Baird is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00148",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Television - Karl von Drais",
-    "Television - John Logie Baird",
-    "Television - Wright Brothers",
-    "Television - Frank Whittle"
-   ],
-   "answer": 1,
-   "explanation": "Only Television - John Logie Baird is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00149",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Stethoscope - Willis Carrier",
-    "Stethoscope - Charles Babbage",
-    "Stethoscope - Antonie van Leeuwenhoek",
-    "Stethoscope - Rene Laennec"
-   ],
-   "answer": 3,
-   "explanation": "Only Stethoscope - Rene Laennec is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00150",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Stethoscope - William Harvey",
-    "Stethoscope - Guglielmo Marconi",
-    "Stethoscope - Rene Laennec",
-    "Stethoscope - Michael Faraday"
-   ],
-   "answer": 2,
-   "explanation": "Only Stethoscope - Rene Laennec is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00151",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Microscope - Niels Bohr",
-    "Microscope - Wilhelm Roentgen",
-    "Microscope - Antonie van Leeuwenhoek",
-    "Microscope - Charles Darwin"
-   ],
-   "answer": 2,
-   "explanation": "Only Microscope - Antonie van Leeuwenhoek is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00152",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Microscope - Jonas Salk",
-    "Microscope - Alexander Graham Bell",
-    "Microscope - Daniel Rutherford",
+    "Microscope - Tim Berners-Lee",
+    "Microscope - Johannes Kepler",
+    "Microscope - Henry Cavendish",
     "Microscope - Antonie van Leeuwenhoek"
    ],
    "answer": 3,
@@ -2294,177 +2054,72 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00153",
+   "id": "inventions-discoveries-00137",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Electric bulb - Thomas Alva Edison",
-    "Electric bulb - Henry Cavendish",
-    "Electric bulb - James Watt",
-    "Electric bulb - Alfred Nobel"
-   ],
-   "answer": 0,
-   "explanation": "Only Electric bulb - Thomas Alva Edison is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00154",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Electric bulb - Karl von Drais",
-    "Electric bulb - Antonie van Leeuwenhoek",
-    "Electric bulb - John Bardeen and colleagues",
-    "Electric bulb - Thomas Alva Edison"
-   ],
-   "answer": 3,
-   "explanation": "Only Electric bulb - Thomas Alva Edison is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00155",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Diesel engine - Wright Brothers",
-    "Diesel engine - Rudolf Diesel",
-    "Diesel engine - Thomas Alva Edison",
-    "Diesel engine - Henry Cavendish"
+    "Nitrogen - Max Planck",
+    "Nitrogen - Daniel Rutherford",
+    "Nitrogen - John Bardeen and colleagues",
+    "Nitrogen - George Cayley"
    ],
    "answer": 1,
-   "explanation": "Only Diesel engine - Rudolf Diesel is correctly matched.",
+   "explanation": "Only Nitrogen - Daniel Rutherford is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00156",
+   "id": "inventions-discoveries-00138",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Diesel engine - Albert Einstein",
-    "Diesel engine - Rudolf Diesel",
-    "Diesel engine - Tim Berners-Lee",
-    "Diesel engine - Alexander Graham Bell"
-   ],
-   "answer": 1,
-   "explanation": "Only Diesel engine - Rudolf Diesel is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00157",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Penicillin - John Logie Baird",
-    "Penicillin - Karl Landsteiner",
-    "Penicillin - Alexander Fleming",
-    "Penicillin - Alfred Nobel"
-   ],
-   "answer": 2,
-   "explanation": "Only Penicillin - Alexander Fleming is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00158",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Penicillin - Alexander Fleming",
-    "Penicillin - Charles Darwin",
-    "Penicillin - Alexander Graham Bell",
-    "Penicillin - Galileo Galilei"
+    "Nitrogen - Daniel Rutherford",
+    "Nitrogen - Karl Benz",
+    "Nitrogen - Daniel Gabriel Fahrenheit",
+    "Nitrogen - Michael Faraday"
    ],
    "answer": 0,
-   "explanation": "Only Penicillin - Alexander Fleming is correctly matched.",
+   "explanation": "Only Nitrogen - Daniel Rutherford is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00159",
+   "id": "inventions-discoveries-00139",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Chloroform as anaesthetic - Max Planck",
-    "Chloroform as anaesthetic - Dmitri Mendeleev",
-    "Chloroform as anaesthetic - Karl Landsteiner",
-    "Chloroform as anaesthetic - James Young Simpson"
-   ],
-   "answer": 3,
-   "explanation": "Only Chloroform as anaesthetic - James Young Simpson is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00160",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Chloroform as anaesthetic - Daniel Rutherford",
-    "Chloroform as anaesthetic - Theodore Maiman",
-    "Chloroform as anaesthetic - James Young Simpson",
-    "Chloroform as anaesthetic - John Bardeen and colleagues"
-   ],
-   "answer": 2,
-   "explanation": "Only Chloroform as anaesthetic - James Young Simpson is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00161",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Evolution by natural selection - Willis Carrier",
-    "Evolution by natural selection - Guglielmo Marconi",
-    "Evolution by natural selection - Galileo Galilei",
-    "Evolution by natural selection - Charles Darwin"
-   ],
-   "answer": 3,
-   "explanation": "Only Evolution by natural selection - Charles Darwin is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00162",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Evolution by natural selection - Charles Darwin",
-    "Evolution by natural selection - Thomas Alva Edison",
-    "Evolution by natural selection - Guglielmo Marconi",
-    "Evolution by natural selection - Karl Landsteiner"
+    "Steam engine - James Watt",
+    "Steam engine - Karl Landsteiner",
+    "Steam engine - Daniel Rutherford",
+    "Steam engine - Frank Whittle"
    ],
    "answer": 0,
-   "explanation": "Only Evolution by natural selection - Charles Darwin is correctly matched.",
+   "explanation": "Only Steam engine - James Watt is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00163",
+   "id": "inventions-discoveries-00140",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Computer (analytical engine) - Frank Whittle",
-    "Computer (analytical engine) - Charles Babbage",
-    "Computer (analytical engine) - William Harvey",
-    "Computer (analytical engine) - Joseph Priestley"
+    "Steam engine - James Watt",
+    "Steam engine - James Young Simpson",
+    "Steam engine - Thomas Alva Edison",
+    "Steam engine - Ernest Rutherford"
    ],
-   "answer": 1,
-   "explanation": "Only Computer (analytical engine) - Charles Babbage is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Steam engine - James Watt is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00164",
+   "id": "inventions-discoveries-00141",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Computer (analytical engine) - John Bardeen and colleagues",
-    "Computer (analytical engine) - Karl Landsteiner",
-    "Computer (analytical engine) - Albert Einstein",
+    "Computer (analytical engine) - Rene Laennec",
+    "Computer (analytical engine) - Charles Darwin",
+    "Computer (analytical engine) - Dmitri Mendeleev",
     "Computer (analytical engine) - Charles Babbage"
    ],
    "answer": 3,
@@ -2474,343 +2129,28 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00165",
+   "id": "inventions-discoveries-00142",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Electric generator - Watson and Crick",
-    "Electric generator - Guglielmo Marconi",
-    "Electric generator - Karl Landsteiner",
-    "Electric generator - Michael Faraday"
-   ],
-   "answer": 3,
-   "explanation": "Only Electric generator - Michael Faraday is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00166",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Electric generator - Johannes Gutenberg",
-    "Electric generator - George Cayley",
-    "Electric generator - Gregor Mendel",
-    "Electric generator - Michael Faraday"
-   ],
-   "answer": 3,
-   "explanation": "Only Electric generator - Michael Faraday is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00167",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Quantum theory - Henry Cavendish",
-    "Quantum theory - Jacob Perkins",
-    "Quantum theory - Guglielmo Marconi",
-    "Quantum theory - Max Planck"
-   ],
-   "answer": 3,
-   "explanation": "Only Quantum theory - Max Planck is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00168",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Quantum theory - Joseph Lister",
-    "Quantum theory - Karl von Drais",
-    "Quantum theory - Max Planck",
-    "Quantum theory - James Chadwick"
+    "Computer (analytical engine) - Ernest Rutherford",
+    "Computer (analytical engine) - Joseph Priestley",
+    "Computer (analytical engine) - Charles Babbage",
+    "Computer (analytical engine) - Albert Einstein"
    ],
    "answer": 2,
-   "explanation": "Only Quantum theory - Max Planck is correctly matched.",
+   "explanation": "Only Computer (analytical engine) - Charles Babbage is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00169",
+   "id": "inventions-discoveries-00143",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Aerodynamics and flight principles - John Bardeen and colleagues",
-    "Aerodynamics and flight principles - Dmitri Mendeleev",
-    "Aerodynamics and flight principles - Edward Jenner",
-    "Aerodynamics and flight principles - George Cayley"
-   ],
-   "answer": 3,
-   "explanation": "Only Aerodynamics and flight principles - George Cayley is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00170",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Aerodynamics and flight principles - Dmitri Mendeleev",
-    "Aerodynamics and flight principles - George Cayley",
-    "Aerodynamics and flight principles - James Chadwick",
-    "Aerodynamics and flight principles - Johannes Gutenberg"
-   ],
-   "answer": 1,
-   "explanation": "Only Aerodynamics and flight principles - George Cayley is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00171",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Law of planetary motion - Michael Faraday",
-    "Law of planetary motion - Daniel Gabriel Fahrenheit",
-    "Law of planetary motion - Johannes Kepler",
-    "Law of planetary motion - Thomas Alva Edison"
-   ],
-   "answer": 2,
-   "explanation": "Only Law of planetary motion - Johannes Kepler is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00172",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Law of planetary motion - Daniel Rutherford",
-    "Law of planetary motion - Gregor Mendel",
-    "Law of planetary motion - Alfred Nobel",
-    "Law of planetary motion - Johannes Kepler"
-   ],
-   "answer": 3,
-   "explanation": "Only Law of planetary motion - Johannes Kepler is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00173",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Circulation of blood - Edward Jenner",
-    "Circulation of blood - Watson and Crick",
-    "Circulation of blood - William Harvey",
-    "Circulation of blood - Antonie van Leeuwenhoek"
-   ],
-   "answer": 2,
-   "explanation": "Only Circulation of blood - William Harvey is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00174",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Circulation of blood - John Bardeen and colleagues",
-    "Circulation of blood - Max Planck",
-    "Circulation of blood - William Harvey",
-    "Circulation of blood - Jonas Salk"
-   ],
-   "answer": 2,
-   "explanation": "Only Circulation of blood - William Harvey is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00175",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Laser - Alexander Graham Bell",
-    "Laser - Theodore Maiman",
-    "Laser - George Cayley",
-    "Laser - Rudolf Diesel"
-   ],
-   "answer": 1,
-   "explanation": "Only Laser - Theodore Maiman is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00176",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Laser - Frank Whittle",
-    "Laser - Michael Faraday",
-    "Laser - Alexander Graham Bell",
-    "Laser - Theodore Maiman"
-   ],
-   "answer": 3,
-   "explanation": "Only Laser - Theodore Maiman is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00177",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Steam engine - Rudolf Diesel",
-    "Steam engine - Michael Faraday",
-    "Steam engine - James Watt",
-    "Steam engine - Jacob Perkins"
-   ],
-   "answer": 2,
-   "explanation": "Only Steam engine - James Watt is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00178",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Steam engine - James Chadwick",
-    "Steam engine - James Watt",
-    "Steam engine - Max Planck",
-    "Steam engine - Wright Brothers"
-   ],
-   "answer": 1,
-   "explanation": "Only Steam engine - James Watt is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00179",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Theory of relativity - Tim Berners-Lee",
-    "Theory of relativity - Albert Einstein",
-    "Theory of relativity - J. J. Thomson",
-    "Theory of relativity - Joseph Lister"
-   ],
-   "answer": 1,
-   "explanation": "Only Theory of relativity - Albert Einstein is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00180",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Theory of relativity - Dmitri Mendeleev",
-    "Theory of relativity - Jonas Salk",
-    "Theory of relativity - Galileo Galilei",
-    "Theory of relativity - Albert Einstein"
-   ],
-   "answer": 3,
-   "explanation": "Only Theory of relativity - Albert Einstein is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00181",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "DNA double helix structure - Michael Faraday",
-    "DNA double helix structure - Max Planck",
-    "DNA double helix structure - Watson and Crick",
-    "DNA double helix structure - James Young Simpson"
-   ],
-   "answer": 2,
-   "explanation": "Only DNA double helix structure - Watson and Crick is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00182",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "DNA double helix structure - Wright Brothers",
-    "DNA double helix structure - James Watt",
-    "DNA double helix structure - Watson and Crick",
-    "DNA double helix structure - Frank Whittle"
-   ],
-   "answer": 2,
-   "explanation": "Only DNA double helix structure - Watson and Crick is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00183",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Radio - Thomas Alva Edison",
-    "Radio - Guglielmo Marconi",
-    "Radio - Theodore Maiman",
-    "Radio - John Logie Baird"
-   ],
-   "answer": 1,
-   "explanation": "Only Radio - Guglielmo Marconi is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00184",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Radio - Charles Babbage",
-    "Radio - Niels Bohr",
-    "Radio - Guglielmo Marconi",
-    "Radio - J. J. Thomson"
-   ],
-   "answer": 2,
-   "explanation": "Only Radio - Guglielmo Marconi is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00185",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Oxygen - Gregor Mendel",
-    "Oxygen - Joseph Priestley",
-    "Oxygen - Marie Curie",
-    "Oxygen - Guglielmo Marconi"
-   ],
-   "answer": 1,
-   "explanation": "Only Oxygen - Joseph Priestley is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00186",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Oxygen - Joseph Priestley",
-    "Oxygen - Johannes Kepler",
-    "Oxygen - Niels Bohr",
-    "Oxygen - George Cayley"
-   ],
-   "answer": 0,
-   "explanation": "Only Oxygen - Joseph Priestley is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00187",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Electron - George Cayley",
+    "Electron - Galileo Galilei",
     "Electron - J. J. Thomson",
-    "Electron - Max Planck",
-    "Electron - Joseph Priestley"
+    "Electron - William Harvey",
+    "Electron - James Young Simpson"
    ],
    "answer": 1,
    "explanation": "Only Electron - J. J. Thomson is correctly matched.",
@@ -2819,13 +2159,13 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00188",
+   "id": "inventions-discoveries-00144",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Electron - Antonie van Leeuwenhoek",
+    "Electron - Tim Berners-Lee",
     "Electron - J. J. Thomson",
-    "Electron - Charles Babbage",
-    "Electron - John Bardeen and colleagues"
+    "Electron - Jacob Perkins",
+    "Electron - Henry Cavendish"
    ],
    "answer": 1,
    "explanation": "Only Electron - J. J. Thomson is correctly matched.",
@@ -2834,222 +2174,57 @@
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00189",
+   "id": "inventions-discoveries-00145",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Blood groups - William Harvey",
-    "Blood groups - Isaac Newton",
-    "Blood groups - Johannes Gutenberg",
-    "Blood groups - Karl Landsteiner"
+    "Radium - Marie Curie",
+    "Radium - Rene Laennec",
+    "Radium - Daniel Rutherford",
+    "Radium - Niels Bohr"
+   ],
+   "answer": 0,
+   "explanation": "Only Radium - Marie Curie is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00146",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Radium - Karl von Drais",
+    "Radium - Niels Bohr",
+    "Radium - Albert Einstein",
+    "Radium - Marie Curie"
    ],
    "answer": 3,
-   "explanation": "Only Blood groups - Karl Landsteiner is correctly matched.",
+   "explanation": "Only Radium - Marie Curie is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "inventions-discoveries-00190",
+   "id": "inventions-discoveries-00147",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Blood groups - Karl Landsteiner",
-    "Blood groups - Charles Darwin",
-    "Blood groups - Daniel Rutherford",
-    "Blood groups - Rudolf Diesel"
-   ],
-   "answer": 0,
-   "explanation": "Only Blood groups - Karl Landsteiner is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00191",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Telescope (astronomical use) - Johannes Kepler",
-    "Telescope (astronomical use) - Galileo Galilei",
-    "Telescope (astronomical use) - John Logie Baird",
-    "Telescope (astronomical use) - Daniel Rutherford"
-   ],
-   "answer": 1,
-   "explanation": "Only Telescope (astronomical use) - Galileo Galilei is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00192",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Telescope (astronomical use) - Galileo Galilei",
-    "Telescope (astronomical use) - Daniel Rutherford",
-    "Telescope (astronomical use) - George Cayley",
-    "Telescope (astronomical use) - Jacob Perkins"
-   ],
-   "answer": 0,
-   "explanation": "Only Telescope (astronomical use) - Galileo Galilei is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00193",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Hydrogen - Tim Berners-Lee",
-    "Hydrogen - Henry Cavendish",
-    "Hydrogen - Daniel Gabriel Fahrenheit",
-    "Hydrogen - Michael Faraday"
-   ],
-   "answer": 1,
-   "explanation": "Only Hydrogen - Henry Cavendish is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00194",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Hydrogen - Frank Whittle",
-    "Hydrogen - Ernest Rutherford",
-    "Hydrogen - Henry Cavendish",
-    "Hydrogen - Theodore Maiman"
-   ],
-   "answer": 2,
-   "explanation": "Only Hydrogen - Henry Cavendish is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00195",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Dynamite - James Chadwick",
-    "Dynamite - Alfred Nobel",
-    "Dynamite - William Harvey",
-    "Dynamite - Karl von Drais"
-   ],
-   "answer": 1,
-   "explanation": "Only Dynamite - Alfred Nobel is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00196",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Dynamite - James Watt",
-    "Dynamite - Willis Carrier",
-    "Dynamite - Edward Jenner",
-    "Dynamite - Alfred Nobel"
-   ],
-   "answer": 3,
-   "explanation": "Only Dynamite - Alfred Nobel is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00197",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "X-ray - Wilhelm Roentgen",
-    "X-ray - Joseph Priestley",
-    "X-ray - Antonie van Leeuwenhoek",
-    "X-ray - Joseph Lister"
-   ],
-   "answer": 0,
-   "explanation": "Only X-ray - Wilhelm Roentgen is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00198",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "X-ray - Wilhelm Roentgen",
-    "X-ray - Willis Carrier",
-    "X-ray - Max Planck",
-    "X-ray - Jonas Salk"
-   ],
-   "answer": 0,
-   "explanation": "Only X-ray - Wilhelm Roentgen is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00199",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Neutron - Karl von Drais",
-    "Neutron - Edward Jenner",
-    "Neutron - James Chadwick",
-    "Neutron - Karl Landsteiner"
-   ],
-   "answer": 2,
-   "explanation": "Only Neutron - James Chadwick is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00200",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Neutron - James Chadwick",
-    "Neutron - Dmitri Mendeleev",
-    "Neutron - Gregor Mendel",
-    "Neutron - Albert Einstein"
-   ],
-   "answer": 0,
-   "explanation": "Only Neutron - James Chadwick is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00201",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Telephone - Alexander Graham Bell",
-    "Telephone - Ernest Rutherford",
-    "Telephone - George Cayley",
-    "Telephone - Watson and Crick"
-   ],
-   "answer": 0,
-   "explanation": "Only Telephone - Alexander Graham Bell is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00202",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Telephone - Edward Jenner",
-    "Telephone - Alexander Graham Bell",
-    "Telephone - John Logie Baird",
-    "Telephone - Joseph Lister"
-   ],
-   "answer": 1,
-   "explanation": "Only Telephone - Alexander Graham Bell is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00203",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Motor car - Tim Berners-Lee",
-    "Motor car - Jonas Salk",
+    "Motor car - Charles Babbage",
     "Motor car - Isaac Newton",
+    "Motor car - Karl Benz",
+    "Motor car - Niels Bohr"
+   ],
+   "answer": 2,
+   "explanation": "Only Motor car - Karl Benz is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00148",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Motor car - Isaac Newton",
+    "Motor car - James Watt",
+    "Motor car - Jacob Perkins",
     "Motor car - Karl Benz"
    ],
    "answer": 3,
@@ -3059,16 +2234,841 @@
    "source": "generated"
   },
   {
+   "id": "inventions-discoveries-00149",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Smallpox vaccine (modern) - Antonie van Leeuwenhoek",
+    "Smallpox vaccine (modern) - Edward Jenner",
+    "Smallpox vaccine (modern) - Joseph Priestley",
+    "Smallpox vaccine (modern) - Jacob Perkins"
+   ],
+   "answer": 1,
+   "explanation": "Only Smallpox vaccine (modern) - Edward Jenner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00150",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Smallpox vaccine (modern) - Michael Faraday",
+    "Smallpox vaccine (modern) - Edward Jenner",
+    "Smallpox vaccine (modern) - George Cayley",
+    "Smallpox vaccine (modern) - Jonas Salk"
+   ],
+   "answer": 1,
+   "explanation": "Only Smallpox vaccine (modern) - Edward Jenner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00151",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Vaccination against smallpox - Henry Cavendish",
+    "Vaccination against smallpox - Edward Jenner",
+    "Vaccination against smallpox - Michael Faraday",
+    "Vaccination against smallpox - Thomas Alva Edison"
+   ],
+   "answer": 1,
+   "explanation": "Only Vaccination against smallpox - Edward Jenner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00152",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Vaccination against smallpox - Edward Jenner",
+    "Vaccination against smallpox - Daniel Rutherford",
+    "Vaccination against smallpox - Dmitri Mendeleev",
+    "Vaccination against smallpox - Karl Landsteiner"
+   ],
+   "answer": 0,
+   "explanation": "Only Vaccination against smallpox - Edward Jenner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00153",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Blood groups - Edward Jenner",
+    "Blood groups - Karl Landsteiner",
+    "Blood groups - Johannes Gutenberg",
+    "Blood groups - Wright Brothers"
+   ],
+   "answer": 1,
+   "explanation": "Only Blood groups - Karl Landsteiner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00154",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Blood groups - Charles Babbage",
+    "Blood groups - Edward Jenner",
+    "Blood groups - John Logie Baird",
+    "Blood groups - Karl Landsteiner"
+   ],
+   "answer": 3,
+   "explanation": "Only Blood groups - Karl Landsteiner is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00155",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electric generator - John Bardeen and colleagues",
+    "Electric generator - Michael Faraday",
+    "Electric generator - Marie Curie",
+    "Electric generator - Charles Darwin"
+   ],
+   "answer": 1,
+   "explanation": "Only Electric generator - Michael Faraday is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00156",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electric generator - Edward Jenner",
+    "Electric generator - Michael Faraday",
+    "Electric generator - Theodore Maiman",
+    "Electric generator - Willis Carrier"
+   ],
+   "answer": 1,
+   "explanation": "Only Electric generator - Michael Faraday is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00157",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "X-ray - Wilhelm Roentgen",
+    "X-ray - Michael Faraday",
+    "X-ray - Karl von Drais",
+    "X-ray - Niels Bohr"
+   ],
+   "answer": 0,
+   "explanation": "Only X-ray - Wilhelm Roentgen is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00158",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "X-ray - Wilhelm Roentgen",
+    "X-ray - Joseph Priestley",
+    "X-ray - Jacob Perkins",
+    "X-ray - Theodore Maiman"
+   ],
+   "answer": 0,
+   "explanation": "Only X-ray - Wilhelm Roentgen is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00159",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Penicillin - Henry Cavendish",
+    "Penicillin - William Harvey",
+    "Penicillin - Karl Landsteiner",
+    "Penicillin - Alexander Fleming"
+   ],
+   "answer": 3,
+   "explanation": "Only Penicillin - Alexander Fleming is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00160",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Penicillin - Max Planck",
+    "Penicillin - Johannes Gutenberg",
+    "Penicillin - Alexander Fleming",
+    "Penicillin - James Chadwick"
+   ],
+   "answer": 2,
+   "explanation": "Only Penicillin - Alexander Fleming is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00161",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Telescope (astronomical use) - Isaac Newton",
+    "Telescope (astronomical use) - Galileo Galilei",
+    "Telescope (astronomical use) - Guglielmo Marconi",
+    "Telescope (astronomical use) - Johannes Gutenberg"
+   ],
+   "answer": 1,
+   "explanation": "Only Telescope (astronomical use) - Galileo Galilei is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00162",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Telescope (astronomical use) - James Young Simpson",
+    "Telescope (astronomical use) - J. J. Thomson",
+    "Telescope (astronomical use) - Galileo Galilei",
+    "Telescope (astronomical use) - George Cayley"
+   ],
+   "answer": 2,
+   "explanation": "Only Telescope (astronomical use) - Galileo Galilei is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00163",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Law of heredity - Wright Brothers",
+    "Law of heredity - Gregor Mendel",
+    "Law of heredity - Karl Landsteiner",
+    "Law of heredity - Dmitri Mendeleev"
+   ],
+   "answer": 1,
+   "explanation": "Only Law of heredity - Gregor Mendel is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00164",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Law of heredity - Gregor Mendel",
+    "Law of heredity - Michael Faraday",
+    "Law of heredity - J. J. Thomson",
+    "Law of heredity - John Logie Baird"
+   ],
+   "answer": 0,
+   "explanation": "Only Law of heredity - Gregor Mendel is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00165",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "World Wide Web - Tim Berners-Lee",
+    "World Wide Web - Antonie van Leeuwenhoek",
+    "World Wide Web - Johannes Kepler",
+    "World Wide Web - Henry Cavendish"
+   ],
+   "answer": 0,
+   "explanation": "Only World Wide Web - Tim Berners-Lee is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00166",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "World Wide Web - Joseph Lister",
+    "World Wide Web - Galileo Galilei",
+    "World Wide Web - George Cayley",
+    "World Wide Web - Tim Berners-Lee"
+   ],
+   "answer": 3,
+   "explanation": "Only World Wide Web - Tim Berners-Lee is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00167",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Telephone - Willis Carrier",
+    "Telephone - Alexander Graham Bell",
+    "Telephone - William Harvey",
+    "Telephone - James Chadwick"
+   ],
+   "answer": 1,
+   "explanation": "Only Telephone - Alexander Graham Bell is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00168",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Telephone - Alexander Graham Bell",
+    "Telephone - Wilhelm Roentgen",
+    "Telephone - Joseph Priestley",
+    "Telephone - Galileo Galilei"
+   ],
+   "answer": 0,
+   "explanation": "Only Telephone - Alexander Graham Bell is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00169",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Laser - John Bardeen and colleagues",
+    "Laser - Rudolf Diesel",
+    "Laser - Theodore Maiman",
+    "Laser - Charles Darwin"
+   ],
+   "answer": 2,
+   "explanation": "Only Laser - Theodore Maiman is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00170",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Laser - Karl Landsteiner",
+    "Laser - Theodore Maiman",
+    "Laser - Michael Faraday",
+    "Laser - Max Planck"
+   ],
+   "answer": 1,
+   "explanation": "Only Laser - Theodore Maiman is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00171",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Transistor - Joseph Priestley",
+    "Transistor - John Bardeen and colleagues",
+    "Transistor - Albert Einstein",
+    "Transistor - Michael Faraday"
+   ],
+   "answer": 1,
+   "explanation": "Only Transistor - John Bardeen and colleagues is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00172",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Transistor - John Bardeen and colleagues",
+    "Transistor - Charles Babbage",
+    "Transistor - Johannes Kepler",
+    "Transistor - Niels Bohr"
+   ],
+   "answer": 0,
+   "explanation": "Only Transistor - John Bardeen and colleagues is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00173",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Antiseptic surgery - Niels Bohr",
+    "Antiseptic surgery - Joseph Lister",
+    "Antiseptic surgery - Galileo Galilei",
+    "Antiseptic surgery - John Logie Baird"
+   ],
+   "answer": 1,
+   "explanation": "Only Antiseptic surgery - Joseph Lister is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00174",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Antiseptic surgery - Joseph Lister",
+    "Antiseptic surgery - James Young Simpson",
+    "Antiseptic surgery - Frank Whittle",
+    "Antiseptic surgery - Johannes Gutenberg"
+   ],
+   "answer": 0,
+   "explanation": "Only Antiseptic surgery - Joseph Lister is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00175",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Hydrogen - Wright Brothers",
+    "Hydrogen - Michael Faraday",
+    "Hydrogen - Henry Cavendish",
+    "Hydrogen - Frank Whittle"
+   ],
+   "answer": 2,
+   "explanation": "Only Hydrogen - Henry Cavendish is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00176",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Hydrogen - William Harvey",
+    "Hydrogen - Daniel Rutherford",
+    "Hydrogen - Watson and Crick",
+    "Hydrogen - Henry Cavendish"
+   ],
+   "answer": 3,
+   "explanation": "Only Hydrogen - Henry Cavendish is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00177",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Atom (nuclear model) - Joseph Priestley",
+    "Atom (nuclear model) - Niels Bohr",
+    "Atom (nuclear model) - Johannes Kepler",
+    "Atom (nuclear model) - Jacob Perkins"
+   ],
+   "answer": 1,
+   "explanation": "Only Atom (nuclear model) - Niels Bohr is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00178",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Atom (nuclear model) - Albert Einstein",
+    "Atom (nuclear model) - Niels Bohr",
+    "Atom (nuclear model) - Tim Berners-Lee",
+    "Atom (nuclear model) - Daniel Gabriel Fahrenheit"
+   ],
+   "answer": 1,
+   "explanation": "Only Atom (nuclear model) - Niels Bohr is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00179",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Proton - Isaac Newton",
+    "Proton - John Bardeen and colleagues",
+    "Proton - Frank Whittle",
+    "Proton - Ernest Rutherford"
+   ],
+   "answer": 3,
+   "explanation": "Only Proton - Ernest Rutherford is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00180",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Proton - Marie Curie",
+    "Proton - Ernest Rutherford",
+    "Proton - Wright Brothers",
+    "Proton - Willis Carrier"
+   ],
+   "answer": 1,
+   "explanation": "Only Proton - Ernest Rutherford is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00181",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Gravity - Marie Curie",
+    "Gravity - Isaac Newton",
+    "Gravity - Alfred Nobel",
+    "Gravity - Daniel Rutherford"
+   ],
+   "answer": 1,
+   "explanation": "Only Gravity - Isaac Newton is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00182",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Gravity - Isaac Newton",
+    "Gravity - William Harvey",
+    "Gravity - Edward Jenner",
+    "Gravity - Rene Laennec"
+   ],
+   "answer": 0,
+   "explanation": "Only Gravity - Isaac Newton is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00183",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electromagnetic induction - James Chadwick",
+    "Electromagnetic induction - Michael Faraday",
+    "Electromagnetic induction - Edward Jenner",
+    "Electromagnetic induction - Niels Bohr"
+   ],
+   "answer": 1,
+   "explanation": "Only Electromagnetic induction - Michael Faraday is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00184",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electromagnetic induction - Charles Darwin",
+    "Electromagnetic induction - Michael Faraday",
+    "Electromagnetic induction - James Watt",
+    "Electromagnetic induction - George Cayley"
+   ],
+   "answer": 1,
+   "explanation": "Only Electromagnetic induction - Michael Faraday is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00185",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Circulation of blood - Joseph Lister",
+    "Circulation of blood - Michael Faraday",
+    "Circulation of blood - Daniel Gabriel Fahrenheit",
+    "Circulation of blood - William Harvey"
+   ],
+   "answer": 3,
+   "explanation": "Only Circulation of blood - William Harvey is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00186",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Circulation of blood - George Cayley",
+    "Circulation of blood - Alexander Graham Bell",
+    "Circulation of blood - Joseph Priestley",
+    "Circulation of blood - William Harvey"
+   ],
+   "answer": 3,
+   "explanation": "Only Circulation of blood - William Harvey is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00187",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Television - Alexander Fleming",
+    "Television - Tim Berners-Lee",
+    "Television - John Logie Baird",
+    "Television - James Chadwick"
+   ],
+   "answer": 2,
+   "explanation": "Only Television - John Logie Baird is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00188",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Television - Jonas Salk",
+    "Television - John Logie Baird",
+    "Television - Willis Carrier",
+    "Television - Wright Brothers"
+   ],
+   "answer": 1,
+   "explanation": "Only Television - John Logie Baird is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00189",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Law of planetary motion - Thomas Alva Edison",
+    "Law of planetary motion - Edward Jenner",
+    "Law of planetary motion - Johannes Kepler",
+    "Law of planetary motion - Watson and Crick"
+   ],
+   "answer": 2,
+   "explanation": "Only Law of planetary motion - Johannes Kepler is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00190",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Law of planetary motion - Johannes Kepler",
+    "Law of planetary motion - Daniel Gabriel Fahrenheit",
+    "Law of planetary motion - John Logie Baird",
+    "Law of planetary motion - Michael Faraday"
+   ],
+   "answer": 0,
+   "explanation": "Only Law of planetary motion - Johannes Kepler is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00191",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Periodic table - Jacob Perkins",
+    "Periodic table - James Watt",
+    "Periodic table - Dmitri Mendeleev",
+    "Periodic table - Michael Faraday"
+   ],
+   "answer": 2,
+   "explanation": "Only Periodic table - Dmitri Mendeleev is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00192",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Periodic table - Daniel Rutherford",
+    "Periodic table - Dmitri Mendeleev",
+    "Periodic table - James Young Simpson",
+    "Periodic table - Theodore Maiman"
+   ],
+   "answer": 1,
+   "explanation": "Only Periodic table - Dmitri Mendeleev is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00193",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electric bulb - Thomas Alva Edison",
+    "Electric bulb - Niels Bohr",
+    "Electric bulb - Alfred Nobel",
+    "Electric bulb - Johannes Gutenberg"
+   ],
+   "answer": 0,
+   "explanation": "Only Electric bulb - Thomas Alva Edison is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00194",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Electric bulb - Marie Curie",
+    "Electric bulb - Michael Faraday",
+    "Electric bulb - Thomas Alva Edison",
+    "Electric bulb - Alexander Graham Bell"
+   ],
+   "answer": 2,
+   "explanation": "Only Electric bulb - Thomas Alva Edison is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00195",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Theory of relativity - Galileo Galilei",
+    "Theory of relativity - Alexander Fleming",
+    "Theory of relativity - Johannes Kepler",
+    "Theory of relativity - Albert Einstein"
+   ],
+   "answer": 3,
+   "explanation": "Only Theory of relativity - Albert Einstein is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00196",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Theory of relativity - Joseph Priestley",
+    "Theory of relativity - Alfred Nobel",
+    "Theory of relativity - Albert Einstein",
+    "Theory of relativity - Dmitri Mendeleev"
+   ],
+   "answer": 2,
+   "explanation": "Only Theory of relativity - Albert Einstein is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00197",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Evolution by natural selection - John Bardeen and colleagues",
+    "Evolution by natural selection - Charles Darwin",
+    "Evolution by natural selection - Daniel Rutherford",
+    "Evolution by natural selection - Henry Cavendish"
+   ],
+   "answer": 1,
+   "explanation": "Only Evolution by natural selection - Charles Darwin is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00198",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Evolution by natural selection - Charles Darwin",
+    "Evolution by natural selection - Watson and Crick",
+    "Evolution by natural selection - Isaac Newton",
+    "Evolution by natural selection - Gregor Mendel"
+   ],
+   "answer": 0,
+   "explanation": "Only Evolution by natural selection - Charles Darwin is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00199",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Radio - Rudolf Diesel",
+    "Radio - Guglielmo Marconi",
+    "Radio - Charles Darwin",
+    "Radio - Karl von Drais"
+   ],
+   "answer": 1,
+   "explanation": "Only Radio - Guglielmo Marconi is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00200",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Radio - Guglielmo Marconi",
+    "Radio - Daniel Rutherford",
+    "Radio - Karl Landsteiner",
+    "Radio - Johannes Kepler"
+   ],
+   "answer": 0,
+   "explanation": "Only Radio - Guglielmo Marconi is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00201",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Aerodynamics and flight principles - George Cayley",
+    "Aerodynamics and flight principles - Daniel Rutherford",
+    "Aerodynamics and flight principles - Charles Darwin",
+    "Aerodynamics and flight principles - Jacob Perkins"
+   ],
+   "answer": 0,
+   "explanation": "Only Aerodynamics and flight principles - George Cayley is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00202",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Aerodynamics and flight principles - Tim Berners-Lee",
+    "Aerodynamics and flight principles - George Cayley",
+    "Aerodynamics and flight principles - Daniel Gabriel Fahrenheit",
+    "Aerodynamics and flight principles - Michael Faraday"
+   ],
+   "answer": 1,
+   "explanation": "Only Aerodynamics and flight principles - George Cayley is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00203",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Chloroform as anaesthetic - Frank Whittle",
+    "Chloroform as anaesthetic - Ernest Rutherford",
+    "Chloroform as anaesthetic - James Young Simpson",
+    "Chloroform as anaesthetic - Theodore Maiman"
+   ],
+   "answer": 2,
+   "explanation": "Only Chloroform as anaesthetic - James Young Simpson is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "inventions-discoveries-00204",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Motor car - James Watt",
-    "Motor car - Charles Babbage",
-    "Motor car - Karl Benz",
-    "Motor car - Alexander Fleming"
+    "Chloroform as anaesthetic - James Chadwick",
+    "Chloroform as anaesthetic - James Young Simpson",
+    "Chloroform as anaesthetic - William Harvey",
+    "Chloroform as anaesthetic - Karl von Drais"
    ],
-   "answer": 2,
-   "explanation": "Only Motor car - Karl Benz is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Chloroform as anaesthetic - James Young Simpson is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3077,13 +3077,13 @@
    "id": "inventions-discoveries-00205",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Aeroplane - James Young Simpson",
-    "Aeroplane - Wright Brothers",
-    "Aeroplane - Willis Carrier",
-    "Aeroplane - Daniel Gabriel Fahrenheit"
+    "Air conditioner - James Watt",
+    "Air conditioner - Edward Jenner",
+    "Air conditioner - Willis Carrier",
+    "Air conditioner - Tim Berners-Lee"
    ],
-   "answer": 1,
-   "explanation": "Only Aeroplane - Wright Brothers is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Air conditioner - Willis Carrier is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3092,13 +3092,13 @@
    "id": "inventions-discoveries-00206",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Aeroplane - William Harvey",
-    "Aeroplane - Watson and Crick",
-    "Aeroplane - Wright Brothers",
-    "Aeroplane - Michael Faraday"
+    "Air conditioner - Antonie van Leeuwenhoek",
+    "Air conditioner - James Watt",
+    "Air conditioner - Willis Carrier",
+    "Air conditioner - Joseph Lister"
    ],
    "answer": 2,
-   "explanation": "Only Aeroplane - Wright Brothers is correctly matched.",
+   "explanation": "Only Air conditioner - Willis Carrier is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3107,13 +3107,13 @@
    "id": "inventions-discoveries-00207",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Thermometer (mercury) - Joseph Priestley",
-    "Thermometer (mercury) - George Cayley",
-    "Thermometer (mercury) - Wright Brothers",
-    "Thermometer (mercury) - Daniel Gabriel Fahrenheit"
+    "DNA double helix structure - Jonas Salk",
+    "DNA double helix structure - Edward Jenner",
+    "DNA double helix structure - Watson and Crick",
+    "DNA double helix structure - Max Planck"
    ],
-   "answer": 3,
-   "explanation": "Only Thermometer (mercury) - Daniel Gabriel Fahrenheit is correctly matched.",
+   "answer": 2,
+   "explanation": "Only DNA double helix structure - Watson and Crick is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3122,13 +3122,13 @@
    "id": "inventions-discoveries-00208",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Thermometer (mercury) - Daniel Gabriel Fahrenheit",
-    "Thermometer (mercury) - Michael Faraday",
-    "Thermometer (mercury) - Marie Curie",
-    "Thermometer (mercury) - Niels Bohr"
+    "DNA double helix structure - Karl von Drais",
+    "DNA double helix structure - James Chadwick",
+    "DNA double helix structure - Watson and Crick",
+    "DNA double helix structure - Karl Landsteiner"
    ],
-   "answer": 0,
-   "explanation": "Only Thermometer (mercury) - Daniel Gabriel Fahrenheit is correctly matched.",
+   "answer": 2,
+   "explanation": "Only DNA double helix structure - Watson and Crick is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3137,13 +3137,13 @@
    "id": "inventions-discoveries-00209",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Nitrogen - Jonas Salk",
-    "Nitrogen - Galileo Galilei",
-    "Nitrogen - Rene Laennec",
-    "Nitrogen - Daniel Rutherford"
+    "Polio vaccine - Jonas Salk",
+    "Polio vaccine - Dmitri Mendeleev",
+    "Polio vaccine - Gregor Mendel",
+    "Polio vaccine - Albert Einstein"
    ],
-   "answer": 3,
-   "explanation": "Only Nitrogen - Daniel Rutherford is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Polio vaccine - Jonas Salk is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3152,13 +3152,13 @@
    "id": "inventions-discoveries-00210",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Nitrogen - Charles Babbage",
-    "Nitrogen - Isaac Newton",
-    "Nitrogen - Daniel Rutherford",
-    "Nitrogen - Wilhelm Roentgen"
+    "Polio vaccine - Jonas Salk",
+    "Polio vaccine - Ernest Rutherford",
+    "Polio vaccine - George Cayley",
+    "Polio vaccine - Watson and Crick"
    ],
-   "answer": 2,
-   "explanation": "Only Nitrogen - Daniel Rutherford is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Polio vaccine - Jonas Salk is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3167,13 +3167,13 @@
    "id": "inventions-discoveries-00211",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Electromagnetic induction - Guglielmo Marconi",
-    "Electromagnetic induction - Karl Benz",
-    "Electromagnetic induction - Michael Faraday",
-    "Electromagnetic induction - Alfred Nobel"
+    "Bicycle - Edward Jenner",
+    "Bicycle - Karl von Drais",
+    "Bicycle - John Logie Baird",
+    "Bicycle - Joseph Lister"
    ],
-   "answer": 2,
-   "explanation": "Only Electromagnetic induction - Michael Faraday is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Bicycle - Karl von Drais is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3182,13 +3182,13 @@
    "id": "inventions-discoveries-00212",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Electromagnetic induction - Theodore Maiman",
-    "Electromagnetic induction - Thomas Alva Edison",
-    "Electromagnetic induction - Frank Whittle",
-    "Electromagnetic induction - Michael Faraday"
+    "Bicycle - Tim Berners-Lee",
+    "Bicycle - Jonas Salk",
+    "Bicycle - Isaac Newton",
+    "Bicycle - Karl von Drais"
    ],
    "answer": 3,
-   "explanation": "Only Electromagnetic induction - Michael Faraday is correctly matched.",
+   "explanation": "Only Bicycle - Karl von Drais is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3197,13 +3197,13 @@
    "id": "inventions-discoveries-00213",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "World Wide Web - William Harvey",
-    "World Wide Web - Joseph Lister",
-    "World Wide Web - Tim Berners-Lee",
-    "World Wide Web - Galileo Galilei"
+    "Quantum theory - James Watt",
+    "Quantum theory - Charles Babbage",
+    "Quantum theory - Max Planck",
+    "Quantum theory - Alexander Fleming"
    ],
    "answer": 2,
-   "explanation": "Only World Wide Web - Tim Berners-Lee is correctly matched.",
+   "explanation": "Only Quantum theory - Max Planck is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3212,13 +3212,13 @@
    "id": "inventions-discoveries-00214",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "World Wide Web - Ernest Rutherford",
-    "World Wide Web - Albert Einstein",
-    "World Wide Web - Tim Berners-Lee",
-    "World Wide Web - Rudolf Diesel"
+    "Quantum theory - James Young Simpson",
+    "Quantum theory - Max Planck",
+    "Quantum theory - Willis Carrier",
+    "Quantum theory - Daniel Gabriel Fahrenheit"
    ],
-   "answer": 2,
-   "explanation": "Only World Wide Web - Tim Berners-Lee is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Quantum theory - Max Planck is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3227,13 +3227,13 @@
    "id": "inventions-discoveries-00215",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Law of heredity - Wilhelm Roentgen",
-    "Law of heredity - Gregor Mendel",
-    "Law of heredity - Henry Cavendish",
-    "Law of heredity - Willis Carrier"
+    "Diesel engine - William Harvey",
+    "Diesel engine - Watson and Crick",
+    "Diesel engine - Rudolf Diesel",
+    "Diesel engine - Michael Faraday"
    ],
-   "answer": 1,
-   "explanation": "Only Law of heredity - Gregor Mendel is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Diesel engine - Rudolf Diesel is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3242,13 +3242,13 @@
    "id": "inventions-discoveries-00216",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Law of heredity - Gregor Mendel",
-    "Law of heredity - Johannes Kepler",
-    "Law of heredity - John Logie Baird",
-    "Law of heredity - Marie Curie"
+    "Diesel engine - Joseph Priestley",
+    "Diesel engine - George Cayley",
+    "Diesel engine - Wright Brothers",
+    "Diesel engine - Rudolf Diesel"
    ],
-   "answer": 0,
-   "explanation": "Only Law of heredity - Gregor Mendel is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Diesel engine - Rudolf Diesel is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3257,13 +3257,13 @@
    "id": "inventions-discoveries-00217",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Printing press - James Watt",
-    "Printing press - Alexander Graham Bell",
-    "Printing press - Frank Whittle",
-    "Printing press - Johannes Gutenberg"
+    "Jet engine - Frank Whittle",
+    "Jet engine - Michael Faraday",
+    "Jet engine - Marie Curie",
+    "Jet engine - Niels Bohr"
    ],
-   "answer": 3,
-   "explanation": "Only Printing press - Johannes Gutenberg is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Jet engine - Frank Whittle is correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3272,69 +3272,9 @@
    "id": "inventions-discoveries-00218",
    "question": "Which of the following pairs of invention and inventor is correctly matched?",
    "options": [
-    "Printing press - Johannes Gutenberg",
-    "Printing press - Michael Faraday",
-    "Printing press - Antonie van Leeuwenhoek",
-    "Printing press - Rene Laennec"
-   ],
-   "answer": 0,
-   "explanation": "Only Printing press - Johannes Gutenberg is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00219",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Gravity - J. J. Thomson",
-    "Gravity - James Young Simpson",
-    "Gravity - Isaac Newton",
-    "Gravity - Wright Brothers"
-   ],
-   "answer": 2,
-   "explanation": "Only Gravity - Isaac Newton is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00220",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Gravity - J. J. Thomson",
-    "Gravity - Isaac Newton",
-    "Gravity - Dmitri Mendeleev",
-    "Gravity - James Young Simpson"
-   ],
-   "answer": 1,
-   "explanation": "Only Gravity - Isaac Newton is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00221",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Jet engine - James Chadwick",
-    "Jet engine - Frank Whittle",
-    "Jet engine - Alexander Fleming",
-    "Jet engine - Gregor Mendel"
-   ],
-   "answer": 1,
-   "explanation": "Only Jet engine - Frank Whittle is correctly matched.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "inventions-discoveries-00222",
-   "question": "Which of the following pairs of invention and inventor is correctly matched?",
-   "options": [
-    "Jet engine - John Logie Baird",
-    "Jet engine - Charles Babbage",
-    "Jet engine - Ernest Rutherford",
+    "Jet engine - Jonas Salk",
+    "Jet engine - Galileo Galilei",
+    "Jet engine - Rene Laennec",
     "Jet engine - Frank Whittle"
    ],
    "answer": 3,
@@ -3344,16 +3284,76 @@
    "source": "generated"
   },
   {
+   "id": "inventions-discoveries-00219",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Oxygen - Charles Babbage",
+    "Oxygen - Isaac Newton",
+    "Oxygen - Joseph Priestley",
+    "Oxygen - Wilhelm Roentgen"
+   ],
+   "answer": 2,
+   "explanation": "Only Oxygen - Joseph Priestley is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00220",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Oxygen - Guglielmo Marconi",
+    "Oxygen - Karl Benz",
+    "Oxygen - Joseph Priestley",
+    "Oxygen - Alfred Nobel"
+   ],
+   "answer": 2,
+   "explanation": "Only Oxygen - Joseph Priestley is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00221",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Stethoscope - Theodore Maiman",
+    "Stethoscope - Thomas Alva Edison",
+    "Stethoscope - Frank Whittle",
+    "Stethoscope - Rene Laennec"
+   ],
+   "answer": 3,
+   "explanation": "Only Stethoscope - Rene Laennec is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "inventions-discoveries-00222",
+   "question": "Which of the following pairs of invention and inventor is correctly matched?",
+   "options": [
+    "Stethoscope - William Harvey",
+    "Stethoscope - Joseph Lister",
+    "Stethoscope - Rene Laennec",
+    "Stethoscope - Galileo Galilei"
+   ],
+   "answer": 2,
+   "explanation": "Only Stethoscope - Rene Laennec is correctly matched.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "inventions-discoveries-00223",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Electric generator - Rene Laennec",
-    "Air conditioner - Willis Carrier",
+    "Proton - Ernest Rutherford",
     "Law of planetary motion - Johannes Kepler",
-    "Periodic table - Dmitri Mendeleev"
+    "X-ray - Wilhelm Roentgen",
+    "Electric bulb - Antonie van Leeuwenhoek"
    ],
-   "answer": 0,
-   "explanation": "The pair Electric generator - Rene Laennec is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Electric bulb - Antonie van Leeuwenhoek is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3362,13 +3362,13 @@
    "id": "inventions-discoveries-00224",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "DNA double helix structure - Watson and Crick",
-    "Aerodynamics and flight principles - Karl Landsteiner",
-    "Electric bulb - Thomas Alva Edison",
-    "Oxygen - Joseph Priestley"
+    "Air conditioner - Willis Carrier",
+    "Smallpox vaccine (modern) - Edward Jenner",
+    "World Wide Web - Tim Berners-Lee",
+    "Antiseptic surgery - Johannes Kepler"
    ],
-   "answer": 1,
-   "explanation": "The pair Aerodynamics and flight principles - Karl Landsteiner is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Antiseptic surgery - Johannes Kepler is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3377,13 +3377,13 @@
    "id": "inventions-discoveries-00225",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Circulation of blood - William Harvey",
-    "Telephone - Alexander Graham Bell",
-    "Air conditioner - Henry Cavendish",
-    "Thermometer (mercury) - Daniel Gabriel Fahrenheit"
+    "Neutron - James Chadwick",
+    "DNA double helix structure - Thomas Alva Edison",
+    "Penicillin - Alexander Fleming",
+    "Law of heredity - Gregor Mendel"
    ],
-   "answer": 2,
-   "explanation": "The pair Air conditioner - Henry Cavendish is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair DNA double helix structure - Thomas Alva Edison is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3392,13 +3392,13 @@
    "id": "inventions-discoveries-00226",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Computer (analytical engine) - Joseph Priestley",
-    "Air conditioner - Willis Carrier",
-    "Bicycle - Karl von Drais",
-    "Quantum theory - Max Planck"
+    "Law of planetary motion - Johannes Kepler",
+    "Laser - Theodore Maiman",
+    "Vaccination against smallpox - Edward Jenner",
+    "Television - Ernest Rutherford"
    ],
-   "answer": 0,
-   "explanation": "The pair Computer (analytical engine) - Joseph Priestley is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Television - Ernest Rutherford is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3407,13 +3407,13 @@
    "id": "inventions-discoveries-00227",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Telephone - Dmitri Mendeleev",
-    "Laser - Theodore Maiman",
-    "Quantum theory - Max Planck",
-    "Periodic table - Dmitri Mendeleev"
+    "Aerodynamics and flight principles - George Cayley",
+    "Stethoscope - Rene Laennec",
+    "Telescope (astronomical use) - James Young Simpson",
+    "Atom (nuclear model) - Niels Bohr"
    ],
-   "answer": 0,
-   "explanation": "The pair Telephone - Dmitri Mendeleev is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Telescope (astronomical use) - James Young Simpson is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3422,13 +3422,13 @@
    "id": "inventions-discoveries-00228",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "DNA double helix structure - Watson and Crick",
-    "Telescope (astronomical use) - Galileo Galilei",
-    "Computer (analytical engine) - Charles Babbage",
-    "Microscope - Dmitri Mendeleev"
+    "Printing press - Johannes Gutenberg",
+    "World Wide Web - Tim Berners-Lee",
+    "Radio - William Harvey",
+    "Polio vaccine - Jonas Salk"
    ],
-   "answer": 3,
-   "explanation": "The pair Microscope - Dmitri Mendeleev is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Radio - William Harvey is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3437,13 +3437,13 @@
    "id": "inventions-discoveries-00229",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Nitrogen - Daniel Rutherford",
-    "Gravity - Charles Babbage",
-    "Thermometer (mercury) - Daniel Gabriel Fahrenheit",
-    "Smallpox vaccine (modern) - Edward Jenner"
+    "Electron - J. J. Thomson",
+    "Law of heredity - Alfred Nobel",
+    "Hydrogen - Henry Cavendish",
+    "X-ray - Wilhelm Roentgen"
    ],
    "answer": 1,
-   "explanation": "The pair Gravity - Charles Babbage is not correctly matched.",
+   "explanation": "The pair Law of heredity - Alfred Nobel is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3452,13 +3452,13 @@
    "id": "inventions-discoveries-00230",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Hydrogen - Henry Cavendish",
-    "Circulation of blood - William Harvey",
-    "Law of heredity - Johannes Gutenberg",
-    "Radio - Guglielmo Marconi"
+    "Laser - Rene Laennec",
+    "Air conditioner - Willis Carrier",
+    "Law of planetary motion - Johannes Kepler",
+    "Periodic table - Dmitri Mendeleev"
    ],
-   "answer": 2,
-   "explanation": "The pair Law of heredity - Johannes Gutenberg is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Laser - Rene Laennec is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3467,13 +3467,13 @@
    "id": "inventions-discoveries-00231",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Telephone - Alexander Graham Bell",
-    "Smallpox vaccine (modern) - Edward Jenner",
-    "Microscope - Antonie van Leeuwenhoek",
-    "Telescope (astronomical use) - Ernest Rutherford"
+    "DNA double helix structure - Watson and Crick",
+    "Law of planetary motion - Karl Landsteiner",
+    "Electric bulb - Thomas Alva Edison",
+    "Oxygen - Joseph Priestley"
    ],
-   "answer": 3,
-   "explanation": "The pair Telescope (astronomical use) - Ernest Rutherford is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Law of planetary motion - Karl Landsteiner is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3482,13 +3482,13 @@
    "id": "inventions-discoveries-00232",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Bicycle - Antonie van Leeuwenhoek",
-    "Atom (nuclear model) - Niels Bohr",
-    "Oxygen - Joseph Priestley",
-    "Transistor - John Bardeen and colleagues"
+    "Circulation of blood - William Harvey",
+    "Telephone - Alexander Graham Bell",
+    "Printing press - Henry Cavendish",
+    "Thermometer (mercury) - Daniel Gabriel Fahrenheit"
    ],
-   "answer": 0,
-   "explanation": "The pair Bicycle - Antonie van Leeuwenhoek is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Printing press - Henry Cavendish is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3497,13 +3497,13 @@
    "id": "inventions-discoveries-00233",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Proton - Ernest Rutherford",
-    "World Wide Web - Tim Berners-Lee",
-    "Motor car - Isaac Newton",
-    "Computer (analytical engine) - Charles Babbage"
+    "Oxygen - Alfred Nobel",
+    "Aeroplane - Wright Brothers",
+    "Air conditioner - Willis Carrier",
+    "Quantum theory - Max Planck"
    ],
-   "answer": 2,
-   "explanation": "The pair Motor car - Isaac Newton is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Oxygen - Alfred Nobel is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3512,13 +3512,13 @@
    "id": "inventions-discoveries-00234",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Electric bulb - Thomas Alva Edison",
-    "Oxygen - Joseph Priestley",
-    "Television - John Logie Baird",
-    "Penicillin - Karl Benz"
+    "Gravity - Isaac Newton",
+    "Evolution by natural selection - Edward Jenner",
+    "Laser - Theodore Maiman",
+    "Vaccination against smallpox - Edward Jenner"
    ],
-   "answer": 3,
-   "explanation": "The pair Penicillin - Karl Benz is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Evolution by natural selection - Edward Jenner is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3527,13 +3527,13 @@
    "id": "inventions-discoveries-00235",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Diesel engine - Rudolf Diesel",
-    "Radium - Michael Faraday",
-    "Telescope (astronomical use) - Galileo Galilei",
-    "Aerodynamics and flight principles - George Cayley"
+    "Electric bulb - Thomas Alva Edison",
+    "Nitrogen - Jonas Salk",
+    "Television - John Logie Baird",
+    "DNA double helix structure - Watson and Crick"
    ],
    "answer": 1,
-   "explanation": "The pair Radium - Michael Faraday is not correctly matched.",
+   "explanation": "The pair Nitrogen - Jonas Salk is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3542,13 +3542,13 @@
    "id": "inventions-discoveries-00236",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Electric generator - Michael Faraday",
-    "Nitrogen - Rudolf Diesel",
-    "Gravity - Isaac Newton",
-    "Aeroplane - Wright Brothers"
+    "Nitrogen - Daniel Rutherford",
+    "Aeroplane - Watson and Crick",
+    "Periodic table - Dmitri Mendeleev",
+    "Electric bulb - Thomas Alva Edison"
    ],
    "answer": 1,
-   "explanation": "The pair Nitrogen - Rudolf Diesel is not correctly matched.",
+   "explanation": "The pair Aeroplane - Watson and Crick is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3557,13 +3557,13 @@
    "id": "inventions-discoveries-00237",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Jet engine - Frank Whittle",
-    "Oxygen - Joseph Priestley",
-    "Electromagnetic induction - Wright Brothers",
-    "Theory of relativity - Albert Einstein"
+    "Hydrogen - Karl Landsteiner",
+    "Neutron - James Chadwick",
+    "Aerodynamics and flight principles - George Cayley",
+    "Printing press - Johannes Gutenberg"
    ],
-   "answer": 2,
-   "explanation": "The pair Electromagnetic induction - Wright Brothers is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Hydrogen - Karl Landsteiner is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3573,12 +3573,12 @@
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
     "Motor car - Karl Benz",
-    "Electric bulb - Jonas Salk",
-    "X-ray - Wilhelm Roentgen",
-    "Gravity - Isaac Newton"
+    "Stethoscope - Alexander Graham Bell",
+    "Transistor - John Bardeen and colleagues",
+    "Blood groups - Karl Landsteiner"
    ],
    "answer": 1,
-   "explanation": "The pair Electric bulb - Jonas Salk is not correctly matched.",
+   "explanation": "The pair Stethoscope - Alexander Graham Bell is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3587,13 +3587,13 @@
    "id": "inventions-discoveries-00239",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Electric generator - Michael Faraday",
-    "Electron - Frank Whittle",
-    "Chloroform as anaesthetic - James Young Simpson",
-    "Atom (nuclear model) - Niels Bohr"
+    "Laser - Theodore Maiman",
+    "Quantum theory - Niels Bohr",
+    "Steam engine - James Watt",
+    "Blood groups - Karl Landsteiner"
    ],
    "answer": 1,
-   "explanation": "The pair Electron - Frank Whittle is not correctly matched.",
+   "explanation": "The pair Quantum theory - Niels Bohr is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3602,13 +3602,13 @@
    "id": "inventions-discoveries-00240",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Radio - Guglielmo Marconi",
-    "Smallpox vaccine (modern) - Edward Jenner",
-    "Circulation of blood - William Harvey",
-    "Diesel engine - Joseph Lister"
+    "Blood groups - Charles Babbage",
+    "Telescope (astronomical use) - Galileo Galilei",
+    "Printing press - Johannes Gutenberg",
+    "Air conditioner - Willis Carrier"
    ],
-   "answer": 3,
-   "explanation": "The pair Diesel engine - Joseph Lister is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Blood groups - Charles Babbage is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3617,13 +3617,13 @@
    "id": "inventions-discoveries-00241",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Telephone - Alexander Graham Bell",
-    "Periodic table - Alfred Nobel",
-    "Quantum theory - Max Planck",
-    "Electric bulb - Thomas Alva Edison"
+    "Oxygen - Joseph Priestley",
+    "Transistor - John Bardeen and colleagues",
+    "Stethoscope - Rene Laennec",
+    "Electric generator - Joseph Priestley"
    ],
-   "answer": 1,
-   "explanation": "The pair Periodic table - Alfred Nobel is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Electric generator - Joseph Priestley is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3632,13 +3632,13 @@
    "id": "inventions-discoveries-00242",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Printing press - Max Planck",
-    "Evolution by natural selection - Charles Darwin",
-    "Dynamite - Alfred Nobel",
-    "Electric bulb - Thomas Alva Edison"
+    "Motor car - Karl Benz",
+    "Electron - J. J. Thomson",
+    "DNA double helix structure - Watson and Crick",
+    "Vaccination against smallpox - George Cayley"
    ],
-   "answer": 0,
-   "explanation": "The pair Printing press - Max Planck is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Vaccination against smallpox - George Cayley is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3647,13 +3647,13 @@
    "id": "inventions-discoveries-00243",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Television - James Young Simpson",
-    "Radium - Marie Curie",
-    "Vaccination against smallpox - Edward Jenner",
-    "Radio - Guglielmo Marconi"
+    "Theory of relativity - Albert Einstein",
+    "Circulation of blood - Isaac Newton",
+    "Proton - Ernest Rutherford",
+    "Polio vaccine - Jonas Salk"
    ],
-   "answer": 0,
-   "explanation": "The pair Television - James Young Simpson is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Circulation of blood - Isaac Newton is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3662,13 +3662,13 @@
    "id": "inventions-discoveries-00244",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Electron - J. J. Thomson",
-    "Vaccination against smallpox - James Watt",
-    "Atom (nuclear model) - Niels Bohr",
-    "Hydrogen - Henry Cavendish"
+    "Transistor - John Bardeen and colleagues",
+    "Law of planetary motion - Johannes Kepler",
+    "World Wide Web - Joseph Priestley",
+    "Antiseptic surgery - Joseph Lister"
    ],
-   "answer": 1,
-   "explanation": "The pair Vaccination against smallpox - James Watt is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair World Wide Web - Joseph Priestley is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3677,13 +3677,13 @@
    "id": "inventions-discoveries-00245",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Computer (analytical engine) - Charles Babbage",
-    "Stethoscope - Rene Laennec",
-    "Polio vaccine - J. J. Thomson",
-    "Electric bulb - Thomas Alva Edison"
+    "Nitrogen - Daniel Rutherford",
+    "X-ray - Wilhelm Roentgen",
+    "Electromagnetic induction - Michael Faraday",
+    "Steam engine - John Logie Baird"
    ],
-   "answer": 2,
-   "explanation": "The pair Polio vaccine - J. J. Thomson is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Steam engine - John Logie Baird is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3692,13 +3692,13 @@
    "id": "inventions-discoveries-00246",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Jet engine - Frank Whittle",
-    "Printing press - Johannes Gutenberg",
-    "Aeroplane - John Logie Baird",
-    "DNA double helix structure - Watson and Crick"
+    "Microscope - Antonie van Leeuwenhoek",
+    "Stethoscope - Rene Laennec",
+    "Atom (nuclear model) - Niels Bohr",
+    "X-ray - Guglielmo Marconi"
    ],
-   "answer": 2,
-   "explanation": "The pair Aeroplane - John Logie Baird is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair X-ray - Guglielmo Marconi is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3707,13 +3707,13 @@
    "id": "inventions-discoveries-00247",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "DNA double helix structure - Watson and Crick",
-    "Hydrogen - Henry Cavendish",
-    "Smallpox vaccine (modern) - Edward Jenner",
-    "Proton - Galileo Galilei"
+    "Circulation of blood - William Harvey",
+    "Thermometer (mercury) - Daniel Gabriel Fahrenheit",
+    "Air conditioner - Watson and Crick",
+    "Jet engine - Frank Whittle"
    ],
-   "answer": 3,
-   "explanation": "The pair Proton - Galileo Galilei is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Air conditioner - Watson and Crick is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3722,13 +3722,13 @@
    "id": "inventions-discoveries-00248",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Telescope (astronomical use) - Galileo Galilei",
-    "Air conditioner - Willis Carrier",
-    "Radio - Karl Landsteiner",
-    "Television - John Logie Baird"
+    "Nitrogen - Daniel Rutherford",
+    "Dynamite - Max Planck",
+    "DNA double helix structure - Watson and Crick",
+    "Blood groups - Karl Landsteiner"
    ],
-   "answer": 2,
-   "explanation": "The pair Radio - Karl Landsteiner is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Dynamite - Max Planck is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3737,13 +3737,13 @@
    "id": "inventions-discoveries-00249",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Telephone - Alexander Graham Bell",
-    "Aerodynamics and flight principles - George Cayley",
-    "Transistor - Alexander Graham Bell",
-    "Radium - Marie Curie"
+    "Chloroform as anaesthetic - James Young Simpson",
+    "Microscope - Antonie van Leeuwenhoek",
+    "Gravity - Isaac Newton",
+    "Transistor - Charles Darwin"
    ],
-   "answer": 2,
-   "explanation": "The pair Transistor - Alexander Graham Bell is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Transistor - Charles Darwin is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3753,12 +3753,12 @@
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
     "Vaccination against smallpox - Edward Jenner",
-    "Evolution by natural selection - Charles Darwin",
-    "Laser - Theodore Maiman",
-    "Blood groups - Guglielmo Marconi"
+    "Motor car - Karl Benz",
+    "Proton - Edward Jenner",
+    "Theory of relativity - Albert Einstein"
    ],
-   "answer": 3,
-   "explanation": "The pair Blood groups - Guglielmo Marconi is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Proton - Edward Jenner is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3767,13 +3767,13 @@
    "id": "inventions-discoveries-00251",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Polio vaccine - Jonas Salk",
-    "Circulation of blood - Galileo Galilei",
-    "Law of planetary motion - Johannes Kepler",
-    "Penicillin - Alexander Fleming"
+    "Electron - J. J. Thomson",
+    "Hydrogen - Henry Cavendish",
+    "X-ray - Wilhelm Roentgen",
+    "Telephone - Ernest Rutherford"
    ],
-   "answer": 1,
-   "explanation": "The pair Circulation of blood - Galileo Galilei is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Telephone - Ernest Rutherford is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3782,13 +3782,13 @@
    "id": "inventions-discoveries-00252",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Steam engine - Alexander Fleming",
-    "Nitrogen - Daniel Rutherford",
-    "Computer (analytical engine) - Charles Babbage",
-    "Blood groups - Karl Landsteiner"
+    "Stethoscope - Rene Laennec",
+    "Diesel engine - Rudolf Diesel",
+    "Atom (nuclear model) - Michael Faraday",
+    "Electric bulb - Thomas Alva Edison"
    ],
-   "answer": 0,
-   "explanation": "The pair Steam engine - Alexander Fleming is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Atom (nuclear model) - Michael Faraday is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3797,13 +3797,13 @@
    "id": "inventions-discoveries-00253",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Oxygen - J. J. Thomson",
-    "Microscope - Antonie van Leeuwenhoek",
-    "Blood groups - Karl Landsteiner",
-    "Circulation of blood - William Harvey"
+    "Jet engine - Frank Whittle",
+    "Printing press - Johannes Gutenberg",
+    "Microscope - Wright Brothers",
+    "DNA double helix structure - Watson and Crick"
    ],
-   "answer": 0,
-   "explanation": "The pair Oxygen - J. J. Thomson is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Microscope - Wright Brothers is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3812,13 +3812,13 @@
    "id": "inventions-discoveries-00254",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Neutron - James Chadwick",
-    "Stethoscope - Daniel Rutherford",
-    "Radium - Marie Curie",
-    "Hydrogen - Henry Cavendish"
+    "DNA double helix structure - Watson and Crick",
+    "Hydrogen - Henry Cavendish",
+    "Smallpox vaccine (modern) - Edward Jenner",
+    "Thermometer (mercury) - Galileo Galilei"
    ],
-   "answer": 1,
-   "explanation": "The pair Stethoscope - Daniel Rutherford is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Thermometer (mercury) - Galileo Galilei is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3827,13 +3827,13 @@
    "id": "inventions-discoveries-00255",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Refrigerator - Jacob Perkins",
-    "Microscope - Antonie van Leeuwenhoek",
-    "Quantum theory - Gregor Mendel",
-    "Motor car - Karl Benz"
+    "Theory of relativity - Karl Landsteiner",
+    "Radio - Guglielmo Marconi",
+    "Telescope (astronomical use) - Galileo Galilei",
+    "Air conditioner - Willis Carrier"
    ],
-   "answer": 2,
-   "explanation": "The pair Quantum theory - Gregor Mendel is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Theory of relativity - Karl Landsteiner is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3842,13 +3842,13 @@
    "id": "inventions-discoveries-00256",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Atom (nuclear model) - Niels Bohr",
-    "Law of planetary motion - Henry Cavendish",
-    "Radio - Guglielmo Marconi",
-    "Nitrogen - Daniel Rutherford"
+    "Radium - Marie Curie",
+    "Polio vaccine - Charles Darwin",
+    "Aerodynamics and flight principles - George Cayley",
+    "Oxygen - Joseph Priestley"
    ],
    "answer": 1,
-   "explanation": "The pair Law of planetary motion - Henry Cavendish is not correctly matched.",
+   "explanation": "The pair Polio vaccine - Charles Darwin is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3857,13 +3857,13 @@
    "id": "inventions-discoveries-00257",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Atom (nuclear model) - Niels Bohr",
-    "Microscope - Antonie van Leeuwenhoek",
-    "DNA double helix structure - Watson and Crick",
-    "Chloroform as anaesthetic - Michael Faraday"
+    "Computer (analytical engine) - Charles Babbage",
+    "Laser - Theodore Maiman",
+    "Aerodynamics and flight principles - Henry Cavendish",
+    "Evolution by natural selection - Charles Darwin"
    ],
-   "answer": 3,
-   "explanation": "The pair Chloroform as anaesthetic - Michael Faraday is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Aerodynamics and flight principles - Henry Cavendish is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3872,13 +3872,13 @@
    "id": "inventions-discoveries-00258",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Quantum theory - Max Planck",
-    "Laser - Theodore Maiman",
-    "Atom (nuclear model) - George Cayley",
-    "Periodic table - Dmitri Mendeleev"
+    "Polio vaccine - Jonas Salk",
+    "Penicillin - Jacob Perkins",
+    "Law of planetary motion - Johannes Kepler",
+    "World Wide Web - Tim Berners-Lee"
    ],
-   "answer": 2,
-   "explanation": "The pair Atom (nuclear model) - George Cayley is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Penicillin - Jacob Perkins is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3887,13 +3887,13 @@
    "id": "inventions-discoveries-00259",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Laser - Michael Faraday",
-    "Hydrogen - Henry Cavendish",
-    "Law of planetary motion - Johannes Kepler",
-    "Air conditioner - Willis Carrier"
+    "Periodic table - Alexander Fleming",
+    "Nitrogen - Daniel Rutherford",
+    "Computer (analytical engine) - Charles Babbage",
+    "Blood groups - Karl Landsteiner"
    ],
    "answer": 0,
-   "explanation": "The pair Laser - Michael Faraday is not correctly matched.",
+   "explanation": "The pair Periodic table - Alexander Fleming is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -3902,13 +3902,13 @@
    "id": "inventions-discoveries-00260",
    "question": "Which of the following pairs of invention and inventor is NOT correctly matched?",
    "options": [
-    "Air conditioner - Willis Carrier",
-    "Dynamite - Alfred Nobel",
-    "Thermometer (mercury) - Antonie van Leeuwenhoek",
-    "Neutron - James Chadwick"
+    "Bicycle - J. J. Thomson",
+    "Microscope - Antonie van Leeuwenhoek",
+    "Blood groups - Karl Landsteiner",
+    "Circulation of blood - William Harvey"
    ],
-   "answer": 2,
-   "explanation": "The pair Thermometer (mercury) - Antonie van Leeuwenhoek is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Bicycle - J. J. Thomson is not correctly matched.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"

@@ -347,12 +347,12 @@
    "id": "physics-00023",
    "question": "What is the SI unit of Capacitance?",
    "options": [
+    "Farad",
     "Coulomb",
-    "Newton",
-    "Mole",
-    "Farad"
+    "Ohm",
+    "Mole"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The SI unit of Capacitance is the Farad.",
    "topic": "SI Units",
    "level": 1,
@@ -362,12 +362,12 @@
    "id": "physics-00024",
    "question": "Which instrument is used to measure Time accurately?",
    "options": [
-    "Chronometer",
-    "Electrocardiogram machine",
-    "Speedometer",
-    "Anemometer"
+    "Crescograph",
+    "Altimeter",
+    "Hygrometer",
+    "Chronometer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Chronometer is used to measure Time accurately.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -377,10 +377,10 @@
    "id": "physics-00025",
    "question": "What is the SI unit of Power?",
    "options": [
-    "Lumen",
+    "Lux",
     "Watt",
-    "Metre",
-    "Ohm"
+    "Kilogram",
+    "Newton"
    ],
    "answer": 1,
    "explanation": "The SI unit of Power is the Watt.",
@@ -392,12 +392,12 @@
    "id": "physics-00026",
    "question": "Which instrument is used to measure Earthquakes?",
    "options": [
-    "Anemometer",
-    "Odometer",
-    "Spectrometer",
-    "Seismograph"
+    "Nephelometer",
+    "Voltmeter",
+    "Seismograph",
+    "Radiometer"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Seismograph is used to measure Earthquakes.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -407,12 +407,12 @@
    "id": "physics-00027",
    "question": "What is the SI unit of Luminous flux?",
    "options": [
-    "Coulomb",
-    "Lumen",
     "Volt",
-    "Joule"
+    "Kelvin",
+    "Lumen",
+    "Henry"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The SI unit of Luminous flux is the Lumen.",
    "topic": "SI Units",
    "level": 1,
@@ -422,12 +422,12 @@
    "id": "physics-00028",
    "question": "Which instrument is used to measure Internal body organs?",
    "options": [
-    "Fathometer",
-    "Spherometer",
-    "Periscope",
-    "Endoscope"
+    "Hygrometer",
+    "Endoscope",
+    "Viscometer",
+    "Microscope"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Endoscope is used to measure Internal body organs.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -437,12 +437,12 @@
    "id": "physics-00029",
    "question": "What is the SI unit of Electrical resistance?",
    "options": [
+    "Pascal",
     "Ohm",
-    "Kilogram",
-    "Lumen",
-    "Pascal"
+    "Kelvin",
+    "Lumen"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Electrical resistance is the Ohm.",
    "topic": "SI Units",
    "level": 1,
@@ -452,12 +452,12 @@
    "id": "physics-00030",
    "question": "Which instrument is used to measure Turbidity of liquid?",
    "options": [
-    "Pyrometer",
-    "Periscope",
-    "Sphygmomanometer",
-    "Nephelometer"
+    "Nephelometer",
+    "Tachometer",
+    "Electrocardiogram machine",
+    "Anemometer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Nephelometer is used to measure Turbidity of liquid.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -467,10 +467,10 @@
    "id": "physics-00031",
    "question": "What is the SI unit of Inductance?",
    "options": [
-    "Farad",
+    "Coulomb",
     "Henry",
-    "Joule",
-    "Joule per Kelvin"
+    "Mole",
+    "Second"
    ],
    "answer": 1,
    "explanation": "The SI unit of Inductance is the Henry.",
@@ -482,12 +482,12 @@
    "id": "physics-00032",
    "question": "Which instrument is used to measure Magnified view of tiny objects?",
    "options": [
-    "Lactometer",
-    "Galvanometer",
-    "Nephelometer",
-    "Microscope"
+    "Microscope",
+    "Manometer",
+    "Seismograph",
+    "Odometer and Speedometer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Microscope is used to measure Magnified view of tiny objects.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -497,12 +497,12 @@
    "id": "physics-00033",
    "question": "What is the SI unit of Temperature?",
    "options": [
-    "Watt",
-    "Kelvin",
-    "Joule per Kelvin",
-    "Ampere"
+    "Pascal second",
+    "Radian",
+    "Joule",
+    "Kelvin"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The SI unit of Temperature is the Kelvin.",
    "topic": "SI Units",
    "level": 1,
@@ -512,12 +512,12 @@
    "id": "physics-00034",
    "question": "Which instrument is used to measure Radiant energy?",
    "options": [
-    "Microscope",
-    "Manometer",
-    "Hygroscope",
-    "Radiometer"
+    "Chronometer",
+    "Radiometer",
+    "Lactometer",
+    "Manometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Radiometer is used to measure Radiant energy.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -527,12 +527,12 @@
    "id": "physics-00035",
    "question": "What is the SI unit of Pressure?",
    "options": [
-    "Becquerel",
+    "Newton",
+    "Katal",
     "Pascal",
-    "Henry",
-    "Ampere"
+    "Joule per Kelvin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The SI unit of Pressure is the Pascal.",
    "topic": "SI Units",
    "level": 1,
@@ -542,9 +542,9 @@
    "id": "physics-00036",
    "question": "Which instrument is used to measure Atmospheric pressure?",
    "options": [
-    "Stethoscope",
-    "Audiometer",
-    "Transducer",
+    "Potometer",
+    "Hygroscope",
+    "Fathometer",
     "Barometer"
    ],
    "answer": 3,
@@ -557,12 +557,12 @@
    "id": "physics-00037",
    "question": "What is the SI unit of Catalytic activity?",
    "options": [
-    "Becquerel",
-    "Newton",
-    "Candela",
-    "Katal"
+    "Kelvin",
+    "Katal",
+    "Mole",
+    "Candela"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Catalytic activity is the Katal.",
    "topic": "SI Units",
    "level": 1,
@@ -572,12 +572,12 @@
    "id": "physics-00038",
    "question": "Which instrument is used to measure High temperature?",
    "options": [
-    "Geiger counter",
-    "Pyrometer",
-    "Endoscope",
-    "Fathometer"
+    "Electrocardiogram machine",
+    "Kymograph",
+    "Cardiograph",
+    "Pyrometer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Pyrometer is used to measure High temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "physics-00039",
    "question": "What is the SI unit of Energy?",
    "options": [
+    "Coulomb",
     "Joule",
-    "Becquerel",
-    "Steradian",
-    "Ohm"
+    "Ampere",
+    "Volt"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Energy is the Joule.",
    "topic": "SI Units",
    "level": 1,
@@ -602,12 +602,12 @@
    "id": "physics-00040",
    "question": "Which instrument is used to measure Multiple physiological responses?",
    "options": [
+    "Hygrometer",
     "Polygraph",
-    "Stethoscope",
-    "Lactometer",
-    "Voltmeter"
+    "Chronometer",
+    "Pyrometer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Polygraph is used to measure Multiple physiological responses.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -617,12 +617,12 @@
    "id": "physics-00041",
    "question": "What is the SI unit of Length?",
    "options": [
+    "Pascal second",
+    "Tesla",
     "Metre",
-    "Watt",
-    "Kilogram",
-    "Becquerel"
+    "Reciprocal metre"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Length is the Metre.",
    "topic": "SI Units",
    "level": 1,
@@ -632,10 +632,10 @@
    "id": "physics-00042",
    "question": "Which instrument is used to measure Wind speed?",
    "options": [
-    "Endoscope",
+    "Polygraph",
     "Anemometer",
-    "Audiometer",
-    "Telescope"
+    "Radiometer",
+    "Sphygmomanometer"
    ],
    "answer": 1,
    "explanation": "Anemometer is used to measure Wind speed.",
@@ -647,10 +647,10 @@
    "id": "physics-00043",
    "question": "What is the SI unit of Radioactivity?",
    "options": [
-    "Newton",
     "Henry",
+    "Lux",
     "Becquerel",
-    "Volt"
+    "Ampere"
    ],
    "answer": 2,
    "explanation": "The SI unit of Radioactivity is the Becquerel.",
@@ -662,9 +662,9 @@
    "id": "physics-00044",
    "question": "Which instrument is used to measure Small electric currents?",
    "options": [
-    "Seismograph",
-    "Calorimeter",
+    "Transducer",
     "Telescope",
+    "Odometer",
     "Galvanometer"
    ],
    "answer": 3,
@@ -677,12 +677,12 @@
    "id": "physics-00045",
    "question": "What is the SI unit of Time?",
    "options": [
-    "Joule per Kelvin",
-    "Ampere",
-    "Tesla",
-    "Second"
+    "Kilogram",
+    "Second",
+    "Metre",
+    "Ampere"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Time is the Second.",
    "topic": "SI Units",
    "level": 1,
@@ -692,12 +692,12 @@
    "id": "physics-00046",
    "question": "Which instrument is used to measure Purity of milk?",
    "options": [
-    "Spherometer",
-    "Ammeter",
-    "Polygraph",
-    "Lactometer"
+    "Sphygmomanometer",
+    "Hygroscope",
+    "Lactometer",
+    "Barometer"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Lactometer is used to measure Purity of milk.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -707,12 +707,12 @@
    "id": "physics-00047",
    "question": "What is the SI unit of Electric charge?",
    "options": [
+    "Steradian",
+    "Reciprocal metre",
     "Coulomb",
-    "Katal",
-    "Mole",
-    "Ampere"
+    "Pascal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Electric charge is the Coulomb.",
    "topic": "SI Units",
    "level": 1,
@@ -722,12 +722,12 @@
    "id": "physics-00048",
    "question": "Which instrument is used to measure Objects above obstacles?",
    "options": [
-    "Cardiograph",
-    "Hygrometer",
+    "Endoscope",
     "Periscope",
-    "Radiometer"
+    "Altimeter",
+    "Anemometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Periscope is used to measure Objects above obstacles.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -737,12 +737,12 @@
    "id": "physics-00049",
    "question": "What is the SI unit of Amount of substance?",
    "options": [
+    "Ampere",
     "Newton",
     "Mole",
-    "Kilogram",
-    "Steradian"
+    "Siemens"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The SI unit of Amount of substance is the Mole.",
    "topic": "SI Units",
    "level": 1,
@@ -752,12 +752,12 @@
    "id": "physics-00050",
    "question": "Which instrument is used to measure Heart activity?",
    "options": [
-    "Hygroscope",
-    "Viscometer",
+    "Radiometer",
     "Cardiograph",
-    "Periscope"
+    "Lactometer",
+    "Hygrometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Cardiograph is used to measure Heart activity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -767,12 +767,12 @@
    "id": "physics-00051",
    "question": "What is the SI unit of Plane angle?",
    "options": [
-    "Henry",
-    "Joule",
-    "Hertz",
-    "Radian"
+    "Radian",
+    "Candela",
+    "Mole",
+    "Watt"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The SI unit of Plane angle is the Radian.",
    "topic": "SI Units",
    "level": 1,
@@ -782,12 +782,12 @@
    "id": "physics-00052",
    "question": "Which instrument is used to measure Distant objects?",
    "options": [
-    "Telescope",
-    "Radiometer",
+    "Speedometer",
     "Microscope",
-    "Periscope"
+    "Telescope",
+    "Thermometer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Telescope is used to measure Distant objects.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -797,12 +797,12 @@
    "id": "physics-00053",
    "question": "What is the SI unit of Electric current?",
    "options": [
+    "Watt",
+    "Second",
     "Ampere",
-    "Lux",
-    "Joule per Kelvin",
-    "Lumen"
+    "Joule per Kelvin"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Electric current is the Ampere.",
    "topic": "SI Units",
    "level": 1,
@@ -812,12 +812,12 @@
    "id": "physics-00054",
    "question": "Which instrument is used to measure Blood pressure?",
    "options": [
+    "Speedometer",
+    "Odometer and Speedometer",
     "Sphygmomanometer",
-    "Barometer",
-    "Potometer",
-    "Spectrometer"
+    "Potometer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sphygmomanometer is used to measure Blood pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -827,12 +827,12 @@
    "id": "physics-00055",
    "question": "What is the SI unit of Luminous intensity?",
    "options": [
-    "Radian",
-    "Kelvin",
     "Candela",
-    "Gray"
+    "Ampere",
+    "Joule",
+    "Volt"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Luminous intensity is the Candela.",
    "topic": "SI Units",
    "level": 1,
@@ -842,12 +842,12 @@
    "id": "physics-00056",
    "question": "Which instrument is used to measure Speed of a vehicle?",
    "options": [
-    "Calorimeter",
-    "Kymograph",
-    "Speedometer",
-    "Tachometer"
+    "Geiger counter",
+    "Hygrometer",
+    "Pyrometer",
+    "Speedometer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Speedometer is used to measure Speed of a vehicle.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -857,12 +857,12 @@
    "id": "physics-00057",
    "question": "What is the SI unit of Wave number?",
    "options": [
-    "Ampere",
-    "Pascal second",
+    "Lux",
     "Reciprocal metre",
-    "Metre"
+    "Watt",
+    "Farad"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The SI unit of Wave number is the Reciprocal metre.",
    "topic": "SI Units",
    "level": 1,
@@ -872,12 +872,12 @@
    "id": "physics-00058",
    "question": "Which instrument is used to measure Electric current?",
    "options": [
-    "Hygrometer",
-    "Ammeter",
-    "Kymograph",
-    "Barometer"
+    "Thermometer",
+    "Transducer",
+    "Cardiograph",
+    "Ammeter"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Ammeter is used to measure Electric current.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -887,10 +887,10 @@
    "id": "physics-00059",
    "question": "What is the SI unit of Absorbed dose?",
    "options": [
-    "Kilogram",
+    "Pascal second",
     "Gray",
-    "Ampere",
-    "Lumen"
+    "Coulomb",
+    "Lux"
    ],
    "answer": 1,
    "explanation": "The SI unit of Absorbed dose is the Gray.",
@@ -903,11 +903,11 @@
    "question": "Which instrument is used to measure Depth of the sea?",
    "options": [
     "Galvanometer",
-    "Radiometer",
-    "Speedometer",
-    "Fathometer"
+    "Fathometer",
+    "Seismograph",
+    "Barometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Fathometer is used to measure Depth of the sea.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -917,12 +917,12 @@
    "id": "physics-00061",
    "question": "What is the SI unit of Mass?",
    "options": [
+    "Pascal second",
+    "Henry",
     "Mole",
-    "Kilogram",
-    "Metre",
-    "Coulomb"
+    "Kilogram"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The SI unit of Mass is the Kilogram.",
    "topic": "SI Units",
    "level": 1,
@@ -932,9 +932,9 @@
    "id": "physics-00062",
    "question": "Which instrument is used to measure Ionising radiation?",
    "options": [
-    "Spherometer",
-    "Altimeter",
-    "Transducer",
+    "Hygrometer",
+    "Hygroscope",
+    "Odometer and Speedometer",
     "Geiger counter"
    ],
    "answer": 3,
@@ -947,12 +947,12 @@
    "id": "physics-00063",
    "question": "What is the SI unit of Solid angle?",
    "options": [
-    "Reciprocal metre",
-    "Hertz",
+    "Weber",
     "Steradian",
-    "Joule"
+    "Second",
+    "Tesla"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The SI unit of Solid angle is the Steradian.",
    "topic": "SI Units",
    "level": 1,
@@ -962,12 +962,12 @@
    "id": "physics-00064",
    "question": "Which instrument is used to measure Distance travelled?",
    "options": [
+    "Crescograph",
+    "Transducer",
     "Odometer",
-    "Fathometer",
-    "Calorimeter",
-    "Spectrometer"
+    "Anemometer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Odometer is used to measure Distance travelled.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -977,9 +977,9 @@
    "id": "physics-00065",
    "question": "What is the SI unit of Entropy?",
    "options": [
-    "Lumen",
-    "Mole",
-    "Pascal second",
+    "Henry",
+    "Lux",
+    "Volt",
     "Joule per Kelvin"
    ],
    "answer": 3,
@@ -992,12 +992,12 @@
    "id": "physics-00066",
    "question": "Which instrument is used to measure Humidity?",
    "options": [
-    "Potometer",
-    "Voltmeter",
+    "Fathometer",
     "Hygroscope",
-    "Viscometer"
+    "Speedometer",
+    "Spectrometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Hygroscope is used to measure Humidity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1007,12 +1007,12 @@
    "id": "physics-00067",
    "question": "What is the SI unit of Magnetic flux?",
    "options": [
-    "Farad",
-    "Kelvin",
-    "Lux",
-    "Weber"
+    "Weber",
+    "Katal",
+    "Radian",
+    "Joule"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The SI unit of Magnetic flux is the Weber.",
    "topic": "SI Units",
    "level": 1,
@@ -1022,12 +1022,12 @@
    "id": "physics-00068",
    "question": "Which instrument is used to measure Altitude?",
    "options": [
-    "Manometer",
-    "Altimeter",
-    "Hygroscope",
-    "Sphygmomanometer"
+    "Ammeter",
+    "Microscope",
+    "Thermometer",
+    "Altimeter"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Altimeter is used to measure Altitude.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1037,12 +1037,12 @@
    "id": "physics-00069",
    "question": "What is the SI unit of Illuminance?",
    "options": [
-    "Joule",
     "Lux",
-    "Lumen",
-    "Radian"
+    "Ampere",
+    "Kilogram",
+    "Reciprocal metre"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The SI unit of Illuminance is the Lux.",
    "topic": "SI Units",
    "level": 1,
@@ -1052,12 +1052,12 @@
    "id": "physics-00070",
    "question": "Which instrument is used to measure Blood pressure variations?",
    "options": [
+    "Seismograph",
     "Kymograph",
-    "Ammeter",
-    "Audiometer",
-    "Radiometer"
+    "Sphygmomanometer",
+    "Fathometer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kymograph is used to measure Blood pressure variations.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1067,12 +1067,12 @@
    "id": "physics-00071",
    "question": "What is the SI unit of Electric potential?",
    "options": [
-    "Watt",
-    "Siemens",
-    "Gray",
-    "Volt"
+    "Kelvin",
+    "Volt",
+    "Henry",
+    "Lux"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Electric potential is the Volt.",
    "topic": "SI Units",
    "level": 1,
@@ -1082,12 +1082,12 @@
    "id": "physics-00072",
    "question": "Which instrument is used to measure Viscosity of liquids?",
    "options": [
-    "Potometer",
-    "Manometer",
+    "Hygrometer",
     "Viscometer",
-    "Altimeter"
+    "Altimeter",
+    "Transducer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Viscometer is used to measure Viscosity of liquids.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1097,12 +1097,12 @@
    "id": "physics-00073",
    "question": "What is the SI unit of Magnetic flux density?",
    "options": [
-    "Hertz",
-    "Ohm",
-    "Watt",
-    "Tesla"
+    "Metre",
+    "Tesla",
+    "Reciprocal metre",
+    "Weber"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Magnetic flux density is the Tesla.",
    "topic": "SI Units",
    "level": 1,
@@ -1112,12 +1112,12 @@
    "id": "physics-00074",
    "question": "Which instrument is used to measure Heartbeats?",
    "options": [
-    "Spherometer",
-    "Stethoscope",
-    "Pyrometer",
-    "Anemometer"
+    "Ammeter",
+    "Lactometer",
+    "Audiometer",
+    "Stethoscope"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Stethoscope is used to measure Heartbeats.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1127,12 +1127,12 @@
    "id": "physics-00075",
    "question": "What is the SI unit of Frequency?",
    "options": [
-    "Hertz",
-    "Metre",
-    "Joule per Kelvin",
-    "Mole"
+    "Farad",
+    "Volt",
+    "Coulomb",
+    "Hertz"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The SI unit of Frequency is the Hertz.",
    "topic": "SI Units",
    "level": 1,
@@ -1142,10 +1142,10 @@
    "id": "physics-00076",
    "question": "Which instrument is used to measure Heat change in reactions?",
    "options": [
-    "Lactometer",
+    "Periscope",
     "Calorimeter",
-    "Manometer",
-    "Nephelometer"
+    "Lactometer",
+    "Spherometer"
    ],
    "answer": 1,
    "explanation": "Calorimeter is used to measure Heat change in reactions.",
@@ -1157,12 +1157,12 @@
    "id": "physics-00077",
    "question": "What is the SI unit of Force?",
    "options": [
-    "Weber",
-    "Hertz",
-    "Joule",
-    "Newton"
+    "Newton",
+    "Joule per Kelvin",
+    "Steradian",
+    "Metre"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The SI unit of Force is the Newton.",
    "topic": "SI Units",
    "level": 1,
@@ -1172,10 +1172,10 @@
    "id": "physics-00078",
    "question": "Which instrument is used to measure Heart electrical activity?",
    "options": [
-    "Kymograph",
+    "Fathometer",
     "Electrocardiogram machine",
-    "Crescograph",
-    "Barometer"
+    "Altimeter",
+    "Polygraph"
    ],
    "answer": 1,
    "explanation": "Electrocardiogram machine is used to measure Heart electrical activity.",
@@ -1187,10 +1187,10 @@
    "id": "physics-00079",
    "question": "What is the SI unit of Viscosity (dynamic)?",
    "options": [
-    "Watt",
+    "Henry",
     "Pascal second",
-    "Radian",
-    "Gray"
+    "Lumen",
+    "Kilogram"
    ],
    "answer": 1,
    "explanation": "The SI unit of Viscosity (dynamic) is the Pascal second.",
@@ -1204,8 +1204,8 @@
    "options": [
     "Transducer",
     "Cardiograph",
-    "Tachometer",
-    "Periscope"
+    "Thermometer",
+    "Kymograph"
    ],
    "answer": 0,
    "explanation": "Transducer is used to measure One form of energy into another.",
@@ -1217,12 +1217,12 @@
    "id": "physics-00081",
    "question": "What is the SI unit of Electrical conductance?",
    "options": [
+    "Watt",
+    "Radian",
     "Siemens",
-    "Hertz",
-    "Kelvin",
-    "Joule per Kelvin"
+    "Lux"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Electrical conductance is the Siemens.",
    "topic": "SI Units",
    "level": 1,
@@ -1232,12 +1232,12 @@
    "id": "physics-00082",
    "question": "Which instrument is used to measure Temperature?",
    "options": [
+    "Endoscope",
+    "Lactometer",
     "Thermometer",
-    "Voltmeter",
-    "Periscope",
-    "Chronometer"
+    "Manometer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Thermometer is used to measure Temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1245,15 +1245,15 @@
   },
   {
    "id": "physics-00083",
-   "question": "Which physical quantity is measured in Metre?",
+   "question": "Which physical quantity is measured in Kelvin?",
    "options": [
-    "Viscosity (dynamic)",
+    "Illuminance",
     "Length",
-    "Solid angle",
-    "Electrical conductance"
+    "Viscosity (dynamic)",
+    "Temperature"
    ],
-   "answer": 1,
-   "explanation": "Metre is the SI unit of Length.",
+   "answer": 3,
+   "explanation": "Kelvin is the SI unit of Temperature.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1263,11 +1263,11 @@
    "question": "Which instrument is used to measure Curvature of surfaces?",
    "options": [
     "Cardiograph",
-    "Geiger counter",
-    "Speedometer",
-    "Spherometer"
+    "Spherometer",
+    "Electrocardiogram machine",
+    "Fathometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Spherometer is used to measure Curvature of surfaces.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1275,15 +1275,15 @@
   },
   {
    "id": "physics-00085",
-   "question": "Which physical quantity is measured in Henry?",
+   "question": "Which physical quantity is measured in Coulomb?",
    "options": [
-    "Time",
-    "Radioactivity",
-    "Inductance",
-    "Length"
+    "Entropy",
+    "Electric charge",
+    "Catalytic activity",
+    "Capacitance"
    ],
-   "answer": 2,
-   "explanation": "Henry is the SI unit of Inductance.",
+   "answer": 1,
+   "explanation": "Coulomb is the SI unit of Electric charge.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1292,10 +1292,10 @@
    "id": "physics-00086",
    "question": "Which instrument is used to measure Gas pressure?",
    "options": [
-    "Pyrometer",
+    "Kymograph",
     "Manometer",
-    "Viscometer",
-    "Odometer"
+    "Ammeter",
+    "Lactometer"
    ],
    "answer": 1,
    "explanation": "Manometer is used to measure Gas pressure.",
@@ -1305,15 +1305,15 @@
   },
   {
    "id": "physics-00087",
-   "question": "Which physical quantity is measured in Joule?",
+   "question": "Which physical quantity is measured in Ohm?",
    "options": [
-    "Electric charge",
-    "Time",
-    "Illuminance",
-    "Energy"
+    "Solid angle",
+    "Electrical resistance",
+    "Electrical conductance",
+    "Length"
    ],
-   "answer": 3,
-   "explanation": "Joule is the SI unit of Energy.",
+   "answer": 1,
+   "explanation": "Ohm is the SI unit of Electrical resistance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1323,9 +1323,9 @@
    "question": "Which instrument is used to measure Water absorption by plants?",
    "options": [
     "Potometer",
-    "Anemometer",
-    "Radiometer",
-    "Geiger counter"
+    "Tachometer",
+    "Seismograph",
+    "Radiometer"
    ],
    "answer": 0,
    "explanation": "Potometer is used to measure Water absorption by plants.",
@@ -1335,15 +1335,15 @@
   },
   {
    "id": "physics-00089",
-   "question": "Which physical quantity is measured in Farad?",
+   "question": "Which physical quantity is measured in Tesla?",
    "options": [
-    "Capacitance",
-    "Amount of substance",
-    "Absorbed dose",
-    "Radioactivity"
+    "Power",
+    "Mass",
+    "Magnetic flux density",
+    "Solid angle"
    ],
-   "answer": 0,
-   "explanation": "Farad is the SI unit of Capacitance.",
+   "answer": 2,
+   "explanation": "Tesla is the SI unit of Magnetic flux density.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1352,10 +1352,10 @@
    "id": "physics-00090",
    "question": "Which instrument is used to measure Plant growth?",
    "options": [
-    "Radiometer",
+    "Electrocardiogram machine",
     "Crescograph",
-    "Ammeter",
-    "Endoscope"
+    "Hygroscope",
+    "Barometer"
    ],
    "answer": 1,
    "explanation": "Crescograph is used to measure Plant growth.",
@@ -1365,15 +1365,15 @@
   },
   {
    "id": "physics-00091",
-   "question": "Which physical quantity is measured in Second?",
+   "question": "Which physical quantity is measured in Mole?",
    "options": [
-    "Power",
-    "Energy",
-    "Luminous flux",
-    "Time"
+    "Amount of substance",
+    "Magnetic flux density",
+    "Temperature",
+    "Electric potential"
    ],
-   "answer": 3,
-   "explanation": "Second is the SI unit of Time.",
+   "answer": 0,
+   "explanation": "Mole is the SI unit of Amount of substance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1382,12 +1382,12 @@
    "id": "physics-00092",
    "question": "Which instrument is used to measure Rotational speed?",
    "options": [
-    "Geiger counter",
-    "Potometer",
+    "Fathometer",
     "Tachometer",
-    "Audiometer"
+    "Transducer",
+    "Crescograph"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Tachometer is used to measure Rotational speed.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1397,12 +1397,12 @@
    "id": "physics-00093",
    "question": "Which physical quantity is measured in Siemens?",
    "options": [
-    "Mass",
     "Electrical conductance",
-    "Electrical resistance",
-    "Length"
+    "Plane angle",
+    "Luminous intensity",
+    "Viscosity (dynamic)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Siemens is the SI unit of Electrical conductance.",
    "topic": "SI Units",
    "level": 2,
@@ -1412,12 +1412,12 @@
    "id": "physics-00094",
    "question": "Which instrument is used to measure Hearing sensitivity?",
    "options": [
-    "Hygroscope",
-    "Audiometer",
-    "Altimeter",
-    "Spherometer"
+    "Geiger counter",
+    "Galvanometer",
+    "Fathometer",
+    "Audiometer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Audiometer is used to measure Hearing sensitivity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1425,15 +1425,15 @@
   },
   {
    "id": "physics-00095",
-   "question": "Which physical quantity is measured in Gray?",
+   "question": "Which physical quantity is measured in Reciprocal metre?",
    "options": [
-    "Power",
-    "Magnetic flux density",
-    "Absorbed dose",
-    "Plane angle"
+    "Length",
+    "Capacitance",
+    "Wave number",
+    "Electrical conductance"
    ],
    "answer": 2,
-   "explanation": "Gray is the SI unit of Absorbed dose.",
+   "explanation": "Reciprocal metre is the SI unit of Wave number.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1442,12 +1442,12 @@
    "id": "physics-00096",
    "question": "Which instrument is used to measure Speed and distance?",
    "options": [
-    "Sphygmomanometer",
-    "Odometer and Speedometer",
-    "Polygraph",
-    "Pyrometer"
+    "Potometer",
+    "Microscope",
+    "Altimeter",
+    "Odometer and Speedometer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Odometer and Speedometer is used to measure Speed and distance.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1455,15 +1455,15 @@
   },
   {
    "id": "physics-00097",
-   "question": "Which physical quantity is measured in Kilogram?",
+   "question": "Which physical quantity is measured in Weber?",
    "options": [
-    "Mass",
-    "Radioactivity",
-    "Absorbed dose",
-    "Force"
+    "Catalytic activity",
+    "Luminous flux",
+    "Wave number",
+    "Magnetic flux"
    ],
-   "answer": 0,
-   "explanation": "Kilogram is the SI unit of Mass.",
+   "answer": 3,
+   "explanation": "Weber is the SI unit of Magnetic flux.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1472,12 +1472,12 @@
    "id": "physics-00098",
    "question": "Which instrument is used to measure Electric potential difference?",
    "options": [
+    "Telescope",
     "Voltmeter",
-    "Cardiograph",
-    "Viscometer",
-    "Hygroscope"
+    "Radiometer",
+    "Manometer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Voltmeter is used to measure Electric potential difference.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1485,15 +1485,15 @@
   },
   {
    "id": "physics-00099",
-   "question": "Which physical quantity is measured in Steradian?",
+   "question": "Which physical quantity is measured in Radian?",
    "options": [
-    "Electric current",
-    "Frequency",
-    "Illuminance",
-    "Solid angle"
+    "Plane angle",
+    "Electrical conductance",
+    "Electric potential",
+    "Illuminance"
    ],
-   "answer": 3,
-   "explanation": "Steradian is the SI unit of Solid angle.",
+   "answer": 0,
+   "explanation": "Radian is the SI unit of Plane angle.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1502,9 +1502,9 @@
    "id": "physics-00100",
    "question": "Which instrument is used to measure Properties of light?",
    "options": [
-    "Telescope",
-    "Audiometer",
-    "Fathometer",
+    "Calorimeter",
+    "Sphygmomanometer",
+    "Lactometer",
     "Spectrometer"
    ],
    "answer": 3,
@@ -1515,15 +1515,15 @@
   },
   {
    "id": "physics-00101",
-   "question": "Which physical quantity is measured in Lux?",
+   "question": "Which physical quantity is measured in Volt?",
    "options": [
-    "Force",
-    "Illuminance",
-    "Mass",
-    "Radioactivity"
+    "Luminous intensity",
+    "Electric potential",
+    "Catalytic activity",
+    "Wave number"
    ],
    "answer": 1,
-   "explanation": "Lux is the SI unit of Illuminance.",
+   "explanation": "Volt is the SI unit of Electric potential.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
@@ -1532,12 +1532,12 @@
    "id": "physics-00102",
    "question": "Which instrument is used to measure Humidity?",
    "options": [
-    "Altimeter",
-    "Telescope",
-    "Hygrometer",
-    "Barometer"
+    "Tachometer",
+    "Spherometer",
+    "Spectrometer",
+    "Hygrometer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Hygrometer is used to measure Humidity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1545,281 +1545,41 @@
   },
   {
    "id": "physics-00103",
-   "question": "Which physical quantity is measured in Joule per Kelvin?",
+   "question": "Which physical quantity is measured in Steradian?",
    "options": [
-    "Magnetic flux",
     "Entropy",
-    "Radioactivity",
+    "Solid angle",
+    "Pressure",
     "Catalytic activity"
    ],
    "answer": 1,
-   "explanation": "Joule per Kelvin is the SI unit of Entropy.",
+   "explanation": "Steradian is the SI unit of Solid angle.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "physics-00104",
-   "question": "Spectrometer is used for which of the following purposes?",
+   "question": "Barometer is used for which of the following purposes?",
    "options": [
-    "Electric potential difference",
-    "Distance travelled",
-    "Properties of light",
-    "Viscosity of liquids"
+    "Atmospheric pressure",
+    "Hearing sensitivity",
+    "Heart electrical activity",
+    "Depth of the sea"
    ],
-   "answer": 2,
-   "explanation": "Spectrometer measures Properties of light.",
+   "answer": 0,
+   "explanation": "Barometer measures Atmospheric pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "physics-00105",
-   "question": "Which physical quantity is measured in Becquerel?",
-   "options": [
-    "Electric current",
-    "Radioactivity",
-    "Plane angle",
-    "Pressure"
-   ],
-   "answer": 1,
-   "explanation": "Becquerel is the SI unit of Radioactivity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00106",
-   "question": "Microscope is used for which of the following purposes?",
-   "options": [
-    "Blood pressure variations",
-    "Magnified view of tiny objects",
-    "Multiple physiological responses",
-    "Wind speed"
-   ],
-   "answer": 1,
-   "explanation": "Microscope measures Magnified view of tiny objects.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00107",
-   "question": "Which physical quantity is measured in Katal?",
-   "options": [
-    "Catalytic activity",
-    "Frequency",
-    "Viscosity (dynamic)",
-    "Electric charge"
-   ],
-   "answer": 0,
-   "explanation": "Katal is the SI unit of Catalytic activity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00108",
-   "question": "Odometer and Speedometer is used for which of the following purposes?",
-   "options": [
-    "Electric current",
-    "Altitude",
-    "Heart activity",
-    "Speed and distance"
-   ],
-   "answer": 3,
-   "explanation": "Odometer and Speedometer measures Speed and distance.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00109",
-   "question": "Which physical quantity is measured in Candela?",
-   "options": [
-    "Electrical resistance",
-    "Luminous intensity",
-    "Wave number",
-    "Mass"
-   ],
-   "answer": 1,
-   "explanation": "Candela is the SI unit of Luminous intensity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00110",
-   "question": "Fathometer is used for which of the following purposes?",
-   "options": [
-    "Speed of a vehicle",
-    "Multiple physiological responses",
-    "Water absorption by plants",
-    "Depth of the sea"
-   ],
-   "answer": 3,
-   "explanation": "Fathometer measures Depth of the sea.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00111",
-   "question": "Which physical quantity is measured in Ohm?",
-   "options": [
-    "Pressure",
-    "Catalytic activity",
-    "Magnetic flux",
-    "Electrical resistance"
-   ],
-   "answer": 3,
-   "explanation": "Ohm is the SI unit of Electrical resistance.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00112",
-   "question": "Endoscope is used for which of the following purposes?",
-   "options": [
-    "Internal body organs",
-    "Atmospheric pressure",
-    "High temperature",
-    "Earthquakes"
-   ],
-   "answer": 0,
-   "explanation": "Endoscope measures Internal body organs.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00113",
-   "question": "Which physical quantity is measured in Ampere?",
-   "options": [
-    "Viscosity (dynamic)",
-    "Inductance",
-    "Electric current",
-    "Pressure"
-   ],
-   "answer": 2,
-   "explanation": "Ampere is the SI unit of Electric current.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00114",
-   "question": "Hygrometer is used for which of the following purposes?",
-   "options": [
-    "Speed of a vehicle",
-    "Electric potential difference",
-    "Humidity",
-    "Heart electrical activity"
-   ],
-   "answer": 2,
-   "explanation": "Hygrometer measures Humidity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00115",
-   "question": "Which physical quantity is measured in Radian?",
-   "options": [
-    "Energy",
-    "Electric current",
-    "Plane angle",
-    "Entropy"
-   ],
-   "answer": 2,
-   "explanation": "Radian is the SI unit of Plane angle.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00116",
-   "question": "Lactometer is used for which of the following purposes?",
-   "options": [
-    "Objects above obstacles",
-    "Hearing sensitivity",
-    "Atmospheric pressure",
-    "Purity of milk"
-   ],
-   "answer": 3,
-   "explanation": "Lactometer measures Purity of milk.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00117",
-   "question": "Which physical quantity is measured in Volt?",
-   "options": [
-    "Electric potential",
-    "Viscosity (dynamic)",
-    "Catalytic activity",
-    "Time"
-   ],
-   "answer": 0,
-   "explanation": "Volt is the SI unit of Electric potential.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00118",
-   "question": "Anemometer is used for which of the following purposes?",
-   "options": [
-    "Electric current",
-    "Distance travelled",
-    "Humidity",
-    "Wind speed"
-   ],
-   "answer": 3,
-   "explanation": "Anemometer measures Wind speed.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00119",
-   "question": "Which physical quantity is measured in Watt?",
-   "options": [
-    "Electrical resistance",
-    "Power",
-    "Luminous flux",
-    "Energy"
-   ],
-   "answer": 1,
-   "explanation": "Watt is the SI unit of Power.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00120",
-   "question": "Spherometer is used for which of the following purposes?",
-   "options": [
-    "Curvature of surfaces",
-    "Distance travelled",
-    "Blood pressure",
-    "Electric potential difference"
-   ],
-   "answer": 0,
-   "explanation": "Spherometer measures Curvature of surfaces.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00121",
    "question": "Which physical quantity is measured in Lumen?",
    "options": [
-    "Mass",
-    "Radioactivity",
-    "Force",
+    "Frequency",
+    "Absorbed dose",
+    "Illuminance",
     "Luminous flux"
    ],
    "answer": 3,
@@ -1829,162 +1589,852 @@
    "source": "generated"
   },
   {
-   "id": "physics-00122",
-   "question": "Kymograph is used for which of the following purposes?",
+   "id": "physics-00106",
+   "question": "Telescope is used for which of the following purposes?",
    "options": [
-    "Depth of the sea",
-    "Atmospheric pressure",
-    "Blood pressure variations",
-    "Earthquakes"
+    "Heat change in reactions",
+    "Distant objects",
+    "High temperature",
+    "Depth of the sea"
    ],
-   "answer": 2,
-   "explanation": "Kymograph measures Blood pressure variations.",
+   "answer": 1,
+   "explanation": "Telescope measures Distant objects.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "physics-00123",
-   "question": "Which physical quantity is measured in Reciprocal metre?",
+   "id": "physics-00107",
+   "question": "Which physical quantity is measured in Lux?",
    "options": [
-    "Pressure",
-    "Temperature",
-    "Wave number",
-    "Length"
+    "Force",
+    "Illuminance",
+    "Absorbed dose",
+    "Electric current"
    ],
-   "answer": 2,
-   "explanation": "Reciprocal metre is the SI unit of Wave number.",
+   "answer": 1,
+   "explanation": "Lux is the SI unit of Illuminance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "physics-00124",
-   "question": "Speedometer is used for which of the following purposes?",
+   "id": "physics-00108",
+   "question": "Altimeter is used for which of the following purposes?",
    "options": [
+    "Altitude",
+    "Turbidity of liquid",
     "Humidity",
-    "Speed of a vehicle",
-    "Heat change in reactions",
     "Wind speed"
    ],
-   "answer": 1,
-   "explanation": "Speedometer measures Speed of a vehicle.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00125",
-   "question": "Which physical quantity is measured in Pascal?",
-   "options": [
-    "Luminous intensity",
-    "Length",
-    "Pressure",
-    "Mass"
-   ],
-   "answer": 2,
-   "explanation": "Pascal is the SI unit of Pressure.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00126",
-   "question": "Audiometer is used for which of the following purposes?",
-   "options": [
-    "Hearing sensitivity",
-    "Heart electrical activity",
-    "Electric current",
-    "Magnified view of tiny objects"
-   ],
    "answer": 0,
-   "explanation": "Audiometer measures Hearing sensitivity.",
+   "explanation": "Altimeter measures Altitude.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "physics-00127",
-   "question": "Which physical quantity is measured in Pascal second?",
+   "id": "physics-00109",
+   "question": "Which physical quantity is measured in Ampere?",
    "options": [
-    "Inductance",
-    "Energy",
-    "Viscosity (dynamic)",
-    "Electric charge"
-   ],
-   "answer": 2,
-   "explanation": "Pascal second is the SI unit of Viscosity (dynamic).",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00128",
-   "question": "Barometer is used for which of the following purposes?",
-   "options": [
-    "Turbidity of liquid",
-    "Electric current",
-    "Atmospheric pressure",
-    "Humidity"
-   ],
-   "answer": 2,
-   "explanation": "Barometer measures Atmospheric pressure.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00129",
-   "question": "Which physical quantity is measured in Hertz?",
-   "options": [
-    "Electric charge",
-    "Frequency",
-    "Radioactivity",
-    "Viscosity (dynamic)"
-   ],
-   "answer": 1,
-   "explanation": "Hertz is the SI unit of Frequency.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00130",
-   "question": "Radiometer is used for which of the following purposes?",
-   "options": [
-    "Depth of the sea",
-    "Rotational speed",
-    "Electric potential difference",
-    "Radiant energy"
+    "Temperature",
+    "Electrical resistance",
+    "Capacitance",
+    "Electric current"
    ],
    "answer": 3,
+   "explanation": "Ampere is the SI unit of Electric current.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00110",
+   "question": "Radiometer is used for which of the following purposes?",
+   "options": [
+    "Purity of milk",
+    "Radiant energy",
+    "Earthquakes",
+    "Speed of a vehicle"
+   ],
+   "answer": 1,
    "explanation": "Radiometer measures Radiant energy.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "physics-00131",
-   "question": "Which physical quantity is measured in Kelvin?",
+   "id": "physics-00111",
+   "question": "Which physical quantity is measured in Pascal?",
    "options": [
-    "Luminous intensity",
-    "Energy",
+    "Pressure",
     "Luminous flux",
-    "Temperature"
+    "Plane angle",
+    "Radioactivity"
+   ],
+   "answer": 0,
+   "explanation": "Pascal is the SI unit of Pressure.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00112",
+   "question": "Electrocardiogram machine is used for which of the following purposes?",
+   "options": [
+    "Heart electrical activity",
+    "Internal body organs",
+    "Atmospheric pressure",
+    "Plant growth"
+   ],
+   "answer": 0,
+   "explanation": "Electrocardiogram machine measures Heart electrical activity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00113",
+   "question": "Which physical quantity is measured in Newton?",
+   "options": [
+    "Electrical conductance",
+    "Luminous flux",
+    "Temperature",
+    "Force"
    ],
    "answer": 3,
-   "explanation": "Kelvin is the SI unit of Temperature.",
+   "explanation": "Newton is the SI unit of Force.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00114",
+   "question": "Spectrometer is used for which of the following purposes?",
+   "options": [
+    "Heart electrical activity",
+    "Properties of light",
+    "Radiant energy",
+    "Water absorption by plants"
+   ],
+   "answer": 1,
+   "explanation": "Spectrometer measures Properties of light.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00115",
+   "question": "Which physical quantity is measured in Gray?",
+   "options": [
+    "Absorbed dose",
+    "Electric charge",
+    "Capacitance",
+    "Magnetic flux density"
+   ],
+   "answer": 0,
+   "explanation": "Gray is the SI unit of Absorbed dose.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00116",
+   "question": "Voltmeter is used for which of the following purposes?",
+   "options": [
+    "Earthquakes",
+    "Electric potential difference",
+    "Internal body organs",
+    "Turbidity of liquid"
+   ],
+   "answer": 1,
+   "explanation": "Voltmeter measures Electric potential difference.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00117",
+   "question": "Which physical quantity is measured in Henry?",
+   "options": [
+    "Magnetic flux density",
+    "Force",
+    "Solid angle",
+    "Inductance"
+   ],
+   "answer": 3,
+   "explanation": "Henry is the SI unit of Inductance.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00118",
+   "question": "Stethoscope is used for which of the following purposes?",
+   "options": [
+    "Earthquakes",
+    "Altitude",
+    "One form of energy into another",
+    "Heartbeats"
+   ],
+   "answer": 3,
+   "explanation": "Stethoscope measures Heartbeats.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00119",
+   "question": "Which physical quantity is measured in Katal?",
+   "options": [
+    "Catalytic activity",
+    "Viscosity (dynamic)",
+    "Electrical resistance",
+    "Time"
+   ],
+   "answer": 0,
+   "explanation": "Katal is the SI unit of Catalytic activity.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00120",
+   "question": "Chronometer is used for which of the following purposes?",
+   "options": [
+    "Purity of milk",
+    "One form of energy into another",
+    "Time accurately",
+    "Altitude"
+   ],
+   "answer": 2,
+   "explanation": "Chronometer measures Time accurately.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00121",
+   "question": "Which physical quantity is measured in Joule per Kelvin?",
+   "options": [
+    "Pressure",
+    "Entropy",
+    "Viscosity (dynamic)",
+    "Electrical conductance"
+   ],
+   "answer": 1,
+   "explanation": "Joule per Kelvin is the SI unit of Entropy.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00122",
+   "question": "Speedometer is used for which of the following purposes?",
+   "options": [
+    "Speed of a vehicle",
+    "Humidity",
+    "Distance travelled",
+    "Small electric currents"
+   ],
+   "answer": 0,
+   "explanation": "Speedometer measures Speed of a vehicle.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00123",
+   "question": "Which physical quantity is measured in Hertz?",
+   "options": [
+    "Frequency",
+    "Time",
+    "Magnetic flux",
+    "Electrical conductance"
+   ],
+   "answer": 0,
+   "explanation": "Hertz is the SI unit of Frequency.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00124",
+   "question": "Potometer is used for which of the following purposes?",
+   "options": [
+    "Ionising radiation",
+    "Water absorption by plants",
+    "Gas pressure",
+    "Small electric currents"
+   ],
+   "answer": 1,
+   "explanation": "Potometer measures Water absorption by plants.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00125",
+   "question": "Which physical quantity is measured in Joule?",
+   "options": [
+    "Electrical resistance",
+    "Energy",
+    "Magnetic flux density",
+    "Viscosity (dynamic)"
+   ],
+   "answer": 1,
+   "explanation": "Joule is the SI unit of Energy.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00126",
+   "question": "Manometer is used for which of the following purposes?",
+   "options": [
+    "Heartbeats",
+    "Rotational speed",
+    "Temperature",
+    "Gas pressure"
+   ],
+   "answer": 3,
+   "explanation": "Manometer measures Gas pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00127",
+   "question": "Which physical quantity is measured in Metre?",
+   "options": [
+    "Magnetic flux density",
+    "Solid angle",
+    "Length",
+    "Magnetic flux"
+   ],
+   "answer": 2,
+   "explanation": "Metre is the SI unit of Length.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00128",
+   "question": "Tachometer is used for which of the following purposes?",
+   "options": [
+    "Ionising radiation",
+    "Objects above obstacles",
+    "Internal body organs",
+    "Rotational speed"
+   ],
+   "answer": 3,
+   "explanation": "Tachometer measures Rotational speed.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00129",
+   "question": "Which physical quantity is measured in Second?",
+   "options": [
+    "Luminous intensity",
+    "Time",
+    "Magnetic flux",
+    "Length"
+   ],
+   "answer": 1,
+   "explanation": "Second is the SI unit of Time.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00130",
+   "question": "Periscope is used for which of the following purposes?",
+   "options": [
+    "Speed of a vehicle",
+    "Objects above obstacles",
+    "Small electric currents",
+    "Distance travelled"
+   ],
+   "answer": 1,
+   "explanation": "Periscope measures Objects above obstacles.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00131",
+   "question": "Which physical quantity is measured in Becquerel?",
+   "options": [
+    "Electric charge",
+    "Frequency",
+    "Radioactivity",
+    "Magnetic flux"
+   ],
+   "answer": 2,
+   "explanation": "Becquerel is the SI unit of Radioactivity.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "physics-00132",
+   "question": "Geiger counter is used for which of the following purposes?",
+   "options": [
+    "Heart activity",
+    "Curvature of surfaces",
+    "One form of energy into another",
+    "Ionising radiation"
+   ],
+   "answer": 3,
+   "explanation": "Geiger counter measures Ionising radiation.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00133",
+   "question": "Which physical quantity is measured in Watt?",
+   "options": [
+    "Magnetic flux density",
+    "Energy",
+    "Power",
+    "Time"
+   ],
+   "answer": 2,
+   "explanation": "Watt is the SI unit of Power.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00134",
+   "question": "Hygroscope is used for which of the following purposes?",
+   "options": [
+    "Objects above obstacles",
+    "Humidity",
+    "Electric potential difference",
+    "Heart electrical activity"
+   ],
+   "answer": 1,
+   "explanation": "Hygroscope measures Humidity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00135",
+   "question": "Which physical quantity is measured in Pascal second?",
+   "options": [
+    "Electric potential",
+    "Viscosity (dynamic)",
+    "Entropy",
+    "Plane angle"
+   ],
+   "answer": 1,
+   "explanation": "Pascal second is the SI unit of Viscosity (dynamic).",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00136",
+   "question": "Cardiograph is used for which of the following purposes?",
+   "options": [
+    "Earthquakes",
+    "Speed of a vehicle",
+    "Heart activity",
+    "Humidity"
+   ],
+   "answer": 2,
+   "explanation": "Cardiograph measures Heart activity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00137",
+   "question": "Which physical quantity is measured in Candela?",
+   "options": [
+    "Entropy",
+    "Illuminance",
+    "Luminous intensity",
+    "Electric charge"
+   ],
+   "answer": 2,
+   "explanation": "Candela is the SI unit of Luminous intensity.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00138",
+   "question": "Seismograph is used for which of the following purposes?",
+   "options": [
+    "High temperature",
+    "Plant growth",
+    "Earthquakes",
+    "Heart activity"
+   ],
+   "answer": 2,
+   "explanation": "Seismograph measures Earthquakes.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00139",
+   "question": "Which physical quantity is measured in Kilogram?",
+   "options": [
+    "Pressure",
+    "Magnetic flux density",
+    "Electric current",
+    "Mass"
+   ],
+   "answer": 3,
+   "explanation": "Kilogram is the SI unit of Mass.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00140",
+   "question": "Anemometer is used for which of the following purposes?",
+   "options": [
+    "Wind speed",
+    "Internal body organs",
+    "Heartbeats",
+    "Objects above obstacles"
+   ],
+   "answer": 0,
+   "explanation": "Anemometer measures Wind speed.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00141",
+   "question": "Which physical quantity is measured in Farad?",
+   "options": [
+    "Temperature",
+    "Electric current",
+    "Length",
+    "Capacitance"
+   ],
+   "answer": 3,
+   "explanation": "Farad is the SI unit of Capacitance.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00142",
+   "question": "Transducer is used for which of the following purposes?",
+   "options": [
+    "Blood pressure variations",
+    "Rotational speed",
+    "Water absorption by plants",
+    "One form of energy into another"
+   ],
+   "answer": 3,
+   "explanation": "Transducer measures One form of energy into another.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00143",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Magnetic flux - Pascal second",
+    "Magnetic flux - Farad",
+    "Magnetic flux - Henry",
+    "Magnetic flux - Weber"
+   ],
+   "answer": 3,
+   "explanation": "Only Magnetic flux - Weber is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00144",
+   "question": "Kymograph is used for which of the following purposes?",
+   "options": [
+    "Humidity",
+    "Blood pressure variations",
+    "Heart activity",
+    "Curvature of surfaces"
+   ],
+   "answer": 1,
+   "explanation": "Kymograph measures Blood pressure variations.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00145",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Magnetic flux - Tesla",
+    "Magnetic flux - Siemens",
+    "Magnetic flux - Weber",
+    "Magnetic flux - Becquerel"
+   ],
+   "answer": 2,
+   "explanation": "Only Magnetic flux - Weber is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00146",
+   "question": "Spherometer is used for which of the following purposes?",
+   "options": [
+    "Gas pressure",
+    "Plant growth",
+    "Altitude",
+    "Curvature of surfaces"
+   ],
+   "answer": 3,
+   "explanation": "Spherometer measures Curvature of surfaces.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00147",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Solid angle - Lumen",
+    "Solid angle - Kelvin",
+    "Solid angle - Steradian",
+    "Solid angle - Siemens"
+   ],
+   "answer": 2,
+   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00148",
+   "question": "Microscope is used for which of the following purposes?",
+   "options": [
+    "Temperature",
+    "Electric current",
+    "Magnified view of tiny objects",
+    "Viscosity of liquids"
+   ],
+   "answer": 2,
+   "explanation": "Microscope measures Magnified view of tiny objects.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00149",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Solid angle - Volt",
+    "Solid angle - Steradian",
+    "Solid angle - Becquerel",
+    "Solid angle - Radian"
+   ],
+   "answer": 1,
+   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00150",
+   "question": "Polygraph is used for which of the following purposes?",
+   "options": [
+    "Objects above obstacles",
+    "Multiple physiological responses",
+    "Internal body organs",
+    "Small electric currents"
+   ],
+   "answer": 1,
+   "explanation": "Polygraph measures Multiple physiological responses.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00151",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Capacitance - Gray",
+    "Capacitance - Candela",
+    "Capacitance - Farad",
+    "Capacitance - Coulomb"
+   ],
+   "answer": 2,
+   "explanation": "Only Capacitance - Farad is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00152",
+   "question": "Hygrometer is used for which of the following purposes?",
+   "options": [
+    "Humidity",
+    "Electric current",
+    "Electric potential difference",
+    "Internal body organs"
+   ],
+   "answer": 0,
+   "explanation": "Hygrometer measures Humidity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00153",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Capacitance - Siemens",
+    "Capacitance - Farad",
+    "Capacitance - Ampere",
+    "Capacitance - Lumen"
+   ],
+   "answer": 1,
+   "explanation": "Only Capacitance - Farad is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00154",
+   "question": "Odometer and Speedometer is used for which of the following purposes?",
+   "options": [
+    "Blood pressure",
+    "Speed of a vehicle",
+    "Small electric currents",
+    "Speed and distance"
+   ],
+   "answer": 3,
+   "explanation": "Odometer and Speedometer measures Speed and distance.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00155",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Power - Watt",
+    "Power - Lux",
+    "Power - Hertz",
+    "Power - Second"
+   ],
+   "answer": 0,
+   "explanation": "Only Power - Watt is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00156",
+   "question": "Calorimeter is used for which of the following purposes?",
+   "options": [
+    "Heat change in reactions",
+    "Electric current",
+    "Time accurately",
+    "Plant growth"
+   ],
+   "answer": 0,
+   "explanation": "Calorimeter measures Heat change in reactions.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00157",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Power - Lux",
+    "Power - Katal",
+    "Power - Mole",
+    "Power - Watt"
+   ],
+   "answer": 3,
+   "explanation": "Only Power - Watt is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00158",
+   "question": "Pyrometer is used for which of the following purposes?",
+   "options": [
+    "Heat change in reactions",
+    "High temperature",
+    "Speed of a vehicle",
+    "Time accurately"
+   ],
+   "answer": 1,
+   "explanation": "Pyrometer measures High temperature.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00159",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electrical conductance - Weber",
+    "Electrical conductance - Siemens",
+    "Electrical conductance - Ohm",
+    "Electrical conductance - Tesla"
+   ],
+   "answer": 1,
+   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00160",
+   "question": "Odometer is used for which of the following purposes?",
+   "options": [
+    "Distance travelled",
+    "Blood pressure variations",
+    "Water absorption by plants",
+    "Humidity"
+   ],
+   "answer": 0,
+   "explanation": "Odometer measures Distance travelled.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00161",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electrical conductance - Candela",
+    "Electrical conductance - Pascal",
+    "Electrical conductance - Hertz",
+    "Electrical conductance - Siemens"
+   ],
+   "answer": 3,
+   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00162",
    "question": "Viscometer is used for which of the following purposes?",
    "options": [
-    "Radiant energy",
-    "Distant objects",
-    "Atmospheric pressure",
+    "Electric potential difference",
+    "Purity of milk",
+    "Multiple physiological responses",
     "Viscosity of liquids"
    ],
    "answer": 3,
@@ -1994,178 +2444,28 @@
    "source": "generated"
   },
   {
-   "id": "physics-00133",
-   "question": "Which physical quantity is measured in Tesla?",
-   "options": [
-    "Magnetic flux density",
-    "Illuminance",
-    "Temperature",
-    "Length"
-   ],
-   "answer": 0,
-   "explanation": "Tesla is the SI unit of Magnetic flux density.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00134",
-   "question": "Ammeter is used for which of the following purposes?",
-   "options": [
-    "Wind speed",
-    "Speed and distance",
-    "Radiant energy",
-    "Electric current"
-   ],
-   "answer": 3,
-   "explanation": "Ammeter measures Electric current.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00135",
-   "question": "Which physical quantity is measured in Weber?",
-   "options": [
-    "Mass",
-    "Inductance",
-    "Electric charge",
-    "Magnetic flux"
-   ],
-   "answer": 3,
-   "explanation": "Weber is the SI unit of Magnetic flux.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00136",
-   "question": "Galvanometer is used for which of the following purposes?",
-   "options": [
-    "One form of energy into another",
-    "Ionising radiation",
-    "Hearing sensitivity",
-    "Small electric currents"
-   ],
-   "answer": 3,
-   "explanation": "Galvanometer measures Small electric currents.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00137",
-   "question": "Which physical quantity is measured in Coulomb?",
-   "options": [
-    "Electric charge",
-    "Mass",
-    "Illuminance",
-    "Energy"
-   ],
-   "answer": 0,
-   "explanation": "Coulomb is the SI unit of Electric charge.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00138",
-   "question": "Voltmeter is used for which of the following purposes?",
-   "options": [
-    "Internal body organs",
-    "Heat change in reactions",
-    "Electric potential difference",
-    "Magnified view of tiny objects"
-   ],
-   "answer": 2,
-   "explanation": "Voltmeter measures Electric potential difference.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00139",
-   "question": "Which physical quantity is measured in Newton?",
-   "options": [
-    "Wave number",
-    "Time",
-    "Force",
-    "Solid angle"
-   ],
-   "answer": 2,
-   "explanation": "Newton is the SI unit of Force.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00140",
-   "question": "Electrocardiogram machine is used for which of the following purposes?",
-   "options": [
-    "Multiple physiological responses",
-    "Heart electrical activity",
-    "Humidity",
-    "Distance travelled"
-   ],
-   "answer": 1,
-   "explanation": "Electrocardiogram machine measures Heart electrical activity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00141",
-   "question": "Which physical quantity is measured in Mole?",
-   "options": [
-    "Entropy",
-    "Amount of substance",
-    "Solid angle",
-    "Electric potential"
-   ],
-   "answer": 1,
-   "explanation": "Mole is the SI unit of Amount of substance.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00142",
-   "question": "Cardiograph is used for which of the following purposes?",
-   "options": [
-    "Properties of light",
-    "Distant objects",
-    "Heart activity",
-    "Blood pressure"
-   ],
-   "answer": 2,
-   "explanation": "Cardiograph measures Heart activity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00143",
+   "id": "physics-00163",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electrical resistance - Lumen",
-    "Electrical resistance - Coulomb",
-    "Electrical resistance - Farad",
-    "Electrical resistance - Ohm"
+    "Force - Kilogram",
+    "Force - Newton",
+    "Force - Pascal",
+    "Force - Pascal second"
    ],
-   "answer": 3,
-   "explanation": "Only Electrical resistance - Ohm is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Force - Newton is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "physics-00144",
+   "id": "physics-00164",
    "question": "Thermometer is used for which of the following purposes?",
    "options": [
-    "Earthquakes",
-    "Heartbeats",
+    "Hearing sensitivity",
+    "Blood pressure",
     "Temperature",
-    "Humidity"
+    "Heart electrical activity"
    ],
    "answer": 2,
    "explanation": "Thermometer measures Temperature.",
@@ -2174,117 +2474,87 @@
    "source": "generated"
   },
   {
-   "id": "physics-00145",
+   "id": "physics-00165",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electrical resistance - Coulomb",
-    "Electrical resistance - Lux",
-    "Electrical resistance - Ohm",
-    "Electrical resistance - Second"
-   ],
-   "answer": 2,
-   "explanation": "Only Electrical resistance - Ohm is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00146",
-   "question": "Calorimeter is used for which of the following purposes?",
-   "options": [
-    "Heart electrical activity",
-    "Heat change in reactions",
-    "Time accurately",
-    "Blood pressure"
-   ],
-   "answer": 1,
-   "explanation": "Calorimeter measures Heat change in reactions.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00147",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Luminous intensity - Newton",
-    "Luminous intensity - Candela",
-    "Luminous intensity - Katal",
-    "Luminous intensity - Lux"
-   ],
-   "answer": 1,
-   "explanation": "Only Luminous intensity - Candela is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00148",
-   "question": "Odometer is used for which of the following purposes?",
-   "options": [
-    "Distance travelled",
-    "Curvature of surfaces",
-    "Internal body organs",
-    "Multiple physiological responses"
+    "Force - Newton",
+    "Force - Ohm",
+    "Force - Henry",
+    "Force - Ampere"
    ],
    "answer": 0,
-   "explanation": "Odometer measures Distance travelled.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00149",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Luminous intensity - Tesla",
-    "Luminous intensity - Candela",
-    "Luminous intensity - Ohm",
-    "Luminous intensity - Gray"
-   ],
-   "answer": 1,
-   "explanation": "Only Luminous intensity - Candela is correctly matched.",
+   "explanation": "Only Force - Newton is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "physics-00150",
-   "question": "Hygroscope is used for which of the following purposes?",
+   "id": "physics-00166",
+   "question": "Ammeter is used for which of the following purposes?",
    "options": [
     "Speed of a vehicle",
-    "Time accurately",
-    "Gas pressure",
-    "Humidity"
+    "Blood pressure",
+    "Electric current",
+    "Purity of milk"
    ],
-   "answer": 3,
-   "explanation": "Hygroscope measures Humidity.",
+   "answer": 2,
+   "explanation": "Ammeter measures Electric current.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "physics-00151",
+   "id": "physics-00167",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric charge - Candela",
-    "Electric charge - Hertz",
-    "Electric charge - Coulomb",
-    "Electric charge - Kelvin"
+    "Absorbed dose - Gray",
+    "Absorbed dose - Joule",
+    "Absorbed dose - Pascal",
+    "Absorbed dose - Reciprocal metre"
    ],
-   "answer": 2,
-   "explanation": "Only Electric charge - Coulomb is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Absorbed dose - Gray is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "physics-00152",
+   "id": "physics-00168",
+   "question": "Sphygmomanometer is used for which of the following purposes?",
+   "options": [
+    "Ionising radiation",
+    "Water absorption by plants",
+    "Blood pressure",
+    "Radiant energy"
+   ],
+   "answer": 2,
+   "explanation": "Sphygmomanometer measures Blood pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00169",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Absorbed dose - Ampere",
+    "Absorbed dose - Coulomb",
+    "Absorbed dose - Hertz",
+    "Absorbed dose - Gray"
+   ],
+   "answer": 3,
+   "explanation": "Only Absorbed dose - Gray is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00170",
    "question": "Crescograph is used for which of the following purposes?",
    "options": [
     "Blood pressure variations",
-    "Multiple physiological responses",
-    "Electric potential difference",
+    "Internal body organs",
+    "Viscosity of liquids",
     "Plant growth"
    ],
    "answer": 3,
@@ -2294,301 +2564,31 @@
    "source": "generated"
   },
   {
-   "id": "physics-00153",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Electric charge - Coulomb",
-    "Electric charge - Kilogram",
-    "Electric charge - Pascal second",
-    "Electric charge - Metre"
-   ],
-   "answer": 0,
-   "explanation": "Only Electric charge - Coulomb is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00154",
-   "question": "Transducer is used for which of the following purposes?",
-   "options": [
-    "One form of energy into another",
-    "Small electric currents",
-    "Electric potential difference",
-    "Heart electrical activity"
-   ],
-   "answer": 0,
-   "explanation": "Transducer measures One form of energy into another.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00155",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Illuminance - Ampere",
-    "Illuminance - Lux",
-    "Illuminance - Farad",
-    "Illuminance - Henry"
-   ],
-   "answer": 1,
-   "explanation": "Only Illuminance - Lux is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00156",
-   "question": "Tachometer is used for which of the following purposes?",
-   "options": [
-    "Rotational speed",
-    "Purity of milk",
-    "Blood pressure",
-    "Humidity"
-   ],
-   "answer": 0,
-   "explanation": "Tachometer measures Rotational speed.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00157",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Illuminance - Katal",
-    "Illuminance - Joule",
-    "Illuminance - Reciprocal metre",
-    "Illuminance - Lux"
-   ],
-   "answer": 3,
-   "explanation": "Only Illuminance - Lux is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00158",
-   "question": "Stethoscope is used for which of the following purposes?",
-   "options": [
-    "Heartbeats",
-    "Gas pressure",
-    "Humidity",
-    "Heart activity"
-   ],
-   "answer": 0,
-   "explanation": "Stethoscope measures Heartbeats.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00159",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Amount of substance - Hertz",
-    "Amount of substance - Mole",
-    "Amount of substance - Ampere",
-    "Amount of substance - Kelvin"
-   ],
-   "answer": 1,
-   "explanation": "Only Amount of substance - Mole is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00160",
-   "question": "Seismograph is used for which of the following purposes?",
-   "options": [
-    "Radiant energy",
-    "Electric potential difference",
-    "Viscosity of liquids",
-    "Earthquakes"
-   ],
-   "answer": 3,
-   "explanation": "Seismograph measures Earthquakes.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00161",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Amount of substance - Mole",
-    "Amount of substance - Metre",
-    "Amount of substance - Farad",
-    "Amount of substance - Candela"
-   ],
-   "answer": 0,
-   "explanation": "Only Amount of substance - Mole is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00162",
-   "question": "Telescope is used for which of the following purposes?",
-   "options": [
-    "Blood pressure variations",
-    "Distant objects",
-    "Purity of milk",
-    "Multiple physiological responses"
-   ],
-   "answer": 1,
-   "explanation": "Telescope measures Distant objects.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00163",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Plane angle - Radian",
-    "Plane angle - Second",
-    "Plane angle - Farad",
-    "Plane angle - Gray"
-   ],
-   "answer": 0,
-   "explanation": "Only Plane angle - Radian is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00164",
-   "question": "Geiger counter is used for which of the following purposes?",
-   "options": [
-    "Ionising radiation",
-    "Earthquakes",
-    "Heart electrical activity",
-    "Time accurately"
-   ],
-   "answer": 0,
-   "explanation": "Geiger counter measures Ionising radiation.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00165",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Plane angle - Steradian",
-    "Plane angle - Hertz",
-    "Plane angle - Ampere",
-    "Plane angle - Radian"
-   ],
-   "answer": 3,
-   "explanation": "Only Plane angle - Radian is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00166",
-   "question": "Nephelometer is used for which of the following purposes?",
-   "options": [
-    "Earthquakes",
-    "Small electric currents",
-    "Turbidity of liquid",
-    "Humidity"
-   ],
-   "answer": 2,
-   "explanation": "Nephelometer measures Turbidity of liquid.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00167",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Inductance - Kilogram",
-    "Inductance - Hertz",
-    "Inductance - Henry",
-    "Inductance - Watt"
-   ],
-   "answer": 2,
-   "explanation": "Only Inductance - Henry is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00168",
-   "question": "Chronometer is used for which of the following purposes?",
-   "options": [
-    "Heartbeats",
-    "Hearing sensitivity",
-    "Blood pressure variations",
-    "Time accurately"
-   ],
-   "answer": 3,
-   "explanation": "Chronometer measures Time accurately.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00169",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Inductance - Coulomb",
-    "Inductance - Lumen",
-    "Inductance - Hertz",
-    "Inductance - Henry"
-   ],
-   "answer": 3,
-   "explanation": "Only Inductance - Henry is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00170",
-   "question": "Pyrometer is used for which of the following purposes?",
-   "options": [
-    "Heartbeats",
-    "Humidity",
-    "Objects above obstacles",
-    "High temperature"
-   ],
-   "answer": 3,
-   "explanation": "Pyrometer measures High temperature.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "physics-00171",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Frequency - Hertz",
-    "Frequency - Becquerel",
-    "Frequency - Lux",
-    "Frequency - Kelvin"
+    "Electric current - Steradian",
+    "Electric current - Farad",
+    "Electric current - Ampere",
+    "Electric current - Joule per Kelvin"
    ],
-   "answer": 0,
-   "explanation": "Only Frequency - Hertz is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Electric current - Ampere is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00172",
-   "question": "Sphygmomanometer is used for which of the following purposes?",
+   "question": "Endoscope is used for which of the following purposes?",
    "options": [
-    "Blood pressure",
-    "Plant growth",
-    "Humidity",
-    "Distant objects"
+    "Internal body organs",
+    "Electric current",
+    "Temperature",
+    "Gas pressure"
    ],
    "answer": 0,
-   "explanation": "Sphygmomanometer measures Blood pressure.",
+   "explanation": "Endoscope measures Internal body organs.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2597,28 +2597,28 @@
    "id": "physics-00173",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Frequency - Metre",
-    "Frequency - Ampere",
-    "Frequency - Hertz",
-    "Frequency - Kelvin"
+    "Electric current - Second",
+    "Electric current - Kelvin",
+    "Electric current - Ampere",
+    "Electric current - Joule per Kelvin"
    ],
    "answer": 2,
-   "explanation": "Only Frequency - Hertz is correctly matched.",
+   "explanation": "Only Electric current - Ampere is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00174",
-   "question": "Periscope is used for which of the following purposes?",
+   "question": "Audiometer is used for which of the following purposes?",
    "options": [
-    "Objects above obstacles",
-    "Speed and distance",
-    "Depth of the sea",
-    "Temperature"
+    "Heart activity",
+    "Earthquakes",
+    "Magnified view of tiny objects",
+    "Hearing sensitivity"
    ],
-   "answer": 0,
-   "explanation": "Periscope measures Objects above obstacles.",
+   "answer": 3,
+   "explanation": "Audiometer measures Hearing sensitivity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2627,28 +2627,28 @@
    "id": "physics-00175",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Mass - Pascal second",
-    "Mass - Siemens",
-    "Mass - Second",
-    "Mass - Kilogram"
+    "Length - Becquerel",
+    "Length - Ampere",
+    "Length - Metre",
+    "Length - Reciprocal metre"
    ],
-   "answer": 3,
-   "explanation": "Only Mass - Kilogram is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Length - Metre is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00176",
-   "question": "Altimeter is used for which of the following purposes?",
+   "question": "Lactometer is used for which of the following purposes?",
    "options": [
+    "Internal body organs",
     "Plant growth",
-    "Objects above obstacles",
-    "Altitude",
-    "Viscosity of liquids"
+    "Purity of milk",
+    "Water absorption by plants"
    ],
    "answer": 2,
-   "explanation": "Altimeter measures Altitude.",
+   "explanation": "Lactometer measures Purity of milk.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2657,28 +2657,28 @@
    "id": "physics-00177",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Mass - Kilogram",
-    "Mass - Katal",
-    "Mass - Metre",
-    "Mass - Steradian"
+    "Length - Henry",
+    "Length - Steradian",
+    "Length - Metre",
+    "Length - Watt"
    ],
-   "answer": 0,
-   "explanation": "Only Mass - Kilogram is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Length - Metre is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00178",
-   "question": "Potometer is used for which of the following purposes?",
+   "question": "Nephelometer is used for which of the following purposes?",
    "options": [
-    "Rotational speed",
-    "Properties of light",
-    "Water absorption by plants",
-    "Hearing sensitivity"
+    "Electric current",
+    "Turbidity of liquid",
+    "Humidity",
+    "Heart activity"
    ],
-   "answer": 2,
-   "explanation": "Potometer measures Water absorption by plants.",
+   "answer": 1,
+   "explanation": "Nephelometer measures Turbidity of liquid.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2687,28 +2687,28 @@
    "id": "physics-00179",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Capacitance - Coulomb",
-    "Capacitance - Farad",
-    "Capacitance - Joule per Kelvin",
-    "Capacitance - Mole"
+    "Catalytic activity - Katal",
+    "Catalytic activity - Hertz",
+    "Catalytic activity - Kilogram",
+    "Catalytic activity - Pascal"
    ],
-   "answer": 1,
-   "explanation": "Only Capacitance - Farad is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Catalytic activity - Katal is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00180",
-   "question": "Manometer is used for which of the following purposes?",
+   "question": "Fathometer is used for which of the following purposes?",
    "options": [
-    "Magnified view of tiny objects",
-    "Gas pressure",
-    "Atmospheric pressure",
-    "Properties of light"
+    "Altitude",
+    "Rotational speed",
+    "Wind speed",
+    "Depth of the sea"
    ],
-   "answer": 1,
-   "explanation": "Manometer measures Gas pressure.",
+   "answer": 3,
+   "explanation": "Fathometer measures Depth of the sea.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2717,28 +2717,28 @@
    "id": "physics-00181",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Capacitance - Coulomb",
-    "Capacitance - Second",
-    "Capacitance - Pascal second",
-    "Capacitance - Farad"
+    "Catalytic activity - Becquerel",
+    "Catalytic activity - Lux",
+    "Catalytic activity - Tesla",
+    "Catalytic activity - Katal"
    ],
    "answer": 3,
-   "explanation": "Only Capacitance - Farad is correctly matched.",
+   "explanation": "Only Catalytic activity - Katal is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00182",
-   "question": "Polygraph is used for which of the following purposes?",
+   "question": "Galvanometer is used for which of the following purposes?",
    "options": [
+    "Viscosity of liquids",
+    "Time accurately",
     "Small electric currents",
-    "Humidity",
-    "Multiple physiological responses",
-    "Atmospheric pressure"
+    "Turbidity of liquid"
    ],
    "answer": 2,
-   "explanation": "Polygraph measures Multiple physiological responses.",
+   "explanation": "Galvanometer measures Small electric currents.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
@@ -2747,13 +2747,13 @@
    "id": "physics-00183",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Force - Second",
-    "Force - Weber",
-    "Force - Newton",
-    "Force - Ohm"
+    "Time - Kelvin",
+    "Time - Volt",
+    "Time - Second",
+    "Time - Ampere"
    ],
    "answer": 2,
-   "explanation": "Only Force - Newton is correctly matched.",
+   "explanation": "Only Time - Second is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2762,13 +2762,13 @@
    "id": "physics-00184",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Viscometer - Radiant energy",
-    "Viscometer - Distant objects",
-    "Viscometer - Gas pressure",
-    "Viscometer - Viscosity of liquids"
+    "Manometer - Atmospheric pressure",
+    "Manometer - Gas pressure",
+    "Manometer - Hearing sensitivity",
+    "Manometer - Heart electrical activity"
    ],
-   "answer": 3,
-   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Manometer - Gas pressure is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2777,13 +2777,13 @@
    "id": "physics-00185",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Force - Newton",
-    "Force - Kelvin",
-    "Force - Ohm",
-    "Force - Candela"
+    "Time - Farad",
+    "Time - Second",
+    "Time - Becquerel",
+    "Time - Pascal second"
    ],
-   "answer": 0,
-   "explanation": "Only Force - Newton is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Time - Second is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2792,13 +2792,13 @@
    "id": "physics-00186",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Viscometer - Viscosity of liquids",
-    "Viscometer - Curvature of surfaces",
-    "Viscometer - Radiant energy",
-    "Viscometer - Time accurately"
+    "Manometer - One form of energy into another",
+    "Manometer - Heartbeats",
+    "Manometer - Gas pressure",
+    "Manometer - Wind speed"
    ],
-   "answer": 0,
-   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Manometer - Gas pressure is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2807,13 +2807,13 @@
    "id": "physics-00187",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric current - Weber",
-    "Electric current - Ohm",
-    "Electric current - Ampere",
-    "Electric current - Newton"
+    "Electric charge - Metre",
+    "Electric charge - Gray",
+    "Electric charge - Coulomb",
+    "Electric charge - Katal"
    ],
    "answer": 2,
-   "explanation": "Only Electric current - Ampere is correctly matched.",
+   "explanation": "Only Electric charge - Coulomb is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2822,13 +2822,13 @@
    "id": "physics-00188",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Manometer - Gas pressure",
-    "Manometer - Radiant energy",
-    "Manometer - Rotational speed",
-    "Manometer - Humidity"
+    "Spectrometer - Multiple physiological responses",
+    "Spectrometer - Magnified view of tiny objects",
+    "Spectrometer - Properties of light",
+    "Spectrometer - Humidity"
    ],
-   "answer": 0,
-   "explanation": "Only Manometer - Gas pressure is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2837,13 +2837,13 @@
    "id": "physics-00189",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric current - Second",
-    "Electric current - Pascal",
-    "Electric current - Ampere",
-    "Electric current - Candela"
+    "Electric charge - Farad",
+    "Electric charge - Henry",
+    "Electric charge - Coulomb",
+    "Electric charge - Joule per Kelvin"
    ],
    "answer": 2,
-   "explanation": "Only Electric current - Ampere is correctly matched.",
+   "explanation": "Only Electric charge - Coulomb is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2852,13 +2852,13 @@
    "id": "physics-00190",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Manometer - Objects above obstacles",
-    "Manometer - Curvature of surfaces",
-    "Manometer - Gas pressure",
-    "Manometer - Water absorption by plants"
+    "Spectrometer - Rotational speed",
+    "Spectrometer - Properties of light",
+    "Spectrometer - Curvature of surfaces",
+    "Spectrometer - Heat change in reactions"
    ],
-   "answer": 2,
-   "explanation": "Only Manometer - Gas pressure is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2867,13 +2867,13 @@
    "id": "physics-00191",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Luminous flux - Farad",
-    "Luminous flux - Ampere",
-    "Luminous flux - Lumen",
-    "Luminous flux - Candela"
+    "Illuminance - Second",
+    "Illuminance - Tesla",
+    "Illuminance - Lux",
+    "Illuminance - Pascal second"
    ],
    "answer": 2,
-   "explanation": "Only Luminous flux - Lumen is correctly matched.",
+   "explanation": "Only Illuminance - Lux is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2882,13 +2882,13 @@
    "id": "physics-00192",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Nephelometer - Heart activity",
-    "Nephelometer - Objects above obstacles",
-    "Nephelometer - Turbidity of liquid",
-    "Nephelometer - Water absorption by plants"
+    "Microscope - Depth of the sea",
+    "Microscope - Temperature",
+    "Microscope - Magnified view of tiny objects",
+    "Microscope - Blood pressure"
    ],
    "answer": 2,
-   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
+   "explanation": "Only Microscope - Magnified view of tiny objects is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2897,13 +2897,13 @@
    "id": "physics-00193",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Luminous flux - Lumen",
-    "Luminous flux - Ampere",
-    "Luminous flux - Candela",
-    "Luminous flux - Siemens"
+    "Illuminance - Second",
+    "Illuminance - Lux",
+    "Illuminance - Ohm",
+    "Illuminance - Volt"
    ],
-   "answer": 0,
-   "explanation": "Only Luminous flux - Lumen is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Illuminance - Lux is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2912,13 +2912,13 @@
    "id": "physics-00194",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Nephelometer - Plant growth",
-    "Nephelometer - Humidity",
-    "Nephelometer - Turbidity of liquid",
-    "Nephelometer - One form of energy into another"
+    "Microscope - Magnified view of tiny objects",
+    "Microscope - Heart activity",
+    "Microscope - Speed and distance",
+    "Microscope - Water absorption by plants"
    ],
-   "answer": 2,
-   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Microscope - Magnified view of tiny objects is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2927,13 +2927,13 @@
    "id": "physics-00195",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Length - Katal",
-    "Length - Henry",
-    "Length - Joule",
-    "Length - Metre"
+    "Temperature - Reciprocal metre",
+    "Temperature - Farad",
+    "Temperature - Candela",
+    "Temperature - Kelvin"
    ],
    "answer": 3,
-   "explanation": "Only Length - Metre is correctly matched.",
+   "explanation": "Only Temperature - Kelvin is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2942,13 +2942,13 @@
    "id": "physics-00196",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Sphygmomanometer - Blood pressure",
-    "Sphygmomanometer - Blood pressure variations",
-    "Sphygmomanometer - Water absorption by plants",
-    "Sphygmomanometer - Heart electrical activity"
+    "Barometer - Purity of milk",
+    "Barometer - Atmospheric pressure",
+    "Barometer - Objects above obstacles",
+    "Barometer - Time accurately"
    ],
-   "answer": 0,
-   "explanation": "Only Sphygmomanometer - Blood pressure is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Barometer - Atmospheric pressure is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2957,13 +2957,13 @@
    "id": "physics-00197",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Length - Becquerel",
-    "Length - Hertz",
-    "Length - Metre",
-    "Length - Lux"
+    "Temperature - Ohm",
+    "Temperature - Weber",
+    "Temperature - Kelvin",
+    "Temperature - Newton"
    ],
    "answer": 2,
-   "explanation": "Only Length - Metre is correctly matched.",
+   "explanation": "Only Temperature - Kelvin is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -2972,13 +2972,13 @@
    "id": "physics-00198",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Sphygmomanometer - Wind speed",
-    "Sphygmomanometer - Blood pressure",
-    "Sphygmomanometer - Plant growth",
-    "Sphygmomanometer - Objects above obstacles"
+    "Barometer - Gas pressure",
+    "Barometer - Distant objects",
+    "Barometer - One form of energy into another",
+    "Barometer - Atmospheric pressure"
    ],
-   "answer": 1,
-   "explanation": "Only Sphygmomanometer - Blood pressure is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Barometer - Atmospheric pressure is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -2987,13 +2987,13 @@
    "id": "physics-00199",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Energy - Steradian",
-    "Energy - Joule",
-    "Energy - Weber",
-    "Energy - Kelvin"
+    "Inductance - Second",
+    "Inductance - Pascal",
+    "Inductance - Henry",
+    "Inductance - Candela"
    ],
-   "answer": 1,
-   "explanation": "Only Energy - Joule is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Inductance - Henry is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3002,13 +3002,13 @@
    "id": "physics-00200",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygroscope - Internal body organs",
-    "Hygroscope - Earthquakes",
-    "Hygroscope - Humidity",
-    "Hygroscope - Heart electrical activity"
+    "Thermometer - Curvature of surfaces",
+    "Thermometer - Temperature",
+    "Thermometer - Purity of milk",
+    "Thermometer - Radiant energy"
    ],
-   "answer": 2,
-   "explanation": "Only Hygroscope - Humidity is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Thermometer - Temperature is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3017,13 +3017,13 @@
    "id": "physics-00201",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Energy - Tesla",
-    "Energy - Candela",
-    "Energy - Joule",
-    "Energy - Weber"
+    "Inductance - Farad",
+    "Inductance - Ampere",
+    "Inductance - Henry",
+    "Inductance - Candela"
    ],
    "answer": 2,
-   "explanation": "Only Energy - Joule is correctly matched.",
+   "explanation": "Only Inductance - Henry is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3032,13 +3032,13 @@
    "id": "physics-00202",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygroscope - Earthquakes",
-    "Hygroscope - Humidity",
-    "Hygroscope - High temperature",
-    "Hygroscope - Temperature"
+    "Thermometer - Radiant energy",
+    "Thermometer - Rotational speed",
+    "Thermometer - Temperature",
+    "Thermometer - Heart activity"
    ],
-   "answer": 1,
-   "explanation": "Only Hygroscope - Humidity is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Thermometer - Temperature is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3047,19 +3047,229 @@
    "id": "physics-00203",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Catalytic activity - Mole",
-    "Catalytic activity - Lux",
-    "Catalytic activity - Katal",
-    "Catalytic activity - Ampere"
+    "Electrical resistance - Ohm",
+    "Electrical resistance - Ampere",
+    "Electrical resistance - Candela",
+    "Electrical resistance - Siemens"
    ],
-   "answer": 2,
-   "explanation": "Only Catalytic activity - Katal is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Electrical resistance - Ohm is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "physics-00204",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Stethoscope - Objects above obstacles",
+    "Stethoscope - Curvature of surfaces",
+    "Stethoscope - Heartbeats",
+    "Stethoscope - High temperature"
+   ],
+   "answer": 2,
+   "explanation": "Only Stethoscope - Heartbeats is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00205",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electrical resistance - Katal",
+    "Electrical resistance - Henry",
+    "Electrical resistance - Joule",
+    "Electrical resistance - Ohm"
+   ],
+   "answer": 3,
+   "explanation": "Only Electrical resistance - Ohm is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00206",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Stethoscope - Heart activity",
+    "Stethoscope - Earthquakes",
+    "Stethoscope - Water absorption by plants",
+    "Stethoscope - Heartbeats"
+   ],
+   "answer": 3,
+   "explanation": "Only Stethoscope - Heartbeats is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00207",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electric potential - Becquerel",
+    "Electric potential - Hertz",
+    "Electric potential - Volt",
+    "Electric potential - Lux"
+   ],
+   "answer": 2,
+   "explanation": "Only Electric potential - Volt is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00208",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Nephelometer - Turbidity of liquid",
+    "Nephelometer - Humidity",
+    "Nephelometer - Time accurately",
+    "Nephelometer - Plant growth"
+   ],
+   "answer": 0,
+   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00209",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electric potential - Steradian",
+    "Electric potential - Volt",
+    "Electric potential - Weber",
+    "Electric potential - Kelvin"
+   ],
+   "answer": 1,
+   "explanation": "Only Electric potential - Volt is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00210",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Nephelometer - Turbidity of liquid",
+    "Nephelometer - Ionising radiation",
+    "Nephelometer - Heart electrical activity",
+    "Nephelometer - Blood pressure variations"
+   ],
+   "answer": 0,
+   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00211",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Mass - Tesla",
+    "Mass - Candela",
+    "Mass - Kilogram",
+    "Mass - Weber"
+   ],
+   "answer": 2,
+   "explanation": "Only Mass - Kilogram is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00212",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Telescope - High temperature",
+    "Telescope - Distant objects",
+    "Telescope - Plant growth",
+    "Telescope - Wind speed"
+   ],
+   "answer": 1,
+   "explanation": "Only Telescope - Distant objects is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00213",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Mass - Mole",
+    "Mass - Lux",
+    "Mass - Kilogram",
+    "Mass - Ampere"
+   ],
+   "answer": 2,
+   "explanation": "Only Mass - Kilogram is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00214",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Telescope - Hearing sensitivity",
+    "Telescope - Distant objects",
+    "Telescope - Internal body organs",
+    "Telescope - Earthquakes"
+   ],
+   "answer": 1,
+   "explanation": "Only Telescope - Distant objects is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00215",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Amount of substance - Steradian",
+    "Amount of substance - Pascal second",
+    "Amount of substance - Mole",
+    "Amount of substance - Watt"
+   ],
+   "answer": 2,
+   "explanation": "Only Amount of substance - Mole is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00216",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Galvanometer - Earthquakes",
+    "Galvanometer - Small electric currents",
+    "Galvanometer - Temperature",
+    "Galvanometer - Humidity"
+   ],
+   "answer": 1,
+   "explanation": "Only Galvanometer - Small electric currents is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00217",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Amount of substance - Volt",
+    "Amount of substance - Joule per Kelvin",
+    "Amount of substance - Newton",
+    "Amount of substance - Mole"
+   ],
+   "answer": 3,
+   "explanation": "Only Amount of substance - Mole is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00218",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
     "Galvanometer - Small electric currents",
@@ -3074,42 +3284,72 @@
    "source": "generated"
   },
   {
-   "id": "physics-00205",
+   "id": "physics-00219",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Catalytic activity - Steradian",
-    "Catalytic activity - Pascal second",
-    "Catalytic activity - Katal",
-    "Catalytic activity - Watt"
+    "Frequency - Hertz",
+    "Frequency - Joule per Kelvin",
+    "Frequency - Second",
+    "Frequency - Lux"
    ],
-   "answer": 2,
-   "explanation": "Only Catalytic activity - Katal is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Frequency - Hertz is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "physics-00206",
+   "id": "physics-00220",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Galvanometer - Small electric currents",
-    "Galvanometer - Radiant energy",
-    "Galvanometer - Humidity",
-    "Galvanometer - Water absorption by plants"
+    "Endoscope - Internal body organs",
+    "Endoscope - Radiant energy",
+    "Endoscope - Humidity",
+    "Endoscope - Water absorption by plants"
    ],
    "answer": 0,
-   "explanation": "Only Galvanometer - Small electric currents is correctly matched.",
+   "explanation": "Only Endoscope - Internal body organs is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "physics-00207",
+   "id": "physics-00221",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Entropy - Volt",
-    "Entropy - Mole",
-    "Entropy - Newton",
+    "Frequency - Henry",
+    "Frequency - Ohm",
+    "Frequency - Hertz",
+    "Frequency - Candela"
+   ],
+   "answer": 2,
+   "explanation": "Only Frequency - Hertz is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00222",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Endoscope - Rotational speed",
+    "Endoscope - Depth of the sea",
+    "Endoscope - Blood pressure variations",
+    "Endoscope - Internal body organs"
+   ],
+   "answer": 3,
+   "explanation": "Only Endoscope - Internal body organs is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00223",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Entropy - Tesla",
+    "Entropy - Farad",
+    "Entropy - Weber",
     "Entropy - Joule per Kelvin"
    ],
    "answer": 3,
@@ -3119,256 +3359,16 @@
    "source": "generated"
   },
   {
-   "id": "physics-00208",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Telescope - Rotational speed",
-    "Telescope - Depth of the sea",
-    "Telescope - Blood pressure variations",
-    "Telescope - Distant objects"
-   ],
-   "answer": 3,
-   "explanation": "Only Telescope - Distant objects is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00209",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Entropy - Lux",
-    "Entropy - Joule per Kelvin",
-    "Entropy - Second",
-    "Entropy - Joule"
-   ],
-   "answer": 1,
-   "explanation": "Only Entropy - Joule per Kelvin is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00210",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Telescope - Distant objects",
-    "Telescope - Humidity",
-    "Telescope - Objects above obstacles",
-    "Telescope - Plant growth"
-   ],
-   "answer": 0,
-   "explanation": "Only Telescope - Distant objects is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00211",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Absorbed dose - Gray",
-    "Absorbed dose - Candela",
-    "Absorbed dose - Becquerel",
-    "Absorbed dose - Henry"
-   ],
-   "answer": 0,
-   "explanation": "Only Absorbed dose - Gray is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00212",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Radiometer - Electric current",
-    "Radiometer - Earthquakes",
-    "Radiometer - Temperature",
-    "Radiometer - Radiant energy"
-   ],
-   "answer": 3,
-   "explanation": "Only Radiometer - Radiant energy is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00213",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Absorbed dose - Weber",
-    "Absorbed dose - Tesla",
-    "Absorbed dose - Gray",
-    "Absorbed dose - Candela"
-   ],
-   "answer": 2,
-   "explanation": "Only Absorbed dose - Gray is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00214",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Radiometer - Temperature",
-    "Radiometer - Radiant energy",
-    "Radiometer - Wind speed",
-    "Radiometer - Heart electrical activity"
-   ],
-   "answer": 1,
-   "explanation": "Only Radiometer - Radiant energy is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00215",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Time - Joule",
-    "Time - Second",
-    "Time - Ohm",
-    "Time - Farad"
-   ],
-   "answer": 1,
-   "explanation": "Only Time - Second is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00216",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Spectrometer - Blood pressure",
-    "Spectrometer - Properties of light",
-    "Spectrometer - Viscosity of liquids",
-    "Spectrometer - Water absorption by plants"
-   ],
-   "answer": 1,
-   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00217",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Time - Becquerel",
-    "Time - Ohm",
-    "Time - Mole",
-    "Time - Second"
-   ],
-   "answer": 3,
-   "explanation": "Only Time - Second is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00218",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Spectrometer - Properties of light",
-    "Spectrometer - Ionising radiation",
-    "Spectrometer - Altitude",
-    "Spectrometer - Turbidity of liquid"
-   ],
-   "answer": 0,
-   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00219",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Radioactivity - Kelvin",
-    "Radioactivity - Kilogram",
-    "Radioactivity - Metre",
-    "Radioactivity - Becquerel"
-   ],
-   "answer": 3,
-   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00220",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Lactometer - One form of energy into another",
-    "Lactometer - Gas pressure",
-    "Lactometer - Heart activity",
-    "Lactometer - Purity of milk"
-   ],
-   "answer": 3,
-   "explanation": "Only Lactometer - Purity of milk is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00221",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Radioactivity - Becquerel",
-    "Radioactivity - Mole",
-    "Radioactivity - Volt",
-    "Radioactivity - Katal"
-   ],
-   "answer": 0,
-   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00222",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Lactometer - Heartbeats",
-    "Lactometer - Purity of milk",
-    "Lactometer - Electric potential difference",
-    "Lactometer - Properties of light"
-   ],
-   "answer": 1,
-   "explanation": "Only Lactometer - Purity of milk is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00223",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Solid angle - Joule",
-    "Solid angle - Steradian",
-    "Solid angle - Second",
-    "Solid angle - Reciprocal metre"
-   ],
-   "answer": 1,
-   "explanation": "Only Solid angle - Steradian is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "physics-00224",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Pyrometer - Purity of milk",
-    "Pyrometer - Blood pressure variations",
-    "Pyrometer - High temperature",
-    "Pyrometer - Heartbeats"
+    "Seismograph - Earthquakes",
+    "Seismograph - Humidity",
+    "Seismograph - Objects above obstacles",
+    "Seismograph - Plant growth"
    ],
-   "answer": 2,
-   "explanation": "Only Pyrometer - High temperature is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Seismograph - Earthquakes is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3377,13 +3377,13 @@
    "id": "physics-00225",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Solid angle - Gray",
-    "Solid angle - Radian",
-    "Solid angle - Steradian",
-    "Solid angle - Metre"
+    "Entropy - Henry",
+    "Entropy - Farad",
+    "Entropy - Ohm",
+    "Entropy - Joule per Kelvin"
    ],
-   "answer": 2,
-   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Entropy - Joule per Kelvin is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3392,13 +3392,13 @@
    "id": "physics-00226",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Pyrometer - Rotational speed",
-    "Pyrometer - Humidity",
-    "Pyrometer - High temperature",
-    "Pyrometer - Plant growth"
+    "Seismograph - Electric current",
+    "Seismograph - Temperature",
+    "Seismograph - Earthquakes",
+    "Seismograph - Rotational speed"
    ],
    "answer": 2,
-   "explanation": "Only Pyrometer - High temperature is correctly matched.",
+   "explanation": "Only Seismograph - Earthquakes is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3407,13 +3407,13 @@
    "id": "physics-00227",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electrical conductance - Siemens",
-    "Electrical conductance - Metre",
-    "Electrical conductance - Watt",
-    "Electrical conductance - Becquerel"
+    "Pressure - Ohm",
+    "Pressure - Pascal",
+    "Pressure - Newton",
+    "Pressure - Mole"
    ],
-   "answer": 0,
-   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Pressure - Pascal is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3422,13 +3422,13 @@
    "id": "physics-00228",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Geiger counter - Temperature",
-    "Geiger counter - Ionising radiation",
-    "Geiger counter - Earthquakes",
-    "Geiger counter - Gas pressure"
+    "Speedometer - Speed of a vehicle",
+    "Speedometer - Heat change in reactions",
+    "Speedometer - Wind speed",
+    "Speedometer - Temperature"
    ],
-   "answer": 1,
-   "explanation": "Only Geiger counter - Ionising radiation is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Speedometer - Speed of a vehicle is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3437,39 +3437,9 @@
    "id": "physics-00229",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electrical conductance - Siemens",
-    "Electrical conductance - Kelvin",
-    "Electrical conductance - Katal",
-    "Electrical conductance - Becquerel"
-   ],
-   "answer": 0,
-   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00230",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Geiger counter - Viscosity of liquids",
-    "Geiger counter - Humidity",
-    "Geiger counter - Distance travelled",
-    "Geiger counter - Ionising radiation"
-   ],
-   "answer": 3,
-   "explanation": "Only Geiger counter - Ionising radiation is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00231",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Pressure - Pascal second",
-    "Pressure - Hertz",
     "Pressure - Kelvin",
+    "Pressure - Metre",
+    "Pressure - Kilogram",
     "Pressure - Pascal"
    ],
    "answer": 3,
@@ -3479,16 +3449,46 @@
    "source": "generated"
   },
   {
+   "id": "physics-00230",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Speedometer - Water absorption by plants",
+    "Speedometer - Viscosity of liquids",
+    "Speedometer - Small electric currents",
+    "Speedometer - Speed of a vehicle"
+   ],
+   "answer": 3,
+   "explanation": "Only Speedometer - Speed of a vehicle is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00231",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Viscosity (dynamic) - Pascal second",
+    "Viscosity (dynamic) - Mole",
+    "Viscosity (dynamic) - Volt",
+    "Viscosity (dynamic) - Katal"
+   ],
+   "answer": 0,
+   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "physics-00232",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Potometer - Water absorption by plants",
-    "Potometer - Plant growth",
-    "Potometer - Internal body organs",
-    "Potometer - Electric current"
+    "Tachometer - Rotational speed",
+    "Tachometer - Ionising radiation",
+    "Tachometer - Altitude",
+    "Tachometer - Turbidity of liquid"
    ],
    "answer": 0,
-   "explanation": "Only Potometer - Water absorption by plants is correctly matched.",
+   "explanation": "Only Tachometer - Rotational speed is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3497,13 +3497,13 @@
    "id": "physics-00233",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Pressure - Lumen",
-    "Pressure - Katal",
-    "Pressure - Pascal",
-    "Pressure - Kelvin"
+    "Viscosity (dynamic) - Joule",
+    "Viscosity (dynamic) - Pascal second",
+    "Viscosity (dynamic) - Second",
+    "Viscosity (dynamic) - Reciprocal metre"
    ],
-   "answer": 2,
-   "explanation": "Only Pressure - Pascal is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3512,13 +3512,13 @@
    "id": "physics-00234",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Potometer - Water absorption by plants",
-    "Potometer - Electric potential difference",
-    "Potometer - Heartbeats",
-    "Potometer - Distance travelled"
+    "Tachometer - One form of energy into another",
+    "Tachometer - Gas pressure",
+    "Tachometer - Heart activity",
+    "Tachometer - Rotational speed"
    ],
-   "answer": 0,
-   "explanation": "Only Potometer - Water absorption by plants is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Tachometer - Rotational speed is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3527,13 +3527,13 @@
    "id": "physics-00235",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Viscosity (dynamic) - Pascal second",
-    "Viscosity (dynamic) - Ampere",
-    "Viscosity (dynamic) - Joule per Kelvin",
-    "Viscosity (dynamic) - Tesla"
+    "Wave number - Gray",
+    "Wave number - Radian",
+    "Wave number - Reciprocal metre",
+    "Wave number - Metre"
    ],
-   "answer": 0,
-   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3542,13 +3542,13 @@
    "id": "physics-00236",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Calorimeter - Temperature",
-    "Calorimeter - Heat change in reactions",
-    "Calorimeter - Humidity",
-    "Calorimeter - Distant objects"
+    "Potometer - Heartbeats",
+    "Potometer - Water absorption by plants",
+    "Potometer - Electric potential difference",
+    "Potometer - Properties of light"
    ],
    "answer": 1,
-   "explanation": "Only Calorimeter - Heat change in reactions is correctly matched.",
+   "explanation": "Only Potometer - Water absorption by plants is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3557,39 +3557,9 @@
    "id": "physics-00237",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Viscosity (dynamic) - Pascal second",
-    "Viscosity (dynamic) - Watt",
-    "Viscosity (dynamic) - Ohm",
-    "Viscosity (dynamic) - Kilogram"
-   ],
-   "answer": 0,
-   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00238",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Calorimeter - One form of energy into another",
-    "Calorimeter - Time accurately",
-    "Calorimeter - Heat change in reactions",
-    "Calorimeter - Wind speed"
-   ],
-   "answer": 2,
-   "explanation": "Only Calorimeter - Heat change in reactions is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "physics-00239",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Wave number - Radian",
-    "Wave number - Kelvin",
-    "Wave number - Mole",
+    "Wave number - Becquerel",
+    "Wave number - Siemens",
+    "Wave number - Metre",
     "Wave number - Reciprocal metre"
    ],
    "answer": 3,
@@ -3599,16 +3569,46 @@
    "source": "generated"
   },
   {
+   "id": "physics-00238",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Potometer - Purity of milk",
+    "Potometer - Blood pressure variations",
+    "Potometer - Water absorption by plants",
+    "Potometer - Heartbeats"
+   ],
+   "answer": 2,
+   "explanation": "Only Potometer - Water absorption by plants is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "physics-00239",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Plane angle - Katal",
+    "Plane angle - Radian",
+    "Plane angle - Siemens",
+    "Plane angle - Becquerel"
+   ],
+   "answer": 1,
+   "explanation": "Only Plane angle - Radian is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "physics-00240",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Barometer - Atmospheric pressure",
-    "Barometer - Altitude",
-    "Barometer - Ionising radiation",
-    "Barometer - Curvature of surfaces"
+    "Cardiograph - Rotational speed",
+    "Cardiograph - Humidity",
+    "Cardiograph - Heart activity",
+    "Cardiograph - Plant growth"
    ],
-   "answer": 0,
-   "explanation": "Only Barometer - Atmospheric pressure is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Cardiograph - Heart activity is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3617,13 +3617,13 @@
    "id": "physics-00241",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Wave number - Coulomb",
-    "Wave number - Becquerel",
-    "Wave number - Reciprocal metre",
-    "Wave number - Mole"
+    "Plane angle - Kelvin",
+    "Plane angle - Radian",
+    "Plane angle - Pascal second",
+    "Plane angle - Joule per Kelvin"
    ],
-   "answer": 2,
-   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Plane angle - Radian is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3632,13 +3632,13 @@
    "id": "physics-00242",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Barometer - Hearing sensitivity",
-    "Barometer - One form of energy into another",
-    "Barometer - Rotational speed",
-    "Barometer - Atmospheric pressure"
+    "Cardiograph - Temperature",
+    "Cardiograph - Heart activity",
+    "Cardiograph - Earthquakes",
+    "Cardiograph - Gas pressure"
    ],
-   "answer": 3,
-   "explanation": "Only Barometer - Atmospheric pressure is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Cardiograph - Heart activity is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3647,13 +3647,13 @@
    "id": "physics-00243",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Magnetic flux - Siemens",
-    "Magnetic flux - Farad",
-    "Magnetic flux - Weber",
-    "Magnetic flux - Volt"
+    "Energy - Joule",
+    "Energy - Lumen",
+    "Energy - Gray",
+    "Energy - Katal"
    ],
-   "answer": 2,
-   "explanation": "Only Magnetic flux - Weber is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Energy - Joule is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3662,12 +3662,12 @@
    "id": "physics-00244",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Chronometer - Speed of a vehicle",
+    "Chronometer - Ionising radiation",
+    "Chronometer - Distance travelled",
     "Chronometer - Time accurately",
-    "Chronometer - Depth of the sea",
-    "Chronometer - Hearing sensitivity"
+    "Chronometer - Viscosity of liquids"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Only Chronometer - Time accurately is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
@@ -3677,13 +3677,13 @@
    "id": "physics-00245",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Magnetic flux - Weber",
-    "Magnetic flux - Candela",
-    "Magnetic flux - Mole",
-    "Magnetic flux - Reciprocal metre"
+    "Energy - Joule",
+    "Energy - Tesla",
+    "Energy - Pascal",
+    "Energy - Joule per Kelvin"
    ],
    "answer": 0,
-   "explanation": "Only Magnetic flux - Weber is correctly matched.",
+   "explanation": "Only Energy - Joule is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3692,12 +3692,12 @@
    "id": "physics-00246",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
+    "Chronometer - Plant growth",
     "Chronometer - Time accurately",
-    "Chronometer - Speed of a vehicle",
-    "Chronometer - High temperature",
-    "Chronometer - Plant growth"
+    "Chronometer - Gas pressure",
+    "Chronometer - Internal body organs"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Only Chronometer - Time accurately is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
@@ -3707,13 +3707,13 @@
    "id": "physics-00247",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Power - Kelvin",
-    "Power - Radian",
-    "Power - Newton",
-    "Power - Watt"
+    "Radioactivity - Ohm",
+    "Radioactivity - Second",
+    "Radioactivity - Watt",
+    "Radioactivity - Becquerel"
    ],
    "answer": 3,
-   "explanation": "Only Power - Watt is correctly matched.",
+   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3722,13 +3722,13 @@
    "id": "physics-00248",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygrometer - Humidity",
-    "Hygrometer - Earthquakes",
-    "Hygrometer - Time accurately",
-    "Hygrometer - Multiple physiological responses"
+    "Viscometer - Distance travelled",
+    "Viscometer - Viscosity of liquids",
+    "Viscometer - Temperature",
+    "Viscometer - Electric potential difference"
    ],
-   "answer": 0,
-   "explanation": "Only Hygrometer - Humidity is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3737,13 +3737,13 @@
    "id": "physics-00249",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Power - Weber",
-    "Power - Watt",
-    "Power - Lux",
-    "Power - Second"
+    "Radioactivity - Radian",
+    "Radioactivity - Kelvin",
+    "Radioactivity - Mole",
+    "Radioactivity - Becquerel"
    ],
-   "answer": 1,
-   "explanation": "Only Power - Watt is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3752,13 +3752,13 @@
    "id": "physics-00250",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygrometer - High temperature",
-    "Hygrometer - Purity of milk",
-    "Hygrometer - Humidity",
-    "Hygrometer - Curvature of surfaces"
+    "Viscometer - Temperature",
+    "Viscometer - Viscosity of liquids",
+    "Viscometer - Distant objects",
+    "Viscometer - High temperature"
    ],
-   "answer": 2,
-   "explanation": "Only Hygrometer - Humidity is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3767,13 +3767,13 @@
    "id": "physics-00251",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric potential - Lumen",
-    "Electric potential - Kilogram",
-    "Electric potential - Volt",
-    "Electric potential - Lux"
+    "Luminous intensity - Coulomb",
+    "Luminous intensity - Becquerel",
+    "Luminous intensity - Candela",
+    "Luminous intensity - Mole"
    ],
    "answer": 2,
-   "explanation": "Only Electric potential - Volt is correctly matched.",
+   "explanation": "Only Luminous intensity - Candela is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3782,13 +3782,13 @@
    "id": "physics-00252",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Kymograph - Wind speed",
-    "Kymograph - Plant growth",
-    "Kymograph - Blood pressure variations",
-    "Kymograph - Objects above obstacles"
+    "Transducer - Turbidity of liquid",
+    "Transducer - Time accurately",
+    "Transducer - One form of energy into another",
+    "Transducer - Wind speed"
    ],
    "answer": 2,
-   "explanation": "Only Kymograph - Blood pressure variations is correctly matched.",
+   "explanation": "Only Transducer - One form of energy into another is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3797,13 +3797,13 @@
    "id": "physics-00253",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric potential - Radian",
-    "Electric potential - Volt",
-    "Electric potential - Metre",
-    "Electric potential - Reciprocal metre"
+    "Luminous intensity - Siemens",
+    "Luminous intensity - Farad",
+    "Luminous intensity - Candela",
+    "Luminous intensity - Volt"
    ],
-   "answer": 1,
-   "explanation": "Only Electric potential - Volt is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Luminous intensity - Candela is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3812,13 +3812,13 @@
    "id": "physics-00254",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Kymograph - Altitude",
-    "Kymograph - Electric current",
-    "Kymograph - Blood pressure variations",
-    "Kymograph - Plant growth"
+    "Transducer - One form of energy into another",
+    "Transducer - Altitude",
+    "Transducer - Ionising radiation",
+    "Transducer - Curvature of surfaces"
    ],
-   "answer": 2,
-   "explanation": "Only Kymograph - Blood pressure variations is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Transducer - One form of energy into another is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3827,13 +3827,13 @@
    "id": "physics-00255",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Temperature - Lux",
-    "Temperature - Kilogram",
-    "Temperature - Kelvin",
-    "Temperature - Reciprocal metre"
+    "Magnetic flux density - Tesla",
+    "Magnetic flux density - Candela",
+    "Magnetic flux density - Mole",
+    "Magnetic flux density - Reciprocal metre"
    ],
-   "answer": 2,
-   "explanation": "Only Temperature - Kelvin is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Magnetic flux density - Tesla is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3842,13 +3842,13 @@
    "id": "physics-00256",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Electrocardiogram machine - Properties of light",
-    "Electrocardiogram machine - Wind speed",
-    "Electrocardiogram machine - Heart electrical activity",
-    "Electrocardiogram machine - Humidity"
+    "Hygroscope - Hearing sensitivity",
+    "Hygroscope - One form of energy into another",
+    "Hygroscope - Rotational speed",
+    "Hygroscope - Humidity"
    ],
-   "answer": 2,
-   "explanation": "Only Electrocardiogram machine - Heart electrical activity is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Hygroscope - Humidity is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3857,13 +3857,13 @@
    "id": "physics-00257",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Temperature - Ampere",
-    "Temperature - Metre",
-    "Temperature - Kelvin",
-    "Temperature - Candela"
+    "Magnetic flux density - Kelvin",
+    "Magnetic flux density - Radian",
+    "Magnetic flux density - Newton",
+    "Magnetic flux density - Tesla"
    ],
-   "answer": 2,
-   "explanation": "Only Temperature - Kelvin is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Magnetic flux density - Tesla is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3872,13 +3872,13 @@
    "id": "physics-00258",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Electrocardiogram machine - Wind speed",
-    "Electrocardiogram machine - Temperature",
-    "Electrocardiogram machine - Blood pressure",
-    "Electrocardiogram machine - Heart electrical activity"
+    "Hygroscope - Speed of a vehicle",
+    "Hygroscope - Humidity",
+    "Hygroscope - Depth of the sea",
+    "Hygroscope - Hearing sensitivity"
    ],
-   "answer": 3,
-   "explanation": "Only Electrocardiogram machine - Heart electrical activity is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Hygroscope - Humidity is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3887,13 +3887,13 @@
    "id": "physics-00259",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Magnetic flux density - Lumen",
-    "Magnetic flux density - Siemens",
-    "Magnetic flux density - Tesla",
-    "Magnetic flux density - Henry"
+    "Luminous flux - Weber",
+    "Luminous flux - Lumen",
+    "Luminous flux - Lux",
+    "Luminous flux - Second"
    ],
-   "answer": 2,
-   "explanation": "Only Magnetic flux density - Tesla is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Luminous flux - Lumen is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3902,13 +3902,13 @@
    "id": "physics-00260",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Audiometer - Hearing sensitivity",
-    "Audiometer - One form of energy into another",
-    "Audiometer - Speed of a vehicle",
-    "Audiometer - Wind speed"
+    "Hygrometer - Humidity",
+    "Hygrometer - Speed of a vehicle",
+    "Hygrometer - High temperature",
+    "Hygrometer - Plant growth"
    ],
    "answer": 0,
-   "explanation": "Only Audiometer - Hearing sensitivity is correctly matched.",
+   "explanation": "Only Hygrometer - Humidity is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"

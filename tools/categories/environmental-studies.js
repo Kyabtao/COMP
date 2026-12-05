@@ -347,12 +347,12 @@
    "id": "environmental-studies-00023",
    "question": "Bandipur Tiger Reserve is located in which state?",
    "options": [
-    "West Bengal",
     "Karnataka",
-    "Bihar",
+    "Maharashtra",
+    "Kerala",
     "Chhattisgarh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bandipur Tiger Reserve is located in Karnataka.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -362,12 +362,12 @@
    "id": "environmental-studies-00024",
    "question": "What is the main purpose of the Basel Convention?",
    "options": [
+    "Framework for climate action",
+    "Control of international trade in endangered species",
     "Control of transboundary movement of hazardous waste",
-    "Seventeen goals for people and planet by 2030",
-    "Conservation of wild tigers",
-    "Phase down of hydrofluorocarbons"
+    "Seventeen goals for people and planet by 2030"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Basel Convention — Control of transboundary movement of hazardous waste.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -377,12 +377,12 @@
    "id": "environmental-studies-00025",
    "question": "Which of the following is an effect or source of Methane?",
    "options": [
+    "Causes fluorosis in excess",
+    "Causes skin lesions and cancer in groundwater",
     "Potent greenhouse gas from livestock and paddy fields",
-    "Releases heavy metals when dumped improperly",
-    "Raises water temperature and harms aquatic life",
-    "Damage marine life and coastlines"
+    "Releases heavy metals when dumped improperly"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Methane — Potent greenhouse gas from livestock and paddy fields.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -393,9 +393,9 @@
    "question": "Simlipal Biosphere Reserve is located in which state?",
    "options": [
     "Odisha",
-    "Assam",
-    "Rajasthan",
-    "Madhya Pradesh"
+    "West Bengal",
+    "Kerala and Tamil Nadu",
+    "Rajasthan"
    ],
    "answer": 0,
    "explanation": "Simlipal Biosphere Reserve is in Odisha.",
@@ -407,12 +407,12 @@
    "id": "environmental-studies-00027",
    "question": "Forest Conservation Act 1980 is associated with which purpose?",
    "options": [
-    "Control of diversion of forest land",
     "Cleaning the Ganga",
-    "Reintroduction of cheetahs",
-    "Conservation of biological diversity"
+    "Control of diversion of forest land",
+    "Conservation of biological diversity",
+    "Prevention of air pollution"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Forest Conservation Act 1980 — Control of diversion of forest land.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -422,12 +422,12 @@
    "id": "environmental-studies-00028",
    "question": "Indira Gandhi Wildlife Sanctuary is located in which state?",
    "options": [
-    "Manipur",
     "Tamil Nadu",
-    "Gujarat",
-    "Maharashtra"
+    "Odisha",
+    "Mizoram",
+    "Jharkhand"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Indira Gandhi Wildlife Sanctuary is located in Tamil Nadu.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -437,10 +437,10 @@
    "id": "environmental-studies-00029",
    "question": "What is the main purpose of the Cartagena Protocol?",
    "options": [
-    "Elimination of persistent organic pollutants",
+    "Restoring degraded ecosystems",
     "Biosafety of living modified organisms",
-    "Control of international trade in endangered species",
-    "Control of transboundary movement of hazardous waste"
+    "Access and benefit sharing of genetic resources",
+    "Conservation of biological diversity"
    ],
    "answer": 1,
    "explanation": "Cartagena Protocol — Biosafety of living modified organisms.",
@@ -452,10 +452,10 @@
    "id": "environmental-studies-00030",
    "question": "Which of the following is an effect or source of Plastic waste?",
    "options": [
-    "Destroy the ozone layer",
+    "Air pollution with fine particulate matter",
     "Persists in the environment for centuries",
-    "Causes skin lesions and cancer in groundwater",
-    "Potent greenhouse gas from livestock and paddy fields"
+    "Fine particles that reach deep into the lungs",
+    "Bioaccumulates and damages the brain"
    ],
    "answer": 1,
    "explanation": "Plastic waste — Persists in the environment for centuries.",
@@ -467,12 +467,12 @@
    "id": "environmental-studies-00031",
    "question": "Seshachalam Biosphere Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh",
+    "Rajasthan",
+    "Assam",
     "Andhra Pradesh",
-    "Kerala and Tamil Nadu",
     "Odisha"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Seshachalam Biosphere Reserve is in Andhra Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -482,12 +482,12 @@
    "id": "environmental-studies-00032",
    "question": "Project Elephant is associated with which purpose?",
    "options": [
-    "Conservation of elephants",
+    "Prevention of air pollution",
     "Adjudication of environmental disputes",
-    "Funds for afforestation in lieu of diverted forest",
-    "Conservation of biological diversity"
+    "Control of diversion of forest land",
+    "Conservation of elephants"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Project Elephant — Conservation of elephants.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -497,12 +497,12 @@
    "id": "environmental-studies-00033",
    "question": "Jim Corbett National Park is located in which state?",
    "options": [
-    "Maharashtra",
     "Uttarakhand",
-    "Sikkim",
-    "Meghalaya"
+    "Manipur",
+    "Kerala",
+    "Tamil Nadu"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Jim Corbett National Park is located in Uttarakhand.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -512,12 +512,12 @@
    "id": "environmental-studies-00034",
    "question": "What is the main purpose of the Ramsar Montreux Record?",
    "options": [
+    "Wetlands facing ecological change",
     "Control of international trade in endangered species",
-    "Access and benefit sharing of genetic resources",
-    "Phasing out ozone depleting substances",
-    "Wetlands facing ecological change"
+    "Conservation of biological diversity",
+    "Elimination of persistent organic pollutants"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Ramsar Montreux Record — Wetlands facing ecological change.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -527,12 +527,12 @@
    "id": "environmental-studies-00035",
    "question": "Which of the following is an effect or source of Phosphate detergents?",
    "options": [
+    "Cause algal blooms in water",
     "Causes skin lesions and cancer in groundwater",
-    "Fine particles that reach deep into the lungs",
-    "Reduces oxygen carrying capacity of blood",
-    "Cause algal blooms in water"
+    "Bioaccumulates and damages the brain",
+    "Destroy the ozone layer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Phosphate detergents — Cause algal blooms in water.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -542,12 +542,12 @@
    "id": "environmental-studies-00036",
    "question": "Wular Lake is located in which state?",
    "options": [
-    "Kerala and Tamil Nadu",
-    "Himachal Pradesh",
-    "Tamil Nadu, Kerala and Karnataka",
-    "Jammu and Kashmir"
+    "Madhya Pradesh and Chhattisgarh",
+    "Jammu and Kashmir",
+    "Andaman and Nicobar Islands",
+    "Tamil Nadu, Kerala and Karnataka"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Wular Lake is in Jammu and Kashmir.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -557,12 +557,12 @@
    "id": "environmental-studies-00037",
    "question": "Air Act 1981 is associated with which purpose?",
    "options": [
-    "Reduction of air pollution in cities",
-    "Eight missions on climate change",
+    "Prevention of air pollution",
+    "Funds for afforestation in lieu of diverted forest",
     "Cleanliness and sanitation",
-    "Prevention of air pollution"
+    "Reduction of air pollution in cities"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Air Act 1981 — Prevention of air pollution.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -572,12 +572,12 @@
    "id": "environmental-studies-00038",
    "question": "Inderkilla National Park is located in which state?",
    "options": [
-    "Arunachal Pradesh",
-    "Himachal Pradesh",
-    "Assam",
-    "Madhya Pradesh"
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Himachal Pradesh"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Inderkilla National Park is located in Himachal Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "environmental-studies-00039",
    "question": "What is the main purpose of the Convention on Biological Diversity?",
    "options": [
-    "Biosafety of living modified organisms",
-    "Control of transboundary movement of hazardous waste",
     "Conservation of biological diversity",
-    "Wetlands facing ecological change"
+    "Cooperation on solar energy",
+    "Control of international trade in endangered species",
+    "Phase down of hydrofluorocarbons"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Convention on Biological Diversity — Conservation of biological diversity.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -602,12 +602,12 @@
    "id": "environmental-studies-00040",
    "question": "Which of the following is an effect or source of Mercury?",
    "options": [
-    "Persists in the environment for centuries",
-    "Potent greenhouse gas from livestock and paddy fields",
     "Bioaccumulates and damages the brain",
-    "Cause algal blooms in water"
+    "Causes genetic damage and cancer",
+    "Causes skin lesions and cancer in groundwater",
+    "Damage marine life and coastlines"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Mercury — Bioaccumulates and damages the brain.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -617,12 +617,12 @@
    "id": "environmental-studies-00041",
    "question": "Great Nicobar Biosphere Reserve is located in which state?",
    "options": [
-    "Andhra Pradesh",
-    "Odisha",
+    "Rajasthan",
     "Andaman and Nicobar Islands",
-    "Jammu and Kashmir"
+    "Odisha",
+    "Madhya Pradesh and Chhattisgarh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Great Nicobar Biosphere Reserve is in Andaman and Nicobar Islands.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -632,10 +632,10 @@
    "id": "environmental-studies-00042",
    "question": "Biological Diversity Act 2002 is associated with which purpose?",
    "options": [
-    "Cleaning the Ganga",
-    "Cleanliness and sanitation",
+    "Funds for afforestation in lieu of diverted forest",
+    "Eight missions on climate change",
     "Conservation of biological diversity",
-    "Reduction of air pollution in cities"
+    "Prevention of water pollution"
    ],
    "answer": 2,
    "explanation": "Biological Diversity Act 2002 — Conservation of biological diversity.",
@@ -647,12 +647,12 @@
    "id": "environmental-studies-00043",
    "question": "Bandhavgarh Tiger Reserve is located in which state?",
    "options": [
+    "Arunachal Pradesh",
+    "Bihar",
     "Madhya Pradesh",
-    "Assam",
-    "Mizoram",
-    "Uttarakhand"
+    "Odisha"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Bandhavgarh Tiger Reserve is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -662,12 +662,12 @@
    "id": "environmental-studies-00044",
    "question": "What is the main purpose of the Sustainable Development Goals?",
    "options": [
-    "Control of international trade in endangered species",
-    "Control of mercury emissions",
-    "Seventeen goals for people and planet by 2030",
-    "Wetlands facing ecological change"
+    "Protection of the ozone layer",
+    "Control of transboundary movement of hazardous waste",
+    "Restoring degraded ecosystems",
+    "Seventeen goals for people and planet by 2030"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Sustainable Development Goals — Seventeen goals for people and planet by 2030.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -677,12 +677,12 @@
    "id": "environmental-studies-00045",
    "question": "Which of the following is an effect or source of Electronic waste?",
    "options": [
-    "Causes skin lesions and cancer in groundwater",
-    "Damages the nervous system",
-    "Releases heavy metals when dumped improperly",
-    "Cause algal blooms in water"
+    "Causes eutrophication of water bodies",
+    "Potent greenhouse gas from livestock and paddy fields",
+    "Air pollution with fine particulate matter",
+    "Releases heavy metals when dumped improperly"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Electronic waste — Releases heavy metals when dumped improperly.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -692,12 +692,12 @@
    "id": "environmental-studies-00046",
    "question": "Deepor Beel is located in which state?",
    "options": [
-    "Kerala and Tamil Nadu",
-    "Madhya Pradesh and Chhattisgarh",
+    "Andhra Pradesh",
     "Assam",
-    "Jammu and Kashmir"
+    "Rajasthan",
+    "Madhya Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deepor Beel is in Assam.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -707,10 +707,10 @@
    "id": "environmental-studies-00047",
    "question": "Compensatory Afforestation Fund is associated with which purpose?",
    "options": [
-    "Protection of wild animals and plants",
-    "Umbrella law for environmental protection",
+    "Cleanliness and sanitation",
+    "Eight missions on climate change",
     "Funds for afforestation in lieu of diverted forest",
-    "Cleanliness and sanitation"
+    "Protection of wild animals and plants"
    ],
    "answer": 2,
    "explanation": "Compensatory Afforestation Fund — Funds for afforestation in lieu of diverted forest.",
@@ -722,10 +722,10 @@
    "id": "environmental-studies-00048",
    "question": "Bhadra Tiger Reserve is located in which state?",
    "options": [
-    "Jammu and Kashmir",
+    "Kerala",
     "Karnataka",
     "Himachal Pradesh",
-    "Madhya Pradesh"
+    "Chhattisgarh"
    ],
    "answer": 1,
    "explanation": "Bhadra Tiger Reserve is located in Karnataka.",
@@ -737,12 +737,12 @@
    "id": "environmental-studies-00049",
    "question": "What is the main purpose of the International Solar Alliance?",
    "options": [
-    "Seventeen goals for people and planet by 2030",
     "Cooperation on solar energy",
-    "Control of international trade in endangered species",
-    "Control of mercury emissions"
+    "Conservation of wild tigers",
+    "Control of transboundary movement of hazardous waste",
+    "Restoring degraded ecosystems"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "International Solar Alliance — Cooperation on solar energy.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -752,12 +752,12 @@
    "id": "environmental-studies-00050",
    "question": "Which of the following is an effect or source of Radioactive waste?",
    "options": [
-    "Releases heavy metals when dumped improperly",
     "Causes genetic damage and cancer",
-    "Causes skin lesions and cancer in groundwater",
-    "Damages the nervous system"
+    "Raises water temperature and harms aquatic life",
+    "Potent greenhouse gas from livestock and paddy fields",
+    "Air pollution with fine particulate matter"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Radioactive waste — Causes genetic damage and cancer.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -767,10 +767,10 @@
    "id": "environmental-studies-00051",
    "question": "Loktak Lake is located in which state?",
    "options": [
-    "Assam",
+    "Odisha",
     "Manipur",
-    "Kerala and Tamil Nadu",
-    "Madhya Pradesh and Chhattisgarh"
+    "Madhya Pradesh",
+    "Tamil Nadu"
    ],
    "answer": 1,
    "explanation": "Loktak Lake is in Manipur.",
@@ -782,12 +782,12 @@
    "id": "environmental-studies-00052",
    "question": "Swachh Bharat Mission is associated with which purpose?",
    "options": [
-    "Umbrella law for environmental protection",
-    "Conservation of tigers",
-    "Eight missions on climate change",
-    "Cleanliness and sanitation"
+    "Control of diversion of forest land",
+    "Adjudication of environmental disputes",
+    "Cleanliness and sanitation",
+    "Umbrella law for environmental protection"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Swachh Bharat Mission — Cleanliness and sanitation.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -797,12 +797,12 @@
    "id": "environmental-studies-00053",
    "question": "Bandipur National Park is located in which state?",
    "options": [
-    "Himachal Pradesh",
-    "Gujarat",
     "Karnataka",
-    "Chhattisgarh"
+    "Sikkim",
+    "West Bengal",
+    "Rajasthan"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Bandipur National Park is located in Karnataka.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -812,10 +812,10 @@
    "id": "environmental-studies-00054",
    "question": "What is the main purpose of the Paris Agreement?",
    "options": [
-    "Seventeen goals for people and planet by 2030",
-    "Access and benefit sharing of genetic resources",
+    "Disaster risk reduction",
+    "Protection of the ozone layer",
     "Limiting global temperature rise to well below two degrees Celsius",
-    "Conservation of biological diversity"
+    "Elimination of persistent organic pollutants"
    ],
    "answer": 2,
    "explanation": "Paris Agreement — Limiting global temperature rise to well below two degrees Celsius.",
@@ -827,10 +827,10 @@
    "id": "environmental-studies-00055",
    "question": "Which of the following is an effect or source of Nitrogen oxides?",
    "options": [
-    "Releases heavy metals when dumped improperly",
-    "Fine particles that reach deep into the lungs",
+    "Causes hearing loss",
+    "Causes eutrophication of water bodies",
     "Cause acid rain and smog",
-    "Bioaccumulates and damages the brain"
+    "Destroy the ozone layer"
    ],
    "answer": 2,
    "explanation": "Nitrogen oxides — Cause acid rain and smog.",
@@ -842,12 +842,12 @@
    "id": "environmental-studies-00056",
    "question": "Gulf of Mannar Biosphere Reserve is located in which state?",
    "options": [
-    "Assam",
     "Himachal Pradesh",
     "Tamil Nadu",
+    "Assam",
     "Andaman and Nicobar Islands"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Gulf of Mannar Biosphere Reserve is in Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -857,12 +857,12 @@
    "id": "environmental-studies-00057",
    "question": "Namami Gange is associated with which purpose?",
    "options": [
-    "Funds for afforestation in lieu of diverted forest",
-    "Protection of ecologically fragile areas",
     "Cleaning the Ganga",
-    "Adjudication of environmental disputes"
+    "Control of diversion of forest land",
+    "Reintroduction of cheetahs",
+    "Protection of ecologically fragile areas"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Namami Gange — Cleaning the Ganga.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -872,12 +872,12 @@
    "id": "environmental-studies-00058",
    "question": "Van Vihar National Park is located in which state?",
    "options": [
+    "Uttarakhand",
+    "Madhya Pradesh",
     "Mizoram",
-    "Kerala",
-    "Karnataka",
-    "Madhya Pradesh"
+    "West Bengal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Van Vihar National Park is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -887,12 +887,12 @@
    "id": "environmental-studies-00059",
    "question": "What is the main purpose of the Global Tiger Initiative?",
    "options": [
+    "Conservation of wild tigers",
+    "Limiting global temperature rise to well below two degrees Celsius",
     "Disaster risk reduction",
-    "Control of transboundary movement of hazardous waste",
-    "Reduction of greenhouse gas emissions by developed countries",
-    "Conservation of wild tigers"
+    "Access and benefit sharing of genetic resources"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Global Tiger Initiative — Conservation of wild tigers.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -902,12 +902,12 @@
    "id": "environmental-studies-00060",
    "question": "Which of the following is an effect or source of Thermal discharge from power plants?",
    "options": [
+    "Raises water temperature and harms aquatic life",
+    "Cause acid rain and smog",
     "Causes hearing loss",
-    "Potent greenhouse gas from livestock and paddy fields",
-    "Causes acid rain",
-    "Raises water temperature and harms aquatic life"
+    "Fine particles that reach deep into the lungs"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Thermal discharge from power plants — Raises water temperature and harms aquatic life.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -917,9 +917,9 @@
    "id": "environmental-studies-00061",
    "question": "Sambhar Lake is located in which state?",
    "options": [
+    "Sikkim",
     "Uttarakhand",
-    "Odisha",
-    "Jammu and Kashmir",
+    "Himachal Pradesh",
     "Rajasthan"
    ],
    "answer": 3,
@@ -932,12 +932,12 @@
    "id": "environmental-studies-00062",
    "question": "National Action Plan on Climate Change is associated with which purpose?",
    "options": [
-    "Control of diversion of forest land",
-    "Conservation of elephants",
-    "Reduction of air pollution in cities",
-    "Eight missions on climate change"
+    "Protection of wild animals and plants",
+    "Cleaning the Ganga",
+    "Eight missions on climate change",
+    "Conservation of elephants"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Action Plan on Climate Change — Eight missions on climate change.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -947,12 +947,12 @@
    "id": "environmental-studies-00063",
    "question": "Anshi National Park is located in which state?",
    "options": [
-    "Maharashtra",
-    "Kerala",
-    "Jharkhand",
-    "Karnataka"
+    "Bihar",
+    "Karnataka",
+    "Ladakh",
+    "Tamil Nadu"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Anshi National Park is located in Karnataka.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -962,9 +962,9 @@
    "id": "environmental-studies-00064",
    "question": "What is the main purpose of the Vienna Convention?",
    "options": [
-    "Restoring degraded ecosystems",
-    "Conservation of wild tigers",
-    "Phasing out ozone depleting substances",
+    "Cooperation on solar energy",
+    "Biosafety of living modified organisms",
+    "Phase down of hydrofluorocarbons",
     "Protection of the ozone layer"
    ],
    "answer": 3,
@@ -977,9 +977,9 @@
    "id": "environmental-studies-00065",
    "question": "Which of the following is an effect or source of Nitrate from fertilisers?",
    "options": [
-    "Air pollution with fine particulate matter",
-    "Raises water temperature and harms aquatic life",
-    "Reduces oxygen carrying capacity of blood",
+    "Causes genetic damage and cancer",
+    "Persists in the environment for centuries",
+    "Damage marine life and coastlines",
     "Causes eutrophication of water bodies"
    ],
    "answer": 3,
@@ -992,12 +992,12 @@
    "id": "environmental-studies-00066",
    "question": "Keoladeo Ghana is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Tamil Nadu, Kerala and Karnataka",
-    "Andhra Pradesh",
-    "Rajasthan"
+    "Madhya Pradesh",
+    "Kerala and Tamil Nadu",
+    "Rajasthan",
+    "West Bengal"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Keoladeo Ghana is in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1007,12 +1007,12 @@
    "id": "environmental-studies-00067",
    "question": "Project Tiger is associated with which purpose?",
    "options": [
+    "Reduction of air pollution in cities",
     "Conservation of tigers",
-    "Reintroduction of cheetahs",
-    "Cleaning the Ganga",
-    "Funds for afforestation in lieu of diverted forest"
+    "Umbrella law for environmental protection",
+    "Protection of wild animals and plants"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Project Tiger — Conservation of tigers.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1022,10 +1022,10 @@
    "id": "environmental-studies-00068",
    "question": "Khangchendzonga National Park is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "Sikkim",
     "Odisha",
-    "Uttar Pradesh"
+    "Sikkim",
+    "Madhya Pradesh",
+    "Bihar"
    ],
    "answer": 1,
    "explanation": "Khangchendzonga National Park is located in Sikkim.",
@@ -1037,12 +1037,12 @@
    "id": "environmental-studies-00069",
    "question": "What is the main purpose of the Minamata Convention?",
    "options": [
+    "Phasing out ozone depleting substances",
     "Control of mercury emissions",
-    "Access and benefit sharing of genetic resources",
-    "Control of transboundary movement of hazardous waste",
-    "Biosafety of living modified organisms"
+    "Framework for climate action",
+    "Restoring degraded ecosystems"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Minamata Convention — Control of mercury emissions.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1052,12 +1052,12 @@
    "id": "environmental-studies-00070",
    "question": "Which of the following is an effect or source of Lead?",
    "options": [
+    "Reduces oxygen carrying capacity of blood",
     "Damages the nervous system",
-    "Fine particles that reach deep into the lungs",
-    "Potent greenhouse gas from livestock and paddy fields",
-    "Persists in the environment for centuries"
+    "Causes fluorosis in excess",
+    "Air pollution with fine particulate matter"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Lead — Damages the nervous system.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1067,12 +1067,12 @@
    "id": "environmental-studies-00071",
    "question": "Achanakmar Amarkantak Biosphere Reserve is located in which state?",
    "options": [
+    "Rajasthan",
     "Madhya Pradesh and Chhattisgarh",
-    "Himachal Pradesh",
-    "Odisha",
-    "Andhra Pradesh"
+    "Madhya Pradesh",
+    "Uttarakhand"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Achanakmar Amarkantak Biosphere Reserve is in Madhya Pradesh and Chhattisgarh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1082,12 +1082,12 @@
    "id": "environmental-studies-00072",
    "question": "Environment Protection Act 1986 is associated with which purpose?",
    "options": [
-    "Reintroduction of cheetahs",
     "Umbrella law for environmental protection",
-    "Protection of ecologically fragile areas",
-    "Adjudication of environmental disputes"
+    "Conservation of elephants",
+    "Prevention of water pollution",
+    "Protection of ecologically fragile areas"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Environment Protection Act 1986 — Umbrella law for environmental protection.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1097,12 +1097,12 @@
    "id": "environmental-studies-00073",
    "question": "Keibul Lamjao National Park is located in which state?",
    "options": [
-    "Karnataka",
     "Manipur",
-    "Bihar",
-    "Assam"
+    "Rajasthan",
+    "Meghalaya",
+    "Chhattisgarh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Keibul Lamjao National Park is located in Manipur.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1113,9 +1113,9 @@
    "question": "What is the main purpose of the UN Decade on Ecosystem Restoration?",
    "options": [
     "Restoring degraded ecosystems",
-    "Protection of the ozone layer",
-    "Control of mercury emissions",
-    "Access and benefit sharing of genetic resources"
+    "Conservation and wise use of wetlands",
+    "Biosafety of living modified organisms",
+    "Framework for climate action"
    ],
    "answer": 0,
    "explanation": "UN Decade on Ecosystem Restoration — Restoring degraded ecosystems.",
@@ -1128,9 +1128,9 @@
    "question": "Which of the following is an effect or source of Fly ash from thermal plants?",
    "options": [
     "Air pollution with fine particulate matter",
-    "Causes eutrophication of water bodies",
-    "Damages the nervous system",
-    "Fine particles that reach deep into the lungs"
+    "Traps heat and causes global warming",
+    "Persists in the environment for centuries",
+    "Causes fluorosis in excess"
    ],
    "answer": 0,
    "explanation": "Fly ash from thermal plants — Air pollution with fine particulate matter.",
@@ -1143,9 +1143,9 @@
    "question": "Point Calimere is located in which state?",
    "options": [
     "Tamil Nadu",
-    "Rajasthan",
-    "Madhya Pradesh and Chhattisgarh",
-    "Himachal Pradesh"
+    "West Bengal",
+    "Odisha",
+    "Andhra Pradesh"
    ],
    "answer": 0,
    "explanation": "Point Calimere is in Tamil Nadu.",
@@ -1157,8 +1157,8 @@
    "id": "environmental-studies-00077",
    "question": "Eco Sensitive Zone notification is associated with which purpose?",
    "options": [
+    "Conservation of biological diversity",
     "Cleaning the Ganga",
-    "Funds for afforestation in lieu of diverted forest",
     "Protection of ecologically fragile areas",
     "Adjudication of environmental disputes"
    ],
@@ -1173,11 +1173,11 @@
    "question": "Kanwar Lake Bird Sanctuary is located in which state?",
    "options": [
     "Jharkhand",
-    "Sikkim",
     "Bihar",
-    "Karnataka"
+    "Odisha",
+    "Uttar Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kanwar Lake Bird Sanctuary is located in Bihar.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1187,12 +1187,12 @@
    "id": "environmental-studies-00079",
    "question": "What is the main purpose of the Kyoto Protocol?",
    "options": [
-    "Control of mercury emissions",
+    "Limiting global temperature rise to well below two degrees Celsius",
+    "Control of international trade in endangered species",
     "Reduction of greenhouse gas emissions by developed countries",
-    "Cooperation on solar energy",
-    "Phasing out ozone depleting substances"
+    "Wetlands facing ecological change"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kyoto Protocol — Reduction of greenhouse gas emissions by developed countries.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1202,12 +1202,12 @@
    "id": "environmental-studies-00080",
    "question": "Which of the following is an effect or source of Sulphur dioxide?",
    "options": [
-    "Damages the nervous system",
+    "Cause acid rain and smog",
+    "Causes skin lesions and cancer in groundwater",
     "Causes acid rain",
-    "Causes genetic damage and cancer",
-    "Reduces oxygen carrying capacity of blood"
+    "Cause algal blooms in water"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sulphur dioxide — Causes acid rain.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1217,12 +1217,12 @@
    "id": "environmental-studies-00081",
    "question": "Nanda Devi Biosphere Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh and Chhattisgarh",
-    "Uttarakhand",
+    "Madhya Pradesh",
     "Manipur",
-    "Tamil Nadu, Kerala and Karnataka"
+    "Assam",
+    "Uttarakhand"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Nanda Devi Biosphere Reserve is in Uttarakhand.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1232,12 +1232,12 @@
    "id": "environmental-studies-00082",
    "question": "National Green Tribunal is associated with which purpose?",
    "options": [
-    "Reintroduction of cheetahs",
-    "Conservation of biological diversity",
-    "Funds for afforestation in lieu of diverted forest",
-    "Adjudication of environmental disputes"
+    "Prevention of water pollution",
+    "Cleaning the Ganga",
+    "Adjudication of environmental disputes",
+    "Conservation of elephants"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Green Tribunal — Adjudication of environmental disputes.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1247,12 +1247,12 @@
    "id": "environmental-studies-00083",
    "question": "Sultanpur National Park is located in which state?",
    "options": [
-    "Karnataka",
+    "Madhya Pradesh",
+    "Bihar",
     "Haryana",
-    "Odisha",
-    "Uttar Pradesh"
+    "Rajasthan"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sultanpur National Park is located in Haryana.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1262,10 +1262,10 @@
    "id": "environmental-studies-00084",
    "question": "What is the main purpose of the Ramsar Convention?",
    "options": [
-    "Elimination of persistent organic pollutants",
+    "Protection of the ozone layer",
     "Conservation and wise use of wetlands",
-    "Access and benefit sharing of genetic resources",
-    "Wetlands facing ecological change"
+    "Reduction of greenhouse gas emissions by developed countries",
+    "Conservation of wild tigers"
    ],
    "answer": 1,
    "explanation": "Ramsar Convention — Conservation and wise use of wetlands.",
@@ -1277,10 +1277,10 @@
    "id": "environmental-studies-00085",
    "question": "Which of the following is an effect or source of Carbon dioxide?",
    "options": [
-    "Destroy the ozone layer",
+    "Causes eutrophication of water bodies",
     "Traps heat and causes global warming",
-    "Fine particles that reach deep into the lungs",
-    "Cause algal blooms in water"
+    "Causes acid rain",
+    "Raises water temperature and harms aquatic life"
    ],
    "answer": 1,
    "explanation": "Carbon dioxide — Traps heat and causes global warming.",
@@ -1292,12 +1292,12 @@
    "id": "environmental-studies-00086",
    "question": "Sundarbans Biosphere Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "West Bengal",
-    "Himachal Pradesh",
-    "Jammu and Kashmir"
+    "Tamil Nadu",
+    "Sikkim",
+    "Odisha",
+    "West Bengal"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Sundarbans Biosphere Reserve is in West Bengal.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1307,12 +1307,12 @@
    "id": "environmental-studies-00087",
    "question": "Project Cheetah is associated with which purpose?",
    "options": [
+    "Conservation of tigers",
     "Reintroduction of cheetahs",
-    "Prevention of water pollution",
-    "Funds for afforestation in lieu of diverted forest",
-    "Conservation of biological diversity"
+    "Cleaning the Ganga",
+    "Cleanliness and sanitation"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Project Cheetah — Reintroduction of cheetahs.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1322,12 +1322,12 @@
    "id": "environmental-studies-00088",
    "question": "Kamlang Tiger Reserve is located in which state?",
    "options": [
-    "Bihar",
-    "Uttarakhand",
+    "Madhya Pradesh",
     "Arunachal Pradesh",
-    "Kerala"
+    "Bihar",
+    "Odisha"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kamlang Tiger Reserve is located in Arunachal Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1337,10 +1337,10 @@
    "id": "environmental-studies-00089",
    "question": "What is the main purpose of the UN Framework Convention on Climate Change?",
    "options": [
-    "Access and benefit sharing of genetic resources",
+    "Control of transboundary movement of hazardous waste",
     "Framework for climate action",
-    "Reduction of greenhouse gas emissions by developed countries",
-    "Restoring degraded ecosystems"
+    "Limiting global temperature rise to well below two degrees Celsius",
+    "Access and benefit sharing of genetic resources"
    ],
    "answer": 1,
    "explanation": "UN Framework Convention on Climate Change — Framework for climate action.",
@@ -1352,10 +1352,10 @@
    "id": "environmental-studies-00090",
    "question": "Which of the following is an effect or source of Fluoride?",
    "options": [
-    "Fine particles that reach deep into the lungs",
+    "Potent greenhouse gas from livestock and paddy fields",
     "Causes fluorosis in excess",
-    "Causes acid rain",
-    "Air pollution with fine particulate matter"
+    "Cause acid rain and smog",
+    "Fine particles that reach deep into the lungs"
    ],
    "answer": 1,
    "explanation": "Fluoride — Causes fluorosis in excess.",
@@ -1367,12 +1367,12 @@
    "id": "environmental-studies-00091",
    "question": "Kanchenjunga Biosphere Reserve is located in which state?",
    "options": [
-    "Himachal Pradesh",
+    "Andaman and Nicobar Islands",
+    "Tamil Nadu",
     "Sikkim",
-    "Uttarakhand",
-    "Tamil Nadu"
+    "Assam"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kanchenjunga Biosphere Reserve is in Sikkim.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1382,12 +1382,12 @@
    "id": "environmental-studies-00092",
    "question": "Water Act 1974 is associated with which purpose?",
    "options": [
-    "Prevention of water pollution",
-    "Prevention of air pollution",
-    "Cleaning the Ganga",
-    "Cleanliness and sanitation"
+    "Conservation of biological diversity",
+    "Conservation of elephants",
+    "Funds for afforestation in lieu of diverted forest",
+    "Prevention of water pollution"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Water Act 1974 — Prevention of water pollution.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1397,12 +1397,12 @@
    "id": "environmental-studies-00093",
    "question": "Kalesar National Park is located in which state?",
    "options": [
-    "Nagaland",
-    "Karnataka",
-    "Bihar",
-    "Haryana"
+    "Meghalaya",
+    "Maharashtra",
+    "Haryana",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Kalesar National Park is located in Haryana.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1413,9 +1413,9 @@
    "question": "What is the main purpose of the Sendai Framework?",
    "options": [
     "Disaster risk reduction",
-    "Cooperation on solar energy",
-    "Conservation of biological diversity",
-    "Phase down of hydrofluorocarbons"
+    "Protection of the ozone layer",
+    "Biosafety of living modified organisms",
+    "Conservation and wise use of wetlands"
    ],
    "answer": 0,
    "explanation": "Sendai Framework — Disaster risk reduction.",
@@ -1428,9 +1428,9 @@
    "question": "Which of the following is an effect or source of Noise above 85 decibels?",
    "options": [
     "Causes hearing loss",
-    "Causes genetic damage and cancer",
-    "Bioaccumulates and damages the brain",
-    "Damage marine life and coastlines"
+    "Causes eutrophication of water bodies",
+    "Persists in the environment for centuries",
+    "Traps heat and causes global warming"
    ],
    "answer": 0,
    "explanation": "Noise above 85 decibels — Causes hearing loss.",
@@ -1443,9 +1443,9 @@
    "question": "Chilika Lake is located in which state?",
    "options": [
     "Odisha",
-    "Manipur",
-    "Andaman and Nicobar Islands",
-    "Madhya Pradesh"
+    "Kerala and Tamil Nadu",
+    "Madhya Pradesh and Chhattisgarh",
+    "Jammu and Kashmir"
    ],
    "answer": 0,
    "explanation": "Chilika Lake is in Odisha.",
@@ -1457,12 +1457,12 @@
    "id": "environmental-studies-00097",
    "question": "National Clean Air Programme is associated with which purpose?",
    "options": [
-    "Control of diversion of forest land",
-    "Protection of ecologically fragile areas",
     "Reduction of air pollution in cities",
-    "Cleanliness and sanitation"
+    "Umbrella law for environmental protection",
+    "Prevention of air pollution",
+    "Conservation of elephants"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "National Clean Air Programme — Reduction of air pollution in cities.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
@@ -1472,12 +1472,12 @@
    "id": "environmental-studies-00098",
    "question": "Umred Karhandla Sanctuary is located in which state?",
    "options": [
-    "Nagaland",
-    "Rajasthan",
+    "West Bengal",
     "Maharashtra",
-    "Madhya Pradesh"
+    "Arunachal Pradesh",
+    "Bihar"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Umred Karhandla Sanctuary is located in Maharashtra.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1487,12 +1487,12 @@
    "id": "environmental-studies-00099",
    "question": "What is the main purpose of the CITES?",
    "options": [
-    "Biosafety of living modified organisms",
-    "Control of international trade in endangered species",
-    "Elimination of persistent organic pollutants",
-    "Reduction of greenhouse gas emissions by developed countries"
+    "Conservation and wise use of wetlands",
+    "Cooperation on solar energy",
+    "Phase down of hydrofluorocarbons",
+    "Control of international trade in endangered species"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "CITES — Control of international trade in endangered species.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1502,12 +1502,12 @@
    "id": "environmental-studies-00100",
    "question": "Which of the following is an effect or source of Arsenic?",
    "options": [
-    "Persists in the environment for centuries",
-    "Causes skin lesions and cancer in groundwater",
-    "Destroy the ozone layer",
-    "Causes acid rain"
+    "Traps heat and causes global warming",
+    "Causes genetic damage and cancer",
+    "Damage marine life and coastlines",
+    "Causes skin lesions and cancer in groundwater"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Arsenic — Causes skin lesions and cancer in groundwater.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1517,12 +1517,12 @@
    "id": "environmental-studies-00101",
    "question": "Agasthyamalai Biosphere Reserve is located in which state?",
    "options": [
-    "Andhra Pradesh",
     "Kerala and Tamil Nadu",
-    "Madhya Pradesh",
-    "Uttarakhand"
+    "Rajasthan",
+    "Andaman and Nicobar Islands",
+    "Odisha"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Agasthyamalai Biosphere Reserve is in Kerala and Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1532,10 +1532,10 @@
    "id": "environmental-studies-00102",
    "question": "Wildlife Protection Act 1972 is associated with which purpose?",
    "options": [
-    "Conservation of biological diversity",
-    "Cleanliness and sanitation",
+    "Adjudication of environmental disputes",
+    "Funds for afforestation in lieu of diverted forest",
     "Protection of wild animals and plants",
-    "Conservation of tigers"
+    "Umbrella law for environmental protection"
    ],
    "answer": 2,
    "explanation": "Wildlife Protection Act 1972 — Protection of wild animals and plants.",
@@ -1547,9 +1547,9 @@
    "id": "environmental-studies-00103",
    "question": "Bandhavgarh National Park is located in which state?",
    "options": [
-    "West Bengal",
-    "Chhattisgarh",
-    "Ladakh",
+    "Jharkhand",
+    "Kerala",
+    "Maharashtra",
     "Madhya Pradesh"
    ],
    "answer": 3,
@@ -1562,12 +1562,12 @@
    "id": "environmental-studies-00104",
    "question": "What is the main purpose of the Nagoya Protocol?",
    "options": [
-    "Access and benefit sharing of genetic resources",
-    "Disaster risk reduction",
+    "Elimination of persistent organic pollutants",
     "Conservation and wise use of wetlands",
-    "Framework for climate action"
+    "Access and benefit sharing of genetic resources",
+    "Protection of the ozone layer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nagoya Protocol — Access and benefit sharing of genetic resources.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1577,12 +1577,12 @@
    "id": "environmental-studies-00105",
    "question": "Which of the following is an effect or source of Particulate matter PM 2.5?",
    "options": [
-    "Fine particles that reach deep into the lungs",
-    "Causes hearing loss",
+    "Destroy the ozone layer",
     "Traps heat and causes global warming",
-    "Causes fluorosis in excess"
+    "Fine particles that reach deep into the lungs",
+    "Causes eutrophication of water bodies"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Particulate matter PM 2.5 — Fine particles that reach deep into the lungs.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1593,9 +1593,9 @@
    "question": "Cold Desert Biosphere Reserve is located in which state?",
    "options": [
     "Himachal Pradesh",
-    "Odisha",
     "West Bengal",
-    "Sikkim"
+    "Madhya Pradesh",
+    "Uttarakhand"
    ],
    "answer": 0,
    "explanation": "Cold Desert Biosphere Reserve is in Himachal Pradesh.",
@@ -1605,15 +1605,15 @@
   },
   {
    "id": "environmental-studies-00107",
-   "question": "Which law or scheme is described as: Control of diversion of forest land?",
+   "question": "Which law or scheme is described as: Funds for afforestation in lieu of diverted forest?",
    "options": [
-    "Eco Sensitive Zone notification",
-    "Swachh Bharat Mission",
-    "Forest Conservation Act 1980",
-    "National Green Tribunal"
+    "Compensatory Afforestation Fund",
+    "Biological Diversity Act 2002",
+    "Namami Gange",
+    "Eco Sensitive Zone notification"
    ],
-   "answer": 2,
-   "explanation": "Control of diversion of forest land refers to Forest Conservation Act 1980.",
+   "answer": 0,
+   "explanation": "Funds for afforestation in lieu of diverted forest refers to Compensatory Afforestation Fund.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -1622,12 +1622,12 @@
    "id": "environmental-studies-00108",
    "question": "Namdapha National Park is located in which state?",
    "options": [
-    "Maharashtra",
-    "Rajasthan",
-    "Madhya Pradesh",
-    "Arunachal Pradesh"
+    "Jammu and Kashmir",
+    "Arunachal Pradesh",
+    "Kerala",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Namdapha National Park is located in Arunachal Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1637,12 +1637,12 @@
    "id": "environmental-studies-00109",
    "question": "What is the main purpose of the Stockholm Convention?",
    "options": [
-    "Seventeen goals for people and planet by 2030",
+    "Conservation of biological diversity",
+    "Cooperation on solar energy",
     "Elimination of persistent organic pollutants",
-    "Phase down of hydrofluorocarbons",
-    "Biosafety of living modified organisms"
+    "Wetlands facing ecological change"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Stockholm Convention — Elimination of persistent organic pollutants.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1652,12 +1652,12 @@
    "id": "environmental-studies-00110",
    "question": "Which of the following is an effect or source of Chlorofluorocarbons?",
    "options": [
-    "Releases heavy metals when dumped improperly",
+    "Bioaccumulates and damages the brain",
+    "Causes genetic damage and cancer",
     "Destroy the ozone layer",
-    "Damage marine life and coastlines",
-    "Persists in the environment for centuries"
+    "Cause algal blooms in water"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Chlorofluorocarbons — Destroy the ozone layer.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1667,12 +1667,12 @@
    "id": "environmental-studies-00111",
    "question": "Pachmarhi Biosphere Reserve is located in which state?",
    "options": [
-    "Assam",
-    "Madhya Pradesh",
+    "Tamil Nadu",
     "Rajasthan",
+    "Madhya Pradesh",
     "Andhra Pradesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Pachmarhi Biosphere Reserve is in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1680,15 +1680,15 @@
   },
   {
    "id": "environmental-studies-00112",
-   "question": "Which law or scheme is described as: Prevention of water pollution?",
+   "question": "Which law or scheme is described as: Protection of ecologically fragile areas?",
    "options": [
-    "Water Act 1974",
-    "Wildlife Protection Act 1972",
-    "National Action Plan on Climate Change",
-    "Project Tiger"
+    "National Clean Air Programme",
+    "Swachh Bharat Mission",
+    "Eco Sensitive Zone notification",
+    "National Green Tribunal"
    ],
-   "answer": 0,
-   "explanation": "Prevention of water pollution refers to Water Act 1974.",
+   "answer": 2,
+   "explanation": "Protection of ecologically fragile areas refers to Eco Sensitive Zone notification.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -1697,12 +1697,12 @@
    "id": "environmental-studies-00113",
    "question": "Guru Ghasidas-Tamor Pingla Tiger Reserve is located in which state?",
    "options": [
-    "Uttarakhand",
-    "Chhattisgarh",
-    "Assam",
-    "Odisha"
+    "Maharashtra",
+    "Rajasthan",
+    "Ladakh",
+    "Chhattisgarh"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Guru Ghasidas-Tamor Pingla Tiger Reserve is located in Chhattisgarh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1712,10 +1712,10 @@
    "id": "environmental-studies-00114",
    "question": "What is the main purpose of the Montreal Protocol?",
    "options": [
-    "Control of mercury emissions",
+    "Wetlands facing ecological change",
     "Phasing out ozone depleting substances",
-    "Disaster risk reduction",
-    "Framework for climate action"
+    "Cooperation on solar energy",
+    "Control of international trade in endangered species"
    ],
    "answer": 1,
    "explanation": "Montreal Protocol — Phasing out ozone depleting substances.",
@@ -1727,10 +1727,10 @@
    "id": "environmental-studies-00115",
    "question": "Which of the following is an effect or source of Carbon monoxide?",
    "options": [
-    "Damages the nervous system",
+    "Cause algal blooms in water",
     "Reduces oxygen carrying capacity of blood",
-    "Causes hearing loss",
-    "Causes fluorosis in excess"
+    "Causes genetic damage and cancer",
+    "Causes skin lesions and cancer in groundwater"
    ],
    "answer": 1,
    "explanation": "Carbon monoxide — Reduces oxygen carrying capacity of blood.",
@@ -1742,12 +1742,12 @@
    "id": "environmental-studies-00116",
    "question": "Nilgiri Biosphere Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh and Chhattisgarh",
     "Tamil Nadu, Kerala and Karnataka",
-    "Odisha",
-    "Sikkim"
+    "Manipur",
+    "Himachal Pradesh",
+    "Jammu and Kashmir"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Nilgiri Biosphere Reserve is in Tamil Nadu, Kerala and Karnataka.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1755,15 +1755,15 @@
   },
   {
    "id": "environmental-studies-00117",
-   "question": "Which law or scheme is described as: Protection of ecologically fragile areas?",
+   "question": "Which law or scheme is described as: Conservation of elephants?",
    "options": [
     "National Clean Air Programme",
-    "Biological Diversity Act 2002",
-    "Eco Sensitive Zone notification",
-    "National Action Plan on Climate Change"
+    "Project Tiger",
+    "Water Act 1974",
+    "Project Elephant"
    ],
-   "answer": 2,
-   "explanation": "Protection of ecologically fragile areas refers to Eco Sensitive Zone notification.",
+   "answer": 3,
+   "explanation": "Conservation of elephants refers to Project Elephant.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -1772,12 +1772,12 @@
    "id": "environmental-studies-00118",
    "question": "Nokrek National Park is located in which state?",
    "options": [
-    "Odisha",
-    "Arunachal Pradesh",
-    "Madhya Pradesh",
-    "Meghalaya"
+    "Rajasthan",
+    "Meghalaya",
+    "Bihar",
+    "Tamil Nadu"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nokrek National Park is located in Meghalaya.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -1787,12 +1787,12 @@
    "id": "environmental-studies-00119",
    "question": "What is the main purpose of the Kigali Amendment?",
    "options": [
-    "Phase down of hydrofluorocarbons",
-    "Biosafety of living modified organisms",
-    "Control of mercury emissions",
-    "Protection of the ozone layer"
+    "Restoring degraded ecosystems",
+    "Framework for climate action",
+    "Control of international trade in endangered species",
+    "Phase down of hydrofluorocarbons"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kigali Amendment — Phase down of hydrofluorocarbons.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1802,12 +1802,12 @@
    "id": "environmental-studies-00120",
    "question": "Which of the following is an effect or source of Oil spills?",
    "options": [
-    "Damage marine life and coastlines",
-    "Persists in the environment for centuries",
-    "Damages the nervous system",
-    "Causes eutrophication of water bodies"
+    "Air pollution with fine particulate matter",
+    "Causes fluorosis in excess",
+    "Causes skin lesions and cancer in groundwater",
+    "Damage marine life and coastlines"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Oil spills — Damage marine life and coastlines.",
    "topic": "Pollutants and Effects",
    "level": 3,
@@ -1818,9 +1818,9 @@
    "question": "Panna Biosphere Reserve is located in which state?",
    "options": [
     "Madhya Pradesh",
-    "Andhra Pradesh",
-    "Madhya Pradesh and Chhattisgarh",
-    "Rajasthan"
+    "Manipur",
+    "Rajasthan",
+    "Odisha"
    ],
    "answer": 0,
    "explanation": "Panna Biosphere Reserve is in Madhya Pradesh.",
@@ -1830,15 +1830,15 @@
   },
   {
    "id": "environmental-studies-00122",
-   "question": "Which law or scheme is described as: Eight missions on climate change?",
+   "question": "Which law or scheme is described as: Reduction of air pollution in cities?",
    "options": [
-    "Water Act 1974",
+    "Biological Diversity Act 2002",
     "Project Elephant",
-    "National Action Plan on Climate Change",
-    "Project Cheetah"
+    "Compensatory Afforestation Fund",
+    "National Clean Air Programme"
    ],
-   "answer": 2,
-   "explanation": "Eight missions on climate change refers to National Action Plan on Climate Change.",
+   "answer": 3,
+   "explanation": "Reduction of air pollution in cities refers to National Clean Air Programme.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -1847,9 +1847,9 @@
    "id": "environmental-studies-00123",
    "question": "Murlen National Park is located in which state?",
    "options": [
-    "Maharashtra",
+    "Himachal Pradesh",
     "Mizoram",
-    "Tamil Nadu",
+    "Uttarakhand",
     "Gujarat"
    ],
    "answer": 1,
@@ -1860,60 +1860,60 @@
   },
   {
    "id": "environmental-studies-00124",
-   "question": "Which agreement or organisation is described as: Elimination of persistent organic pollutants?",
+   "question": "Which agreement or organisation is described as: Seventeen goals for people and planet by 2030?",
    "options": [
+    "Sendai Framework",
+    "UN Decade on Ecosystem Restoration",
     "Basel Convention",
-    "Cartagena Protocol",
-    "Montreal Protocol",
-    "Stockholm Convention"
+    "Sustainable Development Goals"
    ],
    "answer": 3,
-   "explanation": "Elimination of persistent organic pollutants describes the Stockholm Convention.",
+   "explanation": "Seventeen goals for people and planet by 2030 describes the Sustainable Development Goals.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00125",
-   "question": "Which pollutant is described as: Destroy the ozone layer?",
+   "question": "Which pollutant is described as: Releases heavy metals when dumped improperly?",
    "options": [
+    "Noise above 85 decibels",
+    "Fly ash from thermal plants",
     "Methane",
-    "Plastic waste",
-    "Carbon monoxide",
-    "Chlorofluorocarbons"
+    "Electronic waste"
    ],
    "answer": 3,
-   "explanation": "Destroy the ozone layer is linked to Chlorofluorocarbons.",
+   "explanation": "Releases heavy metals when dumped improperly is linked to Electronic waste.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00126",
-   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
+   "question": "Which biosphere reserve or wetland is located in Kerala and Tamil Nadu?",
    "options": [
-    "Simlipal Biosphere Reserve",
-    "Seshachalam Biosphere Reserve",
-    "Nilgiri Biosphere Reserve",
-    "Pachmarhi Biosphere Reserve"
+    "Wular Lake",
+    "Sambhar Lake",
+    "Keoladeo Ghana",
+    "Agasthyamalai Biosphere Reserve"
    ],
    "answer": 3,
-   "explanation": "Pachmarhi Biosphere Reserve is located in Madhya Pradesh.",
+   "explanation": "Agasthyamalai Biosphere Reserve is located in Kerala and Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00127",
-   "question": "Which law or scheme is described as: Cleaning the Ganga?",
+   "question": "Which law or scheme is described as: Protection of wild animals and plants?",
    "options": [
-    "Namami Gange",
-    "Project Elephant",
-    "Swachh Bharat Mission",
-    "Biological Diversity Act 2002"
+    "Wildlife Protection Act 1972",
+    "Project Tiger",
+    "Air Act 1981",
+    "Project Elephant"
    ],
    "answer": 0,
-   "explanation": "Cleaning the Ganga refers to Namami Gange.",
+   "explanation": "Protection of wild animals and plants refers to Wildlife Protection Act 1972.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -1923,9 +1923,9 @@
    "question": "Kaziranga National Park is located in which state?",
    "options": [
     "Assam",
-    "Madhya Pradesh",
-    "Kerala",
-    "Chhattisgarh"
+    "Nagaland",
+    "Rajasthan",
+    "Madhya Pradesh"
    ],
    "answer": 0,
    "explanation": "Kaziranga National Park is located in Assam.",
@@ -1935,415 +1935,40 @@
   },
   {
    "id": "environmental-studies-00129",
-   "question": "Which agreement or organisation is described as: Conservation of wild tigers?",
-   "options": [
-    "Global Tiger Initiative",
-    "International Solar Alliance",
-    "Kyoto Protocol",
-    "Stockholm Convention"
-   ],
-   "answer": 0,
-   "explanation": "Conservation of wild tigers describes the Global Tiger Initiative.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00130",
-   "question": "Which pollutant is described as: Raises water temperature and harms aquatic life?",
-   "options": [
-    "Thermal discharge from power plants",
-    "Radioactive waste",
-    "Sulphur dioxide",
-    "Chlorofluorocarbons"
-   ],
-   "answer": 0,
-   "explanation": "Raises water temperature and harms aquatic life is linked to Thermal discharge from power plants.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00131",
-   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
-   "options": [
-    "Sambhar Lake",
-    "Loktak Lake",
-    "Nanda Devi Biosphere Reserve",
-    "Pachmarhi Biosphere Reserve"
-   ],
-   "answer": 0,
-   "explanation": "Sambhar Lake is located in Rajasthan.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00132",
-   "question": "Which law or scheme is described as: Conservation of elephants?",
-   "options": [
-    "Water Act 1974",
-    "Project Elephant",
-    "Air Act 1981",
-    "Wildlife Protection Act 1972"
-   ],
-   "answer": 1,
-   "explanation": "Conservation of elephants refers to Project Elephant.",
-   "topic": "Environmental Laws and Schemes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00133",
-   "question": "Tadoba National Park is located in which state?",
-   "options": [
-    "Arunachal Pradesh",
-    "Odisha",
-    "Meghalaya",
-    "Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "Tadoba National Park is located in Maharashtra.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00134",
-   "question": "Which agreement or organisation is described as: Limiting global temperature rise to well below two degrees Celsius?",
-   "options": [
-    "Basel Convention",
-    "Minamata Convention",
-    "Cartagena Protocol",
-    "Paris Agreement"
-   ],
-   "answer": 3,
-   "explanation": "Limiting global temperature rise to well below two degrees Celsius describes the Paris Agreement.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00135",
-   "question": "Which pollutant is described as: Cause acid rain and smog?",
-   "options": [
-    "Methane",
-    "Lead",
-    "Plastic waste",
-    "Nitrogen oxides"
-   ],
-   "answer": 3,
-   "explanation": "Cause acid rain and smog is linked to Nitrogen oxides.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00136",
-   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
-   "options": [
-    "Simlipal Biosphere Reserve",
-    "Achanakmar Amarkantak Biosphere Reserve",
-    "Seshachalam Biosphere Reserve",
-    "Gulf of Mannar Biosphere Reserve"
-   ],
-   "answer": 3,
-   "explanation": "Gulf of Mannar Biosphere Reserve is located in Tamil Nadu.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00137",
-   "question": "Which law or scheme is described as: Adjudication of environmental disputes?",
-   "options": [
-    "Namami Gange",
-    "National Clean Air Programme",
-    "National Green Tribunal",
-    "Swachh Bharat Mission"
-   ],
-   "answer": 2,
-   "explanation": "Adjudication of environmental disputes refers to National Green Tribunal.",
-   "topic": "Environmental Laws and Schemes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00138",
-   "question": "Dibang Wildlife Sanctuary is located in which state?",
-   "options": [
-    "Arunachal Pradesh",
-    "Odisha",
-    "Assam",
-    "Himachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Dibang Wildlife Sanctuary is located in Arunachal Pradesh.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00139",
-   "question": "Which agreement or organisation is described as: Wetlands facing ecological change?",
-   "options": [
-    "Kigali Amendment",
-    "Ramsar Montreux Record",
-    "Sendai Framework",
-    "Nagoya Protocol"
-   ],
-   "answer": 1,
-   "explanation": "Wetlands facing ecological change describes the Ramsar Montreux Record.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00140",
-   "question": "Which pollutant is described as: Cause algal blooms in water?",
-   "options": [
-    "Oil spills",
-    "Phosphate detergents",
-    "Noise above 85 decibels",
-    "Particulate matter PM 2.5"
-   ],
-   "answer": 1,
-   "explanation": "Cause algal blooms in water is linked to Phosphate detergents.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00141",
-   "question": "Which biosphere reserve or wetland is located in Jammu and Kashmir?",
-   "options": [
-    "Panna Biosphere Reserve",
-    "Wular Lake",
-    "Chilika Lake",
-    "Cold Desert Biosphere Reserve"
-   ],
-   "answer": 1,
-   "explanation": "Wular Lake is located in Jammu and Kashmir.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00142",
-   "question": "Which law or scheme is described as: Conservation of biological diversity?",
-   "options": [
-    "National Action Plan on Climate Change",
-    "Biological Diversity Act 2002",
-    "Forest Conservation Act 1980",
-    "National Clean Air Programme"
-   ],
-   "answer": 1,
-   "explanation": "Conservation of biological diversity refers to Biological Diversity Act 2002.",
-   "topic": "Environmental Laws and Schemes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00143",
-   "question": "Sundarbans National Park is located in which state?",
-   "options": [
-    "West Bengal",
-    "Karnataka",
-    "Odisha",
-    "Chhattisgarh"
-   ],
-   "answer": 0,
-   "explanation": "Sundarbans National Park is located in West Bengal.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00144",
-   "question": "Which agreement or organisation is described as: Phase down of hydrofluorocarbons?",
-   "options": [
-    "Kigali Amendment",
-    "Stockholm Convention",
-    "Nagoya Protocol",
-    "Sustainable Development Goals"
-   ],
-   "answer": 0,
-   "explanation": "Phase down of hydrofluorocarbons describes the Kigali Amendment.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00145",
-   "question": "Which pollutant is described as: Damage marine life and coastlines?",
-   "options": [
-    "Oil spills",
-    "Chlorofluorocarbons",
-    "Particulate matter PM 2.5",
-    "Electronic waste"
-   ],
-   "answer": 0,
-   "explanation": "Damage marine life and coastlines is linked to Oil spills.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00146",
-   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
-   "options": [
-    "Panna Biosphere Reserve",
-    "Pachmarhi Biosphere Reserve",
-    "Cold Desert Biosphere Reserve",
-    "Deepor Beel"
-   ],
-   "answer": 0,
-   "explanation": "Panna Biosphere Reserve is located in Madhya Pradesh.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00147",
-   "question": "Which law or scheme is described as: Protection of wild animals and plants?",
-   "options": [
-    "Compensatory Afforestation Fund",
-    "Namami Gange",
-    "National Action Plan on Climate Change",
-    "Wildlife Protection Act 1972"
-   ],
-   "answer": 3,
-   "explanation": "Protection of wild animals and plants refers to Wildlife Protection Act 1972.",
-   "topic": "Environmental Laws and Schemes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00148",
-   "question": "Keoladeo National Park is located in which state?",
-   "options": [
-    "Rajasthan",
-    "Kerala",
-    "Madhya Pradesh",
-    "Uttarakhand"
-   ],
-   "answer": 0,
-   "explanation": "Keoladeo National Park is located in Rajasthan.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00149",
    "question": "Which agreement or organisation is described as: Control of transboundary movement of hazardous waste?",
    "options": [
-    "Cartagena Protocol",
-    "Basel Convention",
-    "Vienna Convention",
-    "Kigali Amendment"
+    "Stockholm Convention",
+    "Kigali Amendment",
+    "Minamata Convention",
+    "Basel Convention"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Control of transboundary movement of hazardous waste describes the Basel Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "environmental-studies-00150",
+   "id": "environmental-studies-00130",
    "question": "Which pollutant is described as: Potent greenhouse gas from livestock and paddy fields?",
    "options": [
-    "Plastic waste",
-    "Methane",
-    "Nitrate from fertilisers",
-    "Oil spills"
+    "Chlorofluorocarbons",
+    "Oil spills",
+    "Lead",
+    "Methane"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Potent greenhouse gas from livestock and paddy fields is linked to Methane.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "environmental-studies-00151",
-   "question": "Which biosphere reserve or wetland is located in Odisha?",
-   "options": [
-    "Seshachalam Biosphere Reserve",
-    "Simlipal Biosphere Reserve",
-    "Keoladeo Ghana",
-    "Panna Biosphere Reserve"
-   ],
-   "answer": 1,
-   "explanation": "Simlipal Biosphere Reserve is located in Odisha.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00152",
-   "question": "Which law or scheme is described as: Prevention of air pollution?",
-   "options": [
-    "Eco Sensitive Zone notification",
-    "National Action Plan on Climate Change",
-    "Air Act 1981",
-    "Namami Gange"
-   ],
-   "answer": 2,
-   "explanation": "Prevention of air pollution refers to Air Act 1981.",
-   "topic": "Environmental Laws and Schemes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00153",
-   "question": "Intanki National Park is located in which state?",
-   "options": [
-    "Arunachal Pradesh",
-    "Maharashtra",
-    "Nagaland",
-    "Gujarat"
-   ],
-   "answer": 2,
-   "explanation": "Intanki National Park is located in Nagaland.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00154",
-   "question": "Which agreement or organisation is described as: Biosafety of living modified organisms?",
-   "options": [
-    "Nagoya Protocol",
-    "Convention on Biological Diversity",
-    "Cartagena Protocol",
-    "Vienna Convention"
-   ],
-   "answer": 2,
-   "explanation": "Biosafety of living modified organisms describes the Cartagena Protocol.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00155",
-   "question": "Which pollutant is described as: Persists in the environment for centuries?",
-   "options": [
-    "Particulate matter PM 2.5",
-    "Mercury",
-    "Plastic waste",
-    "Nitrate from fertilisers"
-   ],
-   "answer": 2,
-   "explanation": "Persists in the environment for centuries is linked to Plastic waste.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "environmental-studies-00156",
+   "id": "environmental-studies-00131",
    "question": "Which biosphere reserve or wetland is located in Andhra Pradesh?",
    "options": [
-    "Cold Desert Biosphere Reserve",
-    "Great Nicobar Biosphere Reserve",
+    "Sambhar Lake",
+    "Achanakmar Amarkantak Biosphere Reserve",
     "Seshachalam Biosphere Reserve",
     "Keoladeo Ghana"
    ],
@@ -2354,16 +1979,391 @@
    "source": "generated"
   },
   {
-   "id": "environmental-studies-00157",
-   "question": "Which law or scheme is described as: Funds for afforestation in lieu of diverted forest?",
+   "id": "environmental-studies-00132",
+   "question": "Which law or scheme is described as: Conservation of biological diversity?",
    "options": [
-    "Swachh Bharat Mission",
-    "Project Cheetah",
-    "Water Act 1974",
+    "Forest Conservation Act 1980",
+    "Biological Diversity Act 2002",
+    "Namami Gange",
     "Compensatory Afforestation Fund"
    ],
+   "answer": 1,
+   "explanation": "Conservation of biological diversity refers to Biological Diversity Act 2002.",
+   "topic": "Environmental Laws and Schemes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00133",
+   "question": "Tadoba National Park is located in which state?",
+   "options": [
+    "Madhya Pradesh",
+    "Meghalaya",
+    "West Bengal",
+    "Maharashtra"
+   ],
    "answer": 3,
-   "explanation": "Funds for afforestation in lieu of diverted forest refers to Compensatory Afforestation Fund.",
+   "explanation": "Tadoba National Park is located in Maharashtra.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00134",
+   "question": "Which agreement or organisation is described as: Protection of the ozone layer?",
+   "options": [
+    "Paris Agreement",
+    "Basel Convention",
+    "Vienna Convention",
+    "UN Framework Convention on Climate Change"
+   ],
+   "answer": 2,
+   "explanation": "Protection of the ozone layer describes the Vienna Convention.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00135",
+   "question": "Which pollutant is described as: Causes eutrophication of water bodies?",
+   "options": [
+    "Nitrogen oxides",
+    "Methane",
+    "Nitrate from fertilisers",
+    "Fluoride"
+   ],
+   "answer": 2,
+   "explanation": "Causes eutrophication of water bodies is linked to Nitrate from fertilisers.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00136",
+   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
+   "options": [
+    "Sundarbans Biosphere Reserve",
+    "Panna Biosphere Reserve",
+    "Sambhar Lake",
+    "Gulf of Mannar Biosphere Reserve"
+   ],
+   "answer": 1,
+   "explanation": "Panna Biosphere Reserve is located in Madhya Pradesh.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00137",
+   "question": "Which law or scheme is described as: Adjudication of environmental disputes?",
+   "options": [
+    "Wildlife Protection Act 1972",
+    "Water Act 1974",
+    "Project Cheetah",
+    "National Green Tribunal"
+   ],
+   "answer": 3,
+   "explanation": "Adjudication of environmental disputes refers to National Green Tribunal.",
+   "topic": "Environmental Laws and Schemes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00138",
+   "question": "Dibang Wildlife Sanctuary is located in which state?",
+   "options": [
+    "Arunachal Pradesh",
+    "Kerala",
+    "Nagaland",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "explanation": "Dibang Wildlife Sanctuary is located in Arunachal Pradesh.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00139",
+   "question": "Which agreement or organisation is described as: Conservation of biological diversity?",
+   "options": [
+    "Global Tiger Initiative",
+    "Ramsar Convention",
+    "Convention on Biological Diversity",
+    "Basel Convention"
+   ],
+   "answer": 2,
+   "explanation": "Conservation of biological diversity describes the Convention on Biological Diversity.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00140",
+   "question": "Which pollutant is described as: Bioaccumulates and damages the brain?",
+   "options": [
+    "Thermal discharge from power plants",
+    "Carbon dioxide",
+    "Mercury",
+    "Methane"
+   ],
+   "answer": 2,
+   "explanation": "Bioaccumulates and damages the brain is linked to Mercury.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00141",
+   "question": "Which biosphere reserve or wetland is located in Sikkim?",
+   "options": [
+    "Loktak Lake",
+    "Cold Desert Biosphere Reserve",
+    "Kanchenjunga Biosphere Reserve",
+    "Wular Lake"
+   ],
+   "answer": 2,
+   "explanation": "Kanchenjunga Biosphere Reserve is located in Sikkim.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00142",
+   "question": "Which law or scheme is described as: Reintroduction of cheetahs?",
+   "options": [
+    "Forest Conservation Act 1980",
+    "Project Cheetah",
+    "National Green Tribunal",
+    "Compensatory Afforestation Fund"
+   ],
+   "answer": 1,
+   "explanation": "Reintroduction of cheetahs refers to Project Cheetah.",
+   "topic": "Environmental Laws and Schemes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00143",
+   "question": "Sundarbans National Park is located in which state?",
+   "options": [
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "West Bengal",
+    "Madhya Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Sundarbans National Park is located in West Bengal.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00144",
+   "question": "Which agreement or organisation is described as: Framework for climate action?",
+   "options": [
+    "Stockholm Convention",
+    "Convention on Biological Diversity",
+    "UN Decade on Ecosystem Restoration",
+    "UN Framework Convention on Climate Change"
+   ],
+   "answer": 3,
+   "explanation": "Framework for climate action describes the UN Framework Convention on Climate Change.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00145",
+   "question": "Which pollutant is described as: Causes fluorosis in excess?",
+   "options": [
+    "Chlorofluorocarbons",
+    "Mercury",
+    "Fly ash from thermal plants",
+    "Fluoride"
+   ],
+   "answer": 3,
+   "explanation": "Causes fluorosis in excess is linked to Fluoride.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00146",
+   "question": "Which biosphere reserve or wetland is located in Odisha?",
+   "options": [
+    "Loktak Lake",
+    "Panna Biosphere Reserve",
+    "Chilika Lake",
+    "Agasthyamalai Biosphere Reserve"
+   ],
+   "answer": 2,
+   "explanation": "Chilika Lake is located in Odisha.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00147",
+   "question": "Which law or scheme is described as: Control of diversion of forest land?",
+   "options": [
+    "Compensatory Afforestation Fund",
+    "Forest Conservation Act 1980",
+    "Project Tiger",
+    "Project Cheetah"
+   ],
+   "answer": 1,
+   "explanation": "Control of diversion of forest land refers to Forest Conservation Act 1980.",
+   "topic": "Environmental Laws and Schemes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00148",
+   "question": "Keoladeo National Park is located in which state?",
+   "options": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Bihar",
+    "Ladakh"
+   ],
+   "answer": 0,
+   "explanation": "Keoladeo National Park is located in Rajasthan.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00149",
+   "question": "Which agreement or organisation is described as: Disaster risk reduction?",
+   "options": [
+    "Sendai Framework",
+    "CITES",
+    "Montreal Protocol",
+    "Vienna Convention"
+   ],
+   "answer": 0,
+   "explanation": "Disaster risk reduction describes the Sendai Framework.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00150",
+   "question": "Which pollutant is described as: Causes hearing loss?",
+   "options": [
+    "Noise above 85 decibels",
+    "Arsenic",
+    "Carbon monoxide",
+    "Nitrate from fertilisers"
+   ],
+   "answer": 0,
+   "explanation": "Causes hearing loss is linked to Noise above 85 decibels.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00151",
+   "question": "Which biosphere reserve or wetland is located in Manipur?",
+   "options": [
+    "Sundarbans Biosphere Reserve",
+    "Deepor Beel",
+    "Seshachalam Biosphere Reserve",
+    "Loktak Lake"
+   ],
+   "answer": 3,
+   "explanation": "Loktak Lake is located in Manipur.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00152",
+   "question": "Which law or scheme is described as: Prevention of air pollution?",
+   "options": [
+    "National Clean Air Programme",
+    "Wildlife Protection Act 1972",
+    "Eco Sensitive Zone notification",
+    "Air Act 1981"
+   ],
+   "answer": 3,
+   "explanation": "Prevention of air pollution refers to Air Act 1981.",
+   "topic": "Environmental Laws and Schemes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00153",
+   "question": "Intanki National Park is located in which state?",
+   "options": [
+    "Karnataka",
+    "Nagaland",
+    "Assam",
+    "Mizoram"
+   ],
+   "answer": 1,
+   "explanation": "Intanki National Park is located in Nagaland.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00154",
+   "question": "Which agreement or organisation is described as: Cooperation on solar energy?",
+   "options": [
+    "Nagoya Protocol",
+    "Sendai Framework",
+    "International Solar Alliance",
+    "Stockholm Convention"
+   ],
+   "answer": 2,
+   "explanation": "Cooperation on solar energy describes the International Solar Alliance.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00155",
+   "question": "Which pollutant is described as: Causes genetic damage and cancer?",
+   "options": [
+    "Particulate matter PM 2.5",
+    "Noise above 85 decibels",
+    "Radioactive waste",
+    "Chlorofluorocarbons"
+   ],
+   "answer": 2,
+   "explanation": "Causes genetic damage and cancer is linked to Radioactive waste.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00156",
+   "question": "Which biosphere reserve or wetland is located in West Bengal?",
+   "options": [
+    "Point Calimere",
+    "Sundarbans Biosphere Reserve",
+    "Simlipal Biosphere Reserve",
+    "Agasthyamalai Biosphere Reserve"
+   ],
+   "answer": 1,
+   "explanation": "Sundarbans Biosphere Reserve is located in West Bengal.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "environmental-studies-00157",
+   "question": "Which law or scheme is described as: Cleaning the Ganga?",
+   "options": [
+    "Wildlife Protection Act 1972",
+    "National Action Plan on Climate Change",
+    "Namami Gange",
+    "National Clean Air Programme"
+   ],
+   "answer": 2,
+   "explanation": "Cleaning the Ganga refers to Namami Gange.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2372,12 +2372,12 @@
    "id": "environmental-studies-00158",
    "question": "Nameri Tiger Reserve is located in which state?",
    "options": [
-    "Chhattisgarh",
-    "Karnataka",
-    "Meghalaya",
-    "Assam"
+    "Madhya Pradesh",
+    "Assam",
+    "Bihar",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nameri Tiger Reserve is located in Assam.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2385,60 +2385,60 @@
   },
   {
    "id": "environmental-studies-00159",
-   "question": "Which agreement or organisation is described as: Seventeen goals for people and planet by 2030?",
+   "question": "Which agreement or organisation is described as: Limiting global temperature rise to well below two degrees Celsius?",
    "options": [
-    "Sustainable Development Goals",
-    "Global Tiger Initiative",
-    "Vienna Convention",
-    "UN Framework Convention on Climate Change"
+    "Cartagena Protocol",
+    "UN Decade on Ecosystem Restoration",
+    "UN Framework Convention on Climate Change",
+    "Paris Agreement"
    ],
-   "answer": 0,
-   "explanation": "Seventeen goals for people and planet by 2030 describes the Sustainable Development Goals.",
+   "answer": 3,
+   "explanation": "Limiting global temperature rise to well below two degrees Celsius describes the Paris Agreement.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00160",
-   "question": "Which pollutant is described as: Releases heavy metals when dumped improperly?",
+   "question": "Which pollutant is described as: Cause acid rain and smog?",
    "options": [
-    "Electronic waste",
-    "Thermal discharge from power plants",
-    "Nitrate from fertilisers",
-    "Fluoride"
+    "Plastic waste",
+    "Fly ash from thermal plants",
+    "Fluoride",
+    "Nitrogen oxides"
    ],
-   "answer": 0,
-   "explanation": "Releases heavy metals when dumped improperly is linked to Electronic waste.",
+   "answer": 3,
+   "explanation": "Cause acid rain and smog is linked to Nitrogen oxides.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00161",
-   "question": "Which biosphere reserve or wetland is located in Assam?",
+   "question": "Which biosphere reserve or wetland is located in Odisha?",
    "options": [
-    "Deepor Beel",
-    "Sambhar Lake",
-    "Keoladeo Ghana",
-    "Kanchenjunga Biosphere Reserve"
+    "Seshachalam Biosphere Reserve",
+    "Pachmarhi Biosphere Reserve",
+    "Simlipal Biosphere Reserve",
+    "Point Calimere"
    ],
-   "answer": 0,
-   "explanation": "Deepor Beel is located in Assam.",
+   "answer": 2,
+   "explanation": "Simlipal Biosphere Reserve is located in Odisha.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00162",
-   "question": "Which law or scheme is described as: Conservation of tigers?",
+   "question": "Which law or scheme is described as: Umbrella law for environmental protection?",
    "options": [
+    "Environment Protection Act 1986",
+    "Project Tiger",
     "Biological Diversity Act 2002",
-    "Water Act 1974",
-    "Air Act 1981",
-    "Project Tiger"
+    "National Green Tribunal"
    ],
-   "answer": 3,
-   "explanation": "Conservation of tigers refers to Project Tiger.",
+   "answer": 0,
+   "explanation": "Umbrella law for environmental protection refers to Environment Protection Act 1986.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2447,12 +2447,12 @@
    "id": "environmental-studies-00163",
    "question": "Hemis National Park is located in which state?",
    "options": [
+    "Rajasthan",
     "Ladakh",
-    "Karnataka",
-    "Maharashtra",
-    "Bihar"
+    "West Bengal",
+    "Odisha"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Hemis National Park is located in Ladakh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2462,10 +2462,10 @@
    "id": "environmental-studies-00164",
    "question": "Which agreement or organisation is described as: Phasing out ozone depleting substances?",
    "options": [
-    "Kigali Amendment",
+    "International Solar Alliance",
     "Montreal Protocol",
     "Basel Convention",
-    "CITES"
+    "Ramsar Convention"
    ],
    "answer": 1,
    "explanation": "Phasing out ozone depleting substances describes the Montreal Protocol.",
@@ -2477,10 +2477,10 @@
    "id": "environmental-studies-00165",
    "question": "Which pollutant is described as: Reduces oxygen carrying capacity of blood?",
    "options": [
-    "Oil spills",
+    "Radioactive waste",
     "Carbon monoxide",
     "Methane",
-    "Arsenic"
+    "Carbon dioxide"
    ],
    "answer": 1,
    "explanation": "Reduces oxygen carrying capacity of blood is linked to Carbon monoxide.",
@@ -2490,30 +2490,30 @@
   },
   {
    "id": "environmental-studies-00166",
-   "question": "Which biosphere reserve or wetland is located in Tamil Nadu, Kerala and Karnataka?",
+   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
    "options": [
-    "Panna Biosphere Reserve",
-    "Nilgiri Biosphere Reserve",
-    "Simlipal Biosphere Reserve",
+    "Gulf of Mannar Biosphere Reserve",
+    "Cold Desert Biosphere Reserve",
+    "Wular Lake",
     "Agasthyamalai Biosphere Reserve"
    ],
-   "answer": 1,
-   "explanation": "Nilgiri Biosphere Reserve is located in Tamil Nadu, Kerala and Karnataka.",
+   "answer": 0,
+   "explanation": "Gulf of Mannar Biosphere Reserve is located in Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00167",
-   "question": "Which law or scheme is described as: Reintroduction of cheetahs?",
+   "question": "Which law or scheme is described as: Conservation of tigers?",
    "options": [
-    "Project Cheetah",
+    "Water Act 1974",
+    "National Green Tribunal",
     "Forest Conservation Act 1980",
-    "Project Tiger",
-    "Compensatory Afforestation Fund"
+    "Project Tiger"
    ],
-   "answer": 0,
-   "explanation": "Reintroduction of cheetahs refers to Project Cheetah.",
+   "answer": 3,
+   "explanation": "Conservation of tigers refers to Project Tiger.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2522,12 +2522,12 @@
    "id": "environmental-studies-00168",
    "question": "Rajaji National Park is located in which state?",
    "options": [
-    "Odisha",
-    "Haryana",
     "Uttarakhand",
-    "Chhattisgarh"
+    "Arunachal Pradesh",
+    "Manipur",
+    "West Bengal"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Rajaji National Park is located in Uttarakhand.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2535,60 +2535,60 @@
   },
   {
    "id": "environmental-studies-00169",
-   "question": "Which agreement or organisation is described as: Access and benefit sharing of genetic resources?",
+   "question": "Which agreement or organisation is described as: Control of mercury emissions?",
    "options": [
-    "Sustainable Development Goals",
-    "Nagoya Protocol",
-    "UN Framework Convention on Climate Change",
-    "Montreal Protocol"
+    "Minamata Convention",
+    "Montreal Protocol",
+    "Kigali Amendment",
+    "Kyoto Protocol"
    ],
-   "answer": 1,
-   "explanation": "Access and benefit sharing of genetic resources describes the Nagoya Protocol.",
+   "answer": 0,
+   "explanation": "Control of mercury emissions describes the Minamata Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00170",
-   "question": "Which pollutant is described as: Fine particles that reach deep into the lungs?",
+   "question": "Which pollutant is described as: Damages the nervous system?",
    "options": [
-    "Electronic waste",
-    "Particulate matter PM 2.5",
-    "Fluoride",
-    "Carbon monoxide"
+    "Lead",
+    "Carbon monoxide",
+    "Oil spills",
+    "Sulphur dioxide"
    ],
-   "answer": 1,
-   "explanation": "Fine particles that reach deep into the lungs is linked to Particulate matter PM 2.5.",
+   "answer": 0,
+   "explanation": "Damages the nervous system is linked to Lead.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00171",
-   "question": "Which biosphere reserve or wetland is located in Himachal Pradesh?",
+   "question": "Which biosphere reserve or wetland is located in Jammu and Kashmir?",
    "options": [
-    "Deepor Beel",
-    "Cold Desert Biosphere Reserve",
-    "Kanchenjunga Biosphere Reserve",
-    "Nilgiri Biosphere Reserve"
+    "Wular Lake",
+    "Agasthyamalai Biosphere Reserve",
+    "Great Nicobar Biosphere Reserve",
+    "Sambhar Lake"
    ],
-   "answer": 1,
-   "explanation": "Cold Desert Biosphere Reserve is located in Himachal Pradesh.",
+   "answer": 0,
+   "explanation": "Wular Lake is located in Jammu and Kashmir.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00172",
-   "question": "Which law or scheme is described as: Cleanliness and sanitation?",
+   "question": "Which law or scheme is described as: Eight missions on climate change?",
    "options": [
-    "Project Cheetah",
-    "Forest Conservation Act 1980",
-    "Water Act 1974",
-    "Swachh Bharat Mission"
+    "National Action Plan on Climate Change",
+    "Namami Gange",
+    "Biological Diversity Act 2002",
+    "Forest Conservation Act 1980"
    ],
-   "answer": 3,
-   "explanation": "Cleanliness and sanitation refers to Swachh Bharat Mission.",
+   "answer": 0,
+   "explanation": "Eight missions on climate change refers to National Action Plan on Climate Change.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2597,12 +2597,12 @@
    "id": "environmental-studies-00173",
    "question": "Pench National Park is located in which state?",
    "options": [
-    "Ladakh",
-    "Maharashtra",
-    "Madhya Pradesh",
-    "Arunachal Pradesh"
+    "Rajasthan",
+    "Chhattisgarh",
+    "Meghalaya",
+    "Madhya Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Pench National Park is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2610,60 +2610,60 @@
   },
   {
    "id": "environmental-studies-00174",
-   "question": "Which agreement or organisation is described as: Control of international trade in endangered species?",
+   "question": "Which agreement or organisation is described as: Reduction of greenhouse gas emissions by developed countries?",
    "options": [
-    "UN Decade on Ecosystem Restoration",
-    "Sustainable Development Goals",
+    "Kyoto Protocol",
+    "Cartagena Protocol",
     "Vienna Convention",
-    "CITES"
+    "Minamata Convention"
    ],
-   "answer": 3,
-   "explanation": "Control of international trade in endangered species describes the CITES.",
+   "answer": 0,
+   "explanation": "Reduction of greenhouse gas emissions by developed countries describes the Kyoto Protocol.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00175",
-   "question": "Which pollutant is described as: Causes skin lesions and cancer in groundwater?",
+   "question": "Which pollutant is described as: Causes acid rain?",
    "options": [
-    "Fly ash from thermal plants",
-    "Electronic waste",
+    "Sulphur dioxide",
+    "Plastic waste",
     "Nitrate from fertilisers",
-    "Arsenic"
+    "Lead"
    ],
-   "answer": 3,
-   "explanation": "Causes skin lesions and cancer in groundwater is linked to Arsenic.",
+   "answer": 0,
+   "explanation": "Causes acid rain is linked to Sulphur dioxide.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00176",
-   "question": "Which biosphere reserve or wetland is located in Kerala and Tamil Nadu?",
+   "question": "Which biosphere reserve or wetland is located in Andaman and Nicobar Islands?",
    "options": [
-    "Point Calimere",
-    "Deepor Beel",
     "Keoladeo Ghana",
-    "Agasthyamalai Biosphere Reserve"
+    "Great Nicobar Biosphere Reserve",
+    "Deepor Beel",
+    "Sambhar Lake"
    ],
-   "answer": 3,
-   "explanation": "Agasthyamalai Biosphere Reserve is located in Kerala and Tamil Nadu.",
+   "answer": 1,
+   "explanation": "Great Nicobar Biosphere Reserve is located in Andaman and Nicobar Islands.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00177",
-   "question": "Which law or scheme is described as: Reduction of air pollution in cities?",
+   "question": "Which law or scheme is described as: Prevention of water pollution?",
    "options": [
-    "National Clean Air Programme",
-    "Wildlife Protection Act 1972",
-    "Compensatory Afforestation Fund",
-    "Environment Protection Act 1986"
+    "Project Cheetah",
+    "Project Elephant",
+    "Water Act 1974",
+    "National Action Plan on Climate Change"
    ],
-   "answer": 0,
-   "explanation": "Reduction of air pollution in cities refers to National Clean Air Programme.",
+   "answer": 2,
+   "explanation": "Prevention of water pollution refers to Water Act 1974.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2672,12 +2672,12 @@
    "id": "environmental-studies-00178",
    "question": "Mudumalai National Park is located in which state?",
    "options": [
-    "Maharashtra",
+    "Bihar",
+    "Jammu and Kashmir",
     "Tamil Nadu",
-    "Madhya Pradesh",
-    "Jammu and Kashmir"
+    "Manipur"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Mudumalai National Park is located in Tamil Nadu.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2685,60 +2685,60 @@
   },
   {
    "id": "environmental-studies-00179",
-   "question": "Which agreement or organisation is described as: Cooperation on solar energy?",
+   "question": "Which agreement or organisation is described as: Conservation of wild tigers?",
    "options": [
-    "Minamata Convention",
-    "Cartagena Protocol",
-    "Paris Agreement",
-    "International Solar Alliance"
+    "Global Tiger Initiative",
+    "UN Framework Convention on Climate Change",
+    "Basel Convention",
+    "Paris Agreement"
    ],
-   "answer": 3,
-   "explanation": "Cooperation on solar energy describes the International Solar Alliance.",
+   "answer": 0,
+   "explanation": "Conservation of wild tigers describes the Global Tiger Initiative.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00180",
-   "question": "Which pollutant is described as: Causes genetic damage and cancer?",
+   "question": "Which pollutant is described as: Raises water temperature and harms aquatic life?",
    "options": [
-    "Lead",
-    "Plastic waste",
-    "Nitrogen oxides",
-    "Radioactive waste"
+    "Thermal discharge from power plants",
+    "Fluoride",
+    "Methane",
+    "Nitrogen oxides"
    ],
-   "answer": 3,
-   "explanation": "Causes genetic damage and cancer is linked to Radioactive waste.",
+   "answer": 0,
+   "explanation": "Raises water temperature and harms aquatic life is linked to Thermal discharge from power plants.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00181",
-   "question": "Which biosphere reserve or wetland is located in Manipur?",
+   "question": "Which biosphere reserve or wetland is located in Uttarakhand?",
    "options": [
-    "Achanakmar Amarkantak Biosphere Reserve",
-    "Seshachalam Biosphere Reserve",
-    "Gulf of Mannar Biosphere Reserve",
-    "Loktak Lake"
+    "Panna Biosphere Reserve",
+    "Nanda Devi Biosphere Reserve",
+    "Cold Desert Biosphere Reserve",
+    "Nilgiri Biosphere Reserve"
    ],
-   "answer": 3,
-   "explanation": "Loktak Lake is located in Manipur.",
+   "answer": 1,
+   "explanation": "Nanda Devi Biosphere Reserve is located in Uttarakhand.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00182",
-   "question": "Which law or scheme is described as: Umbrella law for environmental protection?",
+   "question": "Which law or scheme is described as: Cleanliness and sanitation?",
    "options": [
-    "Environment Protection Act 1986",
     "Water Act 1974",
-    "National Action Plan on Climate Change",
-    "National Clean Air Programme"
+    "Swachh Bharat Mission",
+    "Project Cheetah",
+    "Project Elephant"
    ],
-   "answer": 0,
-   "explanation": "Umbrella law for environmental protection refers to Environment Protection Act 1986.",
+   "answer": 1,
+   "explanation": "Cleanliness and sanitation refers to Swachh Bharat Mission.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2747,12 +2747,12 @@
    "id": "environmental-studies-00183",
    "question": "Hastinapur Wildlife Sanctuary is located in which state?",
    "options": [
+    "Bihar",
     "Uttar Pradesh",
-    "Chhattisgarh",
-    "Assam",
-    "Madhya Pradesh"
+    "Jharkhand",
+    "Uttarakhand"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Hastinapur Wildlife Sanctuary is located in Uttar Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2760,45 +2760,45 @@
   },
   {
    "id": "environmental-studies-00184",
-   "question": "Which agreement or organisation is described as: Conservation and wise use of wetlands?",
+   "question": "Which agreement or organisation is described as: Biosafety of living modified organisms?",
    "options": [
-    "Cartagena Protocol",
-    "Ramsar Convention",
+    "Basel Convention",
     "Convention on Biological Diversity",
-    "Sendai Framework"
+    "Paris Agreement",
+    "Cartagena Protocol"
    ],
-   "answer": 1,
-   "explanation": "Conservation and wise use of wetlands describes the Ramsar Convention.",
+   "answer": 3,
+   "explanation": "Biosafety of living modified organisms describes the Cartagena Protocol.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00185",
-   "question": "Which pollutant is described as: Traps heat and causes global warming?",
+   "question": "Which pollutant is described as: Persists in the environment for centuries?",
    "options": [
-    "Plastic waste",
-    "Carbon dioxide",
+    "Methane",
     "Mercury",
-    "Noise above 85 decibels"
+    "Nitrogen oxides",
+    "Plastic waste"
    ],
-   "answer": 1,
-   "explanation": "Traps heat and causes global warming is linked to Carbon dioxide.",
+   "answer": 3,
+   "explanation": "Persists in the environment for centuries is linked to Plastic waste.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00186",
-   "question": "Which biosphere reserve or wetland is located in West Bengal?",
+   "question": "Which biosphere reserve or wetland is located in Tamil Nadu, Kerala and Karnataka?",
    "options": [
-    "Seshachalam Biosphere Reserve",
-    "Sundarbans Biosphere Reserve",
-    "Great Nicobar Biosphere Reserve",
-    "Chilika Lake"
+    "Nilgiri Biosphere Reserve",
+    "Kanchenjunga Biosphere Reserve",
+    "Deepor Beel",
+    "Keoladeo Ghana"
    ],
-   "answer": 1,
-   "explanation": "Sundarbans Biosphere Reserve is located in West Bengal.",
+   "answer": 0,
+   "explanation": "Nilgiri Biosphere Reserve is located in Tamil Nadu, Kerala and Karnataka.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -2807,13 +2807,13 @@
    "id": "environmental-studies-00187",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Air Act 1981 - Conservation of elephants",
-    "Air Act 1981 - Eight missions on climate change",
-    "Air Act 1981 - Prevention of air pollution",
-    "Air Act 1981 - Conservation of tigers"
+    "Project Tiger - Conservation of tigers",
+    "Project Tiger - Conservation of biological diversity",
+    "Project Tiger - Reintroduction of cheetahs",
+    "Project Tiger - Cleaning the Ganga"
    ],
-   "answer": 2,
-   "explanation": "Only Air Act 1981 - Prevention of air pollution is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Project Tiger - Conservation of tigers is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2822,12 +2822,12 @@
    "id": "environmental-studies-00188",
    "question": "Nameri National Park is located in which state?",
    "options": [
-    "Bihar",
-    "Chhattisgarh",
     "Assam",
-    "Uttarakhand"
+    "Maharashtra",
+    "Jharkhand",
+    "Karnataka"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Nameri National Park is located in Assam.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2835,45 +2835,45 @@
   },
   {
    "id": "environmental-studies-00189",
-   "question": "Which agreement or organisation is described as: Restoring degraded ecosystems?",
+   "question": "Which agreement or organisation is described as: Access and benefit sharing of genetic resources?",
    "options": [
-    "UN Decade on Ecosystem Restoration",
-    "Vienna Convention",
-    "Kyoto Protocol",
-    "Ramsar Montreux Record"
+    "Nagoya Protocol",
+    "Ramsar Montreux Record",
+    "Stockholm Convention",
+    "International Solar Alliance"
    ],
    "answer": 0,
-   "explanation": "Restoring degraded ecosystems describes the UN Decade on Ecosystem Restoration.",
+   "explanation": "Access and benefit sharing of genetic resources describes the Nagoya Protocol.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00190",
-   "question": "Which pollutant is described as: Air pollution with fine particulate matter?",
+   "question": "Which pollutant is described as: Fine particles that reach deep into the lungs?",
    "options": [
-    "Fly ash from thermal plants",
-    "Nitrate from fertilisers",
-    "Sulphur dioxide",
-    "Phosphate detergents"
+    "Particulate matter PM 2.5",
+    "Phosphate detergents",
+    "Chlorofluorocarbons",
+    "Radioactive waste"
    ],
    "answer": 0,
-   "explanation": "Air pollution with fine particulate matter is linked to Fly ash from thermal plants.",
+   "explanation": "Fine particles that reach deep into the lungs is linked to Particulate matter PM 2.5.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00191",
-   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
+   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
    "options": [
-    "Point Calimere",
-    "Keoladeo Ghana",
+    "Kanchenjunga Biosphere Reserve",
     "Nanda Devi Biosphere Reserve",
-    "Wular Lake"
+    "Sambhar Lake",
+    "Pachmarhi Biosphere Reserve"
    ],
-   "answer": 0,
-   "explanation": "Point Calimere is located in Tamil Nadu.",
+   "answer": 3,
+   "explanation": "Pachmarhi Biosphere Reserve is located in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -2882,13 +2882,13 @@
    "id": "environmental-studies-00192",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Air Act 1981 - Prevention of water pollution",
-    "Air Act 1981 - Reduction of air pollution in cities",
-    "Air Act 1981 - Adjudication of environmental disputes",
-    "Air Act 1981 - Prevention of air pollution"
+    "Project Tiger - Cleanliness and sanitation",
+    "Project Tiger - Reintroduction of cheetahs",
+    "Project Tiger - Umbrella law for environmental protection",
+    "Project Tiger - Conservation of tigers"
    ],
    "answer": 3,
-   "explanation": "Only Air Act 1981 - Prevention of air pollution is correctly matched.",
+   "explanation": "Only Project Tiger - Conservation of tigers is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2897,12 +2897,12 @@
    "id": "environmental-studies-00193",
    "question": "Parambikulam Tiger Reserve is located in which state?",
    "options": [
-    "Uttarakhand",
     "Kerala",
-    "Bihar",
-    "Chhattisgarh"
+    "West Bengal",
+    "Chhattisgarh",
+    "Odisha"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Parambikulam Tiger Reserve is located in Kerala.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -2910,45 +2910,45 @@
   },
   {
    "id": "environmental-studies-00194",
-   "question": "Which agreement or organisation is described as: Framework for climate action?",
+   "question": "Which agreement or organisation is described as: Wetlands facing ecological change?",
    "options": [
-    "Kigali Amendment",
-    "Cartagena Protocol",
-    "UN Framework Convention on Climate Change",
-    "Ramsar Convention"
+    "Stockholm Convention",
+    "Global Tiger Initiative",
+    "UN Decade on Ecosystem Restoration",
+    "Ramsar Montreux Record"
    ],
-   "answer": 2,
-   "explanation": "Framework for climate action describes the UN Framework Convention on Climate Change.",
+   "answer": 3,
+   "explanation": "Wetlands facing ecological change describes the Ramsar Montreux Record.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00195",
-   "question": "Which pollutant is described as: Causes fluorosis in excess?",
+   "question": "Which pollutant is described as: Cause algal blooms in water?",
    "options": [
-    "Oil spills",
-    "Plastic waste",
-    "Fluoride",
-    "Carbon dioxide"
+    "Chlorofluorocarbons",
+    "Thermal discharge from power plants",
+    "Fly ash from thermal plants",
+    "Phosphate detergents"
    ],
-   "answer": 2,
-   "explanation": "Causes fluorosis in excess is linked to Fluoride.",
+   "answer": 3,
+   "explanation": "Cause algal blooms in water is linked to Phosphate detergents.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00196",
-   "question": "Which biosphere reserve or wetland is located in Sikkim?",
+   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
    "options": [
     "Panna Biosphere Reserve",
-    "Seshachalam Biosphere Reserve",
+    "Keoladeo Ghana",
     "Kanchenjunga Biosphere Reserve",
-    "Sundarbans Biosphere Reserve"
+    "Gulf of Mannar Biosphere Reserve"
    ],
-   "answer": 2,
-   "explanation": "Kanchenjunga Biosphere Reserve is located in Sikkim.",
+   "answer": 1,
+   "explanation": "Keoladeo Ghana is located in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -2957,13 +2957,13 @@
    "id": "environmental-studies-00197",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Cheetah - Reintroduction of cheetahs",
-    "Project Cheetah - Conservation of tigers",
-    "Project Cheetah - Prevention of air pollution",
-    "Project Cheetah - Adjudication of environmental disputes"
+    "National Action Plan on Climate Change - Reduction of air pollution in cities",
+    "National Action Plan on Climate Change - Eight missions on climate change",
+    "National Action Plan on Climate Change - Protection of ecologically fragile areas",
+    "National Action Plan on Climate Change - Funds for afforestation in lieu of diverted forest"
    ],
-   "answer": 0,
-   "explanation": "Only Project Cheetah - Reintroduction of cheetahs is correctly matched.",
+   "answer": 1,
+   "explanation": "Only National Action Plan on Climate Change - Eight missions on climate change is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -2973,8 +2973,8 @@
    "question": "Bhimbandh Wildlife Sanctuary is located in which state?",
    "options": [
     "Arunachal Pradesh",
-    "Rajasthan",
-    "Gujarat",
+    "Chhattisgarh",
+    "West Bengal",
     "Bihar"
    ],
    "answer": 3,
@@ -2985,45 +2985,45 @@
   },
   {
    "id": "environmental-studies-00199",
-   "question": "Which agreement or organisation is described as: Reduction of greenhouse gas emissions by developed countries?",
+   "question": "Which agreement or organisation is described as: Control of international trade in endangered species?",
    "options": [
+    "CITES",
     "Kyoto Protocol",
-    "International Solar Alliance",
-    "Kigali Amendment",
-    "Cartagena Protocol"
+    "Minamata Convention",
+    "Ramsar Montreux Record"
    ],
    "answer": 0,
-   "explanation": "Reduction of greenhouse gas emissions by developed countries describes the Kyoto Protocol.",
+   "explanation": "Control of international trade in endangered species describes the CITES.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00200",
-   "question": "Which pollutant is described as: Causes acid rain?",
+   "question": "Which pollutant is described as: Causes skin lesions and cancer in groundwater?",
    "options": [
+    "Arsenic",
     "Sulphur dioxide",
-    "Radioactive waste",
-    "Oil spills",
-    "Plastic waste"
+    "Lead",
+    "Phosphate detergents"
    ],
    "answer": 0,
-   "explanation": "Causes acid rain is linked to Sulphur dioxide.",
+   "explanation": "Causes skin lesions and cancer in groundwater is linked to Arsenic.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00201",
-   "question": "Which biosphere reserve or wetland is located in Uttarakhand?",
+   "question": "Which biosphere reserve or wetland is located in Assam?",
    "options": [
-    "Nanda Devi Biosphere Reserve",
-    "Loktak Lake",
-    "Panna Biosphere Reserve",
-    "Seshachalam Biosphere Reserve"
+    "Deepor Beel",
+    "Seshachalam Biosphere Reserve",
+    "Sambhar Lake",
+    "Keoladeo Ghana"
    ],
    "answer": 0,
-   "explanation": "Nanda Devi Biosphere Reserve is located in Uttarakhand.",
+   "explanation": "Deepor Beel is located in Assam.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3032,13 +3032,13 @@
    "id": "environmental-studies-00202",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Cheetah - Reintroduction of cheetahs",
-    "Project Cheetah - Umbrella law for environmental protection",
-    "Project Cheetah - Conservation of tigers",
-    "Project Cheetah - Funds for afforestation in lieu of diverted forest"
+    "National Action Plan on Climate Change - Reintroduction of cheetahs",
+    "National Action Plan on Climate Change - Protection of ecologically fragile areas",
+    "National Action Plan on Climate Change - Prevention of air pollution",
+    "National Action Plan on Climate Change - Eight missions on climate change"
    ],
-   "answer": 0,
-   "explanation": "Only Project Cheetah - Reintroduction of cheetahs is correctly matched.",
+   "answer": 3,
+   "explanation": "Only National Action Plan on Climate Change - Eight missions on climate change is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3047,12 +3047,12 @@
    "id": "environmental-studies-00203",
    "question": "Kudremukh National Park is located in which state?",
    "options": [
-    "Gujarat",
-    "Rajasthan",
-    "Odisha",
-    "Karnataka"
+    "Karnataka",
+    "Maharashtra",
+    "West Bengal",
+    "Uttarakhand"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Kudremukh National Park is located in Karnataka.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3060,45 +3060,45 @@
   },
   {
    "id": "environmental-studies-00204",
-   "question": "Which agreement or organisation is described as: Protection of the ozone layer?",
+   "question": "Which agreement or organisation is described as: Elimination of persistent organic pollutants?",
    "options": [
-    "Convention on Biological Diversity",
+    "CITES",
+    "Stockholm Convention",
     "Nagoya Protocol",
-    "Vienna Convention",
-    "Minamata Convention"
+    "Ramsar Montreux Record"
    ],
-   "answer": 2,
-   "explanation": "Protection of the ozone layer describes the Vienna Convention.",
+   "answer": 1,
+   "explanation": "Elimination of persistent organic pollutants describes the Stockholm Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00205",
-   "question": "Which pollutant is described as: Causes eutrophication of water bodies?",
+   "question": "Which pollutant is described as: Destroy the ozone layer?",
    "options": [
-    "Mercury",
+    "Arsenic",
+    "Chlorofluorocarbons",
     "Particulate matter PM 2.5",
-    "Nitrate from fertilisers",
-    "Lead"
+    "Phosphate detergents"
    ],
-   "answer": 2,
-   "explanation": "Causes eutrophication of water bodies is linked to Nitrate from fertilisers.",
+   "answer": 1,
+   "explanation": "Destroy the ozone layer is linked to Chlorofluorocarbons.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00206",
-   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
+   "question": "Which biosphere reserve or wetland is located in Himachal Pradesh?",
    "options": [
-    "Great Nicobar Biosphere Reserve",
+    "Gulf of Mannar Biosphere Reserve",
     "Cold Desert Biosphere Reserve",
-    "Keoladeo Ghana",
-    "Achanakmar Amarkantak Biosphere Reserve"
+    "Nanda Devi Biosphere Reserve",
+    "Keoladeo Ghana"
    ],
-   "answer": 2,
-   "explanation": "Keoladeo Ghana is located in Rajasthan.",
+   "answer": 1,
+   "explanation": "Cold Desert Biosphere Reserve is located in Himachal Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3107,13 +3107,13 @@
    "id": "environmental-studies-00207",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Namami Gange - Prevention of air pollution",
-    "Namami Gange - Cleaning the Ganga",
-    "Namami Gange - Umbrella law for environmental protection",
-    "Namami Gange - Cleanliness and sanitation"
+    "Environment Protection Act 1986 - Umbrella law for environmental protection",
+    "Environment Protection Act 1986 - Conservation of biological diversity",
+    "Environment Protection Act 1986 - Protection of ecologically fragile areas",
+    "Environment Protection Act 1986 - Control of diversion of forest land"
    ],
-   "answer": 1,
-   "explanation": "Only Namami Gange - Cleaning the Ganga is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Environment Protection Act 1986 - Umbrella law for environmental protection is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3122,12 +3122,12 @@
    "id": "environmental-studies-00208",
    "question": "Bor Tiger Reserve Buffer is located in which state?",
    "options": [
+    "Madhya Pradesh",
     "Maharashtra",
-    "Bihar",
-    "Rajasthan",
-    "Madhya Pradesh"
+    "Odisha",
+    "Jammu and Kashmir"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Bor Tiger Reserve Buffer is located in Maharashtra.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3135,45 +3135,45 @@
   },
   {
    "id": "environmental-studies-00209",
-   "question": "Which agreement or organisation is described as: Conservation of biological diversity?",
+   "question": "Which agreement or organisation is described as: Restoring degraded ecosystems?",
    "options": [
     "Nagoya Protocol",
-    "CITES",
-    "Convention on Biological Diversity",
-    "Ramsar Convention"
+    "UN Decade on Ecosystem Restoration",
+    "Paris Agreement",
+    "Sustainable Development Goals"
    ],
-   "answer": 2,
-   "explanation": "Conservation of biological diversity describes the Convention on Biological Diversity.",
+   "answer": 1,
+   "explanation": "Restoring degraded ecosystems describes the UN Decade on Ecosystem Restoration.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00210",
-   "question": "Which pollutant is described as: Bioaccumulates and damages the brain?",
+   "question": "Which pollutant is described as: Air pollution with fine particulate matter?",
    "options": [
     "Particulate matter PM 2.5",
-    "Arsenic",
-    "Mercury",
-    "Carbon dioxide"
+    "Fly ash from thermal plants",
+    "Nitrogen oxides",
+    "Electronic waste"
    ],
-   "answer": 2,
-   "explanation": "Bioaccumulates and damages the brain is linked to Mercury.",
+   "answer": 1,
+   "explanation": "Air pollution with fine particulate matter is linked to Fly ash from thermal plants.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00211",
-   "question": "Which biosphere reserve or wetland is located in Andaman and Nicobar Islands?",
+   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
    "options": [
-    "Cold Desert Biosphere Reserve",
-    "Agasthyamalai Biosphere Reserve",
-    "Great Nicobar Biosphere Reserve",
-    "Sundarbans Biosphere Reserve"
+    "Simlipal Biosphere Reserve",
+    "Loktak Lake",
+    "Pachmarhi Biosphere Reserve",
+    "Sambhar Lake"
    ],
-   "answer": 2,
-   "explanation": "Great Nicobar Biosphere Reserve is located in Andaman and Nicobar Islands.",
+   "answer": 3,
+   "explanation": "Sambhar Lake is located in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3182,13 +3182,13 @@
    "id": "environmental-studies-00212",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Namami Gange - Prevention of water pollution",
-    "Namami Gange - Prevention of air pollution",
-    "Namami Gange - Funds for afforestation in lieu of diverted forest",
-    "Namami Gange - Cleaning the Ganga"
+    "Environment Protection Act 1986 - Umbrella law for environmental protection",
+    "Environment Protection Act 1986 - Conservation of tigers",
+    "Environment Protection Act 1986 - Conservation of elephants",
+    "Environment Protection Act 1986 - Protection of wild animals and plants"
    ],
-   "answer": 3,
-   "explanation": "Only Namami Gange - Cleaning the Ganga is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Environment Protection Act 1986 - Umbrella law for environmental protection is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3197,9 +3197,9 @@
    "id": "environmental-studies-00213",
    "question": "Phawngpui National Park is located in which state?",
    "options": [
-    "Meghalaya",
-    "Himachal Pradesh",
-    "Maharashtra",
+    "Bihar",
+    "Rajasthan",
+    "Karnataka",
     "Mizoram"
    ],
    "answer": 3,
@@ -3210,45 +3210,45 @@
   },
   {
    "id": "environmental-studies-00214",
-   "question": "Which agreement or organisation is described as: Control of mercury emissions?",
+   "question": "Which agreement or organisation is described as: Phase down of hydrofluorocarbons?",
    "options": [
-    "Global Tiger Initiative",
+    "Cartagena Protocol",
     "International Solar Alliance",
-    "Basel Convention",
-    "Minamata Convention"
+    "Stockholm Convention",
+    "Kigali Amendment"
    ],
    "answer": 3,
-   "explanation": "Control of mercury emissions describes the Minamata Convention.",
+   "explanation": "Phase down of hydrofluorocarbons describes the Kigali Amendment.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00215",
-   "question": "Which pollutant is described as: Damages the nervous system?",
+   "question": "Which pollutant is described as: Damage marine life and coastlines?",
    "options": [
-    "Thermal discharge from power plants",
+    "Plastic waste",
     "Radioactive waste",
-    "Methane",
-    "Lead"
+    "Chlorofluorocarbons",
+    "Oil spills"
    ],
    "answer": 3,
-   "explanation": "Damages the nervous system is linked to Lead.",
+   "explanation": "Damage marine life and coastlines is linked to Oil spills.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00216",
-   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh and Chhattisgarh?",
+   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
    "options": [
-    "Sambhar Lake",
+    "Sundarbans Biosphere Reserve",
+    "Agasthyamalai Biosphere Reserve",
     "Loktak Lake",
-    "Simlipal Biosphere Reserve",
-    "Achanakmar Amarkantak Biosphere Reserve"
+    "Point Calimere"
    ],
    "answer": 3,
-   "explanation": "Achanakmar Amarkantak Biosphere Reserve is located in Madhya Pradesh and Chhattisgarh.",
+   "explanation": "Point Calimere is located in Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3257,13 +3257,13 @@
    "id": "environmental-studies-00217",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Eco Sensitive Zone notification - Reduction of air pollution in cities",
-    "Eco Sensitive Zone notification - Reintroduction of cheetahs",
-    "Eco Sensitive Zone notification - Cleaning the Ganga",
-    "Eco Sensitive Zone notification - Protection of ecologically fragile areas"
+    "Compensatory Afforestation Fund - Eight missions on climate change",
+    "Compensatory Afforestation Fund - Conservation of biological diversity",
+    "Compensatory Afforestation Fund - Funds for afforestation in lieu of diverted forest",
+    "Compensatory Afforestation Fund - Cleanliness and sanitation"
    ],
-   "answer": 3,
-   "explanation": "Only Eco Sensitive Zone notification - Protection of ecologically fragile areas is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Compensatory Afforestation Fund - Funds for afforestation in lieu of diverted forest is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3272,12 +3272,12 @@
    "id": "environmental-studies-00218",
    "question": "Kanha Tiger Reserve is located in which state?",
    "options": [
+    "Ladakh",
+    "Bihar",
     "Madhya Pradesh",
-    "Karnataka",
-    "Rajasthan",
-    "Maharashtra"
+    "West Bengal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Kanha Tiger Reserve is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3285,45 +3285,45 @@
   },
   {
    "id": "environmental-studies-00219",
-   "question": "Which agreement or organisation is described as: Disaster risk reduction?",
+   "question": "Which agreement or organisation is described as: Conservation and wise use of wetlands?",
    "options": [
-    "Sendai Framework",
-    "Minamata Convention",
-    "UN Decade on Ecosystem Restoration",
-    "Vienna Convention"
+    "Ramsar Convention",
+    "Cartagena Protocol",
+    "Stockholm Convention",
+    "Ramsar Montreux Record"
    ],
    "answer": 0,
-   "explanation": "Disaster risk reduction describes the Sendai Framework.",
+   "explanation": "Conservation and wise use of wetlands describes the Ramsar Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00220",
-   "question": "Which pollutant is described as: Causes hearing loss?",
+   "question": "Which pollutant is described as: Traps heat and causes global warming?",
    "options": [
-    "Noise above 85 decibels",
-    "Lead",
-    "Fly ash from thermal plants",
-    "Nitrate from fertilisers"
+    "Carbon dioxide",
+    "Plastic waste",
+    "Chlorofluorocarbons",
+    "Phosphate detergents"
    ],
    "answer": 0,
-   "explanation": "Causes hearing loss is linked to Noise above 85 decibels.",
+   "explanation": "Traps heat and causes global warming is linked to Carbon dioxide.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "environmental-studies-00221",
-   "question": "Which biosphere reserve or wetland is located in Odisha?",
+   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh and Chhattisgarh?",
    "options": [
-    "Chilika Lake",
+    "Gulf of Mannar Biosphere Reserve",
     "Achanakmar Amarkantak Biosphere Reserve",
-    "Point Calimere",
-    "Keoladeo Ghana"
+    "Chilika Lake",
+    "Sambhar Lake"
    ],
-   "answer": 0,
-   "explanation": "Chilika Lake is located in Odisha.",
+   "answer": 1,
+   "explanation": "Achanakmar Amarkantak Biosphere Reserve is located in Madhya Pradesh and Chhattisgarh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3332,13 +3332,13 @@
    "id": "environmental-studies-00222",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Eco Sensitive Zone notification - Reduction of air pollution in cities",
-    "Eco Sensitive Zone notification - Reintroduction of cheetahs",
-    "Eco Sensitive Zone notification - Conservation of elephants",
-    "Eco Sensitive Zone notification - Protection of ecologically fragile areas"
+    "Compensatory Afforestation Fund - Reduction of air pollution in cities",
+    "Compensatory Afforestation Fund - Protection of ecologically fragile areas",
+    "Compensatory Afforestation Fund - Funds for afforestation in lieu of diverted forest",
+    "Compensatory Afforestation Fund - Cleanliness and sanitation"
    ],
-   "answer": 3,
-   "explanation": "Only Eco Sensitive Zone notification - Protection of ecologically fragile areas is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Compensatory Afforestation Fund - Funds for afforestation in lieu of diverted forest is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3347,12 +3347,12 @@
    "id": "environmental-studies-00223",
    "question": "Gir National Park is located in which state?",
    "options": [
-    "Madhya Pradesh",
     "Gujarat",
-    "Bihar",
-    "Odisha"
+    "Jammu and Kashmir",
+    "Maharashtra",
+    "Rajasthan"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Gir National Park is located in Gujarat.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3362,13 +3362,13 @@
    "id": "environmental-studies-00224",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Kigali Amendment - Phase down of hydrofluorocarbons",
-    "Kigali Amendment - Conservation of biological diversity",
-    "Kigali Amendment - Restoring degraded ecosystems",
-    "Kigali Amendment - Protection of the ozone layer"
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
+    "Sustainable Development Goals - Framework for climate action",
+    "Sustainable Development Goals - Conservation of wild tigers",
+    "Sustainable Development Goals - Protection of the ozone layer"
    ],
    "answer": 0,
-   "explanation": "Only Kigali Amendment - Phase down of hydrofluorocarbons is correctly matched.",
+   "explanation": "Only Sustainable Development Goals - Seventeen goals for people and planet by 2030 is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3377,13 +3377,13 @@
    "id": "environmental-studies-00225",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Oil spills - Damage marine life and coastlines",
-    "Oil spills - Bioaccumulates and damages the brain",
-    "Oil spills - Air pollution with fine particulate matter",
-    "Oil spills - Causes eutrophication of water bodies"
+    "Electronic waste - Releases heavy metals when dumped improperly",
+    "Electronic waste - Causes fluorosis in excess",
+    "Electronic waste - Raises water temperature and harms aquatic life",
+    "Electronic waste - Causes eutrophication of water bodies"
    ],
    "answer": 0,
-   "explanation": "Only Oil spills - Damage marine life and coastlines is correctly matched.",
+   "explanation": "Only Electronic waste - Releases heavy metals when dumped improperly is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3392,13 +3392,13 @@
    "id": "environmental-studies-00226",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Panna Biosphere Reserve - Madhya Pradesh",
-    "Panna Biosphere Reserve - Andaman and Nicobar Islands",
-    "Panna Biosphere Reserve - Tamil Nadu",
-    "Panna Biosphere Reserve - Rajasthan"
+    "Great Nicobar Biosphere Reserve - Sikkim",
+    "Great Nicobar Biosphere Reserve - Tamil Nadu",
+    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
+    "Great Nicobar Biosphere Reserve - Madhya Pradesh and Chhattisgarh"
    ],
-   "answer": 0,
-   "explanation": "Only Panna Biosphere Reserve - Madhya Pradesh is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3407,13 +3407,13 @@
    "id": "environmental-studies-00227",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Water Act 1974 - Conservation of biological diversity",
-    "Water Act 1974 - Protection of wild animals and plants",
-    "Water Act 1974 - Cleaning the Ganga",
-    "Water Act 1974 - Prevention of water pollution"
+    "Project Cheetah - Control of diversion of forest land",
+    "Project Cheetah - Cleanliness and sanitation",
+    "Project Cheetah - Conservation of biological diversity",
+    "Project Cheetah - Reintroduction of cheetahs"
    ],
    "answer": 3,
-   "explanation": "Only Water Act 1974 - Prevention of water pollution is correctly matched.",
+   "explanation": "Only Project Cheetah - Reintroduction of cheetahs is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3423,11 +3423,11 @@
    "question": "Melghat Tiger Reserve is located in which state?",
    "options": [
     "Chhattisgarh",
+    "Assam",
     "Maharashtra",
-    "Gujarat",
-    "Jammu and Kashmir"
+    "Mizoram"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Melghat Tiger Reserve is located in Maharashtra.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3437,13 +3437,13 @@
    "id": "environmental-studies-00229",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Kigali Amendment - Conservation and wise use of wetlands",
-    "Kigali Amendment - Phase down of hydrofluorocarbons",
-    "Kigali Amendment - Disaster risk reduction",
-    "Kigali Amendment - Cooperation on solar energy"
+    "Sustainable Development Goals - Disaster risk reduction",
+    "Sustainable Development Goals - Conservation and wise use of wetlands",
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
+    "Sustainable Development Goals - Framework for climate action"
    ],
-   "answer": 1,
-   "explanation": "Only Kigali Amendment - Phase down of hydrofluorocarbons is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Sustainable Development Goals - Seventeen goals for people and planet by 2030 is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3452,13 +3452,13 @@
    "id": "environmental-studies-00230",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Oil spills - Traps heat and causes global warming",
-    "Oil spills - Damage marine life and coastlines",
-    "Oil spills - Causes hearing loss",
-    "Oil spills - Causes genetic damage and cancer"
+    "Electronic waste - Causes hearing loss",
+    "Electronic waste - Traps heat and causes global warming",
+    "Electronic waste - Releases heavy metals when dumped improperly",
+    "Electronic waste - Causes fluorosis in excess"
    ],
-   "answer": 1,
-   "explanation": "Only Oil spills - Damage marine life and coastlines is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Electronic waste - Releases heavy metals when dumped improperly is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3467,13 +3467,13 @@
    "id": "environmental-studies-00231",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Panna Biosphere Reserve - West Bengal",
-    "Panna Biosphere Reserve - Madhya Pradesh",
-    "Panna Biosphere Reserve - Odisha",
-    "Panna Biosphere Reserve - Manipur"
+    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
+    "Great Nicobar Biosphere Reserve - Jammu and Kashmir",
+    "Great Nicobar Biosphere Reserve - Rajasthan",
+    "Great Nicobar Biosphere Reserve - Kerala and Tamil Nadu"
    ],
-   "answer": 1,
-   "explanation": "Only Panna Biosphere Reserve - Madhya Pradesh is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3482,13 +3482,13 @@
    "id": "environmental-studies-00232",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Water Act 1974 - Eight missions on climate change",
-    "Water Act 1974 - Protection of ecologically fragile areas",
-    "Water Act 1974 - Prevention of water pollution",
-    "Water Act 1974 - Reduction of air pollution in cities"
+    "Project Cheetah - Umbrella law for environmental protection",
+    "Project Cheetah - Funds for afforestation in lieu of diverted forest",
+    "Project Cheetah - Cleanliness and sanitation",
+    "Project Cheetah - Reintroduction of cheetahs"
    ],
-   "answer": 2,
-   "explanation": "Only Water Act 1974 - Prevention of water pollution is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Project Cheetah - Reintroduction of cheetahs is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3497,10 +3497,10 @@
    "id": "environmental-studies-00233",
    "question": "Valmiki Tiger Reserve is located in which state?",
    "options": [
-    "Assam",
+    "Madhya Pradesh",
     "Bihar",
-    "Gujarat",
-    "Maharashtra"
+    "Himachal Pradesh",
+    "Karnataka"
    ],
    "answer": 1,
    "explanation": "Valmiki Tiger Reserve is located in Bihar.",
@@ -3512,13 +3512,13 @@
    "id": "environmental-studies-00234",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Montreal Protocol - Protection of the ozone layer",
-    "Montreal Protocol - Phasing out ozone depleting substances",
-    "Montreal Protocol - Disaster risk reduction",
-    "Montreal Protocol - Phase down of hydrofluorocarbons"
+    "Minamata Convention - Cooperation on solar energy",
+    "Minamata Convention - Control of mercury emissions",
+    "Minamata Convention - Phase down of hydrofluorocarbons",
+    "Minamata Convention - Protection of the ozone layer"
    ],
    "answer": 1,
-   "explanation": "Only Montreal Protocol - Phasing out ozone depleting substances is correctly matched.",
+   "explanation": "Only Minamata Convention - Control of mercury emissions is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3527,13 +3527,13 @@
    "id": "environmental-studies-00235",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Carbon monoxide - Causes eutrophication of water bodies",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
-    "Carbon monoxide - Causes hearing loss",
-    "Carbon monoxide - Damage marine life and coastlines"
+    "Lead - Causes genetic damage and cancer",
+    "Lead - Damages the nervous system",
+    "Lead - Damage marine life and coastlines",
+    "Lead - Causes eutrophication of water bodies"
    ],
    "answer": 1,
-   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
+   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3542,13 +3542,13 @@
    "id": "environmental-studies-00236",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Nilgiri Biosphere Reserve - Rajasthan",
-    "Nilgiri Biosphere Reserve - Tamil Nadu, Kerala and Karnataka",
-    "Nilgiri Biosphere Reserve - Odisha",
-    "Nilgiri Biosphere Reserve - Madhya Pradesh"
+    "Seshachalam Biosphere Reserve - Andhra Pradesh",
+    "Seshachalam Biosphere Reserve - Andaman and Nicobar Islands",
+    "Seshachalam Biosphere Reserve - Tamil Nadu",
+    "Seshachalam Biosphere Reserve - Assam"
    ],
-   "answer": 1,
-   "explanation": "Only Nilgiri Biosphere Reserve - Tamil Nadu, Kerala and Karnataka is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Seshachalam Biosphere Reserve - Andhra Pradesh is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3557,13 +3557,13 @@
    "id": "environmental-studies-00237",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Biological Diversity Act 2002 - Adjudication of environmental disputes",
-    "Biological Diversity Act 2002 - Conservation of biological diversity",
-    "Biological Diversity Act 2002 - Reduction of air pollution in cities",
-    "Biological Diversity Act 2002 - Funds for afforestation in lieu of diverted forest"
+    "Namami Gange - Reduction of air pollution in cities",
+    "Namami Gange - Prevention of air pollution",
+    "Namami Gange - Cleaning the Ganga",
+    "Namami Gange - Adjudication of environmental disputes"
    ],
-   "answer": 1,
-   "explanation": "Only Biological Diversity Act 2002 - Conservation of biological diversity is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Namami Gange - Cleaning the Ganga is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3572,12 +3572,12 @@
    "id": "environmental-studies-00238",
    "question": "Silent Valley National Park is located in which state?",
    "options": [
-    "Mizoram",
-    "Chhattisgarh",
-    "Jharkhand",
-    "Kerala"
+    "Karnataka",
+    "Himachal Pradesh",
+    "Kerala",
+    "Manipur"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Silent Valley National Park is located in Kerala.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3587,13 +3587,13 @@
    "id": "environmental-studies-00239",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Montreal Protocol - Phase down of hydrofluorocarbons",
-    "Montreal Protocol - Conservation and wise use of wetlands",
-    "Montreal Protocol - Framework for climate action",
-    "Montreal Protocol - Phasing out ozone depleting substances"
+    "Minamata Convention - Control of mercury emissions",
+    "Minamata Convention - Control of international trade in endangered species",
+    "Minamata Convention - Framework for climate action",
+    "Minamata Convention - Seventeen goals for people and planet by 2030"
    ],
-   "answer": 3,
-   "explanation": "Only Montreal Protocol - Phasing out ozone depleting substances is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Minamata Convention - Control of mercury emissions is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3602,13 +3602,13 @@
    "id": "environmental-studies-00240",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Carbon monoxide - Damage marine life and coastlines",
-    "Carbon monoxide - Traps heat and causes global warming",
-    "Carbon monoxide - Causes fluorosis in excess",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood"
+    "Lead - Damages the nervous system",
+    "Lead - Causes skin lesions and cancer in groundwater",
+    "Lead - Causes fluorosis in excess",
+    "Lead - Releases heavy metals when dumped improperly"
    ],
-   "answer": 3,
-   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3617,13 +3617,13 @@
    "id": "environmental-studies-00241",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Nilgiri Biosphere Reserve - Madhya Pradesh",
-    "Nilgiri Biosphere Reserve - West Bengal",
-    "Nilgiri Biosphere Reserve - Sikkim",
-    "Nilgiri Biosphere Reserve - Tamil Nadu, Kerala and Karnataka"
+    "Seshachalam Biosphere Reserve - Madhya Pradesh",
+    "Seshachalam Biosphere Reserve - Himachal Pradesh",
+    "Seshachalam Biosphere Reserve - Andhra Pradesh",
+    "Seshachalam Biosphere Reserve - Kerala and Tamil Nadu"
    ],
-   "answer": 3,
-   "explanation": "Only Nilgiri Biosphere Reserve - Tamil Nadu, Kerala and Karnataka is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Seshachalam Biosphere Reserve - Andhra Pradesh is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3632,13 +3632,13 @@
    "id": "environmental-studies-00242",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Biological Diversity Act 2002 - Conservation of biological diversity",
-    "Biological Diversity Act 2002 - Protection of ecologically fragile areas",
-    "Biological Diversity Act 2002 - Cleaning the Ganga",
-    "Biological Diversity Act 2002 - Reduction of air pollution in cities"
+    "Namami Gange - Reduction of air pollution in cities",
+    "Namami Gange - Control of diversion of forest land",
+    "Namami Gange - Conservation of elephants",
+    "Namami Gange - Cleaning the Ganga"
    ],
-   "answer": 0,
-   "explanation": "Only Biological Diversity Act 2002 - Conservation of biological diversity is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Namami Gange - Cleaning the Ganga is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3647,9 +3647,9 @@
    "id": "environmental-studies-00243",
    "question": "Kanha National Park is located in which state?",
    "options": [
-    "Assam",
-    "Bihar",
-    "West Bengal",
+    "Jharkhand",
+    "Rajasthan",
+    "Maharashtra",
     "Madhya Pradesh"
    ],
    "answer": 3,
@@ -3662,13 +3662,13 @@
    "id": "environmental-studies-00244",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Ramsar Montreux Record - Biosafety of living modified organisms",
-    "Ramsar Montreux Record - Wetlands facing ecological change",
-    "Ramsar Montreux Record - Elimination of persistent organic pollutants",
-    "Ramsar Montreux Record - Conservation of wild tigers"
+    "Vienna Convention - Protection of the ozone layer",
+    "Vienna Convention - Control of international trade in endangered species",
+    "Vienna Convention - Elimination of persistent organic pollutants",
+    "Vienna Convention - Biosafety of living modified organisms"
    ],
-   "answer": 1,
-   "explanation": "Only Ramsar Montreux Record - Wetlands facing ecological change is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Vienna Convention - Protection of the ozone layer is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3677,13 +3677,13 @@
    "id": "environmental-studies-00245",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Phosphate detergents - Persists in the environment for centuries",
-    "Phosphate detergents - Cause algal blooms in water",
-    "Phosphate detergents - Destroy the ozone layer",
-    "Phosphate detergents - Raises water temperature and harms aquatic life"
+    "Nitrate from fertilisers - Causes eutrophication of water bodies",
+    "Nitrate from fertilisers - Causes skin lesions and cancer in groundwater",
+    "Nitrate from fertilisers - Destroy the ozone layer",
+    "Nitrate from fertilisers - Persists in the environment for centuries"
    ],
-   "answer": 1,
-   "explanation": "Only Phosphate detergents - Cause algal blooms in water is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3692,13 +3692,13 @@
    "id": "environmental-studies-00246",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Wular Lake - Andhra Pradesh",
-    "Wular Lake - Jammu and Kashmir",
-    "Wular Lake - Madhya Pradesh",
-    "Wular Lake - Rajasthan"
+    "Deepor Beel - Manipur",
+    "Deepor Beel - Andaman and Nicobar Islands",
+    "Deepor Beel - Tamil Nadu",
+    "Deepor Beel - Assam"
    ],
-   "answer": 1,
-   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Deepor Beel - Assam is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3707,13 +3707,13 @@
    "id": "environmental-studies-00247",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "National Clean Air Programme - Prevention of air pollution",
-    "National Clean Air Programme - Protection of ecologically fragile areas",
-    "National Clean Air Programme - Reduction of air pollution in cities",
-    "National Clean Air Programme - Conservation of elephants"
+    "Wildlife Protection Act 1972 - Funds for afforestation in lieu of diverted forest",
+    "Wildlife Protection Act 1972 - Adjudication of environmental disputes",
+    "Wildlife Protection Act 1972 - Eight missions on climate change",
+    "Wildlife Protection Act 1972 - Protection of wild animals and plants"
    ],
-   "answer": 2,
-   "explanation": "Only National Clean Air Programme - Reduction of air pollution in cities is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Wildlife Protection Act 1972 - Protection of wild animals and plants is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3722,12 +3722,12 @@
    "id": "environmental-studies-00248",
    "question": "Panna National Park is located in which state?",
    "options": [
-    "Kerala",
-    "Mizoram",
     "Madhya Pradesh",
-    "Jharkhand"
+    "Jharkhand",
+    "Arunachal Pradesh",
+    "Uttar Pradesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Panna National Park is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3737,13 +3737,13 @@
    "id": "environmental-studies-00249",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Ramsar Montreux Record - Wetlands facing ecological change",
-    "Ramsar Montreux Record - Framework for climate action",
-    "Ramsar Montreux Record - Seventeen goals for people and planet by 2030",
-    "Ramsar Montreux Record - Disaster risk reduction"
+    "Vienna Convention - Control of transboundary movement of hazardous waste",
+    "Vienna Convention - Protection of the ozone layer",
+    "Vienna Convention - Access and benefit sharing of genetic resources",
+    "Vienna Convention - Control of international trade in endangered species"
    ],
-   "answer": 0,
-   "explanation": "Only Ramsar Montreux Record - Wetlands facing ecological change is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Vienna Convention - Protection of the ozone layer is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3752,13 +3752,13 @@
    "id": "environmental-studies-00250",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Phosphate detergents - Cause algal blooms in water",
-    "Phosphate detergents - Causes fluorosis in excess",
-    "Phosphate detergents - Releases heavy metals when dumped improperly",
-    "Phosphate detergents - Causes hearing loss"
+    "Nitrate from fertilisers - Potent greenhouse gas from livestock and paddy fields",
+    "Nitrate from fertilisers - Causes eutrophication of water bodies",
+    "Nitrate from fertilisers - Fine particles that reach deep into the lungs",
+    "Nitrate from fertilisers - Causes skin lesions and cancer in groundwater"
    ],
-   "answer": 0,
-   "explanation": "Only Phosphate detergents - Cause algal blooms in water is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3767,13 +3767,13 @@
    "id": "environmental-studies-00251",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Wular Lake - Jammu and Kashmir",
-    "Wular Lake - Sikkim",
-    "Wular Lake - Assam",
-    "Wular Lake - Odisha"
+    "Deepor Beel - Madhya Pradesh",
+    "Deepor Beel - Assam",
+    "Deepor Beel - Rajasthan",
+    "Deepor Beel - Kerala and Tamil Nadu"
    ],
-   "answer": 0,
-   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Deepor Beel - Assam is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3782,13 +3782,13 @@
    "id": "environmental-studies-00252",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "National Clean Air Programme - Protection of wild animals and plants",
-    "National Clean Air Programme - Conservation of tigers",
-    "National Clean Air Programme - Umbrella law for environmental protection",
-    "National Clean Air Programme - Reduction of air pollution in cities"
+    "Wildlife Protection Act 1972 - Reduction of air pollution in cities",
+    "Wildlife Protection Act 1972 - Adjudication of environmental disputes",
+    "Wildlife Protection Act 1972 - Protection of ecologically fragile areas",
+    "Wildlife Protection Act 1972 - Protection of wild animals and plants"
    ],
    "answer": 3,
-   "explanation": "Only National Clean Air Programme - Reduction of air pollution in cities is correctly matched.",
+   "explanation": "Only Wildlife Protection Act 1972 - Protection of wild animals and plants is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3797,8 +3797,8 @@
    "id": "environmental-studies-00253",
    "question": "Satpura National Park is located in which state?",
    "options": [
-    "Odisha",
-    "Assam",
+    "Uttar Pradesh",
+    "Karnataka",
     "Madhya Pradesh",
     "Rajasthan"
    ],
@@ -3812,13 +3812,13 @@
    "id": "environmental-studies-00254",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Kyoto Protocol - Cooperation on solar energy",
-    "Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries",
-    "Kyoto Protocol - Conservation of biological diversity",
-    "Kyoto Protocol - Framework for climate action"
+    "Stockholm Convention - Limiting global temperature rise to well below two degrees Celsius",
+    "Stockholm Convention - Access and benefit sharing of genetic resources",
+    "Stockholm Convention - Wetlands facing ecological change",
+    "Stockholm Convention - Elimination of persistent organic pollutants"
    ],
-   "answer": 1,
-   "explanation": "Only Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Stockholm Convention - Elimination of persistent organic pollutants is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3827,13 +3827,13 @@
    "id": "environmental-studies-00255",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Sulphur dioxide - Causes genetic damage and cancer",
-    "Sulphur dioxide - Causes acid rain",
-    "Sulphur dioxide - Bioaccumulates and damages the brain",
-    "Sulphur dioxide - Causes fluorosis in excess"
+    "Chlorofluorocarbons - Cause acid rain and smog",
+    "Chlorofluorocarbons - Fine particles that reach deep into the lungs",
+    "Chlorofluorocarbons - Cause algal blooms in water",
+    "Chlorofluorocarbons - Destroy the ozone layer"
    ],
-   "answer": 1,
-   "explanation": "Only Sulphur dioxide - Causes acid rain is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3842,13 +3842,13 @@
    "id": "environmental-studies-00256",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Nanda Devi Biosphere Reserve - Manipur",
-    "Nanda Devi Biosphere Reserve - Uttarakhand",
-    "Nanda Devi Biosphere Reserve - Andaman and Nicobar Islands",
-    "Nanda Devi Biosphere Reserve - Sikkim"
+    "Achanakmar Amarkantak Biosphere Reserve - Andaman and Nicobar Islands",
+    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
+    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh",
+    "Achanakmar Amarkantak Biosphere Reserve - Tamil Nadu"
    ],
    "answer": 1,
-   "explanation": "Only Nanda Devi Biosphere Reserve - Uttarakhand is correctly matched.",
+   "explanation": "Only Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3857,13 +3857,13 @@
    "id": "environmental-studies-00257",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Elephant - Protection of wild animals and plants",
-    "Project Elephant - Conservation of elephants",
-    "Project Elephant - Protection of ecologically fragile areas",
-    "Project Elephant - Reintroduction of cheetahs"
+    "Forest Conservation Act 1980 - Protection of ecologically fragile areas",
+    "Forest Conservation Act 1980 - Reintroduction of cheetahs",
+    "Forest Conservation Act 1980 - Prevention of water pollution",
+    "Forest Conservation Act 1980 - Control of diversion of forest land"
    ],
-   "answer": 1,
-   "explanation": "Only Project Elephant - Conservation of elephants is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Forest Conservation Act 1980 - Control of diversion of forest land is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3872,12 +3872,12 @@
    "id": "environmental-studies-00258",
    "question": "Veerangana Durgavati Tiger Reserve is located in which state?",
    "options": [
-    "Assam",
-    "Meghalaya",
+    "Kerala",
     "Madhya Pradesh",
-    "Odisha"
+    "Haryana",
+    "Rajasthan"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Veerangana Durgavati Tiger Reserve is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3887,13 +3887,13 @@
    "id": "environmental-studies-00259",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries",
-    "Kyoto Protocol - Wetlands facing ecological change",
-    "Kyoto Protocol - Seventeen goals for people and planet by 2030",
-    "Kyoto Protocol - Conservation of biological diversity"
+    "Stockholm Convention - Elimination of persistent organic pollutants",
+    "Stockholm Convention - Restoring degraded ecosystems",
+    "Stockholm Convention - Control of international trade in endangered species",
+    "Stockholm Convention - Wetlands facing ecological change"
    ],
    "answer": 0,
-   "explanation": "Only Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries is correctly matched.",
+   "explanation": "Only Stockholm Convention - Elimination of persistent organic pollutants is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3902,13 +3902,13 @@
    "id": "environmental-studies-00260",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Sulphur dioxide - Causes acid rain",
-    "Sulphur dioxide - Cause algal blooms in water",
-    "Sulphur dioxide - Releases heavy metals when dumped improperly",
-    "Sulphur dioxide - Bioaccumulates and damages the brain"
+    "Chlorofluorocarbons - Destroy the ozone layer",
+    "Chlorofluorocarbons - Air pollution with fine particulate matter",
+    "Chlorofluorocarbons - Causes skin lesions and cancer in groundwater",
+    "Chlorofluorocarbons - Cause algal blooms in water"
    ],
    "answer": 0,
-   "explanation": "Only Sulphur dioxide - Causes acid rain is correctly matched.",
+   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3917,13 +3917,13 @@
    "id": "environmental-studies-00261",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Nanda Devi Biosphere Reserve - Uttarakhand",
-    "Nanda Devi Biosphere Reserve - Jammu and Kashmir",
-    "Nanda Devi Biosphere Reserve - Assam",
-    "Nanda Devi Biosphere Reserve - Andaman and Nicobar Islands"
+    "Achanakmar Amarkantak Biosphere Reserve - Himachal Pradesh",
+    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
+    "Achanakmar Amarkantak Biosphere Reserve - Tamil Nadu",
+    "Achanakmar Amarkantak Biosphere Reserve - Jammu and Kashmir"
    ],
-   "answer": 0,
-   "explanation": "Only Nanda Devi Biosphere Reserve - Uttarakhand is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3932,13 +3932,13 @@
    "id": "environmental-studies-00262",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Elephant - Conservation of elephants",
-    "Project Elephant - Prevention of air pollution",
-    "Project Elephant - Reduction of air pollution in cities",
-    "Project Elephant - Conservation of biological diversity"
+    "Forest Conservation Act 1980 - Prevention of water pollution",
+    "Forest Conservation Act 1980 - Protection of ecologically fragile areas",
+    "Forest Conservation Act 1980 - Control of diversion of forest land",
+    "Forest Conservation Act 1980 - Umbrella law for environmental protection"
    ],
-   "answer": 0,
-   "explanation": "Only Project Elephant - Conservation of elephants is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Forest Conservation Act 1980 - Control of diversion of forest land is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -3947,12 +3947,12 @@
    "id": "environmental-studies-00263",
    "question": "Dholpur-Karauli Tiger Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "Ladakh",
-    "Uttarakhand",
-    "Rajasthan"
+    "Bihar",
+    "Chhattisgarh",
+    "Rajasthan",
+    "West Bengal"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Dholpur-Karauli Tiger Reserve is located in Rajasthan.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3962,13 +3962,13 @@
    "id": "environmental-studies-00264",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Basel Convention - Restoring degraded ecosystems",
-    "Basel Convention - Control of transboundary movement of hazardous waste",
-    "Basel Convention - Phase down of hydrofluorocarbons",
-    "Basel Convention - Seventeen goals for people and planet by 2030"
+    "Sendai Framework - Conservation of wild tigers",
+    "Sendai Framework - Disaster risk reduction",
+    "Sendai Framework - Framework for climate action",
+    "Sendai Framework - Elimination of persistent organic pollutants"
    ],
    "answer": 1,
-   "explanation": "Only Basel Convention - Control of transboundary movement of hazardous waste is correctly matched.",
+   "explanation": "Only Sendai Framework - Disaster risk reduction is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3977,13 +3977,13 @@
    "id": "environmental-studies-00265",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Methane - Air pollution with fine particulate matter",
-    "Methane - Potent greenhouse gas from livestock and paddy fields",
-    "Methane - Damage marine life and coastlines",
-    "Methane - Releases heavy metals when dumped improperly"
+    "Noise above 85 decibels - Raises water temperature and harms aquatic life",
+    "Noise above 85 decibels - Causes hearing loss",
+    "Noise above 85 decibels - Causes fluorosis in excess",
+    "Noise above 85 decibels - Destroy the ozone layer"
    ],
    "answer": 1,
-   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
+   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3992,13 +3992,13 @@
    "id": "environmental-studies-00266",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Simlipal Biosphere Reserve - Tamil Nadu",
-    "Simlipal Biosphere Reserve - Odisha",
-    "Simlipal Biosphere Reserve - Madhya Pradesh",
-    "Simlipal Biosphere Reserve - Assam"
+    "Wular Lake - Jammu and Kashmir",
+    "Wular Lake - Tamil Nadu",
+    "Wular Lake - Odisha",
+    "Wular Lake - Tamil Nadu, Kerala and Karnataka"
    ],
-   "answer": 1,
-   "explanation": "Only Simlipal Biosphere Reserve - Odisha is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -4007,13 +4007,13 @@
    "id": "environmental-studies-00267",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Tiger - Eight missions on climate change",
-    "Project Tiger - Conservation of tigers",
-    "Project Tiger - Protection of wild animals and plants",
-    "Project Tiger - Prevention of air pollution"
+    "National Clean Air Programme - Reintroduction of cheetahs",
+    "National Clean Air Programme - Reduction of air pollution in cities",
+    "National Clean Air Programme - Cleaning the Ganga",
+    "National Clean Air Programme - Protection of ecologically fragile areas"
    ],
    "answer": 1,
-   "explanation": "Only Project Tiger - Conservation of tigers is correctly matched.",
+   "explanation": "Only National Clean Air Programme - Reduction of air pollution in cities is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -4022,10 +4022,10 @@
    "id": "environmental-studies-00268",
    "question": "Great Himalayan National Park is located in which state?",
    "options": [
-    "Jharkhand",
+    "Karnataka",
     "Himachal Pradesh",
-    "Maharashtra",
-    "Gujarat"
+    "Madhya Pradesh",
+    "Jammu and Kashmir"
    ],
    "answer": 1,
    "explanation": "Great Himalayan National Park is located in Himachal Pradesh.",
@@ -4037,13 +4037,13 @@
    "id": "environmental-studies-00269",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Basel Convention - Control of transboundary movement of hazardous waste",
-    "Basel Convention - Wetlands facing ecological change",
-    "Basel Convention - Control of mercury emissions",
-    "Basel Convention - Cooperation on solar energy"
+    "Sendai Framework - Biosafety of living modified organisms",
+    "Sendai Framework - Control of transboundary movement of hazardous waste",
+    "Sendai Framework - Conservation of biological diversity",
+    "Sendai Framework - Disaster risk reduction"
    ],
-   "answer": 0,
-   "explanation": "Only Basel Convention - Control of transboundary movement of hazardous waste is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Sendai Framework - Disaster risk reduction is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -4052,13 +4052,13 @@
    "id": "environmental-studies-00270",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Methane - Potent greenhouse gas from livestock and paddy fields",
-    "Methane - Cause algal blooms in water",
-    "Methane - Damages the nervous system",
-    "Methane - Causes genetic damage and cancer"
+    "Noise above 85 decibels - Persists in the environment for centuries",
+    "Noise above 85 decibels - Potent greenhouse gas from livestock and paddy fields",
+    "Noise above 85 decibels - Bioaccumulates and damages the brain",
+    "Noise above 85 decibels - Causes hearing loss"
    ],
-   "answer": 0,
-   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -4067,13 +4067,13 @@
    "id": "environmental-studies-00271",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Simlipal Biosphere Reserve - Odisha",
-    "Simlipal Biosphere Reserve - Jammu and Kashmir",
-    "Simlipal Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
-    "Simlipal Biosphere Reserve - Manipur"
+    "Wular Lake - Madhya Pradesh",
+    "Wular Lake - Andhra Pradesh",
+    "Wular Lake - Jammu and Kashmir",
+    "Wular Lake - Rajasthan"
    ],
-   "answer": 0,
-   "explanation": "Only Simlipal Biosphere Reserve - Odisha is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -4082,13 +4082,13 @@
    "id": "environmental-studies-00272",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Project Tiger - Conservation of tigers",
-    "Project Tiger - Prevention of air pollution",
-    "Project Tiger - Funds for afforestation in lieu of diverted forest",
-    "Project Tiger - Reintroduction of cheetahs"
+    "National Clean Air Programme - Conservation of biological diversity",
+    "National Clean Air Programme - Cleaning the Ganga",
+    "National Clean Air Programme - Reduction of air pollution in cities",
+    "National Clean Air Programme - Reintroduction of cheetahs"
    ],
-   "answer": 0,
-   "explanation": "Only Project Tiger - Conservation of tigers is correctly matched.",
+   "answer": 2,
+   "explanation": "Only National Clean Air Programme - Reduction of air pollution in cities is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -4097,12 +4097,12 @@
    "id": "environmental-studies-00273",
    "question": "Gangotri National Park is located in which state?",
    "options": [
-    "West Bengal",
-    "Ladakh",
     "Uttarakhand",
-    "Madhya Pradesh"
+    "Gujarat",
+    "West Bengal",
+    "Uttar Pradesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Gangotri National Park is located in Uttarakhand.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -4112,13 +4112,13 @@
    "id": "environmental-studies-00274",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
-    "Sustainable Development Goals - Wetlands facing ecological change",
-    "Sustainable Development Goals - Control of mercury emissions",
-    "Sustainable Development Goals - Biosafety of living modified organisms"
+    "Kigali Amendment - Disaster risk reduction",
+    "Kigali Amendment - Conservation of wild tigers",
+    "Kigali Amendment - Conservation of biological diversity",
+    "Kigali Amendment - Phase down of hydrofluorocarbons"
    ],
-   "answer": 0,
-   "explanation": "Only Sustainable Development Goals - Seventeen goals for people and planet by 2030 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Kigali Amendment - Phase down of hydrofluorocarbons is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -4127,13 +4127,13 @@
    "id": "environmental-studies-00275",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Electronic waste - Releases heavy metals when dumped improperly",
-    "Electronic waste - Cause algal blooms in water",
-    "Electronic waste - Damages the nervous system",
-    "Electronic waste - Persists in the environment for centuries"
+    "Oil spills - Causes hearing loss",
+    "Oil spills - Raises water temperature and harms aquatic life",
+    "Oil spills - Bioaccumulates and damages the brain",
+    "Oil spills - Damage marine life and coastlines"
    ],
-   "answer": 0,
-   "explanation": "Only Electronic waste - Releases heavy metals when dumped improperly is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Oil spills - Damage marine life and coastlines is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -4142,13 +4142,13 @@
    "id": "environmental-studies-00276",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Deepor Beel - Assam",
-    "Deepor Beel - Jammu and Kashmir",
-    "Deepor Beel - Madhya Pradesh and Chhattisgarh",
-    "Deepor Beel - Andhra Pradesh"
+    "Nanda Devi Biosphere Reserve - Odisha",
+    "Nanda Devi Biosphere Reserve - Andhra Pradesh",
+    "Nanda Devi Biosphere Reserve - Andaman and Nicobar Islands",
+    "Nanda Devi Biosphere Reserve - Uttarakhand"
    ],
-   "answer": 0,
-   "explanation": "Only Deepor Beel - Assam is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Nanda Devi Biosphere Reserve - Uttarakhand is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -4157,13 +4157,13 @@
    "id": "environmental-studies-00277",
    "question": "Which of the following pairs of law and purpose is correctly matched?",
    "options": [
-    "Wildlife Protection Act 1972 - Protection of wild animals and plants",
-    "Wildlife Protection Act 1972 - Funds for afforestation in lieu of diverted forest",
-    "Wildlife Protection Act 1972 - Cleaning the Ganga",
-    "Wildlife Protection Act 1972 - Control of diversion of forest land"
+    "Water Act 1974 - Eight missions on climate change",
+    "Water Act 1974 - Prevention of water pollution",
+    "Water Act 1974 - Cleanliness and sanitation",
+    "Water Act 1974 - Protection of wild animals and plants"
    ],
-   "answer": 0,
-   "explanation": "Only Wildlife Protection Act 1972 - Protection of wild animals and plants is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Water Act 1974 - Prevention of water pollution is correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
@@ -4174,8 +4174,8 @@
    "options": [
     "Himachal Pradesh",
     "Kerala",
-    "Karnataka",
-    "Rajasthan"
+    "Uttarakhand",
+    "Karnataka"
    ],
    "answer": 1,
    "explanation": "Periyar National Park is located in Kerala.",
@@ -4187,13 +4187,13 @@
    "id": "environmental-studies-00279",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Sustainable Development Goals - Protection of the ozone layer",
-    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
-    "Sustainable Development Goals - Biosafety of living modified organisms",
-    "Sustainable Development Goals - Conservation of wild tigers"
+    "Kigali Amendment - Phase down of hydrofluorocarbons",
+    "Kigali Amendment - Reduction of greenhouse gas emissions by developed countries",
+    "Kigali Amendment - Control of transboundary movement of hazardous waste",
+    "Kigali Amendment - Wetlands facing ecological change"
    ],
-   "answer": 1,
-   "explanation": "Only Sustainable Development Goals - Seventeen goals for people and planet by 2030 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Kigali Amendment - Phase down of hydrofluorocarbons is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -4202,13 +4202,13 @@
    "id": "environmental-studies-00280",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Electronic waste - Causes eutrophication of water bodies",
-    "Electronic waste - Releases heavy metals when dumped improperly",
-    "Electronic waste - Persists in the environment for centuries",
-    "Electronic waste - Raises water temperature and harms aquatic life"
+    "Oil spills - Damage marine life and coastlines",
+    "Oil spills - Causes acid rain",
+    "Oil spills - Potent greenhouse gas from livestock and paddy fields",
+    "Oil spills - Cause algal blooms in water"
    ],
-   "answer": 1,
-   "explanation": "Only Electronic waste - Releases heavy metals when dumped improperly is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Oil spills - Damage marine life and coastlines is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"

@@ -319,10 +319,10 @@
    "id": "static-gk-00021",
    "question": "What is the capital of Democratic Republic of the Congo?",
    "options": [
-    "Tbilisi",
+    "Vienna",
     "Kinshasa",
-    "San Marino",
-    "Kabul"
+    "Vatican City",
+    "Paramaribo"
    ],
    "answer": 1,
    "explanation": "The capital of Democratic Republic of the Congo is Kinshasa.",
@@ -334,10 +334,10 @@
    "id": "static-gk-00022",
    "question": "Which element has the chemical symbol At?",
    "options": [
-    "Moscovium",
-    "Francium",
+    "Meitnerium",
+    "Bohrium",
     "Astatine",
-    "Uranium"
+    "Seaborgium"
    ],
    "answer": 2,
    "explanation": "At is the symbol of Astatine.",
@@ -349,12 +349,12 @@
    "id": "static-gk-00023",
    "question": "What is the capital of Goa?",
    "options": [
+    "Aizawl",
     "Panaji",
-    "Chandigarh",
-    "Mumbai",
-    "Shimla"
+    "Imphal",
+    "Bhopal"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Goa is Panaji.",
    "topic": "States and Capitals",
    "level": 1,
@@ -364,12 +364,12 @@
    "id": "static-gk-00024",
    "question": "What is the capital of the Union Territory of Delhi?",
    "options": [
-    "Leh",
+    "New Delhi",
     "Kavaratti",
-    "Chandigarh",
-    "New Delhi"
+    "Daman",
+    "Leh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Delhi is New Delhi.",
    "topic": "Union Territories",
    "level": 2,
@@ -379,12 +379,12 @@
    "id": "static-gk-00025",
    "question": "Which of the following is the National Reptile of India?",
    "options": [
+    "Lotus",
     "King Cobra",
-    "Banyan",
-    "Indian Elephant",
-    "Jana Gana Mana"
+    "Vande Mataram",
+    "Indian Rupee"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The National Reptile of India is King Cobra.",
    "topic": "National Symbols",
    "level": 1,
@@ -394,12 +394,12 @@
    "id": "static-gk-00026",
    "question": "First Indian to win the Miss Universe title is associated with which of the following?",
    "options": [
+    "Kharagpur",
     "Justice Fathima Beevi",
-    "Rabindranath Tagore",
-    "Sushmita Sen",
-    "Indira Gandhi"
+    "Kiran Bedi",
+    "Sushmita Sen"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First Indian to win the Miss Universe title — Sushmita Sen.",
    "topic": "First in India",
    "level": 2,
@@ -410,11 +410,11 @@
    "question": "Yakshagana is a folk or classical dance form of which state?",
    "options": [
     "Punjab",
-    "Mizoram",
-    "Tripura",
-    "Karnataka"
+    "Gujarat",
+    "Karnataka",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Yakshagana belongs to Karnataka.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -424,12 +424,12 @@
    "id": "static-gk-00028",
    "question": "Cheiraoba is a major festival of which state?",
    "options": [
+    "Maharashtra",
+    "Ladakh",
     "Manipur",
-    "Arunachal Pradesh",
-    "Jharkhand",
-    "Ladakh"
+    "Gujarat"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Cheiraoba is celebrated mainly in Manipur.",
    "topic": "Festivals of India",
    "level": 2,
@@ -439,12 +439,12 @@
    "id": "static-gk-00029",
    "question": "The river Kosi originates from which of the following?",
    "options": [
+    "Pilibhit",
     "Sivagiri Hills",
-    "Trimbakeshwar",
-    "Nepal Himalayas",
-    "Bokhar Chu"
+    "Nandi Hills",
+    "Nepal Himalayas"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Kosi originates from Nepal Himalayas.",
    "topic": "Rivers of India",
    "level": 3,
@@ -454,12 +454,12 @@
    "id": "static-gk-00030",
    "question": "Koyna Dam is built on which river?",
    "options": [
-    "Barakar",
     "Koyna",
-    "Narmada",
-    "Chenab"
+    "Barakar",
+    "Chenab",
+    "Mahanadi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Koyna Dam is built on the Koyna.",
    "topic": "Dams of India",
    "level": 2,
@@ -469,12 +469,12 @@
    "id": "static-gk-00031",
    "question": "Bhitarkanika National Park is located in which state?",
    "options": [
+    "West Bengal",
     "Odisha",
-    "Rajasthan",
-    "Madhya Pradesh",
-    "Chhattisgarh"
+    "Himachal Pradesh",
+    "Madhya Pradesh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Bhitarkanika National Park is located in Odisha.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -485,9 +485,9 @@
    "question": "Jelep La pass is located in which state or union territory?",
    "options": [
     "Sikkim",
+    "Tamil Nadu",
     "Ladakh",
-    "Arunachal Pradesh",
-    "Kerala"
+    "Uttarakhand"
    ],
    "answer": 0,
    "explanation": "Jelep La is located in Sikkim.",
@@ -499,12 +499,12 @@
    "id": "static-gk-00033",
    "question": "What is the SI unit of Wave number?",
    "options": [
+    "Gray",
     "Katal",
-    "Mole",
-    "Reciprocal metre",
-    "Ampere"
+    "Steradian",
+    "Reciprocal metre"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The SI unit of Wave number is the Reciprocal metre.",
    "topic": "SI Units",
    "level": 1,
@@ -514,12 +514,12 @@
    "id": "static-gk-00034",
    "question": "Which instrument is used to measure One form of energy into another?",
    "options": [
-    "Voltmeter",
-    "Hygroscope",
     "Transducer",
-    "Audiometer"
+    "Calorimeter",
+    "Galvanometer",
+    "Fathometer"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Transducer is used to measure One form of energy into another.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -530,9 +530,9 @@
    "question": "Deficiency of which nutrient causes Beri Beri?",
    "options": [
     "Vitamin B1",
-    "Vitamin B12",
-    "Vitamin B5",
-    "Calcium"
+    "Copper",
+    "Vitamin B6",
+    "Phosphorus"
    ],
    "answer": 0,
    "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
@@ -544,12 +544,12 @@
    "id": "static-gk-00036",
    "question": "Who is credited with Thermometer (mercury)?",
    "options": [
-    "Daniel Gabriel Fahrenheit",
-    "William Harvey",
-    "Marie Curie",
-    "Alfred Nobel"
+    "Rudolf Diesel",
+    "Niels Bohr",
+    "Charles Darwin",
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Thermometer (mercury) — Daniel Gabriel Fahrenheit.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -559,12 +559,12 @@
    "id": "static-gk-00037",
    "question": "What is the chemical name of Spirit of salt?",
    "options": [
-    "Calcium carbonate (CaCO3)",
-    "Acetic acid (CH3COOH)",
     "Hydrochloric acid (HCl)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Acetylsalicylic acid",
+    "Calcium carbonate (CaCO3)",
+    "Potassium nitrate (KNO3)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Spirit of salt is Hydrochloric acid (HCl).",
    "topic": "Chemical Names",
    "level": 2,
@@ -574,12 +574,12 @@
    "id": "static-gk-00038",
    "question": "Which branch of science deals with Beekeeping?",
    "options": [
-    "Apiculture",
-    "Oceanography",
-    "Microbiology",
-    "Physiology"
+    "Pisciculture",
+    "Pharmacology",
+    "Meteorology",
+    "Apiculture"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Apiculture deals with Beekeeping.",
    "topic": "Branches of Science",
    "level": 2,
@@ -587,15 +587,15 @@
   },
   {
    "id": "static-gk-00039",
-   "question": "Which planet or body is described as: Moon?",
+   "question": "Which planet or body is described as: Natural satellite of Earth?",
    "options": [
-    "Moon",
-    "Venus",
     "Earth",
-    "Uranus"
+    "Aurora",
+    "Uranus",
+    "Moon"
    ],
-   "answer": 0,
-   "explanation": "Moon — Moon.",
+   "answer": 3,
+   "explanation": "Moon — Natural satellite of Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -604,12 +604,12 @@
    "id": "static-gk-00040",
    "question": "G. N. Ramachandran is known for which of the following?",
    "options": [
-    "Triple helical structure of collagen",
-    "Periodic table of elements",
-    "Electromagnetic induction",
-    "Laws of inheritance"
+    "Genetic code",
+    "Double helix structure of DNA",
+    "Nuclear model of the atom",
+    "Triple helical structure of collagen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "G. N. Ramachandran is known for Triple helical structure of collagen.",
    "topic": "Scientists",
    "level": 2,
@@ -619,12 +619,12 @@
    "id": "static-gk-00041",
    "question": "Telecom Regulatory Authority of India is best described as which of the following?",
    "options": [
+    "Local body at the district level",
     "Central bank and monetary authority",
-    "Apex judicial body of India",
-    "Regulator of telecommunications",
-    "Aids and advises the President"
+    "Deputy to the Prime Minister in the policy think tank",
+    "Regulator of telecommunications"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Telecom Regulatory Authority of India — Regulator of telecommunications.",
    "topic": "Institutions of India",
    "level": 2,
@@ -634,12 +634,12 @@
    "id": "static-gk-00042",
    "question": "On which date is World Energy Conservation Day observed?",
    "options": [
-    "20 June",
-    "29 August",
-    "4 October",
-    "14 December"
+    "11 May",
+    "28 July",
+    "14 December",
+    "25 January"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Energy Conservation Day is observed on 14 December.",
    "topic": "Important Days",
    "level": 1,
@@ -649,12 +649,12 @@
    "id": "static-gk-00043",
    "question": "Where is the headquarters of SAARC?",
    "options": [
-    "Beijing",
-    "Geneva",
     "Kathmandu",
-    "London"
+    "London",
+    "Montreal",
+    "Geneva"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "SAARC is headquartered at Kathmandu.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -666,8 +666,8 @@
    "options": [
     "Multi-sport",
     "Hockey",
-    "Cricket",
-    "Football"
+    "Table Tennis",
+    "Cricket"
    ],
    "answer": 0,
    "explanation": "Khelo India Games is associated with Multi-sport.",
@@ -679,12 +679,12 @@
    "id": "static-gk-00045",
    "question": "Bharat Ratna is associated with which of the following?",
    "options": [
-    "Outstanding performance in Indian sports",
+    "Third highest civilian award of India",
+    "Indian award in science and technology",
     "Highest civilian award of India",
-    "Indian literary award",
-    "Indian award for social work and peace"
+    "UNESCO award for popularisation of science"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Bharat Ratna — Highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -694,12 +694,12 @@
    "id": "static-gk-00046",
    "question": "First modern Olympic Games were held in is associated with which of the following?",
    "options": [
-    "New Zealand",
+    "Abhinav Bindra",
+    "Marie Curie",
     "Athens",
-    "Trygve Lie",
-    "Roald Amundsen"
+    "Karnam Malleswari"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First modern Olympic Games were held in — Athens.",
    "topic": "First in the World",
    "level": 2,
@@ -724,12 +724,12 @@
    "id": "static-gk-00048",
    "question": "Which soil is described as: Formed from crystalline rocks, rich in iron?",
    "options": [
-    "Mountain soil",
     "Desert soil",
-    "Red soil",
-    "Peaty soil"
+    "Alluvial soil",
+    "Mountain soil",
+    "Red soil"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Red soil — Formed from crystalline rocks, rich in iron.",
    "topic": "Soils of India",
    "level": 3,
@@ -739,12 +739,12 @@
    "id": "static-gk-00049",
    "question": "Which Indian state is a major producer of Limestone?",
    "options": [
-    "Karnataka",
+    "Odisha",
+    "Rajasthan",
     "Madhya Pradesh",
-    "Assam",
-    "Odisha"
+    "Assam"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Limestone is produced in large quantities in Madhya Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
@@ -754,12 +754,12 @@
    "id": "static-gk-00050",
    "question": "Great Nicobar Biosphere Reserve is located in which state?",
    "options": [
-    "Himachal Pradesh",
     "Andaman and Nicobar Islands",
-    "Tamil Nadu",
-    "Rajasthan"
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Uttarakhand"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Great Nicobar Biosphere Reserve is in Andaman and Nicobar Islands.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -769,10 +769,10 @@
    "id": "static-gk-00051",
    "question": "What is the capital of Eswatini?",
    "options": [
-    "Oslo",
+    "Sanaa",
     "Mbabane",
-    "Madrid",
-    "Malabo"
+    "Algiers",
+    "Berlin"
    ],
    "answer": 1,
    "explanation": "The capital of Eswatini is Mbabane.",
@@ -784,12 +784,12 @@
    "id": "static-gk-00052",
    "question": "Which element has the chemical symbol Am?",
    "options": [
-    "Holmium",
-    "Thorium",
-    "Palladium",
-    "Americium"
+    "Bismuth",
+    "Americium",
+    "Meitnerium",
+    "Aluminium"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Am is the symbol of Americium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -799,10 +799,10 @@
    "id": "static-gk-00053",
    "question": "What is the capital of Uttar Pradesh?",
    "options": [
-    "Hyderabad",
-    "Agartala",
+    "Chandigarh",
+    "Chennai",
     "Lucknow",
-    "Chandigarh"
+    "Mumbai"
    ],
    "answer": 2,
    "explanation": "The capital of Uttar Pradesh is Lucknow.",
@@ -814,12 +814,12 @@
    "id": "static-gk-00054",
    "question": "What is the capital of the Union Territory of Chandigarh?",
    "options": [
+    "New Delhi",
     "Chandigarh",
-    "Kavaratti",
     "Puducherry",
-    "New Delhi"
+    "Kavaratti"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Chandigarh is Chandigarh.",
    "topic": "Union Territories",
    "level": 2,
@@ -827,56 +827,41 @@
   },
   {
    "id": "static-gk-00055",
-   "question": "Which of the following is the National Currency of India?",
-   "options": [
-    "Lotus",
-    "Indian Rupee",
-    "Bengal Tiger",
-    "Saka Calendar"
-   ],
-   "answer": 1,
-   "explanation": "The National Currency of India is Indian Rupee.",
-   "topic": "National Symbols",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00056",
    "question": "First Indian nuclear test was conducted at is associated with which of the following?",
    "options": [
-    "Indira Gandhi",
-    "Reita Faria",
-    "Pokhran",
-    "Rakesh Sharma"
+    "Bachendri Pal",
+    "G. V. Mavalankar",
+    "Jawaharlal Nehru",
+    "Pokhran"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First Indian nuclear test was conducted at — Pokhran.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00057",
+   "id": "static-gk-00056",
    "question": "Bhortal is a folk or classical dance form of which state?",
    "options": [
-    "Rajasthan",
-    "Uttar Pradesh",
     "Assam",
-    "Kerala"
+    "Mizoram",
+    "Punjab",
+    "Odisha"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Bhortal belongs to Assam.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00058",
+   "id": "static-gk-00057",
    "question": "Solung is a major festival of which state?",
    "options": [
-    "Odisha",
-    "Punjab",
-    "Gujarat",
+    "Nagaland",
+    "Rajasthan",
+    "Manipur",
     "Arunachal Pradesh"
    ],
    "answer": 3,
@@ -886,58 +871,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00059",
+   "id": "static-gk-00058",
    "question": "The river Sharavati originates from which of the following?",
    "options": [
-    "Bokhar Chu",
-    "Kudali",
-    "Ambutirtha",
-    "Amarkantak"
+    "Talakaveri",
+    "Verinag",
+    "Yamunotri Glacier",
+    "Ambutirtha"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Sharavati originates from Ambutirtha.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00060",
+   "id": "static-gk-00059",
    "question": "Polavaram Dam is built on which river?",
    "options": [
+    "Krishna",
     "Godavari",
-    "Kaveri",
-    "Narmada",
-    "Damodar"
+    "Bhavani",
+    "Kaveri"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Polavaram Dam is built on the Godavari.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00061",
+   "id": "static-gk-00060",
    "question": "Bandhavgarh National Park is located in which state?",
    "options": [
-    "Assam",
     "Madhya Pradesh",
-    "Kerala",
-    "Arunachal Pradesh"
+    "Chhattisgarh",
+    "Rajasthan",
+    "Uttarakhand"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bandhavgarh National Park is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00062",
+   "id": "static-gk-00061",
    "question": "Shencottah Gap pass is located in which state or union territory?",
    "options": [
     "Tamil Nadu",
     "Himachal Pradesh",
-    "Ladakh",
-    "Arunachal Pradesh"
+    "Uttarakhand",
+    "Ladakh"
    ],
    "answer": 0,
    "explanation": "Shencottah Gap is located in Tamil Nadu.",
@@ -946,27 +931,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00063",
+   "id": "static-gk-00062",
    "question": "What is the SI unit of Illuminance?",
    "options": [
-    "Ampere",
-    "Joule per Kelvin",
-    "Lux",
-    "Newton"
+    "Pascal",
+    "Ohm",
+    "Kilogram",
+    "Lux"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The SI unit of Illuminance is the Lux.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00064",
+   "id": "static-gk-00063",
    "question": "Which instrument is used to measure Water absorption by plants?",
    "options": [
-    "Lactometer",
-    "Transducer",
-    "Cardiograph",
+    "Audiometer",
+    "Sphygmomanometer",
+    "Geiger counter",
     "Potometer"
    ],
    "answer": 3,
@@ -976,42 +961,42 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00065",
+   "id": "static-gk-00064",
    "question": "Deficiency of which nutrient causes Growth retardation?",
    "options": [
-    "Fluorine",
-    "Sodium",
+    "Copper",
     "Zinc",
-    "Phosphorus"
+    "Vitamin K",
+    "Iodine"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Zinc causes Growth retardation.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00066",
+   "id": "static-gk-00065",
    "question": "Who is credited with Chloroform as anaesthetic?",
    "options": [
     "John Logie Baird",
-    "Charles Babbage",
     "James Young Simpson",
-    "Karl Benz"
+    "Michael Faraday",
+    "Johannes Gutenberg"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Chloroform as anaesthetic — James Young Simpson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00067",
+   "id": "static-gk-00066",
    "question": "What is the chemical name of TNT?",
    "options": [
-    "Sodium hydroxide (NaOH)",
-    "Hydrochloric acid (HCl)",
-    "Trichloromethane (CHCl3)",
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Calcium oxide (CaO)",
+    "Magnesium oxide (MgO)",
     "Trinitrotoluene"
    ],
    "answer": 3,
@@ -1021,88 +1006,88 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00068",
+   "id": "static-gk-00067",
    "question": "Which branch of science deals with Origin of words?",
    "options": [
     "Botany",
-    "Neurology",
     "Etymology",
-    "Virology"
+    "Sericulture",
+    "Ornithology"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Etymology deals with Origin of words.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00069",
-   "question": "Which planet or body is described as: Sirius?",
+   "id": "static-gk-00068",
+   "question": "Which planet or body is described as: Brightest star in the night sky?",
    "options": [
     "Mars",
-    "Olympus Mons",
     "Sirius",
-    "Light year"
+    "Mercury",
+    "Moon"
    ],
-   "answer": 2,
-   "explanation": "Sirius — Sirius.",
+   "answer": 1,
+   "explanation": "Sirius — Brightest star in the night sky.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00070",
+   "id": "static-gk-00069",
    "question": "Birbal Sahni is known for which of the following?",
    "options": [
     "Heliocentric model of the Solar System",
-    "Improvements to the steam engine",
     "Palaeobotany in India",
-    "Fahrenheit temperature scale"
+    "Ornithology in India",
+    "Molecular theory and Avogadro's law"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Birbal Sahni is known for Palaeobotany in India.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00071",
+   "id": "static-gk-00070",
    "question": "Lok Sabha is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
-    "Regulator of the insurance sector",
-    "House of the People",
-    "Audits government accounts"
+    "Policy think tank of the Government of India",
+    "Second highest law officer of the Union",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "House of the People"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Lok Sabha — House of the People.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00072",
+   "id": "static-gk-00071",
    "question": "On which date is World AIDS Day observed?",
    "options": [
+    "fourth Sunday of September",
     "1 December",
-    "21 May",
-    "1 July",
-    "1 May"
+    "17 November",
+    "24 January"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World AIDS Day is observed on 1 December.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00073",
+   "id": "static-gk-00072",
    "question": "Where is the headquarters of Indian Space Research Organisation?",
    "options": [
     "Bengaluru",
+    "Amsterdam",
     "Paris",
-    "Vienna",
-    "Jakarta"
+    "Shanghai"
    ],
    "answer": 0,
    "explanation": "Indian Space Research Organisation is headquartered at Bengaluru.",
@@ -1111,15 +1096,30 @@
    "source": "generated"
   },
   {
+   "id": "static-gk-00073",
+   "question": "Wimbledon is associated with which sport?",
+   "options": [
+    "Hockey",
+    "Cricket",
+    "Table Tennis",
+    "Tennis"
+   ],
+   "answer": 3,
+   "explanation": "Wimbledon is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
    "id": "static-gk-00074",
    "question": "Pulitzer Prize is associated with which of the following?",
    "options": [
-    "Alternative Nobel Prize",
-    "American award for music",
+    "Performing arts award of India",
     "American award for journalism and letters",
-    "Second highest peacetime gallantry award of India"
+    "Indian award in science and technology",
+    "Indian literary award"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Pulitzer Prize — American award for journalism and letters.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -1129,12 +1129,12 @@
    "id": "static-gk-00075",
    "question": "First person to run a mile in under four minutes is associated with which of the following?",
    "options": [
+    "Chamonix",
+    "Soviet Union",
     "Roger Bannister",
-    "Athens",
-    "Karnam Malleswari",
-    "Rabindranath Tagore"
+    "Roald Amundsen"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "First person to run a mile in under four minutes — Roger Bannister.",
    "topic": "First in the World",
    "level": 2,
@@ -1159,12 +1159,12 @@
    "id": "static-gk-00077",
    "question": "Which soil is described as: Formed by leaching in high rainfall areas?",
    "options": [
-    "Peaty soil",
+    "Laterite soil",
     "Black soil",
-    "Desert soil",
-    "Laterite soil"
+    "Mountain soil",
+    "Peaty soil"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Laterite soil — Formed by leaching in high rainfall areas.",
    "topic": "Soils of India",
    "level": 3,
@@ -1175,9 +1175,9 @@
    "question": "Which Indian state is a major producer of Kyanite?",
    "options": [
     "Jharkhand",
-    "Karnataka",
     "Odisha",
-    "Maharashtra"
+    "Madhya Pradesh",
+    "Rajasthan"
    ],
    "answer": 0,
    "explanation": "Kyanite is produced in large quantities in Jharkhand.",
@@ -1189,12 +1189,12 @@
    "id": "static-gk-00079",
    "question": "Point Calimere is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Andhra Pradesh",
-    "Madhya Pradesh and Chhattisgarh",
-    "Odisha"
+    "Assam",
+    "Madhya Pradesh",
+    "Sikkim",
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Point Calimere is in Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1204,12 +1204,12 @@
    "id": "static-gk-00080",
    "question": "What is the capital of Haiti?",
    "options": [
-    "Tokyo",
-    "Washington, D.C.",
-    "Guatemala City",
-    "Port-au-Prince"
+    "Monaco",
+    "Port-au-Prince",
+    "Dushanbe",
+    "Beirut"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Haiti is Port-au-Prince.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -1220,11 +1220,11 @@
    "question": "Which element has the chemical symbol Ra?",
    "options": [
     "Krypton",
-    "Dubnium",
-    "Plutonium",
-    "Radium"
+    "Copernicium",
+    "Radium",
+    "Promethium"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ra is the symbol of Radium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -1234,12 +1234,12 @@
    "id": "static-gk-00082",
    "question": "What is the capital of Uttarakhand?",
    "options": [
+    "Bengaluru",
+    "Chandigarh",
     "Dehradun",
-    "Bhopal",
-    "Mumbai",
-    "Itanagar"
+    "Hyderabad"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Uttarakhand is Dehradun.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1250,11 +1250,11 @@
    "question": "What is the capital of the Union Territory of Dadra and Nagar Haveli and Daman and Diu?",
    "options": [
     "Port Blair",
-    "Puducherry",
-    "New Delhi",
-    "Daman"
+    "Daman",
+    "Leh",
+    "Kavaratti"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Dadra and Nagar Haveli and Daman and Diu is Daman.",
    "topic": "Union Territories",
    "level": 2,
@@ -1264,10 +1264,10 @@
    "id": "static-gk-00084",
    "question": "Which of the following is the National Song of India?",
    "options": [
+    "Bengal Tiger",
     "Indian Peacock",
-    "Banyan",
     "Vande Mataram",
-    "Lotus"
+    "Saka Calendar"
    ],
    "answer": 2,
    "explanation": "The National Song of India is Vande Mataram.",
@@ -1279,12 +1279,12 @@
    "id": "static-gk-00085",
    "question": "First Prime Minister of India is associated with which of the following?",
    "options": [
-    "Kharagpur",
+    "C. Rajagopalachari",
+    "Karnam Malleswari",
     "Dr. Rajendra Prasad",
-    "Jawaharlal Nehru",
-    "C. Rajagopalachari"
+    "Jawaharlal Nehru"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First Prime Minister of India — Jawaharlal Nehru.",
    "topic": "First in India",
    "level": 2,
@@ -1294,12 +1294,12 @@
    "id": "static-gk-00086",
    "question": "Phag Dance is a folk or classical dance form of which state?",
    "options": [
-    "Haryana",
-    "Punjab",
     "Andhra Pradesh",
-    "Jammu and Kashmir"
+    "Mizoram",
+    "Assam",
+    "Haryana"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Phag Dance belongs to Haryana.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -1309,12 +1309,12 @@
    "id": "static-gk-00087",
    "question": "Dree Festival is a major festival of which state?",
    "options": [
-    "Manipur",
-    "Odisha",
+    "Maharashtra",
     "Ladakh",
-    "Arunachal Pradesh"
+    "Arunachal Pradesh",
+    "Meghalaya"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Dree Festival is celebrated mainly in Arunachal Pradesh.",
    "topic": "Festivals of India",
    "level": 2,
@@ -1324,10 +1324,10 @@
    "id": "static-gk-00088",
    "question": "The river Yamuna originates from which of the following?",
    "options": [
-    "Pilibhit",
+    "Amarkantak",
     "Gangotri Glacier",
     "Yamunotri Glacier",
-    "Amarkantak"
+    "Janapav Hill"
    ],
    "answer": 2,
    "explanation": "Yamuna originates from Yamunotri Glacier.",
@@ -1339,12 +1339,12 @@
    "id": "static-gk-00089",
    "question": "Omkareshwar Dam is built on which river?",
    "options": [
-    "Godavari",
-    "Sutlej",
-    "Rihand",
-    "Narmada"
+    "Narmada",
+    "Mahanadi",
+    "Krishna",
+    "Sutlej"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Omkareshwar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 2,
@@ -1354,10 +1354,10 @@
    "id": "static-gk-00090",
    "question": "Dachigam National Park is located in which state?",
    "options": [
-    "Meghalaya",
+    "Uttarakhand",
     "Jammu and Kashmir",
-    "West Bengal",
-    "Madhya Pradesh"
+    "Madhya Pradesh",
+    "Kerala"
    ],
    "answer": 1,
    "explanation": "Dachigam National Park is located in Jammu and Kashmir.",
@@ -1369,12 +1369,12 @@
    "id": "static-gk-00091",
    "question": "Rohtang Pass pass is located in which state or union territory?",
    "options": [
-    "Jammu and Kashmir",
-    "Arunachal Pradesh",
-    "Rajasthan",
-    "Himachal Pradesh"
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Maharashtra",
+    "Arunachal Pradesh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Rohtang Pass is located in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -1384,10 +1384,10 @@
    "id": "static-gk-00092",
    "question": "What is the SI unit of Mass?",
    "options": [
-    "Gray",
+    "Tesla",
     "Metre",
     "Kilogram",
-    "Tesla"
+    "Henry"
    ],
    "answer": 2,
    "explanation": "The SI unit of Mass is the Kilogram.",
@@ -1399,12 +1399,12 @@
    "id": "static-gk-00093",
    "question": "Which instrument is used to measure Speed and distance?",
    "options": [
-    "Geiger counter",
-    "Sphygmomanometer",
-    "Chronometer",
-    "Odometer and Speedometer"
+    "Odometer and Speedometer",
+    "Hygrometer",
+    "Altimeter",
+    "Viscometer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Odometer and Speedometer is used to measure Speed and distance.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -1414,12 +1414,12 @@
    "id": "static-gk-00094",
    "question": "Deficiency of which nutrient causes Pernicious anaemia?",
    "options": [
-    "Iodine",
-    "Vitamin C",
     "Vitamin B12",
-    "Vitamin B6"
+    "Vitamin B7",
+    "Magnesium",
+    "Iron"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1429,12 +1429,12 @@
    "id": "static-gk-00095",
    "question": "Who is credited with Printing press?",
    "options": [
-    "James Watt",
     "Johannes Gutenberg",
-    "Theodore Maiman",
-    "Alexander Fleming"
+    "Karl Landsteiner",
+    "George Cayley",
+    "Edward Jenner"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Printing press — Johannes Gutenberg.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1444,12 +1444,12 @@
    "id": "static-gk-00096",
    "question": "What is the chemical name of Quartz?",
    "options": [
-    "Magnesium oxide (MgO)",
-    "Calcium oxide (CaO)",
-    "Deuterium oxide (D2O)",
-    "Silicon dioxide (SiO2)"
+    "Silicon dioxide (SiO2)",
+    "Sodium carbonate (Na2CO3)",
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Sulphuric acid (H2SO4)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Quartz is Silicon dioxide (SiO2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -1459,12 +1459,12 @@
    "id": "static-gk-00097",
    "question": "Which branch of science deals with Birds?",
    "options": [
-    "Anatomy",
     "Ornithology",
-    "Cytology",
-    "Pathology"
+    "Optics",
+    "Entomology",
+    "Ecology"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Ornithology deals with Birds.",
    "topic": "Branches of Science",
    "level": 2,
@@ -1472,15 +1472,15 @@
   },
   {
    "id": "static-gk-00098",
-   "question": "Which planet or body is described as: Sun?",
+   "question": "Which planet or body is described as: Nearest star to Earth?",
    "options": [
-    "Saturn",
     "Sun",
-    "Ceres",
-    "Neptune"
+    "Black hole",
+    "Neptune",
+    "Mercury"
    ],
-   "answer": 1,
-   "explanation": "Sun — Sun.",
+   "answer": 0,
+   "explanation": "Sun — Nearest star to Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -1489,12 +1489,12 @@
    "id": "static-gk-00099",
    "question": "Amedeo Avogadro is known for which of the following?",
    "options": [
-    "Theory of evolution",
     "Molecular theory and Avogadro's law",
-    "Electrodynamics",
-    "Germ theory and pasteurisation"
+    "Raman effect",
+    "Atomic theory",
+    "Bacteriology and tuberculosis bacillus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Amedeo Avogadro is known for Molecular theory and Avogadro's law.",
    "topic": "Scientists",
    "level": 2,
@@ -1504,10 +1504,10 @@
    "id": "static-gk-00100",
    "question": "Vice President of India is best described as which of the following?",
    "options": [
-    "Local body at the district level",
+    "Law-making body of a State",
     "Constitutional head of the Republic",
     "Ex-officio Chairman of the Rajya Sabha",
-    "Law-making body of a State"
+    "Local self-government at the village level"
    ],
    "answer": 2,
    "explanation": "Vice President of India — Ex-officio Chairman of the Rajya Sabha.",
@@ -1519,12 +1519,12 @@
    "id": "static-gk-00101",
    "question": "On which date is World Cancer Day observed?",
    "options": [
-    "3 March",
-    "15 October",
-    "13 February",
-    "4 February"
+    "20 June",
+    "4 February",
+    "14 December",
+    "16 September"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Cancer Day is observed on 4 February.",
    "topic": "Important Days",
    "level": 1,
@@ -1534,12 +1534,12 @@
    "id": "static-gk-00102",
    "question": "Where is the headquarters of International Cricket Council?",
    "options": [
-    "Paris",
     "Dubai",
-    "Nairobi",
-    "Montreal"
+    "Brussels",
+    "Geneva",
+    "Washington, D.C."
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "International Cricket Council is headquartered at Dubai.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -1549,12 +1549,12 @@
    "id": "static-gk-00103",
    "question": "The Ashes is associated with which sport?",
    "options": [
-    "Football",
-    "Cricket",
     "Tennis",
-    "Badminton"
+    "Golf",
+    "Badminton",
+    "Cricket"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Ashes is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1564,12 +1564,12 @@
    "id": "static-gk-00104",
    "question": "Ashoka Chakra is associated with which of the following?",
    "options": [
-    "Indian literary award",
-    "Highest civilian award of India",
-    "Highest peacetime gallantry award of India",
-    "Second highest peacetime gallantry award of India"
+    "Award for progress in spiritual matters",
+    "Second highest peacetime gallantry award of India",
+    "Awards for Indian cinema",
+    "Highest peacetime gallantry award of India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ashoka Chakra — Highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -1579,12 +1579,12 @@
    "id": "static-gk-00105",
    "question": "First country to launch a satellite is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
     "Soviet Union",
+    "Karnam Malleswari",
     "Uruguay",
-    "Rabindranath Tagore"
+    "Junko Tabei"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First country to launch a satellite — Soviet Union.",
    "topic": "First in the World",
    "level": 2,
@@ -1609,12 +1609,12 @@
    "id": "static-gk-00107",
    "question": "Which soil is described as: Also called regur, ideal for cotton?",
    "options": [
+    "Red soil",
     "Laterite soil",
     "Alluvial soil",
-    "Black soil",
-    "Red soil"
+    "Black soil"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Black soil — Also called regur, ideal for cotton.",
    "topic": "Soils of India",
    "level": 3,
@@ -1624,9 +1624,9 @@
    "id": "static-gk-00108",
    "question": "Which Indian state is a major producer of Rock phosphate?",
    "options": [
-    "Jharkhand",
     "Madhya Pradesh",
-    "Andhra Pradesh",
+    "Jharkhand",
+    "Odisha",
     "Rajasthan"
    ],
    "answer": 3,
@@ -1639,12 +1639,12 @@
    "id": "static-gk-00109",
    "question": "Sambhar Lake is located in which state?",
    "options": [
+    "Rajasthan",
+    "Uttarakhand",
     "Tamil Nadu",
-    "Tamil Nadu, Kerala and Karnataka",
-    "Madhya Pradesh",
-    "Rajasthan"
+    "Tamil Nadu, Kerala and Karnataka"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Sambhar Lake is in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -1654,10 +1654,10 @@
    "id": "static-gk-00110",
    "question": "What is the capital of Estonia?",
    "options": [
-    "Managua",
+    "Oslo",
     "Tallinn",
-    "Baku",
-    "Manila"
+    "Kigali",
+    "Tbilisi"
    ],
    "answer": 1,
    "explanation": "The capital of Estonia is Tallinn.",
@@ -1669,12 +1669,12 @@
    "id": "static-gk-00111",
    "question": "Which element has the chemical symbol Mc?",
    "options": [
-    "Moscovium",
-    "Promethium",
-    "Silicon",
-    "Mercury"
+    "Arsenic",
+    "Dysprosium",
+    "Potassium",
+    "Moscovium"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Mc is the symbol of Moscovium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -1684,12 +1684,12 @@
    "id": "static-gk-00112",
    "question": "What is the capital of Karnataka?",
    "options": [
+    "Jaipur",
     "Bengaluru",
-    "Shillong",
-    "Dispur",
-    "Aizawl"
+    "Mumbai",
+    "Shillong"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Karnataka is Bengaluru.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1699,12 +1699,12 @@
    "id": "static-gk-00113",
    "question": "What is the capital of the Union Territory of Andaman and Nicobar Islands?",
    "options": [
-    "Daman",
+    "Port Blair",
+    "Leh",
     "Chandigarh",
-    "Puducherry",
-    "Port Blair"
+    "Puducherry"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Andaman and Nicobar Islands is Port Blair.",
    "topic": "Union Territories",
    "level": 2,
@@ -1715,9 +1715,9 @@
    "question": "Which of the following is the National River of India?",
    "options": [
     "Bengal Tiger",
-    "Lotus",
+    "Jana Gana Mana",
     "Ganga",
-    "King Cobra"
+    "Mango"
    ],
    "answer": 2,
    "explanation": "The National River of India is Ganga.",
@@ -1729,12 +1729,12 @@
    "id": "static-gk-00115",
    "question": "First woman Chief Minister in India is associated with which of the following?",
    "options": [
+    "Bombay and Thane",
+    "C. Rajagopalachari",
     "Sucheta Kripalani",
-    "Mihir Sen",
-    "Pokhran",
-    "Jawaharlal Nehru"
+    "H. J. Kania"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "First woman Chief Minister in India — Sucheta Kripalani.",
    "topic": "First in India",
    "level": 2,
@@ -1745,11 +1745,11 @@
    "question": "Manipuri is a folk or classical dance form of which state?",
    "options": [
     "Tamil Nadu",
-    "Andhra Pradesh",
-    "Manipur",
-    "Punjab"
+    "Bihar",
+    "Nagaland",
+    "Manipur"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Manipuri belongs to Manipur.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -1759,12 +1759,12 @@
    "id": "static-gk-00117",
    "question": "Navratri is a major festival of which state?",
    "options": [
-    "Assam",
-    "Rajasthan",
-    "Kerala",
-    "Gujarat"
+    "Ladakh",
+    "Nagaland",
+    "Gujarat",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Navratri is celebrated mainly in Gujarat.",
    "topic": "Festivals of India",
    "level": 2,
@@ -1775,9 +1775,9 @@
    "question": "The river Chambal originates from which of the following?",
    "options": [
     "Janapav Hill",
-    "Bhimashankar",
-    "Ambutirtha",
-    "Yamunotri Glacier"
+    "Baralacha La",
+    "Pilibhit",
+    "Verinag"
    ],
    "answer": 0,
    "explanation": "Chambal originates from Janapav Hill.",
@@ -1790,11 +1790,11 @@
    "question": "Bhavani Sagar Dam is built on which river?",
    "options": [
     "Bhagirathi",
-    "Periyar",
-    "Kaveri",
-    "Bhavani"
+    "Ganga",
+    "Bhavani",
+    "Godavari"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
    "topic": "Dams of India",
    "level": 2,
@@ -1806,8 +1806,8 @@
    "options": [
     "Karnataka",
     "Kerala",
-    "Jammu and Kashmir",
-    "Bihar"
+    "Madhya Pradesh",
+    "Rajasthan"
    ],
    "answer": 0,
    "explanation": "Bandipur National Park is located in Karnataka.",
@@ -1819,9 +1819,9 @@
    "id": "static-gk-00121",
    "question": "Bomdila Pass pass is located in which state or union territory?",
    "options": [
-    "Sikkim",
-    "Ladakh",
-    "Kerala",
+    "Maharashtra",
+    "Jammu and Kashmir",
+    "Himachal Pradesh",
     "Arunachal Pradesh"
    ],
    "answer": 3,
@@ -1835,9 +1835,9 @@
    "question": "What is the SI unit of Inductance?",
    "options": [
     "Henry",
-    "Pascal second",
-    "Lux",
-    "Kilogram"
+    "Volt",
+    "Gray",
+    "Ohm"
    ],
    "answer": 0,
    "explanation": "The SI unit of Inductance is the Henry.",
@@ -1849,9 +1849,9 @@
    "id": "static-gk-00123",
    "question": "Which instrument is used to measure Properties of light?",
    "options": [
-    "Spherometer",
-    "Hygrometer",
-    "Tachometer",
+    "Pyrometer",
+    "Thermometer",
+    "Voltmeter",
     "Spectrometer"
    ],
    "answer": 3,
@@ -1864,12 +1864,12 @@
    "id": "static-gk-00124",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Vitamin B5",
-    "Calcium",
+    "Vitamin D",
     "Vitamin B6",
-    "Fluorine"
+    "Potassium",
+    "Vitamin K"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1879,12 +1879,12 @@
    "id": "static-gk-00125",
    "question": "Who is credited with Radio?",
    "options": [
-    "Alfred Nobel",
     "Guglielmo Marconi",
-    "Wilhelm Roentgen",
-    "Rene Laennec"
+    "Theodore Maiman",
+    "James Young Simpson",
+    "Edward Jenner"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Radio — Guglielmo Marconi.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -1894,9 +1894,9 @@
    "id": "static-gk-00126",
    "question": "What is the chemical name of Dry ice?",
    "options": [
-    "Ethanol (C2H5OH)",
-    "Sodium carbonate (Na2CO3)",
-    "Sodium sulphate (Na2SO4)",
+    "Potassium aluminium sulphate",
+    "Sodium bicarbonate (NaHCO3)",
+    "Calcium carbonate (CaCO3)",
     "Solid carbon dioxide (CO2)"
    ],
    "answer": 3,
@@ -1909,12 +1909,12 @@
    "id": "static-gk-00127",
    "question": "Which branch of science deals with Animals?",
    "options": [
-    "Physiology",
     "Zoology",
-    "Biochemistry",
-    "Mechanics"
+    "Cytology",
+    "Etymology",
+    "Ecology"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Zoology deals with Animals.",
    "topic": "Branches of Science",
    "level": 2,
@@ -1922,15 +1922,15 @@
   },
   {
    "id": "static-gk-00128",
-   "question": "Which planet or body is described as: Black hole?",
+   "question": "Which planet or body is described as: Region of spacetime with gravity so strong that even light cannot escape?",
    "options": [
-    "Uranus",
     "Black hole",
-    "Venus",
-    "Meteorite"
+    "Pluto",
+    "Jupiter",
+    "Neptune"
    ],
-   "answer": 1,
-   "explanation": "Black hole — Black hole.",
+   "answer": 0,
+   "explanation": "Black hole — Region of spacetime with gravity so strong that even light cannot escape.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -1939,12 +1939,12 @@
    "id": "static-gk-00129",
    "question": "Johannes Kepler is known for which of the following?",
    "options": [
-    "Laws of inheritance",
     "Laws of planetary motion",
-    "Discovery of radium and polonium",
-    "Indian nuclear programme"
+    "Electrodynamics",
+    "Palaeobotany in India",
+    "Bacteriology and tuberculosis bacillus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Johannes Kepler is known for Laws of planetary motion.",
    "topic": "Scientists",
    "level": 2,
@@ -1955,9 +1955,9 @@
    "question": "Panchayat is best described as which of the following?",
    "options": [
     "Local self-government at the village level",
-    "Regulator of the securities market",
-    "House of the People",
-    "Ex-officio Chairman of the Rajya Sabha"
+    "Chief legal adviser to the Government of India",
+    "Local body at the district level",
+    "Second highest law officer of the Union"
    ],
    "answer": 0,
    "explanation": "Panchayat — Local self-government at the village level.",
@@ -1969,12 +1969,12 @@
    "id": "static-gk-00131",
    "question": "On which date is World Post Day observed?",
    "options": [
-    "19 August",
-    "21 September",
-    "21 February",
-    "9 October"
+    "9 October",
+    "22 April",
+    "3 May",
+    "8 September"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Post Day is observed on 9 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1984,12 +1984,12 @@
    "id": "static-gk-00132",
    "question": "Where is the headquarters of Greenpeace?",
    "options": [
-    "Amsterdam",
-    "Washington, D.C.",
-    "Rome",
-    "Nairobi"
+    "Geneva",
+    "Zurich",
+    "Montreal",
+    "Amsterdam"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Greenpeace is headquartered at Amsterdam.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -1999,12 +1999,12 @@
    "id": "static-gk-00133",
    "question": "Copa America is associated with which sport?",
    "options": [
+    "Hockey",
     "Football",
-    "Cricket",
-    "Badminton",
+    "Table Tennis",
     "Tennis"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Copa America is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -2014,12 +2014,12 @@
    "id": "static-gk-00134",
    "question": "Grammy Award is associated with which of the following?",
    "options": [
-    "Indian literary award",
-    "American award for music",
-    "Literary award for Indian languages",
-    "Asian award for public service"
+    "Highest literary award of India",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Awards for Indian cinema",
+    "American award for music"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Grammy Award — American award for music.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -2029,12 +2029,12 @@
    "id": "static-gk-00135",
    "question": "First woman in space is associated with which of the following?",
    "options": [
-    "Uruguay",
-    "Chamonix",
-    "Valentina Tereshkova",
-    "Marie Curie"
+    "Sirimavo Bandaranaike",
+    "New Zealand",
+    "Greece",
+    "Valentina Tereshkova"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First woman in space — Valentina Tereshkova.",
    "topic": "First in the World",
    "level": 2,
@@ -2059,12 +2059,12 @@
    "id": "static-gk-00137",
    "question": "Which soil is described as: Sandy soil of arid regions?",
    "options": [
-    "Alluvial soil",
-    "Desert soil",
-    "Black soil",
-    "Red soil"
+    "Saline soil",
+    "Laterite soil",
+    "Red soil",
+    "Desert soil"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Desert soil — Sandy soil of arid regions.",
    "topic": "Soils of India",
    "level": 3,
@@ -2074,12 +2074,12 @@
    "id": "static-gk-00138",
    "question": "Which Indian state is a major producer of Uranium?",
    "options": [
-    "Rajasthan",
     "Odisha",
-    "Karnataka",
-    "Jharkhand"
+    "Jharkhand",
+    "Maharashtra",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Uranium is produced in large quantities in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2090,11 +2090,11 @@
    "question": "Kanchenjunga Biosphere Reserve is located in which state?",
    "options": [
     "Odisha",
-    "Kerala and Tamil Nadu",
-    "Madhya Pradesh and Chhattisgarh",
-    "Sikkim"
+    "Madhya Pradesh",
+    "Sikkim",
+    "Tamil Nadu"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Kanchenjunga Biosphere Reserve is in Sikkim.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -2104,12 +2104,12 @@
    "id": "static-gk-00140",
    "question": "What is the capital of Chile?",
    "options": [
+    "Buenos Aires",
     "Santiago",
-    "Bangkok",
-    "Naypyidaw",
-    "Lome"
+    "Suva",
+    "Abuja"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Chile is Santiago.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -2119,12 +2119,12 @@
    "id": "static-gk-00141",
    "question": "Which element has the chemical symbol Rg?",
    "options": [
-    "Radium",
-    "Palladium",
-    "Scandium",
-    "Roentgenium"
+    "Beryllium",
+    "Roentgenium",
+    "Dubnium",
+    "Hafnium"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Rg is the symbol of Roentgenium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -2136,8 +2136,8 @@
    "options": [
     "Ranchi",
     "Shimla",
-    "Bhopal",
-    "Panaji"
+    "Mumbai",
+    "Jaipur"
    ],
    "answer": 0,
    "explanation": "The capital of Jharkhand is Ranchi.",
@@ -2149,12 +2149,12 @@
    "id": "static-gk-00143",
    "question": "What is the capital of the Union Territory of Puducherry?",
    "options": [
-    "Puducherry",
+    "Port Blair",
+    "New Delhi",
     "Chandigarh",
-    "Leh",
-    "New Delhi"
+    "Puducherry"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Puducherry is Puducherry.",
    "topic": "Union Territories",
    "level": 2,
@@ -2164,12 +2164,12 @@
    "id": "static-gk-00144",
    "question": "Which of the following is the National Bird of India?",
    "options": [
-    "Indian Peacock",
-    "King Cobra",
-    "Saka Calendar",
-    "Ganges River Dolphin"
+    "Indian Rupee",
+    "Lotus",
+    "Ganga",
+    "Indian Peacock"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The National Bird of India is Indian Peacock.",
    "topic": "National Symbols",
    "level": 1,
@@ -2179,12 +2179,12 @@
    "id": "static-gk-00145",
    "question": "First Indian to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Justice Fathima Beevi",
-    "Pokhran",
+    "Aryabhata",
     "Tenzing Norgay",
-    "Kharagpur"
+    "Pokhran",
+    "C. Rajagopalachari"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First Indian to climb Mount Everest — Tenzing Norgay.",
    "topic": "First in India",
    "level": 2,
@@ -2194,12 +2194,12 @@
    "id": "static-gk-00146",
    "question": "Mohiniyattam is a folk or classical dance form of which state?",
    "options": [
-    "Kerala",
-    "West Bengal",
     "Gujarat",
-    "Manipur"
+    "Rajasthan",
+    "Kerala",
+    "Maharashtra"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Mohiniyattam belongs to Kerala.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -2209,12 +2209,12 @@
    "id": "static-gk-00147",
    "question": "Chhath Puja is a major festival of which state?",
    "options": [
-    "Madhya Pradesh",
     "Odisha",
-    "Rajasthan",
-    "Bihar"
+    "West Bengal",
+    "Bihar",
+    "Assam"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Chhath Puja is celebrated mainly in Bihar.",
    "topic": "Festivals of India",
    "level": 2,
@@ -2224,12 +2224,12 @@
    "id": "static-gk-00148",
    "question": "The river Mahanadi originates from which of the following?",
    "options": [
-    "Sivagiri Hills",
-    "Ambutirtha",
     "Sihawa",
-    "Pilibhit"
+    "Ambutirtha",
+    "Talakaveri",
+    "Janapav Hill"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Mahanadi originates from Sihawa.",
    "topic": "Rivers of India",
    "level": 3,
@@ -2239,12 +2239,12 @@
    "id": "static-gk-00149",
    "question": "Maithon Dam is built on which river?",
    "options": [
-    "Koyna",
+    "Godavari",
+    "Narmada",
     "Barakar",
-    "Chenab",
-    "Kaveri"
+    "Rihand"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Maithon Dam is built on the Barakar.",
    "topic": "Dams of India",
    "level": 2,
@@ -2254,8 +2254,8 @@
    "id": "static-gk-00150",
    "question": "Dudhwa National Park is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Odisha",
+    "Meghalaya",
+    "Madhya Pradesh",
     "Uttar Pradesh",
     "Rajasthan"
    ],
@@ -2269,12 +2269,12 @@
    "id": "static-gk-00151",
    "question": "Palakkad Gap pass is located in which state or union territory?",
    "options": [
-    "Uttarakhand",
-    "Himachal Pradesh",
     "Kerala",
-    "Ladakh"
+    "Jammu and Kashmir",
+    "Uttarakhand",
+    "Rajasthan"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Palakkad Gap is located in Kerala.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -2284,12 +2284,12 @@
    "id": "static-gk-00152",
    "question": "What is the SI unit of Power?",
    "options": [
-    "Katal",
-    "Lux",
     "Watt",
-    "Gray"
+    "Lux",
+    "Pascal",
+    "Henry"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Power is the Watt.",
    "topic": "SI Units",
    "level": 1,
@@ -2299,12 +2299,12 @@
    "id": "static-gk-00153",
    "question": "Which instrument is used to measure Heart electrical activity?",
    "options": [
-    "Sphygmomanometer",
     "Electrocardiogram machine",
-    "Viscometer",
-    "Thermometer"
+    "Sphygmomanometer",
+    "Galvanometer",
+    "Geiger counter"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Electrocardiogram machine is used to measure Heart electrical activity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -2314,12 +2314,12 @@
    "id": "static-gk-00154",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Magnesium",
-    "Phosphorus",
-    "Sodium",
-    "Iron"
+    "Fluorine",
+    "Vitamin B12",
+    "Iron",
+    "Vitamin A"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Deficiency of Iron causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -2329,12 +2329,12 @@
    "id": "static-gk-00155",
    "question": "Who is credited with Vaccination against smallpox?",
    "options": [
-    "Antonie van Leeuwenhoek",
-    "Daniel Gabriel Fahrenheit",
-    "Edward Jenner",
-    "Wright Brothers"
+    "Johannes Gutenberg",
+    "Gregor Mendel",
+    "Alfred Nobel",
+    "Edward Jenner"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Vaccination against smallpox — Edward Jenner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -2344,12 +2344,12 @@
    "id": "static-gk-00156",
    "question": "What is the chemical name of Carbolic acid?",
    "options": [
-    "Calcium oxide (CaO)",
     "Phenol (C6H5OH)",
-    "Sulphuric acid (H2SO4)",
-    "Sodium bicarbonate (NaHCO3)"
+    "Calcium oxide (CaO)",
+    "Calcium carbonate (CaCO3)",
+    "Magnesium oxide (MgO)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Carbolic acid is Phenol (C6H5OH).",
    "topic": "Chemical Names",
    "level": 2,
@@ -2359,12 +2359,12 @@
    "id": "static-gk-00157",
    "question": "Which branch of science deals with Organisms and their environment?",
    "options": [
-    "Mycology",
-    "Apiculture",
-    "Ecology",
-    "Physics"
+    "Palaeontology",
+    "Ornithology",
+    "Entomology",
+    "Ecology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ecology deals with Organisms and their environment.",
    "topic": "Branches of Science",
    "level": 2,
@@ -2372,15 +2372,15 @@
   },
   {
    "id": "static-gk-00158",
-   "question": "Which planet or body is described as: Mars?",
+   "question": "Which planet or body is described as: Largest volcano in the Solar System, located on Mars?",
    "options": [
-    "Milky Way",
-    "Uranus",
-    "Olympus Mons",
-    "Mercury"
+    "Astronomical unit",
+    "Neptune",
+    "Mercury",
+    "Olympus Mons"
    ],
-   "answer": 2,
-   "explanation": "Olympus Mons — Mars.",
+   "answer": 3,
+   "explanation": "Olympus Mons — Largest volcano in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -2389,12 +2389,12 @@
    "id": "static-gk-00159",
    "question": "Robert Koch is known for which of the following?",
    "options": [
-    "Kinetic theory of gases",
-    "Triple helical structure of collagen",
-    "Bacteriology and tuberculosis bacillus",
-    "Laws of motion and gravitation"
+    "Ohm's law",
+    "Molecular theory and Avogadro's law",
+    "Atomic theory",
+    "Bacteriology and tuberculosis bacillus"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Robert Koch is known for Bacteriology and tuberculosis bacillus.",
    "topic": "Scientists",
    "level": 2,
@@ -2404,12 +2404,12 @@
    "id": "static-gk-00160",
    "question": "Finance Commission is best described as which of the following?",
    "options": [
-    "Central bank and monetary authority",
-    "House of the People",
     "Recommends distribution of taxes between the Centre and States",
-    "Local body at the district level"
+    "House of the People",
+    "Policy think tank of the Government of India",
+    "Local self-government at the village level"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Finance Commission — Recommends distribution of taxes between the Centre and States.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2419,12 +2419,12 @@
    "id": "static-gk-00161",
    "question": "On which date is World Sparrow Day observed?",
    "options": [
+    "30 November",
     "20 March",
-    "14 December",
-    "1 May",
-    "22 March"
+    "19 August",
+    "15 September"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World Sparrow Day is observed on 20 March.",
    "topic": "Important Days",
    "level": 1,
@@ -2434,12 +2434,12 @@
    "id": "static-gk-00162",
    "question": "Where is the headquarters of National Aeronautics and Space Administration?",
    "options": [
+    "Vienna",
     "Kathmandu",
-    "Geneva",
-    "Bengaluru",
-    "Washington, D.C."
+    "Washington, D.C.",
+    "Geneva"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Aeronautics and Space Administration is headquartered at Washington, D.C..",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -2449,12 +2449,12 @@
    "id": "static-gk-00163",
    "question": "Davis Cup is associated with which sport?",
    "options": [
+    "Badminton",
+    "Hockey",
     "Tennis",
-    "Cricket",
-    "Football",
-    "Hockey"
+    "Cricket"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Davis Cup is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -2464,12 +2464,12 @@
    "id": "static-gk-00164",
    "question": "Academy Award (Oscar) is associated with which of the following?",
    "options": [
-    "Lifetime achievement in Indian sports",
-    "American award for journalism and letters",
-    "Indian award in science and technology",
-    "American award for films"
+    "American award for films",
+    "Indian award for research",
+    "Coaching excellence in Indian sports",
+    "Indian award for peace, disarmament and development"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Academy Award (Oscar) — American award for films.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -2479,12 +2479,12 @@
    "id": "static-gk-00165",
    "question": "First country to land a man on the Moon is associated with which of the following?",
    "options": [
+    "Junko Tabei",
     "United States of America",
-    "Greece",
-    "Yuri Gagarin",
+    "Abhinav Bindra",
     "Soviet Union"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First country to land a man on the Moon — United States of America.",
    "topic": "First in the World",
    "level": 2,
@@ -2510,9 +2510,9 @@
    "question": "Which soil is described as: Formed in waterlogged areas with organic matter?",
    "options": [
     "Peaty soil",
-    "Black soil",
-    "Mountain soil",
-    "Red soil"
+    "Saline soil",
+    "Alluvial soil",
+    "Black soil"
    ],
    "answer": 0,
    "explanation": "Peaty soil — Formed in waterlogged areas with organic matter.",
@@ -2524,12 +2524,12 @@
    "id": "static-gk-00168",
    "question": "Which Indian state is a major producer of Petroleum?",
    "options": [
-    "Madhya Pradesh",
-    "Assam",
+    "Odisha",
+    "Andhra Pradesh",
     "Rajasthan",
-    "Karnataka"
+    "Assam"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Petroleum is produced in large quantities in Assam.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2539,12 +2539,12 @@
    "id": "static-gk-00169",
    "question": "Cold Desert Biosphere Reserve is located in which state?",
    "options": [
-    "Andaman and Nicobar Islands",
+    "Tamil Nadu",
+    "Rajasthan",
     "Himachal Pradesh",
-    "Jammu and Kashmir",
-    "Madhya Pradesh and Chhattisgarh"
+    "Madhya Pradesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Cold Desert Biosphere Reserve is in Himachal Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -2554,10 +2554,10 @@
    "id": "static-gk-00170",
    "question": "What is the capital of Guyana?",
    "options": [
-    "Belgrade",
-    "Guatemala City",
+    "Stockholm",
+    "Brussels",
     "Georgetown",
-    "Khartoum"
+    "Oslo"
    ],
    "answer": 2,
    "explanation": "The capital of Guyana is Georgetown.",
@@ -2569,12 +2569,12 @@
    "id": "static-gk-00171",
    "question": "Which element has the chemical symbol Mt?",
    "options": [
-    "Boron",
-    "Potassium",
-    "Antimony",
-    "Meitnerium"
+    "Indium",
+    "Chlorine",
+    "Meitnerium",
+    "Thallium"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Mt is the symbol of Meitnerium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -2584,9 +2584,9 @@
    "id": "static-gk-00172",
    "question": "What is the capital of Assam?",
    "options": [
-    "Hyderabad",
-    "Ranchi",
-    "Patna",
+    "Agartala",
+    "Gandhinagar",
+    "Imphal",
     "Dispur"
    ],
    "answer": 3,
@@ -2599,12 +2599,12 @@
    "id": "static-gk-00173",
    "question": "What is the capital of the Union Territory of Ladakh?",
    "options": [
-    "Kavaratti",
-    "Puducherry",
+    "Daman",
     "Leh",
+    "Chandigarh",
     "New Delhi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Ladakh is Leh.",
    "topic": "Union Territories",
    "level": 2,
@@ -2614,12 +2614,12 @@
    "id": "static-gk-00174",
    "question": "Which of the following is the National Aquatic Animal of India?",
    "options": [
-    "Lion Capital of Ashoka",
-    "Saka Calendar",
-    "Bengal Tiger",
-    "Ganges River Dolphin"
+    "Ganges River Dolphin",
+    "Mango",
+    "Banyan",
+    "Indian Rupee"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The National Aquatic Animal of India is Ganges River Dolphin.",
    "topic": "National Symbols",
    "level": 1,
@@ -2629,12 +2629,12 @@
    "id": "static-gk-00175",
    "question": "First woman to travel to space from India is associated with which of the following?",
    "options": [
+    "Justice Fathima Beevi",
+    "Sushmita Sen",
     "Kalpana Chawla",
-    "Lord Mountbatten",
-    "C. Rajagopalachari",
-    "Sushmita Sen"
+    "Lord Mountbatten"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "First woman to travel to space from India — Kalpana Chawla.",
    "topic": "First in India",
    "level": 2,
@@ -2644,12 +2644,12 @@
    "id": "static-gk-00176",
    "question": "Dhali is a folk or classical dance form of which state?",
    "options": [
+    "Kerala",
+    "Tamil Nadu",
     "West Bengal",
-    "Himachal Pradesh",
-    "Andhra Pradesh",
-    "Sikkim"
+    "Gujarat"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Dhali belongs to West Bengal.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -2659,12 +2659,12 @@
    "id": "static-gk-00177",
    "question": "Ugadi is a major festival of which state?",
    "options": [
-    "Arunachal Pradesh",
+    "Jharkhand",
+    "Gujarat",
     "Karnataka",
-    "Ladakh",
-    "Rajasthan"
+    "Bihar"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ugadi is celebrated mainly in Karnataka.",
    "topic": "Festivals of India",
    "level": 2,
@@ -2675,9 +2675,9 @@
    "question": "The river Tapti originates from which of the following?",
    "options": [
     "Multai",
-    "Beas Kund",
+    "Verinag",
     "Chamba",
-    "Nepal Himalayas"
+    "Nandi Hills"
    ],
    "answer": 0,
    "explanation": "Tapti originates from Multai.",
@@ -2689,12 +2689,12 @@
    "id": "static-gk-00179",
    "question": "Nagarjuna Sagar Dam is built on which river?",
    "options": [
-    "Periyar",
     "Krishna",
+    "Godavari",
     "Barakar",
-    "Chenab"
+    "Rihand"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
    "topic": "Dams of India",
    "level": 2,
@@ -2705,8 +2705,8 @@
    "question": "Periyar National Park is located in which state?",
    "options": [
     "Kerala",
-    "Bihar",
-    "Nagaland",
+    "Madhya Pradesh",
+    "Haryana",
     "Maharashtra"
    ],
    "answer": 0,
@@ -2719,12 +2719,12 @@
    "id": "static-gk-00181",
    "question": "Diphu Pass pass is located in which state or union territory?",
    "options": [
+    "Arunachal Pradesh",
+    "Jammu and Kashmir",
     "Uttarakhand",
-    "Kerala",
-    "Maharashtra",
-    "Arunachal Pradesh"
+    "Himachal Pradesh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Diphu Pass is located in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -2735,9 +2735,9 @@
    "question": "What is the SI unit of Energy?",
    "options": [
     "Joule",
-    "Hertz",
+    "Ohm",
     "Coulomb",
-    "Reciprocal metre"
+    "Steradian"
    ],
    "answer": 0,
    "explanation": "The SI unit of Energy is the Joule.",
@@ -2749,12 +2749,12 @@
    "id": "static-gk-00183",
    "question": "Which instrument is used to measure High temperature?",
    "options": [
-    "Kymograph",
-    "Pyrometer",
-    "Manometer",
-    "Transducer"
+    "Odometer",
+    "Audiometer",
+    "Odometer and Speedometer",
+    "Pyrometer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Pyrometer is used to measure High temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -2764,12 +2764,12 @@
    "id": "static-gk-00184",
    "question": "Deficiency of which nutrient causes Pellagra?",
    "options": [
-    "Vitamin C",
-    "Iodine",
+    "Vitamin B7",
     "Vitamin B3",
-    "Vitamin B12"
+    "Vitamin E",
+    "Vitamin B1"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -2779,12 +2779,12 @@
    "id": "static-gk-00185",
    "question": "Who is credited with Nitrogen?",
    "options": [
-    "Daniel Gabriel Fahrenheit",
-    "Albert Einstein",
-    "Charles Darwin",
-    "Daniel Rutherford"
+    "Daniel Rutherford",
+    "Jonas Salk",
+    "Edward Jenner",
+    "Karl von Drais"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Nitrogen — Daniel Rutherford.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -2794,12 +2794,12 @@
    "id": "static-gk-00186",
    "question": "What is the chemical name of Alum?",
    "options": [
-    "Aqueous formaldehyde (HCHO)",
-    "Potassium aluminium sulphate",
-    "Potassium hydroxide (KOH)",
-    "Hydrochloric acid (HCl)"
+    "Sodium bicarbonate and tartaric acid",
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Silicon dioxide (SiO2)",
+    "Potassium aluminium sulphate"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Alum is Potassium aluminium sulphate.",
    "topic": "Chemical Names",
    "level": 2,
@@ -2809,12 +2809,12 @@
    "id": "static-gk-00187",
    "question": "Which branch of science deals with Postage stamps?",
    "options": [
-    "Apiculture",
-    "Astrophysics",
-    "Meteorology",
-    "Philately"
+    "Nuclear physics",
+    "Philately",
+    "Herpetology",
+    "Cytology"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Philately deals with Postage stamps.",
    "topic": "Branches of Science",
    "level": 2,
@@ -2822,15 +2822,15 @@
   },
   {
    "id": "static-gk-00188",
-   "question": "Which planet or body is described as: Pluto?",
+   "question": "Which planet or body is described as: Dwarf planet in the Kuiper belt, formerly classified as the ninth planet?",
    "options": [
-    "Uranus",
     "Saturn",
-    "Jupiter",
-    "Pluto"
+    "Pluto",
+    "Sirius",
+    "Valles Marineris"
    ],
-   "answer": 3,
-   "explanation": "Pluto — Pluto.",
+   "answer": 1,
+   "explanation": "Pluto — Dwarf planet in the Kuiper belt, formerly classified as the ninth planet.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -2839,12 +2839,12 @@
    "id": "static-gk-00189",
    "question": "P. C. Mahalanobis is known for which of the following?",
    "options": [
-    "Triple helical structure of collagen",
-    "Quantum theory",
-    "Nuclear model of the atom",
-    "Statistics and Indian planning"
+    "Missile and space launch technology",
+    "Statistics and Indian planning",
+    "Charles's law of gases",
+    "Electrodynamics"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "P. C. Mahalanobis is known for Statistics and Indian planning.",
    "topic": "Scientists",
    "level": 2,
@@ -2855,9 +2855,9 @@
    "question": "Union Public Service Commission is best described as which of the following?",
    "options": [
     "Recruits civil servants for the Union",
-    "Protects human rights in India",
+    "Second highest law officer of the Union",
     "Watches over vigilance in government",
-    "Regulator of telecommunications"
+    "Deputy to the Prime Minister in the policy think tank"
    ],
    "answer": 0,
    "explanation": "Union Public Service Commission — Recruits civil servants for the Union.",
@@ -2869,12 +2869,12 @@
    "id": "static-gk-00191",
    "question": "On which date is World Heritage Day observed?",
    "options": [
-    "21 June",
-    "4 October",
-    "18 April",
-    "fourth Sunday of September"
+    "28 July",
+    "10 October",
+    "21 November",
+    "18 April"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Heritage Day is observed on 18 April.",
    "topic": "Important Days",
    "level": 1,
@@ -2884,12 +2884,12 @@
    "id": "static-gk-00192",
    "question": "Where is the headquarters of International Hockey Federation?",
    "options": [
-    "Brussels",
+    "Paris",
+    "Manila",
     "Lausanne",
-    "Geneva",
-    "The Hague"
+    "New Delhi"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "International Hockey Federation is headquartered at Lausanne.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -2899,12 +2899,12 @@
    "id": "static-gk-00193",
    "question": "All England Open is associated with which sport?",
    "options": [
+    "Table Tennis",
+    "Tennis",
     "Cricket",
-    "Hockey",
-    "Badminton",
-    "Football"
+    "Badminton"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "All England Open is associated with Badminton.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -2914,12 +2914,12 @@
    "id": "static-gk-00194",
    "question": "Jnanpith Award is associated with which of the following?",
    "options": [
-    "Asian award for public service",
     "Indian award in science and technology",
-    "Coaching excellence in Indian sports",
-    "Highest literary award of India"
+    "Highest literary award of India",
+    "Indian award for peace, disarmament and development",
+    "Fourth highest civilian award of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Jnanpith Award — Highest literary award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -2929,9 +2929,9 @@
    "id": "static-gk-00195",
    "question": "First woman to win a Nobel Prize is associated with which of the following?",
    "options": [
+    "Roger Bannister",
+    "Joshua Slocum",
     "Soviet Union",
-    "Karnam Malleswari",
-    "Neil Armstrong",
     "Marie Curie"
    ],
    "answer": 3,
@@ -2945,11 +2945,11 @@
    "question": "Which is the largest river by volume of water?",
    "options": [
     "Bhutan",
+    "Andes",
     "Amazon",
-    "Kanchenjunga",
     "Suez Canal"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -2959,12 +2959,12 @@
    "id": "static-gk-00197",
    "question": "Which soil is described as: Most fertile soil, found in the northern plains?",
    "options": [
-    "Saline soil",
     "Mountain soil",
-    "Red soil",
-    "Alluvial soil"
+    "Laterite soil",
+    "Alluvial soil",
+    "Peaty soil"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Alluvial soil — Most fertile soil, found in the northern plains.",
    "topic": "Soils of India",
    "level": 3,
@@ -2974,12 +2974,12 @@
    "id": "static-gk-00198",
    "question": "Which Indian state is a major producer of Bauxite?",
    "options": [
-    "Rajasthan",
     "Odisha",
     "Assam",
-    "Andhra Pradesh"
+    "Andhra Pradesh",
+    "Madhya Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bauxite is produced in large quantities in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2989,10 +2989,10 @@
    "id": "static-gk-00199",
    "question": "Sundarbans Biosphere Reserve is located in which state?",
    "options": [
-    "Kerala and Tamil Nadu",
+    "Madhya Pradesh",
     "West Bengal",
-    "Himachal Pradesh",
-    "Jammu and Kashmir"
+    "Madhya Pradesh and Chhattisgarh",
+    "Assam"
    ],
    "answer": 1,
    "explanation": "Sundarbans Biosphere Reserve is in West Bengal.",
@@ -3004,12 +3004,12 @@
    "id": "static-gk-00200",
    "question": "What is the capital of Croatia?",
    "options": [
-    "Port-au-Prince",
-    "Lilongwe",
     "Zagreb",
-    "Amsterdam"
+    "Niamey",
+    "Tirana",
+    "Oslo"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Croatia is Zagreb.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -3019,12 +3019,12 @@
    "id": "static-gk-00201",
    "question": "Which element has the chemical symbol Re?",
    "options": [
+    "Fluorine",
     "Rhenium",
-    "Bismuth",
-    "Fermium",
-    "Zinc"
+    "Ruthenium",
+    "Caesium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Re is the symbol of Rhenium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -3034,12 +3034,12 @@
    "id": "static-gk-00202",
    "question": "What is the capital of Punjab?",
    "options": [
-    "Shimla",
-    "Raipur",
-    "Bhopal",
-    "Chandigarh"
+    "Chandigarh",
+    "Gangtok",
+    "Dehradun",
+    "Kohima"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Punjab is Chandigarh.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3049,12 +3049,12 @@
    "id": "static-gk-00203",
    "question": "What is the capital of the Union Territory of Lakshadweep?",
    "options": [
-    "New Delhi",
+    "Kavaratti",
+    "Daman",
     "Chandigarh",
-    "Port Blair",
-    "Kavaratti"
+    "Puducherry"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Lakshadweep is Kavaratti.",
    "topic": "Union Territories",
    "level": 2,
@@ -3064,9 +3064,9 @@
    "id": "static-gk-00204",
    "question": "Which of the following is the National Flower of India?",
    "options": [
-    "Saka Calendar",
-    "King Cobra",
-    "Indian Rupee",
+    "Ganga",
+    "Vande Mataram",
+    "Jana Gana Mana",
     "Lotus"
    ],
    "answer": 3,
@@ -3079,12 +3079,12 @@
    "id": "static-gk-00205",
    "question": "First President of India is associated with which of the following?",
    "options": [
-    "Aryabhata",
-    "Tenzing Norgay",
-    "Dr. Rajendra Prasad",
-    "Pratibha Patil"
+    "Rabindranath Tagore",
+    "Mother Teresa",
+    "Mihir Sen",
+    "Dr. Rajendra Prasad"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First President of India — Dr. Rajendra Prasad.",
    "topic": "First in India",
    "level": 2,
@@ -3094,12 +3094,12 @@
    "id": "static-gk-00206",
    "question": "Nati is a folk or classical dance form of which state?",
    "options": [
-    "Tamil Nadu",
-    "Manipur",
     "Himachal Pradesh",
-    "Haryana"
+    "Punjab",
+    "Tripura",
+    "Kerala"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Nati belongs to Himachal Pradesh.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -3109,12 +3109,12 @@
    "id": "static-gk-00207",
    "question": "Gudi Padwa is a major festival of which state?",
    "options": [
-    "Mizoram",
-    "Rajasthan",
-    "Bihar",
-    "Maharashtra"
+    "Arunachal Pradesh",
+    "Maharashtra",
+    "Assam",
+    "West Bengal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Gudi Padwa is celebrated mainly in Maharashtra.",
    "topic": "Festivals of India",
    "level": 2,
@@ -3124,12 +3124,12 @@
    "id": "static-gk-00208",
    "question": "The river Ganga originates from which of the following?",
    "options": [
-    "Satopanth Glacier",
     "Sihawa",
-    "Gangotri Glacier",
-    "Rakas Lake"
+    "Mahabaleshwar",
+    "Amarkantak",
+    "Gangotri Glacier"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ganga originates from Gangotri Glacier.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3139,12 +3139,12 @@
    "id": "static-gk-00209",
    "question": "Dul Hasti Dam is built on which river?",
    "options": [
-    "Krishna",
-    "Mahanadi",
-    "Chenab",
-    "Koyna"
+    "Ganga",
+    "Narmada",
+    "Rihand",
+    "Chenab"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Dul Hasti Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 2,
@@ -3154,10 +3154,10 @@
    "id": "static-gk-00210",
    "question": "Guindy National Park is located in which state?",
    "options": [
-    "Madhya Pradesh",
+    "Jharkhand",
     "Tamil Nadu",
-    "Chhattisgarh",
-    "Odisha"
+    "Meghalaya",
+    "Maharashtra"
    ],
    "answer": 1,
    "explanation": "Guindy National Park is located in Tamil Nadu.",
@@ -3170,8 +3170,8 @@
    "question": "Se La Pass pass is located in which state or union territory?",
    "options": [
     "Arunachal Pradesh",
-    "Ladakh",
-    "Andhra Pradesh",
+    "Kerala",
+    "Rajasthan",
     "Uttarakhand"
    ],
    "answer": 0,
@@ -3184,12 +3184,12 @@
    "id": "static-gk-00212",
    "question": "What is the SI unit of Length?",
    "options": [
-    "Lumen",
     "Watt",
-    "Metre",
-    "Kelvin"
+    "Candela",
+    "Tesla",
+    "Metre"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The SI unit of Length is the Metre.",
    "topic": "SI Units",
    "level": 1,
@@ -3199,12 +3199,12 @@
    "id": "static-gk-00213",
    "question": "Which instrument is used to measure Objects above obstacles?",
    "options": [
-    "Voltmeter",
-    "Stethoscope",
     "Periscope",
+    "Galvanometer",
+    "Electrocardiogram machine",
     "Anemometer"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Periscope is used to measure Objects above obstacles.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -3214,12 +3214,12 @@
    "id": "static-gk-00214",
    "question": "Deficiency of which nutrient causes Rickets?",
    "options": [
-    "Vitamin A",
+    "Vitamin B2",
+    "Vitamin D",
     "Potassium",
-    "Vitamin B7",
-    "Vitamin D"
+    "Vitamin C"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin D causes Rickets.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -3229,12 +3229,12 @@
    "id": "static-gk-00215",
    "question": "Who is credited with Law of planetary motion?",
    "options": [
-    "Rene Laennec",
     "Johannes Kepler",
-    "Henry Cavendish",
-    "Edward Jenner"
+    "Edward Jenner",
+    "Alfred Nobel",
+    "Alexander Graham Bell"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Law of planetary motion — Johannes Kepler.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -3244,12 +3244,12 @@
    "id": "static-gk-00216",
    "question": "What is the chemical name of Green vitriol?",
    "options": [
-    "Calcium carbonate (CaCO3)",
-    "Calcium hydroxide (Ca(OH)2)",
     "Ferrous sulphate (FeSO4.7H2O)",
-    "Sulphuric acid (H2SO4)"
+    "Calcium carbonate (CaCO3)",
+    "Phenol (C6H5OH)",
+    "Calcium hydroxide (Ca(OH)2)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Green vitriol is Ferrous sulphate (FeSO4.7H2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -3259,12 +3259,12 @@
    "id": "static-gk-00217",
    "question": "Which branch of science deals with Reptiles and amphibians?",
    "options": [
-    "Mechanics",
+    "Genetics",
+    "Pathology",
     "Herpetology",
-    "Nuclear physics",
-    "Electromagnetism"
+    "Seismology"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Herpetology deals with Reptiles and amphibians.",
    "topic": "Branches of Science",
    "level": 2,
@@ -3272,15 +3272,15 @@
   },
   {
    "id": "static-gk-00218",
-   "question": "Which planet or body is described as: Milky Way?",
+   "question": "Which planet or body is described as: Galaxy containing the Solar System?",
    "options": [
-    "Meteorite",
+    "Jupiter",
+    "Neptune",
     "Milky Way",
-    "Asteroid",
-    "Comet"
+    "Mercury"
    ],
-   "answer": 1,
-   "explanation": "Milky Way — Milky Way.",
+   "answer": 2,
+   "explanation": "Milky Way — Galaxy containing the Solar System.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -3289,12 +3289,12 @@
    "id": "static-gk-00219",
    "question": "Jacques Charles is known for which of the following?",
    "options": [
-    "Indian nuclear programme",
+    "Discovery of penicillin",
+    "Germ theory and pasteurisation",
     "Charles's law of gases",
-    "Missile and space launch technology",
-    "Indian space programme"
+    "Father of modern chemistry"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Jacques Charles is known for Charles's law of gases.",
    "topic": "Scientists",
    "level": 2,
@@ -3304,12 +3304,12 @@
    "id": "static-gk-00220",
    "question": "President of India is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
     "Recommends distribution of taxes between the Centre and States",
-    "Constitutional head of the Republic",
-    "Union legislature consisting of the President and two Houses"
+    "Supervises elections to Parliament and State legislatures",
+    "Law-making body of a State",
+    "Constitutional head of the Republic"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "President of India — Constitutional head of the Republic.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3319,12 +3319,12 @@
    "id": "static-gk-00221",
    "question": "On which date is World Photography Day observed?",
    "options": [
-    "16 September",
-    "26 July",
-    "14 November",
-    "19 August"
+    "29 September",
+    "20 June",
+    "19 August",
+    "18 April"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Photography Day is observed on 19 August.",
    "topic": "Important Days",
    "level": 1,
@@ -3334,12 +3334,12 @@
    "id": "static-gk-00222",
    "question": "Where is the headquarters of UN High Commissioner for Refugees?",
    "options": [
-    "Rome",
-    "Mumbai",
+    "Dubai",
     "Geneva",
-    "New York"
+    "The Hague",
+    "Nairobi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "UN High Commissioner for Refugees is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -3349,12 +3349,12 @@
    "id": "static-gk-00223",
    "question": "Ryder Cup is associated with which sport?",
    "options": [
-    "Table Tennis",
+    "Golf",
     "Football",
-    "Badminton",
-    "Golf"
+    "Tennis",
+    "Cricket"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Ryder Cup is associated with Golf.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -3364,12 +3364,12 @@
    "id": "static-gk-00224",
    "question": "Padma Vibhushan is associated with which of the following?",
    "options": [
-    "Indian literary award",
-    "Outstanding performance in Indian sports",
-    "Highest literary award of India",
-    "Second highest civilian award of India"
+    "Fourth highest civilian award of India",
+    "Highest military decoration of India",
+    "Second highest civilian award of India",
+    "Awards for Indian cinema"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Padma Vibhushan — Second highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -3379,12 +3379,12 @@
    "id": "static-gk-00225",
    "question": "First country to host the modern Olympic Games is associated with which of the following?",
    "options": [
-    "Yuri Gagarin",
-    "New Zealand",
-    "Uruguay",
-    "Greece"
+    "Athens",
+    "Edmund Hillary",
+    "Greece",
+    "Rabindranath Tagore"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First country to host the modern Olympic Games — Greece.",
    "topic": "First in the World",
    "level": 2,
@@ -3394,12 +3394,12 @@
    "id": "static-gk-00226",
    "question": "Which is the largest gulf in the world?",
    "options": [
+    "Nagpur",
+    "Asia",
     "Gulf of Mexico",
-    "Uttar Pradesh",
-    "Rajasthan",
-    "Maharashtra"
+    "Vatican City"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3409,12 +3409,12 @@
    "id": "static-gk-00227",
    "question": "Which soil is described as: Found in hilly and forest regions?",
    "options": [
-    "Desert soil",
-    "Mountain soil",
+    "Alluvial soil",
+    "Red soil",
     "Black soil",
-    "Red soil"
+    "Mountain soil"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mountain soil — Found in hilly and forest regions.",
    "topic": "Soils of India",
    "level": 3,
@@ -3424,12 +3424,12 @@
    "id": "static-gk-00228",
    "question": "Which Indian state is a major producer of Gypsum?",
    "options": [
-    "Odisha",
-    "Andhra Pradesh",
+    "Jharkhand",
     "Rajasthan",
-    "Madhya Pradesh"
+    "Maharashtra",
+    "Odisha"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Gypsum is produced in large quantities in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
@@ -3439,12 +3439,12 @@
    "id": "static-gk-00229",
    "question": "Wular Lake is located in which state?",
    "options": [
-    "West Bengal",
-    "Uttarakhand",
-    "Jammu and Kashmir",
-    "Odisha"
+    "Madhya Pradesh and Chhattisgarh",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Jammu and Kashmir"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Wular Lake is in Jammu and Kashmir.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -3454,10 +3454,10 @@
    "id": "static-gk-00230",
    "question": "What is the capital of Georgia?",
    "options": [
-    "Yaounde",
-    "Port Moresby",
+    "Harare",
+    "Bamako",
     "Tbilisi",
-    "Libreville"
+    "Beijing"
    ],
    "answer": 2,
    "explanation": "The capital of Georgia is Tbilisi.",
@@ -3469,12 +3469,12 @@
    "id": "static-gk-00231",
    "question": "Which element has the chemical symbol Si?",
    "options": [
-    "Yttrium",
-    "Meitnerium",
-    "Silicon",
-    "Berkelium"
+    "Chlorine",
+    "Iron",
+    "Dubnium",
+    "Silicon"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Si is the symbol of Silicon.",
    "topic": "Periodic Table",
    "level": 1,
@@ -3484,12 +3484,12 @@
    "id": "static-gk-00232",
    "question": "What is the capital of Manipur?",
    "options": [
-    "Bhopal",
-    "Bengaluru",
     "Imphal",
-    "Hyderabad"
+    "Hyderabad",
+    "Thiruvananthapuram",
+    "Mumbai"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Manipur is Imphal.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3497,15 +3497,15 @@
   },
   {
    "id": "static-gk-00233",
-   "question": "Port Blair is the capital of which Union Territory?",
+   "question": "Kavaratti is the capital of which Union Territory?",
    "options": [
     "Andaman and Nicobar Islands",
-    "Delhi",
-    "Chandigarh",
-    "Lakshadweep"
+    "Ladakh",
+    "Lakshadweep",
+    "Puducherry"
    ],
-   "answer": 0,
-   "explanation": "Port Blair is the capital of Andaman and Nicobar Islands.",
+   "answer": 2,
+   "explanation": "Kavaratti is the capital of Lakshadweep.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -3514,12 +3514,12 @@
    "id": "static-gk-00234",
    "question": "Which of the following is the National Anthem of India?",
    "options": [
-    "Vande Mataram",
-    "King Cobra",
+    "Ganges River Dolphin",
+    "Jana Gana Mana",
     "Lotus",
-    "Jana Gana Mana"
+    "Indian Peacock"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The National Anthem of India is Jana Gana Mana.",
    "topic": "National Symbols",
    "level": 1,
@@ -3529,12 +3529,12 @@
    "id": "static-gk-00235",
    "question": "First Indian satellite launched is associated with which of the following?",
    "options": [
-    "Tenzing Norgay",
-    "Sushmita Sen",
-    "Rakesh Sharma",
-    "Aryabhata"
+    "Justice Fathima Beevi",
+    "Aryabhata",
+    "C. Rajagopalachari",
+    "Indira Gandhi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian satellite launched — Aryabhata.",
    "topic": "First in India",
    "level": 2,
@@ -3544,12 +3544,12 @@
    "id": "static-gk-00236",
    "question": "Hojagiri is a folk or classical dance form of which state?",
    "options": [
-    "Tripura",
-    "Odisha",
-    "Andhra Pradesh",
-    "Gujarat"
+    "Maharashtra",
+    "Rajasthan",
+    "Meghalaya",
+    "Tripura"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Hojagiri belongs to Tripura.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -3559,12 +3559,12 @@
    "id": "static-gk-00237",
    "question": "Sohrai is a major festival of which state?",
    "options": [
-    "Jharkhand",
     "Arunachal Pradesh",
-    "Nagaland",
-    "Bihar"
+    "Tamil Nadu",
+    "Manipur",
+    "Jharkhand"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Sohrai is celebrated mainly in Jharkhand.",
    "topic": "Festivals of India",
    "level": 2,
@@ -3574,12 +3574,12 @@
    "id": "static-gk-00238",
    "question": "The river Alaknanda originates from which of the following?",
    "options": [
-    "Sihawa",
-    "Nepal Himalayas",
-    "Amarkantak",
-    "Satopanth Glacier"
+    "Ambutirtha",
+    "Satopanth Glacier",
+    "Sivagiri Hills",
+    "Bhimashankar"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Alaknanda originates from Satopanth Glacier.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3589,12 +3589,12 @@
    "id": "static-gk-00239",
    "question": "Bhakra Nangal Dam is built on which river?",
    "options": [
-    "Narmada",
-    "Barakar",
     "Sutlej",
-    "Ganga"
+    "Bhavani",
+    "Narmada",
+    "Mahanadi"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Bhakra Nangal Dam is built on the Sutlej.",
    "topic": "Dams of India",
    "level": 2,
@@ -3604,10 +3604,10 @@
    "id": "static-gk-00240",
    "question": "Keoladeo National Park is located in which state?",
    "options": [
-    "Maharashtra",
-    "Madhya Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
     "Rajasthan",
-    "Meghalaya"
+    "Madhya Pradesh"
    ],
    "answer": 2,
    "explanation": "Keoladeo National Park is located in Rajasthan.",
@@ -3619,12 +3619,12 @@
    "id": "static-gk-00241",
    "question": "Nathu La pass is located in which state or union territory?",
    "options": [
+    "Himachal Pradesh",
     "Sikkim",
-    "Jammu and Kashmir",
-    "Ladakh",
-    "Maharashtra"
+    "Maharashtra",
+    "Arunachal Pradesh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Nathu La is located in Sikkim.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -3634,12 +3634,12 @@
    "id": "static-gk-00242",
    "question": "What is the SI unit of Luminous flux?",
    "options": [
-    "Watt",
-    "Reciprocal metre",
-    "Newton",
-    "Lumen"
+    "Lux",
+    "Lumen",
+    "Katal",
+    "Pascal second"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Luminous flux is the Lumen.",
    "topic": "SI Units",
    "level": 1,
@@ -3649,10 +3649,10 @@
    "id": "static-gk-00243",
    "question": "Which instrument is used to measure Time accurately?",
    "options": [
-    "Odometer",
-    "Altimeter",
+    "Radiometer",
+    "Transducer",
     "Chronometer",
-    "Electrocardiogram machine"
+    "Hygroscope"
    ],
    "answer": 2,
    "explanation": "Chronometer is used to measure Time accurately.",
@@ -3664,12 +3664,12 @@
    "id": "static-gk-00244",
    "question": "Deficiency of which nutrient causes Paresthesia?",
    "options": [
-    "Magnesium",
-    "Vitamin E",
+    "Iodine",
     "Vitamin B5",
-    "Vitamin A"
+    "Vitamin A",
+    "Vitamin K and Protein"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -3679,10 +3679,10 @@
    "id": "static-gk-00245",
    "question": "Who is credited with Dynamite?",
    "options": [
-    "Isaac Newton",
-    "Daniel Rutherford",
+    "J. J. Thomson",
+    "James Watt",
     "Alfred Nobel",
-    "Niels Bohr"
+    "Max Planck"
    ],
    "answer": 2,
    "explanation": "Dynamite — Alfred Nobel.",
@@ -3694,10 +3694,10 @@
    "id": "static-gk-00246",
    "question": "What is the chemical name of Heavy water?",
    "options": [
-    "Sodium bicarbonate and tartaric acid",
-    "Zinc sulphate (ZnSO4.7H2O)",
+    "Nitrous oxide (N2O)",
+    "Hydrochloric acid (HCl)",
     "Deuterium oxide (D2O)",
-    "Phenol (C6H5OH)"
+    "Acetic acid (CH3COOH)"
    ],
    "answer": 2,
    "explanation": "Heavy water is Deuterium oxide (D2O).",
@@ -3709,12 +3709,12 @@
    "id": "static-gk-00247",
    "question": "Which branch of science deals with Functions of living organisms?",
    "options": [
-    "Astronomy",
-    "Philately",
-    "Physiology",
-    "Pharmacology"
+    "Mechanics",
+    "Paediatrics",
+    "Anatomy",
+    "Physiology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Physiology deals with Functions of living organisms.",
    "topic": "Branches of Science",
    "level": 2,
@@ -3722,15 +3722,15 @@
   },
   {
    "id": "static-gk-00248",
-   "question": "Which planet or body is described as: Aurora?",
+   "question": "Which planet or body is described as: Natural polar lights caused by charged solar particles hitting Earth's atmosphere?",
    "options": [
-    "Mars",
-    "Venus",
-    "Aurora",
-    "Lunar eclipse"
+    "Meteorite",
+    "Europa",
+    "Saturn",
+    "Aurora"
    ],
-   "answer": 2,
-   "explanation": "Aurora — Aurora.",
+   "answer": 3,
+   "explanation": "Aurora — Natural polar lights caused by charged solar particles hitting Earth's atmosphere.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -3739,12 +3739,12 @@
    "id": "static-gk-00249",
    "question": "Gregor Mendel is known for which of the following?",
    "options": [
-    "Electromagnetic theory",
-    "Statistics and Indian planning",
-    "Laws of inheritance",
-    "Double helix structure of DNA"
+    "Indian nuclear programme",
+    "First powered aeroplane flight",
+    "Theory of evolution",
+    "Laws of inheritance"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Gregor Mendel is known for Laws of inheritance.",
    "topic": "Scientists",
    "level": 2,
@@ -3754,12 +3754,12 @@
    "id": "static-gk-00250",
    "question": "Union Territories is best described as which of the following?",
    "options": [
-    "Recommends distribution of taxes between the Centre and States",
-    "Regulator of telecommunications",
-    "Audits government accounts",
-    "Administered by the President through administrators"
+    "House of the People",
+    "Administered by the President through administrators",
+    "Central bank and monetary authority",
+    "Regulator of the securities market"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Union Territories — Administered by the President through administrators.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3769,12 +3769,12 @@
    "id": "static-gk-00251",
    "question": "On which date is Human Rights Day observed?",
    "options": [
-    "25 January",
-    "8 September",
     "10 December",
-    "22 March"
+    "2 October",
+    "1 May",
+    "26 July"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Human Rights Day is observed on 10 December.",
    "topic": "Important Days",
    "level": 1,
@@ -3784,12 +3784,12 @@
    "id": "static-gk-00252",
    "question": "Where is the headquarters of ASEAN?",
    "options": [
-    "Kathmandu",
+    "Beijing",
+    "The Hague",
     "Jakarta",
-    "Vienna",
-    "London"
+    "Rome"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "ASEAN is headquartered at Jakarta.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -3799,12 +3799,12 @@
    "id": "static-gk-00253",
    "question": "Sultan Azlan Shah Cup is associated with which sport?",
    "options": [
-    "Badminton",
-    "Cricket",
-    "Hockey",
-    "Tennis"
+    "Tennis",
+    "Table Tennis",
+    "Football",
+    "Hockey"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -3814,12 +3814,12 @@
    "id": "static-gk-00254",
    "question": "National Bravery Award is associated with which of the following?",
    "options": [
+    "American award for journalism and letters",
     "British award for fiction",
-    "Third highest civilian award of India",
-    "Award for brave children in India",
-    "UNESCO award for popularisation of science"
+    "Indian award for research",
+    "Award for brave children in India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "National Bravery Award — Award for brave children in India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -3830,11 +3830,11 @@
    "question": "First FIFA World Cup was held in is associated with which of the following?",
    "options": [
     "Karnam Malleswari",
-    "George Washington",
     "Uruguay",
-    "England"
+    "Marie Curie",
+    "Valentina Tereshkova"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First FIFA World Cup was held in — Uruguay.",
    "topic": "First in the World",
    "level": 2,
@@ -3844,12 +3844,12 @@
    "id": "static-gk-00256",
    "question": "How many countries share a land border with India?",
    "options": [
-    "La Paz",
-    "Palk Strait",
+    "Tamil Nadu",
     "Seven",
+    "Goa",
     "Australia"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3859,12 +3859,12 @@
    "id": "static-gk-00257",
    "question": "Which soil is described as: Contains excess salt, found in dry coastal areas?",
    "options": [
-    "Saline soil",
-    "Alluvial soil",
-    "Black soil",
-    "Laterite soil"
+    "Desert soil",
+    "Mountain soil",
+    "Peaty soil",
+    "Saline soil"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Saline soil — Contains excess salt, found in dry coastal areas.",
    "topic": "Soils of India",
    "level": 3,
@@ -3874,12 +3874,12 @@
    "id": "static-gk-00258",
    "question": "Which Indian state is a major producer of Coal?",
    "options": [
-    "Odisha",
-    "Assam",
     "Jharkhand",
-    "Madhya Pradesh"
+    "Odisha",
+    "Madhya Pradesh",
+    "Andhra Pradesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Coal is produced in large quantities in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
@@ -3889,12 +3889,12 @@
    "id": "static-gk-00259",
    "question": "Nilgiri Biosphere Reserve is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Himachal Pradesh",
     "Tamil Nadu, Kerala and Karnataka",
-    "Madhya Pradesh"
+    "Uttarakhand",
+    "Jammu and Kashmir",
+    "Andhra Pradesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Nilgiri Biosphere Reserve is in Tamil Nadu, Kerala and Karnataka.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -3904,12 +3904,12 @@
    "id": "static-gk-00260",
    "question": "What is the capital of Laos?",
    "options": [
-    "Tehran",
-    "Tokyo",
+    "Reykjavik",
     "Vientiane",
-    "Dodoma"
+    "San Salvador",
+    "Banjul"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Laos is Vientiane.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -3919,10 +3919,10 @@
    "id": "static-gk-00261",
    "question": "Which element has the chemical symbol Fr?",
    "options": [
-    "Hydrogen",
-    "Bromine",
+    "Radon",
+    "Ytterbium",
     "Francium",
-    "Copper"
+    "Zirconium"
    ],
    "answer": 2,
    "explanation": "Fr is the symbol of Francium.",
@@ -3934,12 +3934,12 @@
    "id": "static-gk-00262",
    "question": "What is the capital of Chhattisgarh?",
    "options": [
-    "Raipur",
-    "Mumbai",
-    "Jaipur",
-    "Panaji"
+    "Kolkata",
+    "Bengaluru",
+    "Chennai",
+    "Raipur"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Chhattisgarh is Raipur.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3947,15 +3947,15 @@
   },
   {
    "id": "static-gk-00263",
-   "question": "Daman is the capital of which Union Territory?",
+   "question": "Chandigarh is the capital of which Union Territory?",
    "options": [
+    "Chandigarh",
     "Dadra and Nagar Haveli and Daman and Diu",
     "Puducherry",
-    "Lakshadweep",
-    "Delhi"
+    "Andaman and Nicobar Islands"
    ],
    "answer": 0,
-   "explanation": "Daman is the capital of Dadra and Nagar Haveli and Daman and Diu.",
+   "explanation": "Chandigarh is the capital of Chandigarh.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -3964,12 +3964,12 @@
    "id": "static-gk-00264",
    "question": "Which of the following is the National Animal of India?",
    "options": [
+    "Ganges River Dolphin",
+    "Banyan",
     "Vande Mataram",
-    "Bengal Tiger",
-    "King Cobra",
-    "Banyan"
+    "Bengal Tiger"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The National Animal of India is Bengal Tiger.",
    "topic": "National Symbols",
    "level": 1,
@@ -3979,12 +3979,12 @@
    "id": "static-gk-00265",
    "question": "First Indian to win the Miss World title is associated with which of the following?",
    "options": [
-    "Mother Teresa",
-    "Tenzing Norgay",
     "Reita Faria",
-    "Lord Mountbatten"
+    "Mahesh Bhupathi",
+    "Abhinav Bindra",
+    "Mother Teresa"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First Indian to win the Miss World title — Reita Faria.",
    "topic": "First in India",
    "level": 2,
@@ -3994,12 +3994,12 @@
    "id": "static-gk-00266",
    "question": "Dandiya Raas is a folk or classical dance form of which state?",
    "options": [
-    "Kerala",
-    "Bihar",
-    "Odisha",
-    "Gujarat"
+    "Gujarat",
+    "Andhra Pradesh",
+    "Rajasthan",
+    "Kerala"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Dandiya Raas belongs to Gujarat.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -4009,12 +4009,12 @@
    "id": "static-gk-00267",
    "question": "Durga Puja is a major festival of which state?",
    "options": [
-    "Tamil Nadu",
-    "Maharashtra",
-    "Jharkhand",
-    "West Bengal"
+    "Assam",
+    "Odisha",
+    "West Bengal",
+    "Manipur"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Durga Puja is celebrated mainly in West Bengal.",
    "topic": "Festivals of India",
    "level": 2,
@@ -4025,11 +4025,11 @@
    "question": "The river Tungabhadra originates from which of the following?",
    "options": [
     "Mahabaleshwar",
-    "Sihawa",
-    "Kudali",
-    "Beas Kund"
+    "Multai",
+    "Rakas Lake",
+    "Kudali"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Tungabhadra originates from Kudali.",
    "topic": "Rivers of India",
    "level": 3,
@@ -4040,9 +4040,9 @@
    "question": "Srisailam Dam is built on which river?",
    "options": [
     "Krishna",
-    "Godavari",
-    "Narmada",
-    "Bhagirathi"
+    "Damodar",
+    "Kaveri",
+    "Chenab"
    ],
    "answer": 0,
    "explanation": "Srisailam Dam is built on the Krishna.",
@@ -4054,10 +4054,10 @@
    "id": "static-gk-00270",
    "question": "Van Vihar National Park is located in which state?",
    "options": [
-    "Himachal Pradesh",
+    "Bihar",
     "Madhya Pradesh",
-    "Karnataka",
-    "Arunachal Pradesh"
+    "Assam",
+    "Chhattisgarh"
    ],
    "answer": 1,
    "explanation": "Van Vihar National Park is located in Madhya Pradesh.",
@@ -4069,12 +4069,12 @@
    "id": "static-gk-00271",
    "question": "Banihal Pass pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
     "Jammu and Kashmir",
-    "Himachal Pradesh",
-    "Uttarakhand"
+    "Uttarakhand",
+    "Arunachal Pradesh",
+    "Himachal Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Banihal Pass is located in Jammu and Kashmir.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -4085,11 +4085,11 @@
    "question": "What is the SI unit of Entropy?",
    "options": [
     "Candela",
-    "Watt",
-    "Joule per Kelvin",
-    "Hertz"
+    "Joule",
+    "Kelvin",
+    "Joule per Kelvin"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The SI unit of Entropy is the Joule per Kelvin.",
    "topic": "SI Units",
    "level": 1,
@@ -4099,12 +4099,12 @@
    "id": "static-gk-00273",
    "question": "Which instrument is used to measure Small electric currents?",
    "options": [
-    "Spectrometer",
-    "Pyrometer",
-    "Seismograph",
-    "Galvanometer"
+    "Galvanometer",
+    "Manometer",
+    "Thermometer",
+    "Transducer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Galvanometer is used to measure Small electric currents.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -4115,9 +4115,9 @@
    "question": "Deficiency of which nutrient causes Delayed blood clotting?",
    "options": [
     "Vitamin K and Protein",
-    "Potassium",
-    "Vitamin B1",
-    "Vitamin B6"
+    "Vitamin D",
+    "Copper",
+    "Vitamin B9"
    ],
    "answer": 0,
    "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
@@ -4129,12 +4129,12 @@
    "id": "static-gk-00275",
    "question": "Who is credited with Telescope (astronomical use)?",
    "options": [
+    "Charles Babbage",
+    "Marie Curie",
     "Galileo Galilei",
-    "William Harvey",
-    "Thomas Alva Edison",
-    "Wright Brothers"
+    "Joseph Lister"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Telescope (astronomical use) — Galileo Galilei.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -4144,12 +4144,12 @@
    "id": "static-gk-00276",
    "question": "What is the chemical name of Marble?",
    "options": [
-    "Solid carbon dioxide (CO2)",
-    "Potassium aluminium sulphate",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Calcium carbonate (CaCO3)"
+    "Trichloromethane (CHCl3)",
+    "Calcium hydroxide (Ca(OH)2)",
+    "Calcium carbonate (CaCO3)",
+    "Sodium bicarbonate (NaHCO3)"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Marble is Calcium carbonate (CaCO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -4160,9 +4160,9 @@
    "question": "Which branch of science deals with Fishes?",
    "options": [
     "Ichthyology",
-    "Oceanography",
-    "Biology",
-    "Physics"
+    "Ornithology",
+    "Cardiology",
+    "Bacteriology"
    ],
    "answer": 0,
    "explanation": "Ichthyology deals with Fishes.",
@@ -4172,15 +4172,15 @@
   },
   {
    "id": "static-gk-00278",
-   "question": "Which planet or body is described as: Supernova?",
+   "question": "Which planet or body is described as: Powerful explosive death of a massive star?",
    "options": [
     "Supernova",
-    "Venus",
-    "Earth",
-    "Mercury"
+    "Moon",
+    "Olympus Mons",
+    "Milky Way"
    ],
    "answer": 0,
-   "explanation": "Supernova — Supernova.",
+   "explanation": "Supernova — Powerful explosive death of a massive star.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -4190,9 +4190,9 @@
    "question": "Robert Boyle is known for which of the following?",
    "options": [
     "Boyle's law of gases",
-    "Periodic table of elements",
-    "Laws of falling bodies and telescope studies",
-    "Laws of motion and gravitation"
+    "Molecular theory and Avogadro's law",
+    "Wireless telegraphy",
+    "Centigrade temperature scale"
    ],
    "answer": 0,
    "explanation": "Robert Boyle is known for Boyle's law of gases.",
@@ -4205,11 +4205,11 @@
    "question": "IRDAI is best described as which of the following?",
    "options": [
     "Supervises elections to Parliament and State legislatures",
-    "Recommends distribution of taxes between the Centre and States",
-    "Regulator of the insurance sector",
-    "Protects human rights in India"
+    "Recruits civil servants for the Union",
+    "Union legislature consisting of the President and two Houses",
+    "Regulator of the insurance sector"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "IRDAI — Regulator of the insurance sector.",
    "topic": "Institutions of India",
    "level": 2,
@@ -4219,12 +4219,12 @@
    "id": "static-gk-00281",
    "question": "On which date is World Hepatitis Day observed?",
    "options": [
-    "28 July",
-    "21 June",
-    "8 March",
-    "28 February"
+    "23 April",
+    "27 September",
+    "5 June",
+    "28 July"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Hepatitis Day is observed on 28 July.",
    "topic": "Important Days",
    "level": 1,
@@ -4234,10 +4234,10 @@
    "id": "static-gk-00282",
    "question": "Where is the headquarters of Amnesty International?",
    "options": [
-    "Vienna",
+    "Washington, D.C.",
     "London",
-    "Gland",
-    "Beijing"
+    "Geneva",
+    "Vienna"
    ],
    "answer": 1,
    "explanation": "Amnesty International is headquartered at London.",
@@ -4249,9 +4249,9 @@
    "id": "static-gk-00283",
    "question": "Champions Trophy (Cricket) is associated with which sport?",
    "options": [
+    "Badminton",
     "Tennis",
-    "Hockey",
-    "Football",
+    "Golf",
     "Cricket"
    ],
    "answer": 3,
@@ -4264,10 +4264,10 @@
    "id": "static-gk-00284",
    "question": "National Film Award is associated with which of the following?",
    "options": [
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Highest sporting honour of India",
+    "Award for progress in spiritual matters",
+    "Second highest peacetime gallantry award of India",
     "Awards for Indian cinema",
-    "Outstanding performance in Indian sports"
+    "Performing arts award of India"
    ],
    "answer": 2,
    "explanation": "National Film Award — Awards for Indian cinema.",
@@ -4279,9 +4279,9 @@
    "id": "static-gk-00285",
    "question": "First human in space is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
-    "Chamonix",
-    "Rabindranath Tagore",
+    "Joshua Slocum",
+    "Greece",
+    "George Washington",
     "Yuri Gagarin"
    ],
    "answer": 3,
@@ -4294,12 +4294,12 @@
    "id": "static-gk-00286",
    "question": "Which Indian city is called the Manchester of India?",
    "options": [
+    "Lake Titicaca",
     "Ahmedabad",
-    "Jaipur",
-    "Australia",
-    "Strait of Gibraltar"
+    "Bering Strait",
+    "South China Sea"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4307,15 +4307,15 @@
   },
   {
    "id": "static-gk-00287",
-   "question": "Which of the following is true about Red soil?",
+   "question": "Which of the following is true about Alluvial soil?",
    "options": [
-    "Formed by leaching in high rainfall areas",
-    "Formed from crystalline rocks, rich in iron",
+    "Most fertile soil, found in the northern plains",
+    "Sandy soil of arid regions",
     "Found in hilly and forest regions",
-    "Sandy soil of arid regions"
+    "Formed from crystalline rocks, rich in iron"
    ],
-   "answer": 1,
-   "explanation": "Red soil: Formed from crystalline rocks, rich in iron.",
+   "answer": 0,
+   "explanation": "Alluvial soil: Most fertile soil, found in the northern plains.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -4325,9 +4325,9 @@
    "question": "Which Indian state is a major producer of Sillimanite?",
    "options": [
     "Maharashtra",
-    "Jharkhand",
-    "Rajasthan",
-    "Karnataka"
+    "Odisha",
+    "Karnataka",
+    "Rajasthan"
    ],
    "answer": 0,
    "explanation": "Sillimanite is produced in large quantities in Maharashtra.",
@@ -4339,12 +4339,12 @@
    "id": "static-gk-00289",
    "question": "Deepor Beel is located in which state?",
    "options": [
+    "Andaman and Nicobar Islands",
+    "Kerala and Tamil Nadu",
     "Assam",
-    "Tamil Nadu",
-    "Manipur",
-    "Odisha"
+    "West Bengal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deepor Beel is in Assam.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -4354,12 +4354,12 @@
    "id": "static-gk-00290",
    "question": "What is the capital of Seychelles?",
    "options": [
-    "Skopje",
-    "Niamey",
-    "Doha",
-    "Victoria"
+    "Abuja",
+    "Helsinki",
+    "Victoria",
+    "Oslo"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Seychelles is Victoria.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -4369,9 +4369,9 @@
    "id": "static-gk-00291",
    "question": "Which element has the chemical symbol La?",
    "options": [
-    "Rhenium",
-    "Manganese",
-    "Cobalt",
+    "Beryllium",
+    "Iridium",
+    "Tantalum",
     "Lanthanum"
    ],
    "answer": 3,
@@ -4384,12 +4384,12 @@
    "id": "static-gk-00292",
    "question": "What is the capital of West Bengal?",
    "options": [
-    "Chandigarh",
-    "Panaji",
+    "Dehradun",
     "Kolkata",
-    "Agartala"
+    "Dispur",
+    "Mumbai"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of West Bengal is Kolkata.",
    "topic": "States and Capitals",
    "level": 1,
@@ -4397,15 +4397,15 @@
   },
   {
    "id": "static-gk-00293",
-   "question": "Kavaratti is the capital of which Union Territory?",
+   "question": "Puducherry is the capital of which Union Territory?",
    "options": [
-    "Delhi",
     "Lakshadweep",
-    "Dadra and Nagar Haveli and Daman and Diu",
-    "Ladakh"
+    "Ladakh",
+    "Puducherry",
+    "Dadra and Nagar Haveli and Daman and Diu"
    ],
-   "answer": 1,
-   "explanation": "Kavaratti is the capital of Lakshadweep.",
+   "answer": 2,
+   "explanation": "Puducherry is the capital of Puducherry.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -4414,12 +4414,12 @@
    "id": "static-gk-00294",
    "question": "Which of the following is the National Heritage Animal of India?",
    "options": [
-    "King Cobra",
     "Indian Elephant",
-    "Ganga",
-    "Ganges River Dolphin"
+    "Mango",
+    "Banyan",
+    "Indian Peacock"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The National Heritage Animal of India is Indian Elephant.",
    "topic": "National Symbols",
    "level": 1,
@@ -4429,12 +4429,12 @@
    "id": "static-gk-00295",
    "question": "First Indian to receive the Bharat Ratna is associated with which of the following?",
    "options": [
-    "Kalpana Chawla",
-    "Aryabhata",
-    "C. Rajagopalachari",
-    "G. V. Mavalankar"
+    "Mihir Sen",
+    "Pratibha Patil",
+    "Bachendri Pal",
+    "C. Rajagopalachari"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First Indian to receive the Bharat Ratna — C. Rajagopalachari.",
    "topic": "First in India",
    "level": 2,
@@ -4444,12 +4444,12 @@
    "id": "static-gk-00296",
    "question": "Tamasha is a folk or classical dance form of which state?",
    "options": [
-    "Maharashtra",
-    "Tamil Nadu",
-    "Punjab",
-    "Jammu and Kashmir"
+    "Manipur",
+    "Jammu and Kashmir",
+    "Haryana",
+    "Maharashtra"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Tamasha belongs to Maharashtra.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -4459,12 +4459,12 @@
    "id": "static-gk-00297",
    "question": "Losar Festival is a major festival of which state?",
    "options": [
-    "Meghalaya",
+    "Tamil Nadu",
     "Assam",
-    "Madhya Pradesh",
-    "Ladakh"
+    "Ladakh",
+    "Meghalaya"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Losar Festival is celebrated mainly in Ladakh.",
    "topic": "Festivals of India",
    "level": 2,
@@ -4474,12 +4474,12 @@
    "id": "static-gk-00298",
    "question": "The river Son originates from which of the following?",
    "options": [
-    "Multai",
-    "Satopanth Glacier",
-    "Amarkantak",
-    "Verinag"
+    "Rakas Lake",
+    "Talakaveri",
+    "Beas Kund",
+    "Amarkantak"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Son originates from Amarkantak.",
    "topic": "Rivers of India",
    "level": 3,
@@ -4491,8 +4491,8 @@
    "options": [
     "Mahanadi",
     "Bhavani",
-    "Damodar",
-    "Rihand"
+    "Rihand",
+    "Koyna"
    ],
    "answer": 0,
    "explanation": "Hirakud Dam is built on the Mahanadi.",
@@ -4504,12 +4504,12 @@
    "id": "static-gk-00300",
    "question": "Sitanadi Wildlife Sanctuary is located in which state?",
    "options": [
-    "Rajasthan",
-    "Mizoram",
     "Chhattisgarh",
-    "Uttar Pradesh"
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Assam"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Sitanadi Wildlife Sanctuary is located in Chhattisgarh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -4519,12 +4519,12 @@
    "id": "static-gk-00301",
    "question": "Lipulekh Pass pass is located in which state or union territory?",
    "options": [
+    "Ladakh",
     "Uttarakhand",
     "Jammu and Kashmir",
-    "Himachal Pradesh",
-    "Ladakh"
+    "Himachal Pradesh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Lipulekh Pass is located in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -4534,12 +4534,12 @@
    "id": "static-gk-00302",
    "question": "What is the SI unit of Magnetic flux density?",
    "options": [
-    "Joule",
-    "Lumen",
+    "Mole",
     "Tesla",
-    "Ohm"
+    "Gray",
+    "Hertz"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The SI unit of Magnetic flux density is the Tesla.",
    "topic": "SI Units",
    "level": 1,
@@ -4549,12 +4549,12 @@
    "id": "static-gk-00303",
    "question": "Which instrument is used to measure Radiant energy?",
    "options": [
-    "Thermometer",
-    "Odometer",
+    "Pyrometer",
     "Radiometer",
-    "Fathometer"
+    "Periscope",
+    "Electrocardiogram machine"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Radiometer is used to measure Radiant energy.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -4564,9 +4564,9 @@
    "id": "static-gk-00304",
    "question": "Deficiency of which nutrient causes Haemolysis of red blood cells?",
    "options": [
-    "Vitamin B7",
+    "Vitamin B3",
+    "Vitamin B12",
     "Fluorine",
-    "Potassium",
     "Vitamin E"
    ],
    "answer": 3,
@@ -4579,12 +4579,12 @@
    "id": "static-gk-00305",
    "question": "Who is credited with Blood groups?",
    "options": [
-    "Alfred Nobel",
+    "Rene Laennec",
+    "Daniel Rutherford",
     "Karl Landsteiner",
-    "Tim Berners-Lee",
-    "Galileo Galilei"
+    "Max Planck"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Blood groups — Karl Landsteiner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -4594,12 +4594,12 @@
    "id": "static-gk-00306",
    "question": "What is the chemical name of Laughing gas?",
    "options": [
-    "Sodium bicarbonate (NaHCO3)",
-    "Sodium bicarbonate and tartaric acid",
     "Nitrous oxide (N2O)",
-    "Potassium nitrate (KNO3)"
+    "Calcium carbonate (CaCO3)",
+    "Copper sulphate (CuSO4.5H2O)",
+    "Sodium sulphate (Na2SO4)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Laughing gas is Nitrous oxide (N2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -4609,10 +4609,10 @@
    "id": "static-gk-00307",
    "question": "Which branch of science deals with Light?",
    "options": [
-    "Physiology",
+    "Astronomy",
     "Optics",
-    "Cardiology",
-    "Ichthyology"
+    "Ornithology",
+    "Electromagnetism"
    ],
    "answer": 1,
    "explanation": "Optics deals with Light.",
@@ -4622,15 +4622,15 @@
   },
   {
    "id": "static-gk-00308",
-   "question": "Which planet or body is described as: Mars?",
+   "question": "Which planet or body is described as: Largest canyon system in the Solar System, located on Mars?",
    "options": [
-    "Uranus",
+    "Mars",
     "Valles Marineris",
-    "Titan",
-    "Sun"
+    "Moon",
+    "Comet"
    ],
    "answer": 1,
-   "explanation": "Valles Marineris — Mars.",
+   "explanation": "Valles Marineris — Largest canyon system in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -4639,10 +4639,10 @@
    "id": "static-gk-00309",
    "question": "C. V. Raman is known for which of the following?",
    "options": [
-    "Laws of inheritance",
+    "Electromagnetic theory",
     "Raman effect",
-    "Wireless telegraphy",
-    "Boyle's law of gases"
+    "Molecular theory and Avogadro's law",
+    "Indian space programme"
    ],
    "answer": 1,
    "explanation": "C. V. Raman is known for Raman effect.",
@@ -4654,12 +4654,12 @@
    "id": "static-gk-00310",
    "question": "State Legislature is best described as which of the following?",
    "options": [
-    "Recruits civil servants for the Union",
-    "Administered by the President through administrators",
+    "Apex judicial body of India",
     "Law-making body of a State",
-    "Second highest law officer of the Union"
+    "Local body at the district level",
+    "Protects human rights in India"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "State Legislature — Law-making body of a State.",
    "topic": "Institutions of India",
    "level": 2,
@@ -4670,9 +4670,9 @@
    "question": "On which date is World Students' Day observed?",
    "options": [
     "15 October",
-    "30 April",
-    "13 February",
-    "20 October"
+    "21 September",
+    "16 September",
+    "15 September"
    ],
    "answer": 0,
    "explanation": "World Students' Day is observed on 15 October.",
@@ -4684,12 +4684,12 @@
    "id": "static-gk-00312",
    "question": "Where is the headquarters of World Economic Forum?",
    "options": [
-    "Washington, D.C.",
-    "Vienna",
-    "Cologny",
-    "Geneva"
+    "New Delhi",
+    "Rome",
+    "Geneva",
+    "Cologny"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Economic Forum is headquartered at Cologny.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -4699,12 +4699,12 @@
    "id": "static-gk-00313",
    "question": "Azlan Shah Trophy is associated with which sport?",
    "options": [
-    "Tennis",
-    "Hockey",
     "Badminton",
-    "Football"
+    "Multi-sport",
+    "Football",
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Azlan Shah Trophy is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -4714,12 +4714,12 @@
    "id": "static-gk-00314",
    "question": "Templeton Prize is associated with which of the following?",
    "options": [
-    "Highest sporting honour of India",
+    "Third highest peacetime gallantry award of India",
+    "Coaching excellence in Indian sports",
     "Award for progress in spiritual matters",
-    "Indian award for peace, disarmament and development",
-    "Highest award in Indian cinema"
+    "Award for brave children in India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Templeton Prize — Award for progress in spiritual matters.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -4729,12 +4729,12 @@
    "id": "static-gk-00315",
    "question": "First woman to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
     "England",
-    "Rabindranath Tagore",
-    "Junko Tabei"
+    "Trygve Lie",
+    "Junko Tabei",
+    "Greece"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First woman to climb Mount Everest — Junko Tabei.",
    "topic": "First in the World",
    "level": 2,
@@ -4744,12 +4744,12 @@
    "id": "static-gk-00316",
    "question": "Which is the highest peak in the Western Ghats?",
    "options": [
-    "Panama Canal",
-    "Jamshedpur",
-    "Pacific Ocean",
-    "Anamudi"
+    "Anamudi",
+    "Mauna Loa",
+    "Kolkata",
+    "Pacific Ocean"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4757,15 +4757,15 @@
   },
   {
    "id": "static-gk-00317",
-   "question": "Which of the following is true about Desert soil?",
+   "question": "Which of the following is true about Laterite soil?",
    "options": [
-    "Contains excess salt, found in dry coastal areas",
-    "Most fertile soil, found in the northern plains",
     "Sandy soil of arid regions",
-    "Formed from crystalline rocks, rich in iron"
+    "Formed by leaching in high rainfall areas",
+    "Formed in waterlogged areas with organic matter",
+    "Found in hilly and forest regions"
    ],
-   "answer": 2,
-   "explanation": "Desert soil: Sandy soil of arid regions.",
+   "answer": 1,
+   "explanation": "Laterite soil: Formed by leaching in high rainfall areas.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -4774,12 +4774,12 @@
    "id": "static-gk-00318",
    "question": "Which Indian state is a major producer of Iron ore?",
    "options": [
-    "Odisha",
-    "Jharkhand",
+    "Andhra Pradesh",
+    "Madhya Pradesh",
     "Maharashtra",
-    "Andhra Pradesh"
+    "Odisha"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Iron ore is produced in large quantities in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
@@ -4789,12 +4789,12 @@
    "id": "static-gk-00319",
    "question": "Nanda Devi Biosphere Reserve is located in which state?",
    "options": [
+    "Madhya Pradesh",
     "Uttarakhand",
-    "Sikkim",
-    "Andhra Pradesh",
-    "Madhya Pradesh"
+    "Himachal Pradesh",
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Nanda Devi Biosphere Reserve is in Uttarakhand.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -4804,12 +4804,12 @@
    "id": "static-gk-00320",
    "question": "What is the capital of Rwanda?",
    "options": [
-    "Ljubljana",
-    "Kuala Lumpur",
     "Kigali",
-    "Bangui"
+    "Tashkent",
+    "Montevideo",
+    "Baghdad"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Rwanda is Kigali.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -4819,12 +4819,12 @@
    "id": "static-gk-00321",
    "question": "Which element has the chemical symbol Ce?",
    "options": [
+    "Moscovium",
     "Cerium",
-    "Technetium",
-    "Nickel",
-    "Aluminium"
+    "Copernicium",
+    "Zirconium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ce is the symbol of Cerium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -4834,12 +4834,12 @@
    "id": "static-gk-00322",
    "question": "What is the capital of Kerala?",
    "options": [
-    "Gangtok",
-    "Mumbai",
+    "Bhopal",
     "Thiruvananthapuram",
-    "Panaji"
+    "Raipur",
+    "Kohima"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Kerala is Thiruvananthapuram.",
    "topic": "States and Capitals",
    "level": 1,
@@ -4847,15 +4847,15 @@
   },
   {
    "id": "static-gk-00323",
-   "question": "Puducherry is the capital of which Union Territory?",
+   "question": "Port Blair is the capital of which Union Territory?",
    "options": [
+    "Delhi",
     "Lakshadweep",
     "Andaman and Nicobar Islands",
-    "Delhi",
-    "Puducherry"
+    "Chandigarh"
    ],
-   "answer": 3,
-   "explanation": "Puducherry is the capital of Puducherry.",
+   "answer": 2,
+   "explanation": "Port Blair is the capital of Andaman and Nicobar Islands.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -4864,12 +4864,12 @@
    "id": "static-gk-00324",
    "question": "Which of the following is the National Tree of India?",
    "options": [
+    "Indian Elephant",
     "Banyan",
-    "Jana Gana Mana",
-    "Lion Capital of Ashoka",
-    "Saka Calendar"
+    "Bengal Tiger",
+    "Vande Mataram"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The National Tree of India is Banyan.",
    "topic": "National Symbols",
    "level": 1,
@@ -4879,12 +4879,12 @@
    "id": "static-gk-00325",
    "question": "First Indian to win an individual Olympic gold is associated with which of the following?",
    "options": [
+    "C. Rajagopalachari",
     "Abhinav Bindra",
-    "Pratibha Patil",
-    "Bombay and Thane",
-    "Justice Fathima Beevi"
+    "Dr. Rajendra Prasad",
+    "Tenzing Norgay"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First Indian to win an individual Olympic gold — Abhinav Bindra.",
    "topic": "First in India",
    "level": 2,
@@ -4894,12 +4894,12 @@
    "id": "static-gk-00326",
    "question": "Bhavai is a folk or classical dance form of which state?",
    "options": [
+    "Kerala",
+    "Assam",
     "Gujarat",
-    "Haryana",
-    "Nagaland",
-    "Assam"
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Bhavai belongs to Gujarat.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -4909,12 +4909,12 @@
    "id": "static-gk-00327",
    "question": "Mopin is a major festival of which state?",
    "options": [
-    "Arunachal Pradesh",
-    "Mizoram",
     "Kerala",
-    "West Bengal"
+    "Arunachal Pradesh",
+    "Madhya Pradesh",
+    "Assam"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Mopin is celebrated mainly in Arunachal Pradesh.",
    "topic": "Festivals of India",
    "level": 2,
@@ -4924,12 +4924,12 @@
    "id": "static-gk-00328",
    "question": "The river Sabarmati originates from which of the following?",
    "options": [
+    "Talakaveri",
+    "Trimbakeshwar",
     "Udaipur",
-    "Rakas Lake",
-    "Vindhya Range",
-    "Sivagiri Hills"
+    "Gangotri Glacier"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sabarmati originates from Udaipur.",
    "topic": "Rivers of India",
    "level": 3,
@@ -4939,10 +4939,10 @@
    "id": "static-gk-00329",
    "question": "Farakka Barrage is built on which river?",
    "options": [
-    "Damodar",
+    "Chenab",
     "Mahanadi",
     "Ganga",
-    "Godavari"
+    "Narmada"
    ],
    "answer": 2,
    "explanation": "Farakka Barrage is built on the Ganga.",
@@ -4954,12 +4954,12 @@
    "id": "static-gk-00330",
    "question": "Kaziranga National Park is located in which state?",
    "options": [
-    "West Bengal",
     "Assam",
-    "Sikkim",
-    "Karnataka"
+    "Chhattisgarh",
+    "Mizoram",
+    "West Bengal"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Kaziranga National Park is located in Assam.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -4969,12 +4969,12 @@
    "id": "static-gk-00331",
    "question": "Zoji La pass is located in which state or union territory?",
    "options": [
-    "Himachal Pradesh",
-    "Maharashtra",
     "Ladakh",
-    "Sikkim"
+    "Uttarakhand",
+    "Jammu and Kashmir",
+    "Himachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Zoji La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -4984,12 +4984,12 @@
    "id": "static-gk-00332",
    "question": "What is the SI unit of Electrical conductance?",
    "options": [
+    "Hertz",
+    "Metre",
     "Siemens",
-    "Kelvin",
-    "Becquerel",
-    "Katal"
+    "Joule"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Electrical conductance is the Siemens.",
    "topic": "SI Units",
    "level": 1,
@@ -4999,12 +4999,12 @@
    "id": "static-gk-00333",
    "question": "Which instrument is used to measure Blood pressure?",
    "options": [
-    "Voltmeter",
-    "Anemometer",
-    "Sphygmomanometer",
-    "Audiometer"
+    "Kymograph",
+    "Telescope",
+    "Audiometer",
+    "Sphygmomanometer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Sphygmomanometer is used to measure Blood pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -5014,12 +5014,12 @@
    "id": "static-gk-00334",
    "question": "Deficiency of which nutrient causes Rickets in children?",
    "options": [
+    "Copper",
     "Phosphorus",
-    "Sodium",
-    "Vitamin B7",
-    "Iodine"
+    "Vitamin B6",
+    "Vitamin K"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Deficiency of Phosphorus causes Rickets in children.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -5029,12 +5029,12 @@
    "id": "static-gk-00335",
    "question": "Who is credited with Computer (analytical engine)?",
    "options": [
-    "Watson and Crick",
     "Charles Babbage",
-    "Karl Benz",
-    "Karl von Drais"
+    "Jonas Salk",
+    "Rene Laennec",
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Computer (analytical engine) — Charles Babbage.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -5044,12 +5044,12 @@
    "id": "static-gk-00336",
    "question": "What is the chemical name of Quick lime?",
    "options": [
-    "Calcium carbonate (CaCO3)",
-    "Calcium hydroxide (Ca(OH)2)",
-    "Calcium oxide (CaO)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Calcium oxychloride (CaOCl2)",
+    "Trichloromethane (CHCl3)",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Quick lime is Calcium oxide (CaO).",
    "topic": "Chemical Names",
    "level": 2,
@@ -5059,12 +5059,12 @@
    "id": "static-gk-00337",
    "question": "Which branch of science deals with Nervous system?",
    "options": [
-    "Acoustics",
-    "Neurology",
-    "Virology",
-    "Bacteriology"
+    "Seismology",
+    "Bacteriology",
+    "Optics",
+    "Neurology"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Neurology deals with Nervous system.",
    "topic": "Branches of Science",
    "level": 2,
@@ -5072,15 +5072,15 @@
   },
   {
    "id": "static-gk-00338",
-   "question": "Which planet or body is described as: Ceres?",
+   "question": "Which planet or body is described as: Largest object in the main asteroid belt?",
    "options": [
-    "Supernova",
-    "Ceres",
-    "Light year",
-    "Andromeda"
+    "Mercury",
+    "Andromeda",
+    "Black hole",
+    "Ceres"
    ],
-   "answer": 1,
-   "explanation": "Ceres — Ceres.",
+   "answer": 3,
+   "explanation": "Ceres — Largest object in the main asteroid belt.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -5089,12 +5089,12 @@
    "id": "static-gk-00339",
    "question": "James Watt is known for which of the following?",
    "options": [
-    "Bose-Einstein statistics",
-    "Improvements to the steam engine",
-    "Fahrenheit temperature scale",
-    "Centigrade temperature scale"
+    "Father of modern chemistry",
+    "Centigrade temperature scale",
+    "Raman effect",
+    "Improvements to the steam engine"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "James Watt is known for Improvements to the steam engine.",
    "topic": "Scientists",
    "level": 2,
@@ -5104,12 +5104,12 @@
    "id": "static-gk-00340",
    "question": "Chief Justice of India is best described as which of the following?",
    "options": [
+    "Protects human rights in India",
+    "Constitutional head of the Republic",
     "Head of the Indian judiciary",
-    "Union legislature consisting of the President and two Houses",
-    "Local self-government in urban areas",
-    "Central bank and monetary authority"
+    "Recruits civil servants for the Union"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Chief Justice of India — Head of the Indian judiciary.",
    "topic": "Institutions of India",
    "level": 2,
@@ -5119,12 +5119,12 @@
    "id": "static-gk-00341",
    "question": "On which date is National Youth Day (India) observed?",
    "options": [
-    "11 November",
-    "20 May",
-    "12 January",
-    "13 February"
+    "23 March",
+    "17 May",
+    "10 October",
+    "12 January"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "National Youth Day (India) is observed on 12 January.",
    "topic": "Important Days",
    "level": 1,
@@ -5135,9 +5135,9 @@
    "question": "Where is the headquarters of International Labour Organization headquarters city?",
    "options": [
     "Geneva",
-    "Jakarta",
-    "Gland",
-    "Paris"
+    "Montreal",
+    "Cologny",
+    "Vienna"
    ],
    "answer": 0,
    "explanation": "International Labour Organization headquarters city is headquartered at Geneva.",
@@ -5147,41 +5147,26 @@
   },
   {
    "id": "static-gk-00343",
-   "question": "Sudirman Cup is associated with which sport?",
-   "options": [
-    "Football",
-    "Hockey",
-    "Badminton",
-    "Table Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Sudirman Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00344",
    "question": "Ramon Magsaysay Award is associated with which of the following?",
    "options": [
-    "Indian award in science and technology",
-    "Third highest military decoration of India",
-    "Indian award for social work and peace",
-    "Asian award for public service"
+    "Highest peacetime gallantry award of India",
+    "Highest sporting honour of India",
+    "Asian award for public service",
+    "Indian literary award"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ramon Magsaysay Award — Asian award for public service.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00345",
+   "id": "static-gk-00344",
    "question": "First Indian to win an individual Olympic gold is associated with which of the following?",
    "options": [
-    "Greece",
-    "Chamonix",
-    "Rabindranath Tagore",
+    "Marie Curie",
+    "England",
+    "Soviet Union",
     "Abhinav Bindra"
    ],
    "answer": 3,
@@ -5191,13 +5176,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00346",
+   "id": "static-gk-00345",
    "question": "Which is the easternmost state of India?",
    "options": [
     "Arunachal Pradesh",
-    "Surat",
-    "Kerala",
-    "Sundarbans Delta"
+    "Sundarbans Delta",
+    "Tamil Nadu",
+    "Maharashtra"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -5206,178 +5191,178 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00347",
-   "question": "Which of the following is true about Alluvial soil?",
+   "id": "static-gk-00346",
+   "question": "Which of the following is true about Black soil?",
    "options": [
-    "Formed from crystalline rocks, rich in iron",
     "Most fertile soil, found in the northern plains",
-    "Formed by leaching in high rainfall areas",
-    "Found in hilly and forest regions"
+    "Found in hilly and forest regions",
+    "Contains excess salt, found in dry coastal areas",
+    "Also called regur, ideal for cotton"
    ],
-   "answer": 1,
-   "explanation": "Alluvial soil: Most fertile soil, found in the northern plains.",
+   "answer": 3,
+   "explanation": "Black soil: Also called regur, ideal for cotton.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00348",
+   "id": "static-gk-00347",
    "question": "Which Indian state is a major producer of Diamond?",
    "options": [
-    "Maharashtra",
-    "Odisha",
+    "Andhra Pradesh",
     "Madhya Pradesh",
-    "Jharkhand"
+    "Assam",
+    "Maharashtra"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Diamond is produced in large quantities in Madhya Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00349",
+   "id": "static-gk-00348",
    "question": "Panna Biosphere Reserve is located in which state?",
    "options": [
-    "Andhra Pradesh",
-    "Uttarakhand",
     "Madhya Pradesh",
+    "Manipur",
+    "Odisha",
     "Tamil Nadu"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Panna Biosphere Reserve is in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00350",
+   "id": "static-gk-00349",
    "question": "What is the capital of Belgium?",
    "options": [
-    "Tashkent",
-    "Luxembourg City",
-    "Brussels",
-    "Astana"
+    "Ottawa",
+    "Astana",
+    "Algiers",
+    "Brussels"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Belgium is Brussels.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00351",
+   "id": "static-gk-00350",
    "question": "Which element has the chemical symbol Hf?",
    "options": [
-    "Osmium",
-    "Astatine",
     "Hafnium",
+    "Fermium",
+    "Erbium",
     "Indium"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Hf is the symbol of Hafnium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00352",
+   "id": "static-gk-00351",
    "question": "What is the capital of Odisha?",
    "options": [
-    "Shillong",
-    "Thiruvananthapuram",
-    "Chennai",
-    "Bhubaneswar"
+    "Bhubaneswar",
+    "Gandhinagar",
+    "Kohima",
+    "Kolkata"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Odisha is Bhubaneswar.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00353",
-   "question": "New Delhi is the capital of which Union Territory?",
+   "id": "static-gk-00352",
+   "question": "Daman is the capital of which Union Territory?",
    "options": [
+    "Delhi",
     "Ladakh",
     "Dadra and Nagar Haveli and Daman and Diu",
-    "Delhi",
-    "Puducherry"
+    "Andaman and Nicobar Islands"
    ],
    "answer": 2,
-   "explanation": "New Delhi is the capital of Delhi.",
+   "explanation": "Daman is the capital of Dadra and Nagar Haveli and Daman and Diu.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00354",
+   "id": "static-gk-00353",
    "question": "Which of the following is the National Emblem of India?",
    "options": [
-    "Indian Peacock",
     "Lion Capital of Ashoka",
+    "Ganges River Dolphin",
     "Banyan",
-    "King Cobra"
+    "Mango"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The National Emblem of India is Lion Capital of Ashoka.",
    "topic": "National Symbols",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00355",
+   "id": "static-gk-00354",
    "question": "First Indian woman to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Dr. S. Radhakrishnan",
+    "Abhinav Bindra",
+    "Karnam Malleswari",
     "Bachendri Pal",
-    "Aryabhata",
-    "Mihir Sen"
+    "Dr. Rajendra Prasad"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First Indian woman to climb Mount Everest — Bachendri Pal.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00356",
+   "id": "static-gk-00355",
    "question": "Wangala is a folk or classical dance form of which state?",
    "options": [
-    "Rajasthan",
-    "Manipur",
     "Tamil Nadu",
-    "Meghalaya"
+    "Meghalaya",
+    "Sikkim",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Wangala belongs to Meghalaya.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00357",
+   "id": "static-gk-00356",
    "question": "Pushkar Fair is a major festival of which state?",
    "options": [
+    "Maharashtra",
     "Rajasthan",
-    "Ladakh",
-    "Odisha",
+    "Madhya Pradesh",
     "Mizoram"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Pushkar Fair is celebrated mainly in Rajasthan.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00358",
+   "id": "static-gk-00357",
    "question": "The river Kaveri originates from which of the following?",
    "options": [
-    "Angsi Glacier",
+    "Janapav Hill",
     "Talakaveri",
-    "Satopanth Glacier",
-    "Bhimashankar"
+    "Gangotri Glacier",
+    "Baralacha La"
    ],
    "answer": 1,
    "explanation": "Kaveri originates from Talakaveri.",
@@ -5386,58 +5371,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00359",
+   "id": "static-gk-00358",
    "question": "Panchet Dam is built on which river?",
    "options": [
-    "Bhagirathi",
-    "Damodar",
     "Krishna",
-    "Koyna"
+    "Chenab",
+    "Kaveri",
+    "Damodar"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Panchet Dam is built on the Damodar.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00360",
+   "id": "static-gk-00359",
    "question": "Barnawapara Wildlife Sanctuary is located in which state?",
    "options": [
+    "Arunachal Pradesh",
+    "Rajasthan",
     "Chhattisgarh",
-    "Sikkim",
-    "Madhya Pradesh",
-    "Maharashtra"
+    "Gujarat"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Barnawapara Wildlife Sanctuary is located in Chhattisgarh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00361",
+   "id": "static-gk-00360",
    "question": "Araku Valley Pass pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
-    "Jammu and Kashmir",
-    "Andhra Pradesh",
-    "Arunachal Pradesh"
+    "Sikkim",
+    "Uttarakhand",
+    "Kerala",
+    "Andhra Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Araku Valley Pass is located in Andhra Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00362",
+   "id": "static-gk-00361",
    "question": "What is the SI unit of Pressure?",
    "options": [
-    "Second",
+    "Joule per Kelvin",
     "Pascal",
-    "Lumen",
-    "Pascal second"
+    "Weber",
+    "Metre"
    ],
    "answer": 1,
    "explanation": "The SI unit of Pressure is the Pascal.",
@@ -5446,13 +5431,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00363",
+   "id": "static-gk-00362",
    "question": "Which instrument is used to measure Electric current?",
    "options": [
-    "Nephelometer",
+    "Chronometer",
     "Ammeter",
-    "Periscope",
-    "Stethoscope"
+    "Tachometer",
+    "Fathometer"
    ],
    "answer": 1,
    "explanation": "Ammeter is used to measure Electric current.",
@@ -5461,13 +5446,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00364",
+   "id": "static-gk-00363",
    "question": "Deficiency of which nutrient causes Goitre?",
    "options": [
     "Iodine",
-    "Phosphorus",
-    "Vitamin B5",
-    "Calcium"
+    "Magnesium",
+    "Vitamin A",
+    "Vitamin B6"
    ],
    "answer": 0,
    "explanation": "Deficiency of Iodine causes Goitre.",
@@ -5476,28 +5461,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00365",
+   "id": "static-gk-00364",
    "question": "Who is credited with Air conditioner?",
    "options": [
-    "Rudolf Diesel",
-    "Wright Brothers",
+    "Galileo Galilei",
     "Willis Carrier",
-    "Alfred Nobel"
+    "Ernest Rutherford",
+    "John Bardeen and colleagues"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Air conditioner — Willis Carrier.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00366",
+   "id": "static-gk-00365",
    "question": "What is the chemical name of Gypsum?",
    "options": [
-    "Zinc chloride (ZnCl2)",
+    "Sodium bicarbonate and tartaric acid",
     "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Calcium hydroxide (Ca(OH)2)"
+    "Sodium hydroxide (NaOH)",
+    "Zinc chloride (ZnCl2)"
    ],
    "answer": 1,
    "explanation": "Gypsum is Calcium sulphate dihydrate (CaSO4.2H2O).",
@@ -5506,58 +5491,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00367",
+   "id": "static-gk-00366",
    "question": "Which branch of science deals with Fossils?",
    "options": [
-    "Pisciculture",
     "Physics",
-    "Palaeontology",
-    "Physiology"
+    "Anatomy",
+    "Pharmacology",
+    "Palaeontology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Palaeontology deals with Fossils.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00368",
-   "question": "Which planet or body is described as: Astronomical unit?",
+   "id": "static-gk-00367",
+   "question": "Which planet or body is described as: Average distance between Earth and the Sun?",
    "options": [
-    "Uranus",
-    "Pluto",
-    "Astronomical unit",
-    "Mercury"
+    "Mercury",
+    "Saturn",
+    "Lunar eclipse",
+    "Astronomical unit"
    ],
-   "answer": 2,
-   "explanation": "Astronomical unit — Astronomical unit.",
+   "answer": 3,
+   "explanation": "Astronomical unit — Average distance between Earth and the Sun.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00369",
+   "id": "static-gk-00368",
    "question": "Georg Ohm is known for which of the following?",
    "options": [
-    "Genetic code",
     "Laws of motion and gravitation",
-    "Ohm's law",
-    "Laws of inheritance"
+    "Theory of evolution",
+    "Double helix structure of DNA",
+    "Ohm's law"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Georg Ohm is known for Ohm's law.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00370",
+   "id": "static-gk-00369",
    "question": "NITI Aayog is best described as which of the following?",
    "options": [
-    "Head of the Union Government",
+    "Regulator of the insurance sector",
     "Policy think tank of the Government of India",
-    "Administered by the President through administrators",
-    "Regulator of the securities market"
+    "Head of the State Government",
+    "Constitutional head of the Republic"
    ],
    "answer": 1,
    "explanation": "NITI Aayog — Policy think tank of the Government of India.",
@@ -5566,28 +5551,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00371",
+   "id": "static-gk-00370",
    "question": "On which date is World Kindness Day observed?",
    "options": [
-    "25 January",
     "13 November",
-    "26 January",
-    "10 December"
+    "24 January",
+    "10 January",
+    "21 November"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World Kindness Day is observed on 13 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00372",
+   "id": "static-gk-00371",
    "question": "Where is the headquarters of Asian Infrastructure Investment Bank?",
    "options": [
-    "New Delhi",
-    "Geneva",
+    "Washington, D.C.",
+    "Vienna",
     "Beijing",
-    "Bengaluru"
+    "Dubai"
    ],
    "answer": 2,
    "explanation": "Asian Infrastructure Investment Bank is headquartered at Beijing.",
@@ -5596,13 +5581,28 @@
    "source": "generated"
   },
   {
+   "id": "static-gk-00372",
+   "question": "Thomas Cup is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Table Tennis",
+    "Badminton",
+    "Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Thomas Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
    "id": "static-gk-00373",
    "question": "Borlaug Award is associated with which of the following?",
    "options": [
     "Indian award in agricultural science",
-    "Indian award for peace, disarmament and development",
-    "Third highest peacetime gallantry award of India",
-    "Third highest military decoration of India"
+    "Indian award for research",
+    "Second highest civilian award of India",
+    "UNESCO award for popularisation of science"
    ],
    "answer": 0,
    "explanation": "Borlaug Award — Indian award in agricultural science.",
@@ -5614,10 +5614,10 @@
    "id": "static-gk-00374",
    "question": "First person to win two Nobel Prizes is associated with which of the following?",
    "options": [
-    "Yuri Gagarin",
+    "Trygve Lie",
     "Marie Curie",
     "Uruguay",
-    "Junko Tabei"
+    "Karnam Malleswari"
    ],
    "answer": 1,
    "explanation": "First person to win two Nobel Prizes — Marie Curie.",
@@ -5629,12 +5629,12 @@
    "id": "static-gk-00375",
    "question": "Which strait separates Africa from Europe?",
    "options": [
-    "Strait of Gibraltar",
-    "Bhutan",
-    "Asia",
-    "Belgium"
+    "Australia",
+    "Venice",
+    "New York",
+    "Strait of Gibraltar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -5642,15 +5642,15 @@
   },
   {
    "id": "static-gk-00376",
-   "question": "Which of the following is true about Peaty soil?",
+   "question": "Which of the following is true about Desert soil?",
    "options": [
-    "Found in hilly and forest regions",
-    "Formed by leaching in high rainfall areas",
-    "Most fertile soil, found in the northern plains",
-    "Formed in waterlogged areas with organic matter"
+    "Contains excess salt, found in dry coastal areas",
+    "Also called regur, ideal for cotton",
+    "Sandy soil of arid regions",
+    "Found in hilly and forest regions"
    ],
-   "answer": 3,
-   "explanation": "Peaty soil: Formed in waterlogged areas with organic matter.",
+   "answer": 2,
+   "explanation": "Desert soil: Sandy soil of arid regions.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -5659,12 +5659,12 @@
    "id": "static-gk-00377",
    "question": "Which Indian state is a major producer of Natural gas?",
    "options": [
-    "Madhya Pradesh",
     "Maharashtra",
+    "Andhra Pradesh",
     "Rajasthan",
-    "Jharkhand"
+    "Odisha"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Natural gas is produced in large quantities in Maharashtra.",
    "topic": "Minerals and States",
    "level": 3,
@@ -5674,10 +5674,10 @@
    "id": "static-gk-00378",
    "question": "Seshachalam Biosphere Reserve is located in which state?",
    "options": [
-    "Odisha",
+    "Tamil Nadu",
     "Andhra Pradesh",
-    "Assam",
-    "Andaman and Nicobar Islands"
+    "Madhya Pradesh",
+    "Odisha"
    ],
    "answer": 1,
    "explanation": "Seshachalam Biosphere Reserve is in Andhra Pradesh.",
@@ -5689,12 +5689,12 @@
    "id": "static-gk-00379",
    "question": "What is the capital of Mali?",
    "options": [
-    "Jerusalem",
-    "Paramaribo",
+    "Nassau",
     "Bamako",
-    "Pyongyang"
+    "Lome",
+    "Prague"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Mali is Bamako.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -5705,9 +5705,9 @@
    "question": "Which element has the chemical symbol Kr?",
    "options": [
     "Krypton",
-    "Chlorine",
-    "Iridium",
-    "Curium"
+    "Bohrium",
+    "Astatine",
+    "Copernicium"
    ],
    "answer": 0,
    "explanation": "Kr is the symbol of Krypton.",
@@ -5719,12 +5719,12 @@
    "id": "static-gk-00381",
    "question": "What is the capital of Nagaland?",
    "options": [
-    "Shillong",
     "Kohima",
-    "Itanagar",
-    "Gangtok"
+    "Shillong",
+    "Kolkata",
+    "Dispur"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Nagaland is Kohima.",
    "topic": "States and Capitals",
    "level": 1,
@@ -5732,15 +5732,15 @@
   },
   {
    "id": "static-gk-00382",
-   "question": "Leh is the capital of which Union Territory?",
+   "question": "New Delhi is the capital of which Union Territory?",
    "options": [
-    "Chandigarh",
-    "Dadra and Nagar Haveli and Daman and Diu",
+    "Delhi",
     "Ladakh",
-    "Puducherry"
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Andaman and Nicobar Islands"
    ],
-   "answer": 2,
-   "explanation": "Leh is the capital of Ladakh.",
+   "answer": 0,
+   "explanation": "New Delhi is the capital of Delhi.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -5749,12 +5749,12 @@
    "id": "static-gk-00383",
    "question": "Which of the following is the National Calendar of India?",
    "options": [
-    "Lion Capital of Ashoka",
-    "Indian Rupee",
     "Saka Calendar",
-    "Lotus"
+    "Ganges River Dolphin",
+    "Indian Rupee",
+    "Ganga"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The National Calendar of India is Saka Calendar.",
    "topic": "National Symbols",
    "level": 1,
@@ -5764,10 +5764,10 @@
    "id": "static-gk-00384",
    "question": "First woman to win a Nobel Prize in India is associated with which of the following?",
    "options": [
-    "Bombay and Thane",
-    "Reita Faria",
+    "Rakesh Sharma",
+    "Dr. Rajendra Prasad",
     "Mother Teresa",
-    "Pokhran"
+    "Karnam Malleswari"
    ],
    "answer": 2,
    "explanation": "First woman to win a Nobel Prize in India — Mother Teresa.",
@@ -5779,12 +5779,12 @@
    "id": "static-gk-00385",
    "question": "Ghoomar is a folk or classical dance form of which state?",
    "options": [
-    "Rajasthan",
-    "Maharashtra",
+    "Tamil Nadu",
     "Kerala",
-    "Punjab"
+    "Uttar Pradesh",
+    "Rajasthan"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ghoomar belongs to Rajasthan.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -5795,9 +5795,9 @@
    "question": "Khajuraho Dance Festival is a major festival of which state?",
    "options": [
     "Madhya Pradesh",
-    "Maharashtra",
-    "Nagaland",
-    "Arunachal Pradesh"
+    "Punjab",
+    "Odisha",
+    "Assam"
    ],
    "answer": 0,
    "explanation": "Khajuraho Dance Festival is celebrated mainly in Madhya Pradesh.",
@@ -5809,10 +5809,10 @@
    "id": "static-gk-00387",
    "question": "The river Krishna originates from which of the following?",
    "options": [
-    "Vindhya Range",
-    "Kudali",
+    "Pilibhit",
+    "Multai",
     "Mahabaleshwar",
-    "Ambutirtha"
+    "Amarkantak"
    ],
    "answer": 2,
    "explanation": "Krishna originates from Mahabaleshwar.",
@@ -5824,12 +5824,12 @@
    "id": "static-gk-00388",
    "question": "Indira Sagar Dam is built on which river?",
    "options": [
-    "Damodar",
+    "Ganga",
+    "Kaveri",
     "Narmada",
-    "Godavari",
-    "Kaveri"
+    "Sutlej"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Indira Sagar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 2,
@@ -5839,12 +5839,12 @@
    "id": "static-gk-00389",
    "question": "Neora Valley National Park is located in which state?",
    "options": [
-    "Uttarakhand",
-    "Madhya Pradesh",
     "West Bengal",
-    "Bihar"
+    "Rajasthan",
+    "Maharashtra",
+    "Assam"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Neora Valley National Park is located in West Bengal.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -5854,12 +5854,12 @@
    "id": "static-gk-00390",
    "question": "Chang La pass is located in which state or union territory?",
    "options": [
-    "Jammu and Kashmir",
-    "Maharashtra",
-    "Tamil Nadu",
-    "Ladakh"
+    "Arunachal Pradesh",
+    "Ladakh",
+    "Rajasthan",
+    "Uttarakhand"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Chang La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -5869,12 +5869,12 @@
    "id": "static-gk-00391",
    "question": "What is the SI unit of Luminous intensity?",
    "options": [
-    "Becquerel",
-    "Joule per Kelvin",
     "Candela",
-    "Lux"
+    "Volt",
+    "Pascal second",
+    "Second"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Luminous intensity is the Candela.",
    "topic": "SI Units",
    "level": 1,
@@ -5884,10 +5884,10 @@
    "id": "static-gk-00392",
    "question": "Which instrument is used to measure Distance travelled?",
    "options": [
-    "Cardiograph",
+    "Manometer",
     "Odometer",
-    "Telescope",
-    "Periscope"
+    "Seismograph",
+    "Odometer and Speedometer"
    ],
    "answer": 1,
    "explanation": "Odometer is used to measure Distance travelled.",
@@ -5899,12 +5899,12 @@
    "id": "static-gk-00393",
    "question": "Deficiency of which nutrient causes Tetany?",
    "options": [
-    "Vitamin E",
     "Potassium",
-    "Magnesium",
-    "Sodium"
+    "Vitamin B5",
+    "Sodium",
+    "Magnesium"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Deficiency of Magnesium causes Tetany.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -5914,10 +5914,10 @@
    "id": "static-gk-00394",
    "question": "Who is credited with Steam engine?",
    "options": [
-    "Joseph Priestley",
+    "Johannes Gutenberg",
     "James Watt",
     "George Cayley",
-    "Dmitri Mendeleev"
+    "James Young Simpson"
    ],
    "answer": 1,
    "explanation": "Steam engine — James Watt.",
@@ -5929,12 +5929,12 @@
    "id": "static-gk-00395",
    "question": "What is the chemical name of Baking powder?",
    "options": [
-    "Trichloromethane (CHCl3)",
+    "Sodium carbonate (Na2CO3)",
+    "Calcium hydroxide (Ca(OH)2)",
     "Sodium bicarbonate and tartaric acid",
-    "Copper sulphate (CuSO4.5H2O)",
-    "Ferrous sulphate (FeSO4.7H2O)"
+    "Calcium carbonate (CaCO3)"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Baking powder is Sodium bicarbonate and tartaric acid.",
    "topic": "Chemical Names",
    "level": 2,
@@ -5944,12 +5944,12 @@
    "id": "static-gk-00396",
    "question": "Which branch of science deals with Structure of the body?",
    "options": [
-    "Numismatics",
     "Anatomy",
-    "Entomology",
-    "Dermatology"
+    "Ornithology",
+    "Sericulture",
+    "Acoustics"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Anatomy deals with Structure of the body.",
    "topic": "Branches of Science",
    "level": 2,
@@ -5957,15 +5957,15 @@
   },
   {
    "id": "static-gk-00397",
-   "question": "Which planet or body is described as: Comet?",
+   "question": "Which planet or body is described as: Icy Solar System body that develops a glowing coma and tail near the Sun?",
    "options": [
-    "Saturn",
     "Comet",
     "Neptune",
-    "Ganymede"
+    "Mercury",
+    "Black hole"
    ],
-   "answer": 1,
-   "explanation": "Comet — Comet.",
+   "answer": 0,
+   "explanation": "Comet — Icy Solar System body that develops a glowing coma and tail near the Sun.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -5974,12 +5974,12 @@
    "id": "static-gk-00398",
    "question": "Charles Darwin is known for which of the following?",
    "options": [
-    "Plant physiology and radio waves",
     "Theory of evolution",
-    "Atomic theory",
-    "Phonograph and practical electric bulb"
+    "Molecular theory and Avogadro's law",
+    "Ornithology in India",
+    "Bose-Einstein statistics"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Charles Darwin is known for Theory of evolution.",
    "topic": "Scientists",
    "level": 2,
@@ -5989,12 +5989,12 @@
    "id": "static-gk-00399",
    "question": "Election Commission of India is best described as which of the following?",
    "options": [
-    "Local self-government in urban areas",
-    "Regulator of the insurance sector",
     "Supervises elections to Parliament and State legislatures",
-    "House of the People"
+    "Chief legal adviser to the Government of India",
+    "Regulator of the securities market",
+    "Head of the Union Government"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Election Commission of India — Supervises elections to Parliament and State legislatures.",
    "topic": "Institutions of India",
    "level": 2,
@@ -6005,9 +6005,9 @@
    "question": "On which date is Earth Day observed?",
    "options": [
     "22 April",
-    "10 January",
-    "4 July",
-    "22 December"
+    "20 May",
+    "26 November",
+    "22 March"
    ],
    "answer": 0,
    "explanation": "Earth Day is observed on 22 April.",
@@ -6019,12 +6019,12 @@
    "id": "static-gk-00401",
    "question": "Where is the headquarters of European Space Agency?",
    "options": [
+    "Brussels",
     "Paris",
-    "Bengaluru",
     "Geneva",
     "New York"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "European Space Agency is headquartered at Paris.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -6034,12 +6034,12 @@
    "id": "static-gk-00402",
    "question": "US Open is associated with which sport?",
    "options": [
-    "Multi-sport",
+    "Hockey",
     "Football",
-    "Cricket",
-    "Tennis"
+    "Tennis",
+    "Table Tennis"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "US Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -6049,12 +6049,12 @@
    "id": "static-gk-00403",
    "question": "Infosys Prize is associated with which of the following?",
    "options": [
-    "Performing arts award of India",
+    "Indian award in science and technology",
+    "Award for brave children in India",
     "Alternative Nobel Prize",
-    "Indian award for research",
-    "Indian award for peace, disarmament and development"
+    "Indian award for research"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Infosys Prize — Indian award for research.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -6064,12 +6064,12 @@
    "id": "static-gk-00404",
    "question": "First person to reach the North Pole by surface is associated with which of the following?",
    "options": [
-    "Wally Herbert",
+    "George Washington",
+    "Uruguay",
     "Edmund Hillary",
-    "Soviet Union",
-    "Athens"
+    "Wally Herbert"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First person to reach the North Pole by surface — Wally Herbert.",
    "topic": "First in the World",
    "level": 2,
@@ -6079,12 +6079,12 @@
    "id": "static-gk-00405",
    "question": "Which is the highest mountain peak in India?",
    "options": [
-    "Strait of Gibraltar",
     "Kanchenjunga",
-    "West Bengal",
-    "Belgium"
+    "Jaipur",
+    "Nile",
+    "Suez Canal"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -6092,15 +6092,15 @@
   },
   {
    "id": "static-gk-00406",
-   "question": "Which of the following is true about Mountain soil?",
+   "question": "Which of the following is true about Red soil?",
    "options": [
-    "Contains excess salt, found in dry coastal areas",
     "Formed by leaching in high rainfall areas",
-    "Also called regur, ideal for cotton",
-    "Found in hilly and forest regions"
+    "Contains excess salt, found in dry coastal areas",
+    "Formed from crystalline rocks, rich in iron",
+    "Most fertile soil, found in the northern plains"
    ],
-   "answer": 3,
-   "explanation": "Mountain soil: Found in hilly and forest regions.",
+   "answer": 2,
+   "explanation": "Red soil: Formed from crystalline rocks, rich in iron.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -6109,12 +6109,12 @@
    "id": "static-gk-00407",
    "question": "Which Indian state is a major producer of Lead and zinc?",
    "options": [
-    "Maharashtra",
-    "Rajasthan",
+    "Odisha",
     "Jharkhand",
-    "Karnataka"
+    "Madhya Pradesh",
+    "Rajasthan"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Lead and zinc is produced in large quantities in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
@@ -6124,12 +6124,12 @@
    "id": "static-gk-00408",
    "question": "Loktak Lake is located in which state?",
    "options": [
-    "Andhra Pradesh",
     "Manipur",
-    "Rajasthan",
-    "Madhya Pradesh and Chhattisgarh"
+    "Kerala and Tamil Nadu",
+    "Tamil Nadu",
+    "Assam"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Loktak Lake is in Manipur.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -6139,12 +6139,12 @@
    "id": "static-gk-00409",
    "question": "What is the capital of Vatican City?",
    "options": [
-    "Helsinki",
+    "Brussels",
+    "Zagreb",
     "Vatican City",
-    "Jerusalem",
-    "Victoria"
+    "Banjul"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Vatican City is Vatican City.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -6154,12 +6154,12 @@
    "id": "static-gk-00410",
    "question": "Which element has the chemical symbol Ta?",
    "options": [
-    "Palladium",
     "Tantalum",
-    "Copper",
-    "Californium"
+    "Chlorine",
+    "Bromine",
+    "Iron"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Ta is the symbol of Tantalum.",
    "topic": "Periodic Table",
    "level": 1,
@@ -6169,12 +6169,12 @@
    "id": "static-gk-00411",
    "question": "What is the capital of Haryana?",
    "options": [
-    "Hyderabad",
-    "Ranchi",
-    "Jaipur",
-    "Chandigarh"
+    "Chandigarh",
+    "Amaravati",
+    "Imphal",
+    "Gangtok"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Haryana is Chandigarh.",
    "topic": "States and Capitals",
    "level": 1,
@@ -6182,15 +6182,15 @@
   },
   {
    "id": "static-gk-00412",
-   "question": "Chandigarh is the capital of which Union Territory?",
+   "question": "Leh is the capital of which Union Territory?",
    "options": [
     "Dadra and Nagar Haveli and Daman and Diu",
-    "Chandigarh",
-    "Delhi",
-    "Andaman and Nicobar Islands"
+    "Andaman and Nicobar Islands",
+    "Ladakh",
+    "Chandigarh"
    ],
-   "answer": 1,
-   "explanation": "Chandigarh is the capital of Chandigarh.",
+   "answer": 2,
+   "explanation": "Leh is the capital of Ladakh.",
    "topic": "Union Territories",
    "level": 3,
    "source": "generated"
@@ -6199,12 +6199,12 @@
    "id": "static-gk-00413",
    "question": "Which of the following is the National Fruit of India?",
    "options": [
-    "Bengal Tiger",
+    "Ganges River Dolphin",
+    "Indian Peacock",
     "Mango",
-    "Lion Capital of Ashoka",
-    "Indian Rupee"
+    "Indian Elephant"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The National Fruit of India is Mango.",
    "topic": "National Symbols",
    "level": 1,
@@ -6214,12 +6214,12 @@
    "id": "static-gk-00414",
    "question": "First Indian Railway line started between is associated with which of the following?",
    "options": [
-    "Indira Gandhi",
-    "Karnam Malleswari",
     "Bombay and Thane",
-    "Sucheta Kripalani"
+    "Abhinav Bindra",
+    "G. V. Mavalankar",
+    "Pokhran"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First Indian Railway line started between — Bombay and Thane.",
    "topic": "First in India",
    "level": 2,
@@ -6229,12 +6229,12 @@
    "id": "static-gk-00415",
    "question": "Chakyar Koothu is a folk or classical dance form of which state?",
    "options": [
-    "Kerala",
-    "Jharkhand",
-    "Gujarat",
-    "Punjab"
+    "Assam",
+    "Himachal Pradesh",
+    "Tamil Nadu",
+    "Kerala"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Chakyar Koothu belongs to Kerala.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -6244,12 +6244,12 @@
    "id": "static-gk-00416",
    "question": "Hornbill Festival is a major festival of which state?",
    "options": [
-    "Odisha",
-    "Punjab",
-    "Nagaland",
-    "Arunachal Pradesh"
+    "Manipur",
+    "Tamil Nadu",
+    "Assam",
+    "Nagaland"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Hornbill Festival is celebrated mainly in Nagaland.",
    "topic": "Festivals of India",
    "level": 2,
@@ -6259,12 +6259,12 @@
    "id": "static-gk-00417",
    "question": "The river Betwa originates from which of the following?",
    "options": [
-    "Bokhar Chu",
-    "Mapchachungo",
     "Vindhya Range",
-    "Janapav Hill"
+    "Chota Nagpur Plateau",
+    "Talakaveri",
+    "Udaipur"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Betwa originates from Vindhya Range.",
    "topic": "Rivers of India",
    "level": 3,
@@ -6274,8 +6274,8 @@
    "id": "static-gk-00418",
    "question": "Sardar Sarovar Dam is built on which river?",
    "options": [
-    "Mahanadi",
-    "Chenab",
+    "Krishna",
+    "Damodar",
     "Kaveri",
     "Narmada"
    ],
@@ -6289,12 +6289,12 @@
    "id": "static-gk-00419",
    "question": "Simlipal National Park is located in which state?",
    "options": [
-    "Uttarakhand",
-    "Tamil Nadu",
+    "Madhya Pradesh",
     "Odisha",
-    "Rajasthan"
+    "Bihar",
+    "West Bengal"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Simlipal National Park is located in Odisha.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -6304,12 +6304,12 @@
    "id": "static-gk-00420",
    "question": "Mana Pass pass is located in which state or union territory?",
    "options": [
+    "Ladakh",
+    "Tamil Nadu",
     "Uttarakhand",
-    "Arunachal Pradesh",
-    "Maharashtra",
-    "Ladakh"
+    "Maharashtra"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Mana Pass is located in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -6319,12 +6319,12 @@
    "id": "static-gk-00421",
    "question": "What is the SI unit of Radioactivity?",
    "options": [
-    "Ampere",
-    "Weber",
     "Becquerel",
-    "Henry"
+    "Newton",
+    "Watt",
+    "Steradian"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Radioactivity is the Becquerel.",
    "topic": "SI Units",
    "level": 1,
@@ -6334,12 +6334,12 @@
    "id": "static-gk-00422",
    "question": "Which instrument is used to measure Distant objects?",
    "options": [
-    "Tachometer",
-    "Pyrometer",
-    "Telescope",
-    "Calorimeter"
+    "Hygroscope",
+    "Odometer",
+    "Voltmeter",
+    "Telescope"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Telescope is used to measure Distant objects.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -6349,12 +6349,12 @@
    "id": "static-gk-00423",
    "question": "Deficiency of which nutrient causes Dermatitis?",
    "options": [
-    "Magnesium",
-    "Vitamin D",
-    "Vitamin B5",
-    "Vitamin B7"
+    "Vitamin B7",
+    "Vitamin C",
+    "Vitamin B9",
+    "Vitamin B5"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -6364,9 +6364,9 @@
    "id": "static-gk-00424",
    "question": "Who is credited with Microscope?",
    "options": [
-    "Joseph Lister",
-    "James Watt",
-    "Tim Berners-Lee",
+    "Alexander Fleming",
+    "Niels Bohr",
+    "Marie Curie",
     "Antonie van Leeuwenhoek"
    ],
    "answer": 3,
@@ -6379,12 +6379,12 @@
    "id": "static-gk-00425",
    "question": "What is the chemical name of Blue vitriol?",
    "options": [
-    "Sodium sulphate (Na2SO4)",
-    "Potassium aluminium sulphate",
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
     "Copper sulphate (CuSO4.5H2O)",
-    "Acetylsalicylic acid"
+    "Magnesium sulphate (MgSO4.7H2O)",
+    "Sodium tetraborate (Na2B4O7.10H2O)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Blue vitriol is Copper sulphate (CuSO4.5H2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -6394,12 +6394,12 @@
    "id": "static-gk-00426",
    "question": "Which branch of science deals with Fungi?",
    "options": [
-    "Thermodynamics",
-    "Anatomy",
-    "Cardiology",
-    "Mycology"
+    "Dermatology",
+    "Optics",
+    "Mycology",
+    "Numismatics"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Mycology deals with Fungi.",
    "topic": "Branches of Science",
    "level": 2,
@@ -6407,15 +6407,15 @@
   },
   {
    "id": "static-gk-00427",
-   "question": "Which planet or body is described as: Jupiter?",
+   "question": "Which planet or body is described as: Largest moon in the Solar System, orbiting Jupiter?",
    "options": [
-    "Nebula",
-    "Saturn",
     "Titan",
-    "Ganymede"
+    "Black hole",
+    "Ganymede",
+    "Saturn"
    ],
-   "answer": 3,
-   "explanation": "Ganymede — Jupiter.",
+   "answer": 2,
+   "explanation": "Ganymede — Largest moon in the Solar System, orbiting Jupiter.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -6424,12 +6424,12 @@
    "id": "static-gk-00428",
    "question": "Daniel Bernoulli is known for which of the following?",
    "options": [
-    "Ionisation theory of stars",
-    "Theory of evolution",
-    "Wireless telegraphy",
-    "Kinetic theory of gases"
+    "Phonograph and practical electric bulb",
+    "Raman effect",
+    "Kinetic theory of gases",
+    "Plant physiology and radio waves"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Daniel Bernoulli is known for Kinetic theory of gases.",
    "topic": "Scientists",
    "level": 2,
@@ -6439,12 +6439,12 @@
    "id": "static-gk-00429",
    "question": "Municipality is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
-    "Head of the State Government",
     "Local self-government in urban areas",
-    "Local self-government at the village level"
+    "Audits government accounts",
+    "Recommends distribution of taxes between the Centre and States",
+    "Deputy to the Prime Minister in the policy think tank"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Municipality — Local self-government in urban areas.",
    "topic": "Institutions of India",
    "level": 2,
@@ -6454,12 +6454,12 @@
    "id": "static-gk-00430",
    "question": "On which date is World Polio Day observed?",
    "options": [
+    "18 April",
+    "3 March",
     "13 November",
-    "24 October",
-    "11 December",
-    "14 December"
+    "24 October"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Polio Day is observed on 24 October.",
    "topic": "Important Days",
    "level": 1,
@@ -6469,12 +6469,12 @@
    "id": "static-gk-00431",
    "question": "Where is the headquarters of International Criminal Court?",
    "options": [
+    "Mumbai",
     "The Hague",
-    "London",
-    "New York",
-    "Geneva"
+    "Vienna",
+    "Lyon"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "International Criminal Court is headquartered at The Hague.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -6484,12 +6484,12 @@
    "id": "static-gk-00432",
    "question": "Corbillon Cup is associated with which sport?",
    "options": [
+    "Cricket",
+    "Tennis",
     "Hockey",
-    "Badminton",
-    "Table Tennis",
-    "Cricket"
+    "Table Tennis"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Corbillon Cup is associated with Table Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -6499,12 +6499,12 @@
    "id": "static-gk-00433",
    "question": "Shanti Swarup Bhatnagar Prize is associated with which of the following?",
    "options": [
-    "Indian award in science and technology",
-    "Highest sporting honour of India",
-    "American award for music",
-    "Award for progress in spiritual matters"
+    "American award for journalism and letters",
+    "Performing arts award of India",
+    "Indian award in agricultural science",
+    "Indian award in science and technology"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Shanti Swarup Bhatnagar Prize — Indian award in science and technology.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -6514,12 +6514,12 @@
    "id": "static-gk-00434",
    "question": "First Indian woman to win an Olympic medal is associated with which of the following?",
    "options": [
-    "Sirimavo Bandaranaike",
-    "Karnam Malleswari",
-    "George Washington",
-    "Yuri Gagarin"
+    "Soviet Union",
+    "Yuri Gagarin",
+    "Valentina Tereshkova",
+    "Karnam Malleswari"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First Indian woman to win an Olympic medal — Karnam Malleswari.",
    "topic": "First in the World",
    "level": 2,
@@ -6529,12 +6529,12 @@
    "id": "static-gk-00435",
    "question": "Which Indian city is called the City of Nawabs?",
    "options": [
-    "Lake Baikal",
-    "Belgium",
+    "Majuli",
     "Lucknow",
-    "Nile"
+    "Antarctic Desert",
+    "La Paz"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -6542,15 +6542,15 @@
   },
   {
    "id": "static-gk-00436",
-   "question": "Which of the following is true about Laterite soil?",
+   "question": "Which of the following is true about Mountain soil?",
    "options": [
-    "Formed from crystalline rocks, rich in iron",
-    "Formed by leaching in high rainfall areas",
-    "Found in hilly and forest regions",
-    "Formed in waterlogged areas with organic matter"
+    "Most fertile soil, found in the northern plains",
+    "Formed in waterlogged areas with organic matter",
+    "Also called regur, ideal for cotton",
+    "Found in hilly and forest regions"
    ],
-   "answer": 1,
-   "explanation": "Laterite soil: Formed by leaching in high rainfall areas.",
+   "answer": 3,
+   "explanation": "Mountain soil: Found in hilly and forest regions.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -6559,9 +6559,9 @@
    "id": "static-gk-00437",
    "question": "Which Indian state is a major producer of Manganese?",
    "options": [
-    "Karnataka",
-    "Rajasthan",
+    "Assam",
     "Andhra Pradesh",
+    "Rajasthan",
     "Odisha"
    ],
    "answer": 3,
@@ -6574,12 +6574,12 @@
    "id": "static-gk-00438",
    "question": "Gulf of Mannar Biosphere Reserve is located in which state?",
    "options": [
-    "Jammu and Kashmir",
     "Rajasthan",
-    "Odisha",
-    "Tamil Nadu"
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Tamil Nadu, Kerala and Karnataka"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Gulf of Mannar Biosphere Reserve is in Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -6589,9 +6589,9 @@
    "id": "static-gk-00439",
    "question": "What is the capital of Honduras?",
    "options": [
-    "Lome",
-    "Doha",
-    "Abuja",
+    "Ljubljana",
+    "Port Vila",
+    "Algiers",
     "Tegucigalpa"
    ],
    "answer": 3,
@@ -6604,9 +6604,9 @@
    "id": "static-gk-00440",
    "question": "Which element has the chemical symbol Ni?",
    "options": [
-    "Vanadium",
-    "Curium",
-    "Copernicium",
+    "Lawrencium",
+    "Iron",
+    "Hafnium",
     "Nickel"
    ],
    "answer": 3,
@@ -6619,12 +6619,12 @@
    "id": "static-gk-00441",
    "question": "What is the capital of Maharashtra?",
    "options": [
-    "Mumbai",
-    "Ranchi",
-    "Gangtok",
-    "Kohima"
+    "Shillong",
+    "Bhopal",
+    "Bengaluru",
+    "Mumbai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Maharashtra is Mumbai.",
    "topic": "States and Capitals",
    "level": 1,
@@ -6632,15 +6632,15 @@
   },
   {
    "id": "static-gk-00442",
-   "question": "Ganga holds which of the following positions in India?",
+   "question": "Bengal Tiger holds which of the following positions in India?",
    "options": [
-    "National Flower",
+    "National Aquatic Animal",
+    "National Heritage Animal",
     "National Bird",
-    "National Calendar",
-    "National River"
+    "National Animal"
    ],
    "answer": 3,
-   "explanation": "Ganga is the National River of India.",
+   "explanation": "Bengal Tiger is the National Animal of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -6649,12 +6649,12 @@
    "id": "static-gk-00443",
    "question": "First Vice President of India is associated with which of the following?",
    "options": [
+    "Tenzing Norgay",
     "Dr. S. Radhakrishnan",
-    "Jawaharlal Nehru",
-    "Pokhran",
-    "Kiran Bedi"
+    "Lord Mountbatten",
+    "G. V. Mavalankar"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First Vice President of India — Dr. S. Radhakrishnan.",
    "topic": "First in India",
    "level": 2,
@@ -6664,12 +6664,12 @@
    "id": "static-gk-00444",
    "question": "Dumhal is a folk or classical dance form of which state?",
    "options": [
-    "Odisha",
-    "Andhra Pradesh",
-    "Kerala",
-    "Jammu and Kashmir"
+    "Jammu and Kashmir",
+    "Assam",
+    "Tamil Nadu",
+    "Punjab"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Dumhal belongs to Jammu and Kashmir.",
    "topic": "Folk Dances of India",
    "level": 2,
@@ -6679,12 +6679,12 @@
    "id": "static-gk-00445",
    "question": "Baisakhi is a major festival of which state?",
    "options": [
-    "Rajasthan",
+    "Ladakh",
+    "Gujarat",
     "Punjab",
-    "Maharashtra",
-    "West Bengal"
+    "Maharashtra"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Baisakhi is celebrated mainly in Punjab.",
    "topic": "Festivals of India",
    "level": 2,
@@ -6695,9 +6695,9 @@
    "question": "The river Brahmaputra originates from which of the following?",
    "options": [
     "Angsi Glacier",
-    "Varusanadu Hills",
-    "Ambutirtha",
-    "Nandi Hills"
+    "Baralacha La",
+    "Kudali",
+    "Chamba"
    ],
    "answer": 0,
    "explanation": "Brahmaputra originates from Angsi Glacier.",
@@ -6709,10 +6709,10 @@
    "id": "static-gk-00447",
    "question": "Salal Dam is built on which river?",
    "options": [
-    "Sutlej",
-    "Narmada",
+    "Mahanadi",
+    "Rihand",
     "Chenab",
-    "Bhavani"
+    "Godavari"
    ],
    "answer": 2,
    "explanation": "Salal Dam is built on the Chenab.",
@@ -6724,12 +6724,12 @@
    "id": "static-gk-00448",
    "question": "Kanger Valley National Park is located in which state?",
    "options": [
-    "Karnataka",
-    "Assam",
     "Chhattisgarh",
-    "Tamil Nadu"
+    "Karnataka",
+    "Madhya Pradesh",
+    "Jammu and Kashmir"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Kanger Valley National Park is located in Chhattisgarh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -6739,12 +6739,12 @@
    "id": "static-gk-00449",
    "question": "Haldighati Pass pass is located in which state or union territory?",
    "options": [
-    "Rajasthan",
-    "Maharashtra",
     "Jammu and Kashmir",
-    "Uttarakhand"
+    "Maharashtra",
+    "Uttarakhand",
+    "Rajasthan"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Haldighati Pass is located in Rajasthan.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -6754,12 +6754,12 @@
    "id": "static-gk-00450",
    "question": "What is the SI unit of Time?",
    "options": [
+    "Volt",
     "Second",
-    "Radian",
-    "Lux",
-    "Steradian"
+    "Joule",
+    "Henry"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Time is the Second.",
    "topic": "SI Units",
    "level": 1,
@@ -6769,12 +6769,12 @@
    "id": "static-gk-00451",
    "question": "Which instrument is used to measure Ionising radiation?",
    "options": [
-    "Potometer",
+    "Odometer and Speedometer",
+    "Transducer",
     "Geiger counter",
-    "Hygroscope",
-    "Polygraph"
+    "Fathometer"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geiger counter is used to measure Ionising radiation.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -6784,10 +6784,10 @@
    "id": "static-gk-00452",
    "question": "Deficiency of which nutrient causes Muscle weakness?",
    "options": [
-    "Vitamin E",
+    "Zinc",
     "Potassium",
-    "Vitamin B5",
-    "Copper"
+    "Vitamin D",
+    "Vitamin B1"
    ],
    "answer": 1,
    "explanation": "Deficiency of Potassium causes Muscle weakness.",
@@ -6799,12 +6799,12 @@
    "id": "static-gk-00453",
    "question": "Who is credited with Electromagnetic induction?",
    "options": [
-    "Charles Babbage",
-    "James Chadwick",
-    "Henry Cavendish",
-    "Michael Faraday"
+    "Edward Jenner",
+    "Michael Faraday",
+    "Karl Landsteiner",
+    "Gregor Mendel"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Electromagnetic induction — Michael Faraday.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -6814,12 +6814,12 @@
    "id": "static-gk-00454",
    "question": "What is the chemical name of Magnesia?",
    "options": [
+    "Acetylsalicylic acid",
     "Trinitrotoluene",
-    "Magnesium oxide (MgO)",
-    "Acetic acid (CH3COOH)",
-    "Hydrated magnesium silicate"
+    "Sodium carbonate (Na2CO3)",
+    "Magnesium oxide (MgO)"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Magnesia is Magnesium oxide (MgO).",
    "topic": "Chemical Names",
    "level": 2,
@@ -6829,12 +6829,12 @@
    "id": "static-gk-00455",
    "question": "Which branch of science deals with Solid Earth and its rocks?",
    "options": [
-    "Neurology",
-    "Paediatrics",
-    "Nuclear physics",
-    "Geology"
+    "Oceanography",
+    "Meteorology",
+    "Geology",
+    "Biology"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Geology deals with Solid Earth and its rocks.",
    "topic": "Branches of Science",
    "level": 2,
@@ -6842,15 +6842,15 @@
   },
   {
    "id": "static-gk-00456",
-   "question": "Which planet or body is described as: Andromeda?",
+   "question": "Which planet or body is described as: Nearest large spiral galaxy to the Milky Way?",
    "options": [
-    "Olympus Mons",
-    "Halley's Comet",
-    "Asteroid",
-    "Andromeda"
+    "Uranus",
+    "Saturn",
+    "Andromeda",
+    "Earth"
    ],
-   "answer": 3,
-   "explanation": "Andromeda — Andromeda.",
+   "answer": 2,
+   "explanation": "Andromeda — Nearest large spiral galaxy to the Milky Way.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -6859,12 +6859,12 @@
    "id": "static-gk-00457",
    "question": "Niels Bohr is known for which of the following?",
    "options": [
-    "Improvements to the steam engine",
-    "First powered aeroplane flight",
-    "Missile and space launch technology",
-    "Atomic model"
+    "Periodic table of elements",
+    "Nuclear model of the atom",
+    "Atomic model",
+    "Laws of falling bodies and telescope studies"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Niels Bohr is known for Atomic model.",
    "topic": "Scientists",
    "level": 2,
@@ -6874,12 +6874,12 @@
    "id": "static-gk-00458",
    "question": "Prime Minister of India is best described as which of the following?",
    "options": [
+    "Chief legal adviser to the Government of India",
     "Head of the Union Government",
-    "Council of States, permanent house",
-    "House of the People",
-    "Deputy to the Prime Minister in the policy think tank"
+    "Recruits civil servants for the Union",
+    "Local self-government at the village level"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Prime Minister of India — Head of the Union Government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -6889,12 +6889,12 @@
    "id": "static-gk-00459",
    "question": "On which date is National Sports Day (India) observed?",
    "options": [
-    "2 December",
+    "13 November",
+    "8 May",
     "29 August",
-    "29 September",
-    "8 November"
+    "13 February"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "National Sports Day (India) is observed on 29 August.",
    "topic": "Important Days",
    "level": 1,
@@ -6904,12 +6904,12 @@
    "id": "static-gk-00460",
    "question": "Where is the headquarters of OECD?",
    "options": [
+    "Brussels",
+    "Washington, D.C.",
     "Paris",
-    "The Hague",
-    "Cologny",
-    "Lausanne"
+    "Vienna"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "OECD is headquartered at Paris.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -6919,12 +6919,12 @@
    "id": "static-gk-00461",
    "question": "Beighton Cup is associated with which sport?",
    "options": [
-    "Football",
-    "Badminton",
+    "Table Tennis",
     "Cricket",
-    "Hockey"
+    "Hockey",
+    "Football"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Beighton Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -6934,12 +6934,12 @@
    "id": "static-gk-00462",
    "question": "Param Vir Chakra is associated with which of the following?",
    "options": [
-    "Third highest peacetime gallantry award of India",
-    "Lifetime achievement in Indian sports",
-    "Performing arts award of India",
-    "Highest military decoration of India"
+    "Indian award in science and technology",
+    "Highest military decoration of India",
+    "Coaching excellence in Indian sports",
+    "British award for fiction"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Param Vir Chakra — Highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -6949,12 +6949,12 @@
    "id": "static-gk-00463",
    "question": "First person to reach the South Pole is associated with which of the following?",
    "options": [
-    "Valentina Tereshkova",
-    "Greece",
     "Roald Amundsen",
-    "Chamonix"
+    "Joshua Slocum",
+    "England",
+    "Edmund Hillary"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First person to reach the South Pole — Roald Amundsen.",
    "topic": "First in the World",
    "level": 2,
@@ -6964,12 +6964,12 @@
    "id": "static-gk-00464",
    "question": "Which is the deepest lake in the world?",
    "options": [
+    "Beijing",
     "Lake Baikal",
-    "Uttar Pradesh",
-    "Canada",
-    "Tropic of Cancer"
+    "Palk Strait",
+    "Majuli"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -6977,15 +6977,15 @@
   },
   {
    "id": "static-gk-00465",
-   "question": "Which of the following is true about Black soil?",
+   "question": "Which of the following is true about Peaty soil?",
    "options": [
     "Also called regur, ideal for cotton",
-    "Formed by leaching in high rainfall areas",
-    "Formed from crystalline rocks, rich in iron",
-    "Sandy soil of arid regions"
+    "Formed in waterlogged areas with organic matter",
+    "Sandy soil of arid regions",
+    "Formed by leaching in high rainfall areas"
    ],
-   "answer": 0,
-   "explanation": "Black soil: Also called regur, ideal for cotton.",
+   "answer": 1,
+   "explanation": "Peaty soil: Formed in waterlogged areas with organic matter.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -6994,12 +6994,12 @@
    "id": "static-gk-00466",
    "question": "Which Indian state is a major producer of Barytes?",
    "options": [
-    "Karnataka",
-    "Rajasthan",
+    "Assam",
     "Andhra Pradesh",
-    "Jharkhand"
+    "Rajasthan",
+    "Maharashtra"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Barytes is produced in large quantities in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
@@ -7009,12 +7009,12 @@
    "id": "static-gk-00467",
    "question": "Chilika Lake is located in which state?",
    "options": [
-    "Tamil Nadu, Kerala and Karnataka",
-    "Rajasthan",
+    "Andhra Pradesh",
     "Odisha",
-    "Sikkim"
+    "Kerala and Tamil Nadu",
+    "Assam"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Chilika Lake is in Odisha.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -7024,12 +7024,12 @@
    "id": "static-gk-00468",
    "question": "What is the capital of Egypt?",
    "options": [
-    "Beijing",
-    "Nouakchott",
+    "Tallinn",
     "Cairo",
-    "Reykjavik"
+    "Bridgetown",
+    "Warsaw"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Egypt is Cairo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -7039,12 +7039,12 @@
    "id": "static-gk-00469",
    "question": "Which element has the chemical symbol Fl?",
    "options": [
-    "Francium",
     "Flerovium",
-    "Fermium",
-    "Tellurium"
+    "Sodium",
+    "Calcium",
+    "Rhodium"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Fl is the symbol of Flerovium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -7054,12 +7054,12 @@
    "id": "static-gk-00470",
    "question": "What is the capital of Arunachal Pradesh?",
    "options": [
-    "Itanagar",
-    "Bhubaneswar",
-    "Shimla",
-    "Dehradun"
+    "Lucknow",
+    "Gangtok",
+    "Ranchi",
+    "Itanagar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Arunachal Pradesh is Itanagar.",
    "topic": "States and Capitals",
    "level": 1,
@@ -7067,15 +7067,15 @@
   },
   {
    "id": "static-gk-00471",
-   "question": "King Cobra holds which of the following positions in India?",
+   "question": "Saka Calendar holds which of the following positions in India?",
    "options": [
-    "National Reptile",
+    "National Flower",
+    "National Bird",
     "National Heritage Animal",
-    "National Anthem",
-    "National Flower"
+    "National Calendar"
    ],
-   "answer": 0,
-   "explanation": "King Cobra is the National Reptile of India.",
+   "answer": 3,
+   "explanation": "Saka Calendar is the National Calendar of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -7084,12 +7084,12 @@
    "id": "static-gk-00472",
    "question": "First Indian to travel to space is associated with which of the following?",
    "options": [
-    "Reita Faria",
-    "Mahesh Bhupathi",
-    "Mother Teresa",
-    "Rakesh Sharma"
+    "Jawaharlal Nehru",
+    "Rakesh Sharma",
+    "Pokhran",
+    "H. J. Kania"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian to travel to space — Rakesh Sharma.",
    "topic": "First in India",
    "level": 2,
@@ -7099,10 +7099,10 @@
    "id": "static-gk-00473",
    "question": "Padayani is a folk or classical dance form of which state?",
    "options": [
-    "Odisha",
-    "Uttar Pradesh",
+    "Meghalaya",
+    "Punjab",
     "Kerala",
-    "Manipur"
+    "Tamil Nadu"
    ],
    "answer": 2,
    "explanation": "Padayani belongs to Kerala.",
@@ -7114,10 +7114,10 @@
    "id": "static-gk-00474",
    "question": "Bihu is a major festival of which state?",
    "options": [
-    "Bihar",
     "Arunachal Pradesh",
+    "Odisha",
     "Assam",
-    "Maharashtra"
+    "Gujarat"
    ],
    "answer": 2,
    "explanation": "Bihu is celebrated mainly in Assam.",
@@ -7129,12 +7129,12 @@
    "id": "static-gk-00475",
    "question": "The river Narmada originates from which of the following?",
    "options": [
-    "Kudali",
-    "Chota Nagpur Plateau",
-    "Mahabaleshwar",
-    "Amarkantak"
+    "Nandi Hills",
+    "Amarkantak",
+    "Varusanadu Hills",
+    "Baralacha La"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Narmada originates from Amarkantak.",
    "topic": "Rivers of India",
    "level": 3,
@@ -7144,12 +7144,12 @@
    "id": "static-gk-00476",
    "question": "Baglihar Dam is built on which river?",
    "options": [
-    "Narmada",
+    "Godavari",
+    "Bhavani",
     "Chenab",
-    "Koyna",
-    "Periyar"
+    "Rihand"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Baglihar Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 2,
@@ -7159,12 +7159,12 @@
    "id": "static-gk-00477",
    "question": "Kanha Tiger Reserve is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "Uttar Pradesh",
-    "Assam",
-    "Haryana"
+    "Himachal Pradesh",
+    "Tamil Nadu",
+    "Rajasthan",
+    "Madhya Pradesh"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kanha Tiger Reserve is located in Madhya Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -7175,11 +7175,11 @@
    "question": "Baralacha La pass is located in which state or union territory?",
    "options": [
     "Jammu and Kashmir",
+    "Maharashtra",
     "Arunachal Pradesh",
-    "Himachal Pradesh",
-    "Ladakh"
+    "Himachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Baralacha La is located in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -7189,12 +7189,12 @@
    "id": "static-gk-00479",
    "question": "What is the SI unit of Force?",
    "options": [
-    "Joule per Kelvin",
-    "Farad",
-    "Candela",
-    "Newton"
+    "Katal",
+    "Newton",
+    "Ohm",
+    "Candela"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Force is the Newton.",
    "topic": "SI Units",
    "level": 1,
@@ -7204,12 +7204,12 @@
    "id": "static-gk-00480",
    "question": "Which instrument is used to measure Humidity?",
    "options": [
-    "Manometer",
-    "Stethoscope",
     "Spherometer",
-    "Hygrometer"
+    "Hygrometer",
+    "Microscope",
+    "Transducer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Hygrometer is used to measure Humidity.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -7220,11 +7220,11 @@
    "question": "Deficiency of which nutrient causes Anaemia and bone disorders?",
    "options": [
     "Iron",
-    "Vitamin B2",
-    "Vitamin C",
-    "Copper"
+    "Copper",
+    "Vitamin K and Protein",
+    "Phosphorus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -7234,12 +7234,12 @@
    "id": "static-gk-00482",
    "question": "Who is credited with Quantum theory?",
    "options": [
-    "Max Planck",
-    "Dmitri Mendeleev",
-    "Karl Landsteiner",
-    "Watson and Crick"
+    "Joseph Lister",
+    "John Logie Baird",
+    "Edward Jenner",
+    "Max Planck"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Quantum theory — Max Planck.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -7249,12 +7249,12 @@
    "id": "static-gk-00483",
    "question": "What is the chemical name of Washing soda?",
    "options": [
+    "Deuterium oxide (D2O)",
+    "Sodium carbonate (Na2CO3)",
     "Potassium hydroxide (KOH)",
-    "Calcium hydroxide (Ca(OH)2)",
-    "Ethanol (C2H5OH)",
-    "Sodium carbonate (Na2CO3)"
+    "Sulphuric acid (H2SO4)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Washing soda is Sodium carbonate (Na2CO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -7264,12 +7264,12 @@
    "id": "static-gk-00484",
    "question": "Which branch of science deals with Radiant energy in medicine?",
    "options": [
-    "Radiology",
-    "Dermatology",
-    "Optics",
-    "Acoustics"
+    "Astrophysics",
+    "Horticulture",
+    "Numismatics",
+    "Radiology"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Radiology deals with Radiant energy in medicine.",
    "topic": "Branches of Science",
    "level": 2,
@@ -7277,15 +7277,15 @@
   },
   {
    "id": "static-gk-00485",
-   "question": "Which planet or body is described as: Jupiter?",
+   "question": "Which planet or body is described as: Icy moon of Jupiter with a subsurface ocean?",
    "options": [
-    "Europa",
-    "Ganymede",
-    "Black hole",
-    "Supernova"
+    "Jupiter",
+    "Mars",
+    "Saturn",
+    "Europa"
    ],
-   "answer": 0,
-   "explanation": "Europa — Jupiter.",
+   "answer": 3,
+   "explanation": "Europa — Icy moon of Jupiter with a subsurface ocean.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -7294,12 +7294,12 @@
    "id": "static-gk-00486",
    "question": "Hargobind Khorana is known for which of the following?",
    "options": [
-    "Synthesis of nucleic acids",
-    "Phonograph and practical electric bulb",
-    "Raman effect",
-    "Bose-Einstein statistics"
+    "Quantum theory",
+    "Number theory",
+    "Plant physiology and radio waves",
+    "Synthesis of nucleic acids"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Hargobind Khorana is known for Synthesis of nucleic acids.",
    "topic": "Scientists",
    "level": 2,
@@ -7309,12 +7309,12 @@
    "id": "static-gk-00487",
    "question": "Comptroller and Auditor General is best described as which of the following?",
    "options": [
-    "Regulator of the insurance sector",
-    "Constitutional head of a State",
-    "Supervises elections to Parliament and State legislatures",
-    "Audits government accounts"
+    "Central bank and monetary authority",
+    "Audits government accounts",
+    "Second highest law officer of the Union",
+    "Supervises elections to Parliament and State legislatures"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Comptroller and Auditor General — Audits government accounts.",
    "topic": "Institutions of India",
    "level": 2,
@@ -7324,10 +7324,10 @@
    "id": "static-gk-00488",
    "question": "On which date is World Mental Health Day observed?",
    "options": [
-    "8 May",
-    "29 August",
+    "9 December",
+    "21 November",
     "10 October",
-    "23 April"
+    "11 July"
    ],
    "answer": 2,
    "explanation": "World Mental Health Day is observed on 10 October.",
@@ -7339,12 +7339,12 @@
    "id": "static-gk-00489",
    "question": "Where is the headquarters of FIFA?",
    "options": [
+    "Beijing",
+    "Zurich",
     "Geneva",
-    "Rome",
-    "Shanghai",
-    "Zurich"
+    "Vienna"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "FIFA is headquartered at Zurich.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -7354,12 +7354,12 @@
    "id": "static-gk-00490",
    "question": "French Open is associated with which sport?",
    "options": [
+    "Tennis",
     "Cricket",
-    "Badminton",
-    "Multi-sport",
-    "Tennis"
+    "Football",
+    "Hockey"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "French Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -7369,12 +7369,12 @@
    "id": "static-gk-00491",
    "question": "Maha Vir Chakra is associated with which of the following?",
    "options": [
-    "British award for fiction",
-    "Third highest peacetime gallantry award of India",
-    "Second highest military decoration of India",
-    "Indian award for research"
+    "Alternative Nobel Prize",
+    "Second highest peacetime gallantry award of India",
+    "Indian literary award",
+    "Second highest military decoration of India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Maha Vir Chakra — Second highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -7384,12 +7384,12 @@
    "id": "static-gk-00492",
    "question": "First Asian to win a Nobel Prize is associated with which of the following?",
    "options": [
-    "Valentina Tereshkova",
-    "Roger Bannister",
+    "Trygve Lie",
+    "Rabindranath Tagore",
     "England",
-    "Rabindranath Tagore"
+    "Soviet Union"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Asian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in the World",
    "level": 2,
@@ -7399,12 +7399,12 @@
    "id": "static-gk-00493",
    "question": "Which is the highest peak in the Himalayan range in India?",
    "options": [
-    "Jamshedpur",
     "Kanchenjunga",
-    "South China Sea",
-    "Punjab"
+    "Equator",
+    "Nile",
+    "Arunachal Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -7414,12 +7414,12 @@
    "id": "static-gk-00494",
    "question": "Which of the following is true about Saline soil?",
    "options": [
-    "Contains excess salt, found in dry coastal areas",
     "Sandy soil of arid regions",
-    "Formed by leaching in high rainfall areas",
-    "Found in hilly and forest regions"
+    "Formed from crystalline rocks, rich in iron",
+    "Found in hilly and forest regions",
+    "Contains excess salt, found in dry coastal areas"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Saline soil: Contains excess salt, found in dry coastal areas.",
    "topic": "Soils of India",
    "level": 3,
@@ -7429,12 +7429,12 @@
    "id": "static-gk-00495",
    "question": "Which Indian state is a major producer of Graphite?",
    "options": [
-    "Jharkhand",
-    "Odisha",
+    "Karnataka",
     "Rajasthan",
-    "Madhya Pradesh"
+    "Madhya Pradesh",
+    "Odisha"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Graphite is produced in large quantities in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
@@ -7444,12 +7444,12 @@
    "id": "static-gk-00496",
    "question": "Keoladeo Ghana is located in which state?",
    "options": [
-    "Jammu and Kashmir",
+    "Tamil Nadu, Kerala and Karnataka",
+    "Assam",
     "Rajasthan",
-    "Andaman and Nicobar Islands",
-    "Kerala and Tamil Nadu"
+    "Sikkim"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Keoladeo Ghana is in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
@@ -7459,12 +7459,12 @@
    "id": "static-gk-00497",
    "question": "What is the capital of Hungary?",
    "options": [
-    "San Marino",
-    "Budapest",
-    "Port of Spain",
-    "New Delhi"
+    "Tehran",
+    "Rome",
+    "Skopje",
+    "Budapest"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Hungary is Budapest.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -7474,12 +7474,12 @@
    "id": "static-gk-00498",
    "question": "Which element has the chemical symbol Mg?",
    "options": [
-    "Magnesium",
-    "Nickel",
-    "Vanadium",
-    "Oganesson"
+    "Cadmium",
+    "Flerovium",
+    "Lead",
+    "Magnesium"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Mg is the symbol of Magnesium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -7489,12 +7489,12 @@
    "id": "static-gk-00499",
    "question": "What is the capital of Andhra Pradesh?",
    "options": [
+    "Agartala",
     "Shillong",
-    "Amaravati",
-    "Chennai",
-    "Bhubaneswar"
+    "Bhopal",
+    "Amaravati"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Andhra Pradesh is Amaravati.",
    "topic": "States and Capitals",
    "level": 1,
@@ -7502,15 +7502,15 @@
   },
   {
    "id": "static-gk-00500",
-   "question": "Saka Calendar holds which of the following positions in India?",
+   "question": "King Cobra holds which of the following positions in India?",
    "options": [
+    "National Calendar",
     "National Currency",
-    "National Anthem",
-    "National Aquatic Animal",
-    "National Calendar"
+    "National Reptile",
+    "National Aquatic Animal"
    ],
-   "answer": 3,
-   "explanation": "Saka Calendar is the National Calendar of India.",
+   "answer": 2,
+   "explanation": "King Cobra is the National Reptile of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -7519,12 +7519,12 @@
    "id": "static-gk-00501",
    "question": "First Speaker of the Lok Sabha is associated with which of the following?",
    "options": [
-    "Bombay and Thane",
-    "Karnam Malleswari",
-    "Dr. Rajendra Prasad",
-    "G. V. Mavalankar"
+    "Tenzing Norgay",
+    "Pokhran",
+    "G. V. Mavalankar",
+    "Bombay and Thane"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First Speaker of the Lok Sabha — G. V. Mavalankar.",
    "topic": "First in India",
    "level": 2,
@@ -7534,10 +7534,10 @@
    "id": "static-gk-00502",
    "question": "Bihu is a folk or classical dance form of which state?",
    "options": [
-    "Punjab",
-    "Himachal Pradesh",
+    "Kerala",
+    "Uttar Pradesh",
     "Assam",
-    "Kerala"
+    "Manipur"
    ],
    "answer": 2,
    "explanation": "Bihu belongs to Assam.",
@@ -7549,12 +7549,12 @@
    "id": "static-gk-00503",
    "question": "Karam is a major festival of which state?",
    "options": [
-    "Rajasthan",
-    "Madhya Pradesh",
     "Jharkhand",
-    "Arunachal Pradesh"
+    "Madhya Pradesh",
+    "Arunachal Pradesh",
+    "Assam"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Karam is celebrated mainly in Jharkhand.",
    "topic": "Festivals of India",
    "level": 2,
@@ -7564,12 +7564,12 @@
    "id": "static-gk-00504",
    "question": "The river Jhelum originates from which of the following?",
    "options": [
-    "Vindhya Range",
-    "Mapchachungo",
-    "Gangotri Glacier",
-    "Verinag"
+    "Sihawa",
+    "Ambutirtha",
+    "Verinag",
+    "Vindhya Range"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Jhelum originates from Verinag.",
    "topic": "Rivers of India",
    "level": 3,
@@ -7579,12 +7579,12 @@
    "id": "static-gk-00505",
    "question": "Mettur Dam is built on which river?",
    "options": [
-    "Krishna",
-    "Narmada",
-    "Bhavani",
-    "Kaveri"
+    "Ganga",
+    "Rihand",
+    "Kaveri",
+    "Koyna"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Mettur Dam is built on the Kaveri.",
    "topic": "Dams of India",
    "level": 2,
@@ -7594,10 +7594,10 @@
    "id": "static-gk-00506",
    "question": "Guru Ghasidas National Park is located in which state?",
    "options": [
-    "Jammu and Kashmir",
-    "Madhya Pradesh",
+    "Maharashtra",
+    "Nagaland",
     "Chhattisgarh",
-    "Meghalaya"
+    "Karnataka"
    ],
    "answer": 2,
    "explanation": "Guru Ghasidas National Park is located in Chhattisgarh.",
@@ -7609,12 +7609,12 @@
    "id": "static-gk-00507",
    "question": "Pangsau Pass pass is located in which state or union territory?",
    "options": [
-    "Jammu and Kashmir",
+    "Arunachal Pradesh",
     "Sikkim",
     "Tamil Nadu",
-    "Arunachal Pradesh"
+    "Ladakh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Pangsau Pass is located in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -7624,9 +7624,9 @@
    "id": "static-gk-00508",
    "question": "What is the SI unit of Electrical resistance?",
    "options": [
-    "Becquerel",
-    "Weber",
-    "Metre",
+    "Volt",
+    "Lumen",
+    "Mole",
     "Ohm"
    ],
    "answer": 3,
@@ -7639,12 +7639,12 @@
    "id": "static-gk-00509",
    "question": "Which instrument is used to measure Magnified view of tiny objects?",
    "options": [
-    "Fathometer",
-    "Kymograph",
-    "Potometer",
-    "Microscope"
+    "Crescograph",
+    "Microscope",
+    "Pyrometer",
+    "Calorimeter"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Microscope is used to measure Magnified view of tiny objects.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -7655,9 +7655,9 @@
    "question": "Deficiency of which nutrient causes Scurvy?",
    "options": [
     "Vitamin C",
-    "Vitamin B7",
-    "Copper",
-    "Vitamin B2"
+    "Vitamin B12",
+    "Vitamin A",
+    "Vitamin B6"
    ],
    "answer": 0,
    "explanation": "Deficiency of Vitamin C causes Scurvy.",
@@ -7669,12 +7669,12 @@
    "id": "static-gk-00511",
    "question": "Who is credited with Oxygen?",
    "options": [
-    "Joseph Priestley",
-    "Michael Faraday",
-    "Edward Jenner",
-    "Marie Curie"
+    "Daniel Rutherford",
+    "Tim Berners-Lee",
+    "Dmitri Mendeleev",
+    "Joseph Priestley"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Oxygen — Joseph Priestley.",
    "topic": "Inventions and Discoveries",
    "level": 2,
@@ -7684,12 +7684,12 @@
    "id": "static-gk-00512",
    "question": "What is the chemical name of Bleaching powder?",
    "options": [
-    "Potassium nitrate (KNO3)",
-    "Aqueous formaldehyde (HCHO)",
-    "Trinitrotoluene",
-    "Calcium oxychloride (CaOCl2)"
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Calcium oxychloride (CaOCl2)",
+    "Potassium aluminium sulphate",
+    "Acetylsalicylic acid"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Bleaching powder is Calcium oxychloride (CaOCl2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -7700,9 +7700,9 @@
    "question": "Which branch of science deals with Coins?",
    "options": [
     "Numismatics",
-    "Sericulture",
+    "Pisciculture",
     "Ecology",
-    "Microbiology"
+    "Electromagnetism"
    ],
    "answer": 0,
    "explanation": "Numismatics deals with Coins.",
@@ -7712,15 +7712,15 @@
   },
   {
    "id": "static-gk-00514",
-   "question": "Which planet or body is described as: Light year?",
+   "question": "Which planet or body is described as: Unit of astronomical distance equal to light travel in one year?",
    "options": [
     "Light year",
+    "Earth",
     "Mercury",
-    "Neptune",
-    "Earth"
+    "Asteroid"
    ],
    "answer": 0,
-   "explanation": "Light year — Light year.",
+   "explanation": "Light year — Unit of astronomical distance equal to light travel in one year.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -7730,9 +7730,9 @@
    "question": "Jagadish Chandra Bose is known for which of the following?",
    "options": [
     "Plant physiology and radio waves",
-    "Ornithology in India",
+    "Genetic code",
     "Bacteriology and tuberculosis bacillus",
-    "Electromagnetic induction"
+    "Indian space programme"
    ],
    "answer": 0,
    "explanation": "Jagadish Chandra Bose is known for Plant physiology and radio waves.",
@@ -7744,9 +7744,9 @@
    "id": "static-gk-00516",
    "question": "Solicitor General of India is best described as which of the following?",
    "options": [
-    "Local self-government in urban areas",
-    "Head of the State Government",
-    "Constitutional head of the Republic",
+    "Chief legal adviser to the Government of India",
+    "Administered by the President through administrators",
+    "Apex judicial body of India",
     "Second highest law officer of the Union"
    ],
    "answer": 3,
@@ -7759,12 +7759,12 @@
    "id": "static-gk-00517",
    "question": "On which date is World Habitat Day observed?",
    "options": [
+    "9 August",
+    "8 March",
     "first Monday of October",
-    "15 September",
-    "31 May",
-    "1 November"
+    "24 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Habitat Day is observed on first Monday of October.",
    "topic": "Important Days",
    "level": 1,
@@ -7774,12 +7774,12 @@
    "id": "static-gk-00518",
    "question": "Where is the headquarters of World Anti-Doping Agency?",
    "options": [
-    "Shanghai",
-    "New York",
     "Montreal",
-    "Bengaluru"
+    "Nairobi",
+    "Geneva",
+    "Jakarta"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World Anti-Doping Agency is headquartered at Montreal.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -7789,12 +7789,12 @@
    "id": "static-gk-00519",
    "question": "Sangeet Natak Akademi Award is associated with which of the following?",
    "options": [
-    "Second highest peacetime gallantry award of India",
-    "Performing arts award of India",
-    "Highest military decoration of India",
-    "Outstanding performance in Indian sports"
+    "Lifetime achievement in Indian sports",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Alternative Nobel Prize",
+    "Performing arts award of India"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Sangeet Natak Akademi Award — Performing arts award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -7804,12 +7804,12 @@
    "id": "static-gk-00520",
    "question": "First Indian to win a Nobel Prize is associated with which of the following?",
    "options": [
-    "Marie Curie",
-    "Abhinav Bindra",
-    "United States of America",
-    "Rabindranath Tagore"
+    "Sirimavo Bandaranaike",
+    "Rabindranath Tagore",
+    "Valentina Tereshkova",
+    "Karnam Malleswari"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in the World",
    "level": 2,
@@ -7819,10 +7819,10 @@
    "id": "static-gk-00521",
    "question": "Which is the largest peninsula in the world?",
    "options": [
-    "Yangtze",
-    "Anamudi",
+    "Udaipur",
+    "Sikkim",
     "Arabian Peninsula",
-    "Kanchenjunga"
+    "Ganga"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -7834,13 +7834,13 @@
    "id": "static-gk-00522",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Black soil - Also called regur, ideal for cotton",
-    "Black soil - Most fertile soil, found in the northern plains",
-    "Black soil - Formed by leaching in high rainfall areas",
-    "Black soil - Sandy soil of arid regions"
+    "Saline soil - Found in hilly and forest regions",
+    "Saline soil - Most fertile soil, found in the northern plains",
+    "Saline soil - Contains excess salt, found in dry coastal areas",
+    "Saline soil - Formed from crystalline rocks, rich in iron"
    ],
-   "answer": 0,
-   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -7849,9 +7849,9 @@
    "id": "static-gk-00523",
    "question": "Which Indian state is a major producer of Gold?",
    "options": [
+    "Jharkhand",
     "Maharashtra",
     "Rajasthan",
-    "Jharkhand",
     "Karnataka"
    ],
    "answer": 3,
@@ -7864,9 +7864,9 @@
    "id": "static-gk-00524",
    "question": "Achanakmar Amarkantak Biosphere Reserve is located in which state?",
    "options": [
-    "Assam",
-    "Manipur",
-    "Sikkim",
+    "Madhya Pradesh",
+    "West Bengal",
+    "Kerala and Tamil Nadu",
     "Madhya Pradesh and Chhattisgarh"
    ],
    "answer": 3,
@@ -7879,12 +7879,12 @@
    "id": "static-gk-00525",
    "question": "What is the capital of Paraguay?",
    "options": [
-    "Dhaka",
-    "Banjul",
-    "Sarajevo",
-    "Asuncion"
+    "Ankara",
+    "Asuncion",
+    "Phnom Penh",
+    "Caracas"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Paraguay is Asuncion.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -7894,12 +7894,12 @@
    "id": "static-gk-00526",
    "question": "Which element has the chemical symbol Ca?",
    "options": [
-    "Ytterbium",
+    "Thorium",
+    "Meitnerium",
     "Calcium",
-    "Krypton",
-    "Chromium"
+    "Palladium"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ca is the symbol of Calcium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -7909,12 +7909,12 @@
    "id": "static-gk-00527",
    "question": "What is the capital of Himachal Pradesh?",
    "options": [
-    "Amaravati",
-    "Bhubaneswar",
     "Shimla",
-    "Jaipur"
+    "Kolkata",
+    "Chandigarh",
+    "Imphal"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Himachal Pradesh is Shimla.",
    "topic": "States and Capitals",
    "level": 1,
@@ -7922,15 +7922,15 @@
   },
   {
    "id": "static-gk-00528",
-   "question": "Lotus holds which of the following positions in India?",
+   "question": "Indian Elephant holds which of the following positions in India?",
    "options": [
-    "National Calendar",
-    "National Flower",
-    "National Anthem",
-    "National Song"
+    "National River",
+    "National Animal",
+    "National Heritage Animal",
+    "National Flower"
    ],
-   "answer": 1,
-   "explanation": "Lotus is the National Flower of India.",
+   "answer": 2,
+   "explanation": "Indian Elephant is the National Heritage Animal of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -7939,12 +7939,12 @@
    "id": "static-gk-00529",
    "question": "First Indian woman to win an Olympic medal is associated with which of the following?",
    "options": [
-    "H. J. Kania",
-    "Mahesh Bhupathi",
-    "Rakesh Sharma",
-    "Karnam Malleswari"
+    "G. V. Mavalankar",
+    "Jawaharlal Nehru",
+    "Karnam Malleswari",
+    "Dr. Rajendra Prasad"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First Indian woman to win an Olympic medal — Karnam Malleswari.",
    "topic": "First in India",
    "level": 2,
@@ -7954,10 +7954,10 @@
    "id": "static-gk-00530",
    "question": "Kathakali is a folk or classical dance form of which state?",
    "options": [
-    "Punjab",
-    "Karnataka",
+    "Andhra Pradesh",
+    "Mizoram",
     "Kerala",
-    "Assam"
+    "Himachal Pradesh"
    ],
    "answer": 2,
    "explanation": "Kathakali belongs to Kerala.",
@@ -7969,12 +7969,12 @@
    "id": "static-gk-00531",
    "question": "Ratha Yatra is a major festival of which state?",
    "options": [
+    "Arunachal Pradesh",
+    "Gujarat",
     "Odisha",
-    "Kerala",
-    "Madhya Pradesh",
-    "Jharkhand"
+    "Maharashtra"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ratha Yatra is celebrated mainly in Odisha.",
    "topic": "Festivals of India",
    "level": 2,
@@ -7984,12 +7984,12 @@
    "id": "static-gk-00532",
    "question": "The river Ghaghara originates from which of the following?",
    "options": [
-    "Baralacha La",
-    "Chota Nagpur Plateau",
-    "Amarkantak",
-    "Mapchachungo"
+    "Verinag",
+    "Yamunotri Glacier",
+    "Mapchachungo",
+    "Gangotri Glacier"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ghaghara originates from Mapchachungo.",
    "topic": "Rivers of India",
    "level": 3,
@@ -7999,12 +7999,12 @@
    "id": "static-gk-00533",
    "question": "Tehri Dam is built on which river?",
    "options": [
-    "Narmada",
     "Bhagirathi",
-    "Ganga",
-    "Krishna"
+    "Koyna",
+    "Barakar",
+    "Narmada"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Tehri Dam is built on the Bhagirathi.",
    "topic": "Dams of India",
    "level": 2,
@@ -8014,12 +8014,12 @@
    "id": "static-gk-00534",
    "question": "Sultanpur National Park is located in which state?",
    "options": [
-    "Rajasthan",
-    "Chhattisgarh",
-    "Karnataka",
-    "Haryana"
+    "Haryana",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Sultanpur National Park is located in Haryana.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -8030,9 +8030,9 @@
    "question": "Niti Pass pass is located in which state or union territory?",
    "options": [
     "Uttarakhand",
+    "Tamil Nadu",
     "Maharashtra",
-    "Andhra Pradesh",
-    "Ladakh"
+    "Jammu and Kashmir"
    ],
    "answer": 0,
    "explanation": "Niti Pass is located in Uttarakhand.",
@@ -8044,12 +8044,12 @@
    "id": "static-gk-00536",
    "question": "What is the SI unit of Magnetic flux?",
    "options": [
-    "Volt",
-    "Farad",
-    "Newton",
-    "Weber"
+    "Metre",
+    "Kilogram",
+    "Weber",
+    "Joule"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The SI unit of Magnetic flux is the Weber.",
    "topic": "SI Units",
    "level": 1,
@@ -8059,12 +8059,12 @@
    "id": "static-gk-00537",
    "question": "Which instrument is used to measure Temperature?",
    "options": [
-    "Hygrometer",
     "Thermometer",
-    "Fathometer",
-    "Speedometer"
+    "Periscope",
+    "Nephelometer",
+    "Crescograph"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Thermometer is used to measure Temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
@@ -8074,12 +8074,12 @@
    "id": "static-gk-00538",
    "question": "Deficiency of which nutrient causes Excessive bleeding?",
    "options": [
-    "Vitamin K",
-    "Vitamin D",
-    "Iron",
-    "Iodine"
+    "Potassium",
+    "Vitamin A",
+    "Magnesium",
+    "Vitamin K"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -8089,10 +8089,10 @@
    "id": "static-gk-00539",
    "question": "Who is credited with Law of heredity?",
    "options": [
-    "Charles Darwin",
+    "George Cayley",
     "Gregor Mendel",
-    "Karl Landsteiner",
-    "Isaac Newton"
+    "Theodore Maiman",
+    "Charles Darwin"
    ],
    "answer": 1,
    "explanation": "Law of heredity — Gregor Mendel.",
@@ -8104,12 +8104,12 @@
    "id": "static-gk-00540",
    "question": "What is the chemical name of Baking soda?",
    "options": [
-    "Sodium carbonate (Na2CO3)",
     "Sodium bicarbonate (NaHCO3)",
-    "Potassium nitrate (KNO3)",
-    "Magnesium sulphate (MgSO4.7H2O)"
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Zinc chloride (ZnCl2)",
+    "Sodium tetraborate (Na2B4O7.10H2O)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Baking soda is Sodium bicarbonate (NaHCO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -8119,12 +8119,12 @@
    "id": "static-gk-00541",
    "question": "Which branch of science deals with Earthquakes?",
    "options": [
-    "Meteorology",
-    "Seismology",
-    "Optics",
-    "Astronomy"
+    "Sericulture",
+    "Mycology",
+    "Numismatics",
+    "Seismology"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Seismology deals with Earthquakes.",
    "topic": "Branches of Science",
    "level": 2,
@@ -8132,15 +8132,15 @@
   },
   {
    "id": "static-gk-00542",
-   "question": "Which planet or body is described as: Asteroid?",
+   "question": "Which planet or body is described as: Rocky body orbiting the Sun, mostly between Mars and Jupiter?",
    "options": [
-    "Uranus",
-    "Asteroid",
-    "Black hole",
-    "Mars"
+    "Mercury",
+    "Sirius",
+    "Saturn",
+    "Asteroid"
    ],
-   "answer": 1,
-   "explanation": "Asteroid — Asteroid.",
+   "answer": 3,
+   "explanation": "Asteroid — Rocky body orbiting the Sun, mostly between Mars and Jupiter.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
@@ -8149,12 +8149,12 @@
    "id": "static-gk-00543",
    "question": "Antoine Lavoisier is known for which of the following?",
    "options": [
-    "Nuclear model of the atom",
-    "Father of modern chemistry",
-    "Raman effect",
-    "Electromagnetic theory"
+    "Ornithology in India",
+    "Kinetic theory of gases",
+    "Plant physiology and radio waves",
+    "Father of modern chemistry"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Antoine Lavoisier is known for Father of modern chemistry.",
    "topic": "Scientists",
    "level": 2,
@@ -8164,12 +8164,12 @@
    "id": "static-gk-00544",
    "question": "Chief Minister is best described as which of the following?",
    "options": [
-    "Chief legal adviser to the Government of India",
-    "Constitutional head of a State",
-    "Audits government accounts",
-    "Head of the State Government"
+    "Constitutional head of the Republic",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "Head of the State Government",
+    "Recruits civil servants for the Union"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Chief Minister — Head of the State Government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -8179,12 +8179,12 @@
    "id": "static-gk-00545",
    "question": "On which date is World Press Freedom Day observed?",
    "options": [
-    "11 December",
-    "5 June",
-    "3 March",
-    "3 May"
+    "3 May",
+    "9 August",
+    "first Monday of October",
+    "23 April"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Press Freedom Day is observed on 3 May.",
    "topic": "Important Days",
    "level": 1,
@@ -8194,12 +8194,12 @@
    "id": "static-gk-00546",
    "question": "Where is the headquarters of Universal Postal Union?",
    "options": [
+    "Shanghai",
     "Bern",
     "Geneva",
-    "Montreal",
-    "Washington, D.C."
+    "Nairobi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Universal Postal Union is headquartered at Bern.",
    "topic": "Organisations and Headquarters",
    "level": 2,
@@ -8207,42 +8207,57 @@
   },
   {
    "id": "static-gk-00547",
+   "question": "Vijay Hazare Trophy is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Football",
+    "Cricket",
+    "Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00548",
    "question": "Kirti Chakra is associated with which of the following?",
    "options": [
-    "Second highest civilian award of India",
-    "Indian award for research",
-    "Third highest military decoration of India",
-    "Second highest peacetime gallantry award of India"
+    "Asian award for public service",
+    "Second highest peacetime gallantry award of India",
+    "Highest peacetime gallantry award of India",
+    "Alternative Nobel Prize"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Kirti Chakra — Second highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00548",
+   "id": "static-gk-00549",
    "question": "First woman to fly solo across the Atlantic is associated with which of the following?",
    "options": [
-    "United States of America",
-    "Valentina Tereshkova",
-    "Athens",
-    "Amelia Earhart"
+    "Karnam Malleswari",
+    "Amelia Earhart",
+    "Sirimavo Bandaranaike",
+    "Rabindranath Tagore"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First woman to fly solo across the Atlantic — Amelia Earhart.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00549",
+   "id": "static-gk-00550",
    "question": "Which Indian state has the longest coastline?",
    "options": [
-    "Equator",
+    "Goa",
     "Gujarat",
-    "Norway",
-    "Angel Falls"
+    "Arunachal Pradesh",
+    "Wular Lake"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -8251,43 +8266,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00550",
+   "id": "static-gk-00551",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Black soil - Sandy soil of arid regions",
-    "Black soil - Formed by leaching in high rainfall areas",
-    "Black soil - Also called regur, ideal for cotton",
-    "Black soil - Contains excess salt, found in dry coastal areas"
+    "Saline soil - Sandy soil of arid regions",
+    "Saline soil - Formed in waterlogged areas with organic matter",
+    "Saline soil - Formed by leaching in high rainfall areas",
+    "Saline soil - Contains excess salt, found in dry coastal areas"
    ],
-   "answer": 2,
-   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00551",
+   "id": "static-gk-00552",
    "question": "Which Indian state is a major producer of Copper?",
    "options": [
-    "Odisha",
-    "Rajasthan",
-    "Madhya Pradesh",
-    "Maharashtra"
+    "Jharkhand",
+    "Maharashtra",
+    "Andhra Pradesh",
+    "Rajasthan"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Copper is produced in large quantities in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00552",
+   "id": "static-gk-00553",
    "question": "Simlipal Biosphere Reserve is located in which state?",
    "options": [
-    "Tamil Nadu",
+    "Manipur",
     "Odisha",
-    "Madhya Pradesh",
-    "Assam"
+    "Rajasthan",
+    "Jammu and Kashmir"
    ],
    "answer": 1,
    "explanation": "Simlipal Biosphere Reserve is in Odisha.",
@@ -8296,132 +8311,132 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00553",
+   "id": "static-gk-00554",
    "question": "What is the capital of Mozambique?",
    "options": [
-    "Addis Ababa",
     "Maputo",
-    "Bamako",
-    "Podgorica"
+    "Madrid",
+    "Nairobi",
+    "Vienna"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Mozambique is Maputo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00554",
+   "id": "static-gk-00555",
    "question": "Which element has the chemical symbol Be?",
    "options": [
-    "Lutetium",
+    "Iodine",
+    "Arsenic",
     "Beryllium",
-    "Thorium",
-    "Europium"
+    "Uranium"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Be is the symbol of Beryllium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00555",
+   "id": "static-gk-00556",
    "question": "What is the capital of Gujarat?",
    "options": [
-    "Shillong",
+    "Aizawl",
+    "Shimla",
     "Gandhinagar",
-    "Chandigarh",
-    "Dehradun"
+    "Itanagar"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Gujarat is Gandhinagar.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00556",
-   "question": "Bengal Tiger holds which of the following positions in India?",
+   "id": "static-gk-00557",
+   "question": "Vande Mataram holds which of the following positions in India?",
    "options": [
-    "National Calendar",
-    "National Fruit",
     "National Animal",
-    "National Reptile"
+    "National Aquatic Animal",
+    "National Song",
+    "National Currency"
    ],
    "answer": 2,
-   "explanation": "Bengal Tiger is the National Animal of India.",
+   "explanation": "Vande Mataram is the National Song of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00557",
+   "id": "static-gk-00558",
    "question": "First Chief Justice of India is associated with which of the following?",
    "options": [
-    "H. J. Kania",
-    "Jawaharlal Nehru",
-    "Kharagpur",
-    "Kalpana Chawla"
+    "C. Rajagopalachari",
+    "Sucheta Kripalani",
+    "Dr. Rajendra Prasad",
+    "H. J. Kania"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Chief Justice of India — H. J. Kania.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00558",
+   "id": "static-gk-00559",
    "question": "Rouf is a folk or classical dance form of which state?",
    "options": [
-    "Tamil Nadu",
     "Jammu and Kashmir",
-    "Andhra Pradesh",
-    "Haryana"
+    "Meghalaya",
+    "Assam",
+    "Odisha"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Rouf belongs to Jammu and Kashmir.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00559",
+   "id": "static-gk-00560",
    "question": "Desert Festival is a major festival of which state?",
    "options": [
-    "Madhya Pradesh",
-    "Kerala",
-    "Rajasthan",
-    "Jharkhand"
+    "Ladakh",
+    "Arunachal Pradesh",
+    "West Bengal",
+    "Rajasthan"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Desert Festival is celebrated mainly in Rajasthan.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00560",
+   "id": "static-gk-00561",
    "question": "The river Chenab originates from which of the following?",
    "options": [
-    "Baralacha La",
-    "Varusanadu Hills",
-    "Pilibhit",
-    "Multai"
+    "Chamba",
+    "Janapav Hill",
+    "Gangotri Glacier",
+    "Baralacha La"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Chenab originates from Baralacha La.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00561",
+   "id": "static-gk-00562",
    "question": "Idukki Dam is built on which river?",
    "options": [
-    "Bhavani",
-    "Kaveri",
-    "Rihand",
+    "Koyna",
+    "Bhagirathi",
+    "Sutlej",
     "Periyar"
    ],
    "answer": 3,
@@ -8431,12 +8446,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00562",
+   "id": "static-gk-00563",
    "question": "Madhav Tiger Reserve is located in which state?",
    "options": [
     "Assam",
-    "Chhattisgarh",
-    "Bihar",
+    "Rajasthan",
+    "Uttarakhand",
     "Madhya Pradesh"
    ],
    "answer": 3,
@@ -8446,43 +8461,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00563",
+   "id": "static-gk-00564",
    "question": "Bhor Ghat pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
-    "Jammu and Kashmir",
+    "Rajasthan",
     "Maharashtra",
-    "Andhra Pradesh"
+    "Sikkim",
+    "Jammu and Kashmir"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Bhor Ghat is located in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00564",
+   "id": "static-gk-00565",
    "question": "What is the SI unit of Electric potential?",
    "options": [
+    "Metre",
     "Volt",
-    "Radian",
-    "Gray",
-    "Joule"
+    "Candela",
+    "Reciprocal metre"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Electric potential is the Volt.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00565",
+   "id": "static-gk-00566",
    "question": "Which instrument is used to measure Purity of milk?",
    "options": [
-    "Spherometer",
-    "Calorimeter",
+    "Fathometer",
+    "Kymograph",
     "Lactometer",
-    "Tachometer"
+    "Geiger counter"
    ],
    "answer": 2,
    "explanation": "Lactometer is used to measure Purity of milk.",
@@ -8491,43 +8506,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00566",
+   "id": "static-gk-00567",
    "question": "Deficiency of which nutrient causes Megaloblastic anaemia?",
    "options": [
-    "Fluorine",
     "Vitamin B9",
-    "Vitamin K",
-    "Vitamin K and Protein"
+    "Vitamin K and Protein",
+    "Iron",
+    "Vitamin D"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00567",
+   "id": "static-gk-00568",
    "question": "Who is credited with Polio vaccine?",
    "options": [
-    "Johannes Gutenberg",
-    "Ernest Rutherford",
+    "Dmitri Mendeleev",
     "Jonas Salk",
-    "Johannes Kepler"
+    "Johannes Kepler",
+    "Albert Einstein"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Polio vaccine — Jonas Salk.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00568",
+   "id": "static-gk-00569",
    "question": "What is the chemical name of Caustic soda?",
    "options": [
-    "Ethanol (C2H5OH)",
-    "Acetylsalicylic acid",
+    "Potassium nitrate (KNO3)",
+    "Aqueous formaldehyde (HCHO)",
     "Sodium hydroxide (NaOH)",
-    "Sodium sulphate (Na2SO4)"
+    "Magnesium oxide (MgO)"
    ],
    "answer": 2,
    "explanation": "Caustic soda is Sodium hydroxide (NaOH).",
@@ -8536,268 +8551,268 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00569",
+   "id": "static-gk-00570",
    "question": "Which branch of science deals with Heredity and variation?",
    "options": [
-    "Ornithology",
-    "Gerontology",
+    "Physiology",
     "Genetics",
-    "Herpetology"
+    "Astrophysics",
+    "Oceanography"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Genetics deals with Heredity and variation.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00570",
-   "question": "Which planet or body is described as: Lunar eclipse?",
+   "id": "static-gk-00571",
+   "question": "Which planet or body is described as: Occurs when Earth passes directly between the Sun and the Moon?",
    "options": [
-    "Moon",
-    "Solar eclipse",
+    "Ganymede",
     "Lunar eclipse",
-    "Sirius"
+    "Mars",
+    "Uranus"
    ],
-   "answer": 2,
-   "explanation": "Lunar eclipse — Lunar eclipse.",
+   "answer": 1,
+   "explanation": "Lunar eclipse — Occurs when Earth passes directly between the Sun and the Moon.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00571",
+   "id": "static-gk-00572",
    "question": "Alexander Fleming is known for which of the following?",
    "options": [
-    "Molecular theory and Avogadro's law",
-    "ABO blood group system",
+    "Laws of inheritance",
     "Discovery of penicillin",
-    "Charles's law of gases"
+    "Quantum theory",
+    "Periodic table of elements"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Alexander Fleming is known for Discovery of penicillin.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00572",
+   "id": "static-gk-00573",
    "question": "Attorney General of India is best described as which of the following?",
    "options": [
+    "Constitutional head of the Republic",
     "Chief legal adviser to the Government of India",
-    "Council of States, permanent house",
-    "Local body at the district level",
-    "Recruits civil servants for the Union"
+    "Supervises elections to Parliament and State legislatures",
+    "Regulator of telecommunications"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Attorney General of India — Chief legal adviser to the Government of India.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00573",
+   "id": "static-gk-00574",
    "question": "On which date is World Braille Day observed?",
    "options": [
-    "4 January",
-    "8 June",
-    "1 November",
-    "28 February"
+    "29 September",
+    "2 February",
+    "30 June",
+    "4 January"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Braille Day is observed on 4 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00574",
+   "id": "static-gk-00575",
    "question": "Where is the headquarters of Shanghai Cooperation Organisation?",
    "options": [
-    "Vienna",
-    "Beijing",
-    "Paris",
-    "Brussels"
+    "Nairobi",
+    "The Hague",
+    "Washington, D.C.",
+    "Beijing"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Shanghai Cooperation Organisation is headquartered at Beijing.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00575",
+   "id": "static-gk-00576",
    "question": "Bordoloi Trophy is associated with which sport?",
    "options": [
-    "Hockey",
+    "Cricket",
+    "Football",
     "Badminton",
-    "Tennis",
-    "Football"
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Bordoloi Trophy is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00576",
+   "id": "static-gk-00577",
    "question": "Padma Bhushan is associated with which of the following?",
    "options": [
-    "Third highest peacetime gallantry award of India",
-    "Asian award for public service",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Third highest civilian award of India"
+    "Third highest civilian award of India",
+    "Second highest military decoration of India",
+    "Literary award for Indian languages",
+    "Highest military decoration of India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Padma Bhushan — Third highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00577",
+   "id": "static-gk-00578",
    "question": "First woman to win an Olympic gold in wrestling for India is associated with which of the following?",
    "options": [
-    "United States of America",
-    "Marie Curie",
-    "Trygve Lie",
-    "Karnam Malleswari"
+    "Joshua Slocum",
+    "Karnam Malleswari",
+    "Edmund Hillary",
+    "Yuri Gagarin"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First woman to win an Olympic gold in wrestling for India — Karnam Malleswari.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00578",
+   "id": "static-gk-00579",
    "question": "Which line of longitude is at zero degrees?",
    "options": [
-    "Atacama Desert",
+    "Nile",
+    "Nagpur",
     "Prime Meridian",
-    "Antarctica",
-    "Greenland"
+    "Seven"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00579",
+   "id": "static-gk-00580",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Desert soil - Formed in waterlogged areas with organic matter",
-    "Desert soil - Also called regur, ideal for cotton",
-    "Desert soil - Contains excess salt, found in dry coastal areas",
-    "Desert soil - Sandy soil of arid regions"
+    "Peaty soil - Formed in waterlogged areas with organic matter",
+    "Peaty soil - Also called regur, ideal for cotton",
+    "Peaty soil - Formed from crystalline rocks, rich in iron",
+    "Peaty soil - Contains excess salt, found in dry coastal areas"
    ],
-   "answer": 3,
-   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00580",
+   "id": "static-gk-00581",
    "question": "Which Indian state is a major producer of Chromite?",
    "options": [
+    "Odisha",
     "Jharkhand",
-    "Karnataka",
-    "Andhra Pradesh",
-    "Odisha"
+    "Maharashtra",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Chromite is produced in large quantities in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00581",
+   "id": "static-gk-00582",
    "question": "Agasthyamalai Biosphere Reserve is located in which state?",
    "options": [
-    "Sikkim",
-    "Madhya Pradesh and Chhattisgarh",
-    "Madhya Pradesh",
-    "Kerala and Tamil Nadu"
+    "Kerala and Tamil Nadu",
+    "West Bengal",
+    "Uttarakhand",
+    "Andhra Pradesh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Agasthyamalai Biosphere Reserve is in Kerala and Tamil Nadu.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00582",
+   "id": "static-gk-00583",
    "question": "What is the capital of San Marino?",
    "options": [
-    "Bern",
+    "Sucre",
+    "San Jose",
     "San Marino",
-    "Accra",
-    "San Salvador"
+    "Dublin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of San Marino is San Marino.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00583",
+   "id": "static-gk-00584",
    "question": "Which element has the chemical symbol V?",
    "options": [
-    "Iron",
-    "Sulphur",
     "Vanadium",
-    "Titanium"
+    "Selenium",
+    "Platinum",
+    "Boron"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "V is the symbol of Vanadium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00584",
+   "id": "static-gk-00585",
    "question": "What is the capital of Bihar?",
    "options": [
-    "Lucknow",
-    "Kolkata",
-    "Kohima",
-    "Patna"
+    "Patna",
+    "Dehradun",
+    "Jaipur",
+    "Bhopal"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Bihar is Patna.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00585",
-   "question": "Indian Elephant holds which of the following positions in India?",
+   "id": "static-gk-00586",
+   "question": "Banyan holds which of the following positions in India?",
    "options": [
-    "National Heritage Animal",
-    "National Aquatic Animal",
-    "National Reptile",
-    "National Song"
+    "National Calendar",
+    "National Emblem",
+    "National Tree",
+    "National Currency"
    ],
-   "answer": 0,
-   "explanation": "Indian Elephant is the National Heritage Animal of India.",
+   "answer": 2,
+   "explanation": "Banyan is the National Tree of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00586",
+   "id": "static-gk-00587",
    "question": "First woman Prime Minister of India is associated with which of the following?",
    "options": [
     "Indira Gandhi",
-    "Sucheta Kripalani",
-    "Justice Fathima Beevi",
-    "Dr. S. Radhakrishnan"
+    "Dr. S. Radhakrishnan",
+    "Rabindranath Tagore",
+    "Pokhran"
    ],
    "answer": 0,
    "explanation": "First woman Prime Minister of India — Indira Gandhi.",
@@ -8806,43 +8821,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00587",
+   "id": "static-gk-00588",
    "question": "Kikli is a folk or classical dance form of which state?",
    "options": [
-    "Tamil Nadu",
+    "West Bengal",
+    "Assam",
     "Punjab",
-    "Himachal Pradesh",
-    "Sikkim"
+    "Kerala"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kikli belongs to Punjab.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00588",
+   "id": "static-gk-00589",
    "question": "Myoko is a major festival of which state?",
    "options": [
-    "Arunachal Pradesh",
-    "Assam",
-    "Odisha",
-    "Punjab"
+    "Jharkhand",
+    "Gujarat",
+    "Mizoram",
+    "Arunachal Pradesh"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Myoko is celebrated mainly in Arunachal Pradesh.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00589",
+   "id": "static-gk-00590",
    "question": "The river Indus originates from which of the following?",
    "options": [
     "Bokhar Chu",
-    "Janapav Hill",
-    "Sivagiri Hills",
-    "Angsi Glacier"
+    "Angsi Glacier",
+    "Trimbakeshwar",
+    "Ambutirtha"
    ],
    "answer": 0,
    "explanation": "Indus originates from Bokhar Chu.",
@@ -8851,238 +8866,208 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00590",
+   "id": "static-gk-00591",
    "question": "Rihand Dam is built on which river?",
    "options": [
-    "Godavari",
-    "Narmada",
     "Rihand",
+    "Bhavani",
+    "Koyna",
     "Chenab"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Rihand Dam is built on the Rihand.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00591",
+   "id": "static-gk-00592",
    "question": "Vansda National Park is located in which state?",
    "options": [
-    "Assam",
+    "Karnataka",
+    "Rajasthan",
     "Gujarat",
-    "Nagaland",
-    "Odisha"
+    "Chhattisgarh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Vansda National Park is located in Gujarat.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00592",
+   "id": "static-gk-00593",
    "question": "Fotu La pass is located in which state or union territory?",
    "options": [
-    "Kerala",
-    "Uttarakhand",
+    "Himachal Pradesh",
     "Ladakh",
-    "Maharashtra"
+    "Kerala",
+    "Arunachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Fotu La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00593",
+   "id": "static-gk-00594",
    "question": "What is the SI unit of Electric current?",
    "options": [
+    "Joule",
     "Ampere",
-    "Henry",
-    "Katal",
-    "Second"
+    "Lux",
+    "Siemens"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Electric current is the Ampere.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00594",
+   "id": "static-gk-00595",
    "question": "Which instrument is used to measure Electric potential difference?",
    "options": [
-    "Barometer",
     "Voltmeter",
+    "Spherometer",
     "Geiger counter",
-    "Altimeter"
+    "Hygrometer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Voltmeter is used to measure Electric potential difference.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00595",
+   "id": "static-gk-00596",
    "question": "Deficiency of which nutrient causes Osteoporosis?",
    "options": [
-    "Vitamin A",
-    "Iodine",
-    "Vitamin B6",
-    "Calcium"
+    "Zinc",
+    "Calcium",
+    "Iron",
+    "Potassium"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Calcium causes Osteoporosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00596",
+   "id": "static-gk-00597",
    "question": "Who is credited with Telephone?",
    "options": [
+    "Jonas Salk",
     "Alexander Graham Bell",
-    "Galileo Galilei",
-    "Niels Bohr",
-    "Karl von Drais"
+    "Alexander Fleming",
+    "Michael Faraday"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Telephone — Alexander Graham Bell.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00597",
+   "id": "static-gk-00598",
    "question": "What is the chemical name of Chalk?",
    "options": [
-    "Sodium chloride (NaCl)",
     "Calcium carbonate (CaCO3)",
+    "Ferrous sulphate (FeSO4.7H2O)",
     "Magnesium oxide (MgO)",
-    "Zinc sulphate (ZnSO4.7H2O)"
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Chalk is Calcium carbonate (CaCO3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00598",
+   "id": "static-gk-00599",
    "question": "Which branch of science deals with Composition and properties of substances?",
    "options": [
+    "Neurology",
     "Chemistry",
-    "Ichthyology",
-    "Pharmacology",
-    "Bacteriology"
+    "Zoology",
+    "Ecology"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Chemistry deals with Composition and properties of substances.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00599",
-   "question": "Which planet or body is described as: Meteorite?",
+   "id": "static-gk-00600",
+   "question": "Which planet or body is described as: Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface?",
    "options": [
+    "Valles Marineris",
     "Meteorite",
-    "Sun",
-    "Lunar eclipse",
-    "Andromeda"
+    "Mars",
+    "Neptune"
    ],
-   "answer": 0,
-   "explanation": "Meteorite — Meteorite.",
+   "answer": 1,
+   "explanation": "Meteorite — Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00600",
+   "id": "static-gk-00601",
    "question": "Albert Einstein is known for which of the following?",
    "options": [
+    "Improvements to the steam engine",
     "Theory of relativity",
-    "Boyle's law of gases",
-    "Double helix structure of DNA",
-    "Centigrade temperature scale"
+    "Laws of planetary motion",
+    "Bacteriology and tuberculosis bacillus"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Albert Einstein is known for Theory of relativity.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00601",
+   "id": "static-gk-00602",
    "question": "Council of Ministers is best described as which of the following?",
    "options": [
+    "Recruits civil servants for the Union",
     "Aids and advises the President",
-    "Local self-government at the village level",
-    "Central bank and monetary authority",
-    "Head of the Union Government"
+    "House of the People",
+    "Head of the Indian judiciary"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Council of Ministers — Aids and advises the President.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00602",
+   "id": "static-gk-00603",
    "question": "On which date is World Hindi Day observed?",
    "options": [
-    "1 May",
-    "17 November",
-    "11 October",
-    "10 January"
+    "20 June",
+    "20 March",
+    "10 January",
+    "7 April"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Hindi Day is observed on 10 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00603",
-   "question": "Where is the headquarters of International Fund for Agricultural Development?",
-   "options": [
-    "Rome",
-    "Vienna",
-    "Paris",
-    "The Hague"
-   ],
-   "answer": 0,
-   "explanation": "International Fund for Agricultural Development is headquartered at Rome.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "static-gk-00604",
-   "question": "FIFA World Cup is associated with which sport?",
-   "options": [
-    "Football",
-    "Badminton",
-    "Table Tennis",
-    "Hockey"
-   ],
-   "answer": 0,
-   "explanation": "FIFA World Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00605",
    "question": "Major Dhyan Chand Khel Ratna Award is associated with which of the following?",
    "options": [
-    "British award for fiction",
+    "Indian award in science and technology",
     "Highest sporting honour of India",
-    "Third highest military decoration of India",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
+    "Indian award for peace, disarmament and development",
+    "American award for journalism and letters"
    ],
    "answer": 1,
    "explanation": "Major Dhyan Chand Khel Ratna Award — Highest sporting honour of India.",
@@ -9091,148 +9076,133 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00606",
+   "id": "static-gk-00605",
    "question": "First Winter Olympic Games were held in is associated with which of the following?",
    "options": [
-    "Yuri Gagarin",
+    "Joshua Slocum",
+    "Rabindranath Tagore",
     "Chamonix",
-    "Soviet Union",
-    "Roger Bannister"
+    "New Zealand"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First Winter Olympic Games were held in — Chamonix.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00607",
+   "id": "static-gk-00606",
    "question": "Which is the most populous state of India?",
    "options": [
-    "Paris",
     "Uttar Pradesh",
-    "Sundarbans",
-    "Kanpur"
+    "Strait of Malacca",
+    "Kanchenjunga",
+    "Atacama Desert"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00608",
-   "question": "Which of the following pairs of soil and feature is correctly matched?",
-   "options": [
-    "Desert soil - Contains excess salt, found in dry coastal areas",
-    "Desert soil - Found in hilly and forest regions",
-    "Desert soil - Formed from crystalline rocks, rich in iron",
-    "Desert soil - Sandy soil of arid regions"
-   ],
-   "answer": 3,
-   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00609",
+   "id": "static-gk-00607",
    "question": "Which Indian state is a major producer of Mica?",
    "options": [
-    "Jharkhand",
-    "Odisha",
-    "Andhra Pradesh",
-    "Rajasthan"
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Karnataka",
+    "Andhra Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Mica is produced in large quantities in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00610",
+   "id": "static-gk-00608",
    "question": "Pachmarhi Biosphere Reserve is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Rajasthan",
     "Madhya Pradesh",
-    "Tamil Nadu, Kerala and Karnataka"
+    "Sikkim",
+    "Rajasthan",
+    "Jammu and Kashmir"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Pachmarhi Biosphere Reserve is in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00611",
+   "id": "static-gk-00609",
    "question": "What is the capital of Samoa?",
    "options": [
-    "Montevideo",
-    "Niamey",
-    "Amman",
-    "Apia"
+    "Damascus",
+    "Apia",
+    "Monaco",
+    "Tashkent"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Samoa is Apia.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00612",
+   "id": "static-gk-00610",
    "question": "Which element has the chemical symbol Ac?",
    "options": [
+    "Thallium",
     "Actinium",
-    "Neodymium",
-    "Neptunium",
-    "Technetium"
+    "Palladium",
+    "Sulphur"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ac is the symbol of Actinium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00613",
+   "id": "static-gk-00611",
    "question": "What is the capital of Telangana?",
    "options": [
+    "Dehradun",
     "Hyderabad",
-    "Gangtok",
-    "Jaipur",
-    "Patna"
+    "Itanagar",
+    "Ranchi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Telangana is Hyderabad.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00614",
-   "question": "Jana Gana Mana holds which of the following positions in India?",
+   "id": "static-gk-00612",
+   "question": "Lotus holds which of the following positions in India?",
    "options": [
-    "National Anthem",
-    "National Reptile",
-    "National Bird",
+    "National Flower",
+    "National Emblem",
+    "National Heritage Animal",
     "National Animal"
    ],
    "answer": 0,
-   "explanation": "Jana Gana Mana is the National Anthem of India.",
+   "explanation": "Lotus is the National Flower of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00615",
+   "id": "static-gk-00613",
    "question": "First Indian Governor-General of India is associated with which of the following?",
    "options": [
     "C. Rajagopalachari",
-    "Pratibha Patil",
-    "Mihir Sen",
-    "Kiran Bedi"
+    "Kiran Bedi",
+    "Rakesh Sharma",
+    "Sucheta Kripalani"
    ],
    "answer": 0,
    "explanation": "First Indian Governor-General of India — C. Rajagopalachari.",
@@ -9241,73 +9211,73 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00616",
+   "id": "static-gk-00614",
    "question": "Nongkrem is a folk or classical dance form of which state?",
    "options": [
-    "Meghalaya",
-    "Uttar Pradesh",
+    "Mizoram",
+    "Kerala",
     "Punjab",
-    "Nagaland"
+    "Meghalaya"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Nongkrem belongs to Meghalaya.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00617",
+   "id": "static-gk-00615",
    "question": "Sekrenyi is a major festival of which state?",
    "options": [
-    "Manipur",
-    "Gujarat",
-    "Mizoram",
-    "Nagaland"
+    "Bihar",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Odisha"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Sekrenyi is celebrated mainly in Nagaland.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00618",
+   "id": "static-gk-00616",
    "question": "The river Ravi originates from which of the following?",
    "options": [
+    "Janapav Hill",
+    "Nandi Hills",
     "Chamba",
-    "Rakas Lake",
-    "Bhimashankar",
-    "Nandi Hills"
+    "Nepal Himalayas"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ravi originates from Chamba.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00619",
-   "question": "Which of the following dams is built on the river Kaveri?",
+   "id": "static-gk-00617",
+   "question": "Which of the following dams is built on the river Narmada?",
    "options": [
-    "Mettur Dam",
-    "Hirakud Dam",
-    "Indira Sagar Dam",
-    "Omkareshwar Dam"
+    "Bhavani Sagar Dam",
+    "Nagarjuna Sagar Dam",
+    "Bhakra Nangal Dam",
+    "Indira Sagar Dam"
    ],
-   "answer": 0,
-   "explanation": "Mettur Dam is built on the Kaveri.",
+   "answer": 3,
+   "explanation": "Indira Sagar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00620",
+   "id": "static-gk-00618",
    "question": "Dibang Wildlife Sanctuary is located in which state?",
    "options": [
     "Arunachal Pradesh",
-    "Madhya Pradesh",
-    "Haryana",
-    "Bihar"
+    "Gujarat",
+    "Uttarakhand",
+    "Assam"
    ],
    "answer": 0,
    "explanation": "Dibang Wildlife Sanctuary is located in Arunachal Pradesh.",
@@ -9316,103 +9286,103 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00621",
+   "id": "static-gk-00619",
    "question": "Shipki La pass is located in which state or union territory?",
    "options": [
-    "Tamil Nadu",
-    "Uttarakhand",
-    "Himachal Pradesh",
-    "Jammu and Kashmir"
+    "Ladakh",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Himachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Shipki La is located in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00622",
+   "id": "static-gk-00620",
    "question": "What is the SI unit of Electric charge?",
    "options": [
+    "Becquerel",
     "Coulomb",
-    "Kelvin",
     "Pascal second",
-    "Steradian"
+    "Kelvin"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Electric charge is the Coulomb.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00623",
+   "id": "static-gk-00621",
    "question": "Which instrument is used to measure Heartbeats?",
    "options": [
-    "Transducer",
-    "Potometer",
-    "Stethoscope",
-    "Radiometer"
+    "Crescograph",
+    "Altimeter",
+    "Voltmeter",
+    "Stethoscope"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Stethoscope is used to measure Heartbeats.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00624",
+   "id": "static-gk-00622",
    "question": "Deficiency of which nutrient causes Dehydration?",
    "options": [
+    "Fluorine",
+    "Vitamin K",
     "Sodium",
-    "Calcium",
-    "Vitamin D",
-    "Vitamin B1"
+    "Vitamin A"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Sodium causes Dehydration.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00625",
+   "id": "static-gk-00623",
    "question": "Who is credited with Evolution by natural selection?",
    "options": [
+    "Guglielmo Marconi",
     "Charles Darwin",
-    "Galileo Galilei",
-    "George Cayley",
-    "Karl Landsteiner"
+    "Alexander Fleming",
+    "Antonie van Leeuwenhoek"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Evolution by natural selection — Charles Darwin.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00626",
+   "id": "static-gk-00624",
    "question": "What is the chemical name of Slaked lime?",
    "options": [
-    "Hydrochloric acid (HCl)",
     "Trinitrotoluene",
     "Calcium hydroxide (Ca(OH)2)",
-    "Nitrous oxide (N2O)"
+    "Calcium carbonate (CaCO3)",
+    "Hydrochloric acid (HCl)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Slaked lime is Calcium hydroxide (Ca(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00627",
+   "id": "static-gk-00625",
    "question": "Which branch of science deals with Weather and atmosphere?",
    "options": [
     "Meteorology",
-    "Ichthyology",
-    "Entomology",
-    "Optics"
+    "Optics",
+    "Paediatrics",
+    "Ornithology"
    ],
    "answer": 0,
    "explanation": "Meteorology deals with Weather and atmosphere.",
@@ -9421,28 +9391,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00628",
-   "question": "Which planet or body is described as: Halley's Comet?",
+   "id": "static-gk-00626",
+   "question": "Which planet or body is described as: Short-period comet visible from Earth roughly every 76 years?",
    "options": [
     "Halley's Comet",
-    "Sun",
-    "Neptune",
-    "Black hole"
+    "Black hole",
+    "Europa",
+    "Neptune"
    ],
    "answer": 0,
-   "explanation": "Halley's Comet — Halley's Comet.",
+   "explanation": "Halley's Comet — Short-period comet visible from Earth roughly every 76 years.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00629",
+   "id": "static-gk-00627",
    "question": "Ernest Rutherford is known for which of the following?",
    "options": [
     "Nuclear model of the atom",
-    "Boyle's law of gases",
-    "Atomic theory",
-    "Raman effect"
+    "Raman effect",
+    "First powered aeroplane flight",
+    "Molecular theory and Avogadro's law"
    ],
    "answer": 0,
    "explanation": "Ernest Rutherford is known for Nuclear model of the atom.",
@@ -9451,41 +9421,41 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00630",
+   "id": "static-gk-00628",
    "question": "Central Vigilance Commission is best described as which of the following?",
    "options": [
+    "Local self-government in urban areas",
     "Watches over vigilance in government",
-    "Union legislature consisting of the President and two Houses",
     "Regulator of the securities market",
-    "Deputy to the Prime Minister in the policy think tank"
+    "Union legislature consisting of the President and two Houses"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Central Vigilance Commission — Watches over vigilance in government.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00631",
+   "id": "static-gk-00629",
    "question": "On which date is Teachers' Day (India) observed?",
    "options": [
-    "8 May",
-    "14 December",
-    "fourth Sunday of September",
-    "5 September"
+    "1 July",
+    "8 September",
+    "5 September",
+    "4 October"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Teachers' Day (India) is observed on 5 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00632",
+   "id": "static-gk-00630",
    "question": "Where is the headquarters of International Court of Justice?",
    "options": [
-    "Mumbai",
-    "Geneva",
+    "New York",
+    "Paris",
     "Vienna",
     "The Hague"
    ],
@@ -9496,28 +9466,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00633",
+   "id": "static-gk-00631",
    "question": "Grand Slam (Tennis) is associated with which sport?",
    "options": [
-    "Football",
-    "Hockey",
+    "Cricket",
     "Tennis",
-    "Cricket"
+    "Hockey",
+    "Football"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Grand Slam (Tennis) is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00634",
+   "id": "static-gk-00632",
    "question": "Padma Shri is associated with which of the following?",
    "options": [
     "Lifetime achievement in Indian sports",
     "Fourth highest civilian award of India",
-    "Second highest military decoration of India",
-    "Third highest military decoration of India"
+    "American award for films",
+    "Second highest civilian award of India"
    ],
    "answer": 1,
    "explanation": "Padma Shri — Fourth highest civilian award of India.",
@@ -9526,177 +9496,177 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00635",
+   "id": "static-gk-00633",
    "question": "First Cricket World Cup was held in is associated with which of the following?",
    "options": [
-    "Abhinav Bindra",
-    "Trygve Lie",
     "England",
-    "Valentina Tereshkova"
+    "Sirimavo Bandaranaike",
+    "Abhinav Bindra",
+    "Roger Bannister"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First Cricket World Cup was held in — England.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00636",
+   "id": "static-gk-00634",
    "question": "Which country is known as the Land of Kangaroos?",
    "options": [
-    "Kanchenjunga",
-    "Belgium",
-    "Australia",
-    "Rajasthan"
+    "Tibetan Plateau",
+    "Volga",
+    "Suez Canal",
+    "Australia"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00637",
+   "id": "static-gk-00635",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Peaty soil - Sandy soil of arid regions",
-    "Peaty soil - Formed from crystalline rocks, rich in iron",
-    "Peaty soil - Also called regur, ideal for cotton",
-    "Peaty soil - Formed in waterlogged areas with organic matter"
+    "Alluvial soil - Also called regur, ideal for cotton",
+    "Alluvial soil - Contains excess salt, found in dry coastal areas",
+    "Alluvial soil - Formed from crystalline rocks, rich in iron",
+    "Alluvial soil - Most fertile soil, found in the northern plains"
    ],
    "answer": 3,
-   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
+   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00638",
-   "question": "Which mineral is found in large quantities in Karnataka?",
+   "id": "static-gk-00636",
+   "question": "Which mineral is found in large quantities in Madhya Pradesh?",
    "options": [
-    "Gold",
-    "Iron ore",
-    "Lead and zinc",
-    "Rock phosphate"
+    "Sillimanite",
+    "Coal",
+    "Manganese",
+    "Limestone"
    ],
-   "answer": 0,
-   "explanation": "Gold is found in Karnataka.",
+   "answer": 3,
+   "explanation": "Limestone is found in Madhya Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00639",
-   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh and Chhattisgarh?",
+   "id": "static-gk-00637",
+   "question": "Which biosphere reserve or wetland is located in Tamil Nadu, Kerala and Karnataka?",
    "options": [
-    "Achanakmar Amarkantak Biosphere Reserve",
-    "Nanda Devi Biosphere Reserve",
+    "Pachmarhi Biosphere Reserve",
     "Loktak Lake",
-    "Sambhar Lake"
+    "Nilgiri Biosphere Reserve",
+    "Great Nicobar Biosphere Reserve"
    ],
-   "answer": 0,
-   "explanation": "Achanakmar Amarkantak Biosphere Reserve is located in Madhya Pradesh and Chhattisgarh.",
+   "answer": 2,
+   "explanation": "Nilgiri Biosphere Reserve is located in Tamil Nadu, Kerala and Karnataka.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00640",
+   "id": "static-gk-00638",
    "question": "What is the capital of Central African Republic?",
    "options": [
-    "Nouakchott",
-    "Jakarta",
+    "Andorra la Vella",
     "Bangui",
-    "Nuku'alofa"
+    "Harare",
+    "Bangkok"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Central African Republic is Bangui.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00641",
+   "id": "static-gk-00639",
    "question": "Which element has the chemical symbol He?",
    "options": [
-    "Samarium",
-    "Neon",
-    "Curium",
-    "Helium"
+    "Hafnium",
+    "Helium",
+    "Rutherfordium",
+    "Promethium"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "He is the symbol of Helium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00642",
+   "id": "static-gk-00640",
    "question": "What is the capital of Mizoram?",
    "options": [
+    "Bhopal",
     "Aizawl",
-    "Bengaluru",
-    "Agartala",
-    "Shillong"
+    "Panaji",
+    "Gandhinagar"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Mizoram is Aizawl.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00643",
-   "question": "Indian Rupee holds which of the following positions in India?",
+   "id": "static-gk-00641",
+   "question": "Indian Peacock holds which of the following positions in India?",
    "options": [
-    "National Heritage Animal",
-    "National Flower",
-    "National Currency",
-    "National Fruit"
+    "National Animal",
+    "National Bird",
+    "National Fruit",
+    "National Calendar"
    ],
-   "answer": 2,
-   "explanation": "Indian Rupee is the National Currency of India.",
+   "answer": 1,
+   "explanation": "Indian Peacock is the National Bird of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00644",
+   "id": "static-gk-00642",
    "question": "First Indian to win a Grand Slam in tennis is associated with which of the following?",
    "options": [
-    "Jawaharlal Nehru",
     "Mahesh Bhupathi",
-    "Aryabhata",
-    "Bombay and Thane"
+    "Lord Mountbatten",
+    "Kharagpur",
+    "Rakesh Sharma"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First Indian to win a Grand Slam in tennis — Mahesh Bhupathi.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00645",
+   "id": "static-gk-00643",
    "question": "Garba is a folk or classical dance form of which state?",
    "options": [
-    "Uttar Pradesh",
-    "West Bengal",
-    "Gujarat",
-    "Assam"
+    "Tamil Nadu",
+    "Odisha",
+    "Maharashtra",
+    "Gujarat"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Garba belongs to Gujarat.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00646",
+   "id": "static-gk-00644",
    "question": "Nuakhai is a major festival of which state?",
    "options": [
-    "Madhya Pradesh",
+    "Kerala",
     "Odisha",
-    "Manipur",
+    "Jharkhand",
     "Rajasthan"
    ],
    "answer": 1,
@@ -9706,43 +9676,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00647",
+   "id": "static-gk-00645",
    "question": "The river Damodar originates from which of the following?",
    "options": [
-    "Yamunotri Glacier",
     "Chota Nagpur Plateau",
-    "Satopanth Glacier",
-    "Vindhya Range"
+    "Pilibhit",
+    "Chamba",
+    "Varusanadu Hills"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Damodar originates from Chota Nagpur Plateau.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00648",
-   "question": "Which of the following dams is built on the river Godavari?",
+   "id": "static-gk-00646",
+   "question": "Which of the following dams is built on the river Koyna?",
    "options": [
+    "Panchet Dam",
     "Polavaram Dam",
-    "Maithon Dam",
-    "Baglihar Dam",
-    "Idukki Dam"
+    "Koyna Dam",
+    "Baglihar Dam"
    ],
-   "answer": 0,
-   "explanation": "Polavaram Dam is built on the Godavari.",
+   "answer": 2,
+   "explanation": "Koyna Dam is built on the Koyna.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00649",
+   "id": "static-gk-00647",
    "question": "Kuno National Park is located in which state?",
    "options": [
+    "Arunachal Pradesh",
     "Gujarat",
-    "Assam",
     "Madhya Pradesh",
-    "Manipur"
+    "Kerala"
    ],
    "answer": 2,
    "explanation": "Kuno National Park is located in Madhya Pradesh.",
@@ -9751,57 +9721,57 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00650",
+   "id": "static-gk-00648",
    "question": "Thal Ghat pass is located in which state or union territory?",
    "options": [
-    "Sikkim",
+    "Ladakh",
     "Arunachal Pradesh",
-    "Jammu and Kashmir",
-    "Maharashtra"
+    "Maharashtra",
+    "Tamil Nadu"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Thal Ghat is located in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00651",
+   "id": "static-gk-00649",
    "question": "What is the SI unit of Capacitance?",
    "options": [
-    "Kilogram",
-    "Farad",
-    "Lumen",
-    "Becquerel"
+    "Ampere",
+    "Lux",
+    "Volt",
+    "Farad"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The SI unit of Capacitance is the Farad.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00652",
+   "id": "static-gk-00650",
    "question": "Which instrument is used to measure Heat change in reactions?",
    "options": [
-    "Radiometer",
-    "Anemometer",
     "Calorimeter",
-    "Stethoscope"
+    "Electrocardiogram machine",
+    "Kymograph",
+    "Microscope"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Calorimeter is used to measure Heat change in reactions.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00653",
+   "id": "static-gk-00651",
    "question": "Deficiency of which nutrient causes Tooth decay?",
    "options": [
-    "Iodine",
-    "Vitamin K and Protein",
-    "Vitamin K",
+    "Vitamin B1",
+    "Zinc",
+    "Phosphorus",
     "Fluorine"
    ],
    "answer": 3,
@@ -9811,43 +9781,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00654",
+   "id": "static-gk-00652",
    "question": "Who is credited with DNA double helix structure?",
    "options": [
+    "Rene Laennec",
+    "Galileo Galilei",
     "Watson and Crick",
-    "Ernest Rutherford",
-    "George Cayley",
-    "William Harvey"
+    "Wilhelm Roentgen"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "DNA double helix structure — Watson and Crick.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00655",
+   "id": "static-gk-00653",
    "question": "What is the chemical name of Aspirin?",
    "options": [
-    "Potassium nitrate (KNO3)",
-    "Nitrous oxide (N2O)",
     "Acetylsalicylic acid",
-    "Calcium hydroxide (Ca(OH)2)"
+    "Solid carbon dioxide (CO2)",
+    "Aqueous formaldehyde (HCHO)",
+    "Nitric acid (HNO3)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Aspirin is Acetylsalicylic acid.",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00656",
+   "id": "static-gk-00654",
    "question": "Which branch of science deals with Sound?",
    "options": [
     "Acoustics",
-    "Gerontology",
-    "Entomology",
-    "Oceanography"
+    "Astrophysics",
+    "Dermatology",
+    "Pathology"
    ],
    "answer": 0,
    "explanation": "Acoustics deals with Sound.",
@@ -9856,28 +9826,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00657",
-   "question": "Which planet or body is described as: Solar eclipse?",
+   "id": "static-gk-00655",
+   "question": "Which planet or body is described as: Occurs when the Moon passes directly between the Sun and Earth?",
    "options": [
     "Solar eclipse",
-    "Neptune",
-    "Saturn",
-    "Venus"
+    "Jupiter",
+    "Ganymede",
+    "Neptune"
    ],
    "answer": 0,
-   "explanation": "Solar eclipse — Solar eclipse.",
+   "explanation": "Solar eclipse — Occurs when the Moon passes directly between the Sun and Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00658",
+   "id": "static-gk-00656",
    "question": "S. N. Bose is known for which of the following?",
    "options": [
     "Bose-Einstein statistics",
-    "ABO blood group system",
-    "Atomic theory",
-    "Periodic table of elements"
+    "Quantum theory",
+    "Phonograph and practical electric bulb",
+    "Germ theory and pasteurisation"
    ],
    "answer": 0,
    "explanation": "S. N. Bose is known for Bose-Einstein statistics.",
@@ -9886,28 +9856,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00659",
+   "id": "static-gk-00657",
    "question": "Governor is best described as which of the following?",
    "options": [
-    "Ex-officio Chairman of the Rajya Sabha",
-    "Constitutional head of a State",
-    "Administered by the President through administrators",
-    "Local self-government in urban areas"
+    "Aids and advises the President",
+    "House of the People",
+    "Chief legal adviser to the Government of India",
+    "Constitutional head of a State"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Governor — Constitutional head of a State.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00660",
+   "id": "static-gk-00658",
    "question": "On which date is International Tea Day observed?",
    "options": [
     "21 May",
-    "20 October",
-    "1 June",
-    "15 September"
+    "8 November",
+    "26 November",
+    "18 December"
    ],
    "answer": 0,
    "explanation": "International Tea Day is observed on 21 May.",
@@ -9916,177 +9886,192 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00661",
+   "id": "static-gk-00659",
    "question": "Where is the headquarters of Bank for International Settlements?",
    "options": [
-    "Rome",
-    "Cologny",
-    "Brussels",
-    "Basel"
+    "Lausanne",
+    "Basel",
+    "Geneva",
+    "Nairobi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Bank for International Settlements is headquartered at Basel.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00662",
-   "question": "Arjuna Award is associated with which of the following?",
+   "id": "static-gk-00660",
+   "question": "Swaythling Cup is associated with which sport?",
    "options": [
-    "Indian award in science and technology",
-    "Outstanding performance in Indian sports",
-    "Third highest peacetime gallantry award of India",
-    "Highest military decoration of India"
+    "Cricket",
+    "Table Tennis",
+    "Tennis",
+    "Badminton"
    ],
    "answer": 1,
+   "explanation": "Swaythling Cup is associated with Table Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00661",
+   "question": "Arjuna Award is associated with which of the following?",
+   "options": [
+    "Second highest peacetime gallantry award of India",
+    "Indian award for research",
+    "Outstanding performance in Indian sports",
+    "Second highest civilian award of India"
+   ],
+   "answer": 2,
    "explanation": "Arjuna Award — Outstanding performance in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00663",
+   "id": "static-gk-00662",
    "question": "First woman Prime Minister in the world is associated with which of the following?",
    "options": [
+    "Marie Curie",
     "Soviet Union",
-    "Karnam Malleswari",
-    "Abhinav Bindra",
-    "Sirimavo Bandaranaike"
+    "Sirimavo Bandaranaike",
+    "Valentina Tereshkova"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First woman Prime Minister in the world — Sirimavo Bandaranaike.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00664",
+   "id": "static-gk-00663",
    "question": "Which is the smallest ocean?",
    "options": [
-    "Sundarbans",
-    "Arctic Ocean",
-    "Bengaluru",
-    "Kunchikal Falls"
+    "Amazon Rainforest",
+    "Angel Falls",
+    "Beijing",
+    "Arctic Ocean"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00665",
+   "id": "static-gk-00664",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Peaty soil - Most fertile soil, found in the northern plains",
-    "Peaty soil - Found in hilly and forest regions",
-    "Peaty soil - Formed in waterlogged areas with organic matter",
-    "Peaty soil - Formed from crystalline rocks, rich in iron"
+    "Alluvial soil - Formed from crystalline rocks, rich in iron",
+    "Alluvial soil - Also called regur, ideal for cotton",
+    "Alluvial soil - Formed in waterlogged areas with organic matter",
+    "Alluvial soil - Most fertile soil, found in the northern plains"
    ],
-   "answer": 2,
-   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00666",
-   "question": "Which mineral is found in large quantities in Jharkhand?",
+   "id": "static-gk-00665",
+   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
    "options": [
-    "Kyanite",
-    "Petroleum",
-    "Graphite",
-    "Chromite"
+    "Uranium",
+    "Coal",
+    "Mica",
+    "Sillimanite"
    ],
-   "answer": 0,
-   "explanation": "Kyanite is found in Jharkhand.",
+   "answer": 2,
+   "explanation": "Mica is found in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00667",
-   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
+   "id": "static-gk-00666",
+   "question": "Which biosphere reserve or wetland is located in West Bengal?",
    "options": [
-    "Point Calimere",
-    "Cold Desert Biosphere Reserve",
+    "Sundarbans Biosphere Reserve",
+    "Chilika Lake",
     "Keoladeo Ghana",
-    "Agasthyamalai Biosphere Reserve"
+    "Panna Biosphere Reserve"
    ],
    "answer": 0,
-   "explanation": "Point Calimere is located in Tamil Nadu.",
+   "explanation": "Sundarbans Biosphere Reserve is located in West Bengal.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00668",
+   "id": "static-gk-00667",
    "question": "What is the capital of Angola?",
    "options": [
-    "Malabo",
-    "Brasilia",
-    "Lome",
-    "Luanda"
+    "Brazzaville",
+    "Seoul",
+    "Luanda",
+    "Algiers"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Angola is Luanda.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00669",
+   "id": "static-gk-00668",
    "question": "Which element has the chemical symbol Gd?",
    "options": [
-    "Arsenic",
-    "Nickel",
-    "Californium",
-    "Gadolinium"
+    "Livermorium",
+    "Gadolinium",
+    "Osmium",
+    "Hydrogen"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Gd is the symbol of Gadolinium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00670",
+   "id": "static-gk-00669",
    "question": "What is the capital of Meghalaya?",
    "options": [
-    "Raipur",
-    "Panaji",
+    "Mumbai",
     "Shillong",
-    "Amaravati"
+    "Ranchi",
+    "Thiruvananthapuram"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Meghalaya is Shillong.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00671",
-   "question": "Vande Mataram holds which of the following positions in India?",
+   "id": "static-gk-00670",
+   "question": "Ganges River Dolphin holds which of the following positions in India?",
    "options": [
-    "National Song",
-    "National Emblem",
     "National Aquatic Animal",
-    "National Anthem"
+    "National Fruit",
+    "National Flower",
+    "National River"
    ],
    "answer": 0,
-   "explanation": "Vande Mataram is the National Song of India.",
+   "explanation": "Ganges River Dolphin is the National Aquatic Animal of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00672",
+   "id": "static-gk-00671",
    "question": "First Indian woman to become a judge of the Supreme Court is associated with which of the following?",
    "options": [
-    "Aryabhata",
-    "C. Rajagopalachari",
-    "G. V. Mavalankar",
+    "Bombay and Thane",
+    "Bachendri Pal",
+    "Sushmita Sen",
     "Justice Fathima Beevi"
    ],
    "answer": 3,
@@ -10096,102 +10081,102 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00673",
+   "id": "static-gk-00672",
    "question": "Cheraw is a folk or classical dance form of which state?",
    "options": [
-    "Mizoram",
-    "Nagaland",
-    "Kerala",
-    "Tamil Nadu"
+    "Uttar Pradesh",
+    "Andhra Pradesh",
+    "Odisha",
+    "Mizoram"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Cheraw belongs to Mizoram.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00674",
+   "id": "static-gk-00673",
    "question": "Teej is a major festival of which state?",
    "options": [
-    "Manipur",
-    "Assam",
-    "Madhya Pradesh",
-    "Rajasthan"
+    "West Bengal",
+    "Rajasthan",
+    "Jharkhand",
+    "Karnataka"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Teej is celebrated mainly in Rajasthan.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00675",
+   "id": "static-gk-00674",
    "question": "The river Periyar originates from which of the following?",
    "options": [
-    "Satopanth Glacier",
-    "Amarkantak",
-    "Verinag",
-    "Sivagiri Hills"
+    "Sivagiri Hills",
+    "Kudali",
+    "Pilibhit",
+    "Trimbakeshwar"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Periyar originates from Sivagiri Hills.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00676",
-   "question": "Which of the following dams is built on the river Narmada?",
+   "id": "static-gk-00675",
+   "question": "Which of the following dams is built on the river Godavari?",
    "options": [
-    "Panchet Dam",
-    "Bhavani Sagar Dam",
-    "Koyna Dam",
-    "Omkareshwar Dam"
+    "Polavaram Dam",
+    "Salal Dam",
+    "Mettur Dam",
+    "Panchet Dam"
    ],
-   "answer": 3,
-   "explanation": "Omkareshwar Dam is built on the Narmada.",
+   "answer": 0,
+   "explanation": "Polavaram Dam is built on the Godavari.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00677",
+   "id": "static-gk-00676",
    "question": "Hemis National Park is located in which state?",
    "options": [
+    "Chhattisgarh",
     "Ladakh",
-    "Jharkhand",
-    "Himachal Pradesh",
-    "Maharashtra"
+    "Karnataka",
+    "Bihar"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Hemis National Park is located in Ladakh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00678",
+   "id": "static-gk-00677",
    "question": "Khardung La pass is located in which state or union territory?",
    "options": [
-    "Kerala",
-    "Ladakh",
     "Jammu and Kashmir",
-    "Arunachal Pradesh"
+    "Uttarakhand",
+    "Arunachal Pradesh",
+    "Ladakh"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Khardung La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00679",
+   "id": "static-gk-00678",
    "question": "What is the SI unit of Catalytic activity?",
    "options": [
-    "Lumen",
+    "Watt",
     "Tesla",
-    "Ohm",
+    "Weber",
     "Katal"
    ],
    "answer": 3,
@@ -10201,73 +10186,73 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00680",
+   "id": "static-gk-00679",
    "question": "Which instrument is used to measure Viscosity of liquids?",
    "options": [
-    "Crescograph",
     "Viscometer",
+    "Stethoscope",
     "Calorimeter",
-    "Thermometer"
+    "Radiometer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Viscometer is used to measure Viscosity of liquids.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00681",
+   "id": "static-gk-00680",
    "question": "Deficiency of which nutrient causes Ariboflavinosis?",
    "options": [
-    "Sodium",
     "Vitamin B2",
-    "Calcium",
-    "Vitamin B9"
+    "Sodium",
+    "Magnesium",
+    "Vitamin A"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00682",
+   "id": "static-gk-00681",
    "question": "Who is credited with Jet engine?",
    "options": [
-    "Thomas Alva Edison",
+    "Antonie van Leeuwenhoek",
+    "Jonas Salk",
     "Frank Whittle",
-    "Rene Laennec",
-    "Karl Benz"
+    "Edward Jenner"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Jet engine — Frank Whittle.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00683",
+   "id": "static-gk-00682",
    "question": "What is the chemical name of Oil of vitriol?",
    "options": [
-    "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Sulphuric acid (H2SO4)",
-    "Acetylsalicylic acid",
-    "Sodium bicarbonate (NaHCO3)"
+    "Calcium oxide (CaO)",
+    "Hydrochloric acid (HCl)",
+    "Potassium nitrate (KNO3)",
+    "Sulphuric acid (H2SO4)"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Oil of vitriol is Sulphuric acid (H2SO4).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00684",
+   "id": "static-gk-00683",
    "question": "Which branch of science deals with Garden cultivation?",
    "options": [
-    "Biology",
+    "Ophthalmology",
     "Horticulture",
     "Mechanics",
-    "Virology"
+    "Astrophysics"
    ],
    "answer": 1,
    "explanation": "Horticulture deals with Garden cultivation.",
@@ -10276,28 +10261,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00685",
-   "question": "Which planet or body is described as: Nebula?",
+   "id": "static-gk-00684",
+   "question": "Which planet or body is described as: Giant cloud of gas and dust in space?",
    "options": [
-    "Earth",
+    "Europa",
     "Nebula",
-    "Meteorite",
-    "Light year"
+    "Comet",
+    "Jupiter"
    ],
    "answer": 1,
-   "explanation": "Nebula — Nebula.",
+   "explanation": "Nebula — Giant cloud of gas and dust in space.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00686",
+   "id": "static-gk-00685",
    "question": "Srinivasa Ramanujan is known for which of the following?",
    "options": [
-    "Laws of falling bodies and telescope studies",
+    "Telephone",
     "Number theory",
     "Indian nuclear programme",
-    "Fahrenheit temperature scale"
+    "Quantum theory"
    ],
    "answer": 1,
    "explanation": "Srinivasa Ramanujan is known for Number theory.",
@@ -10306,12 +10291,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00687",
+   "id": "static-gk-00686",
    "question": "Reserve Bank of India is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
+    "Recommends distribution of taxes between the Centre and States",
     "Law-making body of a State",
-    "Second highest law officer of the Union",
+    "Head of the State Government",
     "Central bank and monetary authority"
    ],
    "answer": 3,
@@ -10321,72 +10306,57 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00688",
+   "id": "static-gk-00687",
    "question": "On which date is World Environment Day observed?",
    "options": [
-    "17 November",
-    "28 July",
+    "3 March",
     "5 June",
-    "14 December"
+    "2 October",
+    "18 April"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World Environment Day is observed on 5 June.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00689",
+   "id": "static-gk-00688",
    "question": "Where is the headquarters of New Development Bank?",
    "options": [
-    "Shanghai",
-    "New Delhi",
-    "Gland",
-    "Berlin"
+    "Rome",
+    "Basel",
+    "Brussels",
+    "Shanghai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "New Development Bank is headquartered at Shanghai.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00690",
-   "question": "Indian Premier League is associated with which sport?",
-   "options": [
-    "Football",
-    "Cricket",
-    "Multi-sport",
-    "Tennis"
-   ],
-   "answer": 1,
-   "explanation": "Indian Premier League is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00691",
+   "id": "static-gk-00689",
    "question": "Vyas Samman is associated with which of the following?",
    "options": [
-    "Third highest military decoration of India",
-    "Awards for Indian cinema",
-    "Second highest civilian award of India",
-    "Indian literary award"
+    "American award for journalism and letters",
+    "Indian literary award",
+    "Award for brave children in India",
+    "Indian award for social work and peace"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Vyas Samman — Indian literary award.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00692",
+   "id": "static-gk-00690",
    "question": "First Secretary-General of the United Nations is associated with which of the following?",
    "options": [
-    "New Zealand",
-    "Yuri Gagarin",
-    "Edmund Hillary",
+    "Chamonix",
+    "United States of America",
+    "Rabindranath Tagore",
     "Trygve Lie"
    ],
    "answer": 3,
@@ -10396,118 +10366,118 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00693",
+   "id": "static-gk-00691",
    "question": "Which is the longest river in Africa?",
    "options": [
-    "Amazon Rainforest",
-    "Nile",
-    "Volga",
-    "Majuli"
+    "Kanchenjunga",
+    "Rajasthan",
+    "Indonesia",
+    "Nile"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00694",
+   "id": "static-gk-00692",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Alluvial soil - Contains excess salt, found in dry coastal areas",
-    "Alluvial soil - Sandy soil of arid regions",
-    "Alluvial soil - Most fertile soil, found in the northern plains",
-    "Alluvial soil - Formed in waterlogged areas with organic matter"
+    "Mountain soil - Also called regur, ideal for cotton",
+    "Mountain soil - Found in hilly and forest regions",
+    "Mountain soil - Formed in waterlogged areas with organic matter",
+    "Mountain soil - Formed from crystalline rocks, rich in iron"
    ],
-   "answer": 2,
-   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00695",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "id": "static-gk-00693",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Natural gas",
-    "Uranium",
     "Limestone",
-    "Rock phosphate"
+    "Gold",
+    "Bauxite",
+    "Petroleum"
    ],
-   "answer": 3,
-   "explanation": "Rock phosphate is found in Rajasthan.",
+   "answer": 2,
+   "explanation": "Bauxite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00696",
-   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
+   "id": "static-gk-00694",
+   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
    "options": [
-    "Seshachalam Biosphere Reserve",
+    "Pachmarhi Biosphere Reserve",
     "Kanchenjunga Biosphere Reserve",
-    "Great Nicobar Biosphere Reserve",
-    "Sambhar Lake"
+    "Seshachalam Biosphere Reserve",
+    "Loktak Lake"
    ],
-   "answer": 3,
-   "explanation": "Sambhar Lake is located in Rajasthan.",
+   "answer": 0,
+   "explanation": "Pachmarhi Biosphere Reserve is located in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00697",
+   "id": "static-gk-00695",
    "question": "What is the capital of Burkina Faso?",
    "options": [
+    "Tallinn",
     "Ouagadougou",
-    "Paris",
-    "Bandar Seri Begawan",
-    "Andorra la Vella"
+    "Tbilisi",
+    "Managua"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Burkina Faso is Ouagadougou.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00698",
+   "id": "static-gk-00696",
    "question": "Which element has the chemical symbol Hs?",
    "options": [
-    "Seaborgium",
-    "Hassium",
-    "Meitnerium",
-    "Flerovium"
+    "Copper",
+    "Nobelium",
+    "Platinum",
+    "Hassium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Hs is the symbol of Hassium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00699",
+   "id": "static-gk-00697",
    "question": "What is the capital of Madhya Pradesh?",
    "options": [
     "Patna",
-    "Hyderabad",
-    "Agartala",
-    "Bhopal"
+    "Bhopal",
+    "Amaravati",
+    "Gangtok"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Madhya Pradesh is Bhopal.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00700",
+   "id": "static-gk-00698",
    "question": "Lion Capital of Ashoka holds which of the following positions in India?",
    "options": [
-    "National Flower",
+    "National Animal",
     "National Emblem",
-    "National Anthem",
-    "National Song"
+    "National Flower",
+    "National Fruit"
    ],
    "answer": 1,
    "explanation": "Lion Capital of Ashoka is the National Emblem of India.",
@@ -10516,27 +10486,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00701",
+   "id": "static-gk-00699",
    "question": "First Indian Prime Minister to visit China is associated with which of the following?",
    "options": [
+    "Sucheta Kripalani",
+    "Jawaharlal Nehru",
     "Rakesh Sharma",
-    "Karnam Malleswari",
-    "Reita Faria",
-    "Jawaharlal Nehru"
+    "Justice Fathima Beevi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian Prime Minister to visit China — Jawaharlal Nehru.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00702",
+   "id": "static-gk-00700",
    "question": "Kolattam is a folk or classical dance form of which state?",
    "options": [
+    "Kerala",
+    "Uttar Pradesh",
     "Gujarat",
-    "Jammu and Kashmir",
-    "Tamil Nadu",
     "Andhra Pradesh"
    ],
    "answer": 3,
@@ -10546,27 +10516,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00703",
+   "id": "static-gk-00701",
    "question": "Chapchar Kut is a major festival of which state?",
    "options": [
-    "Ladakh",
-    "Kerala",
-    "Karnataka",
-    "Mizoram"
+    "Nagaland",
+    "Arunachal Pradesh",
+    "Mizoram",
+    "Maharashtra"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Chapchar Kut is celebrated mainly in Mizoram.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00704",
+   "id": "static-gk-00702",
    "question": "The river Vaigai originates from which of the following?",
    "options": [
-    "Amarkantak",
-    "Mapchachungo",
-    "Kudali",
+    "Multai",
+    "Beas Kund",
+    "Nepal Himalayas",
     "Varusanadu Hills"
    ],
    "answer": 3,
@@ -10576,42 +10546,42 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00705",
-   "question": "Which of the following dams is built on the river Bhavani?",
+   "id": "static-gk-00703",
+   "question": "Which of the following dams is built on the river Damodar?",
    "options": [
-    "Baglihar Dam",
-    "Bhakra Nangal Dam",
-    "Sardar Sarovar Dam",
-    "Bhavani Sagar Dam"
+    "Farakka Barrage",
+    "Panchet Dam",
+    "Rihand Dam",
+    "Mettur Dam"
    ],
-   "answer": 3,
-   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
+   "answer": 1,
+   "explanation": "Panchet Dam is built on the Damodar.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00706",
+   "id": "static-gk-00704",
    "question": "Sunderbans Tiger Reserve is located in which state?",
    "options": [
+    "Karnataka",
     "West Bengal",
-    "Arunachal Pradesh",
-    "Assam",
-    "Chhattisgarh"
+    "Chhattisgarh",
+    "Assam"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Sunderbans Tiger Reserve is located in West Bengal.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00707",
+   "id": "static-gk-00705",
    "question": "Pir Panjal Pass pass is located in which state or union territory?",
    "options": [
-    "Sikkim",
-    "Rajasthan",
-    "Ladakh",
+    "Himachal Pradesh",
+    "Maharashtra",
+    "Andhra Pradesh",
     "Jammu and Kashmir"
    ],
    "answer": 3,
@@ -10621,58 +10591,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00708",
+   "id": "static-gk-00706",
    "question": "What is the SI unit of Plane angle?",
    "options": [
-    "Newton",
-    "Weber",
-    "Joule per Kelvin",
-    "Radian"
+    "Farad",
+    "Radian",
+    "Candela",
+    "Mole"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Plane angle is the Radian.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00709",
+   "id": "static-gk-00707",
    "question": "Which instrument is used to measure Hearing sensitivity?",
    "options": [
+    "Spherometer",
     "Audiometer",
-    "Seismograph",
     "Pyrometer",
     "Radiometer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Audiometer is used to measure Hearing sensitivity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00710",
-   "question": "Which disease is caused by the deficiency of Vitamin B2?",
+   "id": "static-gk-00708",
+   "question": "Which disease is caused by the deficiency of Vitamin B9?",
    "options": [
+    "Anaemia",
+    "Megaloblastic anaemia",
     "Ariboflavinosis",
-    "Pernicious anaemia",
-    "Tetany",
-    "Tooth decay"
+    "Muscle weakness"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00711",
+   "id": "static-gk-00709",
    "question": "Who is credited with Transistor?",
    "options": [
     "John Bardeen and colleagues",
-    "Henry Cavendish",
-    "J. J. Thomson",
-    "Michael Faraday"
+    "Tim Berners-Lee",
+    "William Harvey",
+    "Isaac Newton"
    ],
    "answer": 0,
    "explanation": "Transistor — John Bardeen and colleagues.",
@@ -10681,28 +10651,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00712",
+   "id": "static-gk-00710",
    "question": "What is the chemical name of Milk of magnesia?",
    "options": [
+    "Sodium bicarbonate and tartaric acid",
     "Magnesium hydroxide (Mg(OH)2)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Potassium aluminium sulphate",
-    "Nitrous oxide (N2O)"
+    "Calcium oxide (CaO)",
+    "Solid carbon dioxide (CO2)"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Milk of magnesia is Magnesium hydroxide (Mg(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00713",
+   "id": "static-gk-00711",
    "question": "Which branch of science deals with Tissues?",
    "options": [
     "Histology",
-    "Nuclear physics",
     "Ophthalmology",
-    "Geology"
+    "Pharmacology",
+    "Palaeontology"
    ],
    "answer": 0,
    "explanation": "Histology deals with Tissues.",
@@ -10711,28 +10681,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00714",
-   "question": "Which planet or body is described as: Saturn?",
+   "id": "static-gk-00712",
+   "question": "Which planet or body is described as: Largest moon of Saturn?",
    "options": [
     "Titan",
-    "Asteroid",
     "Europa",
-    "Saturn"
+    "Lunar eclipse",
+    "Pluto"
    ],
    "answer": 0,
-   "explanation": "Titan — Saturn.",
+   "explanation": "Titan — Largest moon of Saturn.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00715",
+   "id": "static-gk-00713",
    "question": "Alessandro Volta is known for which of the following?",
    "options": [
     "Electric battery",
-    "Missile and space launch technology",
     "Telephone",
-    "Atomic model"
+    "Double helix structure of DNA",
+    "Ohm's law"
    ],
    "answer": 0,
    "explanation": "Alessandro Volta is known for Electric battery.",
@@ -10741,43 +10711,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00716",
+   "id": "static-gk-00714",
    "question": "Rajya Sabha is best described as which of the following?",
    "options": [
-    "Audits government accounts",
-    "Head of the State Government",
-    "Regulator of the insurance sector",
-    "Council of States, permanent house"
+    "Constitutional head of a State",
+    "Council of States, permanent house",
+    "Supervises elections to Parliament and State legislatures",
+    "Apex judicial body of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Rajya Sabha — Council of States, permanent house.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00717",
+   "id": "static-gk-00715",
    "question": "On which date is International Day of Education observed?",
    "options": [
+    "17 May",
+    "30 April",
     "24 January",
-    "14 December",
-    "20 March",
     "4 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "International Day of Education is observed on 24 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00718",
+   "id": "static-gk-00716",
    "question": "Where is the headquarters of World Wide Fund for Nature?",
    "options": [
-    "Manila",
-    "Beijing",
+    "Vienna",
+    "Bengaluru",
     "Gland",
-    "Lausanne"
+    "Beijing"
    ],
    "answer": 2,
    "explanation": "World Wide Fund for Nature is headquartered at Gland.",
@@ -10786,28 +10756,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00719",
-   "question": "Irani Cup is associated with which sport?",
-   "options": [
-    "Badminton",
-    "Tennis",
-    "Cricket",
-    "Football"
-   ],
-   "answer": 2,
-   "explanation": "Irani Cup is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00720",
+   "id": "static-gk-00717",
    "question": "Dronacharya Award is associated with which of the following?",
    "options": [
-    "American award for music",
+    "Lifetime achievement in Indian sports",
     "Coaching excellence in Indian sports",
-    "Indian award for research",
-    "UNESCO award for popularisation of science"
+    "Highest literary award of India",
+    "Indian literary award"
    ],
    "answer": 1,
    "explanation": "Dronacharya Award — Coaching excellence in Indian sports.",
@@ -10816,12 +10771,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00721",
+   "id": "static-gk-00718",
    "question": "First person to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Rabindranath Tagore",
-    "Uruguay",
-    "Roger Bannister",
+    "United States of America",
+    "Yuri Gagarin",
+    "Sirimavo Bandaranaike",
     "Edmund Hillary"
    ],
    "answer": 3,
@@ -10831,13 +10786,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00722",
+   "id": "static-gk-00719",
    "question": "Which country shares the longest border with India?",
    "options": [
     "Bangladesh",
-    "Norway",
-    "Kanchenjunga",
-    "Nile"
+    "Tibetan Plateau",
+    "Amazon",
+    "Mumbai"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -10846,193 +10801,193 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00723",
+   "id": "static-gk-00720",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Alluvial soil - Also called regur, ideal for cotton",
-    "Alluvial soil - Most fertile soil, found in the northern plains",
-    "Alluvial soil - Formed in waterlogged areas with organic matter",
-    "Alluvial soil - Formed by leaching in high rainfall areas"
+    "Mountain soil - Sandy soil of arid regions",
+    "Mountain soil - Most fertile soil, found in the northern plains",
+    "Mountain soil - Contains excess salt, found in dry coastal areas",
+    "Mountain soil - Found in hilly and forest regions"
    ],
-   "answer": 1,
-   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00724",
-   "question": "Which mineral is found in large quantities in Jharkhand?",
+   "id": "static-gk-00721",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
+    "Petroleum",
     "Graphite",
     "Coal",
-    "Manganese",
-    "Uranium"
+    "Barytes"
    ],
-   "answer": 3,
-   "explanation": "Uranium is found in Jharkhand.",
+   "answer": 1,
+   "explanation": "Graphite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00725",
-   "question": "Which biosphere reserve or wetland is located in Sikkim?",
+   "id": "static-gk-00722",
+   "question": "Which biosphere reserve or wetland is located in Manipur?",
    "options": [
-    "Keoladeo Ghana",
-    "Nilgiri Biosphere Reserve",
-    "Gulf of Mannar Biosphere Reserve",
-    "Kanchenjunga Biosphere Reserve"
+    "Wular Lake",
+    "Loktak Lake",
+    "Kanchenjunga Biosphere Reserve",
+    "Sundarbans Biosphere Reserve"
    ],
-   "answer": 3,
-   "explanation": "Kanchenjunga Biosphere Reserve is located in Sikkim.",
+   "answer": 1,
+   "explanation": "Loktak Lake is located in Manipur.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00726",
+   "id": "static-gk-00723",
    "question": "What is the capital of Equatorial Guinea?",
    "options": [
-    "Tbilisi",
+    "Bern",
+    "Buenos Aires",
     "Malabo",
-    "Madrid",
-    "Bandar Seri Begawan"
+    "Vatican City"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Equatorial Guinea is Malabo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00727",
+   "id": "static-gk-00724",
    "question": "Which element has the chemical symbol Xe?",
    "options": [
-    "Calcium",
+    "Sulphur",
+    "Neon",
     "Xenon",
-    "Phosphorus",
-    "Potassium"
+    "Silver"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Xe is the symbol of Xenon.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00728",
+   "id": "static-gk-00725",
    "question": "What is the capital of Tamil Nadu?",
    "options": [
     "Chandigarh",
-    "Kolkata",
-    "Bhubaneswar",
-    "Chennai"
+    "Chennai",
+    "Panaji",
+    "Gandhinagar"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Tamil Nadu is Chennai.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00729",
-   "question": "Banyan holds which of the following positions in India?",
+   "id": "static-gk-00726",
+   "question": "Indian Rupee holds which of the following positions in India?",
    "options": [
-    "National Tree",
+    "National Aquatic Animal",
+    "National Anthem",
     "National Song",
-    "National River",
-    "National Calendar"
+    "National Currency"
    ],
-   "answer": 0,
-   "explanation": "Banyan is the National Tree of India.",
+   "answer": 3,
+   "explanation": "Indian Rupee is the National Currency of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00730",
+   "id": "static-gk-00727",
    "question": "First Indian to win a Nobel Prize is associated with which of the following?",
    "options": [
+    "Tenzing Norgay",
     "Rabindranath Tagore",
-    "Mihir Sen",
-    "Abhinav Bindra",
-    "Dr. Rajendra Prasad"
+    "Justice Fathima Beevi",
+    "Rakesh Sharma"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First Indian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00731",
+   "id": "static-gk-00728",
    "question": "Kummi is a folk or classical dance form of which state?",
    "options": [
-    "Assam",
+    "Tamil Nadu",
+    "Gujarat",
     "Uttar Pradesh",
-    "Nagaland",
-    "Tamil Nadu"
+    "Jharkhand"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Kummi belongs to Tamil Nadu.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00732",
+   "id": "static-gk-00729",
    "question": "Bhagoria is a major festival of which state?",
    "options": [
-    "Assam",
-    "Kerala",
+    "Arunachal Pradesh",
     "Madhya Pradesh",
-    "West Bengal"
+    "Rajasthan",
+    "Gujarat"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Bhagoria is celebrated mainly in Madhya Pradesh.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00733",
+   "id": "static-gk-00730",
    "question": "The river Godavari originates from which of the following?",
    "options": [
-    "Trimbakeshwar",
-    "Bhimashankar",
-    "Udaipur",
-    "Gangotri Glacier"
+    "Multai",
+    "Amarkantak",
+    "Varusanadu Hills",
+    "Trimbakeshwar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Godavari originates from Trimbakeshwar.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00734",
-   "question": "Which of the following dams is built on the river Narmada?",
+   "id": "static-gk-00731",
+   "question": "Which of the following dams is built on the river Chenab?",
    "options": [
+    "Farakka Barrage",
+    "Srisailam Dam",
     "Baglihar Dam",
-    "Idukki Dam",
-    "Indira Sagar Dam",
-    "Sardar Sarovar Dam"
+    "Bhavani Sagar Dam"
    ],
    "answer": 2,
-   "explanation": "Indira Sagar Dam is built on the Narmada.",
+   "explanation": "Baglihar Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00735",
+   "id": "static-gk-00732",
    "question": "Udanti Sitanadi Tiger Reserve is located in which state?",
    "options": [
-    "Bihar",
-    "Maharashtra",
+    "Uttar Pradesh",
+    "Rajasthan",
     "Chhattisgarh",
-    "Karnataka"
+    "Gujarat"
    ],
    "answer": 2,
    "explanation": "Udanti Sitanadi Tiger Reserve is located in Chhattisgarh.",
@@ -11041,43 +10996,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00736",
-   "question": "Which of the following passes is located in Jammu and Kashmir?",
+   "id": "static-gk-00733",
+   "question": "Which of the following passes is located in Arunachal Pradesh?",
    "options": [
+    "Niti Pass",
     "Se La Pass",
-    "Bomdila Pass",
-    "Banihal Pass",
-    "Mana Pass"
+    "Zoji La",
+    "Rohtang Pass"
    ],
-   "answer": 2,
-   "explanation": "Banihal Pass is a pass in Jammu and Kashmir.",
+   "answer": 1,
+   "explanation": "Se La Pass is a pass in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00737",
+   "id": "static-gk-00734",
    "question": "What is the SI unit of Amount of substance?",
    "options": [
+    "Reciprocal metre",
+    "Pascal",
     "Mole",
-    "Pascal second",
-    "Siemens",
-    "Metre"
+    "Joule per Kelvin"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The SI unit of Amount of substance is the Mole.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00738",
+   "id": "static-gk-00735",
    "question": "Which instrument is used to measure Wind speed?",
    "options": [
-    "Crescograph",
+    "Microscope",
     "Barometer",
     "Anemometer",
-    "Manometer"
+    "Audiometer"
    ],
    "answer": 2,
    "explanation": "Anemometer is used to measure Wind speed.",
@@ -11086,27 +11041,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00739",
-   "question": "Which disease is caused by the deficiency of Calcium?",
+   "id": "static-gk-00736",
+   "question": "Which disease is caused by the deficiency of Magnesium?",
    "options": [
-    "Osteoporosis",
-    "Night blindness",
-    "Haemolysis of red blood cells",
-    "Tetany"
+    "Tetany",
+    "Pernicious anaemia",
+    "Anaemia and bone disorders",
+    "Delayed blood clotting"
    ],
    "answer": 0,
-   "explanation": "Deficiency of Calcium causes Osteoporosis.",
+   "explanation": "Deficiency of Magnesium causes Tetany.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00740",
+   "id": "static-gk-00737",
    "question": "Who is credited with Laser?",
    "options": [
-    "John Logie Baird",
-    "Joseph Lister",
-    "Henry Cavendish",
+    "Charles Babbage",
+    "Frank Whittle",
+    "Daniel Rutherford",
     "Theodore Maiman"
    ],
    "answer": 3,
@@ -11116,13 +11071,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00741",
+   "id": "static-gk-00738",
    "question": "What is the chemical name of Lime water?",
    "options": [
-    "Sodium tetraborate (Na2B4O7.10H2O)",
     "Sodium chloride (NaCl)",
+    "Zinc sulphate (ZnSO4.7H2O)",
     "Calcium hydroxide (Ca(OH)2)",
-    "Potassium hydroxide (KOH)"
+    "Hydrated magnesium silicate"
    ],
    "answer": 2,
    "explanation": "Lime water is Calcium hydroxide (Ca(OH)2).",
@@ -11131,73 +11086,73 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00742",
+   "id": "static-gk-00739",
    "question": "Which branch of science deals with Cells?",
    "options": [
-    "Botany",
-    "Thermodynamics",
-    "Nuclear physics",
-    "Cytology"
+    "Sericulture",
+    "Dermatology",
+    "Cytology",
+    "Geology"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Cytology deals with Cells.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00743",
-   "question": "Which of the following statements about Nebula is correct?",
+   "id": "static-gk-00740",
+   "question": "Which of the following statements about Black hole is correct?",
    "options": [
-    "Nebula",
-    "Astronomical unit",
-    "Saturn",
-    "Moon"
+    "Average distance between Earth and the Sun",
+    "Occurs when the Moon passes directly between the Sun and Earth",
+    "Farthest known major planet from the Sun",
+    "Region of spacetime with gravity so strong that even light cannot escape"
    ],
-   "answer": 0,
-   "explanation": "Nebula: Nebula.",
+   "answer": 3,
+   "explanation": "Black hole: Region of spacetime with gravity so strong that even light cannot escape.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00744",
+   "id": "static-gk-00741",
    "question": "Andre Ampere is known for which of the following?",
    "options": [
-    "Heliocentric model of the Solar System",
-    "Ionisation theory of stars",
-    "Missile and space launch technology",
-    "Electrodynamics"
+    "Ornithology in India",
+    "Phonograph and practical electric bulb",
+    "Electrodynamics",
+    "Atomic model"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Andre Ampere is known for Electrodynamics.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00745",
+   "id": "static-gk-00742",
    "question": "Supreme Court of India is best described as which of the following?",
    "options": [
+    "Regulator of telecommunications",
+    "Policy think tank of the Government of India",
     "Apex judicial body of India",
-    "Regulator of the securities market",
-    "Head of the Indian judiciary",
-    "Constitutional head of the Republic"
+    "Regulator of the insurance sector"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Supreme Court of India — Apex judicial body of India.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00746",
+   "id": "static-gk-00743",
    "question": "On which date is International Mother Earth Day observed?",
    "options": [
     "22 April",
-    "2 February",
-    "14 December",
-    "19 November"
+    "30 April",
+    "28 July",
+    "1 May"
    ],
    "answer": 0,
    "explanation": "International Mother Earth Day is observed on 22 April.",
@@ -11206,28 +11161,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00747",
+   "id": "static-gk-00744",
    "question": "Where is the headquarters of United Nations?",
    "options": [
-    "Vienna",
-    "Montreal",
     "New York",
-    "Kathmandu"
+    "Bengaluru",
+    "Kathmandu",
+    "Geneva"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "United Nations is headquartered at New York.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00748",
+   "id": "static-gk-00745",
+   "question": "Merdeka Cup is associated with which sport?",
+   "options": [
+    "Football",
+    "Cricket",
+    "Hockey",
+    "Badminton"
+   ],
+   "answer": 0,
+   "explanation": "Merdeka Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00746",
    "question": "Kalinga Prize is associated with which of the following?",
    "options": [
-    "Highest peacetime gallantry award of India",
+    "Second highest military decoration of India",
     "UNESCO award for popularisation of science",
-    "British award for fiction",
-    "Award for progress in spiritual matters"
+    "Fourth highest civilian award of India",
+    "Highest sporting honour of India"
    ],
    "answer": 1,
    "explanation": "Kalinga Prize — UNESCO award for popularisation of science.",
@@ -11236,88 +11206,88 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00749",
+   "id": "static-gk-00747",
    "question": "First country to send a human into space is associated with which of the following?",
    "options": [
+    "Chamonix",
     "Soviet Union",
-    "Rabindranath Tagore",
-    "Junko Tabei",
-    "Joshua Slocum"
+    "Karnam Malleswari",
+    "Roger Bannister"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First country to send a human into space — Soviet Union.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00750",
+   "id": "static-gk-00748",
    "question": "Which Indian city is called the City of Temples?",
    "options": [
-    "Punjab",
-    "Andhra Pradesh",
+    "Ethiopia",
     "Varanasi",
-    "Mumbai"
+    "Arctic Ocean",
+    "Japan"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00751",
+   "id": "static-gk-00749",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Mountain soil - Found in hilly and forest regions",
-    "Mountain soil - Also called regur, ideal for cotton",
-    "Mountain soil - Formed from crystalline rocks, rich in iron",
-    "Mountain soil - Sandy soil of arid regions"
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Red soil - Formed by leaching in high rainfall areas",
+    "Red soil - Sandy soil of arid regions",
+    "Red soil - Also called regur, ideal for cotton"
    ],
    "answer": 0,
-   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
+   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00752",
+   "id": "static-gk-00750",
    "question": "Which mineral is found in large quantities in Rajasthan?",
    "options": [
-    "Graphite",
-    "Chromite",
-    "Lead and zinc",
-    "Manganese"
+    "Bauxite",
+    "Rock phosphate",
+    "Uranium",
+    "Limestone"
    ],
-   "answer": 2,
-   "explanation": "Lead and zinc is found in Rajasthan.",
+   "answer": 1,
+   "explanation": "Rock phosphate is found in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00753",
-   "question": "Which biosphere reserve or wetland is located in Manipur?",
+   "id": "static-gk-00751",
+   "question": "Which biosphere reserve or wetland is located in Himachal Pradesh?",
    "options": [
-    "Keoladeo Ghana",
-    "Agasthyamalai Biosphere Reserve",
-    "Loktak Lake",
-    "Gulf of Mannar Biosphere Reserve"
+    "Seshachalam Biosphere Reserve",
+    "Pachmarhi Biosphere Reserve",
+    "Cold Desert Biosphere Reserve",
+    "Chilika Lake"
    ],
    "answer": 2,
-   "explanation": "Loktak Lake is located in Manipur.",
+   "explanation": "Cold Desert Biosphere Reserve is located in Himachal Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00754",
+   "id": "static-gk-00752",
    "question": "What is the capital of New Zealand?",
    "options": [
-    "Berlin",
+    "Kigali",
     "Wellington",
-    "London",
-    "Skopje"
+    "Paramaribo",
+    "Dodoma"
    ],
    "answer": 1,
    "explanation": "The capital of New Zealand is Wellington.",
@@ -11326,58 +11296,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00755",
+   "id": "static-gk-00753",
    "question": "Which element has the chemical symbol Tl?",
    "options": [
-    "Platinum",
-    "Iron",
-    "Gallium",
-    "Thallium"
+    "Roentgenium",
+    "Thallium",
+    "Argon",
+    "Magnesium"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Tl is the symbol of Thallium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00756",
+   "id": "static-gk-00754",
    "question": "What is the capital of Rajasthan?",
    "options": [
-    "Raipur",
+    "Ranchi",
+    "Shillong",
     "Jaipur",
-    "Mumbai",
-    "Itanagar"
+    "Kohima"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Rajasthan is Jaipur.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00757",
-   "question": "Ganges River Dolphin holds which of the following positions in India?",
+   "id": "static-gk-00755",
+   "question": "Ganga holds which of the following positions in India?",
    "options": [
-    "National Calendar",
-    "National Aquatic Animal",
-    "National Fruit",
-    "National Currency"
+    "National River",
+    "National Bird",
+    "National Tree",
+    "National Anthem"
    ],
-   "answer": 1,
-   "explanation": "Ganges River Dolphin is the National Aquatic Animal of India.",
+   "answer": 0,
+   "explanation": "Ganga is the National River of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00758",
+   "id": "static-gk-00756",
    "question": "First Indian woman IPS officer is associated with which of the following?",
    "options": [
     "Kiran Bedi",
-    "Mahesh Bhupathi",
-    "Sucheta Kripalani",
-    "Rakesh Sharma"
+    "Bachendri Pal",
+    "Bombay and Thane",
+    "Jawaharlal Nehru"
    ],
    "answer": 0,
    "explanation": "First Indian woman IPS officer — Kiran Bedi.",
@@ -11386,12 +11356,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00759",
+   "id": "static-gk-00757",
    "question": "Lavani is a folk or classical dance form of which state?",
    "options": [
-    "Gujarat",
-    "Mizoram",
+    "Tamil Nadu",
     "Meghalaya",
+    "Karnataka",
     "Maharashtra"
    ],
    "answer": 3,
@@ -11401,102 +11371,102 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00760",
+   "id": "static-gk-00758",
    "question": "Me-Dam-Me-Phi is a major festival of which state?",
    "options": [
-    "Rajasthan",
-    "Maharashtra",
-    "Odisha",
-    "Assam"
+    "Assam",
+    "Tamil Nadu",
+    "Gujarat",
+    "Madhya Pradesh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Me-Dam-Me-Phi is celebrated mainly in Assam.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00761",
+   "id": "static-gk-00759",
    "question": "The river Penna originates from which of the following?",
    "options": [
+    "Udaipur",
+    "Beas Kund",
     "Nandi Hills",
-    "Chota Nagpur Plateau",
-    "Janapav Hill",
-    "Amarkantak"
+    "Varusanadu Hills"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Penna originates from Nandi Hills.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00762",
-   "question": "Which of the following dams is built on the river Chenab?",
+   "id": "static-gk-00760",
+   "question": "Which of the following dams is built on the river Narmada?",
    "options": [
-    "Idukki Dam",
-    "Mettur Dam",
-    "Salal Dam",
-    "Rihand Dam"
+    "Sardar Sarovar Dam",
+    "Rihand Dam",
+    "Bhakra Nangal Dam",
+    "Bhavani Sagar Dam"
    ],
-   "answer": 2,
-   "explanation": "Salal Dam is built on the Chenab.",
+   "answer": 0,
+   "explanation": "Sardar Sarovar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00763",
+   "id": "static-gk-00761",
    "question": "Ranthambore National Park is located in which state?",
    "options": [
+    "Maharashtra",
+    "Kerala",
     "Rajasthan",
-    "Mizoram",
-    "Bihar",
-    "Gujarat"
+    "Arunachal Pradesh"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ranthambore National Park is located in Rajasthan.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00764",
-   "question": "Which of the following passes is located in Uttarakhand?",
+   "id": "static-gk-00762",
+   "question": "Which of the following passes is located in Himachal Pradesh?",
    "options": [
-    "Mana Pass",
-    "Fotu La",
-    "Chang La",
-    "Lipulekh Pass"
+    "Baralacha La",
+    "Banihal Pass",
+    "Niti Pass",
+    "Khardung La"
    ],
    "answer": 0,
-   "explanation": "Mana Pass is a pass in Uttarakhand.",
+   "explanation": "Baralacha La is a pass in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00765",
+   "id": "static-gk-00763",
    "question": "What is the SI unit of Solid angle?",
    "options": [
+    "Kilogram",
     "Steradian",
-    "Farad",
-    "Henry",
-    "Newton"
+    "Joule per Kelvin",
+    "Radian"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Solid angle is the Steradian.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00766",
+   "id": "static-gk-00764",
    "question": "Which instrument is used to measure Earthquakes?",
    "options": [
-    "Speedometer",
-    "Viscometer",
-    "Altimeter",
+    "Chronometer",
+    "Nephelometer",
+    "Potometer",
     "Seismograph"
    ],
    "answer": 3,
@@ -11506,27 +11476,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00767",
-   "question": "Which disease is caused by the deficiency of Vitamin B3?",
+   "id": "static-gk-00765",
+   "question": "Which disease is caused by the deficiency of Iodine?",
    "options": [
-    "Pellagra",
-    "Delayed blood clotting",
-    "Scurvy",
-    "Muscle weakness"
+    "Night blindness",
+    "Goitre",
+    "Ariboflavinosis",
+    "Tetany"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
+   "answer": 1,
+   "explanation": "Deficiency of Iodine causes Goitre.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00768",
+   "id": "static-gk-00766",
    "question": "Who is credited with Refrigerator?",
    "options": [
-    "Henry Cavendish",
-    "James Watt",
-    "Theodore Maiman",
+    "Willis Carrier",
+    "Niels Bohr",
+    "George Cayley",
     "Jacob Perkins"
    ],
    "answer": 3,
@@ -11536,87 +11506,87 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00769",
+   "id": "static-gk-00767",
    "question": "What is the chemical name of Plaster of Paris?",
    "options": [
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Sulphuric acid (H2SO4)",
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Sodium bicarbonate (NaHCO3)",
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Magnesium sulphate (MgSO4.7H2O)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Plaster of Paris is Calcium sulphate hemihydrate (CaSO4.1/2H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00770",
+   "id": "static-gk-00768",
    "question": "Which branch of science deals with Classification of organisms?",
    "options": [
-    "Nuclear physics",
-    "Anatomy",
-    "Cytology",
-    "Taxonomy"
+    "Taxonomy",
+    "Etymology",
+    "Acoustics",
+    "Ichthyology"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Taxonomy deals with Classification of organisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00771",
-   "question": "Which of the following statements about Asteroid is correct?",
+   "id": "static-gk-00769",
+   "question": "Which of the following statements about Saturn is correct?",
    "options": [
-    "Mars",
-    "Mercury",
-    "Red Planet",
-    "Asteroid"
+    "Second planet from the Sun",
+    "Planet with the largest and brightest ring system",
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Rotates on its side with extreme axial tilt"
    ],
-   "answer": 3,
-   "explanation": "Asteroid: Asteroid.",
+   "answer": 1,
+   "explanation": "Saturn: Planet with the largest and brightest ring system.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00772",
+   "id": "static-gk-00770",
    "question": "Lord Kelvin is known for which of the following?",
    "options": [
-    "Missile and space launch technology",
-    "Theory of evolution",
-    "Electrodynamics",
-    "Absolute temperature scale"
+    "Absolute temperature scale",
+    "Palaeobotany in India",
+    "Bose-Einstein statistics",
+    "Boyle's law of gases"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Lord Kelvin is known for Absolute temperature scale.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00773",
+   "id": "static-gk-00771",
    "question": "NITI Aayog Vice Chairman is best described as which of the following?",
    "options": [
+    "Ex-officio Chairman of the Rajya Sabha",
     "Deputy to the Prime Minister in the policy think tank",
-    "Constitutional head of a State",
-    "Local self-government at the village level",
-    "Audits government accounts"
+    "Regulator of the insurance sector",
+    "Council of States, permanent house"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "NITI Aayog Vice Chairman — Deputy to the Prime Minister in the policy think tank.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00774",
+   "id": "static-gk-00772",
    "question": "On which date is World Cities Day observed?",
    "options": [
-    "20 June",
-    "13 February",
-    "2 October",
+    "25 January",
+    "1 December",
+    "first Monday of October",
     "31 October"
    ],
    "answer": 3,
@@ -11626,13 +11596,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00775",
+   "id": "static-gk-00773",
    "question": "Where is the headquarters of World Intellectual Property Organization?",
    "options": [
     "Geneva",
-    "Vienna",
-    "Nairobi",
-    "Jakarta"
+    "Washington, D.C.",
+    "Lausanne",
+    "Dubai"
    ],
    "answer": 0,
    "explanation": "World Intellectual Property Organization is headquartered at Geneva.",
@@ -11641,58 +11611,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00776",
+   "id": "static-gk-00774",
    "question": "World Test Championship is associated with which sport?",
    "options": [
     "Football",
+    "Table Tennis",
     "Cricket",
-    "Hockey",
-    "Badminton"
+    "Tennis"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World Test Championship is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00777",
+   "id": "static-gk-00775",
    "question": "Indira Gandhi Prize is associated with which of the following?",
    "options": [
-    "Highest sporting honour of India",
     "Indian award for peace, disarmament and development",
-    "Coaching excellence in Indian sports",
-    "Alternative Nobel Prize"
+    "Highest literary award of India",
+    "Literary award for Indian languages",
+    "Fourth highest civilian award of India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Indira Gandhi Prize — Indian award for peace, disarmament and development.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00778",
+   "id": "static-gk-00776",
    "question": "First President of the United States is associated with which of the following?",
    "options": [
-    "George Washington",
-    "Rabindranath Tagore",
-    "Roald Amundsen",
-    "New Zealand"
+    "England",
+    "Roger Bannister",
+    "Junko Tabei",
+    "George Washington"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First President of the United States — George Washington.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00779",
+   "id": "static-gk-00777",
    "question": "Which is the largest rainforest in the world?",
    "options": [
-    "Mount Kilimanjaro",
-    "Indonesia",
+    "Tamil Nadu",
+    "Lake Superior",
     "Amazon Rainforest",
-    "Ireland"
+    "Andes"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -11701,88 +11671,88 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00780",
+   "id": "static-gk-00778",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Mountain soil - Found in hilly and forest regions",
-    "Mountain soil - Formed in waterlogged areas with organic matter",
-    "Mountain soil - Sandy soil of arid regions",
-    "Mountain soil - Contains excess salt, found in dry coastal areas"
+    "Red soil - Also called regur, ideal for cotton",
+    "Red soil - Sandy soil of arid regions",
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Red soil - Formed in waterlogged areas with organic matter"
    ],
-   "answer": 0,
-   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00781",
-   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
+   "id": "static-gk-00779",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Chromite",
-    "Gold",
     "Barytes",
-    "Mica"
+    "Manganese",
+    "Mica",
+    "Kyanite"
    ],
-   "answer": 2,
-   "explanation": "Barytes is found in Andhra Pradesh.",
+   "answer": 1,
+   "explanation": "Manganese is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00782",
-   "question": "Which biosphere reserve or wetland is located in Odisha?",
+   "id": "static-gk-00780",
+   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
    "options": [
-    "Agasthyamalai Biosphere Reserve",
-    "Achanakmar Amarkantak Biosphere Reserve",
-    "Chilika Lake",
-    "Pachmarhi Biosphere Reserve"
+    "Simlipal Biosphere Reserve",
+    "Keoladeo Ghana",
+    "Gulf of Mannar Biosphere Reserve",
+    "Cold Desert Biosphere Reserve"
    ],
-   "answer": 2,
-   "explanation": "Chilika Lake is located in Odisha.",
+   "answer": 1,
+   "explanation": "Keoladeo Ghana is located in Rajasthan.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00783",
+   "id": "static-gk-00781",
    "question": "What is the capital of Madagascar?",
    "options": [
-    "Sofia",
-    "Addis Ababa",
-    "Prague",
-    "Antananarivo"
+    "Bridgetown",
+    "Kabul",
+    "Antananarivo",
+    "Mbabane"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Madagascar is Antananarivo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00784",
+   "id": "static-gk-00782",
    "question": "Which element has the chemical symbol Db?",
    "options": [
-    "Rhenium",
-    "Dubnium",
-    "Copernicium",
-    "Arsenic"
+    "Tantalum",
+    "Barium",
+    "Tungsten",
+    "Dubnium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Db is the symbol of Dubnium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00785",
+   "id": "static-gk-00783",
    "question": "What is the capital of Sikkim?",
    "options": [
     "Gangtok",
-    "Amaravati",
-    "Itanagar",
-    "Kolkata"
+    "Imphal",
+    "Dehradun",
+    "Agartala"
    ],
    "answer": 0,
    "explanation": "The capital of Sikkim is Gangtok.",
@@ -11791,57 +11761,57 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00786",
+   "id": "static-gk-00784",
    "question": "Mango holds which of the following positions in India?",
    "options": [
-    "National Fruit",
-    "National Bird",
+    "National Heritage Animal",
     "National Emblem",
+    "National Fruit",
     "National Flower"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Mango is the National Fruit of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00787",
+   "id": "static-gk-00785",
    "question": "First Governor-General of independent India is associated with which of the following?",
    "options": [
+    "Abhinav Bindra",
+    "C. Rajagopalachari",
     "Lord Mountbatten",
-    "Mihir Sen",
-    "Pokhran",
-    "Jawaharlal Nehru"
+    "Kalpana Chawla"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "First Governor-General of independent India — Lord Mountbatten.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00788",
+   "id": "static-gk-00786",
    "question": "Karagattam is a folk or classical dance form of which state?",
    "options": [
-    "Rajasthan",
-    "Tamil Nadu",
     "Kerala",
-    "Odisha"
+    "West Bengal",
+    "Uttar Pradesh",
+    "Tamil Nadu"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Karagattam belongs to Tamil Nadu.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00789",
+   "id": "static-gk-00787",
    "question": "Hemis Festival is a major festival of which state?",
    "options": [
-    "Manipur",
-    "Nagaland",
-    "Madhya Pradesh",
+    "Meghalaya",
+    "Tamil Nadu",
+    "Assam",
     "Ladakh"
    ],
    "answer": 3,
@@ -11851,57 +11821,57 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00790",
+   "id": "static-gk-00788",
    "question": "The river Beas originates from which of the following?",
    "options": [
+    "Angsi Glacier",
     "Beas Kund",
-    "Bhimashankar",
-    "Ambutirtha",
-    "Varusanadu Hills"
+    "Satopanth Glacier",
+    "Mahabaleshwar"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Beas originates from Beas Kund.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00791",
-   "question": "Which of the following dams is built on the river Chenab?",
+   "id": "static-gk-00789",
+   "question": "Which of the following dams is built on the river Krishna?",
    "options": [
-    "Farakka Barrage",
+    "Maithon Dam",
     "Mettur Dam",
-    "Baglihar Dam",
-    "Bhakra Nangal Dam"
+    "Farakka Barrage",
+    "Nagarjuna Sagar Dam"
    ],
-   "answer": 2,
-   "explanation": "Baglihar Dam is built on the Chenab.",
+   "answer": 3,
+   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00792",
+   "id": "static-gk-00790",
    "question": "Indira Gandhi Wildlife Sanctuary is located in which state?",
    "options": [
-    "Tamil Nadu",
-    "Rajasthan",
-    "Karnataka",
-    "Maharashtra"
+    "Meghalaya",
+    "Assam",
+    "Maharashtra",
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Indira Gandhi Wildlife Sanctuary is located in Tamil Nadu.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00793",
+   "id": "static-gk-00791",
    "question": "Which of the following passes is located in Ladakh?",
    "options": [
-    "Thal Ghat",
-    "Lipulekh Pass",
-    "Nathu La",
+    "Bhor Ghat",
+    "Pir Panjal Pass",
+    "Mana Pass",
     "Zoji La"
    ],
    "answer": 3,
@@ -11911,13 +11881,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00794",
+   "id": "static-gk-00792",
    "question": "What is the SI unit of Frequency?",
    "options": [
     "Hertz",
-    "Pascal second",
-    "Lux",
-    "Radian"
+    "Volt",
+    "Ampere",
+    "Candela"
    ],
    "answer": 0,
    "explanation": "The SI unit of Frequency is the Hertz.",
@@ -11926,12 +11896,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00795",
+   "id": "static-gk-00793",
    "question": "Which instrument is used to measure Altitude?",
    "options": [
-    "Audiometer",
+    "Electrocardiogram machine",
     "Spherometer",
-    "Voltmeter",
+    "Lactometer",
     "Altimeter"
    ],
    "answer": 3,
@@ -11941,103 +11911,103 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00796",
-   "question": "Which disease is caused by the deficiency of Vitamin B12?",
+   "id": "static-gk-00794",
+   "question": "Which disease is caused by the deficiency of Zinc?",
    "options": [
-    "Goitre",
-    "Pernicious anaemia",
-    "Dermatitis",
-    "Anaemia"
+    "Anaemia and bone disorders",
+    "Rickets in children",
+    "Growth retardation",
+    "Beri Beri"
    ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
+   "answer": 2,
+   "explanation": "Deficiency of Zinc causes Growth retardation.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00797",
+   "id": "static-gk-00795",
    "question": "Who is credited with Smallpox vaccine (modern)?",
    "options": [
-    "Watson and Crick",
-    "Guglielmo Marconi",
+    "Michael Faraday",
     "Edward Jenner",
-    "Daniel Rutherford"
+    "Alexander Graham Bell",
+    "Guglielmo Marconi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Smallpox vaccine (modern) — Edward Jenner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00798",
+   "id": "static-gk-00796",
    "question": "What is the chemical name of White vitriol?",
    "options": [
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Ethanol (C2H5OH)",
-    "Calcium carbonate (CaCO3)",
-    "Zinc sulphate (ZnSO4.7H2O)"
+    "Sodium bicarbonate (NaHCO3)",
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Zinc chloride (ZnCl2)",
+    "Hydrated magnesium silicate"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "White vitriol is Zinc sulphate (ZnSO4.7H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00799",
+   "id": "static-gk-00797",
    "question": "Which branch of science deals with Electricity and magnetism?",
    "options": [
-    "Acoustics",
-    "Zoology",
     "Electromagnetism",
-    "Philately"
+    "Pisciculture",
+    "Apiculture",
+    "Mycology"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Electromagnetism deals with Electricity and magnetism.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00800",
-   "question": "Which of the following statements about Mars is correct?",
+   "id": "static-gk-00798",
+   "question": "Which of the following statements about Venus is correct?",
    "options": [
-    "Black hole",
-    "Fourth",
-    "Mercury",
-    "Astronomical unit"
+    "Largest moon in the Solar System, orbiting Jupiter",
+    "Planet with the largest and brightest ring system",
+    "Often called Earth's twin due to similar size",
+    "Only planet known to support life"
    ],
-   "answer": 1,
-   "explanation": "Mars: Fourth.",
+   "answer": 2,
+   "explanation": "Venus: Often called Earth's twin due to similar size.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00801",
+   "id": "static-gk-00799",
    "question": "Vikram Sarabhai is known for which of the following?",
    "options": [
-    "Bose-Einstein statistics",
-    "Laws of planetary motion",
     "Indian space programme",
-    "Statistics and Indian planning"
+    "Genetic code",
+    "Triple helical structure of collagen",
+    "Kinetic theory of gases"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Vikram Sarabhai is known for Indian space programme.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00802",
+   "id": "static-gk-00800",
    "question": "National Human Rights Commission is best described as which of the following?",
    "options": [
     "Protects human rights in India",
-    "Regulator of the securities market",
-    "House of the People",
-    "Council of States, permanent house"
+    "Chief legal adviser to the Government of India",
+    "Aids and advises the President",
+    "Supervises elections to Parliament and State legislatures"
    ],
    "answer": 0,
    "explanation": "National Human Rights Commission — Protects human rights in India.",
@@ -12046,28 +12016,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00803",
+   "id": "static-gk-00801",
    "question": "On which date is World Heart Day observed?",
    "options": [
+    "26 November",
     "29 September",
-    "13 November",
-    "2 December",
-    "25 January"
+    "1 December",
+    "14 November"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World Heart Day is observed on 29 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00804",
+   "id": "static-gk-00802",
    "question": "Where is the headquarters of International Olympic Committee?",
    "options": [
     "Lausanne",
-    "London",
-    "Vienna",
-    "Paris"
+    "Bengaluru",
+    "Berlin",
+    "New York"
    ],
    "answer": 0,
    "explanation": "International Olympic Committee is headquartered at Lausanne.",
@@ -12076,118 +12046,103 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00805",
-   "question": "Ranji Trophy is associated with which sport?",
-   "options": [
-    "Football",
-    "Cricket",
-    "Badminton",
-    "Tennis"
-   ],
-   "answer": 1,
-   "explanation": "Ranji Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00806",
+   "id": "static-gk-00803",
    "question": "Booker Prize is associated with which of the following?",
    "options": [
-    "British award for fiction",
-    "Fourth highest civilian award of India",
-    "Awards for Indian cinema",
-    "Award for brave children in India"
+    "Asian award for public service",
+    "Highest literary award of India",
+    "Third highest military decoration of India",
+    "British award for fiction"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Booker Prize — British award for fiction.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00807",
+   "id": "static-gk-00804",
    "question": "First person to walk on the Moon is associated with which of the following?",
    "options": [
-    "Athens",
-    "Neil Armstrong",
     "United States of America",
-    "Rabindranath Tagore"
+    "Karnam Malleswari",
+    "Neil Armstrong",
+    "Marie Curie"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First person to walk on the Moon — Neil Armstrong.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00808",
+   "id": "static-gk-00805",
    "question": "Which is the busiest ocean strait in the world?",
    "options": [
-    "Strait of Malacca",
-    "Lake Baikal",
-    "Mount Kilimanjaro",
-    "Sundarbans Delta"
+    "Jodhpur",
+    "Tamil Nadu",
+    "Punjab",
+    "Strait of Malacca"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00809",
+   "id": "static-gk-00806",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Saline soil - Formed by leaching in high rainfall areas",
-    "Saline soil - Sandy soil of arid regions",
-    "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Saline soil - Most fertile soil, found in the northern plains"
+    "Desert soil - Sandy soil of arid regions",
+    "Desert soil - Found in hilly and forest regions",
+    "Desert soil - Contains excess salt, found in dry coastal areas",
+    "Desert soil - Formed in waterlogged areas with organic matter"
    ],
-   "answer": 2,
-   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00810",
-   "question": "Which mineral is found in large quantities in Odisha?",
+   "id": "static-gk-00807",
+   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
    "options": [
-    "Diamond",
+    "Kyanite",
     "Gold",
-    "Graphite",
-    "Coal"
+    "Barytes",
+    "Natural gas"
    ],
    "answer": 2,
-   "explanation": "Graphite is found in Odisha.",
+   "explanation": "Barytes is found in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00811",
-   "question": "Which biosphere reserve or wetland is located in Rajasthan?",
+   "id": "static-gk-00808",
+   "question": "Which biosphere reserve or wetland is located in Andaman and Nicobar Islands?",
    "options": [
-    "Panna Biosphere Reserve",
-    "Achanakmar Amarkantak Biosphere Reserve",
-    "Keoladeo Ghana",
-    "Nilgiri Biosphere Reserve"
+    "Nanda Devi Biosphere Reserve",
+    "Great Nicobar Biosphere Reserve",
+    "Sundarbans Biosphere Reserve",
+    "Sambhar Lake"
    ],
-   "answer": 2,
-   "explanation": "Keoladeo Ghana is located in Rajasthan.",
+   "answer": 1,
+   "explanation": "Great Nicobar Biosphere Reserve is located in Andaman and Nicobar Islands.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00812",
+   "id": "static-gk-00809",
    "question": "What is the capital of Djibouti?",
    "options": [
-    "Vientiane",
-    "Kigali",
+    "Accra",
+    "Georgetown",
     "Djibouti",
-    "San Marino"
+    "Paris"
    ],
    "answer": 2,
    "explanation": "The capital of Djibouti is Djibouti.",
@@ -12196,13 +12151,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00813",
+   "id": "static-gk-00810",
    "question": "Which element has the chemical symbol Sm?",
    "options": [
     "Samarium",
-    "Americium",
-    "Indium",
-    "Bismuth"
+    "Calcium",
+    "Osmium",
+    "Ytterbium"
    ],
    "answer": 0,
    "explanation": "Sm is the symbol of Samarium.",
@@ -12211,13 +12166,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00814",
+   "id": "static-gk-00811",
    "question": "What is the capital of Tripura?",
    "options": [
     "Agartala",
-    "Bengaluru",
-    "Bhopal",
-    "Thiruvananthapuram"
+    "Amaravati",
+    "Itanagar",
+    "Dehradun"
    ],
    "answer": 0,
    "explanation": "The capital of Tripura is Agartala.",
@@ -12226,283 +12181,283 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00815",
-   "question": "Indian Peacock holds which of the following positions in India?",
+   "id": "static-gk-00812",
+   "question": "Jana Gana Mana holds which of the following positions in India?",
    "options": [
-    "National Tree",
     "National Calendar",
-    "National Emblem",
-    "National Bird"
+    "National River",
+    "National Anthem",
+    "National Animal"
    ],
-   "answer": 3,
-   "explanation": "Indian Peacock is the National Bird of India.",
+   "answer": 2,
+   "explanation": "Jana Gana Mana is the National Anthem of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00816",
+   "id": "static-gk-00813",
    "question": "First Indian Institute of Technology was set up at is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
-    "Sushmita Sen",
+    "Kharagpur",
+    "Reita Faria",
     "Jawaharlal Nehru",
-    "Kharagpur"
+    "Kiran Bedi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "First Indian Institute of Technology was set up at — Kharagpur.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00817",
+   "id": "static-gk-00814",
    "question": "Odissi is a folk or classical dance form of which state?",
    "options": [
     "Kerala",
-    "Gujarat",
     "Odisha",
-    "Uttar Pradesh"
+    "Andhra Pradesh",
+    "Meghalaya"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Odissi belongs to Odisha.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00818",
+   "id": "static-gk-00815",
    "question": "Ambubachi Mela is a major festival of which state?",
    "options": [
-    "Arunachal Pradesh",
+    "Nagaland",
+    "Meghalaya",
     "Assam",
-    "Kerala",
-    "Manipur"
+    "Arunachal Pradesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ambubachi Mela is celebrated mainly in Assam.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00819",
+   "id": "static-gk-00816",
    "question": "The river Gomti originates from which of the following?",
    "options": [
-    "Mapchachungo",
-    "Nepal Himalayas",
-    "Varusanadu Hills",
-    "Pilibhit"
+    "Pilibhit",
+    "Rakas Lake",
+    "Amarkantak",
+    "Kudali"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Gomti originates from Pilibhit.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00820",
-   "question": "Which of the following dams is built on the river Narmada?",
+   "id": "static-gk-00817",
+   "question": "Which of the following dams is built on the river Mahanadi?",
    "options": [
-    "Hirakud Dam",
     "Bhavani Sagar Dam",
-    "Nagarjuna Sagar Dam",
-    "Sardar Sarovar Dam"
+    "Mettur Dam",
+    "Hirakud Dam",
+    "Panchet Dam"
    ],
-   "answer": 3,
-   "explanation": "Sardar Sarovar Dam is built on the Narmada.",
+   "answer": 2,
+   "explanation": "Hirakud Dam is built on the Mahanadi.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00821",
+   "id": "static-gk-00818",
    "question": "Rajiv Gandhi Orang National Park is located in which state?",
    "options": [
     "Karnataka",
+    "Rajasthan",
     "Assam",
-    "Madhya Pradesh",
-    "Bihar"
+    "Tamil Nadu"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Rajiv Gandhi Orang National Park is located in Assam.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00822",
-   "question": "Which of the following passes is located in Ladakh?",
+   "id": "static-gk-00819",
+   "question": "Which of the following passes is located in Sikkim?",
    "options": [
-    "Pir Panjal Pass",
     "Diphu Pass",
-    "Fotu La",
-    "Se La Pass"
+    "Nathu La",
+    "Bhor Ghat",
+    "Palakkad Gap"
    ],
-   "answer": 2,
-   "explanation": "Fotu La is a pass in Ladakh.",
+   "answer": 1,
+   "explanation": "Nathu La is a pass in Sikkim.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00823",
+   "id": "static-gk-00820",
    "question": "What is the SI unit of Absorbed dose?",
    "options": [
-    "Weber",
-    "Reciprocal metre",
-    "Radian",
-    "Gray"
+    "Mole",
+    "Lumen",
+    "Gray",
+    "Weber"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The SI unit of Absorbed dose is the Gray.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00824",
+   "id": "static-gk-00821",
    "question": "Which instrument is used to measure Rotational speed?",
    "options": [
+    "Barometer",
     "Audiometer",
-    "Hygrometer",
-    "Cardiograph",
-    "Tachometer"
+    "Tachometer",
+    "Telescope"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Tachometer is used to measure Rotational speed.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00825",
-   "question": "Which disease is caused by the deficiency of Fluorine?",
+   "id": "static-gk-00822",
+   "question": "Which disease is caused by the deficiency of Vitamin B7?",
    "options": [
-    "Tooth decay",
-    "Pellagra",
-    "Pernicious anaemia",
-    "Anaemia"
+    "Dermatitis",
+    "Anaemia",
+    "Xerophthalmia",
+    "Scurvy"
    ],
    "answer": 0,
-   "explanation": "Deficiency of Fluorine causes Tooth decay.",
+   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00826",
+   "id": "static-gk-00823",
    "question": "Who is credited with Periodic table?",
    "options": [
-    "Joseph Priestley",
-    "Michael Faraday",
-    "Edward Jenner",
-    "Dmitri Mendeleev"
+    "Wright Brothers",
+    "Alexander Fleming",
+    "Dmitri Mendeleev",
+    "Jonas Salk"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Periodic table — Dmitri Mendeleev.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00827",
+   "id": "static-gk-00824",
    "question": "What is the chemical name of Salt cake?",
    "options": [
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Sodium carbonate (Na2CO3)",
-    "Trichloromethane (CHCl3)",
-    "Sodium sulphate (Na2SO4)"
+    "Sodium chloride (NaCl)",
+    "Copper sulphate (CuSO4.5H2O)",
+    "Sodium sulphate (Na2SO4)",
+    "Silicon dioxide (SiO2)"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Salt cake is Sodium sulphate (Na2SO4).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00828",
+   "id": "static-gk-00825",
    "question": "Which branch of science deals with Skin?",
    "options": [
-    "Numismatics",
-    "Sericulture",
-    "Ecology",
-    "Dermatology"
+    "Mycology",
+    "Dermatology",
+    "Astrophysics",
+    "Cytology"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Dermatology deals with Skin.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00829",
-   "question": "Which of the following statements about Venus is correct?",
+   "id": "static-gk-00826",
+   "question": "Which of the following statements about Olympus Mons is correct?",
    "options": [
-    "Venus",
-    "Asteroid",
-    "Saturn",
-    "Red Planet"
+    "Region of spacetime with gravity so strong that even light cannot escape",
+    "Largest volcano in the Solar System, located on Mars",
+    "Known as the Blue Planet because of its liquid water oceans",
+    "Innermost planet with only an extremely thin exosphere"
    ],
-   "answer": 0,
-   "explanation": "Venus: Venus.",
+   "answer": 1,
+   "explanation": "Olympus Mons: Largest volcano in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00830",
+   "id": "static-gk-00827",
    "question": "Thomas Edison is known for which of the following?",
    "options": [
-    "Plant physiology and radio waves",
-    "Ornithology in India",
-    "Bacteriology and tuberculosis bacillus",
-    "Phonograph and practical electric bulb"
+    "Kinetic theory of gases",
+    "Phonograph and practical electric bulb",
+    "Quantum theory",
+    "Electrodynamics"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Thomas Edison is known for Phonograph and practical electric bulb.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00831",
+   "id": "static-gk-00828",
    "question": "Zilla Parishad is best described as which of the following?",
    "options": [
-    "Head of the State Government",
-    "Regulator of telecommunications",
-    "Council of States, permanent house",
-    "Local body at the district level"
+    "Apex judicial body of India",
+    "Administered by the President through administrators",
+    "Local body at the district level",
+    "Head of the State Government"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Zilla Parishad — Local body at the district level.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00832",
+   "id": "static-gk-00829",
    "question": "On which date is World Animal Day observed?",
    "options": [
-    "28 July",
-    "1 July",
     "4 October",
-    "15 October"
+    "27 September",
+    "15 September",
+    "10 October"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World Animal Day is observed on 4 October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00833",
+   "id": "static-gk-00830",
    "question": "Where is the headquarters of International Committee of the Red Cross?",
    "options": [
-    "New York",
-    "Montreal",
+    "Paris",
+    "Kathmandu",
     "Geneva",
-    "Beijing"
+    "Vienna"
    ],
    "answer": 2,
    "explanation": "International Committee of the Red Cross is headquartered at Geneva.",
@@ -12511,522 +12466,87 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00834",
+   "id": "static-gk-00831",
    "question": "Rovers Cup is associated with which sport?",
    "options": [
-    "Badminton",
-    "Golf",
+    "Cricket",
     "Football",
-    "Cricket"
+    "Tennis",
+    "Table Tennis"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Rovers Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00835",
+   "id": "static-gk-00832",
    "question": "Right Livelihood Award is associated with which of the following?",
    "options": [
+    "Asian award for public service",
+    "Highest military decoration of India",
     "Alternative Nobel Prize",
-    "American award for music",
-    "Award for progress in spiritual matters",
-    "Indian literary award"
+    "Award for progress in spiritual matters"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Right Livelihood Award — Alternative Nobel Prize.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00836",
+   "id": "static-gk-00833",
    "question": "First country to give women the vote is associated with which of the following?",
    "options": [
-    "Marie Curie",
+    "Joshua Slocum",
+    "Karnam Malleswari",
     "New Zealand",
-    "Neil Armstrong",
-    "Rabindranath Tagore"
+    "Roger Bannister"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First country to give women the vote — New Zealand.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00837",
+   "id": "static-gk-00834",
    "question": "Which country is called the Playground of Europe?",
    "options": [
-    "Andes",
     "Switzerland",
-    "Nathu La",
-    "Mariana Trench"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00838",
-   "question": "Which of the following pairs of soil and feature is correctly matched?",
-   "options": [
-    "Saline soil - Sandy soil of arid regions",
-    "Saline soil - Formed from crystalline rocks, rich in iron",
-    "Saline soil - Formed in waterlogged areas with organic matter",
-    "Saline soil - Contains excess salt, found in dry coastal areas"
-   ],
-   "answer": 3,
-   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00839",
-   "question": "Which mineral is found in large quantities in Odisha?",
-   "options": [
-    "Iron ore",
-    "Uranium",
-    "Bauxite",
-    "Manganese"
-   ],
-   "answer": 3,
-   "explanation": "Manganese is found in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00840",
-   "question": "Which biosphere reserve or wetland is located in Tamil Nadu?",
-   "options": [
-    "Nanda Devi Biosphere Reserve",
-    "Kanchenjunga Biosphere Reserve",
-    "Sundarbans Biosphere Reserve",
-    "Gulf of Mannar Biosphere Reserve"
-   ],
-   "answer": 3,
-   "explanation": "Gulf of Mannar Biosphere Reserve is located in Tamil Nadu.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00841",
-   "question": "What is the capital of Burundi?",
-   "options": [
-    "Amsterdam",
-    "Paramaribo",
-    "Bamako",
-    "Gitega"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Burundi is Gitega.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00842",
-   "question": "Which element has the chemical symbol No?",
-   "options": [
-    "Iodine",
-    "Nobelium",
-    "Sodium",
-    "Chromium"
-   ],
-   "answer": 1,
-   "explanation": "No is the symbol of Nobelium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00843",
-   "question": "Gandhinagar is the capital of which Indian state?",
-   "options": [
-    "Sikkim",
-    "Gujarat",
-    "Mizoram",
-    "Goa"
-   ],
-   "answer": 1,
-   "explanation": "Gandhinagar is the capital of Gujarat.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00844",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "National Song - Saka Calendar",
-    "National Song - Ganges River Dolphin",
-    "National Song - Indian Elephant",
-    "National Song - Vande Mataram"
-   ],
-   "answer": 3,
-   "explanation": "Only National Song - Vande Mataram is correctly matched.",
-   "topic": "National Symbols",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00845",
-   "question": "First woman President of India is associated with which of the following?",
-   "options": [
-    "Jawaharlal Nehru",
-    "Pratibha Patil",
-    "C. Rajagopalachari",
-    "Dr. Rajendra Prasad"
-   ],
-   "answer": 1,
-   "explanation": "First woman President of India — Pratibha Patil.",
-   "topic": "First in India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00846",
-   "question": "Kathak is a folk or classical dance form of which state?",
-   "options": [
-    "Jammu and Kashmir",
-    "Uttar Pradesh",
-    "Jharkhand",
-    "Gujarat"
-   ],
-   "answer": 1,
-   "explanation": "Kathak belongs to Uttar Pradesh.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00847",
-   "question": "Ganesh Chaturthi is a major festival of which state?",
-   "options": [
-    "West Bengal",
-    "Punjab",
-    "Rajasthan",
+    "Anamudi",
+    "La Paz",
     "Maharashtra"
    ],
-   "answer": 3,
-   "explanation": "Ganesh Chaturthi is celebrated mainly in Maharashtra.",
-   "topic": "Festivals of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00848",
-   "question": "The river Sutlej originates from which of the following?",
-   "options": [
-    "Varusanadu Hills",
-    "Rakas Lake",
-    "Chamba",
-    "Gangotri Glacier"
-   ],
-   "answer": 1,
-   "explanation": "Sutlej originates from Rakas Lake.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00849",
-   "question": "Which of the following dams is built on the river Ganga?",
-   "options": [
-    "Sardar Sarovar Dam",
-    "Bhavani Sagar Dam",
-    "Hirakud Dam",
-    "Farakka Barrage"
-   ],
-   "answer": 3,
-   "explanation": "Farakka Barrage is built on the Ganga.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00850",
-   "question": "Panna National Park is located in which state?",
-   "options": [
-    "Madhya Pradesh",
-    "Arunachal Pradesh",
-    "Maharashtra",
-    "Karnataka"
-   ],
    "answer": 0,
-   "explanation": "Panna National Park is located in Madhya Pradesh.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00851",
-   "question": "Which of the following passes is located in Himachal Pradesh?",
-   "options": [
-    "Se La Pass",
-    "Baralacha La",
-    "Shipki La",
-    "Palakkad Gap"
-   ],
-   "answer": 2,
-   "explanation": "Shipki La is a pass in Himachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00852",
-   "question": "What is the SI unit of Temperature?",
-   "options": [
-    "Radian",
-    "Kelvin",
-    "Coulomb",
-    "Metre"
-   ],
-   "answer": 1,
-   "explanation": "The SI unit of Temperature is the Kelvin.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00853",
-   "question": "Which instrument is used to measure Plant growth?",
-   "options": [
-    "Crescograph",
-    "Spherometer",
-    "Thermometer",
-    "Cardiograph"
-   ],
-   "answer": 0,
-   "explanation": "Crescograph is used to measure Plant growth.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00854",
-   "question": "Which disease is caused by the deficiency of Vitamin B7?",
-   "options": [
-    "Tetany",
-    "Dermatitis",
-    "Megaloblastic anaemia",
-    "Muscle weakness"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00855",
-   "question": "Who is credited with Penicillin?",
-   "options": [
-    "Galileo Galilei",
-    "Alexander Fleming",
-    "Karl von Drais",
-    "Theodore Maiman"
-   ],
-   "answer": 1,
-   "explanation": "Penicillin — Alexander Fleming.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00856",
-   "question": "What is the chemical name of Borax?",
-   "options": [
-    "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Ethanol (C2H5OH)",
-    "Sodium bicarbonate (NaHCO3)",
-    "Trichloromethane (CHCl3)"
-   ],
-   "answer": 0,
-   "explanation": "Borax is Sodium tetraborate (Na2B4O7.10H2O).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00857",
-   "question": "Which branch of science deals with Diseases?",
-   "options": [
-    "Ichthyology",
-    "Pathology",
-    "Bacteriology",
-    "Cytology"
-   ],
-   "answer": 1,
-   "explanation": "Pathology deals with Diseases.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00858",
-   "question": "Which of the following statements about Neptune is correct?",
-   "options": [
-    "Supernova",
-    "Jupiter",
-    "Eighth",
-    "Sirius"
-   ],
-   "answer": 2,
-   "explanation": "Neptune: Eighth.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00859",
-   "question": "Louis Pasteur is known for which of the following?",
-   "options": [
-    "Boyle's law of gases",
-    "Germ theory and pasteurisation",
-    "Centigrade temperature scale",
-    "Electrodynamics"
-   ],
-   "answer": 1,
-   "explanation": "Louis Pasteur is known for Germ theory and pasteurisation.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00860",
-   "question": "Parliament of India is best described as which of the following?",
-   "options": [
-    "Council of States, permanent house",
-    "Union legislature consisting of the President and two Houses",
-    "Watches over vigilance in government",
-    "Constitutional head of the Republic"
-   ],
-   "answer": 1,
-   "explanation": "Parliament of India — Union legislature consisting of the President and two Houses.",
-   "topic": "Institutions of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00861",
-   "question": "On which date is World Statistics Day observed?",
-   "options": [
-    "23 March",
-    "20 October",
-    "21 June",
-    "first Monday of October"
-   ],
-   "answer": 1,
-   "explanation": "World Statistics Day is observed on 20 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00862",
-   "question": "Where is the headquarters of United Nations Environment Programme?",
-   "options": [
-    "Brussels",
-    "Nairobi",
-    "Bengaluru",
-    "Bern"
-   ],
-   "answer": 1,
-   "explanation": "United Nations Environment Programme is headquartered at Nairobi.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00863",
-   "question": "UEFA Champions League is associated with which sport?",
-   "options": [
-    "Football",
-    "Tennis",
-    "Cricket",
-    "Hockey"
-   ],
-   "answer": 0,
-   "explanation": "UEFA Champions League is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00864",
-   "question": "Shaurya Chakra is associated with which of the following?",
-   "options": [
-    "Indian award for peace, disarmament and development",
-    "Third highest peacetime gallantry award of India",
-    "Third highest civilian award of India",
-    "Literary award for Indian languages"
-   ],
-   "answer": 1,
-   "explanation": "Shaurya Chakra — Third highest peacetime gallantry award of India.",
-   "topic": "Awards and Honours",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00865",
-   "question": "First person to sail solo around the world is associated with which of the following?",
-   "options": [
-    "Soviet Union",
-    "Joshua Slocum",
-    "Athens",
-    "Karnam Malleswari"
-   ],
-   "answer": 1,
-   "explanation": "First person to sail solo around the world — Joshua Slocum.",
-   "topic": "First in the World",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00866",
-   "question": "Which is the longest river in Asia?",
-   "options": [
-    "Lake Superior",
-    "Bay of Bengal",
-    "Yangtze",
-    "West Bengal"
-   ],
-   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00867",
+   "id": "static-gk-00835",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Red soil - Formed from crystalline rocks, rich in iron",
-    "Red soil - Also called regur, ideal for cotton",
-    "Red soil - Formed in waterlogged areas with organic matter",
-    "Red soil - Formed by leaching in high rainfall areas"
+    "Desert soil - Formed by leaching in high rainfall areas",
+    "Desert soil - Found in hilly and forest regions",
+    "Desert soil - Most fertile soil, found in the northern plains",
+    "Desert soil - Sandy soil of arid regions"
    ],
-   "answer": 0,
-   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00868",
+   "id": "static-gk-00836",
    "question": "Which mineral is found in large quantities in Madhya Pradesh?",
    "options": [
     "Manganese",
-    "Uranium",
-    "Iron ore",
+    "Coal",
+    "Sillimanite",
     "Diamond"
    ],
    "answer": 3,
@@ -13036,28 +12556,463 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00869",
+   "id": "static-gk-00837",
    "question": "Which biosphere reserve or wetland is located in Madhya Pradesh?",
    "options": [
-    "Gulf of Mannar Biosphere Reserve",
-    "Kanchenjunga Biosphere Reserve",
+    "Agasthyamalai Biosphere Reserve",
+    "Panna Biosphere Reserve",
     "Nanda Devi Biosphere Reserve",
-    "Panna Biosphere Reserve"
+    "Wular Lake"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Panna Biosphere Reserve is located in Madhya Pradesh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00870",
+   "id": "static-gk-00838",
+   "question": "What is the capital of Burundi?",
+   "options": [
+    "Gitega",
+    "Djibouti",
+    "Helsinki",
+    "Vienna"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Burundi is Gitega.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00839",
+   "question": "Which element has the chemical symbol No?",
+   "options": [
+    "Darmstadtium",
+    "Dubnium",
+    "Nobelium",
+    "Boron"
+   ],
+   "answer": 2,
+   "explanation": "No is the symbol of Nobelium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00840",
+   "question": "Thiruvananthapuram is the capital of which Indian state?",
+   "options": [
+    "Telangana",
+    "Sikkim",
+    "Punjab",
+    "Kerala"
+   ],
+   "answer": 3,
+   "explanation": "Thiruvananthapuram is the capital of Kerala.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00841",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "National Bird - Lotus",
+    "National Bird - Indian Peacock",
+    "National Bird - King Cobra",
+    "National Bird - Lion Capital of Ashoka"
+   ],
+   "answer": 1,
+   "explanation": "Only National Bird - Indian Peacock is correctly matched.",
+   "topic": "National Symbols",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00842",
+   "question": "First woman President of India is associated with which of the following?",
+   "options": [
+    "Pokhran",
+    "Jawaharlal Nehru",
+    "Karnam Malleswari",
+    "Pratibha Patil"
+   ],
+   "answer": 3,
+   "explanation": "First woman President of India — Pratibha Patil.",
+   "topic": "First in India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00843",
+   "question": "Kathak is a folk or classical dance form of which state?",
+   "options": [
+    "Uttar Pradesh",
+    "Tripura",
+    "Punjab",
+    "Mizoram"
+   ],
+   "answer": 0,
+   "explanation": "Kathak belongs to Uttar Pradesh.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00844",
+   "question": "Ganesh Chaturthi is a major festival of which state?",
+   "options": [
+    "Ladakh",
+    "Assam",
+    "Manipur",
+    "Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "Ganesh Chaturthi is celebrated mainly in Maharashtra.",
+   "topic": "Festivals of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00845",
+   "question": "The river Sutlej originates from which of the following?",
+   "options": [
+    "Ambutirtha",
+    "Chota Nagpur Plateau",
+    "Rakas Lake",
+    "Sivagiri Hills"
+   ],
+   "answer": 2,
+   "explanation": "Sutlej originates from Rakas Lake.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00846",
+   "question": "Which of the following dams is built on the river Ganga?",
+   "options": [
+    "Farakka Barrage",
+    "Nagarjuna Sagar Dam",
+    "Salal Dam",
+    "Koyna Dam"
+   ],
+   "answer": 0,
+   "explanation": "Farakka Barrage is built on the Ganga.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00847",
+   "question": "Panna National Park is located in which state?",
+   "options": [
+    "Karnataka",
+    "West Bengal",
+    "Rajasthan",
+    "Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Panna National Park is located in Madhya Pradesh.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00848",
+   "question": "Which of the following passes is located in Ladakh?",
+   "options": [
+    "Pangsau Pass",
+    "Baralacha La",
+    "Chang La",
+    "Palakkad Gap"
+   ],
+   "answer": 2,
+   "explanation": "Chang La is a pass in Ladakh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00849",
+   "question": "What is the SI unit of Temperature?",
+   "options": [
+    "Kelvin",
+    "Second",
+    "Tesla",
+    "Joule per Kelvin"
+   ],
+   "answer": 0,
+   "explanation": "The SI unit of Temperature is the Kelvin.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00850",
+   "question": "Which instrument is used to measure Plant growth?",
+   "options": [
+    "Crescograph",
+    "Galvanometer",
+    "Polygraph",
+    "Ammeter"
+   ],
+   "answer": 0,
+   "explanation": "Crescograph is used to measure Plant growth.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00851",
+   "question": "Which disease is caused by the deficiency of Iron?",
+   "options": [
+    "Anaemia",
+    "Ariboflavinosis",
+    "Rickets in children",
+    "Dermatitis"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Iron causes Anaemia.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00852",
+   "question": "Who is credited with Penicillin?",
+   "options": [
+    "Henry Cavendish",
+    "George Cayley",
+    "Michael Faraday",
+    "Alexander Fleming"
+   ],
+   "answer": 3,
+   "explanation": "Penicillin — Alexander Fleming.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00853",
+   "question": "What is the chemical name of Borax?",
+   "options": [
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Zinc chloride (ZnCl2)",
+    "Sulphuric acid (H2SO4)",
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+   ],
+   "answer": 0,
+   "explanation": "Borax is Sodium tetraborate (Na2B4O7.10H2O).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00854",
+   "question": "Which branch of science deals with Diseases?",
+   "options": [
+    "Gerontology",
+    "Genetics",
+    "Pathology",
+    "Physiology"
+   ],
+   "answer": 2,
+   "explanation": "Pathology deals with Diseases.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00855",
+   "question": "Which of the following statements about Ganymede is correct?",
+   "options": [
+    "Smallest planet in the Solar System",
+    "Eighth planet from the Sun",
+    "Fourth planet from the Sun",
+    "Largest moon in the Solar System, orbiting Jupiter"
+   ],
+   "answer": 3,
+   "explanation": "Ganymede: Largest moon in the Solar System, orbiting Jupiter.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00856",
+   "question": "Louis Pasteur is known for which of the following?",
+   "options": [
+    "ABO blood group system",
+    "Discovery of penicillin",
+    "Germ theory and pasteurisation",
+    "Laws of inheritance"
+   ],
+   "answer": 2,
+   "explanation": "Louis Pasteur is known for Germ theory and pasteurisation.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00857",
+   "question": "Parliament of India is best described as which of the following?",
+   "options": [
+    "Union legislature consisting of the President and two Houses",
+    "Head of the Union Government",
+    "Law-making body of a State",
+    "Regulator of the insurance sector"
+   ],
+   "answer": 0,
+   "explanation": "Parliament of India — Union legislature consisting of the President and two Houses.",
+   "topic": "Institutions of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00858",
+   "question": "On which date is World Statistics Day observed?",
+   "options": [
+    "30 November",
+    "14 October",
+    "20 October",
+    "1 May"
+   ],
+   "answer": 2,
+   "explanation": "World Statistics Day is observed on 20 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00859",
+   "question": "Where is the headquarters of United Nations Environment Programme?",
+   "options": [
+    "Jakarta",
+    "Cologny",
+    "Nairobi",
+    "Mumbai"
+   ],
+   "answer": 2,
+   "explanation": "United Nations Environment Programme is headquartered at Nairobi.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00860",
+   "question": "UEFA Champions League is associated with which sport?",
+   "options": [
+    "Hockey",
+    "Football",
+    "Badminton",
+    "Cricket"
+   ],
+   "answer": 1,
+   "explanation": "UEFA Champions League is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00861",
+   "question": "Shaurya Chakra is associated with which of the following?",
+   "options": [
+    "Award for progress in spiritual matters",
+    "Third highest peacetime gallantry award of India",
+    "Second highest peacetime gallantry award of India",
+    "Indian award for peace, disarmament and development"
+   ],
+   "answer": 1,
+   "explanation": "Shaurya Chakra — Third highest peacetime gallantry award of India.",
+   "topic": "Awards and Honours",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00862",
+   "question": "First person to sail solo around the world is associated with which of the following?",
+   "options": [
+    "Edmund Hillary",
+    "Joshua Slocum",
+    "Athens",
+    "Neil Armstrong"
+   ],
+   "answer": 1,
+   "explanation": "First person to sail solo around the world — Joshua Slocum.",
+   "topic": "First in the World",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00863",
+   "question": "Which is the longest river in Asia?",
+   "options": [
+    "Ethiopia",
+    "Yangtze",
+    "Kolkata",
+    "Nile"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00864",
+   "question": "Which of the following pairs of soil and feature is correctly matched?",
+   "options": [
+    "Laterite soil - Formed in waterlogged areas with organic matter",
+    "Laterite soil - Formed by leaching in high rainfall areas",
+    "Laterite soil - Sandy soil of arid regions",
+    "Laterite soil - Formed from crystalline rocks, rich in iron"
+   ],
+   "answer": 1,
+   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00865",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "options": [
+    "Gypsum",
+    "Petroleum",
+    "Diamond",
+    "Natural gas"
+   ],
+   "answer": 0,
+   "explanation": "Gypsum is found in Rajasthan.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00866",
+   "question": "Which biosphere reserve or wetland is located in Sikkim?",
+   "options": [
+    "Agasthyamalai Biosphere Reserve",
+    "Chilika Lake",
+    "Cold Desert Biosphere Reserve",
+    "Kanchenjunga Biosphere Reserve"
+   ],
+   "answer": 3,
+   "explanation": "Kanchenjunga Biosphere Reserve is located in Sikkim.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00867",
    "question": "What is the capital of Peru?",
    "options": [
-    "Kyiv",
+    "Djibouti",
     "Lima",
-    "Baku",
-    "Stockholm"
+    "Manila",
+    "Abu Dhabi"
    ],
    "answer": 1,
    "explanation": "The capital of Peru is Lima.",
@@ -13066,13 +13021,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00871",
+   "id": "static-gk-00868",
    "question": "Which element has the chemical symbol Nb?",
    "options": [
-    "Technetium",
-    "Californium",
+    "Tungsten",
+    "Titanium",
     "Niobium",
-    "Magnesium"
+    "Protactinium"
    ],
    "answer": 2,
    "explanation": "Nb is the symbol of Niobium.",
@@ -13081,72 +13036,72 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00872",
+   "id": "static-gk-00869",
    "question": "Bengaluru is the capital of which Indian state?",
    "options": [
-    "Karnataka",
-    "Maharashtra",
-    "Mizoram",
-    "Chhattisgarh"
+    "Meghalaya",
+    "Chhattisgarh",
+    "Manipur",
+    "Karnataka"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Bengaluru is the capital of Karnataka.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00873",
+   "id": "static-gk-00870",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "National Song - Indian Rupee",
-    "National Song - Vande Mataram",
-    "National Song - King Cobra",
-    "National Song - Banyan"
+    "National Bird - King Cobra",
+    "National Bird - Lion Capital of Ashoka",
+    "National Bird - Jana Gana Mana",
+    "National Bird - Indian Peacock"
    ],
-   "answer": 1,
-   "explanation": "Only National Song - Vande Mataram is correctly matched.",
+   "answer": 3,
+   "explanation": "Only National Bird - Indian Peacock is correctly matched.",
    "topic": "National Symbols",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00874",
+   "id": "static-gk-00871",
    "question": "First Indian to swim across the English Channel is associated with which of the following?",
    "options": [
-    "Rakesh Sharma",
+    "Mahesh Bhupathi",
+    "H. J. Kania",
     "Mihir Sen",
-    "Indira Gandhi",
-    "Justice Fathima Beevi"
+    "Pratibha Patil"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First Indian to swim across the English Channel — Mihir Sen.",
    "topic": "First in India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00875",
+   "id": "static-gk-00872",
    "question": "Theyyam is a folk or classical dance form of which state?",
    "options": [
-    "Assam",
-    "Jammu and Kashmir",
-    "Nagaland",
-    "Kerala"
+    "Kerala",
+    "Rajasthan",
+    "Andhra Pradesh",
+    "Meghalaya"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Theyyam belongs to Kerala.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00876",
+   "id": "static-gk-00873",
    "question": "Wangala Festival is a major festival of which state?",
    "options": [
-    "Arunachal Pradesh",
-    "Ladakh",
-    "Karnataka",
+    "Assam",
+    "Rajasthan",
+    "Madhya Pradesh",
     "Meghalaya"
    ],
    "answer": 3,
@@ -13156,13 +13111,13 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00877",
+   "id": "static-gk-00874",
    "question": "The river Bhima originates from which of the following?",
    "options": [
-    "Amarkantak",
+    "Varusanadu Hills",
     "Bhimashankar",
-    "Bokhar Chu",
-    "Sivagiri Hills"
+    "Chamba",
+    "Gangotri Glacier"
    ],
    "answer": 1,
    "explanation": "Bhima originates from Bhimashankar.",
@@ -13171,73 +13126,73 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00878",
-   "question": "Which of the following dams is built on the river Bhagirathi?",
+   "id": "static-gk-00875",
+   "question": "Which of the following dams is built on the river Chenab?",
    "options": [
-    "Tehri Dam",
-    "Sardar Sarovar Dam",
+    "Dul Hasti Dam",
     "Maithon Dam",
-    "Koyna Dam"
+    "Bhakra Nangal Dam",
+    "Omkareshwar Dam"
    ],
    "answer": 0,
-   "explanation": "Tehri Dam is built on the Bhagirathi.",
+   "explanation": "Dul Hasti Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00879",
+   "id": "static-gk-00876",
    "question": "Rajgir Wildlife Sanctuary is located in which state?",
    "options": [
-    "Madhya Pradesh",
+    "Chhattisgarh",
     "Jharkhand",
-    "Uttar Pradesh",
-    "Bihar"
+    "Bihar",
+    "Odisha"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Rajgir Wildlife Sanctuary is located in Bihar.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00880",
-   "question": "Which of the following passes is located in Sikkim?",
+   "id": "static-gk-00877",
+   "question": "Which of the following passes is located in Maharashtra?",
    "options": [
-    "Nathu La",
-    "Zoji La",
-    "Banihal Pass",
-    "Haldighati Pass"
+    "Bhor Ghat",
+    "Niti Pass",
+    "Shencottah Gap",
+    "Mana Pass"
    ],
    "answer": 0,
-   "explanation": "Nathu La is a pass in Sikkim.",
+   "explanation": "Bhor Ghat is a pass in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00881",
+   "id": "static-gk-00878",
    "question": "What is the SI unit of Viscosity (dynamic)?",
    "options": [
-    "Newton",
     "Pascal second",
-    "Ampere",
-    "Katal"
+    "Mole",
+    "Metre",
+    "Hertz"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The SI unit of Viscosity (dynamic) is the Pascal second.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00882",
+   "id": "static-gk-00879",
    "question": "Which instrument is used to measure Humidity?",
    "options": [
-    "Calorimeter",
+    "Microscope",
     "Hygroscope",
-    "Manometer",
-    "Anemometer"
+    "Altimeter",
+    "Chronometer"
    ],
    "answer": 1,
    "explanation": "Hygroscope is used to measure Humidity.",
@@ -13246,43 +13201,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00883",
-   "question": "Which disease is caused by the deficiency of Iron?",
+   "id": "static-gk-00880",
+   "question": "Which disease is caused by the deficiency of Vitamin B3?",
    "options": [
-    "Anaemia",
+    "Tetany",
+    "Delayed blood clotting",
     "Anaemia and bone disorders",
-    "Ariboflavinosis",
-    "Growth retardation"
+    "Pellagra"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Iron causes Anaemia.",
+   "answer": 3,
+   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00884",
+   "id": "static-gk-00881",
    "question": "Who is credited with Radium?",
    "options": [
-    "Albert Einstein",
-    "John Logie Baird",
+    "Johannes Gutenberg",
     "Marie Curie",
-    "Galileo Galilei"
+    "Edward Jenner",
+    "Thomas Alva Edison"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Radium — Marie Curie.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00885",
+   "id": "static-gk-00882",
    "question": "What is the chemical name of Vinegar?",
    "options": [
-    "Acetylsalicylic acid",
+    "Calcium oxychloride (CaOCl2)",
     "Acetic acid (CH3COOH)",
-    "Potassium hydroxide (KOH)",
-    "Calcium hydroxide (Ca(OH)2)"
+    "Silicon dioxide (SiO2)",
+    "Sodium sulphate (Na2SO4)"
    ],
    "answer": 1,
    "explanation": "Vinegar is Acetic acid (CH3COOH).",
@@ -13291,88 +13246,88 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00886",
+   "id": "static-gk-00883",
    "question": "Which branch of science deals with Microorganisms?",
    "options": [
-    "Astrophysics",
-    "Botany",
-    "Microbiology",
-    "Ichthyology"
+    "Seismology",
+    "Astronomy",
+    "Mycology",
+    "Microbiology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Microbiology deals with Microorganisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00887",
-   "question": "Which of the following statements about Halley's Comet is correct?",
+   "id": "static-gk-00884",
+   "question": "Which of the following statements about Mercury is correct?",
    "options": [
-    "Aurora",
-    "Lunar eclipse",
-    "Sirius",
-    "Halley's Comet"
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Fifth planet from the Sun",
+    "Smallest planet in the Solar System",
+    "Fourth planet from the Sun"
    ],
-   "answer": 3,
-   "explanation": "Halley's Comet: Halley's Comet.",
+   "answer": 2,
+   "explanation": "Mercury: Smallest planet in the Solar System.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00888",
+   "id": "static-gk-00885",
    "question": "Michael Faraday is known for which of the following?",
    "options": [
-    "Quantum theory",
-    "Heliocentric model of the Solar System",
-    "Electromagnetic induction",
-    "Boyle's law of gases"
+    "Father of modern chemistry",
+    "Electromagnetic theory",
+    "Kinetic theory of gases",
+    "Electromagnetic induction"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Michael Faraday is known for Electromagnetic induction.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00889",
+   "id": "static-gk-00886",
    "question": "SEBI is best described as which of the following?",
    "options": [
-    "Audits government accounts",
     "Regulator of the securities market",
-    "Aids and advises the President",
-    "Central bank and monetary authority"
+    "Apex judicial body of India",
+    "Constitutional head of the Republic",
+    "Protects human rights in India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "SEBI — Regulator of the securities market.",
    "topic": "Institutions of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00890",
+   "id": "static-gk-00887",
    "question": "On which date is National Education Day (India) observed?",
    "options": [
-    "10 October",
-    "2 February",
-    "11 July",
-    "11 November"
+    "9 August",
+    "18 December",
+    "11 November",
+    "17 November"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Education Day (India) is observed on 11 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00891",
+   "id": "static-gk-00888",
    "question": "Where is the headquarters of United Nations Industrial Development Organization?",
    "options": [
     "Vienna",
-    "Washington, D.C.",
-    "Gland",
-    "Beijing"
+    "Lausanne",
+    "Shanghai",
+    "Amsterdam"
    ],
    "answer": 0,
    "explanation": "United Nations Industrial Development Organization is headquartered at Vienna.",
@@ -13381,118 +13336,118 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00892",
+   "id": "static-gk-00889",
    "question": "FIH Hockey World Cup is associated with which sport?",
    "options": [
+    "Cricket",
+    "Tennis",
     "Golf",
-    "Football",
-    "Hockey",
-    "Cricket"
+    "Hockey"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "FIH Hockey World Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00893",
+   "id": "static-gk-00890",
    "question": "Dhyan Chand Award is associated with which of the following?",
    "options": [
-    "Highest award in Indian cinema",
-    "Indian award in science and technology",
+    "Performing arts award of India",
     "Lifetime achievement in Indian sports",
-    "American award for music"
+    "Asian award for public service",
+    "Indian award for research"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Dhyan Chand Award — Lifetime achievement in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00894",
-   "question": "Which of the following achievements belongs to United States of America?",
+   "id": "static-gk-00891",
+   "question": "Which of the following achievements belongs to England?",
    "options": [
-    "First woman to climb Mount Everest",
-    "First President of the United States",
-    "First country to land a man on the Moon",
-    "First person to climb Mount Everest"
+    "First person to climb Mount Everest",
+    "First person to run a mile in under four minutes",
+    "First Asian to win a Nobel Prize",
+    "First Cricket World Cup was held in"
    ],
-   "answer": 2,
-   "explanation": "First country to land a man on the Moon belongs to United States of America.",
+   "answer": 3,
+   "explanation": "First Cricket World Cup was held in belongs to England.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00895",
+   "id": "static-gk-00892",
    "question": "Which country is called the Land of the Midnight Sun?",
    "options": [
-    "Surat",
-    "Panama Canal",
-    "India",
-    "Norway"
+    "Ireland",
+    "Norway",
+    "Andhra Pradesh",
+    "Russia"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00896",
+   "id": "static-gk-00893",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Red soil - Most fertile soil, found in the northern plains",
-    "Red soil - Found in hilly and forest regions",
-    "Red soil - Formed in waterlogged areas with organic matter",
-    "Red soil - Formed from crystalline rocks, rich in iron"
+    "Laterite soil - Most fertile soil, found in the northern plains",
+    "Laterite soil - Contains excess salt, found in dry coastal areas",
+    "Laterite soil - Found in hilly and forest regions",
+    "Laterite soil - Formed by leaching in high rainfall areas"
    ],
    "answer": 3,
-   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
+   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00897",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "id": "static-gk-00894",
+   "question": "Which mineral is found in large quantities in Karnataka?",
    "options": [
-    "Copper",
-    "Manganese",
+    "Rock phosphate",
+    "Gold",
     "Petroleum",
-    "Limestone"
+    "Lead and zinc"
    ],
-   "answer": 0,
-   "explanation": "Copper is found in Rajasthan.",
+   "answer": 1,
+   "explanation": "Gold is found in Karnataka.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00898",
-   "question": "Which biosphere reserve or wetland is located in Odisha?",
+   "id": "static-gk-00895",
+   "question": "Which biosphere reserve or wetland is located in Jammu and Kashmir?",
    "options": [
-    "Simlipal Biosphere Reserve",
+    "Deepor Beel",
     "Gulf of Mannar Biosphere Reserve",
-    "Cold Desert Biosphere Reserve",
-    "Great Nicobar Biosphere Reserve"
+    "Wular Lake",
+    "Panna Biosphere Reserve"
    ],
-   "answer": 0,
-   "explanation": "Simlipal Biosphere Reserve is located in Odisha.",
+   "answer": 2,
+   "explanation": "Wular Lake is located in Jammu and Kashmir.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00899",
+   "id": "static-gk-00896",
    "question": "What is the capital of Colombia?",
    "options": [
-    "Sri Jayawardenepura Kotte",
-    "Kuala Lumpur",
+    "Juba",
+    "Bern",
     "Bogota",
-    "Phnom Penh"
+    "Santiago"
    ],
    "answer": 2,
    "explanation": "The capital of Colombia is Bogota.",
@@ -13501,87 +13456,87 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00900",
+   "id": "static-gk-00897",
    "question": "Which element has the chemical symbol Rb?",
    "options": [
-    "Mendelevium",
-    "Beryllium",
-    "Rubidium",
-    "Krypton"
+    "Lithium",
+    "Indium",
+    "Molybdenum",
+    "Rubidium"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Rb is the symbol of Rubidium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00901",
-   "question": "Bhubaneswar is the capital of which Indian state?",
+   "id": "static-gk-00898",
+   "question": "Bhopal is the capital of which Indian state?",
    "options": [
-    "Haryana",
-    "West Bengal",
+    "Madhya Pradesh",
+    "Gujarat",
     "Kerala",
-    "Odisha"
+    "Arunachal Pradesh"
    ],
-   "answer": 3,
-   "explanation": "Bhubaneswar is the capital of Odisha.",
+   "answer": 0,
+   "explanation": "Bhopal is the capital of Madhya Pradesh.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00902",
+   "id": "static-gk-00899",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "National Anthem - Lion Capital of Ashoka",
-    "National Anthem - Indian Peacock",
-    "National Anthem - Ganges River Dolphin",
-    "National Anthem - Jana Gana Mana"
+    "National River - Banyan",
+    "National River - Lion Capital of Ashoka",
+    "National River - Ganges River Dolphin",
+    "National River - Ganga"
    ],
    "answer": 3,
-   "explanation": "Only National Anthem - Jana Gana Mana is correctly matched.",
+   "explanation": "Only National River - Ganga is correctly matched.",
    "topic": "National Symbols",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00903",
-   "question": "Which of the following descriptions matches Tenzing Norgay?",
+   "id": "static-gk-00900",
+   "question": "Which of the following descriptions matches Indira Gandhi?",
    "options": [
-    "First woman to win a Nobel Prize in India",
-    "First Indian to climb Mount Everest",
-    "First Prime Minister of India",
-    "First Indian woman to win an Olympic medal"
+    "First Indian to swim across the English Channel",
+    "First woman Chief Minister in India",
+    "First woman Prime Minister of India",
+    "First Indian Prime Minister to visit China"
    ],
-   "answer": 1,
-   "explanation": "Tenzing Norgay is associated with: First Indian to climb Mount Everest.",
+   "answer": 2,
+   "explanation": "Indira Gandhi is associated with: First woman Prime Minister of India.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00904",
+   "id": "static-gk-00901",
    "question": "Gambhira is a folk or classical dance form of which state?",
    "options": [
     "Uttar Pradesh",
-    "West Bengal",
-    "Sikkim",
-    "Kerala"
+    "Rajasthan",
+    "Karnataka",
+    "West Bengal"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Gambhira belongs to West Bengal.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00905",
+   "id": "static-gk-00902",
    "question": "Sangai Festival is a major festival of which state?",
    "options": [
-    "West Bengal",
+    "Rajasthan",
+    "Kerala",
     "Arunachal Pradesh",
-    "Bihar",
     "Manipur"
    ],
    "answer": 3,
@@ -13591,43 +13546,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00906",
-   "question": "Sihawa is the origin of which river?",
+   "id": "static-gk-00903",
+   "question": "Bokhar Chu is the origin of which river?",
    "options": [
-    "Krishna",
-    "Mahanadi",
-    "Yamuna",
-    "Ghaghara"
+    "Vaigai",
+    "Indus",
+    "Sharavati",
+    "Gomti"
    ],
    "answer": 1,
-   "explanation": "Sihawa is the origin of the river Mahanadi.",
+   "explanation": "Bokhar Chu is the origin of the river Indus.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00907",
-   "question": "Which of the following dams is built on the river Damodar?",
+   "id": "static-gk-00904",
+   "question": "Which of the following dams is built on the river Periyar?",
    "options": [
-    "Sardar Sarovar Dam",
-    "Srisailam Dam",
     "Baglihar Dam",
+    "Sardar Sarovar Dam",
+    "Idukki Dam",
     "Panchet Dam"
    ],
-   "answer": 3,
-   "explanation": "Panchet Dam is built on the Damodar.",
+   "answer": 2,
+   "explanation": "Idukki Dam is built on the Periyar.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00908",
+   "id": "static-gk-00905",
    "question": "Ramgarh Vishdhari Tiger Reserve is located in which state?",
    "options": [
     "Rajasthan",
-    "Uttar Pradesh",
-    "Maharashtra",
-    "Chhattisgarh"
+    "Kerala",
+    "Odisha",
+    "Haryana"
    ],
    "answer": 0,
    "explanation": "Ramgarh Vishdhari Tiger Reserve is located in Rajasthan.",
@@ -13636,73 +13591,73 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00909",
-   "question": "Which of the following passes is located in Arunachal Pradesh?",
+   "id": "static-gk-00906",
+   "question": "Which of the following passes is located in Maharashtra?",
    "options": [
-    "Pangsau Pass",
-    "Fotu La",
-    "Shencottah Gap",
+    "Bomdila Pass",
+    "Nathu La",
+    "Niti Pass",
     "Thal Ghat"
    ],
-   "answer": 0,
-   "explanation": "Pangsau Pass is a pass in Arunachal Pradesh.",
+   "answer": 3,
+   "explanation": "Thal Ghat is a pass in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00910",
-   "question": "Which physical quantity is measured in Watt?",
+   "id": "static-gk-00907",
+   "question": "Which physical quantity is measured in Farad?",
    "options": [
-    "Luminous intensity",
-    "Power",
-    "Mass",
-    "Magnetic flux"
+    "Capacitance",
+    "Catalytic activity",
+    "Viscosity (dynamic)",
+    "Illuminance"
    ],
-   "answer": 1,
-   "explanation": "Watt is the SI unit of Power.",
+   "answer": 0,
+   "explanation": "Farad is the SI unit of Capacitance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00911",
+   "id": "static-gk-00908",
    "question": "Which instrument is used to measure Atmospheric pressure?",
    "options": [
-    "Chronometer",
-    "Endoscope",
+    "Anemometer",
     "Barometer",
-    "Polygraph"
+    "Sphygmomanometer",
+    "Ammeter"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Barometer is used to measure Atmospheric pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00912",
-   "question": "Which disease is caused by the deficiency of Sodium?",
+   "id": "static-gk-00909",
+   "question": "Which disease is caused by the deficiency of Vitamin E?",
    "options": [
-    "Scurvy",
-    "Rickets in children",
-    "Dehydration",
-    "Anaemia and bone disorders"
+    "Delayed blood clotting",
+    "Dermatitis",
+    "Haemolysis of red blood cells",
+    "Beri Beri"
    ],
    "answer": 2,
-   "explanation": "Deficiency of Sodium causes Dehydration.",
+   "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00913",
+   "id": "static-gk-00910",
    "question": "Who is credited with Bicycle?",
    "options": [
-    "Wright Brothers",
+    "Johannes Gutenberg",
     "Karl von Drais",
-    "Tim Berners-Lee",
-    "Jonas Salk"
+    "Jacob Perkins",
+    "Wright Brothers"
    ],
    "answer": 1,
    "explanation": "Bicycle — Karl von Drais.",
@@ -13711,297 +13666,282 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00914",
+   "id": "static-gk-00911",
    "question": "What is the chemical name of Common salt?",
    "options": [
-    "Deuterium oxide (D2O)",
-    "Nitric acid (HNO3)",
-    "Sodium chloride (NaCl)",
-    "Hydrated magnesium silicate"
+    "Calcium hydroxide (Ca(OH)2)",
+    "Sodium carbonate (Na2CO3)",
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Sodium chloride (NaCl)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Common salt is Sodium chloride (NaCl).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00915",
+   "id": "static-gk-00912",
    "question": "Which branch of science deals with Bacteria?",
    "options": [
-    "Physics",
-    "Bacteriology",
-    "Cardiology",
-    "Genetics"
+    "Genetics",
+    "Herpetology",
+    "Seismology",
+    "Bacteriology"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Bacteriology deals with Bacteria.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00916",
-   "question": "Which of the following statements about Ganymede is correct?",
+   "id": "static-gk-00913",
+   "question": "Which of the following statements about Valles Marineris is correct?",
    "options": [
-    "Jupiter",
-    "Seventh",
-    "Saturn",
-    "Pluto"
+    "Largest canyon system in the Solar System, located on Mars",
+    "Seventh planet from the Sun",
+    "Brightest planet in the sky as seen from Earth",
+    "Gas giant with the Great Red Spot and Galilean moons"
    ],
    "answer": 0,
-   "explanation": "Ganymede: Jupiter.",
+   "explanation": "Valles Marineris: Largest canyon system in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00917",
+   "id": "static-gk-00914",
    "question": "Anders Celsius is known for which of the following?",
    "options": [
-    "Laws of motion and gravitation",
-    "Centigrade temperature scale",
-    "Wireless telegraphy",
-    "Discovery of penicillin"
+    "Discovery of penicillin",
+    "Charles's law of gases",
+    "Father of modern chemistry",
+    "Centigrade temperature scale"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Anders Celsius is known for Centigrade temperature scale.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00918",
-   "question": "Which institution is described as: Recommends distribution of taxes between the Centre and States?",
+   "id": "static-gk-00915",
+   "question": "Which institution is described as: Constitutional head of a State?",
    "options": [
-    "Election Commission of India",
-    "Finance Commission",
-    "Vice President of India",
-    "Chief Minister"
+    "Governor",
+    "Reserve Bank of India",
+    "SEBI",
+    "Lok Sabha"
    ],
-   "answer": 1,
-   "explanation": "Recommends distribution of taxes between the Centre and States describes Finance Commission.",
+   "answer": 0,
+   "explanation": "Constitutional head of a State describes Governor.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00919",
+   "id": "static-gk-00916",
    "question": "On which date is Constitution Day (India) observed?",
    "options": [
-    "14 November",
-    "1 December",
-    "26 November",
-    "24 January"
+    "8 May",
+    "14 December",
+    "25 January",
+    "26 November"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Constitution Day (India) is observed on 26 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00920",
+   "id": "static-gk-00917",
    "question": "Where is the headquarters of Comprehensive Nuclear-Test-Ban Treaty Organization?",
    "options": [
-    "Beijing",
-    "Geneva",
+    "Cologny",
     "Vienna",
-    "New York"
+    "London",
+    "Washington, D.C."
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Comprehensive Nuclear-Test-Ban Treaty Organization is headquartered at Vienna.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00921",
-   "question": "Durand Cup is associated with which sport?",
-   "options": [
-    "Tennis",
-    "Badminton",
-    "Hockey",
-    "Football"
-   ],
-   "answer": 3,
-   "explanation": "Durand Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "static-gk-00922",
+   "id": "static-gk-00918",
    "question": "Nobel Prize is associated with which of the following?",
    "options": [
-    "British award for fiction",
     "Asian award for public service",
-    "UNESCO award for popularisation of science",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Indian literary award",
+    "Highest sporting honour of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nobel Prize — International award for Physics, Chemistry, Medicine, Literature, Peace and Economics.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00923",
-   "question": "Which of the following achievements belongs to Uruguay?",
+   "id": "static-gk-00919",
+   "question": "Which of the following achievements belongs to Wally Herbert?",
    "options": [
-    "First FIFA World Cup was held in",
-    "First woman to win a Nobel Prize",
-    "First country to send a human into space",
-    "First country to give women the vote"
+    "First Asian to win a Nobel Prize",
+    "First person to reach the North Pole by surface",
+    "First woman in space",
+    "First person to run a mile in under four minutes"
    ],
-   "answer": 0,
-   "explanation": "First FIFA World Cup was held in belongs to Uruguay.",
+   "answer": 1,
+   "explanation": "First person to reach the North Pole by surface belongs to Wally Herbert.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00924",
+   "id": "static-gk-00920",
    "question": "Which is the largest river island in India?",
    "options": [
-    "Seven",
-    "Norway",
-    "Ethiopia",
-    "Majuli"
+    "Mumbai",
+    "Majuli",
+    "Finland",
+    "Cuba"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00925",
+   "id": "static-gk-00921",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Laterite soil - Sandy soil of arid regions",
-    "Laterite soil - Formed by leaching in high rainfall areas",
-    "Laterite soil - Formed from crystalline rocks, rich in iron",
-    "Laterite soil - Contains excess salt, found in dry coastal areas"
+    "Black soil - Also called regur, ideal for cotton",
+    "Black soil - Formed from crystalline rocks, rich in iron",
+    "Black soil - Found in hilly and forest regions",
+    "Black soil - Most fertile soil, found in the northern plains"
    ],
-   "answer": 1,
-   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00926",
-   "question": "Which mineral is found in large quantities in Maharashtra?",
+   "id": "static-gk-00922",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Manganese",
-    "Sillimanite",
-    "Graphite",
-    "Natural gas"
+    "Copper",
+    "Mica",
+    "Iron ore",
+    "Kyanite"
    ],
-   "answer": 3,
-   "explanation": "Natural gas is found in Maharashtra.",
+   "answer": 2,
+   "explanation": "Iron ore is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00927",
-   "question": "Which biosphere reserve or wetland is located in Andhra Pradesh?",
+   "id": "static-gk-00923",
+   "question": "Which biosphere reserve or wetland is located in Assam?",
    "options": [
-    "Gulf of Mannar Biosphere Reserve",
+    "Nanda Devi Biosphere Reserve",
+    "Sundarbans Biosphere Reserve",
     "Deepor Beel",
-    "Keoladeo Ghana",
     "Seshachalam Biosphere Reserve"
    ],
-   "answer": 3,
-   "explanation": "Seshachalam Biosphere Reserve is located in Andhra Pradesh.",
+   "answer": 2,
+   "explanation": "Deepor Beel is located in Assam.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00928",
+   "id": "static-gk-00924",
    "question": "What is the capital of Ireland?",
    "options": [
-    "Mogadishu",
     "Dublin",
-    "Athens",
-    "Asuncion"
+    "Manila",
+    "Rome",
+    "Port of Spain"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Ireland is Dublin.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00929",
+   "id": "static-gk-00925",
    "question": "Which element has the chemical symbol Ir?",
    "options": [
-    "Meitnerium",
-    "Platinum",
-    "Iridium",
-    "Sodium"
+    "Indium",
+    "Astatine",
+    "Livermorium",
+    "Iridium"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ir is the symbol of Iridium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00930",
-   "question": "Dispur is the capital of which Indian state?",
+   "id": "static-gk-00926",
+   "question": "Gangtok is the capital of which Indian state?",
    "options": [
-    "Assam",
-    "Tripura",
-    "Madhya Pradesh",
-    "Nagaland"
+    "Chhattisgarh",
+    "Telangana",
+    "Maharashtra",
+    "Sikkim"
    ],
-   "answer": 0,
-   "explanation": "Dispur is the capital of Assam.",
+   "answer": 3,
+   "explanation": "Gangtok is the capital of Sikkim.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00931",
+   "id": "static-gk-00927",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "National Anthem - Banyan",
-    "National Anthem - Ganga",
-    "National Anthem - Indian Peacock",
-    "National Anthem - Jana Gana Mana"
+    "National River - Ganga",
+    "National River - Vande Mataram",
+    "National River - Jana Gana Mana",
+    "National River - King Cobra"
    ],
-   "answer": 3,
-   "explanation": "Only National Anthem - Jana Gana Mana is correctly matched.",
+   "answer": 0,
+   "explanation": "Only National River - Ganga is correctly matched.",
    "topic": "National Symbols",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00932",
-   "question": "Which of the following descriptions matches Pratibha Patil?",
+   "id": "static-gk-00928",
+   "question": "Which of the following descriptions matches Dr. S. Radhakrishnan?",
    "options": [
-    "First Indian to win the Miss World title",
-    "First Indian Governor-General of India",
-    "First woman President of India",
-    "First Indian to win a Grand Slam in tennis"
+    "First Indian to win a Nobel Prize",
+    "First Indian to travel to space",
+    "First Vice President of India",
+    "First Indian to climb Mount Everest"
    ],
    "answer": 2,
-   "explanation": "Pratibha Patil is associated with: First woman President of India.",
+   "explanation": "Dr. S. Radhakrishnan is associated with: First Vice President of India.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00933",
+   "id": "static-gk-00929",
    "question": "Bharatanatyam is a folk or classical dance form of which state?",
    "options": [
-    "Punjab",
-    "Tripura",
-    "Rajasthan",
+    "Andhra Pradesh",
+    "Kerala",
+    "Gujarat",
     "Tamil Nadu"
    ],
    "answer": 3,
@@ -14011,12 +13951,12 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00934",
+   "id": "static-gk-00930",
    "question": "Vishu is a major festival of which state?",
    "options": [
+    "Odisha",
+    "Manipur",
     "Arunachal Pradesh",
-    "Maharashtra",
-    "West Bengal",
     "Kerala"
    ],
    "answer": 3,
@@ -14026,43 +13966,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00935",
-   "question": "Rakas Lake is the origin of which river?",
+   "id": "static-gk-00931",
+   "question": "Sivagiri Hills is the origin of which river?",
    "options": [
-    "Tungabhadra",
-    "Ravi",
-    "Sutlej",
-    "Damodar"
+    "Beas",
+    "Periyar",
+    "Chenab",
+    "Godavari"
    ],
-   "answer": 2,
-   "explanation": "Rakas Lake is the origin of the river Sutlej.",
+   "answer": 1,
+   "explanation": "Sivagiri Hills is the origin of the river Periyar.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00936",
-   "question": "Which of the following dams is built on the river Krishna?",
+   "id": "static-gk-00932",
+   "question": "Which of the following dams is built on the river Bhavani?",
    "options": [
+    "Bhavani Sagar Dam",
     "Indira Sagar Dam",
-    "Nagarjuna Sagar Dam",
-    "Srisailam Dam",
-    "Rihand Dam"
+    "Omkareshwar Dam",
+    "Mettur Dam"
    ],
-   "answer": 1,
-   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
+   "answer": 0,
+   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00937",
+   "id": "static-gk-00933",
    "question": "Sanjay Gandhi National Park is located in which state?",
    "options": [
     "Maharashtra",
-    "Kerala",
-    "Uttar Pradesh",
-    "Rajasthan"
+    "Uttarakhand",
+    "Madhya Pradesh",
+    "Nagaland"
    ],
    "answer": 0,
    "explanation": "Sanjay Gandhi National Park is located in Maharashtra.",
@@ -14071,207 +14011,207 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00938",
-   "question": "Which of the following passes is located in Himachal Pradesh?",
+   "id": "static-gk-00934",
+   "question": "Which of the following passes is located in Andhra Pradesh?",
    "options": [
-    "Zoji La",
-    "Thal Ghat",
-    "Se La Pass",
-    "Rohtang Pass"
+    "Nathu La",
+    "Shipki La",
+    "Araku Valley Pass",
+    "Fotu La"
    ],
-   "answer": 3,
-   "explanation": "Rohtang Pass is a pass in Himachal Pradesh.",
+   "answer": 2,
+   "explanation": "Araku Valley Pass is a pass in Andhra Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00939",
-   "question": "Which physical quantity is measured in Kelvin?",
+   "id": "static-gk-00935",
+   "question": "Which physical quantity is measured in Steradian?",
    "options": [
-    "Entropy",
-    "Electric charge",
-    "Temperature",
-    "Capacitance"
+    "Luminous intensity",
+    "Solid angle",
+    "Mass",
+    "Magnetic flux"
    ],
-   "answer": 2,
-   "explanation": "Kelvin is the SI unit of Temperature.",
+   "answer": 1,
+   "explanation": "Steradian is the SI unit of Solid angle.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00940",
+   "id": "static-gk-00936",
    "question": "Which instrument is used to measure Gas pressure?",
    "options": [
-    "Pyrometer",
-    "Spectrometer",
-    "Periscope",
-    "Manometer"
+    "Manometer",
+    "Ammeter",
+    "Spherometer",
+    "Voltmeter"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Manometer is used to measure Gas pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00941",
-   "question": "Which disease is caused by the deficiency of Zinc?",
+   "id": "static-gk-00937",
+   "question": "Which disease is caused by the deficiency of Vitamin A?",
    "options": [
-    "Dehydration",
-    "Delayed blood clotting",
-    "Growth retardation",
-    "Pellagra"
+    "Night blindness",
+    "Ariboflavinosis",
+    "Anaemia and bone disorders",
+    "Muscle weakness"
    ],
-   "answer": 2,
-   "explanation": "Deficiency of Zinc causes Growth retardation.",
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin A causes Night blindness.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00942",
+   "id": "static-gk-00938",
    "question": "Who is credited with Electron?",
    "options": [
+    "Alexander Graham Bell",
     "J. J. Thomson",
-    "Alexander Fleming",
-    "Henry Cavendish",
-    "Dmitri Mendeleev"
+    "Karl Benz",
+    "Frank Whittle"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Electron — J. J. Thomson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00943",
+   "id": "static-gk-00939",
    "question": "What is the chemical name of Caustic potash?",
    "options": [
-    "Potassium aluminium sulphate",
-    "Solid carbon dioxide (CO2)",
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Potassium hydroxide (KOH)"
+    "Calcium carbonate (CaCO3)",
+    "Sodium carbonate (Na2CO3)",
+    "Potassium hydroxide (KOH)",
+    "Phenol (C6H5OH)"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Caustic potash is Potassium hydroxide (KOH).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00944",
+   "id": "static-gk-00940",
    "question": "Which branch of science deals with Eyes?",
    "options": [
+    "Acoustics",
     "Ophthalmology",
-    "Pathology",
-    "Nuclear physics",
-    "Dermatology"
+    "Chemistry",
+    "Pisciculture"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ophthalmology deals with Eyes.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00945",
-   "question": "Which of the following statements about Earth is correct?",
+   "id": "static-gk-00941",
+   "question": "Which of the following statements about Mercury is correct?",
    "options": [
-    "Moon",
-    "Earth",
-    "Asteroid",
-    "Sun"
+    "Only planet known to support life",
+    "Fifth planet from the Sun",
+    "Innermost planet with only an extremely thin exosphere",
+    "Rocky body orbiting the Sun, mostly between Mars and Jupiter"
    ],
-   "answer": 1,
-   "explanation": "Earth: Earth.",
+   "answer": 2,
+   "explanation": "Mercury: Innermost planet with only an extremely thin exosphere.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00946",
+   "id": "static-gk-00942",
    "question": "Alexander Graham Bell is known for which of the following?",
    "options": [
+    "Bose-Einstein statistics",
     "Telephone",
-    "Germ theory and pasteurisation",
-    "Missile and space launch technology",
-    "Phonograph and practical electric bulb"
+    "Theory of relativity",
+    "Genetic code"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Alexander Graham Bell is known for Telephone.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00947",
-   "question": "Which institution is described as: Union legislature consisting of the President and two Houses?",
+   "id": "static-gk-00943",
+   "question": "Which institution is described as: Deputy to the Prime Minister in the policy think tank?",
    "options": [
-    "IRDAI",
-    "Central Vigilance Commission",
-    "Parliament of India",
-    "Governor"
+    "Election Commission of India",
+    "NITI Aayog Vice Chairman",
+    "Vice President of India",
+    "Chief Minister"
    ],
-   "answer": 2,
-   "explanation": "Union legislature consisting of the President and two Houses describes Parliament of India.",
+   "answer": 1,
+   "explanation": "Deputy to the Prime Minister in the policy think tank describes NITI Aayog Vice Chairman.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00948",
+   "id": "static-gk-00944",
    "question": "On which date is World Wildlife Day observed?",
    "options": [
-    "3 March",
-    "1 June",
-    "10 October",
-    "22 December"
+    "17 May",
+    "29 August",
+    "16 September",
+    "3 March"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Wildlife Day is observed on 3 March.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00949",
+   "id": "static-gk-00945",
    "question": "Where is the headquarters of Board of Control for Cricket in India?",
    "options": [
-    "Mumbai",
-    "New Delhi",
-    "Lausanne",
-    "London"
+    "London",
+    "Nairobi",
+    "Geneva",
+    "Mumbai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Board of Control for Cricket in India is headquartered at Mumbai.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00950",
+   "id": "static-gk-00946",
    "question": "Aga Khan Cup is associated with which sport?",
    "options": [
-    "Hockey",
-    "Table Tennis",
     "Football",
-    "Cricket"
+    "Cricket",
+    "Hockey",
+    "Badminton"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Aga Khan Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00951",
+   "id": "static-gk-00947",
    "question": "Dada Saheb Phalke Award is associated with which of the following?",
    "options": [
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Performing arts award of India",
-    "Lifetime achievement in Indian sports",
+    "Indian award for peace, disarmament and development",
+    "Third highest civilian award of India",
+    "Highest sporting honour of India",
     "Highest award in Indian cinema"
    ],
    "answer": 3,
@@ -14281,103 +14221,103 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00952",
-   "question": "Which of the following achievements belongs to Roger Bannister?",
+   "id": "static-gk-00948",
+   "question": "Which of the following achievements belongs to Uruguay?",
    "options": [
-    "First person to run a mile in under four minutes",
-    "First woman to win a Nobel Prize",
-    "First country to host the modern Olympic Games",
-    "First Asian to win a Nobel Prize"
+    "First FIFA World Cup was held in",
+    "First Asian to win a Nobel Prize",
+    "First Winter Olympic Games were held in",
+    "First Indian to win an individual Olympic gold"
    ],
    "answer": 0,
-   "explanation": "First person to run a mile in under four minutes belongs to Roger Bannister.",
+   "explanation": "First FIFA World Cup was held in belongs to Uruguay.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00953",
+   "id": "static-gk-00949",
    "question": "Which is the largest island in the world?",
    "options": [
-    "Ahmedabad",
-    "Amazon",
-    "India",
-    "Greenland"
+    "Sikkim",
+    "Greenland",
+    "Kerala",
+    "Lake Baikal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00954",
+   "id": "static-gk-00950",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Laterite soil - Contains excess salt, found in dry coastal areas",
-    "Laterite soil - Also called regur, ideal for cotton",
-    "Laterite soil - Formed by leaching in high rainfall areas",
-    "Laterite soil - Found in hilly and forest regions"
+    "Black soil - Also called regur, ideal for cotton",
+    "Black soil - Sandy soil of arid regions",
+    "Black soil - Formed from crystalline rocks, rich in iron",
+    "Black soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 2,
-   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00955",
-   "question": "Which mineral is found in large quantities in Odisha?",
+   "id": "static-gk-00951",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
    "options": [
+    "Mica",
     "Lead and zinc",
-    "Bauxite",
-    "Sillimanite",
-    "Mica"
+    "Barytes",
+    "Kyanite"
    ],
    "answer": 1,
-   "explanation": "Bauxite is found in Odisha.",
+   "explanation": "Lead and zinc is found in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00956",
-   "question": "Which biosphere reserve or wetland is located in West Bengal?",
+   "id": "static-gk-00952",
+   "question": "Which biosphere reserve or wetland is located in Odisha?",
    "options": [
-    "Loktak Lake",
-    "Sundarbans Biosphere Reserve",
-    "Deepor Beel",
-    "Pachmarhi Biosphere Reserve"
+    "Simlipal Biosphere Reserve",
+    "Gulf of Mannar Biosphere Reserve",
+    "Seshachalam Biosphere Reserve",
+    "Agasthyamalai Biosphere Reserve"
    ],
-   "answer": 1,
-   "explanation": "Sundarbans Biosphere Reserve is located in West Bengal.",
+   "answer": 0,
+   "explanation": "Simlipal Biosphere Reserve is located in Odisha.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00957",
+   "id": "static-gk-00953",
    "question": "What is the capital of Ecuador?",
    "options": [
-    "Thimphu",
-    "Bern",
-    "Male",
-    "Quito"
+    "Jerusalem",
+    "Santiago",
+    "Quito",
+    "Dublin"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Ecuador is Quito.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00958",
+   "id": "static-gk-00954",
    "question": "Which element has the chemical symbol Fm?",
    "options": [
     "Fermium",
-    "Niobium",
-    "Germanium",
-    "Tellurium"
+    "Xenon",
+    "Calcium",
+    "Neon"
    ],
    "answer": 0,
    "explanation": "Fm is the symbol of Fermium.",
@@ -14386,72 +14326,72 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00959",
-   "question": "Hyderabad is the capital of which Indian state?",
+   "id": "static-gk-00955",
+   "question": "Agartala is the capital of which Indian state?",
    "options": [
-    "Tamil Nadu",
-    "Jharkhand",
-    "Karnataka",
-    "Telangana"
+    "Odisha",
+    "West Bengal",
+    "Maharashtra",
+    "Tripura"
    ],
    "answer": 3,
-   "explanation": "Hyderabad is the capital of Telangana.",
+   "explanation": "Agartala is the capital of Tripura.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00960",
+   "id": "static-gk-00956",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "National Heritage Animal - Lion Capital of Ashoka",
-    "National Heritage Animal - Indian Elephant",
-    "National Heritage Animal - Ganges River Dolphin",
-    "National Heritage Animal - Indian Rupee"
+    "National Flower - Ganges River Dolphin",
+    "National Flower - Indian Peacock",
+    "National Flower - Lotus",
+    "National Flower - Lion Capital of Ashoka"
    ],
-   "answer": 1,
-   "explanation": "Only National Heritage Animal - Indian Elephant is correctly matched.",
+   "answer": 2,
+   "explanation": "Only National Flower - Lotus is correctly matched.",
    "topic": "National Symbols",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00961",
-   "question": "Which of the following descriptions matches Dr. Rajendra Prasad?",
+   "id": "static-gk-00957",
+   "question": "Which of the following descriptions matches Tenzing Norgay?",
    "options": [
-    "First Indian to travel to space",
-    "First Indian Railway line started between",
-    "First Indian to win an individual Olympic gold",
-    "First President of India"
+    "First Indian to win the Miss World title",
+    "First Governor-General of independent India",
+    "First Speaker of the Lok Sabha",
+    "First Indian to climb Mount Everest"
    ],
    "answer": 3,
-   "explanation": "Dr. Rajendra Prasad is associated with: First President of India.",
+   "explanation": "Tenzing Norgay is associated with: First Indian to climb Mount Everest.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00962",
+   "id": "static-gk-00958",
    "question": "Bhangra is a folk or classical dance form of which state?",
    "options": [
-    "Tamil Nadu",
-    "West Bengal",
-    "Gujarat",
-    "Punjab"
+    "Sikkim",
+    "Punjab",
+    "Tripura",
+    "Mizoram"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Bhangra belongs to Punjab.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00963",
+   "id": "static-gk-00959",
    "question": "Pongal is a major festival of which state?",
    "options": [
-    "Nagaland",
-    "Maharashtra",
-    "Odisha",
+    "Gujarat",
+    "Arunachal Pradesh",
+    "Jharkhand",
     "Tamil Nadu"
    ],
    "answer": 3,
@@ -14461,28 +14401,28 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00964",
-   "question": "Gangotri Glacier is the origin of which river?",
+   "id": "static-gk-00960",
+   "question": "Amarkantak is the origin of which river?",
    "options": [
+    "Ravi",
+    "Kosi",
     "Narmada",
-    "Betwa",
-    "Sabarmati",
-    "Ganga"
+    "Godavari"
    ],
-   "answer": 3,
-   "explanation": "Gangotri Glacier is the origin of the river Ganga.",
+   "answer": 2,
+   "explanation": "Amarkantak is the origin of the river Narmada.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00965",
+   "id": "static-gk-00961",
    "question": "Which of the following dams is built on the river Krishna?",
    "options": [
-    "Idukki Dam",
+    "Mettur Dam",
     "Srisailam Dam",
-    "Bhakra Nangal Dam",
-    "Panchet Dam"
+    "Idukki Dam",
+    "Koyna Dam"
    ],
    "answer": 1,
    "explanation": "Srisailam Dam is built on the Krishna.",
@@ -14491,58 +14431,58 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00966",
+   "id": "static-gk-00962",
    "question": "Bhimbandh Wildlife Sanctuary is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "West Bengal",
-    "Chhattisgarh",
-    "Bihar"
+    "Bihar",
+    "Odisha",
+    "Maharashtra",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Bhimbandh Wildlife Sanctuary is located in Bihar.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00967",
-   "question": "Which of the following passes is located in Kerala?",
+   "id": "static-gk-00963",
+   "question": "Which of the following passes is located in Himachal Pradesh?",
    "options": [
-    "Palakkad Gap",
-    "Fotu La",
-    "Chang La",
-    "Lipulekh Pass"
+    "Zoji La",
+    "Nathu La",
+    "Banihal Pass",
+    "Shipki La"
    ],
-   "answer": 0,
-   "explanation": "Palakkad Gap is a pass in Kerala.",
+   "answer": 3,
+   "explanation": "Shipki La is a pass in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00968",
-   "question": "Which physical quantity is measured in Metre?",
+   "id": "static-gk-00964",
+   "question": "Which physical quantity is measured in Kelvin?",
    "options": [
-    "Force",
+    "Capacitance",
+    "Temperature",
     "Radioactivity",
-    "Electrical conductance",
-    "Length"
+    "Inductance"
    ],
-   "answer": 3,
-   "explanation": "Metre is the SI unit of Length.",
+   "answer": 1,
+   "explanation": "Kelvin is the SI unit of Temperature.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00969",
+   "id": "static-gk-00965",
    "question": "Which instrument is used to measure Speed of a vehicle?",
    "options": [
-    "Geiger counter",
+    "Odometer",
     "Speedometer",
-    "Audiometer",
-    "Manometer"
+    "Radiometer",
+    "Tachometer"
    ],
    "answer": 1,
    "explanation": "Speedometer is used to measure Speed of a vehicle.",
@@ -14551,57 +14491,57 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00970",
-   "question": "Which disease is caused by the deficiency of Vitamin B1?",
+   "id": "static-gk-00966",
+   "question": "Which disease is caused by the deficiency of Calcium?",
    "options": [
-    "Dehydration",
-    "Delayed blood clotting",
-    "Beri Beri",
-    "Scurvy"
+    "Osteoporosis",
+    "Excessive bleeding",
+    "Rickets in children",
+    "Tetany"
    ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
+   "answer": 0,
+   "explanation": "Deficiency of Calcium causes Osteoporosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00971",
+   "id": "static-gk-00967",
    "question": "Who is credited with Diesel engine?",
    "options": [
-    "John Logie Baird",
-    "Johannes Gutenberg",
-    "Gregor Mendel",
-    "Rudolf Diesel"
+    "Edward Jenner",
+    "James Chadwick",
+    "Rudolf Diesel",
+    "James Watt"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Diesel engine — Rudolf Diesel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00972",
+   "id": "static-gk-00968",
    "question": "What is the chemical name of Epsom salt?",
    "options": [
-    "Magnesium oxide (MgO)",
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Aqueous formaldehyde (HCHO)",
     "Magnesium sulphate (MgSO4.7H2O)",
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Potassium hydroxide (KOH)"
+    "Acetic acid (CH3COOH)"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Epsom salt is Magnesium sulphate (MgSO4.7H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00973",
+   "id": "static-gk-00969",
    "question": "Which branch of science deals with Fish farming?",
    "options": [
-    "Botany",
-    "Ornithology",
-    "Seismology",
+    "Mechanics",
+    "Numismatics",
+    "Zoology",
     "Pisciculture"
    ],
    "answer": 3,
@@ -14611,27 +14551,27 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00974",
-   "question": "Which of the following statements about Mercury is correct?",
+   "id": "static-gk-00970",
+   "question": "Which of the following statements about Neptune is correct?",
    "options": [
-    "Halley's Comet",
-    "Uranus",
-    "First",
-    "Smallest planet"
+    "Nearest large spiral galaxy to the Milky Way",
+    "Eighth planet from the Sun",
+    "Average distance between Earth and the Sun",
+    "Seventh planet from the Sun"
    ],
-   "answer": 2,
-   "explanation": "Mercury: First.",
+   "answer": 1,
+   "explanation": "Neptune: Eighth planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00975",
+   "id": "static-gk-00971",
    "question": "Har Gobind Khorana is known for which of the following?",
    "options": [
-    "Heliocentric model of the Solar System",
-    "Molecular theory and Avogadro's law",
-    "Father of modern chemistry",
+    "Indian nuclear programme",
+    "Plant physiology and radio waves",
+    "Laws of planetary motion",
     "Genetic code"
    ],
    "answer": 3,
@@ -14641,43 +14581,43 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00976",
-   "question": "Which institution is described as: Constitutional head of the Republic?",
+   "id": "static-gk-00972",
+   "question": "Which institution is described as: Union legislature consisting of the President and two Houses?",
    "options": [
-    "Comptroller and Auditor General",
+    "Governor",
+    "Parliament of India",
     "Municipality",
-    "Chief Justice of India",
-    "President of India"
+    "Panchayat"
    ],
-   "answer": 3,
-   "explanation": "Constitutional head of the Republic describes President of India.",
+   "answer": 1,
+   "explanation": "Union legislature consisting of the President and two Houses describes Parliament of India.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00977",
+   "id": "static-gk-00973",
    "question": "On which date is World Health Day observed?",
    "options": [
-    "30 April",
-    "1 November",
-    "4 July",
-    "7 April"
+    "1 July",
+    "15 September",
+    "7 April",
+    "21 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Health Day is observed on 7 April.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00978",
+   "id": "static-gk-00974",
    "question": "Where is the headquarters of International Maritime Organization?",
    "options": [
-    "Basel",
-    "Geneva",
+    "Bengaluru",
+    "Vienna",
     "London",
-    "Vienna"
+    "Cologny"
    ],
    "answer": 2,
    "explanation": "International Maritime Organization is headquartered at London.",
@@ -14686,118 +14626,118 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00979",
+   "id": "static-gk-00975",
    "question": "Nehru Cup is associated with which sport?",
    "options": [
     "Golf",
-    "Football",
-    "Cricket",
-    "Hockey"
+    "Tennis",
+    "Hockey",
+    "Football"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Nehru Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00980",
+   "id": "static-gk-00976",
    "question": "Sahitya Akademi Award is associated with which of the following?",
    "options": [
+    "Highest literary award of India",
     "Literary award for Indian languages",
-    "Award for progress in spiritual matters",
-    "Highest sporting honour of India",
-    "Performing arts award of India"
+    "Third highest military decoration of India",
+    "Indian award for peace, disarmament and development"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Sahitya Akademi Award — Literary award for Indian languages.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00981",
-   "question": "Which of the following achievements belongs to Karnam Malleswari?",
+   "id": "static-gk-00977",
+   "question": "Which of the following achievements belongs to Marie Curie?",
    "options": [
-    "First Indian woman to win an Olympic medal",
-    "First person to climb Mount Everest",
-    "First woman to win a Nobel Prize",
-    "First person to walk on the Moon"
+    "First woman in space",
+    "First woman Prime Minister in the world",
+    "First human in space",
+    "First woman to win a Nobel Prize"
    ],
-   "answer": 0,
-   "explanation": "First Indian woman to win an Olympic medal belongs to Karnam Malleswari.",
+   "answer": 3,
+   "explanation": "First woman to win a Nobel Prize belongs to Marie Curie.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00982",
+   "id": "static-gk-00978",
    "question": "Which is the largest plateau in the world?",
    "options": [
+    "Finland",
+    "Ganga",
     "Tibetan Plateau",
-    "Jammu and Kashmir",
-    "Amazon",
-    "Strait of Gibraltar"
+    "Punjab"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00983",
+   "id": "static-gk-00979",
    "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
    "options": [
-    "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Desert soil - Sandy soil of arid regions",
-    "Red soil - Contains excess salt, found in dry coastal areas",
-    "Alluvial soil - Most fertile soil, found in the northern plains"
+    "Saline soil - Sandy soil of arid regions",
+    "Black soil - Also called regur, ideal for cotton",
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Mountain soil - Found in hilly and forest regions"
    ],
-   "answer": 2,
-   "explanation": "The pair Red soil - Contains excess salt, found in dry coastal areas is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Saline soil - Sandy soil of arid regions is not correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00984",
-   "question": "Which mineral is found in large quantities in Maharashtra?",
+   "id": "static-gk-00980",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Chromite",
-    "Sillimanite",
-    "Coal",
-    "Natural gas"
+    "Copper",
+    "Barytes",
+    "Gold",
+    "Chromite"
    ],
-   "answer": 1,
-   "explanation": "Sillimanite is found in Maharashtra.",
+   "answer": 3,
+   "explanation": "Chromite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00985",
-   "question": "Which biosphere reserve or wetland is located in Assam?",
+   "id": "static-gk-00981",
+   "question": "Which biosphere reserve or wetland is located in Madhya Pradesh and Chhattisgarh?",
    "options": [
-    "Agasthyamalai Biosphere Reserve",
+    "Simlipal Biosphere Reserve",
+    "Achanakmar Amarkantak Biosphere Reserve",
     "Deepor Beel",
-    "Nilgiri Biosphere Reserve",
-    "Seshachalam Biosphere Reserve"
+    "Gulf of Mannar Biosphere Reserve"
    ],
    "answer": 1,
-   "explanation": "Deepor Beel is located in Assam.",
+   "explanation": "Achanakmar Amarkantak Biosphere Reserve is located in Madhya Pradesh and Chhattisgarh.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00986",
+   "id": "static-gk-00982",
    "question": "What is the capital of Papua New Guinea?",
    "options": [
-    "Islamabad",
+    "Stockholm",
     "Port Moresby",
-    "Gitega",
-    "Hanoi"
+    "Bratislava",
+    "Honiara"
    ],
    "answer": 1,
    "explanation": "The capital of Papua New Guinea is Port Moresby.",
@@ -14806,178 +14746,178 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00987",
+   "id": "static-gk-00983",
    "question": "Which element has the chemical symbol K?",
    "options": [
+    "Molybdenum",
+    "Cobalt",
     "Potassium",
-    "Radon",
-    "Bismuth",
-    "Mercury"
+    "Curium"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "K is the symbol of Potassium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "static-gk-00988",
-   "question": "Gangtok is the capital of which Indian state?",
+   "id": "static-gk-00984",
+   "question": "Gandhinagar is the capital of which Indian state?",
    "options": [
-    "Sikkim",
-    "Mizoram",
-    "Goa",
-    "Uttarakhand"
+    "Gujarat",
+    "West Bengal",
+    "Assam",
+    "Arunachal Pradesh"
    ],
    "answer": 0,
-   "explanation": "Gangtok is the capital of Sikkim.",
+   "explanation": "Gandhinagar is the capital of Gujarat.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00989",
+   "id": "static-gk-00985",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "National Heritage Animal - Vande Mataram",
-    "National Heritage Animal - Indian Elephant",
-    "National Heritage Animal - Mango",
-    "National Heritage Animal - Ganges River Dolphin"
+    "National Flower - Mango",
+    "National Flower - Jana Gana Mana",
+    "National Flower - Lotus",
+    "National Flower - Indian Peacock"
    ],
-   "answer": 1,
-   "explanation": "Only National Heritage Animal - Indian Elephant is correctly matched.",
+   "answer": 2,
+   "explanation": "Only National Flower - Lotus is correctly matched.",
    "topic": "National Symbols",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00990",
-   "question": "Which of the following descriptions matches Reita Faria?",
+   "id": "static-gk-00986",
+   "question": "Which of the following descriptions matches Mother Teresa?",
    "options": [
-    "First Indian nuclear test was conducted at",
-    "First Indian Railway line started between",
-    "First Prime Minister of India",
-    "First Indian to win the Miss World title"
+    "First Indian to win the Miss World title",
+    "First woman Prime Minister of India",
+    "First woman to win a Nobel Prize in India",
+    "First woman to travel to space from India"
    ],
-   "answer": 3,
-   "explanation": "Reita Faria is associated with: First Indian to win the Miss World title.",
+   "answer": 2,
+   "explanation": "Mother Teresa is associated with: First woman to win a Nobel Prize in India.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00991",
+   "id": "static-gk-00987",
    "question": "Sattriya is a folk or classical dance form of which state?",
    "options": [
-    "Kerala",
     "Assam",
-    "Haryana",
-    "Rajasthan"
+    "Kerala",
+    "Tripura",
+    "Haryana"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Sattriya belongs to Assam.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00992",
+   "id": "static-gk-00988",
    "question": "Onam is a major festival of which state?",
    "options": [
-    "Nagaland",
     "Kerala",
-    "Madhya Pradesh",
-    "Ladakh"
+    "Manipur",
+    "Gujarat",
+    "Arunachal Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Onam is celebrated mainly in Kerala.",
    "topic": "Festivals of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00993",
+   "id": "static-gk-00989",
    "question": "Kudali is the origin of which river?",
    "options": [
+    "Tungabhadra",
     "Sharavati",
-    "Betwa",
-    "Yamuna",
-    "Tungabhadra"
+    "Sutlej",
+    "Alaknanda"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Kudali is the origin of the river Tungabhadra.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00994",
-   "question": "Which of the following dams is built on the river Rihand?",
+   "id": "static-gk-00990",
+   "question": "Which of the following dams is built on the river Chenab?",
    "options": [
-    "Srisailam Dam",
-    "Indira Sagar Dam",
-    "Maithon Dam",
-    "Rihand Dam"
+    "Koyna Dam",
+    "Salal Dam",
+    "Tehri Dam",
+    "Maithon Dam"
    ],
-   "answer": 3,
-   "explanation": "Rihand Dam is built on the Rihand.",
+   "answer": 1,
+   "explanation": "Salal Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00995",
+   "id": "static-gk-00991",
    "question": "Rajaji National Park is located in which state?",
    "options": [
-    "Assam",
-    "Sikkim",
+    "Karnataka",
     "Uttarakhand",
-    "Madhya Pradesh"
+    "Chhattisgarh",
+    "Gujarat"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Rajaji National Park is located in Uttarakhand.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00996",
-   "question": "Which of the following passes is located in Ladakh?",
+   "id": "static-gk-00992",
+   "question": "Which of the following passes is located in Uttarakhand?",
    "options": [
+    "Bomdila Pass",
     "Thal Ghat",
-    "Khardung La",
-    "Shencottah Gap",
-    "Pangsau Pass"
+    "Pangsau Pass",
+    "Niti Pass"
    ],
-   "answer": 1,
-   "explanation": "Khardung La is a pass in Ladakh.",
+   "answer": 3,
+   "explanation": "Niti Pass is a pass in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "static-gk-00997",
-   "question": "Which physical quantity is measured in Joule per Kelvin?",
+   "id": "static-gk-00993",
+   "question": "Which physical quantity is measured in Siemens?",
    "options": [
+    "Energy",
+    "Electrical conductance",
     "Illuminance",
-    "Radioactivity",
-    "Mass",
-    "Entropy"
+    "Amount of substance"
    ],
-   "answer": 3,
-   "explanation": "Joule per Kelvin is the SI unit of Entropy.",
+   "answer": 1,
+   "explanation": "Siemens is the SI unit of Electrical conductance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-00998",
+   "id": "static-gk-00994",
    "question": "Which instrument is used to measure Curvature of surfaces?",
    "options": [
-    "Polygraph",
-    "Microscope",
+    "Odometer",
+    "Calorimeter",
     "Spherometer",
-    "Lactometer"
+    "Microscope"
    ],
    "answer": 2,
    "explanation": "Spherometer is used to measure Curvature of surfaces.",
@@ -14986,32 +14926,92 @@
    "source": "generated"
   },
   {
-   "id": "static-gk-00999",
-   "question": "Which disease is caused by the deficiency of Vitamin C?",
+   "id": "static-gk-00995",
+   "question": "Which disease is caused by the deficiency of Vitamin A?",
    "options": [
-    "Anaemia and bone disorders",
-    "Scurvy",
-    "Dehydration",
-    "Tooth decay"
+    "Rickets",
+    "Xerophthalmia",
+    "Growth retardation",
+    "Anaemia"
    ],
    "answer": 1,
-   "explanation": "Deficiency of Vitamin C causes Scurvy.",
+   "explanation": "Deficiency of Vitamin A causes Xerophthalmia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "static-gk-01000",
+   "id": "static-gk-00996",
    "question": "Who is credited with Motor car?",
    "options": [
-    "Gregor Mendel",
+    "John Bardeen and colleagues",
     "Karl Benz",
-    "Michael Faraday",
-    "James Chadwick"
+    "Daniel Rutherford",
+    "Joseph Priestley"
    ],
    "answer": 1,
    "explanation": "Motor car — Karl Benz.",
    "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00997",
+   "question": "What is the chemical name of Alcohol?",
+   "options": [
+    "Ethanol (C2H5OH)",
+    "Sodium bicarbonate (NaHCO3)",
+    "Sodium bicarbonate and tartaric acid",
+    "Zinc sulphate (ZnSO4.7H2O)"
+   ],
+   "answer": 0,
+   "explanation": "Alcohol is Ethanol (C2H5OH).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00998",
+   "question": "Which branch of science deals with Viruses?",
+   "options": [
+    "Acoustics",
+    "Dermatology",
+    "Apiculture",
+    "Virology"
+   ],
+   "answer": 3,
+   "explanation": "Virology deals with Viruses.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-00999",
+   "question": "Which of the following statements about Mars is correct?",
+   "options": [
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Hottest planet in the Solar System",
+    "Dwarf planet in the Kuiper belt, formerly classified as the ninth planet",
+    "Terrestrial planet with two small moons named Phobos and Deimos"
+   ],
+   "answer": 3,
+   "explanation": "Mars: Terrestrial planet with two small moons named Phobos and Deimos.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "static-gk-01000",
+   "question": "Daniel Fahrenheit is known for which of the following?",
+   "options": [
+    "Bose-Einstein statistics",
+    "Phonograph and practical electric bulb",
+    "Triple helical structure of collagen",
+    "Fahrenheit temperature scale"
+   ],
+   "answer": 3,
+   "explanation": "Daniel Fahrenheit is known for Fahrenheit temperature scale.",
+   "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },

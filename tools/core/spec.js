@@ -16,16 +16,16 @@ const CLASSES = [
 
 const EXAMS = [
   { id: "ssc-cgl", name: "SSC CGL", marksPerQ: 2, negative: 0.5,
-    sections: ["general-intelligence-reasoning", "general-awareness", "quantitative-aptitude", "english-comprehension"],
+    sections: ["reasoning", "general-awareness", "quantitative-aptitude", "english"],
     note: "Tier 1 style: 25 questions and 50 marks per section." },
   { id: "ssc-chsl", name: "SSC CHSL", marksPerQ: 2, negative: 0.5,
-    sections: ["general-intelligence", "general-awareness", "quantitative-aptitude", "english-language"],
+    sections: ["reasoning", "general-awareness", "quantitative-aptitude", "english"],
     note: "Tier 1 style paper with four sections." },
   { id: "banking", name: "Banking (IBPS / SBI)", marksPerQ: 1, negative: 0.25,
-    sections: ["reasoning", "quantitative-aptitude", "english-language", "general-awareness", "computer-awareness"],
+    sections: ["reasoning", "quantitative-aptitude", "english", "general-awareness", "computer-awareness"],
     note: "Prelims style paper with five sections." },
   { id: "railways", name: "Railways (RRB NTPC / Group D)", marksPerQ: 1, negative: 0.33,
-    sections: ["mathematics", "general-intelligence-reasoning", "general-awareness"],
+    sections: ["mathematics", "reasoning", "general-awareness"],
     note: "CBT style paper with three sections." }
 ];
 
@@ -122,12 +122,13 @@ const CATEGORIES = [
 
 /** Which category a given exam section draws from. */
 const SECTION_MAP = {
+  reasoning: ["reasoning"],
   "general-intelligence-reasoning": ["reasoning"],
   "general-intelligence": ["reasoning"],
-  reasoning: ["reasoning"],
   "general-awareness": ["general-awareness", "static-gk", "indian-history", "indian-polity", "geography", "sports", "awards-honours", "days-events", "abbreviations"],
   "quantitative-aptitude": ["quantitative-aptitude", "mathematics"],
   mathematics: ["mathematics", "quantitative-aptitude"],
+  english: ["english", "general-english-grammar"],
   "english-comprehension": ["english", "general-english-grammar"],
   "english-language": ["english", "general-english-grammar"],
   "computer-awareness": ["computer-awareness"]

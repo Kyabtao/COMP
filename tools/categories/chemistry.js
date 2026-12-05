@@ -347,12 +347,12 @@
    "id": "chemistry-00023",
    "question": "What is the chemical name of Borax?",
    "options": [
-    "Acetylsalicylic acid",
-    "Calcium hydroxide (Ca(OH)2)",
-    "Zinc chloride (ZnCl2)",
-    "Sodium tetraborate (Na2B4O7.10H2O)"
+    "Trinitrotoluene",
+    "Aqueous formaldehyde (HCHO)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Copper sulphate (CuSO4.5H2O)"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Borax is Sodium tetraborate (Na2B4O7.10H2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -362,9 +362,9 @@
    "id": "chemistry-00024",
    "question": "What is the chemical name of Salt cake?",
    "options": [
+    "Magnesium sulphate (MgSO4.7H2O)",
+    "Hydrated magnesium silicate",
     "Trichloromethane (CHCl3)",
-    "Calcium carbonate (CaCO3)",
-    "Magnesium oxide (MgO)",
     "Sodium sulphate (Na2SO4)"
    ],
    "answer": 3,
@@ -377,12 +377,12 @@
    "id": "chemistry-00025",
    "question": "What is the chemical name of Caustic potash?",
    "options": [
+    "Sulphuric acid (H2SO4)",
+    "Aqueous formaldehyde (HCHO)",
     "Potassium hydroxide (KOH)",
-    "Deuterium oxide (D2O)",
-    "Solid carbon dioxide (CO2)",
-    "Sodium sulphate (Na2SO4)"
+    "Copper sulphate (CuSO4.5H2O)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Caustic potash is Potassium hydroxide (KOH).",
    "topic": "Chemical Names",
    "level": 2,
@@ -392,12 +392,12 @@
    "id": "chemistry-00026",
    "question": "What is the chemical name of Spirit of salt?",
    "options": [
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Nitrous oxide (N2O)",
+    "Potassium hydroxide (KOH)",
     "Hydrochloric acid (HCl)",
-    "Aqueous formaldehyde (HCHO)"
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Zinc sulphate (ZnSO4.7H2O)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Spirit of salt is Hydrochloric acid (HCl).",
    "topic": "Chemical Names",
    "level": 2,
@@ -407,12 +407,12 @@
    "id": "chemistry-00027",
    "question": "What is the chemical name of Butter of zinc?",
    "options": [
-    "Zinc chloride (ZnCl2)",
-    "Trichloromethane (CHCl3)",
-    "Potassium hydroxide (KOH)",
-    "Acetylsalicylic acid"
+    "Hydrated magnesium silicate",
+    "Phenol (C6H5OH)",
+    "Calcium carbonate (CaCO3)",
+    "Zinc chloride (ZnCl2)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Butter of zinc is Zinc chloride (ZnCl2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -422,12 +422,12 @@
    "id": "chemistry-00028",
    "question": "What is the chemical name of Alcohol?",
    "options": [
-    "Hydrochloric acid (HCl)",
-    "Deuterium oxide (D2O)",
+    "Potassium aluminium sulphate",
     "Ethanol (C2H5OH)",
-    "Potassium hydroxide (KOH)"
+    "Calcium hydroxide (Ca(OH)2)",
+    "Calcium oxychloride (CaOCl2)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Alcohol is Ethanol (C2H5OH).",
    "topic": "Chemical Names",
    "level": 2,
@@ -437,12 +437,12 @@
    "id": "chemistry-00029",
    "question": "What is the chemical name of Nitre / saltpetre?",
    "options": [
+    "Nitrous oxide (N2O)",
+    "Silicon dioxide (SiO2)",
     "Potassium nitrate (KNO3)",
-    "Sodium bicarbonate (NaHCO3)",
-    "Sodium hydroxide (NaOH)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Potassium hydroxide (KOH)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nitre / saltpetre is Potassium nitrate (KNO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -452,12 +452,12 @@
    "id": "chemistry-00030",
    "question": "What is the chemical name of Plaster of Paris?",
    "options": [
-    "Hydrochloric acid (HCl)",
-    "Trinitrotoluene",
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Sodium sulphate (Na2SO4)",
+    "Magnesium oxide (MgO)",
+    "Acetic acid (CH3COOH)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Plaster of Paris is Calcium sulphate hemihydrate (CaSO4.1/2H2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -467,10 +467,10 @@
    "id": "chemistry-00031",
    "question": "What is the chemical name of Magnesia?",
    "options": [
-    "Sulphuric acid (H2SO4)",
+    "Trinitrotoluene",
     "Magnesium oxide (MgO)",
-    "Aqueous formaldehyde (HCHO)",
-    "Sodium sulphate (Na2SO4)"
+    "Calcium oxide (CaO)",
+    "Nitric acid (HNO3)"
    ],
    "answer": 1,
    "explanation": "Magnesia is Magnesium oxide (MgO).",
@@ -482,12 +482,12 @@
    "id": "chemistry-00032",
    "question": "What is the chemical name of Oil of vitriol?",
    "options": [
-    "Sodium bicarbonate (NaHCO3)",
-    "Copper sulphate (CuSO4.5H2O)",
-    "Acetic acid (CH3COOH)",
-    "Sulphuric acid (H2SO4)"
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Sulphuric acid (H2SO4)",
+    "Trinitrotoluene",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Oil of vitriol is Sulphuric acid (H2SO4).",
    "topic": "Chemical Names",
    "level": 2,
@@ -498,9 +498,9 @@
    "question": "What is the chemical name of Milk of magnesia?",
    "options": [
     "Magnesium hydroxide (Mg(OH)2)",
-    "Magnesium oxide (MgO)",
-    "Calcium oxychloride (CaOCl2)",
-    "Calcium carbonate (CaCO3)"
+    "Nitrous oxide (N2O)",
+    "Calcium oxide (CaO)",
+    "Trichloromethane (CHCl3)"
    ],
    "answer": 0,
    "explanation": "Milk of magnesia is Magnesium hydroxide (Mg(OH)2).",
@@ -512,12 +512,12 @@
    "id": "chemistry-00034",
    "question": "What is the chemical name of Slaked lime?",
    "options": [
-    "Silicon dioxide (SiO2)",
+    "Magnesium oxide (MgO)",
+    "Phenol (C6H5OH)",
     "Calcium hydroxide (Ca(OH)2)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Calcium carbonate (CaCO3)"
+    "Hydrochloric acid (HCl)"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Slaked lime is Calcium hydroxide (Ca(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -527,9 +527,9 @@
    "id": "chemistry-00035",
    "question": "What is the chemical name of Chalk?",
    "options": [
-    "Acetylsalicylic acid",
-    "Acetic acid (CH3COOH)",
-    "Nitric acid (HNO3)",
+    "Magnesium sulphate (MgSO4.7H2O)",
+    "Phenol (C6H5OH)",
+    "Magnesium oxide (MgO)",
     "Calcium carbonate (CaCO3)"
    ],
    "answer": 3,
@@ -542,12 +542,12 @@
    "id": "chemistry-00036",
    "question": "What is the chemical name of Common salt?",
    "options": [
-    "Potassium nitrate (KNO3)",
-    "Solid carbon dioxide (CO2)",
+    "Nitric acid (HNO3)",
     "Sodium chloride (NaCl)",
-    "Acetic acid (CH3COOH)"
+    "Calcium hydroxide (Ca(OH)2)",
+    "Magnesium hydroxide (Mg(OH)2)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Common salt is Sodium chloride (NaCl).",
    "topic": "Chemical Names",
    "level": 2,
@@ -557,10 +557,10 @@
    "id": "chemistry-00037",
    "question": "What is the chemical name of Caustic soda?",
    "options": [
-    "Nitrous oxide (N2O)",
+    "Calcium oxychloride (CaOCl2)",
     "Sodium hydroxide (NaOH)",
-    "Acetic acid (CH3COOH)",
-    "Solid carbon dioxide (CO2)"
+    "Sodium bicarbonate (NaHCO3)",
+    "Copper sulphate (CuSO4.5H2O)"
    ],
    "answer": 1,
    "explanation": "Caustic soda is Sodium hydroxide (NaOH).",
@@ -572,12 +572,12 @@
    "id": "chemistry-00038",
    "question": "What is the chemical name of Vinegar?",
    "options": [
-    "Trinitrotoluene",
-    "Deuterium oxide (D2O)",
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Acetic acid (CH3COOH)"
+    "Acetic acid (CH3COOH)",
+    "Potassium nitrate (KNO3)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Zinc chloride (ZnCl2)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Vinegar is Acetic acid (CH3COOH).",
    "topic": "Chemical Names",
    "level": 2,
@@ -587,10 +587,10 @@
    "id": "chemistry-00039",
    "question": "What is the chemical name of Baking powder?",
    "options": [
-    "Calcium carbonate (CaCO3)",
-    "Ferrous sulphate (FeSO4.7H2O)",
+    "Hydrochloric acid (HCl)",
+    "Acetylsalicylic acid",
     "Sodium bicarbonate and tartaric acid",
-    "Deuterium oxide (D2O)"
+    "Sodium sulphate (Na2SO4)"
    ],
    "answer": 2,
    "explanation": "Baking powder is Sodium bicarbonate and tartaric acid.",
@@ -603,9 +603,9 @@
    "question": "What is the chemical name of Talc?",
    "options": [
     "Hydrated magnesium silicate",
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Sodium hydroxide (NaOH)",
-    "Zinc chloride (ZnCl2)"
+    "Calcium hydroxide (Ca(OH)2)",
+    "Copper sulphate (CuSO4.5H2O)",
+    "Magnesium oxide (MgO)"
    ],
    "answer": 0,
    "explanation": "Talc is Hydrated magnesium silicate.",
@@ -617,8 +617,8 @@
    "id": "chemistry-00041",
    "question": "What is the chemical name of White vitriol?",
    "options": [
-    "Nitric acid (HNO3)",
-    "Sodium chloride (NaCl)",
+    "Trichloromethane (CHCl3)",
+    "Nitrous oxide (N2O)",
     "Zinc sulphate (ZnSO4.7H2O)",
     "Calcium hydroxide (Ca(OH)2)"
    ],
@@ -632,9 +632,9 @@
    "id": "chemistry-00042",
    "question": "What is the chemical name of Gypsum?",
    "options": [
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Aqueous formaldehyde (HCHO)",
-    "Zinc chloride (ZnCl2)",
+    "Magnesium sulphate (MgSO4.7H2O)",
+    "Nitric acid (HNO3)",
+    "Potassium aluminium sulphate",
     "Calcium sulphate dihydrate (CaSO4.2H2O)"
    ],
    "answer": 3,
@@ -647,12 +647,12 @@
    "id": "chemistry-00043",
    "question": "What is the chemical name of Quartz?",
    "options": [
+    "Phenol (C6H5OH)",
+    "Sodium bicarbonate (NaHCO3)",
     "Silicon dioxide (SiO2)",
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Trinitrotoluene",
-    "Phenol (C6H5OH)"
+    "Acetylsalicylic acid"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Quartz is Silicon dioxide (SiO2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -662,12 +662,12 @@
    "id": "chemistry-00044",
    "question": "What is the chemical name of Aspirin?",
    "options": [
-    "Sodium hydroxide (NaOH)",
-    "Calcium hydroxide (Ca(OH)2)",
     "Acetylsalicylic acid",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Calcium oxide (CaO)",
+    "Sodium chloride (NaCl)",
+    "Silicon dioxide (SiO2)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Aspirin is Acetylsalicylic acid.",
    "topic": "Chemical Names",
    "level": 2,
@@ -677,9 +677,9 @@
    "id": "chemistry-00045",
    "question": "What is the chemical name of Chloroform?",
    "options": [
-    "Potassium hydroxide (KOH)",
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Silicon dioxide (SiO2)",
     "Solid carbon dioxide (CO2)",
-    "Deuterium oxide (D2O)",
     "Trichloromethane (CHCl3)"
    ],
    "answer": 3,
@@ -692,12 +692,12 @@
    "id": "chemistry-00046",
    "question": "What is the chemical name of Lime water?",
    "options": [
-    "Acetylsalicylic acid",
-    "Copper sulphate (CuSO4.5H2O)",
-    "Calcium hydroxide (Ca(OH)2)",
-    "Aqueous formaldehyde (HCHO)"
+    "Ethanol (C2H5OH)",
+    "Silicon dioxide (SiO2)",
+    "Sodium sulphate (Na2SO4)",
+    "Calcium hydroxide (Ca(OH)2)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Lime water is Calcium hydroxide (Ca(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -707,12 +707,12 @@
    "id": "chemistry-00047",
    "question": "What is the chemical name of TNT?",
    "options": [
+    "Zinc chloride (ZnCl2)",
+    "Sodium bicarbonate and tartaric acid",
     "Trinitrotoluene",
-    "Magnesium oxide (MgO)",
-    "Aqueous formaldehyde (HCHO)",
     "Ethanol (C2H5OH)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "TNT is Trinitrotoluene.",
    "topic": "Chemical Names",
    "level": 2,
@@ -722,10 +722,10 @@
    "id": "chemistry-00048",
    "question": "What is the chemical name of Dry ice?",
    "options": [
-    "Calcium hydroxide (Ca(OH)2)",
-    "Sodium sulphate (Na2SO4)",
+    "Trinitrotoluene",
+    "Ferrous sulphate (FeSO4.7H2O)",
     "Solid carbon dioxide (CO2)",
-    "Calcium oxide (CaO)"
+    "Potassium aluminium sulphate"
    ],
    "answer": 2,
    "explanation": "Dry ice is Solid carbon dioxide (CO2).",
@@ -737,9 +737,9 @@
    "id": "chemistry-00049",
    "question": "What is the chemical name of Epsom salt?",
    "options": [
-    "Deuterium oxide (D2O)",
-    "Trichloromethane (CHCl3)",
-    "Calcium hydroxide (Ca(OH)2)",
+    "Hydrated magnesium silicate",
+    "Potassium hydroxide (KOH)",
+    "Sodium sulphate (Na2SO4)",
     "Magnesium sulphate (MgSO4.7H2O)"
    ],
    "answer": 3,
@@ -752,12 +752,12 @@
    "id": "chemistry-00050",
    "question": "What is the chemical name of Marble?",
    "options": [
-    "Acetic acid (CH3COOH)",
-    "Deuterium oxide (D2O)",
-    "Calcium carbonate (CaCO3)",
-    "Potassium hydroxide (KOH)"
+    "Sodium carbonate (Na2CO3)",
+    "Magnesium oxide (MgO)",
+    "Ethanol (C2H5OH)",
+    "Calcium carbonate (CaCO3)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Marble is Calcium carbonate (CaCO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -767,9 +767,9 @@
    "id": "chemistry-00051",
    "question": "What is the chemical name of Formalin?",
    "options": [
-    "Trinitrotoluene",
-    "Deuterium oxide (D2O)",
-    "Nitric acid (HNO3)",
+    "Hydrochloric acid (HCl)",
+    "Calcium hydroxide (Ca(OH)2)",
+    "Calcium carbonate (CaCO3)",
     "Aqueous formaldehyde (HCHO)"
    ],
    "answer": 3,
@@ -782,12 +782,12 @@
    "id": "chemistry-00052",
    "question": "What is the chemical name of Washing soda?",
    "options": [
-    "Sodium carbonate (Na2CO3)",
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Nitric acid (HNO3)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Sulphuric acid (H2SO4)",
+    "Trichloromethane (CHCl3)",
+    "Hydrated magnesium silicate",
+    "Sodium carbonate (Na2CO3)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Washing soda is Sodium carbonate (Na2CO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -798,9 +798,9 @@
    "question": "What is the chemical name of Alum?",
    "options": [
     "Potassium aluminium sulphate",
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Sodium carbonate (Na2CO3)",
-    "Aqueous formaldehyde (HCHO)"
+    "Calcium carbonate (CaCO3)",
+    "Potassium hydroxide (KOH)",
+    "Ethanol (C2H5OH)"
    ],
    "answer": 0,
    "explanation": "Alum is Potassium aluminium sulphate.",
@@ -812,10 +812,10 @@
    "id": "chemistry-00054",
    "question": "What is the chemical name of Heavy water?",
    "options": [
-    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Sulphuric acid (H2SO4)",
     "Deuterium oxide (D2O)",
-    "Potassium aluminium sulphate",
-    "Hydrated magnesium silicate"
+    "Trinitrotoluene",
+    "Acetylsalicylic acid"
    ],
    "answer": 1,
    "explanation": "Heavy water is Deuterium oxide (D2O).",
@@ -827,12 +827,12 @@
    "id": "chemistry-00055",
    "question": "What is the chemical name of Aqua fortis?",
    "options": [
-    "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Nitrous oxide (N2O)",
-    "Silicon dioxide (SiO2)",
-    "Nitric acid (HNO3)"
+    "Hydrated magnesium silicate",
+    "Nitric acid (HNO3)",
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Potassium nitrate (KNO3)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Aqua fortis is Nitric acid (HNO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -842,12 +842,12 @@
    "id": "chemistry-00056",
    "question": "What is the chemical name of Bleaching powder?",
    "options": [
-    "Calcium oxychloride (CaOCl2)",
-    "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Sodium bicarbonate (NaHCO3)",
-    "Solid carbon dioxide (CO2)"
+    "Solid carbon dioxide (CO2)",
+    "Calcium carbonate (CaCO3)",
+    "Sodium sulphate (Na2SO4)",
+    "Calcium oxychloride (CaOCl2)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Bleaching powder is Calcium oxychloride (CaOCl2).",
    "topic": "Chemical Names",
    "level": 2,
@@ -857,10 +857,10 @@
    "id": "chemistry-00057",
    "question": "What is the chemical name of Laughing gas?",
    "options": [
-    "Trinitrotoluene",
+    "Trichloromethane (CHCl3)",
     "Nitrous oxide (N2O)",
-    "Calcium carbonate (CaCO3)",
-    "Sodium carbonate (Na2CO3)"
+    "Zinc chloride (ZnCl2)",
+    "Sodium hydroxide (NaOH)"
    ],
    "answer": 1,
    "explanation": "Laughing gas is Nitrous oxide (N2O).",
@@ -873,9 +873,9 @@
    "question": "What is the chemical name of Green vitriol?",
    "options": [
     "Ferrous sulphate (FeSO4.7H2O)",
-    "Potassium hydroxide (KOH)",
-    "Solid carbon dioxide (CO2)",
-    "Nitrous oxide (N2O)"
+    "Phenol (C6H5OH)",
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Sodium hydroxide (NaOH)"
    ],
    "answer": 0,
    "explanation": "Green vitriol is Ferrous sulphate (FeSO4.7H2O).",
@@ -887,12 +887,12 @@
    "id": "chemistry-00059",
    "question": "What is the chemical name of Quick lime?",
    "options": [
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Potassium aluminium sulphate",
-    "Sodium chloride (NaCl)",
-    "Calcium oxide (CaO)"
+    "Deuterium oxide (D2O)",
+    "Calcium oxide (CaO)",
+    "Nitric acid (HNO3)",
+    "Sodium bicarbonate (NaHCO3)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Quick lime is Calcium oxide (CaO).",
    "topic": "Chemical Names",
    "level": 2,
@@ -902,9 +902,9 @@
    "id": "chemistry-00060",
    "question": "What is the chemical name of Carbolic acid?",
    "options": [
-    "Magnesium hydroxide (Mg(OH)2)",
     "Calcium oxide (CaO)",
-    "Sodium bicarbonate (NaHCO3)",
+    "Magnesium oxide (MgO)",
+    "Sodium chloride (NaCl)",
     "Phenol (C6H5OH)"
    ],
    "answer": 3,
@@ -917,12 +917,12 @@
    "id": "chemistry-00061",
    "question": "What is the chemical name of Baking soda?",
    "options": [
+    "Nitrous oxide (N2O)",
+    "Calcium oxide (CaO)",
     "Sodium bicarbonate (NaHCO3)",
-    "Trinitrotoluene",
-    "Deuterium oxide (D2O)",
-    "Phenol (C6H5OH)"
+    "Sodium carbonate (Na2CO3)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Baking soda is Sodium bicarbonate (NaHCO3).",
    "topic": "Chemical Names",
    "level": 2,
@@ -932,12 +932,12 @@
    "id": "chemistry-00062",
    "question": "What is the chemical name of Blue vitriol?",
    "options": [
-    "Calcium carbonate (CaCO3)",
     "Copper sulphate (CuSO4.5H2O)",
-    "Zinc chloride (ZnCl2)",
-    "Calcium hydroxide (Ca(OH)2)"
+    "Potassium aluminium sulphate",
+    "Phenol (C6H5OH)",
+    "Calcium carbonate (CaCO3)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Blue vitriol is Copper sulphate (CuSO4.5H2O).",
    "topic": "Chemical Names",
    "level": 2,
@@ -945,72 +945,12 @@
   },
   {
    "id": "chemistry-00063",
-   "question": "Solid carbon dioxide (CO2) is commonly known as which of the following?",
-   "options": [
-    "Laughing gas",
-    "Dry ice",
-    "Baking powder",
-    "Aspirin"
-   ],
-   "answer": 1,
-   "explanation": "Solid carbon dioxide (CO2) is commonly known as Dry ice.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00064",
-   "question": "Nitrous oxide (N2O) is commonly known as which of the following?",
-   "options": [
-    "TNT",
-    "Formalin",
-    "Caustic potash",
-    "Laughing gas"
-   ],
-   "answer": 3,
-   "explanation": "Nitrous oxide (N2O) is commonly known as Laughing gas.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00065",
-   "question": "Sulphuric acid (H2SO4) is commonly known as which of the following?",
-   "options": [
-    "White vitriol",
-    "Baking soda",
-    "Slaked lime",
-    "Oil of vitriol"
-   ],
-   "answer": 3,
-   "explanation": "Sulphuric acid (H2SO4) is commonly known as Oil of vitriol.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00066",
-   "question": "Sodium sulphate (Na2SO4) is commonly known as which of the following?",
-   "options": [
-    "Salt cake",
-    "Nitre / saltpetre",
-    "Alcohol",
-    "Spirit of salt"
-   ],
-   "answer": 0,
-   "explanation": "Sodium sulphate (Na2SO4) is commonly known as Salt cake.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00067",
    "question": "Calcium oxide (CaO) is commonly known as which of the following?",
    "options": [
-    "Caustic soda",
-    "Borax",
+    "Dry ice",
+    "Vinegar",
     "Quick lime",
-    "Blue vitriol"
+    "Baking soda"
    ],
    "answer": 2,
    "explanation": "Calcium oxide (CaO) is commonly known as Quick lime.",
@@ -1019,13 +959,73 @@
    "source": "generated"
   },
   {
+   "id": "chemistry-00064",
+   "question": "Potassium aluminium sulphate is commonly known as which of the following?",
+   "options": [
+    "Alum",
+    "Washing soda",
+    "Butter of zinc",
+    "Slaked lime"
+   ],
+   "answer": 0,
+   "explanation": "Potassium aluminium sulphate is commonly known as Alum.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00065",
+   "question": "Trinitrotoluene is commonly known as which of the following?",
+   "options": [
+    "Chalk",
+    "Magnesia",
+    "TNT",
+    "Alcohol"
+   ],
+   "answer": 2,
+   "explanation": "Trinitrotoluene is commonly known as TNT.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00066",
+   "question": "Hydrated magnesium silicate is commonly known as which of the following?",
+   "options": [
+    "Talc",
+    "Heavy water",
+    "White vitriol",
+    "Common salt"
+   ],
+   "answer": 0,
+   "explanation": "Hydrated magnesium silicate is commonly known as Talc.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00067",
+   "question": "Hydrochloric acid (HCl) is commonly known as which of the following?",
+   "options": [
+    "Talc",
+    "Quick lime",
+    "Washing soda",
+    "Spirit of salt"
+   ],
+   "answer": 3,
+   "explanation": "Hydrochloric acid (HCl) is commonly known as Spirit of salt.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "chemistry-00068",
    "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
    "options": [
-    "Chloroform",
+    "Vinegar",
     "Lime water",
-    "Heavy water",
-    "Epsom salt"
+    "Borax",
+    "Quartz"
    ],
    "answer": 1,
    "explanation": "Calcium hydroxide (Ca(OH)2) is commonly known as Lime water.",
@@ -1035,161 +1035,26 @@
   },
   {
    "id": "chemistry-00069",
-   "question": "Hydrated magnesium silicate is commonly known as which of the following?",
+   "question": "Potassium nitrate (KNO3) is commonly known as which of the following?",
    "options": [
-    "Caustic soda",
-    "Borax",
+    "Alum",
     "Talc",
-    "Spirit of salt"
+    "Marble",
+    "Nitre / saltpetre"
    ],
-   "answer": 2,
-   "explanation": "Hydrated magnesium silicate is commonly known as Talc.",
+   "answer": 3,
+   "explanation": "Potassium nitrate (KNO3) is commonly known as Nitre / saltpetre.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00070",
-   "question": "Magnesium sulphate (MgSO4.7H2O) is commonly known as which of the following?",
-   "options": [
-    "Aqua fortis",
-    "Marble",
-    "Salt cake",
-    "Epsom salt"
-   ],
-   "answer": 3,
-   "explanation": "Magnesium sulphate (MgSO4.7H2O) is commonly known as Epsom salt.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00071",
-   "question": "Trichloromethane (CHCl3) is commonly known as which of the following?",
-   "options": [
-    "Chloroform",
-    "Quartz",
-    "TNT",
-    "Dry ice"
-   ],
-   "answer": 0,
-   "explanation": "Trichloromethane (CHCl3) is commonly known as Chloroform.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00072",
-   "question": "Zinc sulphate (ZnSO4.7H2O) is commonly known as which of the following?",
-   "options": [
-    "Baking powder",
-    "Chalk",
-    "White vitriol",
-    "Oil of vitriol"
-   ],
-   "answer": 2,
-   "explanation": "Zinc sulphate (ZnSO4.7H2O) is commonly known as White vitriol.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00073",
-   "question": "Sodium chloride (NaCl) is commonly known as which of the following?",
-   "options": [
-    "Common salt",
-    "Quick lime",
-    "TNT",
-    "Chloroform"
-   ],
-   "answer": 0,
-   "explanation": "Sodium chloride (NaCl) is commonly known as Common salt.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00074",
-   "question": "Zinc chloride (ZnCl2) is commonly known as which of the following?",
-   "options": [
-    "Butter of zinc",
-    "Common salt",
-    "Milk of magnesia",
-    "Plaster of Paris"
-   ],
-   "answer": 0,
-   "explanation": "Zinc chloride (ZnCl2) is commonly known as Butter of zinc.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00075",
-   "question": "Sodium bicarbonate (NaHCO3) is commonly known as which of the following?",
-   "options": [
-    "Borax",
-    "Baking soda",
-    "Carbolic acid",
-    "Epsom salt"
-   ],
-   "answer": 1,
-   "explanation": "Sodium bicarbonate (NaHCO3) is commonly known as Baking soda.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00076",
-   "question": "Aqueous formaldehyde (HCHO) is commonly known as which of the following?",
+   "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
    "options": [
     "Formalin",
     "Aspirin",
-    "Green vitriol",
-    "Quartz"
-   ],
-   "answer": 0,
-   "explanation": "Aqueous formaldehyde (HCHO) is commonly known as Formalin.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00077",
-   "question": "Sodium hydroxide (NaOH) is commonly known as which of the following?",
-   "options": [
-    "Bleaching powder",
-    "Heavy water",
-    "Caustic soda",
-    "Caustic potash"
-   ],
-   "answer": 2,
-   "explanation": "Sodium hydroxide (NaOH) is commonly known as Caustic soda.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00078",
-   "question": "Deuterium oxide (D2O) is commonly known as which of the following?",
-   "options": [
-    "Talc",
-    "Quick lime",
-    "Heavy water",
-    "Washing soda"
-   ],
-   "answer": 2,
-   "explanation": "Deuterium oxide (D2O) is commonly known as Heavy water.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00079",
-   "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
-   "options": [
-    "Butter of zinc",
-    "White vitriol",
-    "Marble",
+    "Alcohol",
     "Slaked lime"
    ],
    "answer": 3,
@@ -1199,13 +1064,193 @@
    "source": "generated"
   },
   {
+   "id": "chemistry-00071",
+   "question": "Sodium sulphate (Na2SO4) is commonly known as which of the following?",
+   "options": [
+    "Alum",
+    "Salt cake",
+    "Chalk",
+    "Alcohol"
+   ],
+   "answer": 1,
+   "explanation": "Sodium sulphate (Na2SO4) is commonly known as Salt cake.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00072",
+   "question": "Sodium carbonate (Na2CO3) is commonly known as which of the following?",
+   "options": [
+    "Slaked lime",
+    "Quartz",
+    "Salt cake",
+    "Washing soda"
+   ],
+   "answer": 3,
+   "explanation": "Sodium carbonate (Na2CO3) is commonly known as Washing soda.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00073",
+   "question": "Acetic acid (CH3COOH) is commonly known as which of the following?",
+   "options": [
+    "Chalk",
+    "Bleaching powder",
+    "Vinegar",
+    "Heavy water"
+   ],
+   "answer": 2,
+   "explanation": "Acetic acid (CH3COOH) is commonly known as Vinegar.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00074",
+   "question": "Magnesium oxide (MgO) is commonly known as which of the following?",
+   "options": [
+    "Common salt",
+    "Quick lime",
+    "Magnesia",
+    "Blue vitriol"
+   ],
+   "answer": 2,
+   "explanation": "Magnesium oxide (MgO) is commonly known as Magnesia.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00075",
+   "question": "Sodium chloride (NaCl) is commonly known as which of the following?",
+   "options": [
+    "Laughing gas",
+    "Blue vitriol",
+    "Milk of magnesia",
+    "Common salt"
+   ],
+   "answer": 3,
+   "explanation": "Sodium chloride (NaCl) is commonly known as Common salt.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00076",
+   "question": "Nitrous oxide (N2O) is commonly known as which of the following?",
+   "options": [
+    "Baking powder",
+    "Quick lime",
+    "Quartz",
+    "Laughing gas"
+   ],
+   "answer": 3,
+   "explanation": "Nitrous oxide (N2O) is commonly known as Laughing gas.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00077",
+   "question": "Magnesium sulphate (MgSO4.7H2O) is commonly known as which of the following?",
+   "options": [
+    "Heavy water",
+    "Epsom salt",
+    "Milk of magnesia",
+    "Common salt"
+   ],
+   "answer": 1,
+   "explanation": "Magnesium sulphate (MgSO4.7H2O) is commonly known as Epsom salt.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00078",
+   "question": "Sodium bicarbonate (NaHCO3) is commonly known as which of the following?",
+   "options": [
+    "Baking soda",
+    "Aspirin",
+    "Dry ice",
+    "Alum"
+   ],
+   "answer": 0,
+   "explanation": "Sodium bicarbonate (NaHCO3) is commonly known as Baking soda.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00079",
+   "question": "Silicon dioxide (SiO2) is commonly known as which of the following?",
+   "options": [
+    "Dry ice",
+    "Milk of magnesia",
+    "Formalin",
+    "Quartz"
+   ],
+   "answer": 3,
+   "explanation": "Silicon dioxide (SiO2) is commonly known as Quartz.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "chemistry-00080",
+   "question": "Trichloromethane (CHCl3) is commonly known as which of the following?",
+   "options": [
+    "Caustic potash",
+    "Alcohol",
+    "Chalk",
+    "Chloroform"
+   ],
+   "answer": 3,
+   "explanation": "Trichloromethane (CHCl3) is commonly known as Chloroform.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00081",
+   "question": "Aqueous formaldehyde (HCHO) is commonly known as which of the following?",
+   "options": [
+    "Formalin",
+    "Common salt",
+    "Bleaching powder",
+    "Alum"
+   ],
+   "answer": 0,
+   "explanation": "Aqueous formaldehyde (HCHO) is commonly known as Formalin.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00082",
+   "question": "Ferrous sulphate (FeSO4.7H2O) is commonly known as which of the following?",
+   "options": [
+    "Slaked lime",
+    "Green vitriol",
+    "Formalin",
+    "Alcohol"
+   ],
+   "answer": 1,
+   "explanation": "Ferrous sulphate (FeSO4.7H2O) is commonly known as Green vitriol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00083",
    "question": "Nitric acid (HNO3) is commonly known as which of the following?",
    "options": [
     "Aqua fortis",
-    "Baking soda",
-    "Caustic soda",
-    "Marble"
+    "Washing soda",
+    "Talc",
+    "Epsom salt"
    ],
    "answer": 0,
    "explanation": "Nitric acid (HNO3) is commonly known as Aqua fortis.",
@@ -1214,72 +1259,102 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00081",
-   "question": "Hydrochloric acid (HCl) is commonly known as which of the following?",
-   "options": [
-    "Spirit of salt",
-    "Alcohol",
-    "Bleaching powder",
-    "Salt cake"
-   ],
-   "answer": 0,
-   "explanation": "Hydrochloric acid (HCl) is commonly known as Spirit of salt.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00082",
-   "question": "Calcium sulphate dihydrate (CaSO4.2H2O) is commonly known as which of the following?",
-   "options": [
-    "Borax",
-    "Gypsum",
-    "White vitriol",
-    "Oil of vitriol"
-   ],
-   "answer": 1,
-   "explanation": "Calcium sulphate dihydrate (CaSO4.2H2O) is commonly known as Gypsum.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00083",
-   "question": "Silicon dioxide (SiO2) is commonly known as which of the following?",
-   "options": [
-    "Gypsum",
-    "Quartz",
-    "Epsom salt",
-    "Milk of magnesia"
-   ],
-   "answer": 1,
-   "explanation": "Silicon dioxide (SiO2) is commonly known as Quartz.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "chemistry-00084",
-   "question": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as which of the following?",
+   "question": "Sodium bicarbonate and tartaric acid is commonly known as which of the following?",
    "options": [
-    "Green vitriol",
-    "Borax",
-    "Magnesia",
-    "Dry ice"
+    "Oil of vitriol",
+    "Blue vitriol",
+    "Baking powder",
+    "Talc"
    ],
-   "answer": 1,
-   "explanation": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as Borax.",
+   "answer": 2,
+   "explanation": "Sodium bicarbonate and tartaric acid is commonly known as Baking powder.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00085",
+   "question": "Calcium oxychloride (CaOCl2) is commonly known as which of the following?",
+   "options": [
+    "Caustic soda",
+    "TNT",
+    "Bleaching powder",
+    "Magnesia"
+   ],
+   "answer": 2,
+   "explanation": "Calcium oxychloride (CaOCl2) is commonly known as Bleaching powder.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00086",
+   "question": "Phenol (C6H5OH) is commonly known as which of the following?",
+   "options": [
+    "Baking powder",
+    "Carbolic acid",
+    "Slaked lime",
+    "Vinegar"
+   ],
+   "answer": 1,
+   "explanation": "Phenol (C6H5OH) is commonly known as Carbolic acid.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00087",
+   "question": "Sodium hydroxide (NaOH) is commonly known as which of the following?",
+   "options": [
+    "Butter of zinc",
+    "Heavy water",
+    "Bleaching powder",
+    "Caustic soda"
+   ],
+   "answer": 3,
+   "explanation": "Sodium hydroxide (NaOH) is commonly known as Caustic soda.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00088",
+   "question": "Magnesium hydroxide (Mg(OH)2) is commonly known as which of the following?",
+   "options": [
+    "Plaster of Paris",
+    "Gypsum",
+    "Milk of magnesia",
+    "Bleaching powder"
+   ],
+   "answer": 2,
+   "explanation": "Magnesium hydroxide (Mg(OH)2) is commonly known as Milk of magnesia.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00089",
+   "question": "Copper sulphate (CuSO4.5H2O) is commonly known as which of the following?",
+   "options": [
+    "Blue vitriol",
+    "Baking soda",
+    "Talc",
+    "Aqua fortis"
+   ],
+   "answer": 0,
+   "explanation": "Copper sulphate (CuSO4.5H2O) is commonly known as Blue vitriol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00090",
    "question": "Calcium carbonate (CaCO3) is commonly known as which of the following?",
    "options": [
     "Chalk",
-    "Spirit of salt",
-    "Butter of zinc",
+    "Baking soda",
+    "Plaster of Paris",
     "Laughing gas"
    ],
    "answer": 0,
@@ -1289,43 +1364,58 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00086",
-   "question": "Ferrous sulphate (FeSO4.7H2O) is commonly known as which of the following?",
+   "id": "chemistry-00091",
+   "question": "Potassium hydroxide (KOH) is commonly known as which of the following?",
    "options": [
-    "Washing soda",
+    "Chloroform",
     "Lime water",
-    "Quick lime",
-    "Green vitriol"
+    "Chalk",
+    "Caustic potash"
    ],
    "answer": 3,
-   "explanation": "Ferrous sulphate (FeSO4.7H2O) is commonly known as Green vitriol.",
+   "explanation": "Potassium hydroxide (KOH) is commonly known as Caustic potash.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00087",
-   "question": "Copper sulphate (CuSO4.5H2O) is commonly known as which of the following?",
+   "id": "chemistry-00092",
+   "question": "Zinc sulphate (ZnSO4.7H2O) is commonly known as which of the following?",
    "options": [
-    "Washing soda",
-    "Aqua fortis",
-    "Blue vitriol",
+    "Bleaching powder",
+    "White vitriol",
+    "Salt cake",
     "Oil of vitriol"
    ],
-   "answer": 2,
-   "explanation": "Copper sulphate (CuSO4.5H2O) is commonly known as Blue vitriol.",
+   "answer": 1,
+   "explanation": "Zinc sulphate (ZnSO4.7H2O) is commonly known as White vitriol.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00088",
+   "id": "chemistry-00093",
+   "question": "Sulphuric acid (H2SO4) is commonly known as which of the following?",
+   "options": [
+    "Chloroform",
+    "Oil of vitriol",
+    "Milk of magnesia",
+    "Aspirin"
+   ],
+   "answer": 1,
+   "explanation": "Sulphuric acid (H2SO4) is commonly known as Oil of vitriol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00094",
    "question": "Ethanol (C2H5OH) is commonly known as which of the following?",
    "options": [
-    "Laughing gas",
-    "Formalin",
+    "Quick lime",
+    "TNT",
     "Alcohol",
-    "Washing soda"
+    "Borax"
    ],
    "answer": 2,
    "explanation": "Ethanol (C2H5OH) is commonly known as Alcohol.",
@@ -1334,181 +1424,91 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00089",
-   "question": "Acetylsalicylic acid is commonly known as which of the following?",
-   "options": [
-    "Aspirin",
-    "Magnesia",
-    "Oil of vitriol",
-    "Chloroform"
-   ],
-   "answer": 0,
-   "explanation": "Acetylsalicylic acid is commonly known as Aspirin.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00090",
-   "question": "Potassium nitrate (KNO3) is commonly known as which of the following?",
-   "options": [
-    "Nitre / saltpetre",
-    "Butter of zinc",
-    "Formalin",
-    "Caustic soda"
-   ],
-   "answer": 0,
-   "explanation": "Potassium nitrate (KNO3) is commonly known as Nitre / saltpetre.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00091",
-   "question": "Potassium aluminium sulphate is commonly known as which of the following?",
-   "options": [
-    "Baking soda",
-    "Chloroform",
-    "Alum",
-    "Quick lime"
-   ],
-   "answer": 2,
-   "explanation": "Potassium aluminium sulphate is commonly known as Alum.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00092",
-   "question": "Acetic acid (CH3COOH) is commonly known as which of the following?",
-   "options": [
-    "Quick lime",
-    "Vinegar",
-    "Formalin",
-    "Nitre / saltpetre"
-   ],
-   "answer": 1,
-   "explanation": "Acetic acid (CH3COOH) is commonly known as Vinegar.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00093",
+   "id": "chemistry-00095",
    "question": "Calcium sulphate hemihydrate (CaSO4.1/2H2O) is commonly known as which of the following?",
    "options": [
-    "Bleaching powder",
-    "Vinegar",
-    "Formalin",
-    "Plaster of Paris"
+    "Salt cake",
+    "Quartz",
+    "Plaster of Paris",
+    "Alcohol"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Calcium sulphate hemihydrate (CaSO4.1/2H2O) is commonly known as Plaster of Paris.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00094",
-   "question": "Magnesium oxide (MgO) is commonly known as which of the following?",
-   "options": [
-    "Aqua fortis",
-    "Epsom salt",
-    "Vinegar",
-    "Magnesia"
-   ],
-   "answer": 3,
-   "explanation": "Magnesium oxide (MgO) is commonly known as Magnesia.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00095",
-   "question": "Sodium carbonate (Na2CO3) is commonly known as which of the following?",
-   "options": [
-    "Aspirin",
-    "Blue vitriol",
-    "Washing soda",
-    "Alum"
-   ],
-   "answer": 2,
-   "explanation": "Sodium carbonate (Na2CO3) is commonly known as Washing soda.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "chemistry-00096",
-   "question": "Trinitrotoluene is commonly known as which of the following?",
+   "question": "Solid carbon dioxide (CO2) is commonly known as which of the following?",
    "options": [
-    "Borax",
-    "TNT",
-    "Gypsum",
-    "Common salt"
+    "Dry ice",
+    "Baking powder",
+    "Caustic soda",
+    "Quick lime"
    ],
-   "answer": 1,
-   "explanation": "Trinitrotoluene is commonly known as TNT.",
+   "answer": 0,
+   "explanation": "Solid carbon dioxide (CO2) is commonly known as Dry ice.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00097",
-   "question": "Potassium hydroxide (KOH) is commonly known as which of the following?",
+   "question": "Zinc chloride (ZnCl2) is commonly known as which of the following?",
    "options": [
-    "Caustic potash",
-    "Epsom salt",
-    "Slaked lime",
-    "Quick lime"
+    "Butter of zinc",
+    "Vinegar",
+    "Nitre / saltpetre",
+    "Oil of vitriol"
    ],
    "answer": 0,
-   "explanation": "Potassium hydroxide (KOH) is commonly known as Caustic potash.",
+   "explanation": "Zinc chloride (ZnCl2) is commonly known as Butter of zinc.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00098",
-   "question": "Phenol (C6H5OH) is commonly known as which of the following?",
+   "question": "Deuterium oxide (D2O) is commonly known as which of the following?",
    "options": [
-    "Carbolic acid",
-    "Slaked lime",
-    "Dry ice",
-    "Lime water"
+    "Heavy water",
+    "Common salt",
+    "Caustic potash",
+    "Vinegar"
    ],
    "answer": 0,
-   "explanation": "Phenol (C6H5OH) is commonly known as Carbolic acid.",
+   "explanation": "Deuterium oxide (D2O) is commonly known as Heavy water.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00099",
-   "question": "Sodium bicarbonate and tartaric acid is commonly known as which of the following?",
+   "question": "Calcium sulphate dihydrate (CaSO4.2H2O) is commonly known as which of the following?",
    "options": [
-    "Chloroform",
-    "Oil of vitriol",
+    "Gypsum",
     "Baking powder",
-    "Common salt"
+    "Slaked lime",
+    "Quick lime"
    ],
-   "answer": 2,
-   "explanation": "Sodium bicarbonate and tartaric acid is commonly known as Baking powder.",
+   "answer": 0,
+   "explanation": "Calcium sulphate dihydrate (CaSO4.2H2O) is commonly known as Gypsum.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "chemistry-00100",
-   "question": "Calcium oxychloride (CaOCl2) is commonly known as which of the following?",
+   "question": "Acetylsalicylic acid is commonly known as which of the following?",
    "options": [
-    "Washing soda",
-    "Bleaching powder",
-    "Butter of zinc",
-    "Talc"
+    "Laughing gas",
+    "Lime water",
+    "Borax",
+    "Aspirin"
    ],
-   "answer": 1,
-   "explanation": "Calcium oxychloride (CaOCl2) is commonly known as Bleaching powder.",
+   "answer": 3,
+   "explanation": "Acetylsalicylic acid is commonly known as Aspirin.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -1517,12 +1517,12 @@
    "id": "chemistry-00101",
    "question": "Calcium carbonate (CaCO3) is commonly known as which of the following?",
    "options": [
+    "Laughing gas",
     "Marble",
-    "Milk of magnesia",
-    "Baking powder",
-    "Lime water"
+    "Aspirin",
+    "Common salt"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Calcium carbonate (CaCO3) is commonly known as Marble.",
    "topic": "Chemical Names",
    "level": 3,
@@ -1530,15 +1530,15 @@
   },
   {
    "id": "chemistry-00102",
-   "question": "Magnesium hydroxide (Mg(OH)2) is commonly known as which of the following?",
+   "question": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as which of the following?",
    "options": [
+    "Borax",
     "Blue vitriol",
-    "Talc",
-    "Milk of magnesia",
-    "Washing soda"
+    "Magnesia",
+    "Baking soda"
    ],
-   "answer": 2,
-   "explanation": "Magnesium hydroxide (Mg(OH)2) is commonly known as Milk of magnesia.",
+   "answer": 0,
+   "explanation": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as Borax.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -1547,13 +1547,13 @@
    "id": "chemistry-00103",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Chloroform - Calcium oxychloride (CaOCl2)",
-    "Chloroform - Trichloromethane (CHCl3)",
-    "Chloroform - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Chloroform - Sulphuric acid (H2SO4)"
+    "Aspirin - Acetylsalicylic acid",
+    "Aspirin - Sodium bicarbonate (NaHCO3)",
+    "Aspirin - Silicon dioxide (SiO2)",
+    "Aspirin - Zinc sulphate (ZnSO4.7H2O)"
    ],
-   "answer": 1,
-   "explanation": "Only Chloroform - Trichloromethane (CHCl3) is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Aspirin - Acetylsalicylic acid is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -1562,234 +1562,9 @@
    "id": "chemistry-00104",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Chloroform - Magnesium hydroxide (Mg(OH)2)",
-    "Chloroform - Trichloromethane (CHCl3)",
-    "Chloroform - Sodium bicarbonate and tartaric acid",
-    "Chloroform - Zinc chloride (ZnCl2)"
-   ],
-   "answer": 1,
-   "explanation": "Only Chloroform - Trichloromethane (CHCl3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00105",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Marble - Magnesium oxide (MgO)",
-    "Marble - Phenol (C6H5OH)",
-    "Marble - Calcium carbonate (CaCO3)",
-    "Marble - Deuterium oxide (D2O)"
-   ],
-   "answer": 2,
-   "explanation": "Only Marble - Calcium carbonate (CaCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00106",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Marble - Deuterium oxide (D2O)",
-    "Marble - Solid carbon dioxide (CO2)",
-    "Marble - Nitrous oxide (N2O)",
-    "Marble - Calcium carbonate (CaCO3)"
-   ],
-   "answer": 3,
-   "explanation": "Only Marble - Calcium carbonate (CaCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00107",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Butter of zinc - Sodium bicarbonate and tartaric acid",
-    "Butter of zinc - Zinc chloride (ZnCl2)",
-    "Butter of zinc - Hydrochloric acid (HCl)",
-    "Butter of zinc - Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
-   ],
-   "answer": 1,
-   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00108",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Butter of zinc - Nitrous oxide (N2O)",
-    "Butter of zinc - Sulphuric acid (H2SO4)",
-    "Butter of zinc - Sodium bicarbonate (NaHCO3)",
-    "Butter of zinc - Zinc chloride (ZnCl2)"
-   ],
-   "answer": 3,
-   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00109",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Formalin - Calcium oxychloride (CaOCl2)",
-    "Formalin - Aqueous formaldehyde (HCHO)",
-    "Formalin - Nitrous oxide (N2O)",
-    "Formalin - Magnesium oxide (MgO)"
-   ],
-   "answer": 1,
-   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00110",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Formalin - Hydrochloric acid (HCl)",
-    "Formalin - Calcium oxide (CaO)",
-    "Formalin - Aqueous formaldehyde (HCHO)",
-    "Formalin - Ferrous sulphate (FeSO4.7H2O)"
-   ],
-   "answer": 2,
-   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00111",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Nitre / saltpetre - Potassium nitrate (KNO3)",
-    "Nitre / saltpetre - Sodium sulphate (Na2SO4)",
-    "Nitre / saltpetre - Sodium hydroxide (NaOH)",
-    "Nitre / saltpetre - Copper sulphate (CuSO4.5H2O)"
-   ],
-   "answer": 0,
-   "explanation": "Only Nitre / saltpetre - Potassium nitrate (KNO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00112",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Nitre / saltpetre - Solid carbon dioxide (CO2)",
-    "Nitre / saltpetre - Copper sulphate (CuSO4.5H2O)",
-    "Nitre / saltpetre - Aqueous formaldehyde (HCHO)",
-    "Nitre / saltpetre - Potassium nitrate (KNO3)"
-   ],
-   "answer": 3,
-   "explanation": "Only Nitre / saltpetre - Potassium nitrate (KNO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00113",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Plaster of Paris - Potassium hydroxide (KOH)",
-    "Plaster of Paris - Nitric acid (HNO3)",
-    "Plaster of Paris - Sulphuric acid (H2SO4)",
-    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
-   ],
-   "answer": 3,
-   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00114",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Plaster of Paris - Zinc chloride (ZnCl2)",
-    "Plaster of Paris - Hydrated magnesium silicate",
-    "Plaster of Paris - Sodium carbonate (Na2CO3)"
-   ],
-   "answer": 0,
-   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00115",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Magnesia - Calcium carbonate (CaCO3)",
-    "Magnesia - Magnesium oxide (MgO)",
-    "Magnesia - Sodium chloride (NaCl)",
-    "Magnesia - Calcium sulphate dihydrate (CaSO4.2H2O)"
-   ],
-   "answer": 1,
-   "explanation": "Only Magnesia - Magnesium oxide (MgO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00116",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Magnesia - Nitrous oxide (N2O)",
-    "Magnesia - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Magnesia - Ethanol (C2H5OH)",
-    "Magnesia - Magnesium oxide (MgO)"
-   ],
-   "answer": 3,
-   "explanation": "Only Magnesia - Magnesium oxide (MgO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00117",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Salt cake - Copper sulphate (CuSO4.5H2O)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Salt cake - Ethanol (C2H5OH)",
-    "Salt cake - Sodium bicarbonate (NaHCO3)"
-   ],
-   "answer": 1,
-   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00118",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Salt cake - Nitrous oxide (N2O)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Salt cake - Calcium oxychloride (CaOCl2)",
-    "Salt cake - Sodium tetraborate (Na2B4O7.10H2O)"
-   ],
-   "answer": 1,
-   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00119",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Aspirin - Sodium bicarbonate (NaHCO3)",
-    "Aspirin - Ferrous sulphate (FeSO4.7H2O)",
-    "Aspirin - Copper sulphate (CuSO4.5H2O)",
+    "Aspirin - Nitrous oxide (N2O)",
+    "Aspirin - Deuterium oxide (D2O)",
+    "Aspirin - Aqueous formaldehyde (HCHO)",
     "Aspirin - Acetylsalicylic acid"
    ],
    "answer": 3,
@@ -1799,103 +1574,28 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00120",
+   "id": "chemistry-00105",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Aspirin - Acetylsalicylic acid",
-    "Aspirin - Calcium hydroxide (Ca(OH)2)",
-    "Aspirin - Calcium oxychloride (CaOCl2)",
-    "Aspirin - Potassium aluminium sulphate"
-   ],
-   "answer": 0,
-   "explanation": "Only Aspirin - Acetylsalicylic acid is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00121",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Spirit of salt - Calcium hydroxide (Ca(OH)2)",
-    "Spirit of salt - Ferrous sulphate (FeSO4.7H2O)",
-    "Spirit of salt - Zinc chloride (ZnCl2)",
-    "Spirit of salt - Hydrochloric acid (HCl)"
-   ],
-   "answer": 3,
-   "explanation": "Only Spirit of salt - Hydrochloric acid (HCl) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00122",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Spirit of salt - Trinitrotoluene",
-    "Spirit of salt - Hydrochloric acid (HCl)",
-    "Spirit of salt - Magnesium oxide (MgO)",
-    "Spirit of salt - Potassium aluminium sulphate"
-   ],
-   "answer": 1,
-   "explanation": "Only Spirit of salt - Hydrochloric acid (HCl) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00123",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Talc - Calcium oxychloride (CaOCl2)",
-    "Talc - Hydrated magnesium silicate",
-    "Talc - Calcium hydroxide (Ca(OH)2)",
-    "Talc - Nitric acid (HNO3)"
-   ],
-   "answer": 1,
-   "explanation": "Only Talc - Hydrated magnesium silicate is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00124",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Talc - Sodium hydroxide (NaOH)",
-    "Talc - Hydrated magnesium silicate",
-    "Talc - Calcium carbonate (CaCO3)",
-    "Talc - Calcium sulphate dihydrate (CaSO4.2H2O)"
-   ],
-   "answer": 1,
-   "explanation": "Only Talc - Hydrated magnesium silicate is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00125",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Dry ice - Nitric acid (HNO3)",
-    "Dry ice - Ferrous sulphate (FeSO4.7H2O)",
-    "Dry ice - Sodium bicarbonate and tartaric acid",
-    "Dry ice - Solid carbon dioxide (CO2)"
-   ],
-   "answer": 3,
-   "explanation": "Only Dry ice - Solid carbon dioxide (CO2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00126",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Dry ice - Magnesium hydroxide (Mg(OH)2)",
-    "Dry ice - Sodium sulphate (Na2SO4)",
     "Dry ice - Solid carbon dioxide (CO2)",
-    "Dry ice - Nitric acid (HNO3)"
+    "Dry ice - Zinc sulphate (ZnSO4.7H2O)",
+    "Dry ice - Sulphuric acid (H2SO4)",
+    "Dry ice - Nitrous oxide (N2O)"
+   ],
+   "answer": 0,
+   "explanation": "Only Dry ice - Solid carbon dioxide (CO2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00106",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Dry ice - Sodium sulphate (Na2SO4)",
+    "Dry ice - Ethanol (C2H5OH)",
+    "Dry ice - Solid carbon dioxide (CO2)",
+    "Dry ice - Sulphuric acid (H2SO4)"
    ],
    "answer": 2,
    "explanation": "Only Dry ice - Solid carbon dioxide (CO2) is correctly matched.",
@@ -1904,207 +1604,12 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00127",
+   "id": "chemistry-00107",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Green vitriol - Trinitrotoluene",
-    "Green vitriol - Calcium oxychloride (CaOCl2)",
-    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
-    "Green vitriol - Nitrous oxide (N2O)"
-   ],
-   "answer": 2,
-   "explanation": "Only Green vitriol - Ferrous sulphate (FeSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00128",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
-    "Green vitriol - Potassium nitrate (KNO3)",
-    "Green vitriol - Magnesium hydroxide (Mg(OH)2)",
-    "Green vitriol - Aqueous formaldehyde (HCHO)"
-   ],
-   "answer": 0,
-   "explanation": "Only Green vitriol - Ferrous sulphate (FeSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00129",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Oil of vitriol - Acetylsalicylic acid",
-    "Oil of vitriol - Sulphuric acid (H2SO4)",
-    "Oil of vitriol - Trinitrotoluene",
-    "Oil of vitriol - Hydrated magnesium silicate"
-   ],
-   "answer": 1,
-   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00130",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Oil of vitriol - Sulphuric acid (H2SO4)",
-    "Oil of vitriol - Sodium chloride (NaCl)",
-    "Oil of vitriol - Zinc chloride (ZnCl2)",
-    "Oil of vitriol - Calcium sulphate dihydrate (CaSO4.2H2O)"
-   ],
-   "answer": 0,
-   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00131",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Caustic soda - Zinc sulphate (ZnSO4.7H2O)",
-    "Caustic soda - Trichloromethane (CHCl3)",
-    "Caustic soda - Hydrochloric acid (HCl)",
-    "Caustic soda - Sodium hydroxide (NaOH)"
-   ],
-   "answer": 3,
-   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00132",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Caustic soda - Potassium aluminium sulphate",
-    "Caustic soda - Sodium hydroxide (NaOH)",
-    "Caustic soda - Sodium bicarbonate (NaHCO3)",
-    "Caustic soda - Zinc sulphate (ZnSO4.7H2O)"
-   ],
-   "answer": 1,
-   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00133",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Quick lime - Calcium oxide (CaO)",
-    "Quick lime - Ethanol (C2H5OH)",
-    "Quick lime - Silicon dioxide (SiO2)",
-    "Quick lime - Sodium tetraborate (Na2B4O7.10H2O)"
-   ],
-   "answer": 0,
-   "explanation": "Only Quick lime - Calcium oxide (CaO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00134",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Quick lime - Trinitrotoluene",
-    "Quick lime - Calcium oxide (CaO)",
-    "Quick lime - Ferrous sulphate (FeSO4.7H2O)",
-    "Quick lime - Sodium sulphate (Na2SO4)"
-   ],
-   "answer": 1,
-   "explanation": "Only Quick lime - Calcium oxide (CaO) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00135",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Baking powder - Magnesium sulphate (MgSO4.7H2O)",
-    "Baking powder - Sulphuric acid (H2SO4)",
-    "Baking powder - Acetylsalicylic acid",
-    "Baking powder - Sodium bicarbonate and tartaric acid"
-   ],
-   "answer": 3,
-   "explanation": "Only Baking powder - Sodium bicarbonate and tartaric acid is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00136",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Baking powder - Sodium sulphate (Na2SO4)",
-    "Baking powder - Sodium bicarbonate and tartaric acid",
-    "Baking powder - Copper sulphate (CuSO4.5H2O)",
-    "Baking powder - Ethanol (C2H5OH)"
-   ],
-   "answer": 1,
-   "explanation": "Only Baking powder - Sodium bicarbonate and tartaric acid is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00137",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Epsom salt - Nitrous oxide (N2O)",
-    "Epsom salt - Ferrous sulphate (FeSO4.7H2O)",
-    "Epsom salt - Silicon dioxide (SiO2)",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)"
-   ],
-   "answer": 3,
-   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00138",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Epsom salt - Ferrous sulphate (FeSO4.7H2O)",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Epsom salt - Ethanol (C2H5OH)",
-    "Epsom salt - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 1,
-   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00139",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Aqua fortis - Sodium bicarbonate and tartaric acid",
-    "Aqua fortis - Nitric acid (HNO3)",
-    "Aqua fortis - Calcium carbonate (CaCO3)",
-    "Aqua fortis - Trinitrotoluene"
-   ],
-   "answer": 1,
-   "explanation": "Only Aqua fortis - Nitric acid (HNO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00140",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Aqua fortis - Magnesium hydroxide (Mg(OH)2)",
-    "Aqua fortis - Calcium carbonate (CaCO3)",
-    "Aqua fortis - Sodium hydroxide (NaOH)",
+    "Aqua fortis - Deuterium oxide (D2O)",
+    "Aqua fortis - Calcium hydroxide (Ca(OH)2)",
+    "Aqua fortis - Acetic acid (CH3COOH)",
     "Aqua fortis - Nitric acid (HNO3)"
    ],
    "answer": 3,
@@ -2114,358 +1619,118 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00141",
+   "id": "chemistry-00108",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Bleaching powder - Trinitrotoluene",
-    "Bleaching powder - Calcium oxychloride (CaOCl2)",
-    "Bleaching powder - Silicon dioxide (SiO2)",
-    "Bleaching powder - Sodium hydroxide (NaOH)"
+    "Aqua fortis - Sodium bicarbonate and tartaric acid",
+    "Aqua fortis - Nitric acid (HNO3)",
+    "Aqua fortis - Calcium oxychloride (CaOCl2)",
+    "Aqua fortis - Sodium bicarbonate (NaHCO3)"
    ],
    "answer": 1,
-   "explanation": "Only Bleaching powder - Calcium oxychloride (CaOCl2) is correctly matched.",
+   "explanation": "Only Aqua fortis - Nitric acid (HNO3) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00142",
+   "id": "chemistry-00109",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Bleaching powder - Calcium oxychloride (CaOCl2)",
-    "Bleaching powder - Calcium hydroxide (Ca(OH)2)",
-    "Bleaching powder - Magnesium hydroxide (Mg(OH)2)",
-    "Bleaching powder - Hydrochloric acid (HCl)"
-   ],
-   "answer": 0,
-   "explanation": "Only Bleaching powder - Calcium oxychloride (CaOCl2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00143",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
-    "Blue vitriol - Calcium carbonate (CaCO3)",
-    "Blue vitriol - Sodium chloride (NaCl)",
-    "Blue vitriol - Sodium bicarbonate (NaHCO3)"
-   ],
-   "answer": 0,
-   "explanation": "Only Blue vitriol - Copper sulphate (CuSO4.5H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00144",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Blue vitriol - Magnesium hydroxide (Mg(OH)2)",
-    "Blue vitriol - Calcium hydroxide (Ca(OH)2)",
-    "Blue vitriol - Hydrated magnesium silicate",
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)"
-   ],
-   "answer": 3,
-   "explanation": "Only Blue vitriol - Copper sulphate (CuSO4.5H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00145",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Common salt - Sodium chloride (NaCl)",
-    "Common salt - Sodium bicarbonate and tartaric acid",
-    "Common salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Common salt - Ethanol (C2H5OH)"
-   ],
-   "answer": 0,
-   "explanation": "Only Common salt - Sodium chloride (NaCl) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00146",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Common salt - Sodium chloride (NaCl)",
-    "Common salt - Hydrated magnesium silicate",
-    "Common salt - Ferrous sulphate (FeSO4.7H2O)",
-    "Common salt - Nitric acid (HNO3)"
-   ],
-   "answer": 0,
-   "explanation": "Only Common salt - Sodium chloride (NaCl) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00147",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Laughing gas - Aqueous formaldehyde (HCHO)",
-    "Laughing gas - Zinc chloride (ZnCl2)",
-    "Laughing gas - Nitrous oxide (N2O)",
-    "Laughing gas - Ethanol (C2H5OH)"
-   ],
-   "answer": 2,
-   "explanation": "Only Laughing gas - Nitrous oxide (N2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00148",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Laughing gas - Calcium carbonate (CaCO3)",
-    "Laughing gas - Nitrous oxide (N2O)",
-    "Laughing gas - Magnesium sulphate (MgSO4.7H2O)",
-    "Laughing gas - Calcium oxide (CaO)"
+    "Nitre / saltpetre - Sodium sulphate (Na2SO4)",
+    "Nitre / saltpetre - Potassium nitrate (KNO3)",
+    "Nitre / saltpetre - Silicon dioxide (SiO2)",
+    "Nitre / saltpetre - Potassium hydroxide (KOH)"
    ],
    "answer": 1,
-   "explanation": "Only Laughing gas - Nitrous oxide (N2O) is correctly matched.",
+   "explanation": "Only Nitre / saltpetre - Potassium nitrate (KNO3) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00149",
+   "id": "chemistry-00110",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Alum - Sodium chloride (NaCl)",
-    "Alum - Deuterium oxide (D2O)",
-    "Alum - Potassium aluminium sulphate",
-    "Alum - Hydrochloric acid (HCl)"
+    "Nitre / saltpetre - Sodium bicarbonate and tartaric acid",
+    "Nitre / saltpetre - Potassium aluminium sulphate",
+    "Nitre / saltpetre - Potassium nitrate (KNO3)",
+    "Nitre / saltpetre - Hydrochloric acid (HCl)"
    ],
    "answer": 2,
-   "explanation": "Only Alum - Potassium aluminium sulphate is correctly matched.",
+   "explanation": "Only Nitre / saltpetre - Potassium nitrate (KNO3) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00150",
+   "id": "chemistry-00111",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Alum - Sodium chloride (NaCl)",
-    "Alum - Deuterium oxide (D2O)",
-    "Alum - Potassium aluminium sulphate",
-    "Alum - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 2,
-   "explanation": "Only Alum - Potassium aluminium sulphate is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00151",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Slaked lime - Sodium bicarbonate (NaHCO3)",
-    "Slaked lime - Magnesium sulphate (MgSO4.7H2O)",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "Slaked lime - Potassium aluminium sulphate"
-   ],
-   "answer": 2,
-   "explanation": "Only Slaked lime - Calcium hydroxide (Ca(OH)2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00152",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
     "Slaked lime - Sulphuric acid (H2SO4)",
-    "Slaked lime - Nitrous oxide (N2O)",
-    "Slaked lime - Hydrated magnesium silicate"
+    "Slaked lime - Calcium oxychloride (CaOCl2)",
+    "Slaked lime - Sodium sulphate (Na2SO4)",
+    "Slaked lime - Calcium hydroxide (Ca(OH)2)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Only Slaked lime - Calcium hydroxide (Ca(OH)2) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00153",
+   "id": "chemistry-00112",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Chalk - Hydrated magnesium silicate",
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Chalk - Ferrous sulphate (FeSO4.7H2O)",
-    "Chalk - Calcium oxide (CaO)"
-   ],
-   "answer": 1,
-   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00154",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Chalk - Sodium bicarbonate (NaHCO3)",
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Chalk - Sodium sulphate (Na2SO4)",
-    "Chalk - Sodium chloride (NaCl)"
-   ],
-   "answer": 1,
-   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00155",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Caustic potash - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Caustic potash - Calcium oxychloride (CaOCl2)",
-    "Caustic potash - Sodium chloride (NaCl)",
-    "Caustic potash - Potassium hydroxide (KOH)"
+    "Slaked lime - Sodium hydroxide (NaOH)",
+    "Slaked lime - Acetic acid (CH3COOH)",
+    "Slaked lime - Sodium bicarbonate and tartaric acid",
+    "Slaked lime - Calcium hydroxide (Ca(OH)2)"
    ],
    "answer": 3,
-   "explanation": "Only Caustic potash - Potassium hydroxide (KOH) is correctly matched.",
+   "explanation": "Only Slaked lime - Calcium hydroxide (Ca(OH)2) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00156",
+   "id": "chemistry-00113",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Caustic potash - Trichloromethane (CHCl3)",
-    "Caustic potash - Potassium hydroxide (KOH)",
-    "Caustic potash - Sodium chloride (NaCl)",
-    "Caustic potash - Calcium oxide (CaO)"
+    "Laughing gas - Nitrous oxide (N2O)",
+    "Laughing gas - Sodium bicarbonate and tartaric acid",
+    "Laughing gas - Calcium carbonate (CaCO3)",
+    "Laughing gas - Potassium hydroxide (KOH)"
+   ],
+   "answer": 0,
+   "explanation": "Only Laughing gas - Nitrous oxide (N2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00114",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Laughing gas - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Laughing gas - Nitrous oxide (N2O)",
+    "Laughing gas - Ethanol (C2H5OH)",
+    "Laughing gas - Sodium sulphate (Na2SO4)"
    ],
    "answer": 1,
-   "explanation": "Only Caustic potash - Potassium hydroxide (KOH) is correctly matched.",
+   "explanation": "Only Laughing gas - Nitrous oxide (N2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00157",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Baking soda - Sodium chloride (NaCl)",
-    "Baking soda - Silicon dioxide (SiO2)",
-    "Baking soda - Sodium bicarbonate (NaHCO3)",
-    "Baking soda - Calcium carbonate (CaCO3)"
-   ],
-   "answer": 2,
-   "explanation": "Only Baking soda - Sodium bicarbonate (NaHCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00158",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Baking soda - Sulphuric acid (H2SO4)",
-    "Baking soda - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Baking soda - Sodium bicarbonate (NaHCO3)",
-    "Baking soda - Zinc sulphate (ZnSO4.7H2O)"
-   ],
-   "answer": 2,
-   "explanation": "Only Baking soda - Sodium bicarbonate (NaHCO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00159",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Gypsum - Magnesium hydroxide (Mg(OH)2)",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Gypsum - Potassium nitrate (KNO3)",
-    "Gypsum - Calcium oxychloride (CaOCl2)"
-   ],
-   "answer": 1,
-   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00160",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Gypsum - Aqueous formaldehyde (HCHO)",
-    "Gypsum - Copper sulphate (CuSO4.5H2O)",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Gypsum - Nitric acid (HNO3)"
-   ],
-   "answer": 2,
-   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00161",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Quartz - Sodium hydroxide (NaOH)",
-    "Quartz - Sulphuric acid (H2SO4)",
-    "Quartz - Silicon dioxide (SiO2)",
-    "Quartz - Potassium aluminium sulphate"
-   ],
-   "answer": 2,
-   "explanation": "Only Quartz - Silicon dioxide (SiO2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00162",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Quartz - Calcium hydroxide (Ca(OH)2)",
-    "Quartz - Silicon dioxide (SiO2)",
-    "Quartz - Hydrated magnesium silicate",
-    "Quartz - Sodium sulphate (Na2SO4)"
-   ],
-   "answer": 1,
-   "explanation": "Only Quartz - Silicon dioxide (SiO2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00163",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "TNT - Sodium tetraborate (Na2B4O7.10H2O)",
-    "TNT - Calcium hydroxide (Ca(OH)2)",
-    "TNT - Trinitrotoluene",
-    "TNT - Calcium carbonate (CaCO3)"
-   ],
-   "answer": 2,
-   "explanation": "Only TNT - Trinitrotoluene is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00164",
+   "id": "chemistry-00115",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
     "TNT - Trinitrotoluene",
-    "TNT - Sulphuric acid (H2SO4)",
-    "TNT - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "TNT - Magnesium hydroxide (Mg(OH)2)"
+    "TNT - Sodium bicarbonate (NaHCO3)",
+    "TNT - Ferrous sulphate (FeSO4.7H2O)",
+    "TNT - Zinc sulphate (ZnSO4.7H2O)"
    ],
    "answer": 0,
    "explanation": "Only TNT - Trinitrotoluene is correctly matched.",
@@ -2474,102 +1739,72 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00165",
+   "id": "chemistry-00116",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "White vitriol - Sodium hydroxide (NaOH)",
-    "White vitriol - Calcium oxychloride (CaOCl2)",
-    "White vitriol - Calcium oxide (CaO)"
-   ],
-   "answer": 0,
-   "explanation": "Only White vitriol - Zinc sulphate (ZnSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00166",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "White vitriol - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "White vitriol - Trichloromethane (CHCl3)",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "White vitriol - Sulphuric acid (H2SO4)"
-   ],
-   "answer": 2,
-   "explanation": "Only White vitriol - Zinc sulphate (ZnSO4.7H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00167",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Washing soda - Zinc sulphate (ZnSO4.7H2O)",
-    "Washing soda - Magnesium sulphate (MgSO4.7H2O)",
-    "Washing soda - Sodium carbonate (Na2CO3)",
-    "Washing soda - Acetic acid (CH3COOH)"
-   ],
-   "answer": 2,
-   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00168",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Washing soda - Aqueous formaldehyde (HCHO)",
-    "Washing soda - Nitric acid (HNO3)",
-    "Washing soda - Hydrochloric acid (HCl)",
-    "Washing soda - Sodium carbonate (Na2CO3)"
-   ],
-   "answer": 3,
-   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00169",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Milk of magnesia - Calcium hydroxide (Ca(OH)2)",
-    "Milk of magnesia - Sodium bicarbonate (NaHCO3)",
-    "Milk of magnesia - Sulphuric acid (H2SO4)",
-    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)"
-   ],
-   "answer": 3,
-   "explanation": "Only Milk of magnesia - Magnesium hydroxide (Mg(OH)2) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00170",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Milk of magnesia - Phenol (C6H5OH)",
-    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
-    "Milk of magnesia - Zinc sulphate (ZnSO4.7H2O)",
-    "Milk of magnesia - Sodium sulphate (Na2SO4)"
+    "TNT - Zinc sulphate (ZnSO4.7H2O)",
+    "TNT - Trinitrotoluene",
+    "TNT - Sodium sulphate (Na2SO4)",
+    "TNT - Sodium tetraborate (Na2B4O7.10H2O)"
    ],
    "answer": 1,
-   "explanation": "Only Milk of magnesia - Magnesium hydroxide (Mg(OH)2) is correctly matched.",
+   "explanation": "Only TNT - Trinitrotoluene is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00171",
+   "id": "chemistry-00117",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Alcohol - Zinc sulphate (ZnSO4.7H2O)",
+    "Salt cake - Acetylsalicylic acid",
+    "Salt cake - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Salt cake - Silicon dioxide (SiO2)"
+   ],
+   "answer": 2,
+   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00118",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Salt cake - Magnesium oxide (MgO)",
+    "Salt cake - Sodium bicarbonate and tartaric acid",
+    "Salt cake - Sodium bicarbonate (NaHCO3)"
+   ],
+   "answer": 0,
+   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00119",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Alcohol - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Alcohol - Sodium sulphate (Na2SO4)",
+    "Alcohol - Ethanol (C2H5OH)",
+    "Alcohol - Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Alcohol - Ethanol (C2H5OH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00120",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Alcohol - Sodium chloride (NaCl)",
     "Alcohol - Phenol (C6H5OH)",
-    "Alcohol - Deuterium oxide (D2O)",
+    "Alcohol - Trinitrotoluene",
     "Alcohol - Ethanol (C2H5OH)"
    ],
    "answer": 3,
@@ -2579,42 +1814,537 @@
    "source": "generated"
   },
   {
-   "id": "chemistry-00172",
+   "id": "chemistry-00121",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Alcohol - Ethanol (C2H5OH)",
-    "Alcohol - Sulphuric acid (H2SO4)",
-    "Alcohol - Copper sulphate (CuSO4.5H2O)",
-    "Alcohol - Sodium hydroxide (NaOH)"
+    "Plaster of Paris - Phenol (C6H5OH)",
+    "Plaster of Paris - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Plaster of Paris - Solid carbon dioxide (CO2)",
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
    ],
-   "answer": 0,
-   "explanation": "Only Alcohol - Ethanol (C2H5OH) is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00173",
+   "id": "chemistry-00122",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Carbolic acid - Sulphuric acid (H2SO4)",
-    "Carbolic acid - Zinc chloride (ZnCl2)",
-    "Carbolic acid - Ethanol (C2H5OH)",
-    "Carbolic acid - Phenol (C6H5OH)"
+    "Plaster of Paris - Sodium sulphate (Na2SO4)",
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Plaster of Paris - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Plaster of Paris - Potassium hydroxide (KOH)"
+   ],
+   "answer": 1,
+   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00123",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Spirit of salt - Sodium bicarbonate (NaHCO3)",
+    "Spirit of salt - Sodium sulphate (Na2SO4)",
+    "Spirit of salt - Hydrated magnesium silicate",
+    "Spirit of salt - Hydrochloric acid (HCl)"
    ],
    "answer": 3,
+   "explanation": "Only Spirit of salt - Hydrochloric acid (HCl) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00124",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Spirit of salt - Sodium carbonate (Na2CO3)",
+    "Spirit of salt - Magnesium oxide (MgO)",
+    "Spirit of salt - Hydrochloric acid (HCl)",
+    "Spirit of salt - Magnesium sulphate (MgSO4.7H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Spirit of salt - Hydrochloric acid (HCl) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00125",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Bleaching powder - Calcium oxychloride (CaOCl2)",
+    "Bleaching powder - Ethanol (C2H5OH)",
+    "Bleaching powder - Sodium hydroxide (NaOH)",
+    "Bleaching powder - Sodium tetraborate (Na2B4O7.10H2O)"
+   ],
+   "answer": 0,
+   "explanation": "Only Bleaching powder - Calcium oxychloride (CaOCl2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00126",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Bleaching powder - Copper sulphate (CuSO4.5H2O)",
+    "Bleaching powder - Hydrated magnesium silicate",
+    "Bleaching powder - Calcium oxide (CaO)",
+    "Bleaching powder - Calcium oxychloride (CaOCl2)"
+   ],
+   "answer": 3,
+   "explanation": "Only Bleaching powder - Calcium oxychloride (CaOCl2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00127",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Quick lime - Nitrous oxide (N2O)",
+    "Quick lime - Calcium oxide (CaO)",
+    "Quick lime - Magnesium hydroxide (Mg(OH)2)",
+    "Quick lime - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 1,
+   "explanation": "Only Quick lime - Calcium oxide (CaO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00128",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Quick lime - Zinc chloride (ZnCl2)",
+    "Quick lime - Magnesium hydroxide (Mg(OH)2)",
+    "Quick lime - Calcium oxide (CaO)",
+    "Quick lime - Copper sulphate (CuSO4.5H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Quick lime - Calcium oxide (CaO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00129",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Heavy water - Deuterium oxide (D2O)",
+    "Heavy water - Sulphuric acid (H2SO4)",
+    "Heavy water - Potassium nitrate (KNO3)",
+    "Heavy water - Hydrochloric acid (HCl)"
+   ],
+   "answer": 0,
+   "explanation": "Only Heavy water - Deuterium oxide (D2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00130",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Heavy water - Deuterium oxide (D2O)",
+    "Heavy water - Magnesium sulphate (MgSO4.7H2O)",
+    "Heavy water - Calcium oxychloride (CaOCl2)",
+    "Heavy water - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 0,
+   "explanation": "Only Heavy water - Deuterium oxide (D2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00131",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Butter of zinc - Sodium bicarbonate (NaHCO3)",
+    "Butter of zinc - Calcium hydroxide (Ca(OH)2)",
+    "Butter of zinc - Ethanol (C2H5OH)",
+    "Butter of zinc - Zinc chloride (ZnCl2)"
+   ],
+   "answer": 3,
+   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00132",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Butter of zinc - Magnesium oxide (MgO)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Butter of zinc - Solid carbon dioxide (CO2)",
+    "Butter of zinc - Magnesium sulphate (MgSO4.7H2O)"
+   ],
+   "answer": 1,
+   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00133",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Oil of vitriol - Calcium carbonate (CaCO3)",
+    "Oil of vitriol - Potassium nitrate (KNO3)",
+    "Oil of vitriol - Magnesium hydroxide (Mg(OH)2)",
+    "Oil of vitriol - Sulphuric acid (H2SO4)"
+   ],
+   "answer": 3,
+   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00134",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Oil of vitriol - Deuterium oxide (D2O)",
+    "Oil of vitriol - Zinc chloride (ZnCl2)",
+    "Oil of vitriol - Acetic acid (CH3COOH)",
+    "Oil of vitriol - Sulphuric acid (H2SO4)"
+   ],
+   "answer": 3,
+   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00135",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Baking soda - Potassium nitrate (KNO3)",
+    "Baking soda - Aqueous formaldehyde (HCHO)",
+    "Baking soda - Sodium sulphate (Na2SO4)",
+    "Baking soda - Sodium bicarbonate (NaHCO3)"
+   ],
+   "answer": 3,
+   "explanation": "Only Baking soda - Sodium bicarbonate (NaHCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00136",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Baking soda - Sodium sulphate (Na2SO4)",
+    "Baking soda - Sodium bicarbonate (NaHCO3)",
+    "Baking soda - Solid carbon dioxide (CO2)",
+    "Baking soda - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 1,
+   "explanation": "Only Baking soda - Sodium bicarbonate (NaHCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00137",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Lime water - Calcium hydroxide (Ca(OH)2)",
+    "Lime water - Sodium hydroxide (NaOH)",
+    "Lime water - Sodium chloride (NaCl)",
+    "Lime water - Ethanol (C2H5OH)"
+   ],
+   "answer": 0,
+   "explanation": "Only Lime water - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00138",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Lime water - Acetylsalicylic acid",
+    "Lime water - Phenol (C6H5OH)",
+    "Lime water - Sodium sulphate (Na2SO4)",
+    "Lime water - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 3,
+   "explanation": "Only Lime water - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00139",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Chalk - Magnesium sulphate (MgSO4.7H2O)",
+    "Chalk - Sulphuric acid (H2SO4)",
+    "Chalk - Calcium carbonate (CaCO3)",
+    "Chalk - Sodium tetraborate (Na2B4O7.10H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00140",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Chalk - Calcium carbonate (CaCO3)",
+    "Chalk - Trinitrotoluene",
+    "Chalk - Sodium hydroxide (NaOH)",
+    "Chalk - Magnesium sulphate (MgSO4.7H2O)"
+   ],
+   "answer": 0,
+   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00141",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Caustic soda - Sodium bicarbonate and tartaric acid",
+    "Caustic soda - Acetic acid (CH3COOH)",
+    "Caustic soda - Sodium hydroxide (NaOH)",
+    "Caustic soda - Sodium tetraborate (Na2B4O7.10H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00142",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Caustic soda - Sodium hydroxide (NaOH)",
+    "Caustic soda - Nitrous oxide (N2O)",
+    "Caustic soda - Calcium hydroxide (Ca(OH)2)",
+    "Caustic soda - Potassium nitrate (KNO3)"
+   ],
+   "answer": 0,
+   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00143",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Borax - Copper sulphate (CuSO4.5H2O)",
+    "Borax - Sodium sulphate (Na2SO4)",
+    "Borax - Potassium aluminium sulphate",
+    "Borax - Sodium tetraborate (Na2B4O7.10H2O)"
+   ],
+   "answer": 3,
+   "explanation": "Only Borax - Sodium tetraborate (Na2B4O7.10H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00144",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Borax - Copper sulphate (CuSO4.5H2O)",
+    "Borax - Nitric acid (HNO3)",
+    "Borax - Sulphuric acid (H2SO4)"
+   ],
+   "answer": 0,
+   "explanation": "Only Borax - Sodium tetraborate (Na2B4O7.10H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00145",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Vinegar - Magnesium hydroxide (Mg(OH)2)",
+    "Vinegar - Magnesium oxide (MgO)",
+    "Vinegar - Acetic acid (CH3COOH)",
+    "Vinegar - Magnesium sulphate (MgSO4.7H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00146",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Vinegar - Sodium carbonate (Na2CO3)",
+    "Vinegar - Acetylsalicylic acid",
+    "Vinegar - Calcium carbonate (CaCO3)",
+    "Vinegar - Acetic acid (CH3COOH)"
+   ],
+   "answer": 3,
+   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00147",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Marble - Sodium hydroxide (NaOH)",
+    "Marble - Nitric acid (HNO3)",
+    "Marble - Calcium carbonate (CaCO3)",
+    "Marble - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 2,
+   "explanation": "Only Marble - Calcium carbonate (CaCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00148",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Marble - Solid carbon dioxide (CO2)",
+    "Marble - Trinitrotoluene",
+    "Marble - Calcium carbonate (CaCO3)",
+    "Marble - Ferrous sulphate (FeSO4.7H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Marble - Calcium carbonate (CaCO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00149",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Talc - Copper sulphate (CuSO4.5H2O)",
+    "Talc - Calcium hydroxide (Ca(OH)2)",
+    "Talc - Hydrated magnesium silicate",
+    "Talc - Acetylsalicylic acid"
+   ],
+   "answer": 2,
+   "explanation": "Only Talc - Hydrated magnesium silicate is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00150",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Talc - Phenol (C6H5OH)",
+    "Talc - Hydrated magnesium silicate",
+    "Talc - Sodium bicarbonate (NaHCO3)",
+    "Talc - Sodium chloride (NaCl)"
+   ],
+   "answer": 1,
+   "explanation": "Only Talc - Hydrated magnesium silicate is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00151",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Epsom salt - Hydrated magnesium silicate",
+    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
+    "Epsom salt - Calcium carbonate (CaCO3)",
+    "Epsom salt - Deuterium oxide (D2O)"
+   ],
+   "answer": 1,
+   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00152",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Epsom salt - Sodium carbonate (Na2CO3)",
+    "Epsom salt - Sodium chloride (NaCl)",
+    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
+    "Epsom salt - Magnesium oxide (MgO)"
+   ],
+   "answer": 2,
+   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00153",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Washing soda - Zinc chloride (ZnCl2)",
+    "Washing soda - Ethanol (C2H5OH)",
+    "Washing soda - Sodium chloride (NaCl)",
+    "Washing soda - Sodium carbonate (Na2CO3)"
+   ],
+   "answer": 3,
+   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00154",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Washing soda - Phenol (C6H5OH)",
+    "Washing soda - Trichloromethane (CHCl3)",
+    "Washing soda - Sodium carbonate (Na2CO3)",
+    "Washing soda - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 2,
+   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00155",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Carbolic acid - Solid carbon dioxide (CO2)",
+    "Carbolic acid - Phenol (C6H5OH)",
+    "Carbolic acid - Acetylsalicylic acid",
+    "Carbolic acid - Trinitrotoluene"
+   ],
+   "answer": 1,
    "explanation": "Only Carbolic acid - Phenol (C6H5OH) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "chemistry-00174",
+   "id": "chemistry-00156",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Carbolic acid - Acetylsalicylic acid",
+    "Carbolic acid - Copper sulphate (CuSO4.5H2O)",
     "Carbolic acid - Phenol (C6H5OH)",
-    "Carbolic acid - Calcium hydroxide (Ca(OH)2)",
+    "Carbolic acid - Aqueous formaldehyde (HCHO)",
     "Carbolic acid - Sodium sulphate (Na2SO4)"
    ],
    "answer": 1,
@@ -2624,16 +2354,286 @@
    "source": "generated"
   },
   {
+   "id": "chemistry-00157",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Formalin - Calcium carbonate (CaCO3)",
+    "Formalin - Aqueous formaldehyde (HCHO)",
+    "Formalin - Sodium bicarbonate (NaHCO3)",
+    "Formalin - Acetic acid (CH3COOH)"
+   ],
+   "answer": 1,
+   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00158",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Formalin - Hydrated magnesium silicate",
+    "Formalin - Aqueous formaldehyde (HCHO)",
+    "Formalin - Sodium chloride (NaCl)",
+    "Formalin - Sodium hydroxide (NaOH)"
+   ],
+   "answer": 1,
+   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00159",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Gypsum - Trichloromethane (CHCl3)",
+    "Gypsum - Zinc sulphate (ZnSO4.7H2O)",
+    "Gypsum - Ferrous sulphate (FeSO4.7H2O)"
+   ],
+   "answer": 0,
+   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00160",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Gypsum - Silicon dioxide (SiO2)",
+    "Gypsum - Ethanol (C2H5OH)",
+    "Gypsum - Sodium chloride (NaCl)"
+   ],
+   "answer": 0,
+   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00161",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Caustic potash - Hydrochloric acid (HCl)",
+    "Caustic potash - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Caustic potash - Potassium hydroxide (KOH)",
+    "Caustic potash - Sodium bicarbonate and tartaric acid"
+   ],
+   "answer": 2,
+   "explanation": "Only Caustic potash - Potassium hydroxide (KOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00162",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Caustic potash - Zinc chloride (ZnCl2)",
+    "Caustic potash - Calcium carbonate (CaCO3)",
+    "Caustic potash - Calcium hydroxide (Ca(OH)2)",
+    "Caustic potash - Potassium hydroxide (KOH)"
+   ],
+   "answer": 3,
+   "explanation": "Only Caustic potash - Potassium hydroxide (KOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00163",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Magnesia - Magnesium oxide (MgO)",
+    "Magnesia - Zinc chloride (ZnCl2)",
+    "Magnesia - Calcium carbonate (CaCO3)",
+    "Magnesia - Magnesium hydroxide (Mg(OH)2)"
+   ],
+   "answer": 0,
+   "explanation": "Only Magnesia - Magnesium oxide (MgO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00164",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Magnesia - Magnesium sulphate (MgSO4.7H2O)",
+    "Magnesia - Magnesium oxide (MgO)",
+    "Magnesia - Acetylsalicylic acid",
+    "Magnesia - Ethanol (C2H5OH)"
+   ],
+   "answer": 1,
+   "explanation": "Only Magnesia - Magnesium oxide (MgO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00165",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Chloroform - Trichloromethane (CHCl3)",
+    "Chloroform - Copper sulphate (CuSO4.5H2O)",
+    "Chloroform - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Chloroform - Sodium hydroxide (NaOH)"
+   ],
+   "answer": 0,
+   "explanation": "Only Chloroform - Trichloromethane (CHCl3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00166",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Chloroform - Silicon dioxide (SiO2)",
+    "Chloroform - Trichloromethane (CHCl3)",
+    "Chloroform - Potassium hydroxide (KOH)",
+    "Chloroform - Nitrous oxide (N2O)"
+   ],
+   "answer": 1,
+   "explanation": "Only Chloroform - Trichloromethane (CHCl3) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00167",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Alum - Phenol (C6H5OH)",
+    "Alum - Copper sulphate (CuSO4.5H2O)",
+    "Alum - Nitric acid (HNO3)",
+    "Alum - Potassium aluminium sulphate"
+   ],
+   "answer": 3,
+   "explanation": "Only Alum - Potassium aluminium sulphate is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00168",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Alum - Potassium hydroxide (KOH)",
+    "Alum - Sodium carbonate (Na2CO3)",
+    "Alum - Solid carbon dioxide (CO2)",
+    "Alum - Potassium aluminium sulphate"
+   ],
+   "answer": 3,
+   "explanation": "Only Alum - Potassium aluminium sulphate is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00169",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Common salt - Potassium aluminium sulphate",
+    "Common salt - Sodium bicarbonate and tartaric acid",
+    "Common salt - Sodium chloride (NaCl)",
+    "Common salt - Nitrous oxide (N2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Common salt - Sodium chloride (NaCl) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00170",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Common salt - Magnesium oxide (MgO)",
+    "Common salt - Deuterium oxide (D2O)",
+    "Common salt - Sodium chloride (NaCl)",
+    "Common salt - Trichloromethane (CHCl3)"
+   ],
+   "answer": 2,
+   "explanation": "Only Common salt - Sodium chloride (NaCl) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00171",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
+    "Milk of magnesia - Deuterium oxide (D2O)",
+    "Milk of magnesia - Potassium hydroxide (KOH)",
+    "Milk of magnesia - Zinc chloride (ZnCl2)"
+   ],
+   "answer": 0,
+   "explanation": "Only Milk of magnesia - Magnesium hydroxide (Mg(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00172",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Milk of magnesia - Calcium hydroxide (Ca(OH)2)",
+    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
+    "Milk of magnesia - Calcium oxychloride (CaOCl2)",
+    "Milk of magnesia - Acetic acid (CH3COOH)"
+   ],
+   "answer": 1,
+   "explanation": "Only Milk of magnesia - Magnesium hydroxide (Mg(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00173",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
+    "Green vitriol - Silicon dioxide (SiO2)",
+    "Green vitriol - Calcium hydroxide (Ca(OH)2)",
+    "Green vitriol - Hydrochloric acid (HCl)"
+   ],
+   "answer": 0,
+   "explanation": "Only Green vitriol - Ferrous sulphate (FeSO4.7H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00174",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Green vitriol - Trichloromethane (CHCl3)",
+    "Green vitriol - Potassium aluminium sulphate",
+    "Green vitriol - Zinc chloride (ZnCl2)",
+    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)"
+   ],
+   "answer": 3,
+   "explanation": "Only Green vitriol - Ferrous sulphate (FeSO4.7H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "chemistry-00175",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Borax - Deuterium oxide (D2O)",
-    "Borax - Magnesium oxide (MgO)",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Borax - Calcium oxychloride (CaOCl2)"
+    "Baking powder - Zinc chloride (ZnCl2)",
+    "Baking powder - Nitrous oxide (N2O)",
+    "Baking powder - Silicon dioxide (SiO2)",
+    "Baking powder - Sodium bicarbonate and tartaric acid"
    ],
-   "answer": 2,
-   "explanation": "Only Borax - Sodium tetraborate (Na2B4O7.10H2O) is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Baking powder - Sodium bicarbonate and tartaric acid is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2642,13 +2642,13 @@
    "id": "chemistry-00176",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Borax - Zinc sulphate (ZnSO4.7H2O)",
-    "Borax - Nitric acid (HNO3)",
-    "Borax - Sodium carbonate (Na2CO3)",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)"
+    "Baking powder - Sodium bicarbonate and tartaric acid",
+    "Baking powder - Calcium oxychloride (CaOCl2)",
+    "Baking powder - Sodium carbonate (Na2CO3)",
+    "Baking powder - Nitric acid (HNO3)"
    ],
-   "answer": 3,
-   "explanation": "Only Borax - Sodium tetraborate (Na2B4O7.10H2O) is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Baking powder - Sodium bicarbonate and tartaric acid is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2657,13 +2657,13 @@
    "id": "chemistry-00177",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Lime water - Sodium chloride (NaCl)",
-    "Lime water - Potassium hydroxide (KOH)",
-    "Lime water - Calcium hydroxide (Ca(OH)2)",
-    "Lime water - Sulphuric acid (H2SO4)"
+    "Quartz - Hydrochloric acid (HCl)",
+    "Quartz - Acetic acid (CH3COOH)",
+    "Quartz - Silicon dioxide (SiO2)",
+    "Quartz - Sodium sulphate (Na2SO4)"
    ],
    "answer": 2,
-   "explanation": "Only Lime water - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "explanation": "Only Quartz - Silicon dioxide (SiO2) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2672,13 +2672,13 @@
    "id": "chemistry-00178",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Lime water - Nitrous oxide (N2O)",
-    "Lime water - Trinitrotoluene",
-    "Lime water - Calcium hydroxide (Ca(OH)2)",
-    "Lime water - Calcium oxide (CaO)"
+    "Quartz - Zinc sulphate (ZnSO4.7H2O)",
+    "Quartz - Solid carbon dioxide (CO2)",
+    "Quartz - Silicon dioxide (SiO2)",
+    "Quartz - Calcium oxychloride (CaOCl2)"
    ],
    "answer": 2,
-   "explanation": "Only Lime water - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "explanation": "Only Quartz - Silicon dioxide (SiO2) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2687,13 +2687,13 @@
    "id": "chemistry-00179",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Vinegar - Copper sulphate (CuSO4.5H2O)",
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Vinegar - Magnesium oxide (MgO)",
-    "Vinegar - Sodium tetraborate (Na2B4O7.10H2O)"
+    "Blue vitriol - Sulphuric acid (H2SO4)",
+    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Blue vitriol - Phenol (C6H5OH)",
+    "Blue vitriol - Zinc sulphate (ZnSO4.7H2O)"
    ],
    "answer": 1,
-   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
+   "explanation": "Only Blue vitriol - Copper sulphate (CuSO4.5H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2702,13 +2702,13 @@
    "id": "chemistry-00180",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Vinegar - Calcium oxide (CaO)",
-    "Vinegar - Calcium hydroxide (Ca(OH)2)",
-    "Vinegar - Magnesium hydroxide (Mg(OH)2)"
+    "Blue vitriol - Sodium carbonate (Na2CO3)",
+    "Blue vitriol - Acetylsalicylic acid",
+    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Blue vitriol - Ethanol (C2H5OH)"
    ],
-   "answer": 0,
-   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Blue vitriol - Copper sulphate (CuSO4.5H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2717,13 +2717,13 @@
    "id": "chemistry-00181",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Heavy water - Sodium bicarbonate (NaHCO3)",
-    "Heavy water - Sodium sulphate (Na2SO4)",
-    "Heavy water - Deuterium oxide (D2O)",
-    "Heavy water - Sodium bicarbonate and tartaric acid"
+    "White vitriol - Potassium hydroxide (KOH)",
+    "White vitriol - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "White vitriol - Acetylsalicylic acid",
+    "White vitriol - Zinc sulphate (ZnSO4.7H2O)"
    ],
-   "answer": 2,
-   "explanation": "Only Heavy water - Deuterium oxide (D2O) is correctly matched.",
+   "answer": 3,
+   "explanation": "Only White vitriol - Zinc sulphate (ZnSO4.7H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2732,13 +2732,13 @@
    "id": "chemistry-00182",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Heavy water - Acetic acid (CH3COOH)",
-    "Heavy water - Zinc chloride (ZnCl2)",
-    "Heavy water - Sodium chloride (NaCl)",
-    "Heavy water - Deuterium oxide (D2O)"
+    "White vitriol - Aqueous formaldehyde (HCHO)",
+    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
+    "White vitriol - Calcium oxide (CaO)",
+    "White vitriol - Sodium tetraborate (Na2B4O7.10H2O)"
    ],
-   "answer": 3,
-   "explanation": "Only Heavy water - Deuterium oxide (D2O) is correctly matched.",
+   "answer": 1,
+   "explanation": "Only White vitriol - Zinc sulphate (ZnSO4.7H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2747,13 +2747,13 @@
    "id": "chemistry-00183",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Butter of zinc - Zinc chloride (ZnCl2)",
-    "Heavy water - Acetylsalicylic acid",
-    "Washing soda - Sodium carbonate (Na2CO3)",
-    "Alum - Potassium aluminium sulphate"
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Common salt - Sodium chloride (NaCl)",
+    "Bleaching powder - Magnesium oxide (MgO)",
+    "Laughing gas - Nitrous oxide (N2O)"
    ],
-   "answer": 1,
-   "explanation": "The pair Heavy water - Acetylsalicylic acid is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Bleaching powder - Magnesium oxide (MgO) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2762,13 +2762,13 @@
    "id": "chemistry-00184",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Aspirin - Acetylsalicylic acid",
-    "Formalin - Potassium hydroxide (KOH)",
-    "Chloroform - Trichloromethane (CHCl3)"
+    "Talc - Hydrated magnesium silicate",
+    "Carbolic acid - Magnesium hydroxide (Mg(OH)2)",
+    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
+    "Salt cake - Sodium sulphate (Na2SO4)"
    ],
-   "answer": 2,
-   "explanation": "The pair Formalin - Potassium hydroxide (KOH) is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Carbolic acid - Magnesium hydroxide (Mg(OH)2) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2777,13 +2777,13 @@
    "id": "chemistry-00185",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Carbolic acid - Phenol (C6H5OH)",
-    "Spirit of salt - Calcium carbonate (CaCO3)",
-    "Quartz - Silicon dioxide (SiO2)",
-    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)"
+    "Aqua fortis - Nitric acid (HNO3)",
+    "Dry ice - Solid carbon dioxide (CO2)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Lime water - Ethanol (C2H5OH)"
    ],
-   "answer": 1,
-   "explanation": "The pair Spirit of salt - Calcium carbonate (CaCO3) is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Lime water - Ethanol (C2H5OH) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2792,13 +2792,13 @@
    "id": "chemistry-00186",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Aspirin - Nitrous oxide (N2O)",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Plaster of Paris - Magnesium oxide (MgO)",
+    "Heavy water - Deuterium oxide (D2O)",
     "TNT - Trinitrotoluene",
-    "Salt cake - Sodium sulphate (Na2SO4)"
+    "Common salt - Sodium chloride (NaCl)"
    ],
    "answer": 0,
-   "explanation": "The pair Aspirin - Nitrous oxide (N2O) is not correctly matched.",
+   "explanation": "The pair Plaster of Paris - Magnesium oxide (MgO) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -2807,400 +2807,10 @@
    "id": "chemistry-00187",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Alcohol - Ethanol (C2H5OH)",
-    "Gypsum - Calcium hydroxide (Ca(OH)2)",
-    "Caustic potash - Potassium hydroxide (KOH)",
-    "Heavy water - Deuterium oxide (D2O)"
-   ],
-   "answer": 1,
-   "explanation": "The pair Gypsum - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00188",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Lime water - Calcium hydroxide (Ca(OH)2)",
-    "Alum - Potassium aluminium sulphate",
-    "Butter of zinc - Zinc chloride (ZnCl2)",
-    "Slaked lime - Nitric acid (HNO3)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Slaked lime - Nitric acid (HNO3) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00189",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Blue vitriol - Calcium hydroxide (Ca(OH)2)",
-    "Talc - Hydrated magnesium silicate",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)"
-   ],
-   "answer": 1,
-   "explanation": "The pair Blue vitriol - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00190",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Bleaching powder - Calcium hydroxide (Ca(OH)2)",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "Dry ice - Solid carbon dioxide (CO2)",
-    "Vinegar - Acetic acid (CH3COOH)"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bleaching powder - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00191",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Chloroform - Magnesium hydroxide (Mg(OH)2)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Chloroform - Magnesium hydroxide (Mg(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00192",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Alum - Potassium aluminium sulphate",
-    "Dry ice - Solid carbon dioxide (CO2)",
-    "Chalk - Acetic acid (CH3COOH)",
-    "Nitre / saltpetre - Potassium nitrate (KNO3)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Chalk - Acetic acid (CH3COOH) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00193",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Caustic soda - Sodium hydroxide (NaOH)",
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "Magnesia - Hydrated magnesium silicate"
-   ],
-   "answer": 3,
-   "explanation": "The pair Magnesia - Hydrated magnesium silicate is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00194",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Washing soda - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Aqua fortis - Nitric acid (HNO3)",
-    "Lime water - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 1,
-   "explanation": "The pair Washing soda - Calcium sulphate dihydrate (CaSO4.2H2O) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00195",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Nitre / saltpetre - Potassium nitrate (KNO3)",
-    "Aqua fortis - Nitric acid (HNO3)",
-    "Marble - Calcium hydroxide (Ca(OH)2)",
-    "Common salt - Sodium chloride (NaCl)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Marble - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00196",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Bleaching powder - Calcium oxychloride (CaOCl2)",
-    "TNT - Zinc sulphate (ZnSO4.7H2O)",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)"
-   ],
-   "answer": 1,
-   "explanation": "The pair TNT - Zinc sulphate (ZnSO4.7H2O) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00197",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Talc - Hydrated magnesium silicate",
-    "TNT - Trinitrotoluene",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "Quick lime - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Quick lime - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00198",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "White vitriol - Silicon dioxide (SiO2)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)"
-   ],
-   "answer": 1,
-   "explanation": "The pair White vitriol - Silicon dioxide (SiO2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00199",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Talc - Hydrated magnesium silicate",
-    "Aspirin - Acetylsalicylic acid",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Butter of zinc - Potassium nitrate (KNO3)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Butter of zinc - Potassium nitrate (KNO3) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00200",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Dry ice - Solid carbon dioxide (CO2)",
     "Baking powder - Sodium bicarbonate and tartaric acid",
-    "Baking soda - Sodium bicarbonate and tartaric acid",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Baking soda - Sodium bicarbonate and tartaric acid is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00201",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Baking powder - Sodium bicarbonate and tartaric acid",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "Aqua fortis - Magnesium hydroxide (Mg(OH)2)",
-    "Caustic potash - Potassium hydroxide (KOH)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Aqua fortis - Magnesium hydroxide (Mg(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00202",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Baking powder - Trinitrotoluene",
-    "Oil of vitriol - Sulphuric acid (H2SO4)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Baking powder - Trinitrotoluene is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00203",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Baking soda - Sodium bicarbonate (NaHCO3)",
-    "Baking powder - Sodium bicarbonate and tartaric acid",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Caustic potash - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Caustic potash - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00204",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Magnesia - Magnesium oxide (MgO)",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
-    "Milk of magnesia - Sodium tetraborate (Na2B4O7.10H2O)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Milk of magnesia - Sodium tetraborate (Na2B4O7.10H2O) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00205",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Marble - Calcium carbonate (CaCO3)",
-    "Salt cake - Acetylsalicylic acid",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Baking powder - Sodium bicarbonate and tartaric acid"
-   ],
-   "answer": 1,
-   "explanation": "The pair Salt cake - Acetylsalicylic acid is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00206",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Vinegar - Potassium aluminium sulphate",
-    "Aqua fortis - Nitric acid (HNO3)",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Lime water - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 0,
-   "explanation": "The pair Vinegar - Potassium aluminium sulphate is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00207",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Quartz - Sodium sulphate (Na2SO4)",
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)"
-   ],
-   "answer": 0,
-   "explanation": "The pair Quartz - Sodium sulphate (Na2SO4) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00208",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Aspirin - Acetylsalicylic acid",
-    "Common salt - Sodium chloride (NaCl)",
-    "Alum - Magnesium sulphate (MgSO4.7H2O)",
-    "Chloroform - Trichloromethane (CHCl3)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Alum - Magnesium sulphate (MgSO4.7H2O) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00209",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Talc - Hydrated magnesium silicate",
-    "Green vitriol - Silicon dioxide (SiO2)",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "Caustic soda - Sodium hydroxide (NaOH)"
-   ],
-   "answer": 1,
-   "explanation": "The pair Green vitriol - Silicon dioxide (SiO2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00210",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Magnesia - Magnesium oxide (MgO)",
-    "Chloroform - Trichloromethane (CHCl3)",
-    "Borax - Magnesium hydroxide (Mg(OH)2)",
-    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)"
-   ],
-   "answer": 2,
-   "explanation": "The pair Borax - Magnesium hydroxide (Mg(OH)2) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00211",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Laughing gas - Magnesium oxide (MgO)",
-    "Heavy water - Deuterium oxide (D2O)",
-    "Aqua fortis - Nitric acid (HNO3)",
-    "Salt cake - Sodium sulphate (Na2SO4)"
-   ],
-   "answer": 0,
-   "explanation": "The pair Laughing gas - Magnesium oxide (MgO) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00212",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Quartz - Silicon dioxide (SiO2)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Magnesia - Magnesium oxide (MgO)",
-    "Plaster of Paris - Ferrous sulphate (FeSO4.7H2O)"
-   ],
-   "answer": 3,
-   "explanation": "The pair Plaster of Paris - Ferrous sulphate (FeSO4.7H2O) is not correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "chemistry-00213",
-   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
-   "options": [
-    "Aqua fortis - Nitric acid (HNO3)",
     "Oil of vitriol - Deuterium oxide (D2O)",
-    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
-    "TNT - Trinitrotoluene"
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Salt cake - Sodium sulphate (Na2SO4)"
    ],
    "answer": 1,
    "explanation": "The pair Oil of vitriol - Deuterium oxide (D2O) is not correctly matched.",
@@ -3209,16 +2819,406 @@
    "source": "generated"
   },
   {
+   "id": "chemistry-00188",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Marble - Calcium carbonate (CaCO3)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Salt cake - Calcium carbonate (CaCO3)",
+    "Chloroform - Trichloromethane (CHCl3)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Salt cake - Calcium carbonate (CaCO3) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00189",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Oil of vitriol - Sulphuric acid (H2SO4)",
+    "Magnesia - Sodium carbonate (Na2CO3)",
+    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
+    "White vitriol - Zinc sulphate (ZnSO4.7H2O)"
+   ],
+   "answer": 1,
+   "explanation": "The pair Magnesia - Sodium carbonate (Na2CO3) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00190",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Spirit of salt - Hydrochloric acid (HCl)",
+    "Alum - Potassium aluminium sulphate",
+    "Talc - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Washing soda - Sodium carbonate (Na2CO3)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Talc - Calcium sulphate dihydrate (CaSO4.2H2O) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00191",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Quick lime - Calcium oxide (CaO)",
+    "Baking soda - Sodium bicarbonate (NaHCO3)",
+    "Baking powder - Sodium bicarbonate and tartaric acid",
+    "Epsom salt - Magnesium hydroxide (Mg(OH)2)"
+   ],
+   "answer": 3,
+   "explanation": "The pair Epsom salt - Magnesium hydroxide (Mg(OH)2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00192",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Laughing gas - Trinitrotoluene",
+    "Lime water - Calcium hydroxide (Ca(OH)2)",
+    "Quick lime - Calcium oxide (CaO)",
+    "Marble - Calcium carbonate (CaCO3)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Laughing gas - Trinitrotoluene is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00193",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Quartz - Silicon dioxide (SiO2)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Slaked lime - Ethanol (C2H5OH)",
+    "Magnesia - Magnesium oxide (MgO)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Slaked lime - Ethanol (C2H5OH) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00194",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Talc - Hydrated magnesium silicate",
+    "White vitriol - Calcium hydroxide (Ca(OH)2)",
+    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Heavy water - Deuterium oxide (D2O)"
+   ],
+   "answer": 1,
+   "explanation": "The pair White vitriol - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00195",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Heavy water - Deuterium oxide (D2O)",
+    "Green vitriol - Hydrated magnesium silicate",
+    "Talc - Hydrated magnesium silicate",
+    "Quartz - Silicon dioxide (SiO2)"
+   ],
+   "answer": 1,
+   "explanation": "The pair Green vitriol - Hydrated magnesium silicate is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00196",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Alcohol - Ethanol (C2H5OH)",
+    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
+    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Aqua fortis - Solid carbon dioxide (CO2)"
+   ],
+   "answer": 3,
+   "explanation": "The pair Aqua fortis - Solid carbon dioxide (CO2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00197",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Milk of magnesia - Sodium sulphate (Na2SO4)",
+    "Marble - Calcium carbonate (CaCO3)",
+    "Nitre / saltpetre - Potassium nitrate (KNO3)",
+    "Magnesia - Magnesium oxide (MgO)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Milk of magnesia - Sodium sulphate (Na2SO4) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00198",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Spirit of salt - Hydrochloric acid (HCl)",
+    "Aspirin - Aqueous formaldehyde (HCHO)",
+    "Caustic potash - Potassium hydroxide (KOH)",
+    "Heavy water - Deuterium oxide (D2O)"
+   ],
+   "answer": 1,
+   "explanation": "The pair Aspirin - Aqueous formaldehyde (HCHO) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00199",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Alum - Potassium aluminium sulphate",
+    "Quartz - Silicon dioxide (SiO2)",
+    "Chalk - Phenol (C6H5OH)"
+   ],
+   "answer": 3,
+   "explanation": "The pair Chalk - Phenol (C6H5OH) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00200",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Formalin - Calcium oxide (CaO)",
+    "Chloroform - Trichloromethane (CHCl3)",
+    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
+    "Chalk - Calcium carbonate (CaCO3)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Formalin - Calcium oxide (CaO) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00201",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Spirit of salt - Potassium nitrate (KNO3)",
+    "Caustic soda - Sodium hydroxide (NaOH)",
+    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
+    "Salt cake - Sodium sulphate (Na2SO4)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Spirit of salt - Potassium nitrate (KNO3) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00202",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Vinegar - Calcium oxychloride (CaOCl2)",
+    "Heavy water - Deuterium oxide (D2O)",
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Dry ice - Solid carbon dioxide (CO2)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Vinegar - Calcium oxychloride (CaOCl2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00203",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Aqua fortis - Nitric acid (HNO3)",
+    "Quick lime - Calcium oxide (CaO)",
+    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
+    "Alum - Trinitrotoluene"
+   ],
+   "answer": 3,
+   "explanation": "The pair Alum - Trinitrotoluene is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00204",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Common salt - Sodium chloride (NaCl)",
+    "Quick lime - Calcium oxide (CaO)",
+    "Alcohol - Ferrous sulphate (FeSO4.7H2O)",
+    "Heavy water - Deuterium oxide (D2O)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Alcohol - Ferrous sulphate (FeSO4.7H2O) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00205",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Aspirin - Acetylsalicylic acid",
+    "Gypsum - Acetylsalicylic acid",
+    "Quick lime - Calcium oxide (CaO)",
+    "Talc - Hydrated magnesium silicate"
+   ],
+   "answer": 1,
+   "explanation": "The pair Gypsum - Acetylsalicylic acid is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00206",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Aspirin - Acetylsalicylic acid",
+    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Common salt - Nitric acid (HNO3)",
+    "Butter of zinc - Zinc chloride (ZnCl2)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Common salt - Nitric acid (HNO3) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00207",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Baking soda - Sodium bicarbonate (NaHCO3)",
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Caustic potash - Potassium hydroxide (KOH)",
+    "Borax - Calcium hydroxide (Ca(OH)2)"
+   ],
+   "answer": 3,
+   "explanation": "The pair Borax - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00208",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Talc - Hydrated magnesium silicate",
+    "Baking soda - Solid carbon dioxide (CO2)",
+    "Nitre / saltpetre - Potassium nitrate (KNO3)",
+    "Chalk - Calcium carbonate (CaCO3)"
+   ],
+   "answer": 1,
+   "explanation": "The pair Baking soda - Solid carbon dioxide (CO2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00209",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Caustic potash - Sodium chloride (NaCl)",
+    "Alcohol - Ethanol (C2H5OH)",
+    "Baking soda - Sodium bicarbonate (NaHCO3)",
+    "Washing soda - Sodium carbonate (Na2CO3)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Caustic potash - Sodium chloride (NaCl) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00210",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Milk of magnesia - Magnesium hydroxide (Mg(OH)2)",
+    "Aspirin - Acetylsalicylic acid",
+    "Dry ice - Zinc chloride (ZnCl2)",
+    "Caustic soda - Sodium hydroxide (NaOH)"
+   ],
+   "answer": 2,
+   "explanation": "The pair Dry ice - Zinc chloride (ZnCl2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00211",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Chloroform - Calcium carbonate (CaCO3)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+   ],
+   "answer": 0,
+   "explanation": "The pair Chloroform - Calcium carbonate (CaCO3) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00212",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Common salt - Sodium chloride (NaCl)",
+    "Heavy water - Deuterium oxide (D2O)",
+    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Baking powder - Calcium sulphate dihydrate (CaSO4.2H2O)"
+   ],
+   "answer": 3,
+   "explanation": "The pair Baking powder - Calcium sulphate dihydrate (CaSO4.2H2O) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "chemistry-00213",
+   "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
+   "options": [
+    "Quick lime - Calcium oxide (CaO)",
+    "TNT - Calcium hydroxide (Ca(OH)2)",
+    "Common salt - Sodium chloride (NaCl)",
+    "Alcohol - Ethanol (C2H5OH)"
+   ],
+   "answer": 1,
+   "explanation": "The pair TNT - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "chemistry-00214",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Blue vitriol - Copper sulphate (CuSO4.5H2O)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Caustic soda - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)"
+    "Alum - Potassium aluminium sulphate",
+    "Lime water - Calcium hydroxide (Ca(OH)2)",
+    "Caustic potash - Potassium hydroxide (KOH)",
+    "Marble - Hydrated magnesium silicate"
    ],
-   "answer": 2,
-   "explanation": "The pair Caustic soda - Calcium sulphate dihydrate (CaSO4.2H2O) is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Marble - Hydrated magnesium silicate is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3227,13 +3227,13 @@
    "id": "chemistry-00215",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "White vitriol - Zinc sulphate (ZnSO4.7H2O)",
-    "Nitre / saltpetre - Sodium carbonate (Na2CO3)",
-    "Quick lime - Calcium oxide (CaO)",
-    "Carbolic acid - Phenol (C6H5OH)"
+    "Quick lime - Magnesium oxide (MgO)",
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "TNT - Trinitrotoluene",
+    "Baking powder - Sodium bicarbonate and tartaric acid"
    ],
-   "answer": 1,
-   "explanation": "The pair Nitre / saltpetre - Sodium carbonate (Na2CO3) is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Quick lime - Magnesium oxide (MgO) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3242,13 +3242,13 @@
    "id": "chemistry-00216",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Marble - Calcium carbonate (CaCO3)",
-    "Heavy water - Deuterium oxide (D2O)",
-    "Alcohol - Ethanol (C2H5OH)",
-    "Talc - Ferrous sulphate (FeSO4.7H2O)"
+    "Dry ice - Solid carbon dioxide (CO2)",
+    "Formalin - Aqueous formaldehyde (HCHO)",
+    "Nitre / saltpetre - Hydrated magnesium silicate",
+    "Spirit of salt - Hydrochloric acid (HCl)"
    ],
-   "answer": 3,
-   "explanation": "The pair Talc - Ferrous sulphate (FeSO4.7H2O) is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Nitre / saltpetre - Hydrated magnesium silicate is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3257,13 +3257,13 @@
    "id": "chemistry-00217",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Aspirin - Acetylsalicylic acid",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "Marble - Calcium carbonate (CaCO3)",
-    "Lime water - Magnesium oxide (MgO)"
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Caustic soda - Sodium hydroxide (NaOH)",
+    "Blue vitriol - Calcium hydroxide (Ca(OH)2)",
+    "Bleaching powder - Calcium oxychloride (CaOCl2)"
    ],
-   "answer": 3,
-   "explanation": "The pair Lime water - Magnesium oxide (MgO) is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Blue vitriol - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3272,13 +3272,13 @@
    "id": "chemistry-00218",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Laughing gas - Nitrous oxide (N2O)",
-    "Alcohol - Copper sulphate (CuSO4.5H2O)",
+    "Alum - Potassium aluminium sulphate",
+    "Magnesia - Magnesium oxide (MgO)",
+    "Butter of zinc - Calcium hydroxide (Ca(OH)2)",
     "Nitre / saltpetre - Potassium nitrate (KNO3)"
    ],
    "answer": 2,
-   "explanation": "The pair Alcohol - Copper sulphate (CuSO4.5H2O) is not correctly matched.",
+   "explanation": "The pair Butter of zinc - Calcium hydroxide (Ca(OH)2) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3287,13 +3287,13 @@
    "id": "chemistry-00219",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Baking soda - Sodium bicarbonate (NaHCO3)",
-    "Common salt - Hydrochloric acid (HCl)",
-    "Butter of zinc - Zinc chloride (ZnCl2)"
+    "Laughing gas - Nitrous oxide (N2O)",
+    "Baking powder - Sodium bicarbonate and tartaric acid",
+    "Salt cake - Sodium sulphate (Na2SO4)",
+    "Washing soda - Hydrated magnesium silicate"
    ],
-   "answer": 2,
-   "explanation": "The pair Common salt - Hydrochloric acid (HCl) is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Washing soda - Hydrated magnesium silicate is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3302,13 +3302,13 @@
    "id": "chemistry-00220",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Dry ice - Calcium carbonate (CaCO3)",
-    "Caustic potash - Potassium hydroxide (KOH)"
+    "Nitre / saltpetre - Potassium nitrate (KNO3)",
+    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
+    "Quartz - Magnesium oxide (MgO)",
+    "Chalk - Calcium carbonate (CaCO3)"
    ],
    "answer": 2,
-   "explanation": "The pair Dry ice - Calcium carbonate (CaCO3) is not correctly matched.",
+   "explanation": "The pair Quartz - Magnesium oxide (MgO) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3317,13 +3317,13 @@
    "id": "chemistry-00221",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Caustic potash - Potassium hydroxide (KOH)",
-    "Carbolic acid - Hydrated magnesium silicate",
-    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
-    "Butter of zinc - Zinc chloride (ZnCl2)"
+    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
+    "Washing soda - Sodium carbonate (Na2CO3)",
+    "Heavy water - Magnesium oxide (MgO)",
+    "Quick lime - Calcium oxide (CaO)"
    ],
-   "answer": 1,
-   "explanation": "The pair Carbolic acid - Hydrated magnesium silicate is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Heavy water - Magnesium oxide (MgO) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
@@ -3332,13 +3332,13 @@
    "id": "chemistry-00222",
    "question": "Which of the following pairs of common name and chemical name is NOT correctly matched?",
    "options": [
-    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Epsom salt - Acetic acid (CH3COOH)",
-    "Borax - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Caustic potash - Potassium hydroxide (KOH)"
+    "Bleaching powder - Calcium oxychloride (CaOCl2)",
+    "Caustic soda - Hydrochloric acid (HCl)",
+    "Lime water - Calcium hydroxide (Ca(OH)2)",
+    "Magnesia - Magnesium oxide (MgO)"
    ],
    "answer": 1,
-   "explanation": "The pair Epsom salt - Acetic acid (CH3COOH) is not correctly matched.",
+   "explanation": "The pair Caustic soda - Hydrochloric acid (HCl) is not correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"

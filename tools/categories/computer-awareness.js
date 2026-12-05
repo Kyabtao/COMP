@@ -377,12 +377,12 @@
    "id": "computer-awareness-00025",
    "question": "Boot is best described as which of the following?",
    "options": [
-    "Disk space used as an extension of RAM",
+    "Software that manages databases",
+    "Program that converts assembly language to machine code",
     "Process of starting a computer",
-    "Number system with base two",
-    "Language used to query databases"
+    "Organised collection of data"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Boot — Process of starting a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -392,12 +392,12 @@
    "id": "computer-awareness-00026",
    "question": "What is the purpose of the shortcut Ctrl + Shift + Esc?",
    "options": [
-    "Refresh the current window",
-    "Open an existing file",
     "Open Task Manager",
+    "Refresh the current window",
+    "Paste the clipboard content",
     "Rename the selected item"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ctrl + Shift + Esc is used to Open Task Manager.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -407,12 +407,12 @@
    "id": "computer-awareness-00027",
    "question": "Which type of file uses the .gif extension?",
    "options": [
-    "Data interchange file",
-    "JavaScript file",
-    "Animated image file",
-    "Compressed image file"
+    "Executable program file",
+    "Web page file",
+    "Plain text file",
+    "Animated image file"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": ".gif is a Animated image file.",
    "topic": "File Extensions",
    "level": 2,
@@ -423,11 +423,11 @@
    "question": "Which technology was the main feature of the Fifth generation of computers?",
    "options": [
     "Vacuum tubes",
+    "Artificial intelligence",
     "Transistors",
-    "Integrated circuits",
-    "Artificial intelligence"
+    "Microprocessors"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The Fifth generation used Artificial intelligence.",
    "topic": "Computer Generations",
    "level": 2,
@@ -437,12 +437,12 @@
    "id": "computer-awareness-00029",
    "question": "GUI is best described as which of the following?",
    "options": [
-    "Copy of data kept for recovery",
     "Interface that uses icons and windows",
+    "Output device that displays visuals",
     "Volatile main memory used for running programs",
-    "Pointing input device"
+    "Device that forwards data between networks"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "GUI — Interface that uses icons and windows.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -452,7 +452,7 @@
    "id": "computer-awareness-00030",
    "question": "What is the purpose of the shortcut Ctrl + Alt + Del?",
    "options": [
-    "Send the selected item to the Recycle Bin",
+    "Undo the last action",
     "Delete the previous word",
     "Copy the selected item",
     "Open the security options screen"
@@ -468,9 +468,9 @@
    "question": "Which type of file uses the .mp4 extension?",
    "options": [
     "Video file",
-    "Compressed archive file",
-    "Microsoft Word document",
-    "Compressed image file"
+    "Plain text file",
+    "Web page file",
+    "Microsoft Word document"
    ],
    "answer": 0,
    "explanation": ".mp4 is a Video file.",
@@ -482,12 +482,12 @@
    "id": "computer-awareness-00032",
    "question": "Which technology was the main feature of the Fourth generation of computers?",
    "options": [
-    "Microprocessors",
     "Integrated circuits",
+    "Microprocessors",
     "Artificial intelligence",
-    "Transistors"
+    "Vacuum tubes"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Fourth generation used Microprocessors.",
    "topic": "Computer Generations",
    "level": 2,
@@ -497,12 +497,12 @@
    "id": "computer-awareness-00033",
    "question": "Compiler is best described as which of the following?",
    "options": [
-    "Program that converts source code into machine code",
-    "Software that manages databases",
-    "Main circuit board of a computer",
-    "Wireless local area networking technology"
+    "Small file stored by a website in the browser",
+    "Input device that captures video",
+    "Language that adds behaviour to web pages",
+    "Program that converts source code into machine code"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Compiler — Program that converts source code into machine code.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -512,10 +512,10 @@
    "id": "computer-awareness-00034",
    "question": "What is the purpose of the shortcut Shift + Delete?",
    "options": [
-    "Lock the computer",
+    "Open the security options screen",
     "Save the current file",
     "Delete an item permanently",
-    "Open an existing file"
+    "Show or hide the desktop"
    ],
    "answer": 2,
    "explanation": "Shift + Delete is used to Delete an item permanently.",
@@ -527,12 +527,12 @@
    "id": "computer-awareness-00035",
    "question": "Which type of file uses the .html extension?",
    "options": [
-    "Python source file",
-    "Compressed image file",
-    "Web page file",
-    "Data interchange file"
+    "JavaScript file",
+    "Compressed archive file",
+    "Data interchange file",
+    "Web page file"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": ".html is a Web page file.",
    "topic": "File Extensions",
    "level": 2,
@@ -542,12 +542,12 @@
    "id": "computer-awareness-00036",
    "question": "Which technology was the main feature of the First generation of computers?",
    "options": [
-    "Artificial intelligence",
+    "Integrated circuits",
+    "Vacuum tubes",
     "Microprocessors",
-    "Transistors",
-    "Vacuum tubes"
+    "Transistors"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The First generation used Vacuum tubes.",
    "topic": "Computer Generations",
    "level": 2,
@@ -557,12 +557,12 @@
    "id": "computer-awareness-00037",
    "question": "Worm is best described as which of the following?",
    "options": [
-    "Program that converts source code into machine code",
-    "Restarting a computer",
+    "Network covering a small area",
     "Malicious program that spreads on its own",
-    "Diagram of the steps of an algorithm"
+    "System that translates domain names into IP addresses",
+    "Software whose source code is freely available"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Worm — Malicious program that spreads on its own.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -572,12 +572,12 @@
    "id": "computer-awareness-00038",
    "question": "What is the purpose of the shortcut Ctrl + C?",
    "options": [
-    "Send the selected item to the Recycle Bin",
-    "Switch between open windows",
+    "Print the current document",
     "Copy the selected item",
-    "Open Task Manager"
+    "Send the selected item to the Recycle Bin",
+    "Select all items"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ctrl + C is used to Copy the selected item.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -588,9 +588,9 @@
    "question": "Which type of file uses the .pptx extension?",
    "options": [
     "Microsoft PowerPoint presentation",
-    "Data interchange file",
+    "Java source file",
     "Microsoft Word document",
-    "Scalable vector graphics file"
+    "Compressed archive file"
    ],
    "answer": 0,
    "explanation": ".pptx is a Microsoft PowerPoint presentation.",
@@ -602,12 +602,12 @@
    "id": "computer-awareness-00040",
    "question": "Which technology was the main feature of the Second generation of computers?",
    "options": [
-    "Integrated circuits",
-    "Artificial intelligence",
     "Microprocessors",
-    "Transistors"
+    "Integrated circuits",
+    "Transistors",
+    "Vacuum tubes"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Second generation used Transistors.",
    "topic": "Computer Generations",
    "level": 2,
@@ -617,12 +617,12 @@
    "id": "computer-awareness-00041",
    "question": "Router is best described as which of the following?",
    "options": [
-    "Network covering a wide area",
-    "Running a processor above its rated speed",
     "Device that forwards data between networks",
-    "Tool that finds information on the web"
+    "Basic device that connects network devices",
+    "Output device that displays visuals",
+    "Software whose source code is freely available"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Router — Device that forwards data between networks.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -632,9 +632,9 @@
    "id": "computer-awareness-00042",
    "question": "What is the purpose of the shortcut Delete?",
    "options": [
-    "Print the current document",
-    "Open an existing file",
-    "Cut the selected item",
+    "Save the current file",
+    "Lock the computer",
+    "Capture the screen",
     "Send the selected item to the Recycle Bin"
    ],
    "answer": 3,
@@ -647,12 +647,12 @@
    "id": "computer-awareness-00043",
    "question": "Which type of file uses the .jpg extension?",
    "options": [
-    "Cascading style sheet file",
     "Compressed image file",
-    "Scalable vector graphics file",
-    "Audio file"
+    "Batch file",
+    "Image file with transparency support",
+    "Cascading style sheet file"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": ".jpg is a Compressed image file.",
    "topic": "File Extensions",
    "level": 2,
@@ -662,12 +662,12 @@
    "id": "computer-awareness-00044",
    "question": "Which technology was the main feature of the Third generation of computers?",
    "options": [
-    "Transistors",
-    "Integrated circuits",
     "Vacuum tubes",
-    "Artificial intelligence"
+    "Artificial intelligence",
+    "Integrated circuits",
+    "Microprocessors"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Third generation used Integrated circuits.",
    "topic": "Computer Generations",
    "level": 2,
@@ -677,12 +677,12 @@
    "id": "computer-awareness-00045",
    "question": "Cache hit is best described as which of the following?",
    "options": [
-    "Data storage on remote internet servers",
-    "Amount of data a connection can carry",
-    "Program that maintains and optimises the system",
-    "When data requested is found in cache memory"
+    "Delivery of computing services over the internet",
+    "When data requested is found in cache memory",
+    "Organised collection of data",
+    "Main circuit board of a computer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Cache hit — When data requested is found in cache memory.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -692,12 +692,12 @@
    "id": "computer-awareness-00046",
    "question": "What is the purpose of the shortcut Ctrl + P?",
    "options": [
-    "Open the security options screen",
     "Find text in a document",
-    "Paste the clipboard content",
-    "Print the current document"
+    "Select all items",
+    "Print the current document",
+    "Rename the selected item"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ctrl + P is used to Print the current document.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -707,12 +707,12 @@
    "id": "computer-awareness-00047",
    "question": "Which type of file uses the .py extension?",
    "options": [
+    "Comma separated values file",
     "Python source file",
-    "Java source file",
-    "Executable program file",
-    "Plain text file"
+    "Cascading style sheet file",
+    "Microsoft Word document"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": ".py is a Python source file.",
    "topic": "File Extensions",
    "level": 2,
@@ -720,15 +720,15 @@
   },
   {
    "id": "computer-awareness-00048",
-   "question": "Which generation of computers used Microprocessors?",
+   "question": "Which generation of computers used Artificial intelligence?",
    "options": [
-    "Fourth generation",
+    "Fifth generation",
+    "Third generation",
     "Second generation",
-    "First generation",
-    "Fifth generation"
+    "First generation"
    ],
    "answer": 0,
-   "explanation": "Microprocessors were used in the Fourth generation.",
+   "explanation": "Artificial intelligence were used in the Fifth generation.",
    "topic": "Computer Generations",
    "level": 3,
    "source": "generated"
@@ -737,12 +737,12 @@
    "id": "computer-awareness-00049",
    "question": "Microphone is best described as which of the following?",
    "options": [
-    "Human readable name of a website",
+    "Main circuit board of a computer",
+    "Malicious program disguised as useful software",
     "Input device that captures sound",
-    "Step by step method to solve a problem",
     "Procedural programming language"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Microphone — Input device that captures sound.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -752,12 +752,12 @@
    "id": "computer-awareness-00050",
    "question": "What is the purpose of the shortcut Alt + Tab?",
    "options": [
-    "Copy the selected item",
-    "Save the current file",
     "Switch between open windows",
-    "Print the current document"
+    "Lock the computer",
+    "Find text in a document",
+    "Undo the last action"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Alt + Tab is used to Switch between open windows.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -767,12 +767,12 @@
    "id": "computer-awareness-00051",
    "question": "Which type of file uses the .css extension?",
    "options": [
-    "Audio file",
-    "Comma separated values file",
     "Cascading style sheet file",
-    "Microsoft PowerPoint presentation"
+    "Microsoft Excel workbook",
+    "Compressed archive file",
+    "Comma separated values file"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": ".css is a Cascading style sheet file.",
    "topic": "File Extensions",
    "level": 2,
@@ -780,15 +780,15 @@
   },
   {
    "id": "computer-awareness-00052",
-   "question": "Which generation of computers used Artificial intelligence?",
+   "question": "Which generation of computers used Microprocessors?",
    "options": [
-    "Third generation",
     "Fourth generation",
-    "First generation",
-    "Fifth generation"
+    "Fifth generation",
+    "Third generation",
+    "Second generation"
    ],
-   "answer": 3,
-   "explanation": "Artificial intelligence were used in the Fifth generation.",
+   "answer": 0,
+   "explanation": "Microprocessors were used in the Fourth generation.",
    "topic": "Computer Generations",
    "level": 3,
    "source": "generated"
@@ -797,9 +797,9 @@
    "id": "computer-awareness-00053",
    "question": "Open source is best described as which of the following?",
    "options": [
-    "Diagram of the steps of an algorithm",
-    "Protocol used to transfer web pages",
-    "Protocol for sending email",
+    "Core part of an operating system",
+    "Copy of data kept for recovery",
+    "Amount of data a connection can carry",
     "Software whose source code is freely available"
    ],
    "answer": 3,
@@ -812,12 +812,12 @@
    "id": "computer-awareness-00054",
    "question": "What is the purpose of the shortcut Windows + E?",
    "options": [
-    "Close the current window",
-    "Switch between open windows",
-    "Open File Explorer",
-    "Open the security options screen"
+    "Undo the last action",
+    "Show or hide the desktop",
+    "Rename the selected item",
+    "Open File Explorer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Windows + E is used to Open File Explorer.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -827,12 +827,12 @@
    "id": "computer-awareness-00055",
    "question": "Which type of file uses the .exe extension?",
    "options": [
+    "Extensible markup language file",
+    "Executable program file",
     "Data interchange file",
-    "Microsoft Word document",
-    "Compressed archive file",
-    "Executable program file"
+    "Compressed archive file"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": ".exe is a Executable program file.",
    "topic": "File Extensions",
    "level": 2,
@@ -842,12 +842,12 @@
    "id": "computer-awareness-00056",
    "question": "Which generation of computers used Transistors?",
    "options": [
-    "Fifth generation",
     "Second generation",
+    "Fourth generation",
     "First generation",
-    "Third generation"
+    "Fifth generation"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Transistors were used in the Second generation.",
    "topic": "Computer Generations",
    "level": 3,
@@ -857,12 +857,12 @@
    "id": "computer-awareness-00057",
    "question": "Speaker is best described as which of the following?",
    "options": [
-    "Program that maintains and optimises the system",
+    "Output device that produces hard copies",
     "Input device that converts paper documents to digital form",
-    "Input device used for typing",
-    "Output device that produces sound"
+    "Output device that produces sound",
+    "Pointing input device"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Speaker — Output device that produces sound.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -872,12 +872,12 @@
    "id": "computer-awareness-00058",
    "question": "What is the purpose of the shortcut F2?",
    "options": [
-    "Open Task Manager",
     "Rename the selected item",
     "Delete an item permanently",
-    "Open File Explorer"
+    "Save the current file",
+    "Copy the selected item"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "F2 is used to Rename the selected item.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -887,12 +887,12 @@
    "id": "computer-awareness-00059",
    "question": "Which type of file uses the .mp3 extension?",
    "options": [
-    "JavaScript file",
-    "Video file",
-    "Audio file",
-    "Scalable vector graphics file"
+    "Web page file",
+    "Animated image file",
+    "Batch file",
+    "Audio file"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": ".mp3 is a Audio file.",
    "topic": "File Extensions",
    "level": 2,
@@ -902,12 +902,12 @@
    "id": "computer-awareness-00060",
    "question": "Which generation of computers used Integrated circuits?",
    "options": [
-    "Third generation",
     "First generation",
-    "Fourth generation",
+    "Third generation",
+    "Second generation",
     "Fifth generation"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Integrated circuits were used in the Third generation.",
    "topic": "Computer Generations",
    "level": 3,
@@ -917,12 +917,12 @@
    "id": "computer-awareness-00061",
    "question": "HTTP is best described as which of the following?",
    "options": [
-    "Protocol used to transfer web pages",
-    "Smallest unit of digital data",
-    "Small file stored by a website in the browser",
-    "Short range wireless technology"
+    "Field that uniquely identifies a record",
+    "Output device that prints large technical drawings",
+    "Secure version of the web transfer protocol",
+    "Protocol used to transfer web pages"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "HTTP — Protocol used to transfer web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -932,12 +932,12 @@
    "id": "computer-awareness-00062",
    "question": "What is the purpose of the shortcut Ctrl + O?",
    "options": [
-    "Open an existing file",
-    "Redo the last undone action",
-    "Delete the previous word",
-    "Find text in a document"
+    "Refresh the current window",
+    "Capture the screen",
+    "Cut the selected item",
+    "Open an existing file"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ctrl + O is used to Open an existing file.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -947,12 +947,12 @@
    "id": "computer-awareness-00063",
    "question": "Which type of file uses the .java extension?",
    "options": [
-    "Comma separated values file",
-    "Audio file",
+    "Data interchange file",
     "Java source file",
-    "Batch file"
+    "Python source file",
+    "Microsoft Excel workbook"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": ".java is a Java source file.",
    "topic": "File Extensions",
    "level": 2,
@@ -963,11 +963,11 @@
    "question": "Which generation of computers used Vacuum tubes?",
    "options": [
     "Fifth generation",
-    "First generation",
+    "Second generation",
     "Third generation",
-    "Second generation"
+    "First generation"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Vacuum tubes were used in the First generation.",
    "topic": "Computer Generations",
    "level": 3,
@@ -977,12 +977,12 @@
    "id": "computer-awareness-00065",
    "question": "FTP is best described as which of the following?",
    "options": [
+    "Process of converting data into unreadable form",
     "Protocol for transferring files",
-    "Main circuit board of a computer",
-    "Address of a resource on the internet",
-    "Device that modulates signals for data transmission"
+    "Process of starting a computer",
+    "Restarting a computer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "FTP — Protocol for transferring files.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -992,12 +992,12 @@
    "id": "computer-awareness-00066",
    "question": "What is the purpose of the shortcut Ctrl + S?",
    "options": [
-    "Redo the last undone action",
-    "Undo the last action",
-    "Save the current file",
-    "Find text in a document"
+    "Delete an item permanently",
+    "Print the current document",
+    "Send the selected item to the Recycle Bin",
+    "Save the current file"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ctrl + S is used to Save the current file.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1007,12 +1007,12 @@
    "id": "computer-awareness-00067",
    "question": "Which type of file uses the .xlsx extension?",
    "options": [
-    "Compressed image file",
-    "Image file with transparency support",
+    "Extensible markup language file",
     "Microsoft Excel workbook",
-    "Compressed archive file"
+    "Comma separated values file",
+    "Scalable vector graphics file"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": ".xlsx is a Microsoft Excel workbook.",
    "topic": "File Extensions",
    "level": 2,
@@ -1022,12 +1022,12 @@
    "id": "computer-awareness-00068",
    "question": "DBMS is best described as which of the following?",
    "options": [
-    "Output device that displays visuals",
+    "Very fast memory close to the CPU",
+    "Non-volatile memory that holds firmware",
     "Software that manages databases",
-    "Portable USB flash storage device",
-    "Software used to view web pages"
+    "Step by step method to solve a problem"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "DBMS — Software that manages databases.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1037,12 +1037,12 @@
    "id": "computer-awareness-00069",
    "question": "What is the purpose of the shortcut Windows + L?",
    "options": [
-    "Switch between open windows",
-    "Lock the computer",
-    "Open Task Manager",
-    "Paste the clipboard content"
+    "Print the current document",
+    "Delete the previous word",
+    "Save the current file",
+    "Lock the computer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Windows + L is used to Lock the computer.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1052,12 +1052,12 @@
    "id": "computer-awareness-00070",
    "question": "Which type of file uses the .pdf extension?",
    "options": [
-    "Portable Document Format file",
-    "Python source file",
-    "Video file",
-    "Animated image file"
+    "Batch file",
+    "Plain text file",
+    "Comma separated values file",
+    "Portable Document Format file"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": ".pdf is a Portable Document Format file.",
    "topic": "File Extensions",
    "level": 2,
@@ -1067,12 +1067,12 @@
    "id": "computer-awareness-00071",
    "question": "IP address is best described as which of the following?",
    "options": [
-    "Magnetic secondary storage device",
-    "Pointing input device",
     "Unique address of a device on a network",
+    "Software used to view web pages",
+    "Universal character encoding standard",
     "Address of a resource on the internet"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "IP address — Unique address of a device on a network.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1082,10 +1082,10 @@
    "id": "computer-awareness-00072",
    "question": "What is the purpose of the shortcut Ctrl + W?",
    "options": [
-    "Send the selected item to the Recycle Bin",
-    "Select all items",
+    "Open an existing file",
+    "Close the active program",
     "Close the current window",
-    "Print the current document"
+    "Delete the previous word"
    ],
    "answer": 2,
    "explanation": "Ctrl + W is used to Close the current window.",
@@ -1097,12 +1097,12 @@
    "id": "computer-awareness-00073",
    "question": "Which type of file uses the .svg extension?",
    "options": [
+    "Executable program file",
     "Scalable vector graphics file",
-    "Cascading style sheet file",
-    "Microsoft PowerPoint presentation",
-    "Compressed image file"
+    "Batch file",
+    "Compressed archive file"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": ".svg is a Scalable vector graphics file.",
    "topic": "File Extensions",
    "level": 2,
@@ -1113,8 +1113,8 @@
    "question": "Cloud storage is best described as which of the following?",
    "options": [
     "Data storage on remote internet servers",
-    "Input device used for typing",
-    "Protocol for retrieving email",
+    "Basic device that connects network devices",
+    "Small file stored by a website in the browser",
     "Software that detects and removes malicious programs"
    ],
    "answer": 0,
@@ -1127,12 +1127,12 @@
    "id": "computer-awareness-00075",
    "question": "What is the purpose of the shortcut Alt + F4?",
    "options": [
-    "Close the active program",
-    "Select all items",
-    "Rename the selected item",
-    "Find text in a document"
+    "Open a new window or document",
+    "Print the current document",
+    "Send the selected item to the Recycle Bin",
+    "Close the active program"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Alt + F4 is used to Close the active program.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1142,10 +1142,10 @@
    "id": "computer-awareness-00076",
    "question": "Which type of file uses the .png extension?",
    "options": [
-    "Java source file",
+    "Compressed image file",
     "Image file with transparency support",
     "Python source file",
-    "Compressed image file"
+    "Comma separated values file"
    ],
    "answer": 1,
    "explanation": ".png is a Image file with transparency support.",
@@ -1157,12 +1157,12 @@
    "id": "computer-awareness-00077",
    "question": "Virus is best described as which of the following?",
    "options": [
-    "Unique address of a device on a network",
-    "Smallest unit of digital data",
-    "Firmware that starts the computer",
-    "Malicious program that attaches to files"
+    "Device that connects devices inside a network",
+    "Malicious program that attaches to files",
+    "Processor that handles graphics and images",
+    "Field that uniquely identifies a record"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Virus — Malicious program that attaches to files.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1172,12 +1172,12 @@
    "id": "computer-awareness-00078",
    "question": "What is the purpose of the shortcut F5?",
    "options": [
-    "Undo the last action",
-    "Lock the computer",
-    "Refresh the current window",
-    "Save the current file"
+    "Close the active program",
+    "Select all items",
+    "Close the current window",
+    "Refresh the current window"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "F5 is used to Refresh the current window.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1188,9 +1188,9 @@
    "question": "Which type of file uses the .txt extension?",
    "options": [
     "Plain text file",
-    "Compressed archive file",
-    "JavaScript file",
-    "Scalable vector graphics file"
+    "Scalable vector graphics file",
+    "Microsoft PowerPoint presentation",
+    "Image file with transparency support"
    ],
    "answer": 0,
    "explanation": ".txt is a Plain text file.",
@@ -1202,12 +1202,12 @@
    "id": "computer-awareness-00080",
    "question": "C is best described as which of the following?",
    "options": [
-    "Software that secretly collects information",
-    "Smallest unit of digital data",
     "Procedural programming language",
-    "Step by step method to solve a problem"
+    "Running several tasks at the same time",
+    "Small file stored by a website in the browser",
+    "Copy of data kept for recovery"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "C — Procedural programming language.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1217,12 +1217,12 @@
    "id": "computer-awareness-00081",
    "question": "What is the purpose of the shortcut Ctrl + Z?",
    "options": [
-    "Print the current document",
+    "Open an existing file",
+    "Find text in a document",
     "Undo the last action",
-    "Select all items",
-    "Open a new window or document"
+    "Close the active program"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Ctrl + Z is used to Undo the last action.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1232,12 +1232,12 @@
    "id": "computer-awareness-00082",
    "question": "Which type of file uses the .csv extension?",
    "options": [
-    "Java source file",
-    "Extensible markup language file",
+    "Python source file",
     "Comma separated values file",
-    "Animated image file"
+    "Data interchange file",
+    "Video file"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": ".csv is a Comma separated values file.",
    "topic": "File Extensions",
    "level": 2,
@@ -1247,12 +1247,12 @@
    "id": "computer-awareness-00083",
    "question": "Ransomware is best described as which of the following?",
    "options": [
-    "Network covering a small area",
-    "Disk space used as an extension of RAM",
-    "The processing unit that executes instructions",
-    "Malware that locks files and demands payment"
+    "Program that converts source code into machine code",
+    "Malware that locks files and demands payment",
+    "Software whose source code is freely available",
+    "Program that performs a user task"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Ransomware — Malware that locks files and demands payment.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1262,12 +1262,12 @@
    "id": "computer-awareness-00084",
    "question": "What is the purpose of the shortcut Ctrl + F?",
    "options": [
+    "Send the selected item to the Recycle Bin",
     "Find text in a document",
-    "Print the current document",
-    "Switch between open windows",
-    "Save the current file"
+    "Cut the selected item",
+    "Select all items"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Ctrl + F is used to Find text in a document.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1277,12 +1277,12 @@
    "id": "computer-awareness-00085",
    "question": "Which type of file uses the .xml extension?",
    "options": [
-    "Microsoft PowerPoint presentation",
+    "Python source file",
+    "Java source file",
     "Extensible markup language file",
-    "Plain text file",
-    "Compressed archive file"
+    "Plain text file"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": ".xml is a Extensible markup language file.",
    "topic": "File Extensions",
    "level": 2,
@@ -1292,12 +1292,12 @@
    "id": "computer-awareness-00086",
    "question": "Utility software is best described as which of the following?",
    "options": [
+    "Non-volatile memory that holds firmware",
+    "Portable USB flash storage device",
     "Program that maintains and optimises the system",
-    "Running several tasks at the same time",
-    "Network covering a wide area",
-    "Procedural programming language"
+    "Protocol for retrieving email"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Utility software — Program that maintains and optimises the system.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1307,10 +1307,10 @@
    "id": "computer-awareness-00087",
    "question": "What is the purpose of the shortcut Ctrl + V?",
    "options": [
-    "Lock the computer",
+    "Close the current window",
     "Paste the clipboard content",
-    "Close the active program",
-    "Open File Explorer"
+    "Refresh the current window",
+    "Switch between open windows"
    ],
    "answer": 1,
    "explanation": "Ctrl + V is used to Paste the clipboard content.",
@@ -1323,9 +1323,9 @@
    "question": "Which type of file uses the .docx extension?",
    "options": [
     "Microsoft Word document",
-    "Compressed image file",
-    "Image file with transparency support",
-    "Compressed archive file"
+    "Animated image file",
+    "Comma separated values file",
+    "Video file"
    ],
    "answer": 0,
    "explanation": ".docx is a Microsoft Word document.",
@@ -1337,9 +1337,9 @@
    "id": "computer-awareness-00089",
    "question": "Cloud computing is best described as which of the following?",
    "options": [
-    "Diagram of the steps of an algorithm",
-    "Program that executes code line by line",
-    "Volatile main memory used for running programs",
+    "Interface that accepts typed commands",
+    "Processor that handles graphics and images",
+    "Network covering a small area",
     "Delivery of computing services over the internet"
    ],
    "answer": 3,
@@ -1352,12 +1352,12 @@
    "id": "computer-awareness-00090",
    "question": "What is the purpose of the shortcut Ctrl + Y?",
    "options": [
-    "Close the current window",
-    "Lock the computer",
-    "Open an existing file",
-    "Redo the last undone action"
+    "Open Task Manager",
+    "Find text in a document",
+    "Redo the last undone action",
+    "Capture the screen"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ctrl + Y is used to Redo the last undone action.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1367,12 +1367,12 @@
    "id": "computer-awareness-00091",
    "question": "Which type of file uses the .json extension?",
    "options": [
-    "Image file with transparency support",
-    "Compressed archive file",
     "Data interchange file",
-    "Batch file"
+    "Audio file",
+    "Microsoft Word document",
+    "Cascading style sheet file"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": ".json is a Data interchange file.",
    "topic": "File Extensions",
    "level": 2,
@@ -1382,12 +1382,12 @@
    "id": "computer-awareness-00092",
    "question": "SMPS is best described as which of the following?",
    "options": [
-    "Number system with base two",
-    "Input device that converts paper documents to digital form",
-    "Power supply unit of a computer",
-    "Network covering a small area"
+    "Tool that finds information on the web",
+    "Unique address of a device on a network",
+    "Process of starting a computer",
+    "Power supply unit of a computer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "SMPS — Power supply unit of a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1397,10 +1397,10 @@
    "id": "computer-awareness-00093",
    "question": "What is the purpose of the shortcut Ctrl + X?",
    "options": [
+    "Refresh the current window",
     "Lock the computer",
-    "Switch between open windows",
     "Cut the selected item",
-    "Open Task Manager"
+    "Delete the previous word"
    ],
    "answer": 2,
    "explanation": "Ctrl + X is used to Cut the selected item.",
@@ -1412,10 +1412,10 @@
    "id": "computer-awareness-00094",
    "question": "Which type of file uses the .js extension?",
    "options": [
-    "Web page file",
+    "Compressed archive file",
     "JavaScript file",
-    "Scalable vector graphics file",
-    "Extensible markup language file"
+    "Microsoft Word document",
+    "Microsoft PowerPoint presentation"
    ],
    "answer": 1,
    "explanation": ".js is a JavaScript file.",
@@ -1427,10 +1427,10 @@
    "id": "computer-awareness-00095",
    "question": "GPU is best described as which of the following?",
    "options": [
-    "L1, L2 and L3 are cache levels",
+    "Protocol for transferring files",
     "Processor that handles graphics and images",
-    "Language used to query databases",
-    "Small file stored by a website in the browser"
+    "Number system with base two",
+    "When data requested is found in cache memory"
    ],
    "answer": 1,
    "explanation": "GPU — Processor that handles graphics and images.",
@@ -1442,12 +1442,12 @@
    "id": "computer-awareness-00096",
    "question": "What is the purpose of the shortcut Windows + D?",
    "options": [
-    "Close the active program",
+    "Open a new window or document",
+    "Delete the previous word",
     "Show or hide the desktop",
-    "Switch between open windows",
-    "Delete an item permanently"
+    "Lock the computer"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Windows + D is used to Show or hide the desktop.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1457,9 +1457,9 @@
    "id": "computer-awareness-00097",
    "question": "Which type of file uses the .bat extension?",
    "options": [
-    "Extensible markup language file",
-    "Data interchange file",
-    "Web page file",
+    "Plain text file",
+    "Animated image file",
+    "Cascading style sheet file",
     "Batch file"
    ],
    "answer": 3,
@@ -1472,12 +1472,12 @@
    "id": "computer-awareness-00098",
    "question": "Motherboard is best described as which of the following?",
    "options": [
+    "Network covering a city",
+    "Device that modulates signals for data transmission",
     "Main circuit board of a computer",
-    "Object oriented programming language",
-    "Secure version of the web transfer protocol",
-    "Program that performs a user task"
+    "Power supply unit of a computer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Motherboard — Main circuit board of a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1487,12 +1487,12 @@
    "id": "computer-awareness-00099",
    "question": "What is the purpose of the shortcut PrtScr?",
    "options": [
-    "Rename the selected item",
     "Capture the screen",
-    "Delete the previous word",
+    "Print the current document",
+    "Undo the last action",
     "Switch between open windows"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "PrtScr is used to Capture the screen.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1500,15 +1500,15 @@
   },
   {
    "id": "computer-awareness-00100",
-   "question": "Which file extension is used for a JavaScript file?",
+   "question": "Which file extension is used for a Animated image file?",
    "options": [
-    ".bat",
-    ".exe",
     ".js",
-    ".jpg"
+    ".gif",
+    ".txt",
+    ".py"
    ],
-   "answer": 2,
-   "explanation": "JavaScript file uses the extension .js.",
+   "answer": 1,
+   "explanation": "Animated image file uses the extension .gif.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1517,12 +1517,12 @@
    "id": "computer-awareness-00101",
    "question": "ROM is best described as which of the following?",
    "options": [
-    "Data storage on remote internet servers",
     "Non-volatile memory that holds firmware",
-    "System that translates domain names into IP addresses",
-    "Very fast memory close to the CPU"
+    "Universal character encoding standard",
+    "Software that manages hardware and applications",
+    "Main circuit board of a computer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ROM — Non-volatile memory that holds firmware.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1532,12 +1532,12 @@
    "id": "computer-awareness-00102",
    "question": "What is the purpose of the shortcut Ctrl + A?",
    "options": [
-    "Lock the computer",
-    "Save the current file",
     "Select all items",
-    "Capture the screen"
+    "Cut the selected item",
+    "Delete an item permanently",
+    "Redo the last undone action"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ctrl + A is used to Select all items.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1545,15 +1545,15 @@
   },
   {
    "id": "computer-awareness-00103",
-   "question": "Which file extension is used for a Plain text file?",
+   "question": "Which file extension is used for a Comma separated values file?",
    "options": [
-    ".bat",
-    ".rar",
-    ".txt",
+    ".svg",
+    ".zip",
+    ".csv",
     ".mp4"
    ],
    "answer": 2,
-   "explanation": "Plain text file uses the extension .txt.",
+   "explanation": "Comma separated values file uses the extension .csv.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1562,10 +1562,10 @@
    "id": "computer-awareness-00104",
    "question": "LAN is best described as which of the following?",
    "options": [
-    "Software that detects and removes malicious programs",
-    "Software designed to damage or intrude",
+    "Protocol for sending email",
+    "Output device that produces sound",
     "Network covering a small area",
-    "Object oriented programming language"
+    "Core suite of internet protocols"
    ],
    "answer": 2,
    "explanation": "LAN — Network covering a small area.",
@@ -1577,12 +1577,12 @@
    "id": "computer-awareness-00105",
    "question": "What is the purpose of the shortcut Ctrl + Backspace?",
    "options": [
-    "Select all items",
-    "Delete the previous word",
-    "Lock the computer",
-    "Save the current file"
+    "Close the current window",
+    "Save the current file",
+    "Delete an item permanently",
+    "Delete the previous word"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Ctrl + Backspace is used to Delete the previous word.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1592,12 +1592,12 @@
    "id": "computer-awareness-00106",
    "question": "Which file extension is used for a Python source file?",
    "options": [
+    ".txt",
     ".py",
-    ".pptx",
-    ".exe",
-    ".docx"
+    ".csv",
+    ".js"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Python source file uses the extension .py.",
    "topic": "File Extensions",
    "level": 3,
@@ -1607,12 +1607,12 @@
    "id": "computer-awareness-00107",
    "question": "Cache is best described as which of the following?",
    "options": [
+    "Device that connects devices inside a network",
     "Temporary storage for frequently used data",
-    "Input device that captures sound",
-    "When data requested is found in cache memory",
-    "Network covering a small area"
+    "Copy of data kept for recovery",
+    "Address of a resource on the internet"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Cache — Temporary storage for frequently used data.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1622,12 +1622,12 @@
    "id": "computer-awareness-00108",
    "question": "What is the purpose of the shortcut Ctrl + N?",
    "options": [
-    "Select all items",
-    "Open a new window or document",
-    "Open Task Manager",
-    "Open File Explorer"
+    "Open an existing file",
+    "Delete an item permanently",
+    "Cut the selected item",
+    "Open a new window or document"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Ctrl + N is used to Open a new window or document.",
    "topic": "Computer Shortcuts",
    "level": 2,
@@ -1635,15 +1635,15 @@
   },
   {
    "id": "computer-awareness-00109",
-   "question": "Which file extension is used for a Data interchange file?",
+   "question": "Which file extension is used for a Batch file?",
    "options": [
     ".bat",
-    ".mp3",
-    ".xml",
-    ".json"
+    ".py",
+    ".exe",
+    ".docx"
    ],
-   "answer": 3,
-   "explanation": "Data interchange file uses the extension .json.",
+   "answer": 0,
+   "explanation": "Batch file uses the extension .bat.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1652,12 +1652,12 @@
    "id": "computer-awareness-00110",
    "question": "Wi-Fi is best described as which of the following?",
    "options": [
-    "Storage device with no moving parts",
     "Wireless local area networking technology",
-    "Program that performs a user task",
-    "Device that connects devices inside a network"
+    "Disk space used as an extension of RAM",
+    "Short range wireless technology",
+    "Unique address of a device on a network"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Wi-Fi — Wireless local area networking technology.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1667,28 +1667,28 @@
    "id": "computer-awareness-00111",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Shift + Delete - Delete an item permanently",
-    "Shift + Delete - Open File Explorer",
-    "Shift + Delete - Send the selected item to the Recycle Bin",
-    "Shift + Delete - Delete the previous word"
+    "Ctrl + P - Rename the selected item",
+    "Ctrl + P - Select all items",
+    "Ctrl + P - Print the current document",
+    "Ctrl + P - Paste the clipboard content"
    ],
-   "answer": 0,
-   "explanation": "Only Shift + Delete - Delete an item permanently is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + P - Print the current document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00112",
-   "question": "Which file extension is used for a Compressed image file?",
+   "question": "Which file extension is used for a Scalable vector graphics file?",
    "options": [
-    ".py",
-    ".jpg",
-    ".xlsx",
-    ".rar"
+    ".png",
+    ".mp4",
+    ".xml",
+    ".svg"
    ],
-   "answer": 1,
-   "explanation": "Compressed image file uses the extension .jpg.",
+   "answer": 3,
+   "explanation": "Scalable vector graphics file uses the extension .svg.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1697,12 +1697,12 @@
    "id": "computer-awareness-00113",
    "question": "Spyware is best described as which of the following?",
    "options": [
-    "Malicious program that attaches to files",
-    "Devices that work as soon as they are connected",
     "Software that secretly collects information",
-    "Disk space used as an extension of RAM"
+    "Disk space used as an extension of RAM",
+    "Malware that locks files and demands payment",
+    "Pointing input device"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Spyware — Software that secretly collects information.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1712,28 +1712,28 @@
    "id": "computer-awareness-00114",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Shift + Delete - Open an existing file",
-    "Shift + Delete - Switch between open windows",
-    "Shift + Delete - Save the current file",
-    "Shift + Delete - Delete an item permanently"
+    "Ctrl + P - Send the selected item to the Recycle Bin",
+    "Ctrl + P - Show or hide the desktop",
+    "Ctrl + P - Open the security options screen",
+    "Ctrl + P - Print the current document"
    ],
    "answer": 3,
-   "explanation": "Only Shift + Delete - Delete an item permanently is correctly matched.",
+   "explanation": "Only Ctrl + P - Print the current document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00115",
-   "question": "Which file extension is used for a Image file with transparency support?",
+   "question": "Which file extension is used for a Java source file?",
    "options": [
-    ".mp4",
-    ".csv",
-    ".xlsx",
-    ".png"
+    ".java",
+    ".jpg",
+    ".exe",
+    ".csv"
    ],
-   "answer": 3,
-   "explanation": "Image file with transparency support uses the extension .png.",
+   "answer": 0,
+   "explanation": "Java source file uses the extension .java.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1742,12 +1742,12 @@
    "id": "computer-awareness-00116",
    "question": "Bit is best described as which of the following?",
    "options": [
+    "Magnetic secondary storage device",
     "Smallest unit of digital data",
-    "Software designed to damage or intrude",
-    "Program that performs a user task",
-    "Program that converts source code into machine code"
+    "Running several tasks at the same time",
+    "Universal character encoding standard"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Bit — Smallest unit of digital data.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1757,28 +1757,28 @@
    "id": "computer-awareness-00117",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + X - Open an existing file",
-    "Ctrl + X - Close the current window",
-    "Ctrl + X - Cut the selected item",
-    "Ctrl + X - Delete the previous word"
+    "F5 - Refresh the current window",
+    "F5 - Open File Explorer",
+    "F5 - Send the selected item to the Recycle Bin",
+    "F5 - Delete the previous word"
    ],
-   "answer": 2,
-   "explanation": "Only Ctrl + X - Cut the selected item is correctly matched.",
+   "answer": 0,
+   "explanation": "Only F5 - Refresh the current window is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00118",
-   "question": "Which file extension is used for a Microsoft Word document?",
+   "question": "Which file extension is used for a Microsoft PowerPoint presentation?",
    "options": [
-    ".docx",
-    ".exe",
-    ".js",
-    ".rar"
+    ".png",
+    ".json",
+    ".pptx",
+    ".xml"
    ],
-   "answer": 0,
-   "explanation": "Microsoft Word document uses the extension .docx.",
+   "answer": 2,
+   "explanation": "Microsoft PowerPoint presentation uses the extension .pptx.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1787,12 +1787,12 @@
    "id": "computer-awareness-00119",
    "question": "Computer network is best described as which of the following?",
    "options": [
-    "Object oriented programming language",
-    "Program that executes code line by line",
-    "Language that adds behaviour to web pages",
-    "Two or more connected computers"
+    "Output device that displays visuals",
+    "Software that lets the OS talk to hardware",
+    "Two or more connected computers",
+    "Small file stored by a website in the browser"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Computer network — Two or more connected computers.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1802,28 +1802,28 @@
    "id": "computer-awareness-00120",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + X - Capture the screen",
-    "Ctrl + X - Cut the selected item",
-    "Ctrl + X - Open File Explorer",
-    "Ctrl + X - Open an existing file"
+    "F5 - Open an existing file",
+    "F5 - Switch between open windows",
+    "F5 - Save the current file",
+    "F5 - Refresh the current window"
    ],
-   "answer": 1,
-   "explanation": "Only Ctrl + X - Cut the selected item is correctly matched.",
+   "answer": 3,
+   "explanation": "Only F5 - Refresh the current window is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00121",
-   "question": "Which file extension is used for a Scalable vector graphics file?",
+   "question": "Which file extension is used for a Plain text file?",
    "options": [
-    ".js",
+    ".bat",
+    ".txt",
     ".exe",
-    ".svg",
-    ".py"
+    ".json"
    ],
-   "answer": 2,
-   "explanation": "Scalable vector graphics file uses the extension .svg.",
+   "answer": 1,
+   "explanation": "Plain text file uses the extension .txt.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1832,12 +1832,12 @@
    "id": "computer-awareness-00122",
    "question": "Domain name is best described as which of the following?",
    "options": [
-    "Human readable name of a website",
-    "Restarting a computer",
-    "Program that converts assembly language to machine code",
-    "Software that manages databases"
+    "Malicious program disguised as useful software",
+    "Network covering a wide area",
+    "Language used to style web pages",
+    "Human readable name of a website"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Domain name — Human readable name of a website.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1847,28 +1847,28 @@
    "id": "computer-awareness-00123",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + C - Print the current document",
-    "Ctrl + C - Open a new window or document",
-    "Ctrl + C - Copy the selected item",
-    "Ctrl + C - Switch between open windows"
+    "F2 - Open an existing file",
+    "F2 - Close the current window",
+    "F2 - Rename the selected item",
+    "F2 - Delete the previous word"
    ],
    "answer": 2,
-   "explanation": "Only Ctrl + C - Copy the selected item is correctly matched.",
+   "explanation": "Only F2 - Rename the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00124",
-   "question": "Which file extension is used for a Executable program file?",
+   "question": "Which file extension is used for a Microsoft Word document?",
    "options": [
-    ".gif",
-    ".css",
     ".txt",
-    ".exe"
+    ".rar",
+    ".docx",
+    ".gif"
    ],
-   "answer": 3,
-   "explanation": "Executable program file uses the extension .exe.",
+   "answer": 2,
+   "explanation": "Microsoft Word document uses the extension .docx.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1877,12 +1877,12 @@
    "id": "computer-awareness-00125",
    "question": "HTML is best described as which of the following?",
    "options": [
+    "Address of a resource on the internet",
     "Language used to structure web pages",
-    "Copy of data kept for recovery",
-    "Universal character encoding standard",
-    "Running a processor above its rated speed"
+    "Protocol for sending email",
+    "Unique address of a device on a network"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "HTML — Language used to structure web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1892,28 +1892,28 @@
    "id": "computer-awareness-00126",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + C - Copy the selected item",
-    "Ctrl + C - Show or hide the desktop",
-    "Ctrl + C - Lock the computer",
-    "Ctrl + C - Print the current document"
+    "F2 - Open File Explorer",
+    "F2 - Rename the selected item",
+    "F2 - Open an existing file",
+    "F2 - Cut the selected item"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + C - Copy the selected item is correctly matched.",
+   "answer": 1,
+   "explanation": "Only F2 - Rename the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00127",
-   "question": "Which file extension is used for a Extensible markup language file?",
+   "question": "Which file extension is used for a Web page file?",
    "options": [
-    ".jpg",
-    ".xml",
-    ".py",
-    ".csv"
+    ".xlsx",
+    ".html",
+    ".json",
+    ".xml"
    ],
    "answer": 1,
-   "explanation": "Extensible markup language file uses the extension .xml.",
+   "explanation": "Web page file uses the extension .html.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -1922,12 +1922,12 @@
    "id": "computer-awareness-00128",
    "question": "Pen drive is best described as which of the following?",
    "options": [
-    "Portable USB flash storage device",
-    "Network covering a wide area",
-    "Language used to query databases",
-    "Storage device with no moving parts"
+    "Human readable name of a website",
+    "Output device that displays visuals",
+    "Disk space used as an extension of RAM",
+    "Portable USB flash storage device"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pen drive — Portable USB flash storage device.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -1937,13 +1937,13 @@
    "id": "computer-awareness-00129",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Alt + Del - Capture the screen",
-    "Ctrl + Alt + Del - Open an existing file",
-    "Ctrl + Alt + Del - Send the selected item to the Recycle Bin",
-    "Ctrl + Alt + Del - Open the security options screen"
+    "Ctrl + A - Select all items",
+    "Ctrl + A - Print the current document",
+    "Ctrl + A - Copy the selected item",
+    "Ctrl + A - Switch between open windows"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + Alt + Del - Open the security options screen is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Ctrl + A - Select all items is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -1952,12 +1952,12 @@
    "id": "computer-awareness-00130",
    "question": "Which file extension is used for a Microsoft Excel workbook?",
    "options": [
-    ".svg",
-    ".zip",
-    ".jpg",
-    ".xlsx"
+    ".xlsx",
+    ".java",
+    ".pdf",
+    ".html"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Microsoft Excel workbook uses the extension .xlsx.",
    "topic": "File Extensions",
    "level": 3,
@@ -1967,9 +1967,9 @@
    "id": "computer-awareness-00131",
    "question": "CLI is best described as which of the following?",
    "options": [
-    "Universal character encoding standard",
-    "Software that manages hardware and applications",
-    "Core part of an operating system",
+    "Pointing input device",
+    "Number system with base two",
+    "Address of a resource on the internet",
     "Interface that accepts typed commands"
    ],
    "answer": 3,
@@ -1982,28 +1982,28 @@
    "id": "computer-awareness-00132",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Alt + Del - Delete an item permanently",
-    "Ctrl + Alt + Del - Open the security options screen",
-    "Ctrl + Alt + Del - Open an existing file",
-    "Ctrl + Alt + Del - Cut the selected item"
+    "Ctrl + A - Copy the selected item",
+    "Ctrl + A - Paste the clipboard content",
+    "Ctrl + A - Show or hide the desktop",
+    "Ctrl + A - Select all items"
    ],
-   "answer": 1,
-   "explanation": "Only Ctrl + Alt + Del - Open the security options screen is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Ctrl + A - Select all items is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00133",
-   "question": "Which file extension is used for a Audio file?",
+   "question": "Which file extension is used for a JavaScript file?",
    "options": [
-    ".exe",
-    ".csv",
-    ".mp3",
-    ".png"
+    ".pdf",
+    ".jpg",
+    ".py",
+    ".js"
    ],
-   "answer": 2,
-   "explanation": "Audio file uses the extension .mp3.",
+   "answer": 3,
+   "explanation": "JavaScript file uses the extension .js.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2012,12 +2012,12 @@
    "id": "computer-awareness-00134",
    "question": "Primary key is best described as which of the following?",
    "options": [
+    "Running a processor above its rated speed",
     "Field that uniquely identifies a record",
-    "Protocol for sending email",
-    "Non-volatile memory that holds firmware",
-    "Device that forwards data between networks"
+    "Pointing input device",
+    "Diagram of the steps of an algorithm"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Primary key — Field that uniquely identifies a record.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2027,28 +2027,28 @@
    "id": "computer-awareness-00135",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + S - Save the current file",
-    "Ctrl + S - Delete the previous word",
-    "Ctrl + S - Print the current document",
-    "Ctrl + S - Show or hide the desktop"
+    "Ctrl + Z - Rename the selected item",
+    "Ctrl + Z - Undo the last action",
+    "Ctrl + Z - Capture the screen",
+    "Ctrl + Z - Close the active program"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + S - Save the current file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + Z - Undo the last action is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00136",
-   "question": "Which file extension is used for a Web page file?",
+   "question": "Which file extension is used for a Data interchange file?",
    "options": [
-    ".pdf",
-    ".html",
+    ".exe",
     ".json",
-    ".jpg"
+    ".mp4",
+    ".pdf"
    ],
    "answer": 1,
-   "explanation": "Web page file uses the extension .html.",
+   "explanation": "Data interchange file uses the extension .json.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2057,12 +2057,12 @@
    "id": "computer-awareness-00137",
    "question": "Modem is best described as which of the following?",
    "options": [
-    "Device that modulates signals for data transmission",
-    "Protocol for retrieving email",
-    "Short range wireless technology",
-    "Protocol for transferring files"
+    "Two or more connected computers",
+    "High level general purpose programming language",
+    "Process of starting a computer",
+    "Device that modulates signals for data transmission"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Modem — Device that modulates signals for data transmission.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2072,28 +2072,28 @@
    "id": "computer-awareness-00138",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + S - Save the current file",
-    "Ctrl + S - Redo the last undone action",
-    "Ctrl + S - Switch between open windows",
-    "Ctrl + S - Open the security options screen"
+    "Ctrl + Z - Delete an item permanently",
+    "Ctrl + Z - Undo the last action",
+    "Ctrl + Z - Open an existing file",
+    "Ctrl + Z - Cut the selected item"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + S - Save the current file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + Z - Undo the last action is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00139",
-   "question": "Which file extension is used for a Compressed archive file?",
+   "question": "Which file extension is used for a Audio file?",
    "options": [
-    ".xlsx",
-    ".pdf",
-    ".js",
-    ".rar"
+    ".gif",
+    ".mp3",
+    ".txt",
+    ".json"
    ],
-   "answer": 3,
-   "explanation": "Compressed archive file uses the extension .rar.",
+   "answer": 1,
+   "explanation": "Audio file uses the extension .mp3.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2102,12 +2102,12 @@
    "id": "computer-awareness-00140",
    "question": "CSS is best described as which of the following?",
    "options": [
-    "Volatile main memory used for running programs",
-    "Non-volatile memory that holds firmware",
+    "Program that performs a user task",
     "Language used to style web pages",
-    "Network covering a wide area"
+    "Two or more connected computers",
+    "Program that converts assembly language to machine code"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "CSS — Language used to style web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2117,28 +2117,28 @@
    "id": "computer-awareness-00141",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Shift + Esc - Switch between open windows",
-    "Ctrl + Shift + Esc - Close the active program",
-    "Ctrl + Shift + Esc - Open Task Manager",
-    "Ctrl + Shift + Esc - Redo the last undone action"
+    "Delete - Send the selected item to the Recycle Bin",
+    "Delete - Delete the previous word",
+    "Delete - Print the current document",
+    "Delete - Show or hide the desktop"
    ],
-   "answer": 2,
-   "explanation": "Only Ctrl + Shift + Esc - Open Task Manager is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Delete - Send the selected item to the Recycle Bin is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00142",
-   "question": "Which file extension is used for a Cascading style sheet file?",
+   "question": "Which file extension is used for a Compressed archive file?",
    "options": [
-    ".jpg",
-    ".xml",
-    ".css",
-    ".mp3"
+    ".docx",
+    ".gif",
+    ".rar",
+    ".csv"
    ],
    "answer": 2,
-   "explanation": "Cascading style sheet file uses the extension .css.",
+   "explanation": "Compressed archive file uses the extension .rar.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2147,10 +2147,10 @@
    "id": "computer-awareness-00143",
    "question": "Byte is best described as which of the following?",
    "options": [
-    "Protocol for sending email",
-    "Program that converts assembly language to machine code",
+    "Output device that prints large technical drawings",
+    "Small file stored by a website in the browser",
     "Eight bits of digital data",
-    "Disk space used as an extension of RAM"
+    "Software that detects and removes malicious programs"
    ],
    "answer": 2,
    "explanation": "Byte — Eight bits of digital data.",
@@ -2162,28 +2162,28 @@
    "id": "computer-awareness-00144",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Shift + Esc - Rename the selected item",
-    "Ctrl + Shift + Esc - Close the current window",
-    "Ctrl + Shift + Esc - Copy the selected item",
-    "Ctrl + Shift + Esc - Open Task Manager"
+    "Delete - Send the selected item to the Recycle Bin",
+    "Delete - Redo the last undone action",
+    "Delete - Switch between open windows",
+    "Delete - Open the security options screen"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + Shift + Esc - Open Task Manager is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Delete - Send the selected item to the Recycle Bin is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00145",
-   "question": "Which file extension is used for a Java source file?",
+   "question": "Which file extension is used for a Compressed image file?",
    "options": [
     ".bat",
-    ".java",
-    ".mp3",
-    ".py"
+    ".pptx",
+    ".jpg",
+    ".pdf"
    ],
-   "answer": 1,
-   "explanation": "Java source file uses the extension .java.",
+   "answer": 2,
+   "explanation": "Compressed image file uses the extension .jpg.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2192,9 +2192,9 @@
    "id": "computer-awareness-00146",
    "question": "Switch is best described as which of the following?",
    "options": [
-    "Language used to structure web pages",
-    "Protocol for transferring files",
-    "Human readable name of a website",
+    "Number system with base two",
+    "Universal character encoding standard",
+    "Firmware that starts the computer",
     "Device that connects devices inside a network"
    ],
    "answer": 3,
@@ -2207,13 +2207,13 @@
    "id": "computer-awareness-00147",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "PrtScr - Close the current window",
-    "PrtScr - Capture the screen",
-    "PrtScr - Print the current document",
-    "PrtScr - Copy the selected item"
+    "Alt + F4 - Redo the last undone action",
+    "Alt + F4 - Close the active program",
+    "Alt + F4 - Switch between open windows",
+    "Alt + F4 - Save the current file"
    ],
    "answer": 1,
-   "explanation": "Only PrtScr - Capture the screen is correctly matched.",
+   "explanation": "Only Alt + F4 - Close the active program is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2223,9 +2223,9 @@
    "question": "Which file extension is used for a Video file?",
    "options": [
     ".mp4",
-    ".jpg",
-    ".gif",
-    ".java"
+    ".exe",
+    ".bat",
+    ".xml"
    ],
    "answer": 0,
    "explanation": "Video file uses the extension .mp4.",
@@ -2237,12 +2237,12 @@
    "id": "computer-awareness-00149",
    "question": "SMTP is best described as which of the following?",
    "options": [
-    "Number system with base two",
     "Protocol for sending email",
-    "Human readable name of a website",
-    "Network covering a small area"
+    "Magnetic secondary storage device",
+    "Procedural programming language",
+    "Software whose source code is freely available"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "SMTP — Protocol for sending email.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2252,28 +2252,28 @@
    "id": "computer-awareness-00150",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "PrtScr - Open Task Manager",
-    "PrtScr - Capture the screen",
-    "PrtScr - Redo the last undone action",
-    "PrtScr - Paste the clipboard content"
+    "Alt + F4 - Close the active program",
+    "Alt + F4 - Select all items",
+    "Alt + F4 - Copy the selected item",
+    "Alt + F4 - Close the current window"
    ],
-   "answer": 1,
-   "explanation": "Only PrtScr - Capture the screen is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Alt + F4 - Close the active program is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00151",
-   "question": "Which file extension is used for a Portable Document Format file?",
+   "question": "Which file extension is used for a Cascading style sheet file?",
    "options": [
-    ".xml",
-    ".pdf",
-    ".rar",
-    ".py"
+    ".xlsx",
+    ".java",
+    ".css",
+    ".mp4"
    ],
-   "answer": 1,
-   "explanation": "Portable Document Format file uses the extension .pdf.",
+   "answer": 2,
+   "explanation": "Cascading style sheet file uses the extension .css.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2282,10 +2282,10 @@
    "id": "computer-awareness-00152",
    "question": "Hard disk is best described as which of the following?",
    "options": [
-    "Software that manages hardware and applications",
-    "Security system that filters network traffic",
+    "Input device used for typing",
+    "Copy of data kept for recovery",
     "Magnetic secondary storage device",
-    "Program that converts source code into machine code"
+    "Wireless local area networking technology"
    ],
    "answer": 2,
    "explanation": "Hard disk — Magnetic secondary storage device.",
@@ -2297,28 +2297,28 @@
    "id": "computer-awareness-00153",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + D - Show or hide the desktop",
-    "Windows + D - Undo the last action",
-    "Windows + D - Find text in a document",
-    "Windows + D - Send the selected item to the Recycle Bin"
+    "Ctrl + S - Copy the selected item",
+    "Ctrl + S - Save the current file",
+    "Ctrl + S - Redo the last undone action",
+    "Ctrl + S - Print the current document"
    ],
-   "answer": 0,
-   "explanation": "Only Windows + D - Show or hide the desktop is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + S - Save the current file is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00154",
-   "question": "Which file extension is used for a Microsoft PowerPoint presentation?",
+   "question": "Which file extension is used for a Image file with transparency support?",
    "options": [
-    ".pdf",
-    ".pptx",
-    ".css",
-    ".py"
+    ".zip",
+    ".txt",
+    ".docx",
+    ".png"
    ],
-   "answer": 1,
-   "explanation": "Microsoft PowerPoint presentation uses the extension .pptx.",
+   "answer": 3,
+   "explanation": "Image file with transparency support uses the extension .png.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2327,12 +2327,12 @@
    "id": "computer-awareness-00155",
    "question": "Encryption is best described as which of the following?",
    "options": [
-    "Data storage on remote internet servers",
-    "Malware that locks files and demands payment",
-    "Process of converting data into unreadable form",
-    "Language used to structure web pages"
+    "Very fast memory close to the CPU",
+    "Step by step method to solve a problem",
+    "Two or more connected computers",
+    "Process of converting data into unreadable form"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Encryption — Process of converting data into unreadable form.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2342,28 +2342,28 @@
    "id": "computer-awareness-00156",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + D - Open an existing file",
-    "Windows + D - Show or hide the desktop",
-    "Windows + D - Refresh the current window",
-    "Windows + D - Capture the screen"
+    "Ctrl + S - Open Task Manager",
+    "Ctrl + S - Save the current file",
+    "Ctrl + S - Redo the last undone action",
+    "Ctrl + S - Paste the clipboard content"
    ],
    "answer": 1,
-   "explanation": "Only Windows + D - Show or hide the desktop is correctly matched.",
+   "explanation": "Only Ctrl + S - Save the current file is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00157",
-   "question": "Which file extension is used for a Comma separated values file?",
+   "question": "Which file extension is used for a Compressed archive file?",
    "options": [
-    ".html",
-    ".csv",
-    ".xml",
-    ".txt"
+    ".zip",
+    ".jpg",
+    ".json",
+    ".bat"
    ],
-   "answer": 1,
-   "explanation": "Comma separated values file uses the extension .csv.",
+   "answer": 0,
+   "explanation": "Compressed archive file uses the extension .zip.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2372,12 +2372,12 @@
    "id": "computer-awareness-00158",
    "question": "Overclocking is best described as which of the following?",
    "options": [
-    "Very fast memory close to the CPU",
     "Running a processor above its rated speed",
-    "Processor that handles graphics and images",
-    "Human readable name of a website"
+    "Program that executes code line by line",
+    "The processing unit that executes instructions",
+    "Restarting a computer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Overclocking — Running a processor above its rated speed.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2387,28 +2387,28 @@
    "id": "computer-awareness-00159",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Y - Undo the last action",
-    "Ctrl + Y - Send the selected item to the Recycle Bin",
-    "Ctrl + Y - Redo the last undone action",
-    "Ctrl + Y - Close the current window"
+    "Ctrl + Backspace - Delete the previous word",
+    "Ctrl + Backspace - Undo the last action",
+    "Ctrl + Backspace - Find text in a document",
+    "Ctrl + Backspace - Send the selected item to the Recycle Bin"
    ],
-   "answer": 2,
-   "explanation": "Only Ctrl + Y - Redo the last undone action is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Ctrl + Backspace - Delete the previous word is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00160",
-   "question": "Which file extension is used for a Batch file?",
+   "question": "Which file extension is used for a Portable Document Format file?",
    "options": [
-    ".svg",
-    ".bat",
-    ".txt",
-    ".json"
+    ".html",
+    ".zip",
+    ".py",
+    ".pdf"
    ],
-   "answer": 1,
-   "explanation": "Batch file uses the extension .bat.",
+   "answer": 3,
+   "explanation": "Portable Document Format file uses the extension .pdf.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2417,9 +2417,9 @@
    "id": "computer-awareness-00161",
    "question": "Trojan horse is best described as which of the following?",
    "options": [
-    "Software that detects and removes malicious programs",
-    "Short range wireless technology",
-    "Number system with base sixteen",
+    "Software that secretly collects information",
+    "Protocol used to transfer web pages",
+    "The processing unit that executes instructions",
     "Malicious program disguised as useful software"
    ],
    "answer": 3,
@@ -2432,28 +2432,28 @@
    "id": "computer-awareness-00162",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Y - Redo the last undone action",
-    "Ctrl + Y - Open an existing file",
-    "Ctrl + Y - Show or hide the desktop",
-    "Ctrl + Y - Copy the selected item"
+    "Ctrl + Backspace - Open an existing file",
+    "Ctrl + Backspace - Delete the previous word",
+    "Ctrl + Backspace - Refresh the current window",
+    "Ctrl + Backspace - Capture the screen"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + Y - Redo the last undone action is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + Backspace - Delete the previous word is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00163",
-   "question": "Which file extension is used for a Compressed archive file?",
+   "question": "Which file extension is used for a Extensible markup language file?",
    "options": [
-    ".csv",
+    ".xml",
+    ".js",
     ".zip",
-    ".css",
-    ".mp4"
+    ".csv"
    ],
-   "answer": 1,
-   "explanation": "Compressed archive file uses the extension .zip.",
+   "answer": 0,
+   "explanation": "Extensible markup language file uses the extension .xml.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2462,12 +2462,12 @@
    "id": "computer-awareness-00164",
    "question": "HTTPS is best described as which of the following?",
    "options": [
+    "Human readable name of a website",
+    "Delivery of computing services over the internet",
     "Secure version of the web transfer protocol",
-    "Program that converts assembly language to machine code",
-    "Two or more connected computers",
-    "Using more than one processor at a time"
+    "Number system with base two"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "HTTPS — Secure version of the web transfer protocol.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2477,28 +2477,28 @@
    "id": "computer-awareness-00165",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + P - Delete the previous word",
-    "Ctrl + P - Print the current document",
-    "Ctrl + P - Cut the selected item",
-    "Ctrl + P - Refresh the current window"
+    "Ctrl + V - Undo the last action",
+    "Ctrl + V - Send the selected item to the Recycle Bin",
+    "Ctrl + V - Paste the clipboard content",
+    "Ctrl + V - Close the current window"
    ],
-   "answer": 1,
-   "explanation": "Only Ctrl + P - Print the current document is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + V - Paste the clipboard content is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "computer-awareness-00166",
-   "question": "Which file extension is used for a Animated image file?",
+   "question": "Which file extension is used for a Executable program file?",
    "options": [
-    ".gif",
-    ".pptx",
+    ".xlsx",
+    ".mp4",
     ".html",
-    ".svg"
+    ".exe"
    ],
-   "answer": 0,
-   "explanation": "Animated image file uses the extension .gif.",
+   "answer": 3,
+   "explanation": "Executable program file uses the extension .exe.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2507,12 +2507,12 @@
    "id": "computer-awareness-00167",
    "question": "Python is best described as which of the following?",
    "options": [
+    "Main circuit board of a computer",
+    "Program that executes code line by line",
     "High level general purpose programming language",
-    "Program that performs a user task",
-    "Security system that filters network traffic",
-    "Protocol for retrieving email"
+    "Number system with base sixteen"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Python — High level general purpose programming language.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2522,13 +2522,13 @@
    "id": "computer-awareness-00168",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + P - Undo the last action",
-    "Ctrl + P - Lock the computer",
-    "Ctrl + P - Print the current document",
-    "Ctrl + P - Open the security options screen"
+    "Ctrl + V - Paste the clipboard content",
+    "Ctrl + V - Open an existing file",
+    "Ctrl + V - Show or hide the desktop",
+    "Ctrl + V - Copy the selected item"
    ],
-   "answer": 2,
-   "explanation": "Only Ctrl + P - Print the current document is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Ctrl + V - Paste the clipboard content is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2537,13 +2537,13 @@
    "id": "computer-awareness-00169",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".json - Data interchange file",
-    ".json - Cascading style sheet file",
-    ".json - Extensible markup language file",
-    ".json - Plain text file"
+    ".rar - Compressed image file",
+    ".rar - Portable Document Format file",
+    ".rar - JavaScript file",
+    ".rar - Compressed archive file"
    ],
-   "answer": 0,
-   "explanation": "Only .json - Data interchange file is correctly matched.",
+   "answer": 3,
+   "explanation": "Only .rar - Compressed archive file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2552,12 +2552,12 @@
    "id": "computer-awareness-00170",
    "question": "SQL is best described as which of the following?",
    "options": [
-    "Language used to query databases",
-    "Program that executes code line by line",
-    "Output device that prints large technical drawings",
-    "Power supply unit of a computer"
+    "L1, L2 and L3 are cache levels",
+    "Program that converts assembly language to machine code",
+    "Magnetic secondary storage device",
+    "Language used to query databases"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "SQL — Language used to query databases.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2567,13 +2567,13 @@
    "id": "computer-awareness-00171",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alt + F4 - Delete an item permanently",
-    "Alt + F4 - Close the active program",
-    "Alt + F4 - Rename the selected item",
-    "Alt + F4 - Open the security options screen"
+    "Ctrl + W - Delete the previous word",
+    "Ctrl + W - Close the current window",
+    "Ctrl + W - Cut the selected item",
+    "Ctrl + W - Refresh the current window"
    ],
    "answer": 1,
-   "explanation": "Only Alt + F4 - Close the active program is correctly matched.",
+   "explanation": "Only Ctrl + W - Close the current window is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2582,13 +2582,13 @@
    "id": "computer-awareness-00172",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".json - Compressed archive file",
-    ".json - Compressed image file",
-    ".json - Data interchange file",
-    ".json - Comma separated values file"
+    ".rar - Java source file",
+    ".rar - Cascading style sheet file",
+    ".rar - Microsoft Excel workbook",
+    ".rar - Compressed archive file"
    ],
-   "answer": 2,
-   "explanation": "Only .json - Data interchange file is correctly matched.",
+   "answer": 3,
+   "explanation": "Only .rar - Compressed archive file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2597,12 +2597,12 @@
    "id": "computer-awareness-00173",
    "question": "Device driver is best described as which of the following?",
    "options": [
-    "Output device that produces sound",
-    "Protocol used to transfer web pages",
-    "Disk space used as an extension of RAM",
-    "Software that lets the OS talk to hardware"
+    "Software that lets the OS talk to hardware",
+    "Secure version of the web transfer protocol",
+    "Network covering a wide area",
+    "Field that uniquely identifies a record"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Device driver — Software that lets the OS talk to hardware.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2612,13 +2612,13 @@
    "id": "computer-awareness-00174",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alt + F4 - Lock the computer",
-    "Alt + F4 - Send the selected item to the Recycle Bin",
-    "Alt + F4 - Find text in a document",
-    "Alt + F4 - Close the active program"
+    "Ctrl + W - Lock the computer",
+    "Ctrl + W - Print the current document",
+    "Ctrl + W - Close the current window",
+    "Ctrl + W - Open the security options screen"
    ],
-   "answer": 3,
-   "explanation": "Only Alt + F4 - Close the active program is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + W - Close the current window is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2627,13 +2627,13 @@
    "id": "computer-awareness-00175",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".gif - Video file",
-    ".gif - Microsoft Excel workbook",
-    ".gif - Animated image file",
-    ".gif - Compressed archive file"
+    ".js - Executable program file",
+    ".js - Plain text file",
+    ".js - Audio file",
+    ".js - JavaScript file"
    ],
-   "answer": 2,
-   "explanation": "Only .gif - Animated image file is correctly matched.",
+   "answer": 3,
+   "explanation": "Only .js - JavaScript file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2642,12 +2642,12 @@
    "id": "computer-awareness-00176",
    "question": "Flowchart is best described as which of the following?",
    "options": [
+    "Network covering a wide area",
     "Diagram of the steps of an algorithm",
-    "Input device that converts paper documents to digital form",
-    "Device that modulates signals for data transmission",
-    "Input device that captures sound"
+    "Portable USB flash storage device",
+    "Software that manages databases"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Flowchart — Diagram of the steps of an algorithm.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2657,13 +2657,13 @@
    "id": "computer-awareness-00177",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + W - Open Task Manager",
-    "Ctrl + W - Paste the clipboard content",
-    "Ctrl + W - Open File Explorer",
-    "Ctrl + W - Close the current window"
+    "Ctrl + X - Delete an item permanently",
+    "Ctrl + X - Cut the selected item",
+    "Ctrl + X - Open the security options screen",
+    "Ctrl + X - Rename the selected item"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + W - Close the current window is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + X - Cut the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2672,13 +2672,13 @@
    "id": "computer-awareness-00178",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".gif - Animated image file",
-    ".gif - Audio file",
-    ".gif - Data interchange file",
-    ".gif - Executable program file"
+    ".js - Scalable vector graphics file",
+    ".js - Audio file",
+    ".js - JavaScript file",
+    ".js - Microsoft PowerPoint presentation"
    ],
-   "answer": 0,
-   "explanation": "Only .gif - Animated image file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .js - JavaScript file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2687,12 +2687,12 @@
    "id": "computer-awareness-00179",
    "question": "Search engine is best described as which of the following?",
    "options": [
-    "Software whose source code is freely available",
-    "Processor that handles graphics and images",
     "Tool that finds information on the web",
-    "Device that forwards data between networks"
+    "Input device used for typing",
+    "Amount of data a connection can carry",
+    "Program that maintains and optimises the system"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Search engine — Tool that finds information on the web.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2702,13 +2702,13 @@
    "id": "computer-awareness-00180",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + W - Close the current window",
-    "Ctrl + W - Undo the last action",
-    "Ctrl + W - Open a new window or document",
-    "Ctrl + W - Show or hide the desktop"
+    "Ctrl + X - Lock the computer",
+    "Ctrl + X - Send the selected item to the Recycle Bin",
+    "Ctrl + X - Find text in a document",
+    "Ctrl + X - Cut the selected item"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + W - Close the current window is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Ctrl + X - Cut the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2717,13 +2717,13 @@
    "id": "computer-awareness-00181",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".exe - Plain text file",
-    ".exe - Executable program file",
-    ".exe - Comma separated values file",
-    ".exe - Python source file"
+    ".zip - Cascading style sheet file",
+    ".zip - Compressed archive file",
+    ".zip - Compressed image file",
+    ".zip - Extensible markup language file"
    ],
    "answer": 1,
-   "explanation": "Only .exe - Executable program file is correctly matched.",
+   "explanation": "Only .zip - Compressed archive file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2732,12 +2732,12 @@
    "id": "computer-awareness-00182",
    "question": "Monitor is best described as which of the following?",
    "options": [
-    "Network covering a wide area",
-    "Field that uniquely identifies a record",
+    "L1, L2 and L3 are cache levels",
     "Output device that displays visuals",
-    "Two or more connected computers"
+    "Address of a resource on the internet",
+    "Non-volatile memory that holds firmware"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Monitor — Output device that displays visuals.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2747,13 +2747,13 @@
    "id": "computer-awareness-00183",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + N - Save the current file",
-    "Ctrl + N - Open an existing file",
-    "Ctrl + N - Send the selected item to the Recycle Bin",
-    "Ctrl + N - Open a new window or document"
+    "Windows + D - Open Task Manager",
+    "Windows + D - Paste the clipboard content",
+    "Windows + D - Open File Explorer",
+    "Windows + D - Show or hide the desktop"
    ],
    "answer": 3,
-   "explanation": "Only Ctrl + N - Open a new window or document is correctly matched.",
+   "explanation": "Only Windows + D - Show or hide the desktop is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2762,13 +2762,13 @@
    "id": "computer-awareness-00184",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".exe - Microsoft PowerPoint presentation",
-    ".exe - Executable program file",
-    ".exe - Plain text file",
-    ".exe - Compressed archive file"
+    ".zip - Cascading style sheet file",
+    ".zip - Compressed archive file",
+    ".zip - Plain text file",
+    ".zip - Portable Document Format file"
    ],
    "answer": 1,
-   "explanation": "Only .exe - Executable program file is correctly matched.",
+   "explanation": "Only .zip - Compressed archive file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2777,12 +2777,12 @@
    "id": "computer-awareness-00185",
    "question": "Hexadecimal is best described as which of the following?",
    "options": [
-    "Informal description of a program",
+    "Software that manages hardware and applications",
+    "Storage device with no moving parts",
     "Number system with base sixteen",
-    "Object oriented programming language",
-    "Language that adds behaviour to web pages"
+    "Very fast memory close to the CPU"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Hexadecimal — Number system with base sixteen.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2792,13 +2792,13 @@
    "id": "computer-awareness-00186",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + N - Print the current document",
-    "Ctrl + N - Delete an item permanently",
-    "Ctrl + N - Copy the selected item",
-    "Ctrl + N - Open a new window or document"
+    "Windows + D - Open a new window or document",
+    "Windows + D - Show or hide the desktop",
+    "Windows + D - Rename the selected item",
+    "Windows + D - Undo the last action"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + N - Open a new window or document is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Windows + D - Show or hide the desktop is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2807,13 +2807,13 @@
    "id": "computer-awareness-00187",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".bat - Batch file",
-    ".bat - Extensible markup language file",
-    ".bat - Microsoft Word document",
-    ".bat - JavaScript file"
+    ".java - Compressed archive file",
+    ".java - Java source file",
+    ".java - Cascading style sheet file",
+    ".java - Video file"
    ],
-   "answer": 0,
-   "explanation": "Only .bat - Batch file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .java - Java source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2822,9 +2822,9 @@
    "id": "computer-awareness-00188",
    "question": "RAM is best described as which of the following?",
    "options": [
-    "Protocol for transferring files",
-    "Pointing input device",
-    "Number system with base sixteen",
+    "Network covering a city",
+    "Protocol for sending email",
+    "Input device that converts paper documents to digital form",
     "Volatile main memory used for running programs"
    ],
    "answer": 3,
@@ -2837,13 +2837,13 @@
    "id": "computer-awareness-00189",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + O - Close the active program",
-    "Ctrl + O - Open the security options screen",
-    "Ctrl + O - Rename the selected item",
-    "Ctrl + O - Open an existing file"
+    "Windows + E - Open an existing file",
+    "Windows + E - Send the selected item to the Recycle Bin",
+    "Windows + E - Open File Explorer",
+    "Windows + E - Close the active program"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + O - Open an existing file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Windows + E - Open File Explorer is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2852,13 +2852,13 @@
    "id": "computer-awareness-00190",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".bat - Compressed image file",
-    ".bat - Microsoft PowerPoint presentation",
-    ".bat - Batch file",
-    ".bat - Extensible markup language file"
+    ".java - Portable Document Format file",
+    ".java - Java source file",
+    ".java - Microsoft Excel workbook",
+    ".java - Compressed archive file"
    ],
-   "answer": 2,
-   "explanation": "Only .bat - Batch file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .java - Java source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2867,12 +2867,12 @@
    "id": "computer-awareness-00191",
    "question": "CPU is best described as which of the following?",
    "options": [
-    "Malicious program that spreads on its own",
-    "Universal character encoding standard",
-    "Procedural programming language",
-    "The processing unit that executes instructions"
+    "Program that performs a user task",
+    "Core part of an operating system",
+    "The processing unit that executes instructions",
+    "Data storage on remote internet servers"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "CPU — The processing unit that executes instructions.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2882,13 +2882,13 @@
    "id": "computer-awareness-00192",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + O - Open File Explorer",
-    "Ctrl + O - Refresh the current window",
-    "Ctrl + O - Undo the last action",
-    "Ctrl + O - Open an existing file"
+    "Windows + E - Copy the selected item",
+    "Windows + E - Lock the computer",
+    "Windows + E - Save the current file",
+    "Windows + E - Open File Explorer"
    ],
    "answer": 3,
-   "explanation": "Only Ctrl + O - Open an existing file is correctly matched.",
+   "explanation": "Only Windows + E - Open File Explorer is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2897,13 +2897,13 @@
    "id": "computer-awareness-00193",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".svg - Plain text file",
-    ".svg - Compressed archive file",
-    ".svg - Scalable vector graphics file",
-    ".svg - Compressed image file"
+    ".exe - Audio file",
+    ".exe - Microsoft Word document",
+    ".exe - Executable program file",
+    ".exe - Image file with transparency support"
    ],
    "answer": 2,
-   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
+   "explanation": "Only .exe - Executable program file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2912,10 +2912,10 @@
    "id": "computer-awareness-00194",
    "question": "ASCII is best described as which of the following?",
    "options": [
-    "Object oriented programming language",
-    "Running several tasks at the same time",
+    "Software designed to damage or intrude",
+    "Output device that produces hard copies",
     "Standard code for representing characters",
-    "Diagram of the steps of an algorithm"
+    "The processing unit that executes instructions"
    ],
    "answer": 2,
    "explanation": "ASCII — Standard code for representing characters.",
@@ -2927,13 +2927,13 @@
    "id": "computer-awareness-00195",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Z - Refresh the current window",
-    "Ctrl + Z - Print the current document",
-    "Ctrl + Z - Undo the last action",
-    "Ctrl + Z - Open a new window or document"
+    "Ctrl + Y - Refresh the current window",
+    "Ctrl + Y - Redo the last undone action",
+    "Ctrl + Y - Open an existing file",
+    "Ctrl + Y - Cut the selected item"
    ],
-   "answer": 2,
-   "explanation": "Only Ctrl + Z - Undo the last action is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + Y - Redo the last undone action is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2942,13 +2942,13 @@
    "id": "computer-awareness-00196",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".svg - Image file with transparency support",
-    ".svg - Data interchange file",
-    ".svg - Audio file",
-    ".svg - Scalable vector graphics file"
+    ".exe - Compressed archive file",
+    ".exe - Java source file",
+    ".exe - Scalable vector graphics file",
+    ".exe - Executable program file"
    ],
    "answer": 3,
-   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
+   "explanation": "Only .exe - Executable program file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2957,12 +2957,12 @@
    "id": "computer-awareness-00197",
    "question": "Assembler is best described as which of the following?",
    "options": [
-    "Network covering a city",
-    "Organised collection of data",
-    "Program that converts assembly language to machine code",
-    "Program that executes code line by line"
+    "Unique address of a device on a network",
+    "Malicious program disguised as useful software",
+    "Malicious program that attaches to files",
+    "Program that converts assembly language to machine code"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Assembler — Program that converts assembly language to machine code.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -2972,13 +2972,13 @@
    "id": "computer-awareness-00198",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Z - Open the security options screen",
-    "Ctrl + Z - Open a new window or document",
-    "Ctrl + Z - Close the current window",
-    "Ctrl + Z - Undo the last action"
+    "Ctrl + Y - Capture the screen",
+    "Ctrl + Y - Redo the last undone action",
+    "Ctrl + Y - Delete the previous word",
+    "Ctrl + Y - Open the security options screen"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + Z - Undo the last action is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + Y - Redo the last undone action is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2987,13 +2987,13 @@
    "id": "computer-awareness-00199",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".css - Data interchange file",
-    ".css - Java source file",
-    ".css - Microsoft PowerPoint presentation",
-    ".css - Cascading style sheet file"
+    ".xml - Portable Document Format file",
+    ".xml - Extensible markup language file",
+    ".xml - Microsoft PowerPoint presentation",
+    ".xml - Python source file"
    ],
-   "answer": 3,
-   "explanation": "Only .css - Cascading style sheet file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3002,12 +3002,12 @@
    "id": "computer-awareness-00200",
    "question": "POP3 is best described as which of the following?",
    "options": [
-    "Language used to style web pages",
-    "Volatile main memory used for running programs",
-    "Two or more connected computers",
-    "Protocol for retrieving email"
+    "Protocol for retrieving email",
+    "Processor that handles graphics and images",
+    "Software that manages databases",
+    "Device that modulates signals for data transmission"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "POP3 — Protocol for retrieving email.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3017,13 +3017,13 @@
    "id": "computer-awareness-00201",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + E - Open File Explorer",
-    "Windows + E - Capture the screen",
-    "Windows + E - Close the current window",
-    "Windows + E - Paste the clipboard content"
+    "Alt + Tab - Switch between open windows",
+    "Alt + Tab - Capture the screen",
+    "Alt + Tab - Undo the last action",
+    "Alt + Tab - Cut the selected item"
    ],
    "answer": 0,
-   "explanation": "Only Windows + E - Open File Explorer is correctly matched.",
+   "explanation": "Only Alt + Tab - Switch between open windows is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3032,13 +3032,13 @@
    "id": "computer-awareness-00202",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".css - Animated image file",
-    ".css - Batch file",
-    ".css - Web page file",
-    ".css - Cascading style sheet file"
+    ".xml - Microsoft Word document",
+    ".xml - Extensible markup language file",
+    ".xml - Image file with transparency support",
+    ".xml - Cascading style sheet file"
    ],
-   "answer": 3,
-   "explanation": "Only .css - Cascading style sheet file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3047,12 +3047,12 @@
    "id": "computer-awareness-00203",
    "question": "Scanner is best described as which of the following?",
    "options": [
+    "Process of converting data into unreadable form",
     "Input device that converts paper documents to digital form",
-    "Device that forwards data between networks",
-    "L1, L2 and L3 are cache levels",
-    "System that translates domain names into IP addresses"
+    "Interface that uses icons and windows",
+    "Firmware that starts the computer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Scanner — Input device that converts paper documents to digital form.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3062,13 +3062,13 @@
    "id": "computer-awareness-00204",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + E - Send the selected item to the Recycle Bin",
-    "Windows + E - Open an existing file",
-    "Windows + E - Open File Explorer",
-    "Windows + E - Print the current document"
+    "Alt + Tab - Save the current file",
+    "Alt + Tab - Open the security options screen",
+    "Alt + Tab - Find text in a document",
+    "Alt + Tab - Switch between open windows"
    ],
-   "answer": 2,
-   "explanation": "Only Windows + E - Open File Explorer is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Alt + Tab - Switch between open windows is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3077,13 +3077,13 @@
    "id": "computer-awareness-00205",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".rar - Web page file",
-    ".rar - Executable program file",
-    ".rar - Compressed archive file",
-    ".rar - Audio file"
+    ".txt - Extensible markup language file",
+    ".txt - Plain text file",
+    ".txt - Comma separated values file",
+    ".txt - Batch file"
    ],
-   "answer": 2,
-   "explanation": "Only .rar - Compressed archive file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .txt - Plain text file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3093,9 +3093,9 @@
    "question": "Operating system is best described as which of the following?",
    "options": [
     "Software that manages hardware and applications",
-    "Restarting a computer",
-    "Output device that produces hard copies",
-    "Software that secretly collects information"
+    "Temporary storage for frequently used data",
+    "Input device that converts paper documents to digital form",
+    "Network covering a city"
    ],
    "answer": 0,
    "explanation": "Operating system — Software that manages hardware and applications.",
@@ -3107,13 +3107,13 @@
    "id": "computer-awareness-00207",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Delete - Show or hide the desktop",
-    "Delete - Open the security options screen",
-    "Delete - Send the selected item to the Recycle Bin",
-    "Delete - Find text in a document"
+    "PrtScr - Open a new window or document",
+    "PrtScr - Send the selected item to the Recycle Bin",
+    "PrtScr - Capture the screen",
+    "PrtScr - Find text in a document"
    ],
    "answer": 2,
-   "explanation": "Only Delete - Send the selected item to the Recycle Bin is correctly matched.",
+   "explanation": "Only PrtScr - Capture the screen is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3122,13 +3122,13 @@
    "id": "computer-awareness-00208",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".rar - Microsoft Word document",
-    ".rar - JavaScript file",
-    ".rar - Compressed archive file",
-    ".rar - Compressed image file"
+    ".txt - Web page file",
+    ".txt - Plain text file",
+    ".txt - Portable Document Format file",
+    ".txt - Microsoft PowerPoint presentation"
    ],
-   "answer": 2,
-   "explanation": "Only .rar - Compressed archive file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .txt - Plain text file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3137,12 +3137,12 @@
    "id": "computer-awareness-00209",
    "question": "Firmware is best described as which of the following?",
    "options": [
-    "Protocol used to transfer web pages",
+    "Protocol for transferring files",
+    "Interface that accepts typed commands",
     "Software stored permanently on a hardware chip",
-    "Pointing input device",
-    "Running several tasks at the same time"
+    "Short range wireless technology"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Firmware — Software stored permanently on a hardware chip.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3152,13 +3152,13 @@
    "id": "computer-awareness-00210",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Delete - Copy the selected item",
-    "Delete - Open the security options screen",
-    "Delete - Send the selected item to the Recycle Bin",
-    "Delete - Cut the selected item"
+    "PrtScr - Send the selected item to the Recycle Bin",
+    "PrtScr - Capture the screen",
+    "PrtScr - Switch between open windows",
+    "PrtScr - Open Task Manager"
    ],
-   "answer": 2,
-   "explanation": "Only Delete - Send the selected item to the Recycle Bin is correctly matched.",
+   "answer": 1,
+   "explanation": "Only PrtScr - Capture the screen is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3167,13 +3167,13 @@
    "id": "computer-awareness-00211",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".mp3 - Audio file",
-    ".mp3 - Comma separated values file",
-    ".mp3 - Cascading style sheet file",
-    ".mp3 - Batch file"
+    ".json - Cascading style sheet file",
+    ".json - Data interchange file",
+    ".json - Image file with transparency support",
+    ".json - Animated image file"
    ],
-   "answer": 0,
-   "explanation": "Only .mp3 - Audio file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .json - Data interchange file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3182,12 +3182,12 @@
    "id": "computer-awareness-00212",
    "question": "Malware is best described as which of the following?",
    "options": [
-    "Device that connects devices inside a network",
-    "Unique address of a device on a network",
-    "Software used to view web pages",
-    "Software designed to damage or intrude"
+    "Software designed to damage or intrude",
+    "Input device that captures video",
+    "Software that manages databases",
+    "Portable USB flash storage device"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Malware — Software designed to damage or intrude.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3197,13 +3197,13 @@
    "id": "computer-awareness-00213",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "F5 - Save the current file",
-    "F5 - Refresh the current window",
-    "F5 - Rename the selected item",
-    "F5 - Open the security options screen"
+    "Ctrl + O - Open Task Manager",
+    "Ctrl + O - Close the active program",
+    "Ctrl + O - Open an existing file",
+    "Ctrl + O - Open the security options screen"
    ],
-   "answer": 1,
-   "explanation": "Only F5 - Refresh the current window is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + O - Open an existing file is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3212,13 +3212,13 @@
    "id": "computer-awareness-00214",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".mp3 - Portable Document Format file",
-    ".mp3 - Audio file",
-    ".mp3 - Compressed archive file",
-    ".mp3 - Java source file"
+    ".json - Java source file",
+    ".json - Python source file",
+    ".json - Comma separated values file",
+    ".json - Data interchange file"
    ],
-   "answer": 1,
-   "explanation": "Only .mp3 - Audio file is correctly matched.",
+   "answer": 3,
+   "explanation": "Only .json - Data interchange file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3227,12 +3227,12 @@
    "id": "computer-awareness-00215",
    "question": "Kernel is best described as which of the following?",
    "options": [
-    "Language that adds behaviour to web pages",
-    "Disk space used as an extension of RAM",
+    "Number system with base two",
     "Core part of an operating system",
-    "Informal description of a program"
+    "Input device used for typing",
+    "Temporary storage for frequently used data"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kernel — Core part of an operating system.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3242,13 +3242,13 @@
    "id": "computer-awareness-00216",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "F5 - Refresh the current window",
-    "F5 - Delete an item permanently",
-    "F5 - Find text in a document",
-    "F5 - Print the current document"
+    "Ctrl + O - Open an existing file",
+    "Ctrl + O - Open File Explorer",
+    "Ctrl + O - Show or hide the desktop",
+    "Ctrl + O - Open Task Manager"
    ],
    "answer": 0,
-   "explanation": "Only F5 - Refresh the current window is correctly matched.",
+   "explanation": "Only Ctrl + O - Open an existing file is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3257,13 +3257,13 @@
    "id": "computer-awareness-00217",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".docx - Compressed archive file",
-    ".docx - Microsoft Word document",
-    ".docx - Audio file",
-    ".docx - Python source file"
+    ".mp4 - Compressed image file",
+    ".mp4 - Animated image file",
+    ".mp4 - Video file",
+    ".mp4 - Compressed archive file"
    ],
-   "answer": 1,
-   "explanation": "Only .docx - Microsoft Word document is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .mp4 - Video file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3272,9 +3272,9 @@
    "id": "computer-awareness-00218",
    "question": "Virtual memory is best described as which of the following?",
    "options": [
-    "Universal character encoding standard",
-    "Non-volatile memory that holds firmware",
-    "Language that adds behaviour to web pages",
+    "Program that performs a user task",
+    "Small file stored by a website in the browser",
+    "L1, L2 and L3 are cache levels",
     "Disk space used as an extension of RAM"
    ],
    "answer": 3,
@@ -3287,13 +3287,13 @@
    "id": "computer-awareness-00219",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alt + Tab - Send the selected item to the Recycle Bin",
-    "Alt + Tab - Switch between open windows",
-    "Alt + Tab - Select all items",
-    "Alt + Tab - Copy the selected item"
+    "Windows + L - Show or hide the desktop",
+    "Windows + L - Open the security options screen",
+    "Windows + L - Lock the computer",
+    "Windows + L - Open an existing file"
    ],
-   "answer": 1,
-   "explanation": "Only Alt + Tab - Switch between open windows is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Windows + L - Lock the computer is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3302,13 +3302,13 @@
    "id": "computer-awareness-00220",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".docx - Scalable vector graphics file",
-    ".docx - Data interchange file",
-    ".docx - Compressed archive file",
-    ".docx - Microsoft Word document"
+    ".mp4 - Python source file",
+    ".mp4 - Extensible markup language file",
+    ".mp4 - Video file",
+    ".mp4 - Portable Document Format file"
    ],
-   "answer": 3,
-   "explanation": "Only .docx - Microsoft Word document is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .mp4 - Video file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3317,10 +3317,10 @@
    "id": "computer-awareness-00221",
    "question": "Plotter is best described as which of the following?",
    "options": [
-    "Object oriented programming language",
+    "Amount of data a connection can carry",
     "Output device that prints large technical drawings",
-    "Output device that produces hard copies",
-    "Restarting a computer"
+    "Two or more connected computers",
+    "Number system with base sixteen"
    ],
    "answer": 1,
    "explanation": "Plotter — Output device that prints large technical drawings.",
@@ -3332,13 +3332,13 @@
    "id": "computer-awareness-00222",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alt + Tab - Open Task Manager",
-    "Alt + Tab - Switch between open windows",
-    "Alt + Tab - Cut the selected item",
-    "Alt + Tab - Print the current document"
+    "Windows + L - Copy the selected item",
+    "Windows + L - Lock the computer",
+    "Windows + L - Find text in a document",
+    "Windows + L - Select all items"
    ],
    "answer": 1,
-   "explanation": "Only Alt + Tab - Switch between open windows is correctly matched.",
+   "explanation": "Only Windows + L - Lock the computer is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3347,13 +3347,13 @@
    "id": "computer-awareness-00223",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".pdf - Portable Document Format file",
-    ".pdf - Scalable vector graphics file",
-    ".pdf - JavaScript file",
-    ".pdf - Web page file"
+    ".pptx - Comma separated values file",
+    ".pptx - Video file",
+    ".pptx - Microsoft PowerPoint presentation",
+    ".pptx - Scalable vector graphics file"
    ],
-   "answer": 0,
-   "explanation": "Only .pdf - Portable Document Format file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3362,12 +3362,12 @@
    "id": "computer-awareness-00224",
    "question": "Printer is best described as which of the following?",
    "options": [
+    "Running several tasks at the same time",
+    "Magnetic secondary storage device",
     "Output device that produces hard copies",
-    "Language used to style web pages",
-    "Interface that uses icons and windows",
-    "Process of converting data into unreadable form"
+    "Software whose source code is freely available"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Printer — Output device that produces hard copies.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3377,13 +3377,13 @@
    "id": "computer-awareness-00225",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + L - Select all items",
-    "Windows + L - Send the selected item to the Recycle Bin",
-    "Windows + L - Delete the previous word",
-    "Windows + L - Lock the computer"
+    "Ctrl + Alt + Del - Send the selected item to the Recycle Bin",
+    "Ctrl + Alt + Del - Find text in a document",
+    "Ctrl + Alt + Del - Open the security options screen",
+    "Ctrl + Alt + Del - Copy the selected item"
    ],
-   "answer": 3,
-   "explanation": "Only Windows + L - Lock the computer is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + Alt + Del - Open the security options screen is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3392,13 +3392,13 @@
    "id": "computer-awareness-00226",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".pdf - Video file",
-    ".pdf - Comma separated values file",
-    ".pdf - Java source file",
-    ".pdf - Portable Document Format file"
+    ".pptx - Microsoft Excel workbook",
+    ".pptx - Comma separated values file",
+    ".pptx - Microsoft PowerPoint presentation",
+    ".pptx - Scalable vector graphics file"
    ],
-   "answer": 3,
-   "explanation": "Only .pdf - Portable Document Format file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3407,10 +3407,10 @@
    "id": "computer-awareness-00227",
    "question": "Web browser is best described as which of the following?",
    "options": [
-    "Device that connects devices inside a network",
+    "Language used to query databases",
     "Software used to view web pages",
-    "Language that adds behaviour to web pages",
-    "Security system that filters network traffic"
+    "L1, L2 and L3 are cache levels",
+    "Software designed to damage or intrude"
    ],
    "answer": 1,
    "explanation": "Web browser — Software used to view web pages.",
@@ -3422,13 +3422,13 @@
    "id": "computer-awareness-00228",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Windows + L - Paste the clipboard content",
-    "Windows + L - Rename the selected item",
-    "Windows + L - Copy the selected item",
-    "Windows + L - Lock the computer"
+    "Ctrl + Alt + Del - Open the security options screen",
+    "Ctrl + Alt + Del - Open File Explorer",
+    "Ctrl + Alt + Del - Lock the computer",
+    "Ctrl + Alt + Del - Open Task Manager"
    ],
-   "answer": 3,
-   "explanation": "Only Windows + L - Lock the computer is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Ctrl + Alt + Del - Open the security options screen is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3437,13 +3437,13 @@
    "id": "computer-awareness-00229",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".js - Audio file",
-    ".js - JavaScript file",
-    ".js - Compressed archive file",
-    ".js - Portable Document Format file"
+    ".py - Image file with transparency support",
+    ".py - Python source file",
+    ".py - Web page file",
+    ".py - Batch file"
    ],
    "answer": 1,
-   "explanation": "Only .js - JavaScript file is correctly matched.",
+   "explanation": "Only .py - Python source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3452,12 +3452,12 @@
    "id": "computer-awareness-00230",
    "question": "Multitasking is best described as which of the following?",
    "options": [
-    "Software used to view web pages",
-    "Power supply unit of a computer",
-    "Running several tasks at the same time",
-    "Output device that displays visuals"
+    "Small file stored by a website in the browser",
+    "Protocol for transferring files",
+    "Software that manages databases",
+    "Running several tasks at the same time"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Multitasking — Running several tasks at the same time.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3467,12 +3467,12 @@
    "id": "computer-awareness-00231",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + F - Close the active program",
-    "Ctrl + F - Open the security options screen",
+    "Ctrl + F - Print the current document",
     "Ctrl + F - Find text in a document",
-    "Ctrl + F - Open an existing file"
+    "Ctrl + F - Delete the previous word",
+    "Ctrl + F - Copy the selected item"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Only Ctrl + F - Find text in a document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
@@ -3482,13 +3482,13 @@
    "id": "computer-awareness-00232",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".js - Comma separated values file",
-    ".js - Executable program file",
-    ".js - JavaScript file",
-    ".js - Compressed archive file"
+    ".py - Microsoft Excel workbook",
+    ".py - Python source file",
+    ".py - Scalable vector graphics file",
+    ".py - Compressed archive file"
    ],
-   "answer": 2,
-   "explanation": "Only .js - JavaScript file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .py - Python source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3498,9 +3498,9 @@
    "question": "Firewall is best described as which of the following?",
    "options": [
     "Security system that filters network traffic",
-    "Very fast memory close to the CPU",
-    "Portable USB flash storage device",
-    "Small file stored by a website in the browser"
+    "Software whose source code is freely available",
+    "Unique address of a device on a network",
+    "Copy of data kept for recovery"
    ],
    "answer": 0,
    "explanation": "Firewall — Security system that filters network traffic.",
@@ -3512,12 +3512,12 @@
    "id": "computer-awareness-00234",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + F - Switch between open windows",
-    "Ctrl + F - Delete an item permanently",
+    "Ctrl + F - Undo the last action",
     "Ctrl + F - Find text in a document",
-    "Ctrl + F - Cut the selected item"
+    "Ctrl + F - Rename the selected item",
+    "Ctrl + F - Open an existing file"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Only Ctrl + F - Find text in a document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
@@ -3527,13 +3527,13 @@
    "id": "computer-awareness-00235",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".zip - Microsoft PowerPoint presentation",
-    ".zip - Extensible markup language file",
-    ".zip - Data interchange file",
-    ".zip - Compressed archive file"
+    ".svg - Video file",
+    ".svg - Compressed image file",
+    ".svg - Scalable vector graphics file",
+    ".svg - Python source file"
    ],
-   "answer": 3,
-   "explanation": "Only .zip - Compressed archive file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3542,10 +3542,10 @@
    "id": "computer-awareness-00236",
    "question": "Antivirus is best described as which of the following?",
    "options": [
-    "Language that adds behaviour to web pages",
-    "Tool that finds information on the web",
+    "Language used to structure web pages",
+    "High level general purpose programming language",
     "Software that detects and removes malicious programs",
-    "Delivery of computing services over the internet"
+    "Short range wireless technology"
    ],
    "answer": 2,
    "explanation": "Antivirus — Software that detects and removes malicious programs.",
@@ -3557,13 +3557,13 @@
    "id": "computer-awareness-00237",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Backspace - Find text in a document",
-    "Ctrl + Backspace - Delete the previous word",
-    "Ctrl + Backspace - Lock the computer",
-    "Ctrl + Backspace - Redo the last undone action"
+    "Ctrl + C - Redo the last undone action",
+    "Ctrl + C - Open an existing file",
+    "Ctrl + C - Copy the selected item",
+    "Ctrl + C - Refresh the current window"
    ],
-   "answer": 1,
-   "explanation": "Only Ctrl + Backspace - Delete the previous word is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + C - Copy the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3572,13 +3572,13 @@
    "id": "computer-awareness-00238",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".zip - Compressed archive file",
-    ".zip - Microsoft Excel workbook",
-    ".zip - Cascading style sheet file",
-    ".zip - Portable Document Format file"
+    ".svg - Microsoft Excel workbook",
+    ".svg - Scalable vector graphics file",
+    ".svg - Python source file",
+    ".svg - Audio file"
    ],
-   "answer": 0,
-   "explanation": "Only .zip - Compressed archive file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3588,11 +3588,11 @@
    "question": "Mouse is best described as which of the following?",
    "options": [
     "Program that converts source code into machine code",
+    "L1, L2 and L3 are cache levels",
     "Pointing input device",
-    "Protocol for sending email",
-    "Malicious program that spreads on its own"
+    "Software stored permanently on a hardware chip"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Mouse — Pointing input device.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3602,13 +3602,13 @@
    "id": "computer-awareness-00240",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + Backspace - Delete the previous word",
-    "Ctrl + Backspace - Select all items",
-    "Ctrl + Backspace - Capture the screen",
-    "Ctrl + Backspace - Rename the selected item"
+    "Ctrl + C - Switch between open windows",
+    "Ctrl + C - Open the security options screen",
+    "Ctrl + C - Cut the selected item",
+    "Ctrl + C - Copy the selected item"
    ],
-   "answer": 0,
-   "explanation": "Only Ctrl + Backspace - Delete the previous word is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Ctrl + C - Copy the selected item is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3617,13 +3617,13 @@
    "id": "computer-awareness-00241",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".py - Extensible markup language file",
-    ".py - Microsoft Excel workbook",
-    ".py - Compressed archive file",
-    ".py - Python source file"
+    ".mp3 - Audio file",
+    ".mp3 - Compressed image file",
+    ".mp3 - Python source file",
+    ".mp3 - Extensible markup language file"
    ],
-   "answer": 3,
-   "explanation": "Only .py - Python source file is correctly matched.",
+   "answer": 0,
+   "explanation": "Only .mp3 - Audio file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3633,9 +3633,9 @@
    "question": "Binary is best described as which of the following?",
    "options": [
     "Number system with base two",
-    "Pointing input device",
-    "Unique address of a device on a network",
-    "Main circuit board of a computer"
+    "Output device that produces hard copies",
+    "Running several tasks at the same time",
+    "Language that adds behaviour to web pages"
    ],
    "answer": 0,
    "explanation": "Binary — Number system with base two.",
@@ -3647,13 +3647,13 @@
    "id": "computer-awareness-00243",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + V - Open a new window or document",
-    "Ctrl + V - Capture the screen",
-    "Ctrl + V - Show or hide the desktop",
-    "Ctrl + V - Paste the clipboard content"
+    "Ctrl + N - Find text in a document",
+    "Ctrl + N - Redo the last undone action",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + N - Delete an item permanently"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + V - Paste the clipboard content is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ctrl + N - Open a new window or document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3662,13 +3662,13 @@
    "id": "computer-awareness-00244",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".py - Python source file",
-    ".py - Plain text file",
-    ".py - Scalable vector graphics file",
-    ".py - Audio file"
+    ".mp3 - Audio file",
+    ".mp3 - Video file",
+    ".mp3 - Executable program file",
+    ".mp3 - Plain text file"
    ],
    "answer": 0,
-   "explanation": "Only .py - Python source file is correctly matched.",
+   "explanation": "Only .mp3 - Audio file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3677,12 +3677,12 @@
    "id": "computer-awareness-00245",
    "question": "Application software is best described as which of the following?",
    "options": [
-    "Program that performs a user task",
-    "Processor that handles graphics and images",
-    "Process of starting a computer",
-    "Language that adds behaviour to web pages"
+    "Restarting a computer",
+    "Interface that accepts typed commands",
+    "Software whose source code is freely available",
+    "Program that performs a user task"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Application software — Program that performs a user task.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3692,13 +3692,13 @@
    "id": "computer-awareness-00246",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + V - Cut the selected item",
-    "Ctrl + V - Send the selected item to the Recycle Bin",
-    "Ctrl + V - Find text in a document",
-    "Ctrl + V - Paste the clipboard content"
+    "Ctrl + N - Paste the clipboard content",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + N - Capture the screen",
+    "Ctrl + N - Rename the selected item"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + V - Paste the clipboard content is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ctrl + N - Open a new window or document is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3707,13 +3707,13 @@
    "id": "computer-awareness-00247",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xml - Video file",
-    ".xml - Portable Document Format file",
-    ".xml - Extensible markup language file",
-    ".xml - Plain text file"
+    ".gif - Batch file",
+    ".gif - Animated image file",
+    ".gif - Portable Document Format file",
+    ".gif - Comma separated values file"
    ],
-   "answer": 2,
-   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .gif - Animated image file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3722,12 +3722,12 @@
    "id": "computer-awareness-00248",
    "question": "Interpreter is best described as which of the following?",
    "options": [
-    "Smallest unit of digital data",
-    "Short range wireless technology",
-    "Program that executes code line by line",
-    "System that translates domain names into IP addresses"
+    "Language that adds behaviour to web pages",
+    "Program that maintains and optimises the system",
+    "Running several tasks at the same time",
+    "Program that executes code line by line"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Interpreter — Program that executes code line by line.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3737,13 +3737,13 @@
    "id": "computer-awareness-00249",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "F2 - Undo the last action",
-    "F2 - Save the current file",
-    "F2 - Close the active program",
-    "F2 - Rename the selected item"
+    "Shift + Delete - Capture the screen",
+    "Shift + Delete - Delete an item permanently",
+    "Shift + Delete - Show or hide the desktop",
+    "Shift + Delete - Open File Explorer"
    ],
-   "answer": 3,
-   "explanation": "Only F2 - Rename the selected item is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Shift + Delete - Delete an item permanently is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3752,13 +3752,13 @@
    "id": "computer-awareness-00250",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xml - Extensible markup language file",
-    ".xml - Video file",
-    ".xml - Microsoft Word document",
-    ".xml - Image file with transparency support"
+    ".gif - Animated image file",
+    ".gif - Web page file",
+    ".gif - Extensible markup language file",
+    ".gif - Compressed archive file"
    ],
    "answer": 0,
-   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
+   "explanation": "Only .gif - Animated image file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3767,12 +3767,12 @@
    "id": "computer-awareness-00251",
    "question": "Cookie is best described as which of the following?",
    "options": [
+    "Small file stored by a website in the browser",
+    "Non-volatile memory that holds firmware",
     "Two or more connected computers",
-    "Software that detects and removes malicious programs",
-    "Program that converts assembly language to machine code",
-    "Small file stored by a website in the browser"
+    "Step by step method to solve a problem"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Cookie — Small file stored by a website in the browser.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3782,13 +3782,13 @@
    "id": "computer-awareness-00252",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "F2 - Refresh the current window",
-    "F2 - Lock the computer",
-    "F2 - Rename the selected item",
-    "F2 - Print the current document"
+    "Shift + Delete - Paste the clipboard content",
+    "Shift + Delete - Delete an item permanently",
+    "Shift + Delete - Cut the selected item",
+    "Shift + Delete - Open Task Manager"
    ],
-   "answer": 2,
-   "explanation": "Only F2 - Rename the selected item is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Shift + Delete - Delete an item permanently is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3797,13 +3797,13 @@
    "id": "computer-awareness-00253",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".pptx - Microsoft PowerPoint presentation",
-    ".pptx - Java source file",
-    ".pptx - Web page file",
-    ".pptx - Audio file"
+    ".bat - Audio file",
+    ".bat - Batch file",
+    ".bat - Executable program file",
+    ".bat - Extensible markup language file"
    ],
-   "answer": 0,
-   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .bat - Batch file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3812,12 +3812,12 @@
    "id": "computer-awareness-00254",
    "question": "URL is best described as which of the following?",
    "options": [
-    "Short range wireless technology",
-    "Program that performs a user task",
-    "Address of a resource on the internet",
-    "Software whose source code is freely available"
+    "Output device that produces sound",
+    "Process of converting data into unreadable form",
+    "High level general purpose programming language",
+    "Address of a resource on the internet"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "URL — Address of a resource on the internet.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3827,13 +3827,13 @@
    "id": "computer-awareness-00255",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + A - Find text in a document",
-    "Ctrl + A - Open File Explorer",
-    "Ctrl + A - Open the security options screen",
-    "Ctrl + A - Select all items"
+    "Ctrl + Shift + Esc - Open Task Manager",
+    "Ctrl + Shift + Esc - Save the current file",
+    "Ctrl + Shift + Esc - Lock the computer",
+    "Ctrl + Shift + Esc - Close the active program"
    ],
-   "answer": 3,
-   "explanation": "Only Ctrl + A - Select all items is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Ctrl + Shift + Esc - Open Task Manager is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3842,13 +3842,13 @@
    "id": "computer-awareness-00256",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".pptx - Extensible markup language file",
-    ".pptx - Video file",
-    ".pptx - Batch file",
-    ".pptx - Microsoft PowerPoint presentation"
+    ".bat - Portable Document Format file",
+    ".bat - Batch file",
+    ".bat - Compressed image file",
+    ".bat - Plain text file"
    ],
-   "answer": 3,
-   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .bat - Batch file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3857,12 +3857,12 @@
    "id": "computer-awareness-00257",
    "question": "WAN is best described as which of the following?",
    "options": [
+    "Interface that uses icons and windows",
     "Network covering a wide area",
-    "Network covering a small area",
-    "Process of starting a computer",
-    "Input device that captures video"
+    "Universal character encoding standard",
+    "Process of converting data into unreadable form"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "WAN — Network covering a wide area.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3872,13 +3872,13 @@
    "id": "computer-awareness-00258",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Ctrl + A - Delete the previous word",
-    "Ctrl + A - Open Task Manager",
-    "Ctrl + A - Select all items",
-    "Ctrl + A - Open File Explorer"
+    "Ctrl + Shift + Esc - Refresh the current window",
+    "Ctrl + Shift + Esc - Lock the computer",
+    "Ctrl + Shift + Esc - Open Task Manager",
+    "Ctrl + Shift + Esc - Print the current document"
    ],
    "answer": 2,
-   "explanation": "Only Ctrl + A - Select all items is correctly matched.",
+   "explanation": "Only Ctrl + Shift + Esc - Open Task Manager is correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3887,13 +3887,13 @@
    "id": "computer-awareness-00259",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".java - Java source file",
-    ".java - Web page file",
-    ".java - Batch file",
-    ".java - Plain text file"
+    ".jpg - Animated image file",
+    ".jpg - Compressed image file",
+    ".jpg - Comma separated values file",
+    ".jpg - JavaScript file"
    ],
-   "answer": 0,
-   "explanation": "Only .java - Java source file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .jpg - Compressed image file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3902,12 +3902,12 @@
    "id": "computer-awareness-00260",
    "question": "SSD is best described as which of the following?",
    "options": [
+    "Program that executes code line by line",
     "Storage device with no moving parts",
-    "Software that detects and removes malicious programs",
-    "Malicious program disguised as useful software",
-    "Address of a resource on the internet"
+    "Software stored permanently on a hardware chip",
+    "Firmware that starts the computer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "SSD — Storage device with no moving parts.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3917,13 +3917,13 @@
    "id": "computer-awareness-00261",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + W - Close the current window",
-    "PrtScr - Find text in a document",
-    "Ctrl + X - Cut the selected item",
-    "F2 - Rename the selected item"
+    "F2 - Undo the last action",
+    "Shift + Delete - Delete an item permanently",
+    "Ctrl + S - Save the current file",
+    "Ctrl + A - Select all items"
    ],
-   "answer": 1,
-   "explanation": "The pair PrtScr - Find text in a document is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair F2 - Undo the last action is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3932,13 +3932,13 @@
    "id": "computer-awareness-00262",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".java - Scalable vector graphics file",
-    ".java - Java source file",
-    ".java - Microsoft Word document",
-    ".java - Batch file"
+    ".jpg - Data interchange file",
+    ".jpg - Compressed image file",
+    ".jpg - Batch file",
+    ".jpg - Microsoft Word document"
    ],
    "answer": 1,
-   "explanation": "Only .java - Java source file is correctly matched.",
+   "explanation": "Only .jpg - Compressed image file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3947,12 +3947,12 @@
    "id": "computer-awareness-00263",
    "question": "Backup is best described as which of the following?",
    "options": [
-    "Input device that captures video",
+    "Smallest unit of digital data",
+    "Non-volatile memory that holds firmware",
     "Copy of data kept for recovery",
-    "Software used to view web pages",
     "Human readable name of a website"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Backup — Copy of data kept for recovery.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3962,13 +3962,13 @@
    "id": "computer-awareness-00264",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + A - Select all items",
-    "Ctrl + F - Lock the computer",
-    "Ctrl + N - Open a new window or document",
+    "Ctrl + V - Paste the clipboard content",
+    "Windows + L - Lock the computer",
+    "Windows + E - Close the active program",
     "Ctrl + W - Close the current window"
    ],
-   "answer": 1,
-   "explanation": "The pair Ctrl + F - Lock the computer is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Windows + E - Close the active program is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3977,13 +3977,13 @@
    "id": "computer-awareness-00265",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".html - Compressed image file",
-    ".html - Web page file",
-    ".html - Portable Document Format file",
-    ".html - Java source file"
+    ".css - Executable program file",
+    ".css - Portable Document Format file",
+    ".css - Cascading style sheet file",
+    ".css - Audio file"
    ],
-   "answer": 1,
-   "explanation": "Only .html - Web page file is correctly matched.",
+   "answer": 2,
+   "explanation": "Only .css - Cascading style sheet file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3992,12 +3992,12 @@
    "id": "computer-awareness-00266",
    "question": "MAN is best described as which of the following?",
    "options": [
+    "Using more than one processor at a time",
+    "Protocol for sending email",
     "Network covering a city",
-    "Output device that prints large technical drawings",
-    "Device that forwards data between networks",
-    "Language used to structure web pages"
+    "Protocol used to transfer web pages"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "MAN — Network covering a city.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -4007,13 +4007,13 @@
    "id": "computer-awareness-00267",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + S - Save the current file",
+    "F5 - Refresh the current window",
+    "Ctrl + O - Open an existing file",
     "Windows + L - Lock the computer",
-    "Ctrl + Shift + Esc - Open Task Manager",
-    "Ctrl + P - Open a new window or document"
+    "Ctrl + Z - Capture the screen"
    ],
    "answer": 3,
-   "explanation": "The pair Ctrl + P - Open a new window or document is not correctly matched.",
+   "explanation": "The pair Ctrl + Z - Capture the screen is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -4022,13 +4022,13 @@
    "id": "computer-awareness-00268",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".html - Compressed archive file",
-    ".html - Batch file",
-    ".html - Web page file",
-    ".html - Plain text file"
+    ".css - Portable Document Format file",
+    ".css - Cascading style sheet file",
+    ".css - Java source file",
+    ".css - Animated image file"
    ],
-   "answer": 2,
-   "explanation": "Only .html - Web page file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .css - Cascading style sheet file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -4037,12 +4037,12 @@
    "id": "computer-awareness-00269",
    "question": "Bluetooth is best described as which of the following?",
    "options": [
-    "Device that forwards data between networks",
     "Short range wireless technology",
-    "Basic device that connects network devices",
-    "Input device that captures sound"
+    "Software stored permanently on a hardware chip",
+    "Core suite of internet protocols",
+    "Output device that produces sound"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bluetooth — Short range wireless technology.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -4052,13 +4052,13 @@
    "id": "computer-awareness-00270",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + Alt + Del - Open File Explorer",
-    "Ctrl + F - Find text in a document",
-    "Ctrl + Backspace - Delete the previous word",
-    "Ctrl + Shift + Esc - Open Task Manager"
+    "Alt + Tab - Open a new window or document",
+    "Ctrl + Alt + Del - Open the security options screen",
+    "Ctrl + W - Close the current window",
+    "Ctrl + F - Find text in a document"
    ],
    "answer": 0,
-   "explanation": "The pair Ctrl + Alt + Del - Open File Explorer is not correctly matched.",
+   "explanation": "The pair Alt + Tab - Open a new window or document is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -4067,13 +4067,13 @@
    "id": "computer-awareness-00271",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xlsx - Microsoft Excel workbook",
-    ".xlsx - Video file",
-    ".xlsx - Executable program file",
-    ".xlsx - Compressed archive file"
+    ".csv - Animated image file",
+    ".csv - Executable program file",
+    ".csv - Video file",
+    ".csv - Comma separated values file"
    ],
-   "answer": 0,
-   "explanation": "Only .xlsx - Microsoft Excel workbook is correctly matched.",
+   "answer": 3,
+   "explanation": "Only .csv - Comma separated values file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -4082,12 +4082,12 @@
    "id": "computer-awareness-00272",
    "question": "JavaScript is best described as which of the following?",
    "options": [
-    "Software used to view web pages",
-    "Language that adds behaviour to web pages",
-    "Protocol for sending email",
-    "Smallest unit of digital data"
+    "High level general purpose programming language",
+    "Short range wireless technology",
+    "Device that modulates signals for data transmission",
+    "Language that adds behaviour to web pages"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "JavaScript — Language that adds behaviour to web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -4097,13 +4097,13 @@
    "id": "computer-awareness-00273",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + X - Cut the selected item",
-    "Ctrl + S - Save the current file",
-    "Ctrl + Y - Show or hide the desktop",
-    "Windows + D - Show or hide the desktop"
+    "F2 - Rename the selected item",
+    "Windows + D - Show or hide the desktop",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + A - Open Task Manager"
    ],
-   "answer": 2,
-   "explanation": "The pair Ctrl + Y - Show or hide the desktop is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ctrl + A - Open Task Manager is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -4112,13 +4112,13 @@
    "id": "computer-awareness-00274",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xlsx - Python source file",
-    ".xlsx - Microsoft Word document",
-    ".xlsx - Microsoft Excel workbook",
-    ".xlsx - Compressed archive file"
+    ".csv - Microsoft PowerPoint presentation",
+    ".csv - Comma separated values file",
+    ".csv - Batch file",
+    ".csv - Microsoft Excel workbook"
    ],
-   "answer": 2,
-   "explanation": "Only .xlsx - Microsoft Excel workbook is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .csv - Comma separated values file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -4127,12 +4127,12 @@
    "id": "computer-awareness-00275",
    "question": "Java is best described as which of the following?",
    "options": [
-    "Language used to query databases",
-    "Smallest unit of digital data",
-    "Malicious program that attaches to files",
-    "Object oriented programming language"
+    "Object oriented programming language",
+    "Data storage on remote internet servers",
+    "L1, L2 and L3 are cache levels",
+    "Input device that captures sound"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Java — Object oriented programming language.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -4142,13 +4142,13 @@
    "id": "computer-awareness-00276",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + Z - Undo the last action",
-    "Alt + Tab - Refresh the current window",
-    "Ctrl + Y - Redo the last undone action",
-    "Ctrl + Shift + Esc - Open Task Manager"
+    "Ctrl + O - Delete the previous word",
+    "Ctrl + F - Find text in a document",
+    "Windows + D - Show or hide the desktop",
+    "Ctrl + Y - Redo the last undone action"
    ],
-   "answer": 1,
-   "explanation": "The pair Alt + Tab - Refresh the current window is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Ctrl + O - Delete the previous word is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -4157,13 +4157,13 @@
    "id": "computer-awareness-00277",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".mp4 - Audio file",
-    ".mp4 - Batch file",
-    ".mp4 - Video file",
-    ".mp4 - Compressed image file"
+    ".pdf - Portable Document Format file",
+    ".pdf - Web page file",
+    ".pdf - Compressed archive file",
+    ".pdf - Plain text file"
    ],
-   "answer": 2,
-   "explanation": "Only .mp4 - Video file is correctly matched.",
+   "answer": 0,
+   "explanation": "Only .pdf - Portable Document Format file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -4172,12 +4172,12 @@
    "id": "computer-awareness-00278",
    "question": "Webcam is best described as which of the following?",
    "options": [
-    "Running a processor above its rated speed",
-    "Malicious program disguised as useful software",
-    "Input device that captures video",
-    "Process of starting a computer"
+    "Restarting a computer",
+    "Human readable name of a website",
+    "Address of a resource on the internet",
+    "Input device that captures video"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Webcam — Input device that captures video.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -4187,13 +4187,13 @@
    "id": "computer-awareness-00279",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "F5 - Refresh the current window",
-    "Ctrl + Shift + Esc - Open Task Manager",
+    "Ctrl + N - Close the active program",
+    "Windows + D - Show or hide the desktop",
     "Ctrl + C - Copy the selected item",
-    "Delete - Save the current file"
+    "Ctrl + S - Save the current file"
    ],
-   "answer": 3,
-   "explanation": "The pair Delete - Save the current file is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Ctrl + N - Close the active program is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -4202,13 +4202,13 @@
    "id": "computer-awareness-00280",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".mp4 - Video file",
-    ".mp4 - Animated image file",
-    ".mp4 - Compressed image file",
-    ".mp4 - Image file with transparency support"
+    ".pdf - JavaScript file",
+    ".pdf - Portable Document Format file",
+    ".pdf - Image file with transparency support",
+    ".pdf - Batch file"
    ],
-   "answer": 0,
-   "explanation": "Only .mp4 - Video file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .pdf - Portable Document Format file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"

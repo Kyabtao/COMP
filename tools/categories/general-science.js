@@ -91,21 +91,6 @@
   },
   {
    "id": "general-science-00006",
-   "question": "Who discovered penicillin?",
-   "options": [
-    "Louis Pasteur",
-    "Alexander Fleming",
-    "Edward Jenner",
-    "Robert Koch"
-   ],
-   "answer": 1,
-   "explanation": "Alexander Fleming discovered penicillin in 1928.",
-   "topic": "Curated",
-   "level": 1,
-   "source": "curated"
-  },
-  {
-   "id": "general-science-00007",
    "question": "Which vitamin is essential for blood clotting?",
    "options": [
     "Vitamin A",
@@ -120,7 +105,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00008",
+   "id": "general-science-00007",
    "question": "What is the powerhouse of the cell?",
    "options": [
     "Nucleus",
@@ -135,7 +120,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00009",
+   "id": "general-science-00008",
    "question": "Which planet is known as the Red Planet?",
    "options": [
     "Venus",
@@ -150,7 +135,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00010",
+   "id": "general-science-00009",
    "question": "Which instrument measures atmospheric pressure?",
    "options": [
     "Thermometer",
@@ -165,7 +150,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00011",
+   "id": "general-science-00010",
    "question": "What is the atomic number of hydrogen?",
    "options": [
     "1",
@@ -180,7 +165,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00012",
+   "id": "general-science-00011",
    "question": "Which law states that energy can neither be created nor destroyed?",
    "options": [
     "Law of conservation of energy",
@@ -195,7 +180,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00013",
+   "id": "general-science-00012",
    "question": "The pH of pure water at 25 degrees Celsius is:",
    "options": [
     "5",
@@ -210,22 +195,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00014",
-   "question": "Which part of the human body produces insulin?",
-   "options": [
-    "Liver",
-    "Pancreas",
-    "Kidney",
-    "Spleen"
-   ],
-   "answer": 1,
-   "explanation": "Beta cells of the pancreas produce insulin.",
-   "topic": "Curated",
-   "level": 2,
-   "source": "curated"
-  },
-  {
-   "id": "general-science-00015",
+   "id": "general-science-00013",
    "question": "Which force keeps the planets in orbit around the Sun?",
    "options": [
     "Magnetic force",
@@ -240,22 +210,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00016",
-   "question": "What is the chemical symbol for gold?",
-   "options": [
-    "Go",
-    "Gd",
-    "Au",
-    "Ag"
-   ],
-   "answer": 2,
-   "explanation": "Gold's symbol Au comes from the Latin word aurum.",
-   "topic": "Curated",
-   "level": 1,
-   "source": "curated"
-  },
-  {
-   "id": "general-science-00017",
+   "id": "general-science-00014",
    "question": "Which blood vessels carry blood away from the heart?",
    "options": [
     "Veins",
@@ -270,7 +225,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00018",
+   "id": "general-science-00015",
    "question": "Which is the hardest naturally occurring substance?",
    "options": [
     "Quartz",
@@ -285,7 +240,7 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00019",
+   "id": "general-science-00016",
    "question": "Sound cannot travel through which of the following?",
    "options": [
     "Water",
@@ -300,86 +255,71 @@
    "source": "curated"
   },
   {
-   "id": "general-science-00020",
-   "question": "Which acid is present in the human stomach?",
-   "options": [
-    "Sulphuric acid",
-    "Hydrochloric acid",
-    "Nitric acid",
-    "Acetic acid"
-   ],
-   "answer": 1,
-   "explanation": "Hydrochloric acid in gastric juice helps digest food.",
-   "topic": "Curated",
-   "level": 2,
-   "source": "curated"
-  },
-  {
-   "id": "general-science-00021",
+   "id": "general-science-00017",
    "question": "Which element has the chemical symbol Mt?",
    "options": [
+    "Meitnerium",
+    "Tennessine",
     "Flerovium",
-    "Barium",
-    "Promethium",
-    "Meitnerium"
+    "Fluorine"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Mt is the symbol of Meitnerium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00022",
+   "id": "general-science-00018",
    "question": "What is the SI unit of Magnetic flux?",
    "options": [
-    "Weber",
-    "Coulomb",
     "Volt",
-    "Ohm"
+    "Weber",
+    "Joule per Kelvin",
+    "Second"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Magnetic flux is the Weber.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00023",
+   "id": "general-science-00019",
    "question": "Which instrument is used to measure Earthquakes?",
    "options": [
-    "Potometer",
-    "Viscometer",
-    "Sphygmomanometer",
-    "Seismograph"
+    "Odometer and Speedometer",
+    "Seismograph",
+    "Tachometer",
+    "Viscometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Seismograph is used to measure Earthquakes.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00024",
+   "id": "general-science-00020",
    "question": "What is the main function of the Alveoli in the human body?",
    "options": [
+    "Control centre of the body",
+    "Secretion of insulin",
     "Largest artery",
-    "Controls blood sugar",
-    "Exchange of oxygen and carbon dioxide",
-    "Secretion of insulin"
+    "Exchange of oxygen and carbon dioxide"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The Alveoli is responsible for Exchange of oxygen and carbon dioxide.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00025",
+   "id": "general-science-00021",
    "question": "Deficiency of which nutrient causes Rickets?",
    "options": [
-    "Vitamin B3",
-    "Calcium",
+    "Zinc",
+    "Vitamin B9",
     "Vitamin D",
     "Vitamin B6"
    ],
@@ -390,342 +330,342 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00026",
+   "id": "general-science-00022",
    "question": "Which of the following causes AIDS?",
    "options": [
+    "Vibrio cholerae bacteria",
+    "Corynebacterium diphtheriae bacteria",
     "Trypanosoma brucei",
-    "Neisseria meningitidis bacteria",
-    "Human Immunodeficiency Virus",
-    "Corynebacterium diphtheriae bacteria"
+    "Human Immunodeficiency Virus"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "AIDS is caused by Human Immunodeficiency Virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00027",
+   "id": "general-science-00023",
    "question": "Who is credited with World Wide Web?",
    "options": [
-    "Watson and Crick",
     "Edward Jenner",
-    "Tim Berners-Lee",
-    "Joseph Lister"
+    "Theodore Maiman",
+    "Albert Einstein",
+    "Tim Berners-Lee"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Wide Web — Tim Berners-Lee.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00028",
+   "id": "general-science-00024",
    "question": "What is the chemical name of Plaster of Paris?",
    "options": [
-    "Trinitrotoluene",
-    "Sulphuric acid (H2SO4)",
-    "Calcium oxide (CaO)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+    "Silicon dioxide (SiO2)",
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Sodium sulphate (Na2SO4)",
+    "Sulphuric acid (H2SO4)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Plaster of Paris is Calcium sulphate hemihydrate (CaSO4.1/2H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00029",
+   "id": "general-science-00025",
    "question": "Which branch of science deals with Heart?",
    "options": [
-    "Acoustics",
     "Ecology",
-    "Cardiology",
-    "Thermodynamics"
+    "Cytology",
+    "Astrophysics",
+    "Cardiology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Cardiology deals with Heart.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00030",
-   "question": "Which planet or body is described as: Saturn?",
+   "id": "general-science-00026",
+   "question": "Which planet or body is described as: Largest moon of Saturn?",
    "options": [
-    "Supernova",
     "Mercury",
-    "Titan",
-    "Nebula"
+    "Ceres",
+    "Jupiter",
+    "Titan"
    ],
-   "answer": 2,
-   "explanation": "Titan — Saturn.",
+   "answer": 3,
+   "explanation": "Titan — Largest moon of Saturn.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00031",
+   "id": "general-science-00027",
    "question": "Guglielmo Marconi is known for which of the following?",
    "options": [
-    "Bose-Einstein statistics",
     "Bacteriology and tuberculosis bacillus",
-    "Wireless telegraphy",
-    "Ionisation theory of stars"
+    "Electrodynamics",
+    "Quantum theory",
+    "Wireless telegraphy"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Guglielmo Marconi is known for Wireless telegraphy.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00032",
-   "question": "Which planet has rings around it?",
+   "id": "general-science-00028",
+   "question": "In geography and Earth science, which answer matches: Which planet has rings around it?",
    "options": [
-    "Stratosphere",
+    "Lava",
+    "Saturn",
     "October to November",
-    "Coromandel Coast",
-    "Saturn"
+    "Hygrometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Which planet has rings around it — Saturn.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00033",
+   "id": "general-science-00029",
    "question": "Smart Cities Mission is associated with which of the following?",
    "options": [
-    "Delivery of services through digital platforms",
-    "Broadband for all by 2024",
+    "Solar observation from the Lagrange point L1",
     "Technology driven urban development",
-    "Promotion of fitness and sports"
+    "Eight national missions on climate",
+    "Cultural integration across states"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Smart Cities Mission — Technology driven urban development.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00034",
+   "id": "general-science-00030",
    "question": "Operating system is best described as which of the following?",
    "options": [
-    "Program that maintains and optimises the system",
     "Software that manages hardware and applications",
-    "Software that secretly collects information",
-    "Input device that captures video"
+    "Basic device that connects network devices",
+    "Organised collection of data",
+    "Output device that displays visuals"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Operating system — Software that manages hardware and applications.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00035",
+   "id": "general-science-00031",
    "question": "Which technology was the main feature of the Second generation of computers?",
    "options": [
-    "Transistors",
     "Artificial intelligence",
     "Integrated circuits",
-    "Vacuum tubes"
+    "Vacuum tubes",
+    "Transistors"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Second generation used Transistors.",
    "topic": "Computer Generations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00036",
+   "id": "general-science-00032",
    "question": "Which of the following is an effect or source of Particulate matter PM 2.5?",
    "options": [
+    "Traps heat and causes global warming",
     "Fine particles that reach deep into the lungs",
-    "Causes genetic damage and cancer",
-    "Causes acid rain",
-    "Traps heat and causes global warming"
+    "Causes fluorosis in excess",
+    "Damage marine life and coastlines"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Particulate matter PM 2.5 — Fine particles that reach deep into the lungs.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00037",
+   "id": "general-science-00033",
    "question": "Which element has the chemical symbol Ds?",
    "options": [
-    "Nickel",
-    "Magnesium",
     "Darmstadtium",
-    "Flerovium"
+    "Barium",
+    "Yttrium",
+    "Silicon"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ds is the symbol of Darmstadtium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00038",
+   "id": "general-science-00034",
    "question": "What is the SI unit of Time?",
    "options": [
-    "Tesla",
-    "Mole",
-    "Weber",
-    "Second"
+    "Radian",
+    "Second",
+    "Farad",
+    "Henry"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Time is the Second.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00039",
+   "id": "general-science-00035",
    "question": "Which instrument is used to measure Heat change in reactions?",
    "options": [
-    "Audiometer",
-    "Nephelometer",
-    "Altimeter",
-    "Calorimeter"
+    "Cardiograph",
+    "Odometer and Speedometer",
+    "Calorimeter",
+    "Pyrometer"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Calorimeter is used to measure Heat change in reactions.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00040",
+   "id": "general-science-00036",
    "question": "What is the main function of the Tongue in the human body?",
    "options": [
-    "Exchange of oxygen and carbon dioxide",
-    "Increase surface area for absorption",
-    "Production of sperm",
-    "Taste and speech"
+    "Refraction of light in the eye",
+    "Taste and speech",
+    "Controls blood sugar",
+    "Basic filtering units of the kidney"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The Tongue is responsible for Taste and speech.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00041",
+   "id": "general-science-00037",
    "question": "Deficiency of which nutrient causes Excessive bleeding?",
    "options": [
-    "Vitamin B3",
-    "Vitamin A",
-    "Iodine",
-    "Vitamin K"
+    "Iron",
+    "Vitamin K",
+    "Vitamin B12",
+    "Vitamin A"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00042",
+   "id": "general-science-00038",
    "question": "Which of the following causes Smallpox?",
    "options": [
-    "Human Immunodeficiency Virus",
-    "Sarcoptes scabiei mite",
-    "Neisseria gonorrhoeae bacteria",
-    "Variola virus"
+    "Mumps virus",
+    "Variola virus",
+    "Neisseria meningitidis bacteria",
+    "Hepatitis A virus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Smallpox is caused by Variola virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00043",
+   "id": "general-science-00039",
    "question": "Who is credited with Aerodynamics and flight principles?",
    "options": [
-    "Rene Laennec",
-    "Daniel Rutherford",
+    "Frank Whittle",
     "George Cayley",
-    "Johannes Gutenberg"
+    "Thomas Alva Edison",
+    "Gregor Mendel"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Aerodynamics and flight principles — George Cayley.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00044",
+   "id": "general-science-00040",
    "question": "What is the chemical name of Aspirin?",
    "options": [
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Zinc chloride (ZnCl2)",
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Acetylsalicylic acid"
+    "Trichloromethane (CHCl3)",
+    "Silicon dioxide (SiO2)",
+    "Acetylsalicylic acid",
+    "Potassium aluminium sulphate"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Aspirin is Acetylsalicylic acid.",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00045",
+   "id": "general-science-00041",
    "question": "Which branch of science deals with Insects?",
    "options": [
-    "Mechanics",
-    "Philately",
+    "Horticulture",
     "Entomology",
-    "Ornithology"
+    "Biology",
+    "Seismology"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Entomology deals with Insects.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00046",
-   "question": "Which planet or body is described as: Mars?",
+   "id": "general-science-00042",
+   "question": "Which planet or body is described as: Largest volcano in the Solar System, located on Mars?",
    "options": [
-    "Meteorite",
-    "Venus",
+    "Mars",
     "Olympus Mons",
-    "Moon"
+    "Earth",
+    "Mercury"
    ],
-   "answer": 2,
-   "explanation": "Olympus Mons — Mars.",
+   "answer": 1,
+   "explanation": "Olympus Mons — Largest volcano in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00047",
+   "id": "general-science-00043",
    "question": "John Dalton is known for which of the following?",
    "options": [
-    "Indian nuclear programme",
-    "Statistics and Indian planning",
+    "Number theory",
     "Atomic theory",
-    "Molecular theory and Avogadro's law"
+    "Laws of falling bodies and telescope studies",
+    "Father of modern chemistry"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "John Dalton is known for Atomic theory.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00048",
-   "question": "Which cyclone season occurs in the Bay of Bengal?",
+   "id": "general-science-00044",
+   "question": "In geography and Earth science, which answer matches: Which cyclone season occurs in the Bay of Bengal?",
    "options": [
+    "Saturn",
+    "Rain gauge",
     "Jupiter",
-    "Venus",
-    "Aluminium",
     "October to December"
    ],
    "answer": 3,
@@ -735,13 +675,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00049",
+   "id": "general-science-00045",
    "question": "Chandrayaan-2 is associated with which of the following?",
    "options": [
-    "Digital infrastructure for school education",
-    "Green hydrogen production and export hub",
+    "Conservation of Asiatic lions",
+    "Global cooperation on solar energy",
     "Lunar orbiter studying the Moon",
-    "Urban water supply and sewerage improvement"
+    "Regional navigation satellite"
    ],
    "answer": 2,
    "explanation": "Chandrayaan-2 — Lunar orbiter studying the Moon.",
@@ -750,73 +690,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00050",
+   "id": "general-science-00046",
    "question": "C is best described as which of the following?",
    "options": [
-    "Basic device that connects network devices",
     "Procedural programming language",
-    "Protocol for transferring files",
-    "Software that manages hardware and applications"
+    "Power supply unit of a computer",
+    "Using more than one processor at a time",
+    "Devices that work as soon as they are connected"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "C — Procedural programming language.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00051",
-   "question": "Which technology was the main feature of the Third generation of computers?",
-   "options": [
-    "Transistors",
-    "Artificial intelligence",
-    "Microprocessors",
-    "Integrated circuits"
-   ],
-   "answer": 3,
-   "explanation": "The Third generation used Integrated circuits.",
-   "topic": "Computer Generations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00052",
+   "id": "general-science-00047",
    "question": "Which of the following is an effect or source of Mercury?",
    "options": [
-    "Causes eutrophication of water bodies",
-    "Causes skin lesions and cancer in groundwater",
+    "Cause acid rain and smog",
     "Bioaccumulates and damages the brain",
-    "Raises water temperature and harms aquatic life"
+    "Persists in the environment for centuries",
+    "Causes skin lesions and cancer in groundwater"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Mercury — Bioaccumulates and damages the brain.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00053",
+   "id": "general-science-00048",
    "question": "Which element has the chemical symbol Y?",
    "options": [
+    "Curium",
     "Yttrium",
-    "Lawrencium",
-    "Praseodymium",
-    "Lanthanum"
+    "Ytterbium",
+    "Cerium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Y is the symbol of Yttrium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00054",
+   "id": "general-science-00049",
    "question": "What is the SI unit of Radioactivity?",
    "options": [
     "Becquerel",
-    "Joule",
-    "Watt",
-    "Pascal"
+    "Pascal second",
+    "Joule per Kelvin",
+    "Gray"
    ],
    "answer": 0,
    "explanation": "The SI unit of Radioactivity is the Becquerel.",
@@ -825,253 +750,268 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00055",
+   "id": "general-science-00050",
    "question": "Which instrument is used to measure Turbidity of liquid?",
    "options": [
-    "Periscope",
-    "Hygrometer",
     "Manometer",
-    "Nephelometer"
+    "Nephelometer",
+    "Crescograph",
+    "Potometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nephelometer is used to measure Turbidity of liquid.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00056",
+   "id": "general-science-00051",
    "question": "What is the main function of the Villi in the human body?",
    "options": [
-    "Largest vein",
-    "Secretion of insulin",
-    "Increase surface area for absorption",
-    "Secretion of thyroxine"
+    "Taste and speech",
+    "Refraction of light in the eye",
+    "Secretion of thyroxine",
+    "Increase surface area for absorption"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The Villi is responsible for Increase surface area for absorption.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00057",
+   "id": "general-science-00052",
    "question": "Deficiency of which nutrient causes Haemolysis of red blood cells?",
    "options": [
-    "Vitamin K",
     "Vitamin E",
-    "Vitamin B9",
-    "Vitamin B1"
+    "Vitamin C",
+    "Vitamin B2",
+    "Vitamin B9"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00058",
+   "id": "general-science-00053",
    "question": "Which of the following causes Scabies?",
    "options": [
-    "Yellow fever virus",
-    "Corynebacterium diphtheriae bacteria",
-    "Sarcoptes scabiei mite",
-    "Yersinia pestis bacteria"
+    "Variola virus",
+    "Mumps virus",
+    "Yersinia pestis bacteria",
+    "Sarcoptes scabiei mite"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Scabies is caused by Sarcoptes scabiei mite.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00059",
+   "id": "general-science-00054",
    "question": "Who is credited with Computer (analytical engine)?",
    "options": [
+    "Wilhelm Roentgen",
     "Charles Babbage",
-    "George Cayley",
-    "Guglielmo Marconi",
-    "Michael Faraday"
+    "Alexander Fleming",
+    "Frank Whittle"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Computer (analytical engine) — Charles Babbage.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00060",
+   "id": "general-science-00055",
    "question": "What is the chemical name of Butter of zinc?",
    "options": [
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Sodium carbonate (Na2CO3)",
     "Potassium hydroxide (KOH)",
-    "Zinc chloride (ZnCl2)"
+    "Zinc chloride (ZnCl2)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Trinitrotoluene"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Butter of zinc is Zinc chloride (ZnCl2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00061",
+   "id": "general-science-00056",
    "question": "Which branch of science deals with Nervous system?",
    "options": [
+    "Biochemistry",
     "Neurology",
-    "Entomology",
-    "Zoology",
-    "Sericulture"
+    "Pathology",
+    "Horticulture"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Neurology deals with Nervous system.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00062",
-   "question": "Which planet or body is described as: Light year?",
+   "id": "general-science-00057",
+   "question": "Which planet or body is described as: Unit of astronomical distance equal to light travel in one year?",
    "options": [
+    "Venus",
     "Light year",
     "Neptune",
-    "Jupiter",
-    "Mercury"
+    "Mars"
    ],
-   "answer": 0,
-   "explanation": "Light year — Light year.",
+   "answer": 1,
+   "explanation": "Light year — Unit of astronomical distance equal to light travel in one year.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00063",
+   "id": "general-science-00058",
    "question": "James Watt is known for which of the following?",
    "options": [
+    "Discovery of radium and polonium",
     "Improvements to the steam engine",
-    "Atomic theory",
-    "Laws of planetary motion",
-    "Ornithology in India"
+    "Germ theory and pasteurisation",
+    "Number theory"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "James Watt is known for Improvements to the steam engine.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00064",
-   "question": "Which instrument measures rainfall?",
+   "id": "general-science-00059",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures rainfall?",
    "options": [
-    "Rain gauge",
+    "Jaisalmer",
     "Sedimentary rock",
-    "Mawsynram",
-    "Ionosphere"
+    "Rain gauge",
+    "About 21 per cent"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which instrument measures rainfall — Rain gauge.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00065",
+   "id": "general-science-00060",
    "question": "Project Elephant is associated with which of the following?",
    "options": [
-    "Promotion of fitness and sports",
-    "Conservation of elephants and corridors",
     "Electronic delivery of government services",
-    "Skilling and vocational training"
+    "Reintroduction of cheetahs in India",
+    "Conservation of elephants and corridors",
+    "Indigenous reusable space shuttle technology"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Project Elephant — Conservation of elephants and corridors.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00066",
+   "id": "general-science-00061",
    "question": "Mouse is best described as which of the following?",
    "options": [
+    "Running several tasks at the same time",
     "Pointing input device",
-    "Number system with base two",
-    "Restarting a computer",
-    "Protocol for retrieving email"
+    "Language used to style web pages",
+    "Human readable name of a website"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Mouse — Pointing input device.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00067",
+   "id": "general-science-00062",
+   "question": "Which technology was the main feature of the Fourth generation of computers?",
+   "options": [
+    "Vacuum tubes",
+    "Transistors",
+    "Integrated circuits",
+    "Microprocessors"
+   ],
+   "answer": 3,
+   "explanation": "The Fourth generation used Microprocessors.",
+   "topic": "Computer Generations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00063",
    "question": "Which of the following is an effect or source of Carbon dioxide?",
    "options": [
-    "Cause algal blooms in water",
-    "Air pollution with fine particulate matter",
+    "Cause acid rain and smog",
     "Traps heat and causes global warming",
+    "Causes skin lesions and cancer in groundwater",
     "Causes acid rain"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Carbon dioxide — Traps heat and causes global warming.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00068",
+   "id": "general-science-00064",
    "question": "Which element has the chemical symbol Tb?",
    "options": [
+    "Tennessine",
     "Terbium",
-    "Bismuth",
-    "Rhenium",
-    "Hassium"
+    "Copper",
+    "Caesium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Tb is the symbol of Terbium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00069",
+   "id": "general-science-00065",
    "question": "What is the SI unit of Inductance?",
    "options": [
-    "Pascal second",
-    "Watt",
     "Henry",
-    "Tesla"
+    "Volt",
+    "Watt",
+    "Reciprocal metre"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Inductance is the Henry.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00070",
+   "id": "general-science-00066",
    "question": "Which instrument is used to measure Objects above obstacles?",
    "options": [
-    "Sphygmomanometer",
-    "Spherometer",
     "Periscope",
+    "Sphygmomanometer",
+    "Hygroscope",
     "Manometer"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Periscope is used to measure Objects above obstacles.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00071",
+   "id": "general-science-00067",
    "question": "What is the main function of the Neurons in the human body?",
    "options": [
-    "Sensitive layer of the eye",
+    "Production of eggs",
     "Transmission of nerve impulses",
-    "Body immunity",
-    "Taste and speech"
+    "Protection and temperature regulation",
+    "Basic filtering units of the kidney"
    ],
    "answer": 1,
    "explanation": "The Neurons is responsible for Transmission of nerve impulses.",
@@ -1080,28 +1020,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00072",
+   "id": "general-science-00068",
    "question": "Deficiency of which nutrient causes Ariboflavinosis?",
    "options": [
-    "Iodine",
-    "Vitamin B1",
     "Vitamin B5",
-    "Vitamin B2"
+    "Vitamin B2",
+    "Vitamin K and Protein",
+    "Vitamin A"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00073",
+   "id": "general-science-00069",
    "question": "Which of the following causes Hepatitis B?",
    "options": [
-    "Measles virus",
+    "Treponema pallidum bacteria",
     "Hepatitis B virus",
-    "Fungi",
-    "Variola virus"
+    "Poliovirus",
+    "Hepatitis A virus"
    ],
    "answer": 1,
    "explanation": "Hepatitis B is caused by Hepatitis B virus.",
@@ -1110,118 +1050,118 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00074",
+   "id": "general-science-00070",
    "question": "Who is credited with Television?",
    "options": [
-    "Tim Berners-Lee",
-    "Alfred Nobel",
     "John Logie Baird",
-    "Karl von Drais"
+    "Ernest Rutherford",
+    "Dmitri Mendeleev",
+    "Frank Whittle"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Television — John Logie Baird.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00075",
+   "id": "general-science-00071",
    "question": "What is the chemical name of Green vitriol?",
    "options": [
-    "Calcium oxide (CaO)",
-    "Ethanol (C2H5OH)",
     "Ferrous sulphate (FeSO4.7H2O)",
+    "Calcium oxide (CaO)",
+    "Acetic acid (CH3COOH)",
     "Potassium hydroxide (KOH)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Green vitriol is Ferrous sulphate (FeSO4.7H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00076",
+   "id": "general-science-00072",
    "question": "Which branch of science deals with Plants?",
    "options": [
-    "Cardiology",
-    "Physiology",
     "Botany",
-    "Bacteriology"
+    "Gerontology",
+    "Dermatology",
+    "Horticulture"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Botany deals with Plants.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00077",
-   "question": "Which planet or body is described as: Aurora?",
+   "id": "general-science-00073",
+   "question": "Which planet or body is described as: Natural polar lights caused by charged solar particles hitting Earth's atmosphere?",
    "options": [
-    "Titan",
-    "Uranus",
     "Aurora",
-    "Andromeda"
+    "Halley's Comet",
+    "Titan",
+    "Mars"
    ],
-   "answer": 2,
-   "explanation": "Aurora — Aurora.",
+   "answer": 0,
+   "explanation": "Aurora — Natural polar lights caused by charged solar particles hitting Earth's atmosphere.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00078",
+   "id": "general-science-00074",
    "question": "Nicolaus Copernicus is known for which of the following?",
    "options": [
-    "Wireless telegraphy",
-    "Laws of inheritance",
     "Heliocentric model of the Solar System",
-    "Centigrade temperature scale"
+    "ABO blood group system",
+    "Phonograph and practical electric bulb",
+    "Number theory"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Nicolaus Copernicus is known for Heliocentric model of the Solar System.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00079",
-   "question": "What is the point on the surface above the earthquake focus called?",
+   "id": "general-science-00075",
+   "question": "In geography and Earth science, which answer matches: What is the point on the surface above the earthquake focus called?",
    "options": [
-    "Venus",
-    "Loo",
-    "Troposphere",
-    "Epicentre"
+    "Epicentre",
+    "Jaisalmer",
+    "Metamorphic rock",
+    "Igneous rock"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "What is the point on the surface above the earthquake focus called — Epicentre.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00080",
+   "id": "general-science-00076",
    "question": "Mangalyaan is associated with which of the following?",
    "options": [
-    "Skilling and vocational training",
+    "Solar observation from the Lagrange point L1",
+    "Conservation of elephants and corridors",
     "India's first Mars orbiter mission",
-    "Lifestyle for environment movement",
-    "Earth observation satellites for mapping"
+    "Integrated bill payment platform"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Mangalyaan — India's first Mars orbiter mission.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00081",
+   "id": "general-science-00077",
    "question": "Byte is best described as which of the following?",
    "options": [
     "Eight bits of digital data",
-    "Amount of data a connection can carry",
-    "Basic device that connects network devices",
-    "Storage device with no moving parts"
+    "Network covering a small area",
+    "Malware that locks files and demands payment",
+    "Short range wireless technology"
    ],
    "answer": 0,
    "explanation": "Byte — Eight bits of digital data.",
@@ -1230,43 +1170,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00082",
+   "id": "general-science-00078",
    "question": "Which technology was the main feature of the First generation of computers?",
    "options": [
     "Artificial intelligence",
-    "Integrated circuits",
     "Microprocessors",
-    "Vacuum tubes"
+    "Vacuum tubes",
+    "Integrated circuits"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The First generation used Vacuum tubes.",
    "topic": "Computer Generations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00083",
+   "id": "general-science-00079",
    "question": "Which of the following is an effect or source of Plastic waste?",
    "options": [
+    "Causes eutrophication of water bodies",
     "Damages the nervous system",
-    "Causes genetic damage and cancer",
-    "Persists in the environment for centuries",
-    "Cause acid rain and smog"
+    "Fine particles that reach deep into the lungs",
+    "Persists in the environment for centuries"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Plastic waste — Persists in the environment for centuries.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00084",
+   "id": "general-science-00080",
    "question": "Which element has the chemical symbol Lr?",
    "options": [
-    "Copernicium",
-    "Berkelium",
+    "Thulium",
+    "Gallium",
     "Lawrencium",
-    "Germanium"
+    "Carbon"
    ],
    "answer": 2,
    "explanation": "Lr is the symbol of Lawrencium.",
@@ -1275,88 +1215,88 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00085",
+   "id": "general-science-00081",
    "question": "What is the SI unit of Energy?",
    "options": [
-    "Joule",
-    "Steradian",
-    "Henry",
-    "Becquerel"
+    "Radian",
+    "Tesla",
+    "Watt",
+    "Joule"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The SI unit of Energy is the Joule.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00086",
+   "id": "general-science-00082",
    "question": "Which instrument is used to measure Electric current?",
    "options": [
-    "Radiometer",
     "Barometer",
     "Ammeter",
-    "Audiometer"
+    "Spectrometer",
+    "Electrocardiogram machine"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ammeter is used to measure Electric current.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00087",
+   "id": "general-science-00083",
    "question": "What is the main function of the Large intestine in the human body?",
    "options": [
-    "Formation of blood cells",
-    "Secretion of thyroxine",
-    "Largest vein",
-    "Absorption of water"
+    "Secretion of adrenaline",
+    "Production of sperm",
+    "Absorption of water",
+    "Controls blood sugar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Large intestine is responsible for Absorption of water.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00088",
+   "id": "general-science-00084",
    "question": "Deficiency of which nutrient causes Pernicious anaemia?",
    "options": [
+    "Iodine",
+    "Vitamin K",
     "Vitamin B12",
-    "Vitamin D",
-    "Zinc",
     "Vitamin B7"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00089",
+   "id": "general-science-00085",
    "question": "Which of the following causes Tetanus?",
    "options": [
-    "Bordetella pertussis bacteria",
-    "Yersinia pestis bacteria",
-    "Yellow fever virus",
-    "Clostridium tetani bacteria"
+    "Rabies virus",
+    "Neisseria gonorrhoeae bacteria",
+    "Clostridium tetani bacteria",
+    "Neisseria meningitidis bacteria"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Tetanus is caused by Clostridium tetani bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00090",
+   "id": "general-science-00086",
    "question": "Who is credited with Radium?",
    "options": [
-    "Johannes Gutenberg",
+    "Joseph Priestley",
     "Marie Curie",
-    "Daniel Gabriel Fahrenheit",
-    "Rene Laennec"
+    "Alexander Fleming",
+    "James Chadwick"
    ],
    "answer": 1,
    "explanation": "Radium — Marie Curie.",
@@ -1365,28 +1305,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00091",
+   "id": "general-science-00087",
    "question": "What is the chemical name of Gypsum?",
    "options": [
-    "Nitrous oxide (N2O)",
     "Sodium chloride (NaCl)",
     "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Solid carbon dioxide (CO2)",
+    "Phenol (C6H5OH)"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Gypsum is Calcium sulphate dihydrate (CaSO4.2H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00092",
+   "id": "general-science-00088",
    "question": "Which branch of science deals with Microorganisms?",
    "options": [
-    "Ornithology",
+    "Numismatics",
     "Microbiology",
-    "Apiculture",
-    "Mechanics"
+    "Pathology",
+    "Paediatrics"
    ],
    "answer": 1,
    "explanation": "Microbiology deals with Microorganisms.",
@@ -1395,28 +1335,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00093",
-   "question": "Which planet or body is described as: Comet?",
+   "id": "general-science-00089",
+   "question": "Which planet or body is described as: Icy Solar System body that develops a glowing coma and tail near the Sun?",
    "options": [
-    "Moon",
+    "Saturn",
     "Comet",
-    "Uranus",
-    "Meteorite"
+    "Neptune",
+    "Europa"
    ],
    "answer": 1,
-   "explanation": "Comet — Comet.",
+   "explanation": "Comet — Icy Solar System body that develops a glowing coma and tail near the Sun.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00094",
+   "id": "general-science-00090",
    "question": "Michael Faraday is known for which of the following?",
    "options": [
-    "Molecular theory and Avogadro's law",
+    "Plant physiology and radio waves",
     "Electromagnetic induction",
-    "Triple helical structure of collagen",
-    "Indian nuclear programme"
+    "Germ theory and pasteurisation",
+    "First powered aeroplane flight"
    ],
    "answer": 1,
    "explanation": "Michael Faraday is known for Electromagnetic induction.",
@@ -1425,43 +1365,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00095",
-   "question": "Which planet is called the Earth's twin?",
+   "id": "general-science-00091",
+   "question": "In geography and Earth science, which answer matches: Which planet is called the Earth's twin?",
    "options": [
-    "Rain gauge",
+    "Seismograph",
+    "October to December",
     "Venus",
-    "About 21 per cent",
-    "From the sea to the land"
+    "Outer core"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Which planet is called the Earth's twin — Venus.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00096",
+   "id": "general-science-00092",
    "question": "National Green Hydrogen Mission is associated with which of the following?",
    "options": [
-    "Integrated bill payment platform",
-    "Optical fibre connectivity to gram panchayats",
-    "Regional satellite navigation system",
-    "Green hydrogen production and export hub"
+    "Workhorse polar satellite launch vehicle",
+    "Electronic delivery of government services",
+    "Green hydrogen production and export hub",
+    "Lunar orbiter studying the Moon"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Green Hydrogen Mission — Green hydrogen production and export hub.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00097",
+   "id": "general-science-00093",
    "question": "Cache memory is best described as which of the following?",
    "options": [
-    "High level general purpose programming language",
+    "Address of a resource on the internet",
     "Very fast memory close to the CPU",
-    "Network covering a city",
-    "Network covering a small area"
+    "Basic device that connects network devices",
+    "Input device that captures sound"
    ],
    "answer": 1,
    "explanation": "Cache memory — Very fast memory close to the CPU.",
@@ -1470,28 +1410,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00098",
-   "question": "Which technology was the main feature of the Fifth generation of computers?",
-   "options": [
-    "Transistors",
-    "Artificial intelligence",
-    "Microprocessors",
-    "Integrated circuits"
-   ],
-   "answer": 1,
-   "explanation": "The Fifth generation used Artificial intelligence.",
-   "topic": "Computer Generations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00099",
+   "id": "general-science-00094",
    "question": "Which of the following is an effect or source of Electronic waste?",
    "options": [
-    "Causes acid rain",
-    "Causes eutrophication of water bodies",
+    "Causes fluorosis in excess",
+    "Cause algal blooms in water",
     "Releases heavy metals when dumped improperly",
-    "Reduces oxygen carrying capacity of blood"
+    "Causes genetic damage and cancer"
    ],
    "answer": 2,
    "explanation": "Electronic waste — Releases heavy metals when dumped improperly.",
@@ -1500,57 +1425,57 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00100",
+   "id": "general-science-00095",
    "question": "Which element has the chemical symbol K?",
    "options": [
+    "Ytterbium",
+    "Copernicium",
     "Potassium",
-    "Scandium",
-    "Actinium",
-    "Lanthanum"
+    "Platinum"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "K is the symbol of Potassium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00101",
+   "id": "general-science-00096",
    "question": "What is the SI unit of Force?",
    "options": [
-    "Newton",
-    "Katal",
-    "Lumen",
-    "Second"
+    "Reciprocal metre",
+    "Ampere",
+    "Henry",
+    "Newton"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The SI unit of Force is the Newton.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00102",
+   "id": "general-science-00097",
    "question": "Which instrument is used to measure Viscosity of liquids?",
    "options": [
-    "Viscometer",
-    "Endoscope",
-    "Geiger counter",
-    "Calorimeter"
+    "Odometer and Speedometer",
+    "Tachometer",
+    "Ammeter",
+    "Viscometer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Viscometer is used to measure Viscosity of liquids.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00103",
+   "id": "general-science-00098",
    "question": "What is the main function of the Heart in the human body?",
    "options": [
-    "Protection and temperature regulation",
-    "Largest artery",
-    "Transport of nutrients",
+    "Controls body metabolism",
+    "Master gland of the body",
+    "Helps in breathing",
     "Pumping blood"
    ],
    "answer": 3,
@@ -1560,27 +1485,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00104",
+   "id": "general-science-00099",
    "question": "Deficiency of which nutrient causes Goitre?",
    "options": [
-    "Vitamin B7",
-    "Vitamin B6",
-    "Vitamin K and Protein",
-    "Iodine"
+    "Iodine",
+    "Phosphorus",
+    "Iron",
+    "Vitamin D"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Deficiency of Iodine causes Goitre.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00105",
+   "id": "general-science-00100",
    "question": "Which of the following causes Malaria?",
    "options": [
-    "Poliovirus",
-    "Trypanosoma brucei",
-    "Fungi",
+    "Streptococcus pneumoniae bacteria",
+    "Bacillus anthracis bacteria",
+    "Leishmania donovani",
     "Plasmodium"
    ],
    "answer": 3,
@@ -1590,12 +1515,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00106",
+   "id": "general-science-00101",
    "question": "Who is credited with Oxygen?",
    "options": [
     "James Watt",
     "John Logie Baird",
-    "Jacob Perkins",
+    "Daniel Gabriel Fahrenheit",
     "Joseph Priestley"
    ],
    "answer": 3,
@@ -1605,27 +1530,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00107",
+   "id": "general-science-00102",
    "question": "What is the chemical name of Oil of vitriol?",
    "options": [
-    "Sulphuric acid (H2SO4)",
-    "Nitric acid (HNO3)",
-    "Magnesium oxide (MgO)",
-    "Acetylsalicylic acid"
+    "Silicon dioxide (SiO2)",
+    "Sodium sulphate (Na2SO4)",
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Sulphuric acid (H2SO4)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Oil of vitriol is Sulphuric acid (H2SO4).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00108",
+   "id": "general-science-00103",
    "question": "Which branch of science deals with Coins?",
    "options": [
     "Anatomy",
     "Botany",
-    "Taxonomy",
+    "Apiculture",
     "Numismatics"
    ],
    "answer": 3,
@@ -1635,27 +1560,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00109",
-   "question": "Which planet or body is described as: Sun?",
+   "id": "general-science-00104",
+   "question": "Which planet or body is described as: Nearest star to Earth?",
    "options": [
     "Saturn",
     "Mars",
-    "Astronomical unit",
+    "Uranus",
     "Sun"
    ],
    "answer": 3,
-   "explanation": "Sun — Sun.",
+   "explanation": "Sun — Nearest star to Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00110",
+   "id": "general-science-00105",
    "question": "Jagadish Chandra Bose is known for which of the following?",
    "options": [
     "Theory of evolution",
     "Heliocentric model of the Solar System",
-    "Absolute temperature scale",
+    "Triple helical structure of collagen",
     "Plant physiology and radio waves"
    ],
    "answer": 3,
@@ -1665,28 +1590,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00111",
-   "question": "Season of the retreating monsoon in India?",
+   "id": "general-science-00106",
+   "question": "In geography and Earth science, which answer matches: Season of the retreating monsoon in India?",
    "options": [
+    "Core",
+    "Diamond",
     "October to November",
-    "Mars",
-    "Mawsynram",
-    "Cherry blossom showers"
+    "Norwester (Kal Baisakhi)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Season of the retreating monsoon in India — October to November.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00112",
+   "id": "general-science-00107",
    "question": "BharatNet is associated with which of the following?",
    "options": [
     "Optical fibre connectivity to gram panchayats",
-    "Integrated bill payment platform",
-    "Eight national missions on climate",
-    "Cleanliness ranking of Indian cities"
+    "Electric vehicle promotion",
+    "Skilling and vocational training",
+    "Cultural integration across states"
    ],
    "answer": 0,
    "explanation": "BharatNet — Optical fibre connectivity to gram panchayats.",
@@ -1695,223 +1620,223 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00113",
+   "id": "general-science-00108",
    "question": "POP3 is best described as which of the following?",
    "options": [
-    "Devices that work as soon as they are connected",
-    "The processing unit that executes instructions",
-    "Address of a resource on the internet",
-    "Protocol for retrieving email"
+    "Device that forwards data between networks",
+    "Protocol for retrieving email",
+    "Step by step method to solve a problem",
+    "Power supply unit of a computer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "POP3 — Protocol for retrieving email.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00114",
-   "question": "Which generation of computers used Transistors?",
+   "id": "general-science-00109",
+   "question": "Which generation of computers used Artificial intelligence?",
    "options": [
-    "First generation",
-    "Third generation",
+    "Fourth generation",
     "Second generation",
-    "Fourth generation"
+    "First generation",
+    "Fifth generation"
    ],
-   "answer": 2,
-   "explanation": "Transistors were used in the Second generation.",
+   "answer": 3,
+   "explanation": "Artificial intelligence were used in the Fifth generation.",
    "topic": "Computer Generations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00115",
+   "id": "general-science-00110",
    "question": "Which of the following is an effect or source of Nitrogen oxides?",
    "options": [
+    "Damage marine life and coastlines",
+    "Bioaccumulates and damages the brain",
     "Cause acid rain and smog",
-    "Air pollution with fine particulate matter",
-    "Releases heavy metals when dumped improperly",
-    "Potent greenhouse gas from livestock and paddy fields"
+    "Traps heat and causes global warming"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nitrogen oxides — Cause acid rain and smog.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00116",
+   "id": "general-science-00111",
    "question": "Which element has the chemical symbol Cl?",
    "options": [
-    "Flerovium",
-    "Chlorine",
-    "Beryllium",
-    "Gold"
+    "Copernicium",
+    "Mercury",
+    "Phosphorus",
+    "Chlorine"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Cl is the symbol of Chlorine.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00117",
+   "id": "general-science-00112",
    "question": "What is the SI unit of Wave number?",
    "options": [
-    "Candela",
-    "Reciprocal metre",
     "Radian",
-    "Second"
+    "Steradian",
+    "Reciprocal metre",
+    "Kelvin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The SI unit of Wave number is the Reciprocal metre.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00118",
+   "id": "general-science-00113",
    "question": "Which instrument is used to measure Small electric currents?",
    "options": [
+    "Nephelometer",
     "Galvanometer",
-    "Ammeter",
-    "Barometer",
-    "Tachometer"
+    "Sphygmomanometer",
+    "Kymograph"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Galvanometer is used to measure Small electric currents.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00119",
+   "id": "general-science-00114",
    "question": "What is the main function of the White blood cells in the human body?",
    "options": [
-    "Controls blood sugar",
-    "Filtration of blood and urine formation",
-    "Body immunity",
-    "Controls body metabolism"
+    "Formation of blood cells",
+    "Secretion of adrenaline",
+    "Sensitive layer of the eye",
+    "Body immunity"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The White blood cells is responsible for Body immunity.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00120",
+   "id": "general-science-00115",
    "question": "Deficiency of which nutrient causes Dehydration?",
    "options": [
+    "Vitamin E",
     "Vitamin B3",
-    "Sodium",
-    "Iodine",
-    "Fluorine"
+    "Vitamin K and Protein",
+    "Sodium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Deficiency of Sodium causes Dehydration.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00121",
+   "id": "general-science-00116",
    "question": "Which of the following causes Ringworm?",
    "options": [
-    "Neisseria meningitidis bacteria",
-    "Salmonella typhi bacteria",
+    "Chikungunya virus",
     "Fungi",
-    "Streptococcus pneumoniae bacteria"
+    "Bacillus anthracis bacteria",
+    "Sarcoptes scabiei mite"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ringworm is caused by Fungi.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00122",
+   "id": "general-science-00117",
    "question": "Who is credited with Polio vaccine?",
    "options": [
+    "Guglielmo Marconi",
+    "Willis Carrier",
     "Jonas Salk",
-    "Dmitri Mendeleev",
-    "Rudolf Diesel",
     "Alfred Nobel"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Polio vaccine — Jonas Salk.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00123",
+   "id": "general-science-00118",
    "question": "What is the chemical name of Marble?",
    "options": [
+    "Phenol (C6H5OH)",
     "Calcium carbonate (CaCO3)",
-    "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Sodium chloride (NaCl)",
-    "Sodium sulphate (Na2SO4)"
+    "Trinitrotoluene",
+    "Ferrous sulphate (FeSO4.7H2O)"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Marble is Calcium carbonate (CaCO3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00124",
+   "id": "general-science-00119",
    "question": "Which branch of science deals with Heredity and variation?",
    "options": [
+    "Zoology",
+    "Palaeontology",
     "Genetics",
-    "Dermatology",
-    "Pisciculture",
     "Physiology"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Genetics deals with Heredity and variation.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00125",
-   "question": "Which planet or body is described as: Halley's Comet?",
+   "id": "general-science-00120",
+   "question": "Which planet or body is described as: Short-period comet visible from Earth roughly every 76 years?",
    "options": [
+    "Jupiter",
+    "Astronomical unit",
     "Halley's Comet",
-    "Ganymede",
-    "Earth",
     "Uranus"
    ],
-   "answer": 0,
-   "explanation": "Halley's Comet — Halley's Comet.",
+   "answer": 2,
+   "explanation": "Halley's Comet — Short-period comet visible from Earth roughly every 76 years.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00126",
+   "id": "general-science-00121",
    "question": "Alexander Fleming is known for which of the following?",
    "options": [
+    "Laws of planetary motion",
+    "Ohm's law",
     "Discovery of penicillin",
-    "Phonograph and practical electric bulb",
-    "Genetic code",
     "Laws of inheritance"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Alexander Fleming is known for Discovery of penicillin.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00127",
-   "question": "What is the instrument used to measure earthquake intensity?",
+   "id": "general-science-00122",
+   "question": "In geography and Earth science, which answer matches: What is the instrument used to measure earthquake intensity?",
    "options": [
-    "From the land to the sea",
+    "Wind vane",
     "Seismograph",
-    "Loo",
-    "Outer core"
+    "About 21 per cent",
+    "South-west monsoon"
    ],
    "answer": 1,
    "explanation": "What is the instrument used to measure earthquake intensity — Seismograph.",
@@ -1920,58 +1845,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00128",
+   "id": "general-science-00123",
    "question": "SWAYAM is associated with which of the following?",
    "options": [
-    "Electric vehicle promotion",
     "Free online courses platform",
-    "Digital infrastructure for school education",
-    "Broadband for all by 2024"
+    "Earth observation satellites for mapping",
+    "Online library for students",
+    "Reintroduction of cheetahs in India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "SWAYAM — Free online courses platform.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00129",
+   "id": "general-science-00124",
    "question": "LAN is best described as which of the following?",
    "options": [
-    "Input device that captures sound",
-    "Software used to view web pages",
-    "Protocol for transferring files",
-    "Network covering a small area"
+    "Interface that uses icons and windows",
+    "Malicious program disguised as useful software",
+    "Network covering a small area",
+    "Step by step method to solve a problem"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "LAN — Network covering a small area.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00130",
+   "id": "general-science-00125",
    "question": "Which of the following is an effect or source of Methane?",
    "options": [
-    "Raises water temperature and harms aquatic life",
     "Potent greenhouse gas from livestock and paddy fields",
-    "Causes genetic damage and cancer",
-    "Damage marine life and coastlines"
+    "Persists in the environment for centuries",
+    "Damages the nervous system",
+    "Cause algal blooms in water"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Methane — Potent greenhouse gas from livestock and paddy fields.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00131",
+   "id": "general-science-00126",
    "question": "Which element has the chemical symbol F?",
    "options": [
-    "Antimony",
-    "Indium",
+    "Copernicium",
+    "Tungsten",
     "Fluorine",
-    "Palladium"
+    "Francium"
    ],
    "answer": 2,
    "explanation": "F is the symbol of Fluorine.",
@@ -1980,87 +1905,87 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00132",
+   "id": "general-science-00127",
    "question": "What is the SI unit of Length?",
    "options": [
-    "Coulomb",
-    "Tesla",
-    "Steradian",
-    "Metre"
+    "Weber",
+    "Metre",
+    "Lumen",
+    "Becquerel"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Length is the Metre.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00133",
+   "id": "general-science-00128",
    "question": "Which instrument is used to measure Blood pressure variations?",
    "options": [
-    "Tachometer",
     "Voltmeter",
     "Kymograph",
-    "Spectrometer"
+    "Lactometer",
+    "Speedometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Kymograph is used to measure Blood pressure variations.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00134",
+   "id": "general-science-00129",
    "question": "What is the main function of the Red blood cells in the human body?",
    "options": [
-    "Transport of oxygen",
-    "Absorption of digested food",
-    "Transmission of nerve impulses",
-    "Pumping blood"
+    "Largest vein",
+    "Protection and temperature regulation",
+    "Basic filtering units of the kidney",
+    "Transport of oxygen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Red blood cells is responsible for Transport of oxygen.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00135",
+   "id": "general-science-00130",
    "question": "Deficiency of which nutrient causes Delayed blood clotting?",
    "options": [
-    "Vitamin C",
-    "Iodine",
-    "Fluorine",
-    "Vitamin K and Protein"
+    "Magnesium",
+    "Copper",
+    "Vitamin K and Protein",
+    "Vitamin E"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00136",
+   "id": "general-science-00131",
    "question": "Which of the following causes Filariasis?",
    "options": [
-    "Wuchereria bancrofti",
-    "Mycobacterium leprae bacteria",
-    "Hepatitis B virus",
-    "Plasmodium"
+    "Sarcoptes scabiei mite",
+    "Trypanosoma brucei",
+    "Poliovirus",
+    "Wuchereria bancrofti"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Filariasis is caused by Wuchereria bancrofti.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00137",
+   "id": "general-science-00132",
    "question": "Who is credited with Electromagnetic induction?",
    "options": [
-    "Edward Jenner",
+    "Antonie van Leeuwenhoek",
     "Michael Faraday",
-    "Wilhelm Roentgen",
+    "Johannes Kepler",
     "Max Planck"
    ],
    "answer": 1,
@@ -2070,88 +1995,88 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00138",
+   "id": "general-science-00133",
    "question": "What is the chemical name of Formalin?",
    "options": [
-    "Sodium sulphate (Na2SO4)",
-    "Calcium carbonate (CaCO3)",
     "Aqueous formaldehyde (HCHO)",
-    "Solid carbon dioxide (CO2)"
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Phenol (C6H5OH)",
+    "Sodium bicarbonate and tartaric acid"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Formalin is Aqueous formaldehyde (HCHO).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00139",
+   "id": "general-science-00134",
    "question": "Which branch of science deals with Solid Earth and its rocks?",
    "options": [
-    "Ecology",
     "Geology",
-    "Biochemistry",
-    "Radiology"
+    "Bacteriology",
+    "Pharmacology",
+    "Cardiology"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geology deals with Solid Earth and its rocks.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00140",
-   "question": "Which planet or body is described as: Pluto?",
+   "id": "general-science-00135",
+   "question": "Which planet or body is described as: Dwarf planet in the Kuiper belt, formerly classified as the ninth planet?",
    "options": [
-    "Mercury",
     "Pluto",
-    "Venus",
-    "Aurora"
+    "Milky Way",
+    "Lunar eclipse",
+    "Titan"
    ],
-   "answer": 1,
-   "explanation": "Pluto — Pluto.",
+   "answer": 0,
+   "explanation": "Pluto — Dwarf planet in the Kuiper belt, formerly classified as the ninth planet.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00141",
+   "id": "general-science-00136",
    "question": "Niels Bohr is known for which of the following?",
    "options": [
-    "Bacteriology and tuberculosis bacillus",
     "Atomic model",
-    "Discovery of radium and polonium",
-    "Synthesis of nucleic acids"
+    "Centigrade temperature scale",
+    "Double helix structure of DNA",
+    "Wireless telegraphy"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Niels Bohr is known for Atomic model.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00142",
-   "question": "Direction of the north-east monsoon winds?",
+   "id": "general-science-00137",
+   "question": "In geography and Earth science, which answer matches: Direction of the north-east monsoon winds?",
    "options": [
-    "Venus",
-    "Mars",
     "From the land to the sea",
-    "South-west monsoon"
+    "Metamorphic rock",
+    "Outer core",
+    "Troposphere"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Direction of the north-east monsoon winds — From the land to the sea.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00143",
+   "id": "general-science-00138",
    "question": "Aditya-L1 is associated with which of the following?",
    "options": [
+    "India's heavy lift launch vehicle",
     "Cleanliness ranking of Indian cities",
-    "Free online courses platform",
     "Solar observation from the Lagrange point L1",
-    "Regional navigation satellite"
+    "Electronic delivery of government services"
    ],
    "answer": 2,
    "explanation": "Aditya-L1 — Solar observation from the Lagrange point L1.",
@@ -2160,13 +2085,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00144",
+   "id": "general-science-00139",
    "question": "SMTP is best described as which of the following?",
    "options": [
-    "Malicious program that spreads on its own",
-    "Restarting a computer",
+    "Running several tasks at the same time",
+    "Informal description of a program",
     "Protocol for sending email",
-    "Wireless local area networking technology"
+    "Program that converts assembly language to machine code"
    ],
    "answer": 2,
    "explanation": "SMTP — Protocol for sending email.",
@@ -2175,283 +2100,268 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00145",
-   "question": "Which generation of computers used Integrated circuits?",
-   "options": [
-    "Third generation",
-    "Fourth generation",
-    "Fifth generation",
-    "Second generation"
-   ],
-   "answer": 0,
-   "explanation": "Integrated circuits were used in the Third generation.",
-   "topic": "Computer Generations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00146",
+   "id": "general-science-00140",
    "question": "Which of the following is an effect or source of Lead?",
    "options": [
-    "Reduces oxygen carrying capacity of blood",
-    "Causes acid rain",
-    "Cause algal blooms in water",
-    "Damages the nervous system"
+    "Releases heavy metals when dumped improperly",
+    "Bioaccumulates and damages the brain",
+    "Damages the nervous system",
+    "Causes hearing loss"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Lead — Damages the nervous system.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00147",
+   "id": "general-science-00141",
    "question": "Which element has the chemical symbol Ar?",
    "options": [
-    "Einsteinium",
-    "Argon",
-    "Molybdenum",
-    "Zinc"
+    "Bismuth",
+    "Copernicium",
+    "Aluminium",
+    "Argon"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Ar is the symbol of Argon.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00148",
+   "id": "general-science-00142",
    "question": "What is the SI unit of Electric charge?",
    "options": [
-    "Henry",
-    "Steradian",
     "Coulomb",
-    "Pascal second"
+    "Reciprocal metre",
+    "Volt",
+    "Watt"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Electric charge is the Coulomb.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00149",
+   "id": "general-science-00143",
    "question": "Which instrument is used to measure Blood pressure?",
    "options": [
+    "Galvanometer",
     "Sphygmomanometer",
-    "Nephelometer",
-    "Stethoscope",
-    "Calorimeter"
+    "Viscometer",
+    "Periscope"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Sphygmomanometer is used to measure Blood pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00150",
+   "id": "general-science-00144",
    "question": "What is the main function of the Insulin in the human body?",
    "options": [
-    "Oxygen carrying pigment",
-    "Controls blood sugar",
-    "Largest vein",
-    "Pumping blood"
+    "Hearing in the ear",
+    "Helps in breathing",
+    "Filtration of blood and urine formation",
+    "Controls blood sugar"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Insulin is responsible for Controls blood sugar.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00151",
+   "id": "general-science-00145",
    "question": "Deficiency of which nutrient causes Anaemia and bone disorders?",
    "options": [
-    "Vitamin C",
-    "Vitamin B6",
-    "Phosphorus",
-    "Copper"
+    "Copper",
+    "Fluorine",
+    "Vitamin B5",
+    "Vitamin B1"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00152",
+   "id": "general-science-00146",
    "question": "Which of the following causes Meningitis?",
    "options": [
+    "Mumps virus",
+    "Corynebacterium diphtheriae bacteria",
     "Rhinovirus",
-    "Neisseria meningitidis bacteria",
-    "Yellow fever virus",
-    "Plasmodium"
+    "Neisseria meningitidis bacteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Meningitis is caused by Neisseria meningitidis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00153",
+   "id": "general-science-00147",
    "question": "Who is credited with Electric bulb?",
    "options": [
-    "Max Planck",
+    "J. J. Thomson",
+    "Michael Faraday",
     "Thomas Alva Edison",
-    "Johannes Kepler",
-    "J. J. Thomson"
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Electric bulb — Thomas Alva Edison.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00154",
+   "id": "general-science-00148",
    "question": "What is the chemical name of Quick lime?",
    "options": [
-    "Calcium oxide (CaO)",
-    "Zinc chloride (ZnCl2)",
+    "Calcium carbonate (CaCO3)",
     "Calcium hydroxide (Ca(OH)2)",
-    "Acetylsalicylic acid"
+    "Copper sulphate (CuSO4.5H2O)",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Quick lime is Calcium oxide (CaO).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00155",
+   "id": "general-science-00149",
    "question": "Which branch of science deals with Living organisms?",
    "options": [
-    "Radiology",
+    "Astronomy",
+    "Paediatrics",
     "Biology",
-    "Herpetology",
-    "Ophthalmology"
+    "Pisciculture"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Biology deals with Living organisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00156",
-   "question": "Which planet or body is described as: Nebula?",
+   "id": "general-science-00150",
+   "question": "Which planet or body is described as: Giant cloud of gas and dust in space?",
    "options": [
     "Earth",
+    "Black hole",
     "Nebula",
-    "Europa",
-    "Aurora"
+    "Europa"
    ],
-   "answer": 1,
-   "explanation": "Nebula — Nebula.",
+   "answer": 2,
+   "explanation": "Nebula — Giant cloud of gas and dust in space.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00157",
+   "id": "general-science-00151",
    "question": "Galileo Galilei is known for which of the following?",
    "options": [
-    "Synthesis of nucleic acids",
+    "Electromagnetic theory",
+    "First powered aeroplane flight",
     "Laws of falling bodies and telescope studies",
-    "Charles's law of gases",
-    "Telephone"
+    "Genetic code"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Galileo Galilei is known for Laws of falling bodies and telescope studies.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00158",
-   "question": "Which coast of India receives winter rainfall from the north-east monsoon?",
+   "id": "general-science-00152",
+   "question": "In geography and Earth science, which answer matches: Which coast of India receives winter rainfall from the north-east monsoon?",
    "options": [
-    "Eye",
-    "Talc",
-    "South-west monsoon",
-    "Coromandel Coast"
+    "Coromandel Coast",
+    "October to November",
+    "Venus",
+    "Metamorphic rock"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Which coast of India receives winter rainfall from the north-east monsoon — Coromandel Coast.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00159",
+   "id": "general-science-00153",
    "question": "AMRUT is associated with which of the following?",
    "options": [
-    "Electric vehicle promotion",
-    "Regional satellite navigation system",
+    "Cloud computing initiative of the government",
     "Urban water supply and sewerage improvement",
-    "Indigenous reusable space shuttle technology"
+    "Adoption of electric vehicles",
+    "Electronic delivery of government services"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "AMRUT — Urban water supply and sewerage improvement.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00160",
+   "id": "general-science-00154",
    "question": "SMPS is best described as which of the following?",
    "options": [
-    "Power supply unit of a computer",
-    "Restarting a computer",
-    "Protocol for retrieving email",
-    "Output device that produces hard copies"
+    "Language used to structure web pages",
+    "Field that uniquely identifies a record",
+    "Malicious program that attaches to files",
+    "Power supply unit of a computer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "SMPS — Power supply unit of a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00161",
+   "id": "general-science-00155",
    "question": "Which of the following is an effect or source of Oil spills?",
    "options": [
-    "Causes genetic damage and cancer",
-    "Cause algal blooms in water",
     "Damage marine life and coastlines",
-    "Fine particles that reach deep into the lungs"
+    "Traps heat and causes global warming",
+    "Causes skin lesions and cancer in groundwater",
+    "Cause acid rain and smog"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Oil spills — Damage marine life and coastlines.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00162",
+   "id": "general-science-00156",
    "question": "Which element has the chemical symbol Rn?",
    "options": [
-    "Plutonium",
-    "Xenon",
-    "Radon",
-    "Selenium"
+    "Boron",
+    "Dubnium",
+    "Carbon",
+    "Radon"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Rn is the symbol of Radon.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00163",
+   "id": "general-science-00157",
    "question": "What is the SI unit of Absorbed dose?",
    "options": [
-    "Ampere",
+    "Tesla",
     "Gray",
-    "Joule per Kelvin",
-    "Farad"
+    "Kilogram",
+    "Second"
    ],
    "answer": 1,
    "explanation": "The SI unit of Absorbed dose is the Gray.",
@@ -2460,28 +2370,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00164",
+   "id": "general-science-00158",
    "question": "Which instrument is used to measure High temperature?",
    "options": [
-    "Hygroscope",
-    "Audiometer",
-    "Thermometer",
-    "Pyrometer"
+    "Nephelometer",
+    "Stethoscope",
+    "Pyrometer",
+    "Calorimeter"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Pyrometer is used to measure High temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00165",
+   "id": "general-science-00159",
    "question": "What is the main function of the Adrenal gland in the human body?",
    "options": [
     "Secretion of adrenaline",
-    "Protection and temperature regulation",
-    "Production of sperm",
-    "Sensitive layer of the eye"
+    "Body immunity",
+    "Largest artery",
+    "Helps in breathing"
    ],
    "answer": 0,
    "explanation": "The Adrenal gland is responsible for Secretion of adrenaline.",
@@ -2490,13 +2400,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00166",
+   "id": "general-science-00160",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Vitamin K",
+    "Zinc",
     "Iron",
-    "Vitamin B2",
-    "Vitamin B3"
+    "Vitamin E",
+    "Sodium"
    ],
    "answer": 1,
    "explanation": "Deficiency of Iron causes Anaemia.",
@@ -2505,42 +2415,42 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00167",
+   "id": "general-science-00161",
    "question": "Which of the following causes Rabies?",
    "options": [
+    "Mycobacterium tuberculosis bacteria",
+    "Leishmania donovani",
     "Rabies virus",
-    "Poliovirus",
-    "Neisseria gonorrhoeae bacteria",
-    "Measles virus"
+    "Entamoeba histolytica"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rabies is caused by Rabies virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00168",
+   "id": "general-science-00162",
    "question": "Who is credited with Theory of relativity?",
    "options": [
-    "Antonie van Leeuwenhoek",
-    "Thomas Alva Edison",
+    "Rudolf Diesel",
     "Albert Einstein",
-    "Henry Cavendish"
+    "Alfred Nobel",
+    "Daniel Gabriel Fahrenheit"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Theory of relativity — Albert Einstein.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00169",
+   "id": "general-science-00163",
    "question": "What is the chemical name of Alum?",
    "options": [
-    "Acetic acid (CH3COOH)",
-    "Magnesium hydroxide (Mg(OH)2)",
-    "Sodium bicarbonate (NaHCO3)",
+    "Sulphuric acid (H2SO4)",
+    "Sodium carbonate (Na2CO3)",
+    "Potassium nitrate (KNO3)",
     "Potassium aluminium sulphate"
    ],
    "answer": 3,
@@ -2550,88 +2460,88 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00170",
+   "id": "general-science-00164",
    "question": "Which branch of science deals with Physics of celestial objects?",
    "options": [
     "Mycology",
-    "Biology",
-    "Astrophysics",
-    "Nuclear physics"
+    "Optics",
+    "Oceanography",
+    "Astrophysics"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Astrophysics deals with Physics of celestial objects.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00171",
-   "question": "Which planet or body is described as: Black hole?",
+   "id": "general-science-00165",
+   "question": "Which planet or body is described as: Region of spacetime with gravity so strong that even light cannot escape?",
    "options": [
-    "Milky Way",
-    "Earth",
-    "Black hole",
-    "Asteroid"
+    "Sirius",
+    "Aurora",
+    "Uranus",
+    "Black hole"
    ],
-   "answer": 2,
-   "explanation": "Black hole — Black hole.",
+   "answer": 3,
+   "explanation": "Black hole — Region of spacetime with gravity so strong that even light cannot escape.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00172",
+   "id": "general-science-00166",
    "question": "Max Planck is known for which of the following?",
    "options": [
     "Kinetic theory of gases",
-    "Laws of falling bodies and telescope studies",
-    "Quantum theory",
-    "Missile and space launch technology"
+    "Raman effect",
+    "Periodic table of elements",
+    "Quantum theory"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Max Planck is known for Quantum theory.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00173",
-   "question": "Direction of the south-west monsoon winds?",
+   "id": "general-science-00167",
+   "question": "In geography and Earth science, which answer matches: Direction of the south-west monsoon winds?",
    "options": [
-    "Outer core",
-    "Tropical monsoon climate",
     "From the sea to the land",
+    "Mawsynram",
+    "Coromandel Coast",
     "Venus"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Direction of the south-west monsoon winds — From the sea to the land.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00174",
+   "id": "general-science-00168",
    "question": "PMAY-Urban is associated with which of the following?",
    "options": [
+    "Online library for students",
+    "Electric vehicle promotion",
     "Clean cooking fuel for poor households",
-    "Communication satellites of India",
-    "Affordable housing in urban areas",
-    "Skilling and vocational training"
+    "Affordable housing in urban areas"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "PMAY-Urban — Affordable housing in urban areas.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00175",
+   "id": "general-science-00169",
    "question": "RAM is best described as which of the following?",
    "options": [
-    "The processing unit that executes instructions",
+    "Universal character encoding standard",
     "Volatile main memory used for running programs",
-    "Program that maintains and optimises the system",
-    "Power supply unit of a computer"
+    "When data requested is found in cache memory",
+    "Amount of data a connection can carry"
    ],
    "answer": 1,
    "explanation": "RAM — Volatile main memory used for running programs.",
@@ -2640,28 +2550,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00176",
-   "question": "Which generation of computers used Artificial intelligence?",
-   "options": [
-    "Third generation",
-    "Fifth generation",
-    "Second generation",
-    "First generation"
-   ],
-   "answer": 1,
-   "explanation": "Artificial intelligence were used in the Fifth generation.",
-   "topic": "Computer Generations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00177",
+   "id": "general-science-00170",
    "question": "Which of the following is an effect or source of Carbon monoxide?",
    "options": [
     "Reduces oxygen carrying capacity of blood",
-    "Damages the nervous system",
-    "Air pollution with fine particulate matter",
-    "Causes fluorosis in excess"
+    "Potent greenhouse gas from livestock and paddy fields",
+    "Releases heavy metals when dumped improperly",
+    "Traps heat and causes global warming"
    ],
    "answer": 0,
    "explanation": "Carbon monoxide — Reduces oxygen carrying capacity of blood.",
@@ -2670,43 +2565,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00178",
+   "id": "general-science-00171",
    "question": "Which element has the chemical symbol Si?",
    "options": [
-    "Boron",
-    "Rutherfordium",
-    "Tennessine",
-    "Silicon"
+    "Silicon",
+    "Vanadium",
+    "Iridium",
+    "Thulium"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Si is the symbol of Silicon.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00179",
+   "id": "general-science-00172",
    "question": "What is the SI unit of Viscosity (dynamic)?",
    "options": [
-    "Second",
     "Pascal second",
-    "Hertz",
-    "Kelvin"
+    "Becquerel",
+    "Gray",
+    "Second"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The SI unit of Viscosity (dynamic) is the Pascal second.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00180",
+   "id": "general-science-00173",
    "question": "Which instrument is used to measure Speed and distance?",
    "options": [
     "Odometer and Speedometer",
-    "Endoscope",
-    "Spherometer",
-    "Pyrometer"
+    "Stethoscope",
+    "Voltmeter",
+    "Periscope"
    ],
    "answer": 0,
    "explanation": "Odometer and Speedometer is used to measure Speed and distance.",
@@ -2715,12 +2610,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00181",
+   "id": "general-science-00174",
    "question": "What is the main function of the Brain in the human body?",
    "options": [
-    "Production of blood cells",
-    "Largest vein",
-    "Taste and speech",
+    "Controls blood sugar",
+    "Production of sperm",
+    "Detoxification and bile secretion",
     "Control centre of the body"
    ],
    "answer": 3,
@@ -2730,27 +2625,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00182",
+   "id": "general-science-00175",
    "question": "Deficiency of which nutrient causes Tooth decay?",
    "options": [
+    "Calcium",
     "Fluorine",
-    "Vitamin B6",
-    "Vitamin B2",
-    "Potassium"
+    "Vitamin D",
+    "Vitamin C"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Deficiency of Fluorine causes Tooth decay.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00183",
+   "id": "general-science-00176",
    "question": "Which of the following causes Cholera?",
    "options": [
-    "Influenza virus",
-    "Yellow fever virus",
-    "Variola virus",
+    "Poliovirus",
+    "Streptococcus pneumoniae bacteria",
+    "Clostridium tetani bacteria",
     "Vibrio cholerae bacteria"
    ],
    "answer": 3,
@@ -2760,102 +2655,102 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00184",
+   "id": "general-science-00177",
    "question": "Who is credited with Motor car?",
    "options": [
-    "Jonas Salk",
-    "Karl Benz",
-    "Edward Jenner",
-    "Galileo Galilei"
+    "Ernest Rutherford",
+    "Galileo Galilei",
+    "Niels Bohr",
+    "Karl Benz"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Motor car — Karl Benz.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00185",
+   "id": "general-science-00178",
    "question": "What is the chemical name of Quartz?",
    "options": [
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
     "Silicon dioxide (SiO2)",
-    "Nitric acid (HNO3)",
-    "Ethanol (C2H5OH)",
-    "Potassium aluminium sulphate"
+    "Sulphuric acid (H2SO4)",
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Quartz is Silicon dioxide (SiO2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00186",
+   "id": "general-science-00179",
    "question": "Which branch of science deals with Viruses?",
    "options": [
-    "Genetics",
     "Virology",
-    "Ecology",
-    "Ichthyology"
+    "Pharmacology",
+    "Gerontology",
+    "Electromagnetism"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Virology deals with Viruses.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00187",
-   "question": "Which planet or body is described as: Sirius?",
+   "id": "general-science-00180",
+   "question": "Which planet or body is described as: Brightest star in the night sky?",
    "options": [
-    "Jupiter",
     "Sirius",
-    "Mercury",
-    "Sun"
+    "Lunar eclipse",
+    "Solar eclipse",
+    "Comet"
    ],
-   "answer": 1,
-   "explanation": "Sirius — Sirius.",
+   "answer": 0,
+   "explanation": "Sirius — Brightest star in the night sky.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00188",
+   "id": "general-science-00181",
    "question": "Daniel Fahrenheit is known for which of the following?",
    "options": [
-    "Discovery of penicillin",
     "Fahrenheit temperature scale",
-    "Bacteriology and tuberculosis bacillus",
-    "Boyle's law of gases"
+    "Double helix structure of DNA",
+    "ABO blood group system",
+    "Indian space programme"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Daniel Fahrenheit is known for Fahrenheit temperature scale.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00189",
-   "question": "Which type of rock is formed from cooled magma?",
+   "id": "general-science-00182",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed from cooled magma?",
    "options": [
-    "Coromandel Coast",
-    "Monsoon",
     "Igneous rock",
-    "Lava"
+    "From the land to the sea",
+    "Focus",
+    "Venus"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which type of rock is formed from cooled magma — Igneous rock.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00190",
+   "id": "general-science-00183",
    "question": "National Action Plan on Climate Change is associated with which of the following?",
    "options": [
-    "Delivery of services through digital platforms",
-    "Communication and weather satellites",
-    "Conservation of tigers and their habitats",
+    "Soft landing near the lunar south pole",
+    "Online library for students",
+    "Integrated bill payment platform",
     "Eight national missions on climate"
    ],
    "answer": 3,
@@ -2865,13 +2760,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00191",
+   "id": "general-science-00184",
    "question": "Compiler is best described as which of the following?",
    "options": [
-    "Firmware that starts the computer",
-    "Language used to query databases",
+    "Standard code for representing characters",
+    "Disk space used as an extension of RAM",
     "Program that converts source code into machine code",
-    "Running several tasks at the same time"
+    "Program that maintains and optimises the system"
    ],
    "answer": 2,
    "explanation": "Compiler — Program that converts source code into machine code.",
@@ -2880,13 +2775,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00192",
+   "id": "general-science-00185",
    "question": "Which of the following is an effect or source of Sulphur dioxide?",
    "options": [
     "Causes acid rain",
-    "Causes eutrophication of water bodies",
     "Causes fluorosis in excess",
-    "Damage marine life and coastlines"
+    "Bioaccumulates and damages the brain",
+    "Damages the nervous system"
    ],
    "answer": 0,
    "explanation": "Sulphur dioxide — Causes acid rain.",
@@ -2895,103 +2790,103 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00193",
+   "id": "general-science-00186",
    "question": "Which element has the chemical symbol In?",
    "options": [
-    "Nihonium",
-    "Erbium",
-    "Indium",
-    "Boron"
+    "Niobium",
+    "Fermium",
+    "Thulium",
+    "Indium"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "In is the symbol of Indium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00194",
+   "id": "general-science-00187",
    "question": "What is the SI unit of Pressure?",
    "options": [
-    "Joule",
-    "Henry",
     "Pascal",
-    "Joule per Kelvin"
+    "Metre",
+    "Joule",
+    "Coulomb"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The SI unit of Pressure is the Pascal.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00195",
+   "id": "general-science-00188",
    "question": "Which instrument is used to measure Properties of light?",
    "options": [
-    "Sphygmomanometer",
-    "Seismograph",
-    "Ammeter",
-    "Spectrometer"
+    "Spectrometer",
+    "Transducer",
+    "Odometer and Speedometer",
+    "Cardiograph"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Spectrometer is used to measure Properties of light.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00196",
+   "id": "general-science-00189",
    "question": "What is the main function of the Skin in the human body?",
    "options": [
-    "Largest artery",
     "Absorption of digested food",
-    "Sensitive layer of the eye",
-    "Protection and temperature regulation"
+    "Absorption of water",
+    "Protection and temperature regulation",
+    "Control centre of the body"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Skin is responsible for Protection and temperature regulation.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00197",
+   "id": "general-science-00190",
    "question": "Deficiency of which nutrient causes Scurvy?",
    "options": [
+    "Sodium",
+    "Phosphorus",
     "Vitamin C",
-    "Vitamin A",
-    "Zinc",
-    "Vitamin B1"
+    "Magnesium"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin C causes Scurvy.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00198",
+   "id": "general-science-00191",
    "question": "Which of the following causes Poliomyelitis?",
    "options": [
-    "Trypanosoma brucei",
+    "Varicella zoster virus",
+    "Poliovirus",
     "Mycobacterium leprae bacteria",
-    "Measles virus",
-    "Poliovirus"
+    "Mycobacterium tuberculosis bacteria"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Poliomyelitis is caused by Poliovirus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00199",
+   "id": "general-science-00192",
    "question": "Who is credited with Vaccination against smallpox?",
    "options": [
     "Edward Jenner",
-    "Jacob Perkins",
+    "Joseph Lister",
     "Wilhelm Roentgen",
-    "Daniel Gabriel Fahrenheit"
+    "Charles Babbage"
    ],
    "answer": 0,
    "explanation": "Vaccination against smallpox — Edward Jenner.",
@@ -3000,28 +2895,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00200",
+   "id": "general-science-00193",
    "question": "What is the chemical name of Dry ice?",
    "options": [
-    "Calcium oxide (CaO)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Solid carbon dioxide (CO2)"
+    "Aqueous formaldehyde (HCHO)",
+    "Sodium sulphate (Na2SO4)",
+    "Solid carbon dioxide (CO2)",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Dry ice is Solid carbon dioxide (CO2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00201",
+   "id": "general-science-00194",
    "question": "Which branch of science deals with Organisms and their environment?",
    "options": [
     "Ecology",
-    "Taxonomy",
-    "Biochemistry",
-    "Apiculture"
+    "Microbiology",
+    "Acoustics",
+    "Virology"
    ],
    "answer": 0,
    "explanation": "Ecology deals with Organisms and their environment.",
@@ -3030,28 +2925,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00202",
-   "question": "Which planet or body is described as: Moon?",
+   "id": "general-science-00195",
+   "question": "Which planet or body is described as: Natural satellite of Earth?",
    "options": [
     "Moon",
-    "Astronomical unit",
     "Venus",
-    "Uranus"
+    "Supernova",
+    "Light year"
    ],
    "answer": 0,
-   "explanation": "Moon — Moon.",
+   "explanation": "Moon — Natural satellite of Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00203",
+   "id": "general-science-00196",
    "question": "Robert Koch is known for which of the following?",
    "options": [
     "Bacteriology and tuberculosis bacillus",
-    "Absolute temperature scale",
-    "Discovery of radium and polonium",
-    "Triple helical structure of collagen"
+    "Electromagnetic induction",
+    "Bose-Einstein statistics",
+    "Fahrenheit temperature scale"
    ],
    "answer": 0,
    "explanation": "Robert Koch is known for Bacteriology and tuberculosis bacillus.",
@@ -3060,102 +2955,102 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00204",
-   "question": "What percentage of the atmosphere is oxygen?",
+   "id": "general-science-00197",
+   "question": "In geography and Earth science, which answer matches: What percentage of the atmosphere is oxygen?",
    "options": [
-    "Outer core",
+    "Core",
+    "Norwester (Kal Baisakhi)",
     "About 21 per cent",
-    "June to September",
-    "Eight"
+    "Talc"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "What percentage of the atmosphere is oxygen — About 21 per cent.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00205",
+   "id": "general-science-00198",
    "question": "International Solar Alliance is associated with which of the following?",
    "options": [
-    "India's first Mars orbiter mission",
-    "Adoption of electric vehicles",
-    "Eight national missions on climate",
-    "Global cooperation on solar energy"
+    "Global cooperation on solar energy",
+    "Integrated bill payment platform",
+    "Online library for students",
+    "Human spaceflight programme of India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "International Solar Alliance — Global cooperation on solar energy.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00206",
+   "id": "general-science-00199",
    "question": "HTTP is best described as which of the following?",
    "options": [
+    "Running a processor above its rated speed",
+    "Restarting a computer",
     "Protocol used to transfer web pages",
-    "Processor that handles graphics and images",
-    "Storage device with no moving parts",
-    "Universal character encoding standard"
+    "Procedural programming language"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "HTTP — Protocol used to transfer web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00207",
+   "id": "general-science-00200",
    "question": "Which of the following is an effect or source of Fly ash from thermal plants?",
    "options": [
-    "Air pollution with fine particulate matter",
+    "Raises water temperature and harms aquatic life",
     "Bioaccumulates and damages the brain",
-    "Causes skin lesions and cancer in groundwater",
-    "Fine particles that reach deep into the lungs"
+    "Air pollution with fine particulate matter",
+    "Persists in the environment for centuries"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Fly ash from thermal plants — Air pollution with fine particulate matter.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00208",
+   "id": "general-science-00201",
    "question": "Which element has the chemical symbol Md?",
    "options": [
-    "Protactinium",
-    "Zinc",
+    "Samarium",
     "Mendelevium",
-    "Astatine"
+    "Rhodium",
+    "Americium"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Md is the symbol of Mendelevium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00209",
+   "id": "general-science-00202",
    "question": "What is the SI unit of Capacitance?",
    "options": [
+    "Becquerel",
     "Farad",
-    "Metre",
-    "Mole",
-    "Volt"
+    "Newton",
+    "Pascal"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Capacitance is the Farad.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00210",
+   "id": "general-science-00203",
    "question": "Which instrument is used to measure Time accurately?",
    "options": [
-    "Pyrometer",
-    "Tachometer",
-    "Polygraph",
+    "Hygrometer",
+    "Odometer",
+    "Nephelometer",
     "Chronometer"
    ],
    "answer": 3,
@@ -3165,147 +3060,147 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00211",
+   "id": "general-science-00204",
    "question": "What is the main function of the Spleen in the human body?",
    "options": [
+    "Largest vein",
     "Formation of blood cells",
-    "Secretion of thyroxine",
-    "Secretion of adrenaline",
-    "Increase surface area for absorption"
+    "Controls blood sugar",
+    "Control centre of the body"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Spleen is responsible for Formation of blood cells.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00212",
+   "id": "general-science-00205",
    "question": "Deficiency of which nutrient causes Rickets in children?",
    "options": [
-    "Vitamin K and Protein",
-    "Phosphorus",
-    "Copper",
-    "Vitamin A"
+    "Vitamin B7",
+    "Vitamin B6",
+    "Fluorine",
+    "Phosphorus"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Deficiency of Phosphorus causes Rickets in children.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00213",
+   "id": "general-science-00206",
    "question": "Which of the following causes Whooping cough?",
    "options": [
-    "Bordetella pertussis bacteria",
-    "Yersinia pestis bacteria",
-    "Rabies virus",
-    "Sarcoptes scabiei mite"
+    "Influenza virus",
+    "Varicella zoster virus",
+    "Mycobacterium leprae bacteria",
+    "Bordetella pertussis bacteria"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Whooping cough is caused by Bordetella pertussis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00214",
+   "id": "general-science-00207",
    "question": "Who is credited with Electric generator?",
    "options": [
-    "John Bardeen and colleagues",
+    "Alexander Fleming",
+    "Michael Faraday",
     "Albert Einstein",
-    "Rudolf Diesel",
-    "Michael Faraday"
+    "Joseph Lister"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Electric generator — Michael Faraday.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00215",
+   "id": "general-science-00208",
    "question": "What is the chemical name of Heavy water?",
    "options": [
-    "Potassium aluminium sulphate",
-    "Sodium sulphate (Na2SO4)",
-    "Hydrated magnesium silicate",
-    "Deuterium oxide (D2O)"
+    "Deuterium oxide (D2O)",
+    "Sulphuric acid (H2SO4)",
+    "Sodium carbonate (Na2CO3)",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Heavy water is Deuterium oxide (D2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00216",
+   "id": "general-science-00209",
    "question": "Which branch of science deals with Silk production?",
    "options": [
-    "Histology",
-    "Astrophysics",
-    "Pisciculture",
-    "Sericulture"
+    "Sericulture",
+    "Ecology",
+    "Oceanography",
+    "Thermodynamics"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Sericulture deals with Silk production.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00217",
-   "question": "Which planet or body is described as: Milky Way?",
+   "id": "general-science-00210",
+   "question": "Which planet or body is described as: Galaxy containing the Solar System?",
    "options": [
-    "Valles Marineris",
-    "Jupiter",
-    "Earth",
-    "Milky Way"
+    "Milky Way",
+    "Mercury",
+    "Venus",
+    "Meteorite"
    ],
-   "answer": 3,
-   "explanation": "Milky Way — Milky Way.",
+   "answer": 0,
+   "explanation": "Milky Way — Galaxy containing the Solar System.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00218",
+   "id": "general-science-00211",
    "question": "Salim Ali is known for which of the following?",
    "options": [
-    "Electric battery",
-    "Quantum theory",
-    "Genetic code",
-    "Ornithology in India"
+    "Ornithology in India",
+    "Bacteriology and tuberculosis bacillus",
+    "Periodic table of elements",
+    "Ionisation theory of stars"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Salim Ali is known for Ornithology in India.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00219",
-   "question": "What is the hot dry wind of northern India called?",
+   "id": "general-science-00212",
+   "question": "In geography and Earth science, which answer matches: What is the hot dry wind of northern India called?",
    "options": [
-    "Loo",
-    "Rain gauge",
-    "From the land to the sea",
-    "Mawsynram"
+    "Mawsynram",
+    "Focus",
+    "Outer core",
+    "Loo"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "What is the hot dry wind of northern India called — Loo.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00220",
+   "id": "general-science-00213",
    "question": "Unified Payments Interface is associated with which of the following?",
    "options": [
-    "Digital infrastructure for school education",
-    "Regional navigation satellite",
-    "Eight national missions on climate",
+    "Broadband for all by 2024",
+    "Conservation of elephants and corridors",
+    "Optical fibre connectivity to gram panchayats",
     "Instant bank to bank payments system"
    ],
    "answer": 3,
@@ -3315,58 +3210,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00221",
+   "id": "general-science-00214",
    "question": "Web browser is best described as which of the following?",
    "options": [
+    "Protocol used to transfer web pages",
+    "Program that converts source code into machine code",
     "Software used to view web pages",
-    "Two or more connected computers",
-    "Basic device that connects network devices",
-    "Network covering a wide area"
+    "Pointing input device"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Web browser — Software used to view web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00222",
+   "id": "general-science-00215",
    "question": "Which of the following is an effect or source of Chlorofluorocarbons?",
    "options": [
-    "Damage marine life and coastlines",
-    "Causes skin lesions and cancer in groundwater",
-    "Fine particles that reach deep into the lungs",
-    "Destroy the ozone layer"
+    "Cause acid rain and smog",
+    "Destroy the ozone layer",
+    "Damages the nervous system",
+    "Persists in the environment for centuries"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Chlorofluorocarbons — Destroy the ozone layer.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00223",
+   "id": "general-science-00216",
    "question": "Which element has the chemical symbol Se?",
    "options": [
-    "Vanadium",
+    "Bohrium",
+    "Moscovium",
     "Selenium",
-    "Bromine",
-    "Fluorine"
+    "Californium"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Se is the symbol of Selenium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00224",
+   "id": "general-science-00217",
    "question": "What is the SI unit of Luminous flux?",
    "options": [
-    "Steradian",
-    "Candela",
+    "Second",
+    "Watt",
     "Lumen",
-    "Pascal second"
+    "Ampere"
    ],
    "answer": 2,
    "explanation": "The SI unit of Luminous flux is the Lumen.",
@@ -3375,28 +3270,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00225",
+   "id": "general-science-00218",
    "question": "Which instrument is used to measure Ionising radiation?",
    "options": [
-    "Seismograph",
-    "Fathometer",
-    "Sphygmomanometer",
-    "Geiger counter"
+    "Chronometer",
+    "Geiger counter",
+    "Manometer",
+    "Potometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Geiger counter is used to measure Ionising radiation.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00226",
+   "id": "general-science-00219",
    "question": "What is the main function of the Thyroxine in the human body?",
    "options": [
     "Controls body metabolism",
-    "Oxygen carrying pigment",
-    "Filtration of blood and urine formation",
-    "Protection and temperature regulation"
+    "Largest vein",
+    "Digestion of food",
+    "Filtration of blood and urine formation"
    ],
    "answer": 0,
    "explanation": "The Thyroxine is responsible for Controls body metabolism.",
@@ -3405,12 +3300,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00227",
+   "id": "general-science-00220",
    "question": "Deficiency of which nutrient causes Osteoporosis?",
    "options": [
-    "Vitamin B5",
-    "Zinc",
-    "Iron",
+    "Vitamin C",
+    "Sodium",
+    "Vitamin E",
     "Calcium"
    ],
    "answer": 3,
@@ -3420,42 +3315,42 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00228",
+   "id": "general-science-00221",
    "question": "Which of the following causes Pneumonia?",
    "options": [
-    "Streptococcus pneumoniae bacteria",
-    "Rhinovirus",
-    "Salmonella typhi bacteria",
-    "Poliovirus"
+    "Vibrio cholerae bacteria",
+    "Yellow fever virus",
+    "Mycobacterium tuberculosis bacteria",
+    "Streptococcus pneumoniae bacteria"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pneumonia is caused by Streptococcus pneumoniae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00229",
+   "id": "general-science-00222",
    "question": "Who is credited with Aeroplane?",
    "options": [
-    "Watson and Crick",
     "Wright Brothers",
-    "Michael Faraday",
-    "Johannes Gutenberg"
+    "Edward Jenner",
+    "Theodore Maiman",
+    "Guglielmo Marconi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Aeroplane — Wright Brothers.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00230",
+   "id": "general-science-00223",
    "question": "What is the chemical name of Magnesia?",
    "options": [
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Potassium nitrate (KNO3)",
-    "Calcium oxide (CaO)",
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Solid carbon dioxide (CO2)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
     "Magnesium oxide (MgO)"
    ],
    "answer": 3,
@@ -3465,58 +3360,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00231",
+   "id": "general-science-00224",
    "question": "Which branch of science deals with Matter, energy and their interactions?",
    "options": [
-    "Acoustics",
-    "Physics",
-    "Geology",
-    "Ornithology"
+    "Physiology",
+    "Astrophysics",
+    "Neurology",
+    "Physics"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Physics deals with Matter, energy and their interactions.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00232",
-   "question": "Which planet or body is described as: Mars?",
+   "id": "general-science-00225",
+   "question": "Which planet or body is described as: Largest canyon system in the Solar System, located on Mars?",
    "options": [
-    "Supernova",
-    "Valles Marineris",
     "Saturn",
-    "Moon"
+    "Mars",
+    "Olympus Mons",
+    "Valles Marineris"
    ],
-   "answer": 1,
-   "explanation": "Valles Marineris — Mars.",
+   "answer": 3,
+   "explanation": "Valles Marineris — Largest canyon system in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00233",
+   "id": "general-science-00226",
    "question": "Isaac Newton is known for which of the following?",
    "options": [
-    "Bose-Einstein statistics",
-    "Laws of motion and gravitation",
-    "Atomic model",
-    "Molecular theory and Avogadro's law"
+    "Laws of inheritance",
+    "Quantum theory",
+    "Improvements to the steam engine",
+    "Laws of motion and gravitation"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Isaac Newton is known for Laws of motion and gravitation.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00234",
-   "question": "Which place receives the highest rainfall in India?",
+   "id": "general-science-00227",
+   "question": "In geography and Earth science, which answer matches: Which place receives the highest rainfall in India?",
    "options": [
-    "Eight",
-    "Venus",
+    "South-west monsoon",
+    "Sedimentary rock",
     "Mawsynram",
-    "Jupiter"
+    "Andhi"
    ],
    "answer": 2,
    "explanation": "Which place receives the highest rainfall in India — Mawsynram.",
@@ -3525,42 +3420,42 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00235",
+   "id": "general-science-00228",
    "question": "Chandrayaan-1 is associated with which of the following?",
    "options": [
-    "Digital infrastructure for school education",
     "Discovery of water molecules on the Moon",
-    "Workhorse polar satellite launch vehicle",
-    "Indigenous reusable space shuttle technology"
+    "Conservation of elephants and corridors",
+    "Conservation of tigers and their habitats",
+    "Online library for students"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Chandrayaan-1 — Discovery of water molecules on the Moon.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00236",
+   "id": "general-science-00229",
    "question": "Hexadecimal is best described as which of the following?",
    "options": [
-    "Software used to view web pages",
-    "Program that converts source code into machine code",
-    "Protocol for transferring files",
-    "Number system with base sixteen"
+    "Core part of an operating system",
+    "Number system with base sixteen",
+    "Program that converts assembly language to machine code",
+    "Unique address of a device on a network"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Hexadecimal — Number system with base sixteen.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00237",
+   "id": "general-science-00230",
    "question": "Which of the following is an effect or source of Phosphate detergents?",
    "options": [
+    "Fine particles that reach deep into the lungs",
     "Causes eutrophication of water bodies",
-    "Traps heat and causes global warming",
-    "Causes genetic damage and cancer",
+    "Raises water temperature and harms aquatic life",
     "Cause algal blooms in water"
    ],
    "answer": 3,
@@ -3570,28 +3465,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00238",
+   "id": "general-science-00231",
    "question": "Which element has the chemical symbol Zn?",
    "options": [
+    "Niobium",
     "Zinc",
-    "Neptunium",
-    "Rhenium",
-    "Americium"
+    "Boron",
+    "Copernicium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Zn is the symbol of Zinc.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00239",
+   "id": "general-science-00232",
    "question": "What is the SI unit of Plane angle?",
    "options": [
-    "Hertz",
+    "Kelvin",
     "Radian",
-    "Farad",
-    "Coulomb"
+    "Lumen",
+    "Farad"
    ],
    "answer": 1,
    "explanation": "The SI unit of Plane angle is the Radian.",
@@ -3600,13 +3495,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00240",
+   "id": "general-science-00233",
    "question": "Which instrument is used to measure Heartbeats?",
    "options": [
-    "Potometer",
+    "Manometer",
     "Stethoscope",
-    "Tachometer",
-    "Microscope"
+    "Spherometer",
+    "Telescope"
    ],
    "answer": 1,
    "explanation": "Stethoscope is used to measure Heartbeats.",
@@ -3615,13 +3510,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00241",
+   "id": "general-science-00234",
    "question": "What is the main function of the Lungs in the human body?",
    "options": [
-    "Secretion of insulin",
     "Refraction of light in the eye",
+    "Basic filtering units of the kidney",
     "Exchange of gases",
-    "Sensitive layer of the eye"
+    "Oxygen carrying pigment"
    ],
    "answer": 2,
    "explanation": "The Lungs is responsible for Exchange of gases.",
@@ -3630,58 +3525,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00242",
+   "id": "general-science-00235",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Potassium",
-    "Vitamin B7",
-    "Vitamin B6",
-    "Vitamin B1"
+    "Vitamin C",
+    "Fluorine",
+    "Phosphorus",
+    "Vitamin B6"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00243",
+   "id": "general-science-00236",
    "question": "Which of the following causes Dengue?",
    "options": [
-    "Corynebacterium diphtheriae bacteria",
-    "Mumps virus",
-    "Dengue virus",
-    "Measles virus"
+    "Human Immunodeficiency Virus",
+    "Neisseria gonorrhoeae bacteria",
+    "Fungi",
+    "Dengue virus"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Dengue is caused by Dengue virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00244",
+   "id": "general-science-00237",
    "question": "Who is credited with Dynamite?",
    "options": [
-    "Charles Darwin",
-    "George Cayley",
     "Alfred Nobel",
-    "Rudolf Diesel"
+    "Karl Landsteiner",
+    "Jacob Perkins",
+    "Rene Laennec"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Dynamite — Alfred Nobel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00245",
+   "id": "general-science-00238",
    "question": "What is the chemical name of Slaked lime?",
    "options": [
-    "Trinitrotoluene",
+    "Potassium hydroxide (KOH)",
     "Calcium hydroxide (Ca(OH)2)",
-    "Sodium sulphate (Na2SO4)",
-    "Calcium oxychloride (CaOCl2)"
+    "Ethanol (C2H5OH)",
+    "Calcium carbonate (CaCO3)"
    ],
    "answer": 1,
    "explanation": "Slaked lime is Calcium hydroxide (Ca(OH)2).",
@@ -3690,13 +3585,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00246",
+   "id": "general-science-00239",
    "question": "Which branch of science deals with Functions of living organisms?",
    "options": [
-    "Meteorology",
-    "Entomology",
+    "Astronomy",
+    "Ornithology",
     "Physiology",
-    "Pisciculture"
+    "Optics"
    ],
    "answer": 2,
    "explanation": "Physiology deals with Functions of living organisms.",
@@ -3705,28 +3600,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00247",
-   "question": "Which planet or body is described as: Supernova?",
+   "id": "general-science-00240",
+   "question": "Which planet or body is described as: Powerful explosive death of a massive star?",
    "options": [
-    "Uranus",
+    "Earth",
     "Neptune",
     "Supernova",
-    "Earth"
+    "Aurora"
    ],
    "answer": 2,
-   "explanation": "Supernova — Supernova.",
+   "explanation": "Supernova — Powerful explosive death of a massive star.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00248",
+   "id": "general-science-00241",
    "question": "Gregor Mendel is known for which of the following?",
    "options": [
-    "Nuclear model of the atom",
-    "Atomic theory",
+    "Electromagnetic theory",
+    "Molecular theory and Avogadro's law",
     "Laws of inheritance",
-    "Genetic code"
+    "Raman effect"
    ],
    "answer": 2,
    "explanation": "Gregor Mendel is known for Laws of inheritance.",
@@ -3735,28 +3630,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00249",
-   "question": "Which is the innermost layer of the Earth?",
+   "id": "general-science-00242",
+   "question": "In geography and Earth science, which answer matches: Which is the innermost layer of the Earth?",
    "options": [
-    "Metamorphic rock",
-    "Core",
-    "Mars",
-    "Ionosphere"
+    "Cherry blossom showers",
+    "Hygrometer",
+    "Venus",
+    "Core"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Which is the innermost layer of the Earth — Core.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00250",
+   "id": "general-science-00243",
    "question": "Reusable Launch Vehicle is associated with which of the following?",
    "options": [
-    "Cultural integration across states",
-    "Online library for students",
+    "Conservation of elephants and corridors",
+    "Affordable housing in urban areas",
     "Indigenous reusable space shuttle technology",
-    "Free online courses platform"
+    "Clean cooking fuel for poor households"
    ],
    "answer": 2,
    "explanation": "Reusable Launch Vehicle — Indigenous reusable space shuttle technology.",
@@ -3765,28 +3660,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00251",
+   "id": "general-science-00244",
    "question": "Flowchart is best described as which of the following?",
    "options": [
+    "Software designed to damage or intrude",
+    "Network covering a small area",
     "Diagram of the steps of an algorithm",
-    "Security system that filters network traffic",
-    "Firmware that starts the computer",
-    "Network covering a city"
+    "Procedural programming language"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Flowchart — Diagram of the steps of an algorithm.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00252",
+   "id": "general-science-00245",
    "question": "Which of the following is an effect or source of Arsenic?",
    "options": [
     "Causes skin lesions and cancer in groundwater",
-    "Fine particles that reach deep into the lungs",
-    "Damages the nervous system",
-    "Cause acid rain and smog"
+    "Persists in the environment for centuries",
+    "Causes hearing loss",
+    "Causes acid rain"
    ],
    "answer": 0,
    "explanation": "Arsenic — Causes skin lesions and cancer in groundwater.",
@@ -3795,43 +3690,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00253",
+   "id": "general-science-00246",
    "question": "Which element has the chemical symbol Am?",
    "options": [
-    "Palladium",
+    "Dubnium",
+    "Polonium",
     "Americium",
-    "Flerovium",
-    "Dubnium"
+    "Tin"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Am is the symbol of Americium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00254",
+   "id": "general-science-00247",
    "question": "What is the SI unit of Temperature?",
    "options": [
+    "Ohm",
     "Kelvin",
-    "Mole",
-    "Coulomb",
-    "Lux"
+    "Tesla",
+    "Mole"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The SI unit of Temperature is the Kelvin.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00255",
+   "id": "general-science-00248",
    "question": "Which instrument is used to measure One form of energy into another?",
    "options": [
-    "Hygrometer",
-    "Odometer and Speedometer",
+    "Spherometer",
+    "Fathometer",
     "Transducer",
-    "Periscope"
+    "Electrocardiogram machine"
    ],
    "answer": 2,
    "explanation": "Transducer is used to measure One form of energy into another.",
@@ -3840,27 +3735,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00256",
+   "id": "general-science-00249",
    "question": "What is the main function of the Vena cava in the human body?",
    "options": [
+    "Basic filtering units of the kidney",
     "Control centre of the body",
-    "Controls body metabolism",
-    "Controls blood sugar",
-    "Largest vein"
+    "Largest vein",
+    "Production of eggs"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Vena cava is responsible for Largest vein.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00257",
+   "id": "general-science-00250",
    "question": "Deficiency of which nutrient causes Muscle weakness?",
    "options": [
-    "Vitamin B3",
-    "Vitamin K",
-    "Vitamin B12",
+    "Fluorine",
+    "Vitamin B1",
+    "Vitamin B5",
     "Potassium"
    ],
    "answer": 3,
@@ -3870,118 +3765,118 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00258",
+   "id": "general-science-00251",
    "question": "Which of the following causes Yellow fever?",
    "options": [
     "Vibrio cholerae bacteria",
-    "Streptococcus pneumoniae bacteria",
-    "Neisseria meningitidis bacteria",
-    "Yellow fever virus"
+    "Yellow fever virus",
+    "Salmonella typhi bacteria",
+    "Mycobacterium leprae bacteria"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Yellow fever is caused by Yellow fever virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00259",
+   "id": "general-science-00252",
    "question": "Who is credited with Chloroform as anaesthetic?",
    "options": [
-    "Thomas Alva Edison",
-    "Watson and Crick",
-    "James Young Simpson",
-    "Rene Laennec"
+    "Michael Faraday",
+    "Karl von Drais",
+    "Joseph Priestley",
+    "James Young Simpson"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Chloroform as anaesthetic — James Young Simpson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00260",
+   "id": "general-science-00253",
    "question": "What is the chemical name of Spirit of salt?",
    "options": [
-    "Sodium carbonate (Na2CO3)",
-    "Silicon dioxide (SiO2)",
-    "Hydrochloric acid (HCl)",
-    "Ferrous sulphate (FeSO4.7H2O)"
+    "Ethanol (C2H5OH)",
+    "Sodium sulphate (Na2SO4)",
+    "Acetylsalicylic acid",
+    "Hydrochloric acid (HCl)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Spirit of salt is Hydrochloric acid (HCl).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00261",
+   "id": "general-science-00254",
    "question": "Which branch of science deals with Origin of words?",
    "options": [
-    "Biology",
-    "Acoustics",
-    "Etymology",
-    "Mechanics"
+    "Mechanics",
+    "Mycology",
+    "Optics",
+    "Etymology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Etymology deals with Origin of words.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00262",
-   "question": "Which planet or body is described as: Meteorite?",
+   "id": "general-science-00255",
+   "question": "Which planet or body is described as: Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface?",
    "options": [
-    "Lunar eclipse",
-    "Earth",
-    "Meteorite",
-    "Supernova"
+    "Comet",
+    "Milky Way",
+    "Black hole",
+    "Meteorite"
    ],
-   "answer": 2,
-   "explanation": "Meteorite — Meteorite.",
+   "answer": 3,
+   "explanation": "Meteorite — Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00263",
+   "id": "general-science-00256",
    "question": "Birbal Sahni is known for which of the following?",
    "options": [
-    "Laws of falling bodies and telescope studies",
-    "Bose-Einstein statistics",
-    "Palaeobotany in India",
-    "Indian nuclear programme"
+    "Indian nuclear programme",
+    "Kinetic theory of gases",
+    "Raman effect",
+    "Palaeobotany in India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Birbal Sahni is known for Palaeobotany in India.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00264",
-   "question": "Which type of rock is formed by heat and pressure?",
+   "id": "general-science-00257",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed by heat and pressure?",
    "options": [
-    "Mars",
     "Metamorphic rock",
-    "October to November",
-    "Monsoon"
+    "Rain gauge",
+    "Coromandel Coast",
+    "Eye"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Which type of rock is formed by heat and pressure — Metamorphic rock.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00265",
+   "id": "general-science-00258",
    "question": "Project Cheetah is associated with which of the following?",
    "options": [
-    "India's first Mars orbiter mission",
+    "Clean cooking fuel for poor households",
     "Reintroduction of cheetahs in India",
-    "Cloud computing initiative of the government",
-    "Free online courses platform"
+    "Green hydrogen production and export hub",
+    "Integrated bill payment platform"
    ],
    "answer": 1,
    "explanation": "Project Cheetah — Reintroduction of cheetahs in India.",
@@ -3990,28 +3885,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00266",
+   "id": "general-science-00259",
    "question": "Plotter is best described as which of the following?",
    "options": [
-    "Secure version of the web transfer protocol",
-    "Output device that prints large technical drawings",
+    "Disk space used as an extension of RAM",
     "Running a processor above its rated speed",
-    "Language that adds behaviour to web pages"
+    "Malware that locks files and demands payment",
+    "Output device that prints large technical drawings"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Plotter — Output device that prints large technical drawings.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00267",
+   "id": "general-science-00260",
    "question": "Which of the following is an effect or source of Nitrate from fertilisers?",
    "options": [
-    "Fine particles that reach deep into the lungs",
-    "Reduces oxygen carrying capacity of blood",
+    "Damages the nervous system",
+    "Potent greenhouse gas from livestock and paddy fields",
     "Causes eutrophication of water bodies",
-    "Potent greenhouse gas from livestock and paddy fields"
+    "Causes skin lesions and cancer in groundwater"
    ],
    "answer": 2,
    "explanation": "Nitrate from fertilisers — Causes eutrophication of water bodies.",
@@ -4020,12 +3915,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00268",
+   "id": "general-science-00261",
    "question": "Which element has the chemical symbol Al?",
    "options": [
-    "Neon",
-    "Hassium",
-    "Bohrium",
+    "Promethium",
+    "Caesium",
+    "Roentgenium",
     "Aluminium"
    ],
    "answer": 3,
@@ -4035,102 +3930,102 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00269",
+   "id": "general-science-00262",
    "question": "What is the SI unit of Electrical resistance?",
    "options": [
-    "Ampere",
-    "Farad",
+    "Reciprocal metre",
     "Ohm",
-    "Second"
+    "Lux",
+    "Watt"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The SI unit of Electrical resistance is the Ohm.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00270",
+   "id": "general-science-00263",
    "question": "Which instrument is used to measure Radiant energy?",
    "options": [
-    "Endoscope",
+    "Chronometer",
+    "Radiometer",
     "Spherometer",
-    "Calorimeter",
-    "Radiometer"
+    "Speedometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Radiometer is used to measure Radiant energy.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00271",
+   "id": "general-science-00264",
    "question": "What is the main function of the Cornea in the human body?",
    "options": [
-    "Exchange of gases",
-    "Refraction of light in the eye",
-    "Transport of oxygen",
-    "Increase surface area for absorption"
+    "Production of blood cells",
+    "Hearing in the ear",
+    "Controls blood sugar",
+    "Refraction of light in the eye"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Cornea is responsible for Refraction of light in the eye.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00272",
+   "id": "general-science-00265",
    "question": "Deficiency of which nutrient causes Dermatitis?",
    "options": [
-    "Zinc",
-    "Magnesium",
     "Vitamin B7",
-    "Vitamin K"
+    "Vitamin E",
+    "Vitamin K",
+    "Copper"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00273",
+   "id": "general-science-00266",
    "question": "Which of the following causes Mumps?",
    "options": [
-    "Dengue virus",
     "Mumps virus",
-    "Wuchereria bancrofti",
-    "Sarcoptes scabiei mite"
+    "Rabies virus",
+    "Hepatitis B virus",
+    "Measles virus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Mumps is caused by Mumps virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00274",
+   "id": "general-science-00267",
    "question": "Who is credited with Evolution by natural selection?",
    "options": [
-    "Henry Cavendish",
-    "Dmitri Mendeleev",
+    "John Logie Baird",
     "Charles Darwin",
-    "William Harvey"
+    "John Bardeen and colleagues",
+    "Marie Curie"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Evolution by natural selection — Charles Darwin.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00275",
+   "id": "general-science-00268",
    "question": "What is the chemical name of Laughing gas?",
    "options": [
-    "Nitric acid (HNO3)",
-    "Ethanol (C2H5OH)",
-    "Acetylsalicylic acid",
+    "Aqueous formaldehyde (HCHO)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Trinitrotoluene",
     "Nitrous oxide (N2O)"
    ],
    "answer": 3,
@@ -4140,73 +4035,73 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00276",
+   "id": "general-science-00269",
    "question": "Which branch of science deals with Weather and atmosphere?",
    "options": [
-    "Nuclear physics",
-    "Dermatology",
     "Meteorology",
-    "Oceanography"
+    "Anatomy",
+    "Ecology",
+    "Taxonomy"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Meteorology deals with Weather and atmosphere.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00277",
-   "question": "Which planet or body is described as: Astronomical unit?",
+   "id": "general-science-00270",
+   "question": "Which planet or body is described as: Average distance between Earth and the Sun?",
    "options": [
-    "Asteroid",
-    "Ganymede",
     "Astronomical unit",
-    "Venus"
+    "Saturn",
+    "Mercury",
+    "Light year"
    ],
-   "answer": 2,
-   "explanation": "Astronomical unit — Astronomical unit.",
+   "answer": 0,
+   "explanation": "Astronomical unit — Average distance between Earth and the Sun.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00278",
+   "id": "general-science-00271",
    "question": "Ernest Rutherford is known for which of the following?",
    "options": [
-    "Missile and space launch technology",
-    "Phonograph and practical electric bulb",
     "Nuclear model of the atom",
-    "Periodic table of elements"
+    "Theory of evolution",
+    "Bacteriology and tuberculosis bacillus",
+    "Absolute temperature scale"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ernest Rutherford is known for Nuclear model of the atom.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00279",
-   "question": "What is the study of the structure of the Earth called?",
+   "id": "general-science-00272",
+   "question": "In geography and Earth science, which answer matches: What is the study of the structure of the Earth called?",
    "options": [
-    "Epicentre",
+    "Lava",
+    "Oxygen",
     "Geology",
-    "Hygrometer",
-    "Barometer"
+    "About 21 per cent"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "What is the study of the structure of the Earth called — Geology.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00280",
+   "id": "general-science-00273",
    "question": "Gaganyaan is associated with which of the following?",
    "options": [
-    "Lifestyle for environment movement",
-    "Radar imaging satellites for all-weather observation",
+    "Broadband for all by 2024",
+    "Conservation of tigers and their habitats",
     "Human spaceflight programme of India",
-    "Clean cooking fuel for poor households"
+    "Indigenous reusable space shuttle technology"
    ],
    "answer": 2,
    "explanation": "Gaganyaan — Human spaceflight programme of India.",
@@ -4215,28 +4110,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00281",
+   "id": "general-science-00274",
    "question": "Boot is best described as which of the following?",
    "options": [
-    "Power supply unit of a computer",
-    "Program that converts source code into machine code",
-    "Protocol for sending email",
-    "Process of starting a computer"
+    "Output device that produces hard copies",
+    "Copy of data kept for recovery",
+    "Process of starting a computer",
+    "Security system that filters network traffic"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Boot — Process of starting a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00282",
+   "id": "general-science-00275",
    "question": "Which of the following is an effect or source of Fluoride?",
    "options": [
-    "Raises water temperature and harms aquatic life",
+    "Damage marine life and coastlines",
     "Causes fluorosis in excess",
-    "Traps heat and causes global warming",
-    "Persists in the environment for centuries"
+    "Persists in the environment for centuries",
+    "Traps heat and causes global warming"
    ],
    "answer": 1,
    "explanation": "Fluoride — Causes fluorosis in excess.",
@@ -4245,27 +4140,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00283",
+   "id": "general-science-00276",
    "question": "Which element has the chemical symbol Nd?",
    "options": [
+    "Beryllium",
+    "Sodium",
     "Neodymium",
-    "Molybdenum",
-    "Nickel",
-    "Promethium"
+    "Potassium"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nd is the symbol of Neodymium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00284",
+   "id": "general-science-00277",
    "question": "What is the SI unit of Frequency?",
    "options": [
-    "Ampere",
-    "Henry",
-    "Weber",
+    "Second",
+    "Kelvin",
+    "Becquerel",
     "Hertz"
    ],
    "answer": 3,
@@ -4275,13 +4170,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00285",
+   "id": "general-science-00278",
    "question": "Which instrument is used to measure Purity of milk?",
    "options": [
-    "Seismograph",
-    "Voltmeter",
+    "Audiometer",
+    "Barometer",
     "Lactometer",
-    "Barometer"
+    "Seismograph"
    ],
    "answer": 2,
    "explanation": "Lactometer is used to measure Purity of milk.",
@@ -4290,88 +4185,88 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00286",
+   "id": "general-science-00279",
    "question": "What is the main function of the Ovaries in the human body?",
    "options": [
-    "Oxygen carrying pigment",
-    "Production of eggs",
-    "Taste and speech",
-    "Hearing in the ear"
+    "Detoxification and bile secretion",
+    "Absorption of digested food",
+    "Secretion of thyroxine",
+    "Production of eggs"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Ovaries is responsible for Production of eggs.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00287",
+   "id": "general-science-00280",
    "question": "Deficiency of which nutrient causes Tetany?",
    "options": [
+    "Calcium",
+    "Vitamin E",
     "Magnesium",
-    "Fluorine",
-    "Vitamin A",
-    "Zinc"
+    "Vitamin B12"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Magnesium causes Tetany.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00288",
+   "id": "general-science-00281",
    "question": "Which of the following causes Syphilis?",
    "options": [
-    "Rhinovirus",
     "Treponema pallidum bacteria",
-    "Variola virus",
-    "Varicella zoster virus"
+    "Wuchereria bancrofti",
+    "Vibrio cholerae bacteria",
+    "Fungi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Syphilis is caused by Treponema pallidum bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00289",
+   "id": "general-science-00282",
    "question": "Who is credited with Quantum theory?",
    "options": [
-    "Max Planck",
-    "Frank Whittle",
-    "Willis Carrier",
-    "Guglielmo Marconi"
+    "John Bardeen and colleagues",
+    "Joseph Lister",
+    "James Chadwick",
+    "Max Planck"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Quantum theory — Max Planck.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00290",
+   "id": "general-science-00283",
    "question": "What is the chemical name of Caustic soda?",
    "options": [
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Calcium carbonate (CaCO3)",
-    "Sodium hydroxide (NaOH)",
-    "Sodium chloride (NaCl)"
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Potassium aluminium sulphate",
+    "Sodium chloride (NaCl)",
+    "Sodium hydroxide (NaOH)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Caustic soda is Sodium hydroxide (NaOH).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00291",
+   "id": "general-science-00284",
    "question": "Which branch of science deals with Radiant energy in medicine?",
    "options": [
     "Radiology",
-    "Horticulture",
-    "Palaeontology",
-    "Zoology"
+    "Biology",
+    "Virology",
+    "Astronomy"
    ],
    "answer": 0,
    "explanation": "Radiology deals with Radiant energy in medicine.",
@@ -4380,28 +4275,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00292",
-   "question": "Which planet or body is described as: Jupiter?",
+   "id": "general-science-00285",
+   "question": "Which planet or body is described as: Icy moon of Jupiter with a subsurface ocean?",
    "options": [
     "Europa",
-    "Mars",
-    "Pluto",
-    "Jupiter"
+    "Earth",
+    "Light year",
+    "Mars"
    ],
    "answer": 0,
-   "explanation": "Europa — Jupiter.",
+   "explanation": "Europa — Icy moon of Jupiter with a subsurface ocean.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00293",
+   "id": "general-science-00286",
    "question": "Hargobind Khorana is known for which of the following?",
    "options": [
     "Synthesis of nucleic acids",
-    "Number theory",
-    "Ohm's law",
-    "Laws of planetary motion"
+    "Laws of falling bodies and telescope studies",
+    "Fahrenheit temperature scale",
+    "Electromagnetic theory"
    ],
    "answer": 0,
    "explanation": "Hargobind Khorana is known for Synthesis of nucleic acids.",
@@ -4410,43 +4305,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00294",
-   "question": "What are the pre-monsoon showers in Kerala called?",
+   "id": "general-science-00287",
+   "question": "In geography and Earth science, which answer matches: What are the pre-monsoon showers in Kerala called?",
    "options": [
-    "Magma",
-    "Mango showers",
-    "Seismograph",
-    "Crust"
+    "Venus",
+    "October to November",
+    "About 21 per cent",
+    "Mango showers"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "What are the pre-monsoon showers in Kerala called — Mango showers.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00295",
+   "id": "general-science-00288",
    "question": "Fit India Movement is associated with which of the following?",
    "options": [
-    "Heritage city development and rejuvenation",
-    "Solar observation from the Lagrange point L1",
+    "Regional satellite navigation system",
     "Promotion of fitness and sports",
-    "Cloud computing initiative of the government"
+    "Lunar orbiter studying the Moon",
+    "Discovery of water molecules on the Moon"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Fit India Movement — Promotion of fitness and sports.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00296",
+   "id": "general-science-00289",
    "question": "Overclocking is best described as which of the following?",
    "options": [
-    "Diagram of the steps of an algorithm",
+    "Input device that captures sound",
     "Running a processor above its rated speed",
-    "Interface that uses icons and windows",
-    "Network covering a small area"
+    "Network covering a city",
+    "Short range wireless technology"
    ],
    "answer": 1,
    "explanation": "Overclocking — Running a processor above its rated speed.",
@@ -4455,238 +4350,238 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00297",
+   "id": "general-science-00290",
    "question": "Which of the following is an effect or source of Noise above 85 decibels?",
    "options": [
-    "Persists in the environment for centuries",
-    "Raises water temperature and harms aquatic life",
-    "Causes skin lesions and cancer in groundwater",
-    "Causes hearing loss"
+    "Causes eutrophication of water bodies",
+    "Causes hearing loss",
+    "Causes fluorosis in excess",
+    "Air pollution with fine particulate matter"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Noise above 85 decibels — Causes hearing loss.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00298",
+   "id": "general-science-00291",
    "question": "Which element has the chemical symbol La?",
    "options": [
-    "Lanthanum",
-    "Moscovium",
-    "Seaborgium",
-    "Iridium"
+    "Magnesium",
+    "Carbon",
+    "Germanium",
+    "Lanthanum"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "La is the symbol of Lanthanum.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00299",
+   "id": "general-science-00292",
    "question": "What is the SI unit of Magnetic flux density?",
    "options": [
-    "Katal",
-    "Watt",
-    "Radian",
-    "Tesla"
+    "Tesla",
+    "Kelvin",
+    "Reciprocal metre",
+    "Gray"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The SI unit of Magnetic flux density is the Tesla.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00300",
+   "id": "general-science-00293",
    "question": "Which instrument is used to measure Heart activity?",
    "options": [
-    "Speedometer",
-    "Lactometer",
-    "Crescograph",
-    "Cardiograph"
+    "Fathometer",
+    "Cardiograph",
+    "Altimeter",
+    "Hygrometer"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Cardiograph is used to measure Heart activity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00301",
+   "id": "general-science-00294",
    "question": "What is the main function of the Retina in the human body?",
    "options": [
+    "Largest artery",
+    "Formation of blood cells",
     "Sensitive layer of the eye",
-    "Digestion of food",
-    "Production of blood cells",
-    "Exchange of gases"
+    "Exchange of oxygen and carbon dioxide"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The Retina is responsible for Sensitive layer of the eye.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00302",
+   "id": "general-science-00295",
    "question": "Deficiency of which nutrient causes Growth retardation?",
    "options": [
-    "Vitamin B1",
     "Zinc",
-    "Magnesium",
-    "Calcium"
+    "Vitamin K and Protein",
+    "Copper",
+    "Vitamin D"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deficiency of Zinc causes Growth retardation.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00303",
+   "id": "general-science-00296",
    "question": "Which of the following causes Measles?",
    "options": [
-    "Measles virus",
-    "Mycobacterium tuberculosis bacteria",
     "Influenza virus",
-    "Dengue virus"
+    "Rhinovirus",
+    "Measles virus",
+    "Mycobacterium tuberculosis bacteria"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Measles is caused by Measles virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00304",
+   "id": "general-science-00297",
    "question": "Who is credited with Radio?",
    "options": [
-    "Ernest Rutherford",
-    "Karl Benz",
-    "Frank Whittle",
-    "Guglielmo Marconi"
+    "Jacob Perkins",
+    "Guglielmo Marconi",
+    "Rudolf Diesel",
+    "Antonie van Leeuwenhoek"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Radio — Guglielmo Marconi.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00305",
+   "id": "general-science-00298",
    "question": "What is the chemical name of Chloroform?",
    "options": [
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Sodium hydroxide (NaOH)",
-    "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Trichloromethane (CHCl3)"
+    "Trichloromethane (CHCl3)",
+    "Sodium bicarbonate (NaHCO3)",
+    "Potassium aluminium sulphate",
+    "Acetylsalicylic acid"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Chloroform is Trichloromethane (CHCl3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00306",
+   "id": "general-science-00299",
    "question": "Which branch of science deals with Animals?",
    "options": [
-    "Gerontology",
-    "Virology",
-    "Horticulture",
-    "Zoology"
+    "Nuclear physics",
+    "Dermatology",
+    "Zoology",
+    "Ecology"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Zoology deals with Animals.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00307",
-   "question": "Which planet or body is described as: Andromeda?",
+   "id": "general-science-00300",
+   "question": "Which planet or body is described as: Nearest large spiral galaxy to the Milky Way?",
    "options": [
-    "Solar eclipse",
-    "Light year",
-    "Mars",
-    "Andromeda"
+    "Asteroid",
+    "Ganymede",
+    "Andromeda",
+    "Neptune"
    ],
-   "answer": 3,
-   "explanation": "Andromeda — Andromeda.",
+   "answer": 2,
+   "explanation": "Andromeda — Nearest large spiral galaxy to the Milky Way.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00308",
+   "id": "general-science-00301",
    "question": "Johannes Kepler is known for which of the following?",
    "options": [
-    "ABO blood group system",
-    "Fahrenheit temperature scale",
-    "Number theory",
-    "Laws of planetary motion"
+    "Missile and space launch technology",
+    "Phonograph and practical electric bulb",
+    "Laws of planetary motion",
+    "Bacteriology and tuberculosis bacillus"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Johannes Kepler is known for Laws of planetary motion.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00309",
-   "question": "What is the scale used to measure earthquake magnitude?",
+   "id": "general-science-00302",
+   "question": "In geography and Earth science, which answer matches: What is the scale used to measure earthquake magnitude?",
    "options": [
-    "From the sea to the land",
-    "Lava",
-    "Eight",
-    "Richter scale"
+    "Richter scale",
+    "Norwester (Kal Baisakhi)",
+    "South-west monsoon",
+    "Geology"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "What is the scale used to measure earthquake magnitude — Richter scale.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00310",
+   "id": "general-science-00303",
    "question": "Project Tiger is associated with which of the following?",
    "options": [
-    "Earth observation satellites for mapping",
-    "Global cooperation on solar energy",
+    "Clean cooking fuel for poor households",
     "Conservation of tigers and their habitats",
-    "X-ray polarimetry studies of black holes"
+    "Eight national missions on climate",
+    "Broadband for all by 2024"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Project Tiger — Conservation of tigers and their habitats.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00311",
+   "id": "general-science-00304",
    "question": "HTML is best described as which of the following?",
    "options": [
-    "Malicious program disguised as useful software",
-    "High level general purpose programming language",
+    "Software stored permanently on a hardware chip",
     "Language used to structure web pages",
-    "Small file stored by a website in the browser"
+    "Smallest unit of digital data",
+    "Software that manages databases"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "HTML — Language used to structure web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00312",
+   "id": "general-science-00305",
    "question": "Which of the following is an effect or source of Radioactive waste?",
    "options": [
     "Causes genetic damage and cancer",
-    "Reduces oxygen carrying capacity of blood",
-    "Damage marine life and coastlines",
-    "Causes acid rain"
+    "Persists in the environment for centuries",
+    "Fine particles that reach deep into the lungs",
+    "Reduces oxygen carrying capacity of blood"
    ],
    "answer": 0,
    "explanation": "Radioactive waste — Causes genetic damage and cancer.",
@@ -4695,223 +4590,223 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00313",
+   "id": "general-science-00306",
    "question": "Which element has the chemical symbol Cn?",
    "options": [
-    "Praseodymium",
-    "Terbium",
+    "Copernicium",
     "Neodymium",
-    "Copernicium"
+    "Berkelium",
+    "Darmstadtium"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Cn is the symbol of Copernicium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00314",
+   "id": "general-science-00307",
    "question": "What is the SI unit of Entropy?",
    "options": [
-    "Coulomb",
-    "Lumen",
+    "Joule",
     "Joule per Kelvin",
-    "Radian"
+    "Henry",
+    "Newton"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The SI unit of Entropy is the Joule per Kelvin.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00315",
+   "id": "general-science-00308",
    "question": "Which instrument is used to measure Electric potential difference?",
    "options": [
-    "Crescograph",
-    "Seismograph",
+    "Stethoscope",
     "Voltmeter",
-    "Thermometer"
+    "Pyrometer",
+    "Barometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Voltmeter is used to measure Electric potential difference.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00316",
+   "id": "general-science-00309",
    "question": "What is the main function of the Cochlea in the human body?",
    "options": [
-    "Formation of blood cells",
-    "Hearing in the ear",
-    "Largest artery",
-    "Control centre of the body"
+    "Transport of oxygen",
+    "Master gland of the body",
+    "Exchange of oxygen and carbon dioxide",
+    "Hearing in the ear"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Cochlea is responsible for Hearing in the ear.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00317",
+   "id": "general-science-00310",
    "question": "Deficiency of which nutrient causes Pellagra?",
    "options": [
-    "Copper",
-    "Vitamin B3",
-    "Vitamin B1",
-    "Vitamin D"
+    "Vitamin E",
+    "Phosphorus",
+    "Vitamin B5",
+    "Vitamin B3"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00318",
+   "id": "general-science-00311",
    "question": "Which of the following causes Chickenpox?",
    "options": [
-    "Bordetella pertussis bacteria",
+    "Human Immunodeficiency Virus",
+    "Entamoeba histolytica",
     "Varicella zoster virus",
-    "Trypanosoma brucei",
-    "Vibrio cholerae bacteria"
+    "Trypanosoma brucei"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Chickenpox is caused by Varicella zoster virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00319",
+   "id": "general-science-00312",
    "question": "Who is credited with Diesel engine?",
    "options": [
-    "Rudolf Diesel",
-    "Theodore Maiman",
-    "Michael Faraday",
-    "Daniel Rutherford"
+    "Niels Bohr",
+    "Daniel Gabriel Fahrenheit",
+    "Daniel Rutherford",
+    "Rudolf Diesel"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Diesel engine — Rudolf Diesel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00320",
+   "id": "general-science-00313",
    "question": "What is the chemical name of Chalk?",
    "options": [
-    "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
     "Calcium carbonate (CaCO3)",
-    "Sodium bicarbonate (NaHCO3)"
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Acetylsalicylic acid",
+    "Sodium chloride (NaCl)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Chalk is Calcium carbonate (CaCO3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00321",
+   "id": "general-science-00314",
    "question": "Which branch of science deals with Fish farming?",
    "options": [
+    "Dermatology",
     "Pisciculture",
-    "Cytology",
-    "Geology",
-    "Philately"
+    "Physiology",
+    "Apiculture"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Pisciculture deals with Fish farming.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00322",
-   "question": "Which planet or body is described as: Ceres?",
+   "id": "general-science-00315",
+   "question": "Which planet or body is described as: Largest object in the main asteroid belt?",
    "options": [
+    "Europa",
     "Ceres",
-    "Pluto",
-    "Saturn",
-    "Venus"
+    "Uranus",
+    "Earth"
    ],
-   "answer": 0,
-   "explanation": "Ceres — Ceres.",
+   "answer": 1,
+   "explanation": "Ceres — Largest object in the main asteroid belt.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00323",
+   "id": "general-science-00316",
    "question": "Har Gobind Khorana is known for which of the following?",
    "options": [
+    "Phonograph and practical electric bulb",
     "Genetic code",
-    "Electrodynamics",
-    "Atomic model",
-    "Statistics and Indian planning"
+    "Laws of inheritance",
+    "Triple helical structure of collagen"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Har Gobind Khorana is known for Genetic code.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00324",
-   "question": "Which is the most abundant metal in the Earth's crust?",
+   "id": "general-science-00317",
+   "question": "In geography and Earth science, which answer matches: Which is the most abundant metal in the Earth's crust?",
    "options": [
-    "Mars",
-    "Aluminium",
-    "Seismograph",
-    "From the land to the sea"
+    "Mawsynram",
+    "Geology",
+    "Loo",
+    "Aluminium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Which is the most abundant metal in the Earth's crust — Aluminium.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00325",
+   "id": "general-science-00318",
    "question": "Khelo India is associated with which of the following?",
    "options": [
-    "India's heavy lift launch vehicle",
+    "Regional satellite navigation system",
+    "Clean cooking fuel for poor households",
     "Grassroots sports development",
-    "Lifestyle for environment movement",
-    "Digital infrastructure for school education"
+    "Instant bank to bank payments system"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Khelo India — Grassroots sports development.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00326",
+   "id": "general-science-00319",
    "question": "Reboot is best described as which of the following?",
    "options": [
-    "Informal description of a program",
-    "High level general purpose programming language",
-    "Output device that displays visuals",
-    "Restarting a computer"
+    "Restarting a computer",
+    "Smallest unit of digital data",
+    "Software that manages hardware and applications",
+    "Step by step method to solve a problem"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Reboot — Restarting a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00327",
+   "id": "general-science-00320",
    "question": "Which of the following is an effect or source of Thermal discharge from power plants?",
    "options": [
     "Raises water temperature and harms aquatic life",
-    "Bioaccumulates and damages the brain",
-    "Cause algal blooms in water",
-    "Potent greenhouse gas from livestock and paddy fields"
+    "Traps heat and causes global warming",
+    "Causes acid rain",
+    "Reduces oxygen carrying capacity of blood"
    ],
    "answer": 0,
    "explanation": "Thermal discharge from power plants — Raises water temperature and harms aquatic life.",
@@ -4920,43 +4815,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00328",
+   "id": "general-science-00321",
    "question": "Which element has the chemical symbol O?",
    "options": [
+    "Promethium",
     "Oxygen",
-    "Bismuth",
-    "Silicon",
-    "Manganese"
+    "Indium",
+    "Dysprosium"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "O is the symbol of Oxygen.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00329",
+   "id": "general-science-00322",
    "question": "What is the SI unit of Luminous intensity?",
    "options": [
-    "Lux",
-    "Tesla",
-    "Volt",
-    "Candela"
+    "Ohm",
+    "Gray",
+    "Candela",
+    "Steradian"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The SI unit of Luminous intensity is the Candela.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00330",
+   "id": "general-science-00323",
    "question": "Which instrument is used to measure Plant growth?",
    "options": [
-    "Fathometer",
+    "Lactometer",
     "Crescograph",
-    "Microscope",
-    "Seismograph"
+    "Polygraph",
+    "Speedometer"
    ],
    "answer": 1,
    "explanation": "Crescograph is used to measure Plant growth.",
@@ -4965,88 +4860,88 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00331",
+   "id": "general-science-00324",
    "question": "What is the main function of the Stomach in the human body?",
    "options": [
-    "Oxygen carrying pigment",
-    "Digestion of food",
-    "Absorption of digested food",
-    "Master gland of the body"
+    "Filtration of blood and urine formation",
+    "Sensitive layer of the eye",
+    "Clotting of blood",
+    "Digestion of food"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Stomach is responsible for Digestion of food.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00332",
+   "id": "general-science-00325",
    "question": "Deficiency of which nutrient causes Megaloblastic anaemia?",
    "options": [
-    "Vitamin B9",
-    "Zinc",
     "Potassium",
-    "Vitamin K"
+    "Vitamin K",
+    "Vitamin B9",
+    "Vitamin B5"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00333",
+   "id": "general-science-00326",
    "question": "Which of the following causes Tuberculosis?",
    "options": [
-    "Rhinovirus",
-    "Mycobacterium tuberculosis bacteria",
-    "Mycobacterium leprae bacteria",
-    "Bacillus anthracis bacteria"
+    "Leishmania donovani",
+    "Neisseria gonorrhoeae bacteria",
+    "Poliovirus",
+    "Mycobacterium tuberculosis bacteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Tuberculosis is caused by Mycobacterium tuberculosis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00334",
+   "id": "general-science-00327",
    "question": "Who is credited with Smallpox vaccine (modern)?",
    "options": [
+    "William Harvey",
+    "Karl Landsteiner",
     "Edward Jenner",
-    "Galileo Galilei",
-    "Daniel Rutherford",
-    "Dmitri Mendeleev"
+    "Wilhelm Roentgen"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Smallpox vaccine (modern) — Edward Jenner.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00335",
+   "id": "general-science-00328",
    "question": "What is the chemical name of Borax?",
    "options": [
-    "Potassium nitrate (KNO3)",
     "Sodium tetraborate (Na2B4O7.10H2O)",
-    "Calcium oxychloride (CaOCl2)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
+    "Solid carbon dioxide (CO2)",
+    "Acetylsalicylic acid",
+    "Calcium oxide (CaO)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Borax is Sodium tetraborate (Na2B4O7.10H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00336",
+   "id": "general-science-00329",
    "question": "Which branch of science deals with Electricity and magnetism?",
    "options": [
     "Electromagnetism",
-    "Ichthyology",
-    "Philately",
-    "Dermatology"
+    "Anatomy",
+    "Herpetology",
+    "Bacteriology"
    ],
    "answer": 0,
    "explanation": "Electromagnetism deals with Electricity and magnetism.",
@@ -5055,28 +4950,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00337",
-   "question": "Which planet or body is described as: Solar eclipse?",
+   "id": "general-science-00330",
+   "question": "Which planet or body is described as: Occurs when the Moon passes directly between the Sun and Earth?",
    "options": [
     "Solar eclipse",
-    "Sun",
-    "Venus",
-    "Ganymede"
+    "Saturn",
+    "Sirius",
+    "Andromeda"
    ],
    "answer": 0,
-   "explanation": "Solar eclipse — Solar eclipse.",
+   "explanation": "Solar eclipse — Occurs when the Moon passes directly between the Sun and Earth.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00338",
+   "id": "general-science-00331",
    "question": "Vikram Sarabhai is known for which of the following?",
    "options": [
     "Indian space programme",
-    "Boyle's law of gases",
-    "Statistics and Indian planning",
-    "Phonograph and practical electric bulb"
+    "Theory of evolution",
+    "Charles's law of gases",
+    "Centigrade temperature scale"
    ],
    "answer": 0,
    "explanation": "Vikram Sarabhai is known for Indian space programme.",
@@ -5085,28 +4980,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00339",
-   "question": "Season of the south-west monsoon in India?",
+   "id": "general-science-00332",
+   "question": "In geography and Earth science, which answer matches: Season of the south-west monsoon in India?",
    "options": [
-    "Crust",
-    "Venus",
-    "June to September",
-    "Geology"
+    "Diamond",
+    "Mango showers",
+    "Jupiter",
+    "June to September"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Season of the south-west monsoon in India — June to September.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00340",
+   "id": "general-science-00333",
    "question": "XPoSat is associated with which of the following?",
    "options": [
     "X-ray polarimetry studies of black holes",
-    "Urban water supply and sewerage improvement",
-    "Digital infrastructure for school education",
-    "Radar imaging satellites for all-weather observation"
+    "Delivery of services through digital platforms",
+    "Discovery of water molecules on the Moon",
+    "Instant bank to bank payments system"
    ],
    "answer": 0,
    "explanation": "XPoSat — X-ray polarimetry studies of black holes.",
@@ -5115,41 +5010,41 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00341",
+   "id": "general-science-00334",
    "question": "Webcam is best described as which of the following?",
    "options": [
-    "Very fast memory close to the CPU",
-    "Language that adds behaviour to web pages",
-    "Input device that converts paper documents to digital form",
-    "Input device that captures video"
+    "Device that forwards data between networks",
+    "Input device that captures video",
+    "Running a processor above its rated speed",
+    "Software that detects and removes malicious programs"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Webcam — Input device that captures video.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00342",
-   "question": "Which pollutant is described as: Damage marine life and coastlines?",
+   "id": "general-science-00335",
+   "question": "Which pollutant is described as: Raises water temperature and harms aquatic life?",
    "options": [
-    "Oil spills",
-    "Phosphate detergents",
-    "Mercury",
-    "Lead"
+    "Carbon monoxide",
+    "Plastic waste",
+    "Electronic waste",
+    "Thermal discharge from power plants"
    ],
-   "answer": 0,
-   "explanation": "Damage marine life and coastlines is linked to Oil spills.",
+   "answer": 3,
+   "explanation": "Raises water temperature and harms aquatic life is linked to Thermal discharge from power plants.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00343",
+   "id": "general-science-00336",
    "question": "Which element has the chemical symbol As?",
    "options": [
-    "Rhodium",
-    "Sulphur",
+    "Zirconium",
+    "Chromium",
     "Tennessine",
     "Arsenic"
    ],
@@ -5160,43 +5055,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00344",
+   "id": "general-science-00337",
    "question": "What is the SI unit of Amount of substance?",
    "options": [
-    "Steradian",
-    "Kilogram",
-    "Hertz",
-    "Mole"
+    "Volt",
+    "Mole",
+    "Second",
+    "Joule"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The SI unit of Amount of substance is the Mole.",
    "topic": "SI Units",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00345",
+   "id": "general-science-00338",
    "question": "Which instrument is used to measure Rotational speed?",
    "options": [
-    "Transducer",
-    "Hygroscope",
-    "Tachometer",
-    "Voltmeter"
+    "Polygraph",
+    "Periscope",
+    "Stethoscope",
+    "Tachometer"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Tachometer is used to measure Rotational speed.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00346",
+   "id": "general-science-00339",
    "question": "What is the main function of the Pituitary gland in the human body?",
    "options": [
-    "Detoxification and bile secretion",
+    "Sensitive layer of the eye",
     "Master gland of the body",
-    "Exchange of oxygen and carbon dioxide",
-    "Filtration of blood and urine formation"
+    "Pumping blood",
+    "Transmission of nerve impulses"
    ],
    "answer": 1,
    "explanation": "The Pituitary gland is responsible for Master gland of the body.",
@@ -5205,12 +5100,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00347",
+   "id": "general-science-00340",
    "question": "Deficiency of which nutrient causes Paresthesia?",
    "options": [
-    "Magnesium",
-    "Vitamin B3",
-    "Copper",
+    "Iodine",
+    "Fluorine",
+    "Vitamin E",
     "Vitamin B5"
    ],
    "answer": 3,
@@ -5220,13 +5115,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00348",
+   "id": "general-science-00341",
    "question": "Which of the following causes Anthrax?",
    "options": [
-    "Chikungunya virus",
+    "Hepatitis B virus",
     "Bacillus anthracis bacteria",
-    "Human Immunodeficiency Virus",
-    "Salmonella typhi bacteria"
+    "Variola virus",
+    "Chikungunya virus"
    ],
    "answer": 1,
    "explanation": "Anthrax is caused by Bacillus anthracis bacteria.",
@@ -5235,118 +5130,118 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00349",
+   "id": "general-science-00342",
    "question": "Who is credited with X-ray?",
    "options": [
-    "Wilhelm Roentgen",
+    "Wright Brothers",
     "Charles Babbage",
-    "Jonas Salk",
-    "Dmitri Mendeleev"
+    "Tim Berners-Lee",
+    "Wilhelm Roentgen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "X-ray — Wilhelm Roentgen.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00350",
+   "id": "general-science-00343",
    "question": "What is the chemical name of Salt cake?",
    "options": [
-    "Hydrochloric acid (HCl)",
-    "Acetic acid (CH3COOH)",
-    "Sodium sulphate (Na2SO4)",
-    "Calcium carbonate (CaCO3)"
+    "Potassium hydroxide (KOH)",
+    "Calcium oxide (CaO)",
+    "Sulphuric acid (H2SO4)",
+    "Sodium sulphate (Na2SO4)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Salt cake is Sodium sulphate (Na2SO4).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00351",
+   "id": "general-science-00344",
    "question": "Which branch of science deals with Chemical processes in living organisms?",
    "options": [
+    "Biology",
     "Biochemistry",
-    "Neurology",
-    "Genetics",
-    "Dermatology"
+    "Bacteriology",
+    "Physics"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Biochemistry deals with Chemical processes in living organisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00352",
-   "question": "Which planet or body is described as: Asteroid?",
+   "id": "general-science-00345",
+   "question": "Which planet or body is described as: Rocky body orbiting the Sun, mostly between Mars and Jupiter?",
    "options": [
+    "Earth",
     "Asteroid",
-    "Olympus Mons",
-    "Jupiter",
-    "Ganymede"
+    "Milky Way",
+    "Mercury"
    ],
-   "answer": 0,
-   "explanation": "Asteroid — Asteroid.",
+   "answer": 1,
+   "explanation": "Asteroid — Rocky body orbiting the Sun, mostly between Mars and Jupiter.",
    "topic": "Astronomy",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00353",
+   "id": "general-science-00346",
    "question": "Marie Curie is known for which of the following?",
    "options": [
+    "Laws of falling bodies and telescope studies",
     "Discovery of radium and polonium",
-    "Improvements to the steam engine",
-    "Discovery of penicillin",
-    "Phonograph and practical electric bulb"
+    "Centigrade temperature scale",
+    "Laws of motion and gravitation"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Marie Curie is known for Discovery of radium and polonium.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00354",
-   "question": "Type of climate of India?",
+   "id": "general-science-00347",
+   "question": "In geography and Earth science, which answer matches: Type of climate of India?",
    "options": [
-    "Cherry blossom showers",
-    "Ionosphere",
-    "Eight",
-    "Tropical monsoon climate"
+    "Coromandel Coast",
+    "Tropical monsoon climate",
+    "Metamorphic rock",
+    "Troposphere"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Type of climate of India — Tropical monsoon climate.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00355",
+   "id": "general-science-00348",
    "question": "Bharat Bill Payment System is associated with which of the following?",
    "options": [
-    "Urban water supply and sewerage improvement",
-    "Clean cooking fuel for poor households",
+    "Adoption of electric vehicles",
     "Integrated bill payment platform",
-    "Conservation of Asiatic lions"
+    "Reintroduction of cheetahs in India",
+    "Lifestyle for environment movement"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Bharat Bill Payment System — Integrated bill payment platform.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00356",
+   "id": "general-science-00349",
    "question": "Bit is best described as which of the following?",
    "options": [
-    "Protocol for transferring files",
+    "Short range wireless technology",
     "Smallest unit of digital data",
-    "Software that detects and removes malicious programs",
-    "Devices that work as soon as they are connected"
+    "Diagram of the steps of an algorithm",
+    "Processor that handles graphics and images"
    ],
    "answer": 1,
    "explanation": "Bit — Smallest unit of digital data.",
@@ -5355,1812 +5250,12 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00357",
-   "question": "Which pollutant is described as: Causes skin lesions and cancer in groundwater?",
-   "options": [
-    "Thermal discharge from power plants",
-    "Noise above 85 decibels",
-    "Arsenic",
-    "Methane"
-   ],
-   "answer": 2,
-   "explanation": "Causes skin lesions and cancer in groundwater is linked to Arsenic.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00358",
-   "question": "Which element has the chemical symbol Sc?",
-   "options": [
-    "Rutherfordium",
-    "Scandium",
-    "Gold",
-    "Lawrencium"
-   ],
-   "answer": 1,
-   "explanation": "Sc is the symbol of Scandium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00359",
-   "question": "What is the SI unit of Catalytic activity?",
-   "options": [
-    "Coulomb",
-    "Katal",
-    "Farad",
-    "Reciprocal metre"
-   ],
-   "answer": 1,
-   "explanation": "The SI unit of Catalytic activity is the Katal.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00360",
-   "question": "Which instrument is used to measure Altitude?",
-   "options": [
-    "Altimeter",
-    "Hygroscope",
-    "Endoscope",
-    "Hygrometer"
-   ],
-   "answer": 0,
-   "explanation": "Altimeter is used to measure Altitude.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00361",
-   "question": "What is the main function of the Platelets in the human body?",
-   "options": [
-    "Clotting of blood",
-    "Transport of oxygen",
-    "Protection and temperature regulation",
-    "Increase surface area for absorption"
-   ],
-   "answer": 0,
-   "explanation": "The Platelets is responsible for Clotting of blood.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00362",
-   "question": "Deficiency of which nutrient causes Beri Beri?",
-   "options": [
-    "Vitamin B7",
-    "Vitamin K and Protein",
-    "Vitamin B1",
-    "Vitamin B5"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00363",
-   "question": "Which of the following causes Amoebic dysentery?",
-   "options": [
-    "Entamoeba histolytica",
-    "Wuchereria bancrofti",
-    "Poliovirus",
-    "Sarcoptes scabiei mite"
-   ],
-   "answer": 0,
-   "explanation": "Amoebic dysentery is caused by Entamoeba histolytica.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00364",
-   "question": "Who is credited with Telescope (astronomical use)?",
-   "options": [
-    "John Logie Baird",
-    "Jonas Salk",
-    "Galileo Galilei",
-    "Watson and Crick"
-   ],
-   "answer": 2,
-   "explanation": "Telescope (astronomical use) — Galileo Galilei.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00365",
-   "question": "What is the chemical name of White vitriol?",
-   "options": [
-    "Zinc sulphate (ZnSO4.7H2O)",
-    "Acetic acid (CH3COOH)",
-    "Nitric acid (HNO3)",
-    "Sodium carbonate (Na2CO3)"
-   ],
-   "answer": 0,
-   "explanation": "White vitriol is Zinc sulphate (ZnSO4.7H2O).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00366",
-   "question": "Which branch of science deals with Fishes?",
-   "options": [
-    "Botany",
-    "Genetics",
-    "Ichthyology",
-    "Acoustics"
-   ],
-   "answer": 2,
-   "explanation": "Ichthyology deals with Fishes.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00367",
-   "question": "Which planet or body is described as: Jupiter?",
-   "options": [
-    "Mars",
-    "Jupiter",
-    "Ganymede",
-    "Supernova"
-   ],
-   "answer": 2,
-   "explanation": "Ganymede — Jupiter.",
-   "topic": "Astronomy",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00368",
-   "question": "Robert Boyle is known for which of the following?",
-   "options": [
-    "Heliocentric model of the Solar System",
-    "Discovery of penicillin",
-    "Boyle's law of gases",
-    "Bose-Einstein statistics"
-   ],
-   "answer": 2,
-   "explanation": "Robert Boyle is known for Boyle's law of gases.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00369",
-   "question": "Which planet has the longest day?",
-   "options": [
-    "Troposphere",
-    "Eight",
-    "Venus",
-    "Jaisalmer"
-   ],
-   "answer": 2,
-   "explanation": "Which planet has the longest day — Venus.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00370",
-   "question": "Mission LiFE is associated with which of the following?",
-   "options": [
-    "Solar observation from the Lagrange point L1",
-    "Lifestyle for environment movement",
-    "Technology driven urban development",
-    "Communication satellites of India"
-   ],
-   "answer": 1,
-   "explanation": "Mission LiFE — Lifestyle for environment movement.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00371",
-   "question": "Java is best described as which of the following?",
-   "options": [
-    "Universal character encoding standard",
-    "Program that converts assembly language to machine code",
-    "Object oriented programming language",
-    "Interface that uses icons and windows"
-   ],
-   "answer": 2,
-   "explanation": "Java — Object oriented programming language.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00372",
-   "question": "Which pollutant is described as: Cause acid rain and smog?",
-   "options": [
-    "Lead",
-    "Fluoride",
-    "Nitrogen oxides",
-    "Carbon monoxide"
-   ],
-   "answer": 2,
-   "explanation": "Cause acid rain and smog is linked to Nitrogen oxides.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00373",
-   "question": "Which element has the chemical symbol Ra?",
-   "options": [
-    "Sulphur",
-    "Bromine",
-    "Radium",
-    "Calcium"
-   ],
-   "answer": 2,
-   "explanation": "Ra is the symbol of Radium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00374",
-   "question": "What is the SI unit of Solid angle?",
-   "options": [
-    "Steradian",
-    "Tesla",
-    "Pascal second",
-    "Coulomb"
-   ],
-   "answer": 0,
-   "explanation": "The SI unit of Solid angle is the Steradian.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00375",
-   "question": "Which instrument is used to measure Magnified view of tiny objects?",
-   "options": [
-    "Galvanometer",
-    "Electrocardiogram machine",
-    "Microscope",
-    "Seismograph"
-   ],
-   "answer": 2,
-   "explanation": "Microscope is used to measure Magnified view of tiny objects.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00376",
-   "question": "What is the main function of the Diaphragm in the human body?",
-   "options": [
-    "Production of sperm",
-    "Largest vein",
-    "Absorption of digested food",
-    "Helps in breathing"
-   ],
-   "answer": 3,
-   "explanation": "The Diaphragm is responsible for Helps in breathing.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00377",
-   "question": "Which disease is caused by the deficiency of Iodine?",
-   "options": [
-    "Anaemia",
-    "Growth retardation",
-    "Beri Beri",
-    "Goitre"
-   ],
-   "answer": 3,
-   "explanation": "Deficiency of Iodine causes Goitre.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00378",
-   "question": "Which of the following causes Kala-azar?",
-   "options": [
-    "Neisseria gonorrhoeae bacteria",
-    "Yellow fever virus",
-    "Mycobacterium leprae bacteria",
-    "Leishmania donovani"
-   ],
-   "answer": 3,
-   "explanation": "Kala-azar is caused by Leishmania donovani.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00379",
-   "question": "Who is credited with Telephone?",
-   "options": [
-    "Johannes Gutenberg",
-    "Frank Whittle",
-    "George Cayley",
-    "Alexander Graham Bell"
-   ],
-   "answer": 3,
-   "explanation": "Telephone — Alexander Graham Bell.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00380",
-   "question": "What is the chemical name of Bleaching powder?",
-   "options": [
-    "Calcium carbonate (CaCO3)",
-    "Phenol (C6H5OH)",
-    "Calcium oxychloride (CaOCl2)",
-    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)"
-   ],
-   "answer": 2,
-   "explanation": "Bleaching powder is Calcium oxychloride (CaOCl2).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00381",
-   "question": "Which branch of science deals with Composition and properties of substances?",
-   "options": [
-    "Ornithology",
-    "Horticulture",
-    "Entomology",
-    "Chemistry"
-   ],
-   "answer": 3,
-   "explanation": "Chemistry deals with Composition and properties of substances.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00382",
-   "question": "Which planet or body is described as: Lunar eclipse?",
-   "options": [
-    "Moon",
-    "Mars",
-    "Neptune",
-    "Lunar eclipse"
-   ],
-   "answer": 3,
-   "explanation": "Lunar eclipse — Lunar eclipse.",
-   "topic": "Astronomy",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00383",
-   "question": "Albert Einstein is known for which of the following?",
-   "options": [
-    "Molecular theory and Avogadro's law",
-    "Number theory",
-    "Atomic theory",
-    "Theory of relativity"
-   ],
-   "answer": 3,
-   "explanation": "Albert Einstein is known for Theory of relativity.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00384",
-   "question": "Which is the largest planet in the Solar System?",
-   "options": [
-    "About 21 per cent",
-    "Geology",
-    "Nitrogen",
-    "Jupiter"
-   ],
-   "answer": 3,
-   "explanation": "Which is the largest planet in the Solar System — Jupiter.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00385",
-   "question": "National Electric Mobility Mission is associated with which of the following?",
-   "options": [
-    "Adoption of electric vehicles",
-    "Conservation of river and marine dolphins",
-    "Urban water supply and sewerage improvement",
-    "Online library for students"
-   ],
-   "answer": 0,
-   "explanation": "National Electric Mobility Mission — Adoption of electric vehicles.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00386",
-   "question": "Database is best described as which of the following?",
-   "options": [
-    "The processing unit that executes instructions",
-    "System that translates domain names into IP addresses",
-    "Core suite of internet protocols",
-    "Organised collection of data"
-   ],
-   "answer": 3,
-   "explanation": "Database — Organised collection of data.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00387",
-   "question": "Which pollutant is described as: Reduces oxygen carrying capacity of blood?",
-   "options": [
-    "Radioactive waste",
-    "Carbon dioxide",
-    "Sulphur dioxide",
-    "Carbon monoxide"
-   ],
-   "answer": 3,
-   "explanation": "Reduces oxygen carrying capacity of blood is linked to Carbon monoxide.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00388",
-   "question": "Which element has the chemical symbol Ho?",
-   "options": [
-    "Europium",
-    "Holmium",
-    "Thorium",
-    "Bohrium"
-   ],
-   "answer": 1,
-   "explanation": "Ho is the symbol of Holmium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00389",
-   "question": "What is the SI unit of Electric potential?",
-   "options": [
-    "Lux",
-    "Watt",
-    "Volt",
-    "Weber"
-   ],
-   "answer": 2,
-   "explanation": "The SI unit of Electric potential is the Volt.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00390",
-   "question": "Which instrument is used to measure Gas pressure?",
-   "options": [
-    "Viscometer",
-    "Hygrometer",
-    "Manometer",
-    "Audiometer"
-   ],
-   "answer": 2,
-   "explanation": "Manometer is used to measure Gas pressure.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00391",
-   "question": "What is the main function of the Kidneys in the human body?",
-   "options": [
-    "Formation of blood cells",
-    "Secretion of thyroxine",
-    "Filtration of blood and urine formation",
-    "Control centre of the body"
-   ],
-   "answer": 2,
-   "explanation": "The Kidneys is responsible for Filtration of blood and urine formation.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00392",
-   "question": "Which disease is caused by the deficiency of Vitamin K and Protein?",
-   "options": [
-    "Tooth decay",
-    "Anaemia and bone disorders",
-    "Delayed blood clotting",
-    "Pernicious anaemia"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00393",
-   "question": "Which of the following causes Typhoid?",
-   "options": [
-    "Bordetella pertussis bacteria",
-    "Yersinia pestis bacteria",
-    "Salmonella typhi bacteria",
-    "Vibrio cholerae bacteria"
-   ],
-   "answer": 2,
-   "explanation": "Typhoid is caused by Salmonella typhi bacteria.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00394",
-   "question": "Who is credited with Steam engine?",
-   "options": [
-    "James Watt",
-    "Willis Carrier",
-    "John Bardeen and colleagues",
-    "Albert Einstein"
-   ],
-   "answer": 0,
-   "explanation": "Steam engine — James Watt.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00395",
-   "question": "What is the chemical name of Caustic potash?",
-   "options": [
-    "Sulphuric acid (H2SO4)",
-    "Sodium carbonate (Na2CO3)",
-    "Potassium hydroxide (KOH)",
-    "Magnesium hydroxide (Mg(OH)2)"
-   ],
-   "answer": 2,
-   "explanation": "Caustic potash is Potassium hydroxide (KOH).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00396",
-   "question": "Which branch of science deals with Structure of the body?",
-   "options": [
-    "Anatomy",
-    "Palaeontology",
-    "Histology",
-    "Astrophysics"
-   ],
-   "answer": 0,
-   "explanation": "Anatomy deals with Structure of the body.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00397",
-   "question": "Which of the following statements about Valles Marineris is correct?",
-   "options": [
-    "Mars",
-    "Uranus",
-    "Milky Way",
-    "Mercury"
-   ],
-   "answer": 0,
-   "explanation": "Valles Marineris: Mars.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00398",
-   "question": "Charles Darwin is known for which of the following?",
-   "options": [
-    "Theory of evolution",
-    "Ohm's law",
-    "Electric battery",
-    "Quantum theory"
-   ],
-   "answer": 0,
-   "explanation": "Charles Darwin is known for Theory of evolution.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00399",
-   "question": "Which is the hardest natural mineral?",
-   "options": [
-    "Diamond",
-    "Venus",
-    "Loo",
-    "Aluminium"
-   ],
-   "answer": 0,
-   "explanation": "Which is the hardest natural mineral — Diamond.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00400",
-   "question": "NavIC is associated with which of the following?",
-   "options": [
-    "Technology driven urban development",
-    "Regional satellite navigation system",
-    "Multi-wavelength space observatory",
-    "Solar observation from the Lagrange point L1"
-   ],
-   "answer": 1,
-   "explanation": "NavIC — Regional satellite navigation system.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00401",
-   "question": "Backup is best described as which of the following?",
-   "options": [
-    "Running a processor above its rated speed",
-    "Tool that finds information on the web",
-    "Copy of data kept for recovery",
-    "Device that modulates signals for data transmission"
-   ],
-   "answer": 2,
-   "explanation": "Backup — Copy of data kept for recovery.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00402",
-   "question": "Which pollutant is described as: Causes genetic damage and cancer?",
-   "options": [
-    "Noise above 85 decibels",
-    "Plastic waste",
-    "Radioactive waste",
-    "Arsenic"
-   ],
-   "answer": 2,
-   "explanation": "Causes genetic damage and cancer is linked to Radioactive waste.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00403",
-   "question": "Which element has the chemical symbol Ti?",
-   "options": [
-    "Lead",
-    "Tantalum",
-    "Meitnerium",
-    "Titanium"
-   ],
-   "answer": 3,
-   "explanation": "Ti is the symbol of Titanium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00404",
-   "question": "What is the SI unit of Electrical conductance?",
-   "options": [
-    "Siemens",
-    "Ohm",
-    "Steradian",
-    "Newton"
-   ],
-   "answer": 0,
-   "explanation": "The SI unit of Electrical conductance is the Siemens.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00405",
-   "question": "Which instrument is used to measure Humidity?",
-   "options": [
-    "Hygrometer",
-    "Viscometer",
-    "Microscope",
-    "Kymograph"
-   ],
-   "answer": 0,
-   "explanation": "Hygrometer is used to measure Humidity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00406",
-   "question": "What is the main function of the Plasma in the human body?",
-   "options": [
-    "Production of blood cells",
-    "Transport of nutrients",
-    "Taste and speech",
-    "Helps in breathing"
-   ],
-   "answer": 1,
-   "explanation": "The Plasma is responsible for Transport of nutrients.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00407",
-   "question": "Which disease is caused by the deficiency of Vitamin D?",
-   "options": [
-    "Growth retardation",
-    "Goitre",
-    "Rickets",
-    "Xerophthalmia"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin D causes Rickets.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00408",
-   "question": "Which of the following causes Athlete's foot?",
-   "options": [
-    "Influenza virus",
-    "Fungi",
-    "Variola virus",
-    "Leishmania donovani"
-   ],
-   "answer": 1,
-   "explanation": "Athlete's foot is caused by Fungi.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00409",
-   "question": "Who is credited with Neutron?",
-   "options": [
-    "Rudolf Diesel",
-    "Thomas Alva Edison",
-    "John Bardeen and colleagues",
-    "James Chadwick"
-   ],
-   "answer": 3,
-   "explanation": "Neutron — James Chadwick.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00410",
-   "question": "What is the chemical name of Washing soda?",
-   "options": [
-    "Sodium carbonate (Na2CO3)",
-    "Sulphuric acid (H2SO4)",
-    "Calcium oxychloride (CaOCl2)",
-    "Aqueous formaldehyde (HCHO)"
-   ],
-   "answer": 0,
-   "explanation": "Washing soda is Sodium carbonate (Na2CO3).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00411",
-   "question": "Which branch of science deals with Child health?",
-   "options": [
-    "Pisciculture",
-    "Biology",
-    "Histology",
-    "Paediatrics"
-   ],
-   "answer": 3,
-   "explanation": "Paediatrics deals with Child health.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00412",
-   "question": "Which of the following statements about Jupiter is correct?",
-   "options": [
-    "Eighth",
-    "Seventh",
-    "Saturn",
-    "Jupiter"
-   ],
-   "answer": 3,
-   "explanation": "Jupiter: Jupiter.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00413",
-   "question": "Wright Brothers is known for which of the following?",
-   "options": [
-    "Genetic code",
-    "Laws of falling bodies and telescope studies",
-    "Electric battery",
-    "First powered aeroplane flight"
-   ],
-   "answer": 3,
-   "explanation": "Wright Brothers is known for First powered aeroplane flight.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00414",
-   "question": "Which place receives the highest rainfall in the world?",
-   "options": [
-    "Mawsynram",
-    "Venus",
-    "October to December",
-    "Hygrometer"
-   ],
-   "answer": 0,
-   "explanation": "Which place receives the highest rainfall in the world — Mawsynram.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00415",
-   "question": "AstroSat is associated with which of the following?",
-   "options": [
-    "Conservation of elephants and corridors",
-    "Urban water supply and sewerage improvement",
-    "Electronic delivery of government services",
-    "Multi-wavelength space observatory"
-   ],
-   "answer": 3,
-   "explanation": "AstroSat — Multi-wavelength space observatory.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00416",
-   "question": "Encryption is best described as which of the following?",
-   "options": [
-    "Devices that work as soon as they are connected",
-    "Delivery of computing services over the internet",
-    "Process of converting data into unreadable form",
-    "Power supply unit of a computer"
-   ],
-   "answer": 2,
-   "explanation": "Encryption — Process of converting data into unreadable form.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00417",
-   "question": "Which pollutant is described as: Cause algal blooms in water?",
-   "options": [
-    "Chlorofluorocarbons",
-    "Phosphate detergents",
-    "Particulate matter PM 2.5",
-    "Carbon monoxide"
-   ],
-   "answer": 1,
-   "explanation": "Cause algal blooms in water is linked to Phosphate detergents.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00418",
-   "question": "Which element has the chemical symbol Br?",
-   "options": [
-    "Iridium",
-    "Curium",
-    "Tin",
-    "Bromine"
-   ],
-   "answer": 3,
-   "explanation": "Br is the symbol of Bromine.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00419",
-   "question": "What is the SI unit of Electric current?",
-   "options": [
-    "Weber",
-    "Lux",
-    "Joule",
-    "Ampere"
-   ],
-   "answer": 3,
-   "explanation": "The SI unit of Electric current is the Ampere.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00420",
-   "question": "Which instrument is used to measure Atmospheric pressure?",
-   "options": [
-    "Manometer",
-    "Barometer",
-    "Transducer",
-    "Thermometer"
-   ],
-   "answer": 1,
-   "explanation": "Barometer is used to measure Atmospheric pressure.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00421",
-   "question": "What is the main function of the Liver in the human body?",
-   "options": [
-    "Production of blood cells",
-    "Body immunity",
-    "Detoxification and bile secretion",
-    "Formation of blood cells"
-   ],
-   "answer": 2,
-   "explanation": "The Liver is responsible for Detoxification and bile secretion.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00422",
-   "question": "Which disease is caused by the deficiency of Potassium?",
-   "options": [
-    "Rickets",
-    "Dehydration",
-    "Muscle weakness",
-    "Growth retardation"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Potassium causes Muscle weakness.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00423",
-   "question": "Which of the following causes Chikungunya?",
-   "options": [
-    "Influenza virus",
-    "Fungi",
-    "Chikungunya virus",
-    "Bordetella pertussis bacteria"
-   ],
-   "answer": 2,
-   "explanation": "Chikungunya is caused by Chikungunya virus.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00424",
-   "question": "Who is credited with Air conditioner?",
-   "options": [
-    "Joseph Priestley",
-    "Theodore Maiman",
-    "Willis Carrier",
-    "Wilhelm Roentgen"
-   ],
-   "answer": 2,
-   "explanation": "Air conditioner — Willis Carrier.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00425",
-   "question": "What is the chemical name of Common salt?",
-   "options": [
-    "Potassium hydroxide (KOH)",
-    "Sodium chloride (NaCl)",
-    "Hydrochloric acid (HCl)",
-    "Sodium bicarbonate (NaHCO3)"
-   ],
-   "answer": 1,
-   "explanation": "Common salt is Sodium chloride (NaCl).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00426",
-   "question": "Which branch of science deals with Fossils?",
-   "options": [
-    "Numismatics",
-    "Cytology",
-    "Palaeontology",
-    "Biochemistry"
-   ],
-   "answer": 2,
-   "explanation": "Palaeontology deals with Fossils.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00427",
-   "question": "Which of the following statements about Pluto is correct?",
-   "options": [
-    "Pluto",
-    "Red Planet",
-    "Ceres",
-    "Venus"
-   ],
-   "answer": 0,
-   "explanation": "Pluto: Pluto.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00428",
-   "question": "Georg Ohm is known for which of the following?",
-   "options": [
-    "Plant physiology and radio waves",
-    "Electrodynamics",
-    "Ohm's law",
-    "Discovery of radium and polonium"
-   ],
-   "answer": 2,
-   "explanation": "Georg Ohm is known for Ohm's law.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00429",
-   "question": "What is the dust storm of Rajasthan called?",
-   "options": [
-    "From the sea to the land",
-    "June to September",
-    "Hygrometer",
-    "Andhi"
-   ],
-   "answer": 3,
-   "explanation": "What is the dust storm of Rajasthan called — Andhi.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00430",
-   "question": "Ujjwala Mission is associated with which of the following?",
-   "options": [
-    "Affordable housing in urban areas",
-    "Technology driven urban development",
-    "Clean cooking fuel for poor households",
-    "Workhorse polar satellite launch vehicle"
-   ],
-   "answer": 2,
-   "explanation": "Ujjwala Mission — Clean cooking fuel for poor households.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00431",
-   "question": "Motherboard is best described as which of the following?",
-   "options": [
-    "Program that maintains and optimises the system",
-    "Main circuit board of a computer",
-    "Protocol used to transfer web pages",
-    "Software whose source code is freely available"
-   ],
-   "answer": 1,
-   "explanation": "Motherboard — Main circuit board of a computer.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00432",
-   "question": "Which pollutant is described as: Releases heavy metals when dumped improperly?",
-   "options": [
-    "Sulphur dioxide",
-    "Electronic waste",
-    "Mercury",
-    "Carbon monoxide"
-   ],
-   "answer": 1,
-   "explanation": "Releases heavy metals when dumped improperly is linked to Electronic waste.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00433",
-   "question": "Which element has the chemical symbol Pa?",
-   "options": [
-    "Protactinium",
-    "Titanium",
-    "Tantalum",
-    "Fermium"
-   ],
-   "answer": 0,
-   "explanation": "Pa is the symbol of Protactinium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00434",
-   "question": "What is the SI unit of Mass?",
-   "options": [
-    "Kilogram",
-    "Henry",
-    "Radian",
-    "Tesla"
-   ],
-   "answer": 0,
-   "explanation": "The SI unit of Mass is the Kilogram.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00435",
-   "question": "Which instrument is used to measure Curvature of surfaces?",
-   "options": [
-    "Spherometer",
-    "Nephelometer",
-    "Galvanometer",
-    "Thermometer"
-   ],
-   "answer": 0,
-   "explanation": "Spherometer is used to measure Curvature of surfaces.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00436",
-   "question": "What is the main function of the Pancreas in the human body?",
-   "options": [
-    "Exchange of gases",
-    "Basic filtering units of the kidney",
-    "Secretion of insulin",
-    "Largest vein"
-   ],
-   "answer": 2,
-   "explanation": "The Pancreas is responsible for Secretion of insulin.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00437",
-   "question": "Which disease is caused by the deficiency of Vitamin B5?",
-   "options": [
-    "Dehydration",
-    "Paresthesia",
-    "Tooth decay",
-    "Xerophthalmia"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00438",
-   "question": "Which of the following causes Diphtheria?",
-   "options": [
-    "Dengue virus",
-    "Hepatitis A virus",
-    "Corynebacterium diphtheriae bacteria",
-    "Yellow fever virus"
-   ],
-   "answer": 2,
-   "explanation": "Diphtheria is caused by Corynebacterium diphtheriae bacteria.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00439",
-   "question": "Who is credited with Antiseptic surgery?",
-   "options": [
-    "Marie Curie",
-    "Tim Berners-Lee",
-    "James Young Simpson",
-    "Joseph Lister"
-   ],
-   "answer": 3,
-   "explanation": "Antiseptic surgery — Joseph Lister.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00440",
-   "question": "What is the chemical name of Alcohol?",
-   "options": [
-    "Ethanol (C2H5OH)",
-    "Zinc chloride (ZnCl2)",
-    "Calcium carbonate (CaCO3)",
-    "Sodium bicarbonate (NaHCO3)"
-   ],
-   "answer": 0,
-   "explanation": "Alcohol is Ethanol (C2H5OH).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00441",
-   "question": "Which branch of science deals with Heat and energy transfer?",
-   "options": [
-    "Microbiology",
-    "Cardiology",
-    "Etymology",
-    "Thermodynamics"
-   ],
-   "answer": 3,
-   "explanation": "Thermodynamics deals with Heat and energy transfer.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00442",
-   "question": "Which of the following statements about Light year is correct?",
-   "options": [
-    "Light year",
-    "Neptune",
-    "Mercury",
-    "Moon"
-   ],
-   "answer": 0,
-   "explanation": "Light year: Light year.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00443",
-   "question": "Meghnad Saha is known for which of the following?",
-   "options": [
-    "Electromagnetic induction",
-    "Wireless telegraphy",
-    "Palaeobotany in India",
-    "Ionisation theory of stars"
-   ],
-   "answer": 3,
-   "explanation": "Meghnad Saha is known for Ionisation theory of stars.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00444",
-   "question": "Which layer of the atmosphere is closest to the Earth?",
-   "options": [
-    "Mawsynram",
-    "Cherry blossom showers",
-    "Troposphere",
-    "From the sea to the land"
-   ],
-   "answer": 2,
-   "explanation": "Which layer of the atmosphere is closest to the Earth — Troposphere.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00445",
-   "question": "Project Lion is associated with which of the following?",
-   "options": [
-    "Conservation of Asiatic lions",
-    "Radar imaging satellites for all-weather observation",
-    "Conservation of tigers and their habitats",
-    "India's first Mars orbiter mission"
-   ],
-   "answer": 0,
-   "explanation": "Project Lion — Conservation of Asiatic lions.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00446",
-   "question": "Speaker is best described as which of the following?",
-   "options": [
-    "Informal description of a program",
-    "Output device that produces sound",
-    "Eight bits of digital data",
-    "Network covering a wide area"
-   ],
-   "answer": 1,
-   "explanation": "Speaker — Output device that produces sound.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00447",
-   "question": "Which pollutant is described as: Damages the nervous system?",
-   "options": [
-    "Lead",
-    "Thermal discharge from power plants",
-    "Plastic waste",
-    "Mercury"
-   ],
-   "answer": 0,
-   "explanation": "Damages the nervous system is linked to Lead.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00448",
-   "question": "Which element has the chemical symbol Fm?",
-   "options": [
-    "Vanadium",
-    "Arsenic",
-    "Neon",
-    "Fermium"
-   ],
-   "answer": 3,
-   "explanation": "Fm is the symbol of Fermium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00449",
-   "question": "What is the SI unit of Power?",
-   "options": [
-    "Watt",
-    "Kilogram",
-    "Reciprocal metre",
-    "Second"
-   ],
-   "answer": 0,
-   "explanation": "The SI unit of Power is the Watt.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00450",
-   "question": "Which instrument is used to measure Distance travelled?",
-   "options": [
-    "Odometer",
-    "Radiometer",
-    "Spectrometer",
-    "Speedometer"
-   ],
-   "answer": 0,
-   "explanation": "Odometer is used to measure Distance travelled.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00451",
-   "question": "What is the main function of the Hemoglobin in the human body?",
-   "options": [
-    "Largest vein",
-    "Secretion of adrenaline",
-    "Transport of nutrients",
-    "Oxygen carrying pigment"
-   ],
-   "answer": 3,
-   "explanation": "The Hemoglobin is responsible for Oxygen carrying pigment.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00452",
-   "question": "Which disease is caused by the deficiency of Vitamin B12?",
-   "options": [
-    "Paresthesia",
-    "Ariboflavinosis",
-    "Pernicious anaemia",
-    "Osteoporosis"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00453",
-   "question": "Which of the following causes Common cold?",
-   "options": [
-    "Yellow fever virus",
-    "Rabies virus",
-    "Fungi",
-    "Rhinovirus"
-   ],
-   "answer": 3,
-   "explanation": "Common cold is caused by Rhinovirus.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00454",
-   "question": "Who is credited with Gravity?",
-   "options": [
-    "Galileo Galilei",
-    "Isaac Newton",
-    "Jonas Salk",
-    "Joseph Priestley"
-   ],
-   "answer": 1,
-   "explanation": "Gravity — Isaac Newton.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00455",
-   "question": "What is the chemical name of Baking powder?",
-   "options": [
-    "Sodium bicarbonate and tartaric acid",
-    "Nitrous oxide (N2O)",
-    "Solid carbon dioxide (CO2)",
-    "Magnesium sulphate (MgSO4.7H2O)"
-   ],
-   "answer": 0,
-   "explanation": "Baking powder is Sodium bicarbonate and tartaric acid.",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00456",
-   "question": "Which branch of science deals with Celestial objects and the universe?",
-   "options": [
-    "Ichthyology",
-    "Astronomy",
-    "Genetics",
-    "Numismatics"
-   ],
-   "answer": 1,
-   "explanation": "Astronomy deals with Celestial objects and the universe.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00457",
-   "question": "Which of the following statements about Black hole is correct?",
-   "options": [
-    "Earth",
-    "Eighth",
-    "Largest planet",
-    "Black hole"
-   ],
-   "answer": 3,
-   "explanation": "Black hole: Black hole.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00458",
-   "question": "James Clerk Maxwell is known for which of the following?",
-   "options": [
-    "Boyle's law of gases",
-    "Electromagnetic theory",
-    "Discovery of penicillin",
-    "Plant physiology and radio waves"
-   ],
-   "answer": 1,
-   "explanation": "James Clerk Maxwell is known for Electromagnetic theory.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00459",
-   "question": "Which instrument measures atmospheric pressure?",
-   "options": [
-    "Barometer",
-    "Venus",
-    "Crust",
-    "June to September"
-   ],
-   "answer": 0,
-   "explanation": "Which instrument measures atmospheric pressure — Barometer.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00460",
-   "question": "National Broadband Mission is associated with which of the following?",
-   "options": [
-    "Broadband for all by 2024",
-    "Conservation of river and marine dolphins",
-    "Communication satellites of India",
-    "Reintroduction of cheetahs in India"
-   ],
-   "answer": 0,
-   "explanation": "National Broadband Mission — Broadband for all by 2024.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00461",
-   "question": "Printer is best described as which of the following?",
-   "options": [
-    "Temporary storage for frequently used data",
-    "Output device that produces hard copies",
-    "Delivery of computing services over the internet",
-    "Two or more connected computers"
-   ],
-   "answer": 1,
-   "explanation": "Printer — Output device that produces hard copies.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00462",
-   "question": "Which pollutant is described as: Causes fluorosis in excess?",
-   "options": [
-    "Particulate matter PM 2.5",
-    "Plastic waste",
-    "Fluoride",
-    "Electronic waste"
-   ],
-   "answer": 2,
-   "explanation": "Causes fluorosis in excess is linked to Fluoride.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00463",
-   "question": "Which element has the chemical symbol Cd?",
-   "options": [
-    "Hassium",
-    "Technetium",
-    "Cadmium",
-    "Francium"
-   ],
-   "answer": 2,
-   "explanation": "Cd is the symbol of Cadmium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00464",
-   "question": "What is the SI unit of Illuminance?",
-   "options": [
-    "Mole",
-    "Coulomb",
-    "Kelvin",
-    "Lux"
-   ],
-   "answer": 3,
-   "explanation": "The SI unit of Illuminance is the Lux.",
-   "topic": "SI Units",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00465",
-   "question": "Which instrument is used to measure Depth of the sea?",
-   "options": [
-    "Fathometer",
-    "Ammeter",
-    "Electrocardiogram machine",
-    "Speedometer"
-   ],
-   "answer": 0,
-   "explanation": "Fathometer is used to measure Depth of the sea.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00466",
-   "question": "What is the main function of the Small intestine in the human body?",
-   "options": [
-    "Clotting of blood",
-    "Absorption of digested food",
-    "Refraction of light in the eye",
-    "Secretion of insulin"
-   ],
-   "answer": 1,
-   "explanation": "The Small intestine is responsible for Absorption of digested food.",
-   "topic": "Human Body",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00467",
-   "question": "Which disease is caused by the deficiency of Vitamin B1?",
-   "options": [
-    "Pernicious anaemia",
-    "Beri Beri",
-    "Haemolysis of red blood cells",
-    "Pellagra"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00468",
-   "question": "Which of the following causes Leprosy?",
-   "options": [
-    "Entamoeba histolytica",
-    "Mycobacterium leprae bacteria",
-    "Mumps virus",
-    "Corynebacterium diphtheriae bacteria"
-   ],
-   "answer": 1,
-   "explanation": "Leprosy is caused by Mycobacterium leprae bacteria.",
-   "topic": "Diseases and Causative Agents",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00469",
-   "question": "Who is credited with Blood groups?",
-   "options": [
-    "Karl Landsteiner",
-    "Alexander Fleming",
-    "Gregor Mendel",
-    "Joseph Lister"
-   ],
-   "answer": 0,
-   "explanation": "Blood groups — Karl Landsteiner.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00470",
-   "question": "What is the chemical name of Nitre / saltpetre?",
-   "options": [
-    "Potassium nitrate (KNO3)",
-    "Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Phenol (C6H5OH)",
-    "Magnesium sulphate (MgSO4.7H2O)"
-   ],
-   "answer": 0,
-   "explanation": "Nitre / saltpetre is Potassium nitrate (KNO3).",
-   "topic": "Chemical Names",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00471",
-   "question": "Which branch of science deals with Light?",
-   "options": [
-    "Optics",
-    "Pathology",
-    "Seismology",
-    "Thermodynamics"
-   ],
-   "answer": 0,
-   "explanation": "Optics deals with Light.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00472",
-   "question": "Which of the following statements about Earth is correct?",
-   "options": [
-    "Uranus",
-    "Earth",
-    "Black hole",
-    "Red Planet"
-   ],
-   "answer": 1,
-   "explanation": "Earth: Earth.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00473",
-   "question": "C. V. Raman is known for which of the following?",
-   "options": [
-    "Raman effect",
-    "Germ theory and pasteurisation",
-    "Father of modern chemistry",
-    "Ionisation theory of stars"
-   ],
-   "answer": 0,
-   "explanation": "C. V. Raman is known for Raman effect.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00474",
-   "question": "Which planet is known as the Red Planet?",
-   "options": [
-    "Jupiter",
-    "Mars",
-    "South-west monsoon",
-    "Andhi"
-   ],
-   "answer": 1,
-   "explanation": "Which planet is known as the Red Planet — Mars.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00475",
-   "question": "National Digital Library is associated with which of the following?",
-   "options": [
-    "Online library for students",
-    "Regional satellite navigation system",
-    "Indigenous reusable space shuttle technology",
-    "Affordable housing in urban areas"
-   ],
-   "answer": 0,
-   "explanation": "National Digital Library — Online library for students.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00476",
-   "question": "Computer network is best described as which of the following?",
-   "options": [
-    "Software stored permanently on a hardware chip",
-    "Very fast memory close to the CPU",
-    "Processor that handles graphics and images",
-    "Two or more connected computers"
-   ],
-   "answer": 3,
-   "explanation": "Computer network — Two or more connected computers.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00477",
+   "id": "general-science-00350",
    "question": "Which pollutant is described as: Causes hearing loss?",
    "options": [
     "Noise above 85 decibels",
-    "Sulphur dioxide",
-    "Chlorofluorocarbons",
+    "Mercury",
+    "Oil spills",
     "Lead"
    ],
    "answer": 0,
@@ -7170,28 +5265,1828 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00478",
-   "question": "Which element has the chemical symbol Te?",
+   "id": "general-science-00351",
+   "question": "Which element has the chemical symbol Sc?",
    "options": [
-    "Radon",
-    "Tellurium",
-    "Ytterbium",
-    "Bohrium"
+    "Technetium",
+    "Ruthenium",
+    "Scandium",
+    "Palladium"
+   ],
+   "answer": 2,
+   "explanation": "Sc is the symbol of Scandium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00352",
+   "question": "What is the SI unit of Catalytic activity?",
+   "options": [
+    "Siemens",
+    "Lux",
+    "Katal",
+    "Joule"
+   ],
+   "answer": 2,
+   "explanation": "The SI unit of Catalytic activity is the Katal.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00353",
+   "question": "Which instrument is used to measure Altitude?",
+   "options": [
+    "Spectrometer",
+    "Potometer",
+    "Thermometer",
+    "Altimeter"
+   ],
+   "answer": 3,
+   "explanation": "Altimeter is used to measure Altitude.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00354",
+   "question": "What is the main function of the Platelets in the human body?",
+   "options": [
+    "Refraction of light in the eye",
+    "Clotting of blood",
+    "Helps in breathing",
+    "Absorption of water"
    ],
    "answer": 1,
+   "explanation": "The Platelets is responsible for Clotting of blood.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00355",
+   "question": "Deficiency of which nutrient causes Beri Beri?",
+   "options": [
+    "Vitamin B1",
+    "Vitamin B2",
+    "Vitamin B6",
+    "Phosphorus"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00356",
+   "question": "Which of the following causes Amoebic dysentery?",
+   "options": [
+    "Hepatitis A virus",
+    "Measles virus",
+    "Treponema pallidum bacteria",
+    "Entamoeba histolytica"
+   ],
+   "answer": 3,
+   "explanation": "Amoebic dysentery is caused by Entamoeba histolytica.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00357",
+   "question": "Who is credited with Telescope (astronomical use)?",
+   "options": [
+    "Galileo Galilei",
+    "James Young Simpson",
+    "Frank Whittle",
+    "Michael Faraday"
+   ],
+   "answer": 0,
+   "explanation": "Telescope (astronomical use) — Galileo Galilei.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00358",
+   "question": "What is the chemical name of White vitriol?",
+   "options": [
+    "Aqueous formaldehyde (HCHO)",
+    "Copper sulphate (CuSO4.5H2O)",
+    "Potassium nitrate (KNO3)",
+    "Zinc sulphate (ZnSO4.7H2O)"
+   ],
+   "answer": 3,
+   "explanation": "White vitriol is Zinc sulphate (ZnSO4.7H2O).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00359",
+   "question": "Which branch of science deals with Fishes?",
+   "options": [
+    "Electromagnetism",
+    "Ichthyology",
+    "Numismatics",
+    "Histology"
+   ],
+   "answer": 1,
+   "explanation": "Ichthyology deals with Fishes.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00360",
+   "question": "Which planet or body is described as: Largest moon in the Solar System, orbiting Jupiter?",
+   "options": [
+    "Comet",
+    "Ganymede",
+    "Saturn",
+    "Ceres"
+   ],
+   "answer": 1,
+   "explanation": "Ganymede — Largest moon in the Solar System, orbiting Jupiter.",
+   "topic": "Astronomy",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00361",
+   "question": "Robert Boyle is known for which of the following?",
+   "options": [
+    "Indian space programme",
+    "Boyle's law of gases",
+    "Plant physiology and radio waves",
+    "Electric battery"
+   ],
+   "answer": 1,
+   "explanation": "Robert Boyle is known for Boyle's law of gases.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00362",
+   "question": "In geography and Earth science, which answer matches: Which planet has the longest day?",
+   "options": [
+    "Venus",
+    "October to December",
+    "Mars",
+    "Aluminium"
+   ],
+   "answer": 0,
+   "explanation": "Which planet has the longest day — Venus.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00363",
+   "question": "Mission LiFE is associated with which of the following?",
+   "options": [
+    "Lifestyle for environment movement",
+    "Conservation of tigers and their habitats",
+    "Broadband for all by 2024",
+    "Global cooperation on solar energy"
+   ],
+   "answer": 0,
+   "explanation": "Mission LiFE — Lifestyle for environment movement.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00364",
+   "question": "Java is best described as which of the following?",
+   "options": [
+    "Number system with base sixteen",
+    "Magnetic secondary storage device",
+    "Object oriented programming language",
+    "Disk space used as an extension of RAM"
+   ],
+   "answer": 2,
+   "explanation": "Java — Object oriented programming language.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00365",
+   "question": "Which pollutant is described as: Damages the nervous system?",
+   "options": [
+    "Carbon dioxide",
+    "Particulate matter PM 2.5",
+    "Lead",
+    "Nitrate from fertilisers"
+   ],
+   "answer": 2,
+   "explanation": "Damages the nervous system is linked to Lead.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00366",
+   "question": "Which element has the chemical symbol Ra?",
+   "options": [
+    "Radium",
+    "Tennessine",
+    "Ytterbium",
+    "Gadolinium"
+   ],
+   "answer": 0,
+   "explanation": "Ra is the symbol of Radium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00367",
+   "question": "What is the SI unit of Solid angle?",
+   "options": [
+    "Steradian",
+    "Ampere",
+    "Joule",
+    "Lumen"
+   ],
+   "answer": 0,
+   "explanation": "The SI unit of Solid angle is the Steradian.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00368",
+   "question": "Which instrument is used to measure Magnified view of tiny objects?",
+   "options": [
+    "Periscope",
+    "Nephelometer",
+    "Microscope",
+    "Ammeter"
+   ],
+   "answer": 2,
+   "explanation": "Microscope is used to measure Magnified view of tiny objects.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00369",
+   "question": "What is the main function of the Diaphragm in the human body?",
+   "options": [
+    "Helps in breathing",
+    "Pumping blood",
+    "Secretion of insulin",
+    "Body immunity"
+   ],
+   "answer": 0,
+   "explanation": "The Diaphragm is responsible for Helps in breathing.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00370",
+   "question": "Which disease is caused by the deficiency of Vitamin B6?",
+   "options": [
+    "Dehydration",
+    "Anaemia",
+    "Rickets in children",
+    "Tooth decay"
+   ],
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00371",
+   "question": "Which of the following causes Kala-azar?",
+   "options": [
+    "Entamoeba histolytica",
+    "Leishmania donovani",
+    "Treponema pallidum bacteria",
+    "Sarcoptes scabiei mite"
+   ],
+   "answer": 1,
+   "explanation": "Kala-azar is caused by Leishmania donovani.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00372",
+   "question": "Who is credited with Telephone?",
+   "options": [
+    "Dmitri Mendeleev",
+    "Alexander Graham Bell",
+    "John Logie Baird",
+    "Alexander Fleming"
+   ],
+   "answer": 1,
+   "explanation": "Telephone — Alexander Graham Bell.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00373",
+   "question": "What is the chemical name of Bleaching powder?",
+   "options": [
+    "Sodium sulphate (Na2SO4)",
+    "Deuterium oxide (D2O)",
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Calcium oxychloride (CaOCl2)"
+   ],
+   "answer": 3,
+   "explanation": "Bleaching powder is Calcium oxychloride (CaOCl2).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00374",
+   "question": "Which branch of science deals with Composition and properties of substances?",
+   "options": [
+    "Pharmacology",
+    "Apiculture",
+    "Chemistry",
+    "Neurology"
+   ],
+   "answer": 2,
+   "explanation": "Chemistry deals with Composition and properties of substances.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00375",
+   "question": "Which planet or body is described as: Occurs when Earth passes directly between the Sun and the Moon?",
+   "options": [
+    "Solar eclipse",
+    "Uranus",
+    "Lunar eclipse",
+    "Valles Marineris"
+   ],
+   "answer": 2,
+   "explanation": "Lunar eclipse — Occurs when Earth passes directly between the Sun and the Moon.",
+   "topic": "Astronomy",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00376",
+   "question": "Albert Einstein is known for which of the following?",
+   "options": [
+    "Double helix structure of DNA",
+    "Triple helical structure of collagen",
+    "Theory of relativity",
+    "Improvements to the steam engine"
+   ],
+   "answer": 2,
+   "explanation": "Albert Einstein is known for Theory of relativity.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00377",
+   "question": "In geography and Earth science, which answer matches: Which is the largest planet in the Solar System?",
+   "options": [
+    "Igneous rock",
+    "Cherry blossom showers",
+    "Venus",
+    "Jupiter"
+   ],
+   "answer": 3,
+   "explanation": "Which is the largest planet in the Solar System — Jupiter.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00378",
+   "question": "National Electric Mobility Mission is associated with which of the following?",
+   "options": [
+    "Eight national missions on climate",
+    "Communication and weather satellites",
+    "Adoption of electric vehicles",
+    "Instant bank to bank payments system"
+   ],
+   "answer": 2,
+   "explanation": "National Electric Mobility Mission — Adoption of electric vehicles.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00379",
+   "question": "Database is best described as which of the following?",
+   "options": [
+    "Organised collection of data",
+    "Number system with base two",
+    "Language used to structure web pages",
+    "Amount of data a connection can carry"
+   ],
+   "answer": 0,
+   "explanation": "Database — Organised collection of data.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00380",
+   "question": "Which pollutant is described as: Destroy the ozone layer?",
+   "options": [
+    "Arsenic",
+    "Chlorofluorocarbons",
+    "Thermal discharge from power plants",
+    "Fluoride"
+   ],
+   "answer": 1,
+   "explanation": "Destroy the ozone layer is linked to Chlorofluorocarbons.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00381",
+   "question": "Which element has the chemical symbol Ho?",
+   "options": [
+    "Holmium",
+    "Neon",
+    "Americium",
+    "Radium"
+   ],
+   "answer": 0,
+   "explanation": "Ho is the symbol of Holmium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00382",
+   "question": "What is the SI unit of Electric potential?",
+   "options": [
+    "Volt",
+    "Henry",
+    "Watt",
+    "Tesla"
+   ],
+   "answer": 0,
+   "explanation": "The SI unit of Electric potential is the Volt.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00383",
+   "question": "Which instrument is used to measure Gas pressure?",
+   "options": [
+    "Periscope",
+    "Electrocardiogram machine",
+    "Kymograph",
+    "Manometer"
+   ],
+   "answer": 3,
+   "explanation": "Manometer is used to measure Gas pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00384",
+   "question": "What is the main function of the Kidneys in the human body?",
+   "options": [
+    "Master gland of the body",
+    "Transport of oxygen",
+    "Filtration of blood and urine formation",
+    "Transport of nutrients"
+   ],
+   "answer": 2,
+   "explanation": "The Kidneys is responsible for Filtration of blood and urine formation.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00385",
+   "question": "Which disease is caused by the deficiency of Vitamin E?",
+   "options": [
+    "Goitre",
+    "Haemolysis of red blood cells",
+    "Xerophthalmia",
+    "Growth retardation"
+   ],
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00386",
+   "question": "Which of the following causes Typhoid?",
+   "options": [
+    "Bacillus anthracis bacteria",
+    "Plasmodium",
+    "Streptococcus pneumoniae bacteria",
+    "Salmonella typhi bacteria"
+   ],
+   "answer": 3,
+   "explanation": "Typhoid is caused by Salmonella typhi bacteria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00387",
+   "question": "Who is credited with Steam engine?",
+   "options": [
+    "Rene Laennec",
+    "Antonie van Leeuwenhoek",
+    "Daniel Rutherford",
+    "James Watt"
+   ],
+   "answer": 3,
+   "explanation": "Steam engine — James Watt.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00388",
+   "question": "What is the chemical name of Caustic potash?",
+   "options": [
+    "Aqueous formaldehyde (HCHO)",
+    "Potassium hydroxide (KOH)",
+    "Calcium oxychloride (CaOCl2)",
+    "Sodium chloride (NaCl)"
+   ],
+   "answer": 1,
+   "explanation": "Caustic potash is Potassium hydroxide (KOH).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00389",
+   "question": "Which branch of science deals with Structure of the body?",
+   "options": [
+    "Gerontology",
+    "Anatomy",
+    "Sericulture",
+    "Acoustics"
+   ],
+   "answer": 1,
+   "explanation": "Anatomy deals with Structure of the body.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00390",
+   "question": "Which of the following statements about Uranus is correct?",
+   "options": [
+    "Innermost planet with only an extremely thin exosphere",
+    "Unit of astronomical distance equal to light travel in one year",
+    "Ice giant with the coldest planetary atmosphere in the Solar System",
+    "Natural polar lights caused by charged solar particles hitting Earth's atmosphere"
+   ],
+   "answer": 2,
+   "explanation": "Uranus: Ice giant with the coldest planetary atmosphere in the Solar System.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00391",
+   "question": "Charles Darwin is known for which of the following?",
+   "options": [
+    "ABO blood group system",
+    "Theory of evolution",
+    "Ornithology in India",
+    "Bose-Einstein statistics"
+   ],
+   "answer": 1,
+   "explanation": "Charles Darwin is known for Theory of evolution.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00392",
+   "question": "In geography and Earth science, which answer matches: Which is the hardest natural mineral?",
+   "options": [
+    "Nitrogen",
+    "Diamond",
+    "Coromandel Coast",
+    "Outer core"
+   ],
+   "answer": 1,
+   "explanation": "Which is the hardest natural mineral — Diamond.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00393",
+   "question": "NavIC is associated with which of the following?",
+   "options": [
+    "Cleanliness ranking of Indian cities",
+    "Green hydrogen production and export hub",
+    "Delivery of services through digital platforms",
+    "Regional satellite navigation system"
+   ],
+   "answer": 3,
+   "explanation": "NavIC — Regional satellite navigation system.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00394",
+   "question": "Backup is best described as which of the following?",
+   "options": [
+    "Copy of data kept for recovery",
+    "Input device that captures sound",
+    "Output device that produces hard copies",
+    "Main circuit board of a computer"
+   ],
+   "answer": 0,
+   "explanation": "Backup — Copy of data kept for recovery.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00395",
+   "question": "Which pollutant is described as: Causes fluorosis in excess?",
+   "options": [
+    "Fluoride",
+    "Carbon monoxide",
+    "Nitrogen oxides",
+    "Lead"
+   ],
+   "answer": 0,
+   "explanation": "Causes fluorosis in excess is linked to Fluoride.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00396",
+   "question": "Which element has the chemical symbol Ti?",
+   "options": [
+    "Curium",
+    "Radium",
+    "Silicon",
+    "Titanium"
+   ],
+   "answer": 3,
+   "explanation": "Ti is the symbol of Titanium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00397",
+   "question": "What is the SI unit of Electrical conductance?",
+   "options": [
+    "Henry",
+    "Lux",
+    "Siemens",
+    "Tesla"
+   ],
+   "answer": 2,
+   "explanation": "The SI unit of Electrical conductance is the Siemens.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00398",
+   "question": "Which instrument is used to measure Humidity?",
+   "options": [
+    "Thermometer",
+    "Hygrometer",
+    "Potometer",
+    "Anemometer"
+   ],
+   "answer": 1,
+   "explanation": "Hygrometer is used to measure Humidity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00399",
+   "question": "What is the main function of the Plasma in the human body?",
+   "options": [
+    "Secretion of thyroxine",
+    "Taste and speech",
+    "Secretion of adrenaline",
+    "Transport of nutrients"
+   ],
+   "answer": 3,
+   "explanation": "The Plasma is responsible for Transport of nutrients.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00400",
+   "question": "Which disease is caused by the deficiency of Copper?",
+   "options": [
+    "Anaemia and bone disorders",
+    "Anaemia",
+    "Haemolysis of red blood cells",
+    "Scurvy"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00401",
+   "question": "Which of the following causes Athlete's foot?",
+   "options": [
+    "Mumps virus",
+    "Wuchereria bancrofti",
+    "Fungi",
+    "Corynebacterium diphtheriae bacteria"
+   ],
+   "answer": 2,
+   "explanation": "Athlete's foot is caused by Fungi.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00402",
+   "question": "Who is credited with Neutron?",
+   "options": [
+    "James Young Simpson",
+    "Antonie van Leeuwenhoek",
+    "James Chadwick",
+    "Niels Bohr"
+   ],
+   "answer": 2,
+   "explanation": "Neutron — James Chadwick.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00403",
+   "question": "What is the chemical name of Washing soda?",
+   "options": [
+    "Potassium nitrate (KNO3)",
+    "Sodium carbonate (Na2CO3)",
+    "Deuterium oxide (D2O)",
+    "Sodium bicarbonate (NaHCO3)"
+   ],
+   "answer": 1,
+   "explanation": "Washing soda is Sodium carbonate (Na2CO3).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00404",
+   "question": "Which branch of science deals with Child health?",
+   "options": [
+    "Paediatrics",
+    "Radiology",
+    "Virology",
+    "Physics"
+   ],
+   "answer": 0,
+   "explanation": "Paediatrics deals with Child health.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00405",
+   "question": "Which of the following statements about Venus is correct?",
+   "options": [
+    "Hottest planet in the Solar System",
+    "Only planet known to support life",
+    "Natural polar lights caused by charged solar particles hitting Earth's atmosphere",
+    "Has the most prominent ring system"
+   ],
+   "answer": 0,
+   "explanation": "Venus: Hottest planet in the Solar System.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00406",
+   "question": "Wright Brothers is known for which of the following?",
+   "options": [
+    "First powered aeroplane flight",
+    "Synthesis of nucleic acids",
+    "Fahrenheit temperature scale",
+    "Laws of motion and gravitation"
+   ],
+   "answer": 0,
+   "explanation": "Wright Brothers is known for First powered aeroplane flight.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00407",
+   "question": "In geography and Earth science, which answer matches: Which place receives the highest rainfall in the world?",
+   "options": [
+    "Barometer",
+    "Eight",
+    "Venus",
+    "Mawsynram"
+   ],
+   "answer": 3,
+   "explanation": "Which place receives the highest rainfall in the world — Mawsynram.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00408",
+   "question": "AstroSat is associated with which of the following?",
+   "options": [
+    "Cleanliness ranking of Indian cities",
+    "Skilling and vocational training",
+    "India's first Mars orbiter mission",
+    "Multi-wavelength space observatory"
+   ],
+   "answer": 3,
+   "explanation": "AstroSat — Multi-wavelength space observatory.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00409",
+   "question": "Encryption is best described as which of the following?",
+   "options": [
+    "Process of converting data into unreadable form",
+    "Temporary storage for frequently used data",
+    "Very fast memory close to the CPU",
+    "Small file stored by a website in the browser"
+   ],
+   "answer": 0,
+   "explanation": "Encryption — Process of converting data into unreadable form.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00410",
+   "question": "Which pollutant is described as: Potent greenhouse gas from livestock and paddy fields?",
+   "options": [
+    "Arsenic",
+    "Mercury",
+    "Methane",
+    "Fluoride"
+   ],
+   "answer": 2,
+   "explanation": "Potent greenhouse gas from livestock and paddy fields is linked to Methane.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00411",
+   "question": "Which element has the chemical symbol Br?",
+   "options": [
+    "Hafnium",
+    "Lanthanum",
+    "Hassium",
+    "Bromine"
+   ],
+   "answer": 3,
+   "explanation": "Br is the symbol of Bromine.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00412",
+   "question": "What is the SI unit of Electric current?",
+   "options": [
+    "Volt",
+    "Ampere",
+    "Second",
+    "Hertz"
+   ],
+   "answer": 1,
+   "explanation": "The SI unit of Electric current is the Ampere.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00413",
+   "question": "Which instrument is used to measure Atmospheric pressure?",
+   "options": [
+    "Geiger counter",
+    "Pyrometer",
+    "Barometer",
+    "Galvanometer"
+   ],
+   "answer": 2,
+   "explanation": "Barometer is used to measure Atmospheric pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00414",
+   "question": "What is the main function of the Liver in the human body?",
+   "options": [
+    "Secretion of thyroxine",
+    "Digestion of food",
+    "Detoxification and bile secretion",
+    "Increase surface area for absorption"
+   ],
+   "answer": 2,
+   "explanation": "The Liver is responsible for Detoxification and bile secretion.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00415",
+   "question": "Which disease is caused by the deficiency of Vitamin B9?",
+   "options": [
+    "Pellagra",
+    "Megaloblastic anaemia",
+    "Ariboflavinosis",
+    "Anaemia and bone disorders"
+   ],
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00416",
+   "question": "Which of the following causes Chikungunya?",
+   "options": [
+    "Chikungunya virus",
+    "Variola virus",
+    "Rhinovirus",
+    "Fungi"
+   ],
+   "answer": 0,
+   "explanation": "Chikungunya is caused by Chikungunya virus.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00417",
+   "question": "Who is credited with Air conditioner?",
+   "options": [
+    "James Young Simpson",
+    "Antonie van Leeuwenhoek",
+    "Willis Carrier",
+    "Jonas Salk"
+   ],
+   "answer": 2,
+   "explanation": "Air conditioner — Willis Carrier.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00418",
+   "question": "What is the chemical name of Common salt?",
+   "options": [
+    "Potassium aluminium sulphate",
+    "Trinitrotoluene",
+    "Magnesium oxide (MgO)",
+    "Sodium chloride (NaCl)"
+   ],
+   "answer": 3,
+   "explanation": "Common salt is Sodium chloride (NaCl).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00419",
+   "question": "Which branch of science deals with Fossils?",
+   "options": [
+    "Palaeontology",
+    "Anatomy",
+    "Sericulture",
+    "Microbiology"
+   ],
+   "answer": 0,
+   "explanation": "Palaeontology deals with Fossils.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00420",
+   "question": "Which of the following statements about Neptune is correct?",
+   "options": [
+    "Rocky body orbiting the Sun, mostly between Mars and Jupiter",
+    "Farthest known major planet from the Sun",
+    "Rotates on its side with extreme axial tilt",
+    "Giant cloud of gas and dust in space"
+   ],
+   "answer": 1,
+   "explanation": "Neptune: Farthest known major planet from the Sun.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00421",
+   "question": "Georg Ohm is known for which of the following?",
+   "options": [
+    "Ohm's law",
+    "Theory of evolution",
+    "Ornithology in India",
+    "Electromagnetic induction"
+   ],
+   "answer": 0,
+   "explanation": "Georg Ohm is known for Ohm's law.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00422",
+   "question": "In geography and Earth science, which answer matches: What is the dust storm of Rajasthan called?",
+   "options": [
+    "October to November",
+    "Venus",
+    "Andhi",
+    "About 21 per cent"
+   ],
+   "answer": 2,
+   "explanation": "What is the dust storm of Rajasthan called — Andhi.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00423",
+   "question": "Ujjwala Mission is associated with which of the following?",
+   "options": [
+    "Soft landing near the lunar south pole",
+    "Clean cooking fuel for poor households",
+    "Discovery of water molecules on the Moon",
+    "Communication and weather satellites"
+   ],
+   "answer": 1,
+   "explanation": "Ujjwala Mission — Clean cooking fuel for poor households.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00424",
+   "question": "Motherboard is best described as which of the following?",
+   "options": [
+    "Output device that prints large technical drawings",
+    "Eight bits of digital data",
+    "Main circuit board of a computer",
+    "Devices that work as soon as they are connected"
+   ],
+   "answer": 2,
+   "explanation": "Motherboard — Main circuit board of a computer.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00425",
+   "question": "Which pollutant is described as: Damage marine life and coastlines?",
+   "options": [
+    "Oil spills",
+    "Electronic waste",
+    "Carbon monoxide",
+    "Sulphur dioxide"
+   ],
+   "answer": 0,
+   "explanation": "Damage marine life and coastlines is linked to Oil spills.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00426",
+   "question": "Which element has the chemical symbol Pa?",
+   "options": [
+    "Fermium",
+    "Protactinium",
+    "Rhenium",
+    "Aluminium"
+   ],
+   "answer": 1,
+   "explanation": "Pa is the symbol of Protactinium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00427",
+   "question": "What is the SI unit of Mass?",
+   "options": [
+    "Hertz",
+    "Henry",
+    "Radian",
+    "Kilogram"
+   ],
+   "answer": 3,
+   "explanation": "The SI unit of Mass is the Kilogram.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00428",
+   "question": "Which instrument is used to measure Curvature of surfaces?",
+   "options": [
+    "Spherometer",
+    "Odometer",
+    "Telescope",
+    "Anemometer"
+   ],
+   "answer": 0,
+   "explanation": "Spherometer is used to measure Curvature of surfaces.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00429",
+   "question": "What is the main function of the Pancreas in the human body?",
+   "options": [
+    "Controls body metabolism",
+    "Protection and temperature regulation",
+    "Secretion of insulin",
+    "Transport of nutrients"
+   ],
+   "answer": 2,
+   "explanation": "The Pancreas is responsible for Secretion of insulin.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00430",
+   "question": "Which disease is caused by the deficiency of Vitamin A?",
+   "options": [
+    "Muscle weakness",
+    "Anaemia and bone disorders",
+    "Dermatitis",
+    "Night blindness"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Vitamin A causes Night blindness.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00431",
+   "question": "Which of the following causes Diphtheria?",
+   "options": [
+    "Variola virus",
+    "Corynebacterium diphtheriae bacteria",
+    "Bordetella pertussis bacteria",
+    "Streptococcus pneumoniae bacteria"
+   ],
+   "answer": 1,
+   "explanation": "Diphtheria is caused by Corynebacterium diphtheriae bacteria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00432",
+   "question": "Who is credited with Antiseptic surgery?",
+   "options": [
+    "Albert Einstein",
+    "Joseph Lister",
+    "Charles Babbage",
+    "Frank Whittle"
+   ],
+   "answer": 1,
+   "explanation": "Antiseptic surgery — Joseph Lister.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00433",
+   "question": "What is the chemical name of Alcohol?",
+   "options": [
+    "Sodium bicarbonate and tartaric acid",
+    "Ethanol (C2H5OH)",
+    "Nitric acid (HNO3)",
+    "Zinc sulphate (ZnSO4.7H2O)"
+   ],
+   "answer": 1,
+   "explanation": "Alcohol is Ethanol (C2H5OH).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00434",
+   "question": "Which branch of science deals with Heat and energy transfer?",
+   "options": [
+    "Virology",
+    "Thermodynamics",
+    "Nuclear physics",
+    "Optics"
+   ],
+   "answer": 1,
+   "explanation": "Thermodynamics deals with Heat and energy transfer.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00435",
+   "question": "Which of the following statements about Supernova is correct?",
+   "options": [
+    "Unit of astronomical distance equal to light travel in one year",
+    "Icy moon of Jupiter with a subsurface ocean",
+    "Occurs when Earth passes directly between the Sun and the Moon",
+    "Powerful explosive death of a massive star"
+   ],
+   "answer": 3,
+   "explanation": "Supernova: Powerful explosive death of a massive star.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00436",
+   "question": "Meghnad Saha is known for which of the following?",
+   "options": [
+    "Fahrenheit temperature scale",
+    "Ionisation theory of stars",
+    "Missile and space launch technology",
+    "Raman effect"
+   ],
+   "answer": 1,
+   "explanation": "Meghnad Saha is known for Ionisation theory of stars.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00437",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere is closest to the Earth?",
+   "options": [
+    "Troposphere",
+    "Metamorphic rock",
+    "October to November",
+    "Mango showers"
+   ],
+   "answer": 0,
+   "explanation": "Which layer of the atmosphere is closest to the Earth — Troposphere.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00438",
+   "question": "Project Lion is associated with which of the following?",
+   "options": [
+    "Conservation of Asiatic lions",
+    "Cultural integration across states",
+    "Communication satellites of India",
+    "Global cooperation on solar energy"
+   ],
+   "answer": 0,
+   "explanation": "Project Lion — Conservation of Asiatic lions.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00439",
+   "question": "Speaker is best described as which of the following?",
+   "options": [
+    "Process of starting a computer",
+    "Protocol for retrieving email",
+    "Tool that finds information on the web",
+    "Output device that produces sound"
+   ],
+   "answer": 3,
+   "explanation": "Speaker — Output device that produces sound.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00440",
+   "question": "Which pollutant is described as: Bioaccumulates and damages the brain?",
+   "options": [
+    "Phosphate detergents",
+    "Carbon dioxide",
+    "Mercury",
+    "Particulate matter PM 2.5"
+   ],
+   "answer": 2,
+   "explanation": "Bioaccumulates and damages the brain is linked to Mercury.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00441",
+   "question": "Which element has the chemical symbol Fm?",
+   "options": [
+    "Astatine",
+    "Curium",
+    "Beryllium",
+    "Fermium"
+   ],
+   "answer": 3,
+   "explanation": "Fm is the symbol of Fermium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00442",
+   "question": "What is the SI unit of Power?",
+   "options": [
+    "Weber",
+    "Mole",
+    "Joule per Kelvin",
+    "Watt"
+   ],
+   "answer": 3,
+   "explanation": "The SI unit of Power is the Watt.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00443",
+   "question": "Which instrument is used to measure Distance travelled?",
+   "options": [
+    "Speedometer",
+    "Odometer",
+    "Audiometer",
+    "Spectrometer"
+   ],
+   "answer": 1,
+   "explanation": "Odometer is used to measure Distance travelled.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00444",
+   "question": "What is the main function of the Hemoglobin in the human body?",
+   "options": [
+    "Oxygen carrying pigment",
+    "Production of eggs",
+    "Production of sperm",
+    "Hearing in the ear"
+   ],
+   "answer": 0,
+   "explanation": "The Hemoglobin is responsible for Oxygen carrying pigment.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00445",
+   "question": "Which disease is caused by the deficiency of Potassium?",
+   "options": [
+    "Muscle weakness",
+    "Anaemia and bone disorders",
+    "Tetany",
+    "Goitre"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Potassium causes Muscle weakness.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00446",
+   "question": "Which of the following causes Common cold?",
+   "options": [
+    "Influenza virus",
+    "Rhinovirus",
+    "Varicella zoster virus",
+    "Fungi"
+   ],
+   "answer": 1,
+   "explanation": "Common cold is caused by Rhinovirus.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00447",
+   "question": "Who is credited with Gravity?",
+   "options": [
+    "Jonas Salk",
+    "Marie Curie",
+    "Isaac Newton",
+    "George Cayley"
+   ],
+   "answer": 2,
+   "explanation": "Gravity — Isaac Newton.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00448",
+   "question": "What is the chemical name of Baking powder?",
+   "options": [
+    "Calcium hydroxide (Ca(OH)2)",
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Sodium bicarbonate and tartaric acid"
+   ],
+   "answer": 3,
+   "explanation": "Baking powder is Sodium bicarbonate and tartaric acid.",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00449",
+   "question": "Which branch of science deals with Celestial objects and the universe?",
+   "options": [
+    "Pisciculture",
+    "Palaeontology",
+    "Astronomy",
+    "Virology"
+   ],
+   "answer": 2,
+   "explanation": "Astronomy deals with Celestial objects and the universe.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00450",
+   "question": "Which of the following statements about Black hole is correct?",
+   "options": [
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Famous for the Great Red Spot",
+    "Sixth planet from the Sun",
+    "Region of spacetime with gravity so strong that even light cannot escape"
+   ],
+   "answer": 3,
+   "explanation": "Black hole: Region of spacetime with gravity so strong that even light cannot escape.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00451",
+   "question": "James Clerk Maxwell is known for which of the following?",
+   "options": [
+    "Genetic code",
+    "Ohm's law",
+    "Electromagnetic theory",
+    "Fahrenheit temperature scale"
+   ],
+   "answer": 2,
+   "explanation": "James Clerk Maxwell is known for Electromagnetic theory.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00452",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures atmospheric pressure?",
+   "options": [
+    "Coromandel Coast",
+    "Saturn",
+    "Barometer",
+    "Troposphere"
+   ],
+   "answer": 2,
+   "explanation": "Which instrument measures atmospheric pressure — Barometer.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00453",
+   "question": "National Broadband Mission is associated with which of the following?",
+   "options": [
+    "Adoption of electric vehicles",
+    "Lifestyle for environment movement",
+    "Discovery of water molecules on the Moon",
+    "Broadband for all by 2024"
+   ],
+   "answer": 3,
+   "explanation": "National Broadband Mission — Broadband for all by 2024.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00454",
+   "question": "Printer is best described as which of the following?",
+   "options": [
+    "Output device that produces hard copies",
+    "Processor that handles graphics and images",
+    "Firmware that starts the computer",
+    "Core part of an operating system"
+   ],
+   "answer": 0,
+   "explanation": "Printer — Output device that produces hard copies.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00455",
+   "question": "Which pollutant is described as: Cause algal blooms in water?",
+   "options": [
+    "Phosphate detergents",
+    "Methane",
+    "Fly ash from thermal plants",
+    "Radioactive waste"
+   ],
+   "answer": 0,
+   "explanation": "Cause algal blooms in water is linked to Phosphate detergents.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00456",
+   "question": "Which element has the chemical symbol Cd?",
+   "options": [
+    "Selenium",
+    "Tin",
+    "Iodine",
+    "Cadmium"
+   ],
+   "answer": 3,
+   "explanation": "Cd is the symbol of Cadmium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00457",
+   "question": "What is the SI unit of Illuminance?",
+   "options": [
+    "Ampere",
+    "Kilogram",
+    "Farad",
+    "Lux"
+   ],
+   "answer": 3,
+   "explanation": "The SI unit of Illuminance is the Lux.",
+   "topic": "SI Units",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00458",
+   "question": "Which instrument is used to measure Depth of the sea?",
+   "options": [
+    "Speedometer",
+    "Radiometer",
+    "Nephelometer",
+    "Fathometer"
+   ],
+   "answer": 3,
+   "explanation": "Fathometer is used to measure Depth of the sea.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00459",
+   "question": "What is the main function of the Small intestine in the human body?",
+   "options": [
+    "Basic filtering units of the kidney",
+    "Absorption of digested food",
+    "Pumping blood",
+    "Body immunity"
+   ],
+   "answer": 1,
+   "explanation": "The Small intestine is responsible for Absorption of digested food.",
+   "topic": "Human Body",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00460",
+   "question": "Which disease is caused by the deficiency of Vitamin B2?",
+   "options": [
+    "Osteoporosis",
+    "Goitre",
+    "Ariboflavinosis",
+    "Beri Beri"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00461",
+   "question": "Which of the following causes Leprosy?",
+   "options": [
+    "Clostridium tetani bacteria",
+    "Leishmania donovani",
+    "Wuchereria bancrofti",
+    "Mycobacterium leprae bacteria"
+   ],
+   "answer": 3,
+   "explanation": "Leprosy is caused by Mycobacterium leprae bacteria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00462",
+   "question": "Who is credited with Blood groups?",
+   "options": [
+    "Wilhelm Roentgen",
+    "Karl Landsteiner",
+    "Karl von Drais",
+    "Marie Curie"
+   ],
+   "answer": 1,
+   "explanation": "Blood groups — Karl Landsteiner.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00463",
+   "question": "What is the chemical name of Nitre / saltpetre?",
+   "options": [
+    "Solid carbon dioxide (CO2)",
+    "Ethanol (C2H5OH)",
+    "Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Potassium nitrate (KNO3)"
+   ],
+   "answer": 3,
+   "explanation": "Nitre / saltpetre is Potassium nitrate (KNO3).",
+   "topic": "Chemical Names",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00464",
+   "question": "Which branch of science deals with Light?",
+   "options": [
+    "Microbiology",
+    "Astrophysics",
+    "Dermatology",
+    "Optics"
+   ],
+   "answer": 3,
+   "explanation": "Optics deals with Light.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00465",
+   "question": "Which of the following statements about Solar eclipse is correct?",
+   "options": [
+    "Largest planet in the Solar System",
+    "Sixth planet from the Sun",
+    "Occurs when the Moon passes directly between the Sun and Earth",
+    "Nearest star to Earth"
+   ],
+   "answer": 2,
+   "explanation": "Solar eclipse: Occurs when the Moon passes directly between the Sun and Earth.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00466",
+   "question": "C. V. Raman is known for which of the following?",
+   "options": [
+    "Electromagnetic induction",
+    "Quantum theory",
+    "Phonograph and practical electric bulb",
+    "Raman effect"
+   ],
+   "answer": 3,
+   "explanation": "C. V. Raman is known for Raman effect.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00467",
+   "question": "In geography and Earth science, which answer matches: Which planet is known as the Red Planet?",
+   "options": [
+    "Mars",
+    "Igneous rock",
+    "Troposphere",
+    "Tropical monsoon climate"
+   ],
+   "answer": 0,
+   "explanation": "Which planet is known as the Red Planet — Mars.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00468",
+   "question": "National Digital Library is associated with which of the following?",
+   "options": [
+    "Broadband for all by 2024",
+    "Grassroots sports development",
+    "Eight national missions on climate",
+    "Online library for students"
+   ],
+   "answer": 3,
+   "explanation": "National Digital Library — Online library for students.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00469",
+   "question": "Computer network is best described as which of the following?",
+   "options": [
+    "Running several tasks at the same time",
+    "Devices that work as soon as they are connected",
+    "Two or more connected computers",
+    "Processor that handles graphics and images"
+   ],
+   "answer": 2,
+   "explanation": "Computer network — Two or more connected computers.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00470",
+   "question": "Which pollutant is described as: Releases heavy metals when dumped improperly?",
+   "options": [
+    "Nitrate from fertilisers",
+    "Plastic waste",
+    "Fly ash from thermal plants",
+    "Electronic waste"
+   ],
+   "answer": 3,
+   "explanation": "Releases heavy metals when dumped improperly is linked to Electronic waste.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00471",
+   "question": "Which element has the chemical symbol Te?",
+   "options": [
+    "Beryllium",
+    "Iron",
+    "Tellurium",
+    "Samarium"
+   ],
+   "answer": 2,
    "explanation": "Te is the symbol of Tellurium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00479",
+   "id": "general-science-00472",
    "question": "Which physical quantity is measured in Radian?",
    "options": [
-    "Force",
+    "Absorbed dose",
     "Plane angle",
-    "Magnetic flux density",
-    "Electric potential"
+    "Luminous flux",
+    "Electrical resistance"
    ],
    "answer": 1,
    "explanation": "Radian is the SI unit of Plane angle.",
@@ -7200,148 +7095,148 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00480",
+   "id": "general-science-00473",
    "question": "Which instrument is used to measure Multiple physiological responses?",
    "options": [
-    "Telescope",
-    "Tachometer",
-    "Hygroscope",
-    "Polygraph"
+    "Polygraph",
+    "Nephelometer",
+    "Periscope",
+    "Pyrometer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Polygraph is used to measure Multiple physiological responses.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00481",
+   "id": "general-science-00474",
    "question": "What is the main function of the Testes in the human body?",
    "options": [
-    "Body immunity",
-    "Production of sperm",
-    "Largest artery",
-    "Refraction of light in the eye"
+    "Exchange of oxygen and carbon dioxide",
+    "Formation of blood cells",
+    "Secretion of thyroxine",
+    "Production of sperm"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Testes is responsible for Production of sperm.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00482",
-   "question": "Which disease is caused by the deficiency of Vitamin C?",
+   "id": "general-science-00475",
+   "question": "Which disease is caused by the deficiency of Iron?",
    "options": [
     "Anaemia",
-    "Scurvy",
-    "Megaloblastic anaemia",
-    "Paresthesia"
+    "Haemolysis of red blood cells",
+    "Muscle weakness",
+    "Beri Beri"
    ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin C causes Scurvy.",
+   "answer": 0,
+   "explanation": "Deficiency of Iron causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00483",
+   "id": "general-science-00476",
    "question": "Which of the following causes Gonorrhoea?",
    "options": [
-    "Fungi",
-    "Neisseria gonorrhoeae bacteria",
-    "Trypanosoma brucei",
-    "Mumps virus"
+    "Sarcoptes scabiei mite",
+    "Measles virus",
+    "Variola virus",
+    "Neisseria gonorrhoeae bacteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Gonorrhoea is caused by Neisseria gonorrhoeae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00484",
+   "id": "general-science-00477",
    "question": "Who is credited with Law of planetary motion?",
    "options": [
-    "William Harvey",
-    "Thomas Alva Edison",
-    "John Logie Baird",
-    "Johannes Kepler"
+    "Antonie van Leeuwenhoek",
+    "Jacob Perkins",
+    "Johannes Kepler",
+    "Karl Benz"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Law of planetary motion — Johannes Kepler.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00485",
+   "id": "general-science-00478",
    "question": "What is the chemical name of Talc?",
    "options": [
-    "Copper sulphate (CuSO4.5H2O)",
-    "Sodium sulphate (Na2SO4)",
+    "Hydrated magnesium silicate",
+    "Nitrous oxide (N2O)",
     "Acetic acid (CH3COOH)",
-    "Hydrated magnesium silicate"
+    "Hydrochloric acid (HCl)"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Talc is Hydrated magnesium silicate.",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00486",
+   "id": "general-science-00479",
    "question": "Which branch of science deals with Reptiles and amphibians?",
    "options": [
-    "Oceanography",
-    "Biology",
-    "Botany",
-    "Herpetology"
+    "Neurology",
+    "Histology",
+    "Herpetology",
+    "Oceanography"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Herpetology deals with Reptiles and amphibians.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00487",
-   "question": "Which of the following statements about Halley's Comet is correct?",
+   "id": "general-science-00480",
+   "question": "Which of the following statements about Andromeda is correct?",
    "options": [
-    "Halley's Comet",
-    "Largest planet",
-    "Mars",
-    "Comet"
+    "Region of spacetime with gravity so strong that even light cannot escape",
+    "Nearest large spiral galaxy to the Milky Way",
+    "Average distance between Earth and the Sun",
+    "Nearest star to Earth"
    ],
-   "answer": 0,
-   "explanation": "Halley's Comet: Halley's Comet.",
+   "answer": 1,
+   "explanation": "Andromeda: Nearest large spiral galaxy to the Milky Way.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00488",
+   "id": "general-science-00481",
    "question": "Jacques Charles is known for which of the following?",
    "options": [
-    "Periodic table of elements",
-    "Laws of falling bodies and telescope studies",
-    "Heliocentric model of the Solar System",
-    "Charles's law of gases"
+    "Improvements to the steam engine",
+    "Electric battery",
+    "Charles's law of gases",
+    "Periodic table of elements"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Jacques Charles is known for Charles's law of gases.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00489",
-   "question": "Which is the most abundant element in the Earth's crust?",
+   "id": "general-science-00482",
+   "question": "In geography and Earth science, which answer matches: Which is the most abundant element in the Earth's crust?",
    "options": [
-    "Troposphere",
-    "Igneous rock",
+    "Crust",
+    "Seismograph",
     "Oxygen",
-    "Venus"
+    "Aluminium"
    ],
    "answer": 2,
    "explanation": "Which is the most abundant element in the Earth's crust — Oxygen.",
@@ -7350,13 +7245,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00490",
+   "id": "general-science-00483",
    "question": "DIKSHA is associated with which of the following?",
    "options": [
     "Digital infrastructure for school education",
-    "Indigenous reusable space shuttle technology",
-    "Heritage city development and rejuvenation",
-    "Adoption of electric vehicles"
+    "Clean cooking fuel for poor households",
+    "Reintroduction of cheetahs in India",
+    "Solar observation from the Lagrange point L1"
    ],
    "answer": 0,
    "explanation": "DIKSHA — Digital infrastructure for school education.",
@@ -7365,72 +7260,72 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00491",
+   "id": "general-science-00484",
    "question": "HTTPS is best described as which of the following?",
    "options": [
-    "Language that adds behaviour to web pages",
-    "Output device that produces hard copies",
+    "Malicious program disguised as useful software",
     "Secure version of the web transfer protocol",
-    "Language used to structure web pages"
+    "System that translates domain names into IP addresses",
+    "Device that forwards data between networks"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "HTTPS — Secure version of the web transfer protocol.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00492",
+   "id": "general-science-00485",
    "question": "Which pollutant is described as: Air pollution with fine particulate matter?",
    "options": [
-    "Fly ash from thermal plants",
-    "Methane",
-    "Oil spills",
-    "Phosphate detergents"
+    "Arsenic",
+    "Lead",
+    "Nitrate from fertilisers",
+    "Fly ash from thermal plants"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Air pollution with fine particulate matter is linked to Fly ash from thermal plants.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00493",
+   "id": "general-science-00486",
    "question": "Which element has the chemical symbol Pt?",
    "options": [
-    "Chromium",
-    "Calcium",
-    "Molybdenum",
-    "Platinum"
+    "Holmium",
+    "Germanium",
+    "Platinum",
+    "Flerovium"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Pt is the symbol of Platinum.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00494",
-   "question": "Which physical quantity is measured in Ohm?",
+   "id": "general-science-00487",
+   "question": "Which physical quantity is measured in Mole?",
    "options": [
-    "Temperature",
-    "Radioactivity",
-    "Electrical resistance",
-    "Entropy"
+    "Energy",
+    "Amount of substance",
+    "Inductance",
+    "Electrical resistance"
    ],
-   "answer": 2,
-   "explanation": "Ohm is the SI unit of Electrical resistance.",
+   "answer": 1,
+   "explanation": "Mole is the SI unit of Amount of substance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00495",
+   "id": "general-science-00488",
    "question": "Which instrument is used to measure Internal body organs?",
    "options": [
     "Fathometer",
     "Endoscope",
-    "Radiometer",
+    "Seismograph",
     "Telescope"
    ],
    "answer": 1,
@@ -7440,43 +7335,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00496",
+   "id": "general-science-00489",
    "question": "What is the main function of the Bone marrow in the human body?",
    "options": [
+    "Helps in breathing",
+    "Secretion of thyroxine",
     "Production of blood cells",
-    "Absorption of water",
-    "Master gland of the body",
-    "Exchange of gases"
+    "Production of sperm"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The Bone marrow is responsible for Production of blood cells.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00497",
-   "question": "Which disease is caused by the deficiency of Phosphorus?",
+   "id": "general-science-00490",
+   "question": "Which disease is caused by the deficiency of Vitamin B5?",
    "options": [
-    "Anaemia",
-    "Rickets in children",
-    "Osteoporosis",
-    "Haemolysis of red blood cells"
+    "Tooth decay",
+    "Paresthesia",
+    "Beri Beri",
+    "Growth retardation"
    ],
    "answer": 1,
-   "explanation": "Deficiency of Phosphorus causes Rickets in children.",
+   "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00498",
+   "id": "general-science-00491",
    "question": "Which of the following causes Influenza?",
    "options": [
     "Influenza virus",
-    "Clostridium tetani bacteria",
-    "Bacillus anthracis bacteria",
-    "Dengue virus"
+    "Salmonella typhi bacteria",
+    "Human Immunodeficiency Virus",
+    "Hepatitis B virus"
    ],
    "answer": 0,
    "explanation": "Influenza is caused by Influenza virus.",
@@ -7485,13 +7380,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00499",
+   "id": "general-science-00492",
    "question": "Who is credited with Printing press?",
    "options": [
     "Johannes Gutenberg",
-    "Thomas Alva Edison",
-    "Karl Landsteiner",
-    "Willis Carrier"
+    "Wright Brothers",
+    "Gregor Mendel",
+    "William Harvey"
    ],
    "answer": 0,
    "explanation": "Printing press — Johannes Gutenberg.",
@@ -7500,28 +7395,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00500",
+   "id": "general-science-00493",
    "question": "What is the chemical name of Aqua fortis?",
    "options": [
-    "Potassium nitrate (KNO3)",
-    "Nitric acid (HNO3)",
-    "Nitrous oxide (N2O)",
-    "Copper sulphate (CuSO4.5H2O)"
+    "Zinc sulphate (ZnSO4.7H2O)",
+    "Sodium sulphate (Na2SO4)",
+    "Aqueous formaldehyde (HCHO)",
+    "Nitric acid (HNO3)"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Aqua fortis is Nitric acid (HNO3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00501",
+   "id": "general-science-00494",
    "question": "Which branch of science deals with Birds?",
    "options": [
     "Ornithology",
-    "Biology",
+    "Physics",
     "Optics",
-    "Palaeontology"
+    "Cardiology"
    ],
    "answer": 0,
    "explanation": "Ornithology deals with Birds.",
@@ -7530,28 +7425,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00502",
-   "question": "Which of the following statements about Earth is correct?",
+   "id": "general-science-00495",
+   "question": "Which of the following statements about Olympus Mons is correct?",
    "options": [
-    "Comet",
-    "Uranus",
-    "Jupiter",
-    "Earth"
+    "Rotates on its side with extreme axial tilt",
+    "Nearest large spiral galaxy to the Milky Way",
+    "Largest volcano in the Solar System, located on Mars",
+    "Fifth planet from the Sun"
    ],
-   "answer": 3,
-   "explanation": "Earth: Earth.",
+   "answer": 2,
+   "explanation": "Olympus Mons: Largest volcano in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00503",
+   "id": "general-science-00496",
    "question": "Amedeo Avogadro is known for which of the following?",
    "options": [
     "Molecular theory and Avogadro's law",
-    "Laws of falling bodies and telescope studies",
+    "Laws of motion and gravitation",
     "Raman effect",
-    "Ohm's law"
+    "Wireless telegraphy"
    ],
    "answer": 0,
    "explanation": "Amedeo Avogadro is known for Molecular theory and Avogadro's law.",
@@ -7560,28 +7455,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00504",
-   "question": "What is the greenhouse gas most responsible for global warming?",
+   "id": "general-science-00497",
+   "question": "In geography and Earth science, which answer matches: What is the greenhouse gas most responsible for global warming?",
    "options": [
+    "Igneous rock",
     "Carbon dioxide",
-    "Eight",
-    "Jupiter",
-    "Stratosphere"
+    "Jaisalmer",
+    "Seismograph"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "What is the greenhouse gas most responsible for global warming — Carbon dioxide.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00505",
+   "id": "general-science-00498",
    "question": "Chandrayaan-3 is associated with which of the following?",
    "options": [
-    "Promotion of fitness and sports",
+    "Multi-wavelength space observatory",
     "Soft landing near the lunar south pole",
-    "Urban water supply and sewerage improvement",
-    "Electronic delivery of government services"
+    "Communication and weather satellites",
+    "Instant bank to bank payments system"
    ],
    "answer": 1,
    "explanation": "Chandrayaan-3 — Soft landing near the lunar south pole.",
@@ -7590,42 +7485,42 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00506",
+   "id": "general-science-00499",
    "question": "Open source is best described as which of the following?",
    "options": [
-    "Program that converts source code into machine code",
+    "Interface that uses icons and windows",
+    "Program that maintains and optimises the system",
     "Software whose source code is freely available",
-    "Temporary storage for frequently used data",
-    "When data requested is found in cache memory"
+    "Security system that filters network traffic"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Open source — Software whose source code is freely available.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00507",
-   "question": "Which pollutant is described as: Destroy the ozone layer?",
+   "id": "general-science-00500",
+   "question": "Which pollutant is described as: Cause acid rain and smog?",
    "options": [
-    "Phosphate detergents",
+    "Mercury",
+    "Lead",
     "Nitrogen oxides",
-    "Chlorofluorocarbons",
-    "Fly ash from thermal plants"
+    "Arsenic"
    ],
    "answer": 2,
-   "explanation": "Destroy the ozone layer is linked to Chlorofluorocarbons.",
+   "explanation": "Cause acid rain and smog is linked to Nitrogen oxides.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00508",
+   "id": "general-science-00501",
    "question": "Which element has the chemical symbol Zr?",
    "options": [
-    "Mercury",
-    "Promethium",
-    "Moscovium",
+    "Selenium",
+    "Cadmium",
+    "Praseodymium",
     "Zirconium"
    ],
    "answer": 3,
@@ -7635,178 +7530,178 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00509",
-   "question": "Which physical quantity is measured in Henry?",
+   "id": "general-science-00502",
+   "question": "Which physical quantity is measured in Candela?",
    "options": [
+    "Magnetic flux",
+    "Temperature",
     "Luminous intensity",
-    "Luminous flux",
-    "Inductance",
-    "Wave number"
+    "Viscosity (dynamic)"
    ],
    "answer": 2,
-   "explanation": "Henry is the SI unit of Inductance.",
+   "explanation": "Candela is the SI unit of Luminous intensity.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00510",
+   "id": "general-science-00503",
    "question": "Which instrument is used to measure Temperature?",
    "options": [
-    "Periscope",
-    "Microscope",
     "Thermometer",
-    "Altimeter"
+    "Voltmeter",
+    "Altimeter",
+    "Chronometer"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Thermometer is used to measure Temperature.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00511",
+   "id": "general-science-00504",
    "question": "What is the main function of the Nephrons in the human body?",
    "options": [
-    "Basic filtering units of the kidney",
-    "Transmission of nerve impulses",
-    "Production of sperm",
-    "Transport of oxygen"
+    "Sensitive layer of the eye",
+    "Master gland of the body",
+    "Secretion of adrenaline",
+    "Basic filtering units of the kidney"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Nephrons is responsible for Basic filtering units of the kidney.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00512",
-   "question": "Which disease is caused by the deficiency of Vitamin B2?",
+   "id": "general-science-00505",
+   "question": "Which disease is caused by the deficiency of Vitamin K and Protein?",
    "options": [
-    "Muscle weakness",
+    "Dehydration",
+    "Delayed blood clotting",
     "Growth retardation",
-    "Tooth decay",
     "Ariboflavinosis"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00513",
+   "id": "general-science-00506",
    "question": "Which of the following causes Hepatitis A?",
    "options": [
-    "Hepatitis A virus",
-    "Hepatitis B virus",
-    "Neisseria gonorrhoeae bacteria",
-    "Wuchereria bancrofti"
+    "Rabies virus",
+    "Influenza virus",
+    "Dengue virus",
+    "Hepatitis A virus"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Hepatitis A is caused by Hepatitis A virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00514",
+   "id": "general-science-00507",
    "question": "Who is credited with Thermometer (mercury)?",
    "options": [
-    "Gregor Mendel",
+    "Daniel Gabriel Fahrenheit",
     "Ernest Rutherford",
-    "William Harvey",
-    "Daniel Gabriel Fahrenheit"
+    "James Watt",
+    "George Cayley"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Thermometer (mercury) — Daniel Gabriel Fahrenheit.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00515",
+   "id": "general-science-00508",
    "question": "What is the chemical name of Baking soda?",
    "options": [
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Calcium oxychloride (CaOCl2)",
-    "Sodium bicarbonate (NaHCO3)",
-    "Zinc sulphate (ZnSO4.7H2O)"
+    "Deuterium oxide (D2O)",
+    "Sodium carbonate (Na2CO3)",
+    "Magnesium oxide (MgO)",
+    "Sodium bicarbonate (NaHCO3)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Baking soda is Sodium bicarbonate (NaHCO3).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00516",
+   "id": "general-science-00509",
    "question": "Which branch of science deals with Beekeeping?",
    "options": [
-    "Seismology",
-    "Gerontology",
-    "Oceanography",
-    "Apiculture"
+    "Apiculture",
+    "Optics",
+    "Ornithology",
+    "Pharmacology"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Apiculture deals with Beekeeping.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00517",
-   "question": "Which of the following statements about Uranus is correct?",
+   "id": "general-science-00510",
+   "question": "Which of the following statements about Mercury is correct?",
    "options": [
-    "Sixth",
-    "Earth",
-    "Jupiter",
-    "Uranus"
+    "Largest moon of Saturn",
+    "Innermost planet with only an extremely thin exosphere",
+    "Ice giant with the coldest planetary atmosphere in the Solar System",
+    "Gas giant with the Great Red Spot and Galilean moons"
    ],
-   "answer": 3,
-   "explanation": "Uranus: Uranus.",
+   "answer": 1,
+   "explanation": "Mercury: Innermost planet with only an extremely thin exosphere.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00518",
+   "id": "general-science-00511",
    "question": "G. N. Ramachandran is known for which of the following?",
    "options": [
-    "Father of modern chemistry",
-    "ABO blood group system",
-    "Periodic table of elements",
-    "Triple helical structure of collagen"
+    "Triple helical structure of collagen",
+    "Raman effect",
+    "Molecular theory and Avogadro's law",
+    "Double helix structure of DNA"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "G. N. Ramachandran is known for Triple helical structure of collagen.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00519",
-   "question": "Which layer of the atmosphere reflects radio waves?",
+   "id": "general-science-00512",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere reflects radio waves?",
    "options": [
+    "Diamond",
     "Ionosphere",
-    "Venus",
-    "Eight",
-    "Metamorphic rock"
+    "Talc",
+    "From the sea to the land"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Which layer of the atmosphere reflects radio waves — Ionosphere.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00520",
+   "id": "general-science-00513",
    "question": "e-Kranti is associated with which of the following?",
    "options": [
     "Electronic delivery of government services",
-    "Human spaceflight programme of India",
-    "Conservation of river and marine dolphins",
-    "Online library for students"
+    "Green hydrogen production and export hub",
+    "Technology driven urban development",
+    "India's first Mars orbiter mission"
    ],
    "answer": 0,
    "explanation": "e-Kranti — Electronic delivery of government services.",
@@ -7815,13 +7710,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00521",
+   "id": "general-science-00514",
    "question": "Utility software is best described as which of the following?",
    "options": [
     "Program that maintains and optimises the system",
-    "Malware that locks files and demands payment",
-    "Portable USB flash storage device",
-    "Program that converts assembly language to machine code"
+    "Process of starting a computer",
+    "Software that detects and removes malicious programs",
+    "Amount of data a connection can carry"
    ],
    "answer": 0,
    "explanation": "Utility software — Program that maintains and optimises the system.",
@@ -7830,73 +7725,73 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00522",
-   "question": "Which pollutant is described as: Causes eutrophication of water bodies?",
+   "id": "general-science-00515",
+   "question": "Which pollutant is described as: Causes skin lesions and cancer in groundwater?",
    "options": [
-    "Fly ash from thermal plants",
+    "Noise above 85 decibels",
+    "Chlorofluorocarbons",
     "Arsenic",
-    "Nitrate from fertilisers",
-    "Lead"
+    "Carbon dioxide"
    ],
    "answer": 2,
-   "explanation": "Causes eutrophication of water bodies is linked to Nitrate from fertilisers.",
+   "explanation": "Causes skin lesions and cancer in groundwater is linked to Arsenic.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00523",
+   "id": "general-science-00516",
    "question": "Which element has the chemical symbol Sr?",
    "options": [
-    "Europium",
-    "Lead",
-    "Fluorine",
-    "Strontium"
+    "Strontium",
+    "Tantalum",
+    "Yttrium",
+    "Technetium"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Sr is the symbol of Strontium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00524",
-   "question": "Which physical quantity is measured in Joule?",
+   "id": "general-science-00517",
+   "question": "Which physical quantity is measured in Steradian?",
    "options": [
-    "Radioactivity",
-    "Inductance",
-    "Electrical resistance",
-    "Energy"
+    "Entropy",
+    "Electric current",
+    "Solid angle",
+    "Luminous flux"
    ],
-   "answer": 3,
-   "explanation": "Joule is the SI unit of Energy.",
+   "answer": 2,
+   "explanation": "Steradian is the SI unit of Solid angle.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00525",
+   "id": "general-science-00518",
    "question": "Which instrument is used to measure Speed of a vehicle?",
    "options": [
-    "Microscope",
     "Fathometer",
-    "Periscope",
-    "Speedometer"
+    "Chronometer",
+    "Speedometer",
+    "Odometer"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Speedometer is used to measure Speed of a vehicle.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00526",
+   "id": "general-science-00519",
    "question": "What is the main function of the Aorta in the human body?",
    "options": [
-    "Digestion of food",
-    "Secretion of adrenaline",
+    "Production of blood cells",
+    "Control centre of the body",
     "Largest artery",
-    "Production of sperm"
+    "Hearing in the ear"
    ],
    "answer": 2,
    "explanation": "The Aorta is responsible for Largest artery.",
@@ -7905,57 +7800,57 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00527",
-   "question": "Which disease is caused by the deficiency of Sodium?",
+   "id": "general-science-00520",
+   "question": "Which disease is caused by the deficiency of Vitamin B12?",
    "options": [
-    "Goitre",
-    "Dehydration",
-    "Tetany",
-    "Ariboflavinosis"
+    "Growth retardation",
+    "Rickets in children",
+    "Pernicious anaemia",
+    "Excessive bleeding"
    ],
-   "answer": 1,
-   "explanation": "Deficiency of Sodium causes Dehydration.",
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00528",
+   "id": "general-science-00521",
    "question": "Which of the following causes Sleeping sickness?",
    "options": [
-    "Mycobacterium tuberculosis bacteria",
-    "Rabies virus",
+    "Entamoeba histolytica",
     "Trypanosoma brucei",
-    "Neisseria gonorrhoeae bacteria"
+    "Chikungunya virus",
+    "Wuchereria bancrofti"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Sleeping sickness is caused by Trypanosoma brucei.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00529",
+   "id": "general-science-00522",
    "question": "Who is credited with Microscope?",
    "options": [
-    "Niels Bohr",
+    "Galileo Galilei",
+    "Edward Jenner",
     "Antonie van Leeuwenhoek",
-    "Rudolf Diesel",
-    "Henry Cavendish"
+    "Charles Babbage"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Microscope — Antonie van Leeuwenhoek.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00530",
+   "id": "general-science-00523",
    "question": "What is the chemical name of Epsom salt?",
    "options": [
-    "Calcium oxychloride (CaOCl2)",
-    "Potassium nitrate (KNO3)",
-    "Ferrous sulphate (FeSO4.7H2O)",
+    "Potassium hydroxide (KOH)",
+    "Sodium tetraborate (Na2B4O7.10H2O)",
+    "Zinc sulphate (ZnSO4.7H2O)",
     "Magnesium sulphate (MgSO4.7H2O)"
    ],
    "answer": 3,
@@ -7965,73 +7860,73 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00531",
+   "id": "general-science-00524",
    "question": "Which branch of science deals with Fungi?",
    "options": [
-    "Pharmacology",
-    "Mycology",
-    "Pisciculture",
-    "Nuclear physics"
+    "Optics",
+    "Acoustics",
+    "Anatomy",
+    "Mycology"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mycology deals with Fungi.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00532",
-   "question": "Which of the following statements about Lunar eclipse is correct?",
+   "id": "general-science-00525",
+   "question": "Which of the following statements about Aurora is correct?",
    "options": [
-    "Lunar eclipse",
-    "Neptune",
-    "Nebula",
-    "Uranus"
+    "Natural polar lights caused by charged solar particles hitting Earth's atmosphere",
+    "Nearest large spiral galaxy to the Milky Way",
+    "Short-period comet visible from Earth roughly every 76 years",
+    "Gas giant with the Great Red Spot and Galilean moons"
    ],
    "answer": 0,
-   "explanation": "Lunar eclipse: Lunar eclipse.",
+   "explanation": "Aurora: Natural polar lights caused by charged solar particles hitting Earth's atmosphere.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00533",
+   "id": "general-science-00526",
    "question": "Daniel Bernoulli is known for which of the following?",
    "options": [
-    "Double helix structure of DNA",
-    "Kinetic theory of gases",
-    "Genetic code",
-    "Missile and space launch technology"
+    "Raman effect",
+    "Bose-Einstein statistics",
+    "Theory of evolution",
+    "Kinetic theory of gases"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Daniel Bernoulli is known for Kinetic theory of gases.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00534",
-   "question": "Which is the softest mineral?",
+   "id": "general-science-00527",
+   "question": "In geography and Earth science, which answer matches: Which is the softest mineral?",
    "options": [
-    "Hygrometer",
-    "Venus",
     "Talc",
-    "Andhi"
+    "Richter scale",
+    "Monsoon",
+    "Rain gauge"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which is the softest mineral — Talc.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00535",
+   "id": "general-science-00528",
    "question": "National Skill Development Mission is associated with which of the following?",
    "options": [
-    "Green hydrogen production and export hub",
+    "Promotion of fitness and sports",
     "Skilling and vocational training",
-    "Soft landing near the lunar south pole",
-    "Promotion of fitness and sports"
+    "Cloud computing initiative of the government",
+    "India's heavy lift launch vehicle"
    ],
    "answer": 1,
    "explanation": "National Skill Development Mission — Skilling and vocational training.",
@@ -8040,43 +7935,43 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00536",
+   "id": "general-science-00529",
    "question": "Cache hit is best described as which of the following?",
    "options": [
-    "Two or more connected computers",
-    "Software designed to damage or intrude",
-    "When data requested is found in cache memory",
-    "Process of starting a computer"
+    "Step by step method to solve a problem",
+    "Short range wireless technology",
+    "Network covering a wide area",
+    "When data requested is found in cache memory"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Cache hit — When data requested is found in cache memory.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00537",
-   "question": "Which pollutant is described as: Persists in the environment for centuries?",
+   "id": "general-science-00530",
+   "question": "Which pollutant is described as: Fine particles that reach deep into the lungs?",
    "options": [
-    "Phosphate detergents",
-    "Plastic waste",
-    "Fluoride",
-    "Radioactive waste"
+    "Particulate matter PM 2.5",
+    "Thermal discharge from power plants",
+    "Nitrate from fertilisers",
+    "Carbon dioxide"
    ],
-   "answer": 1,
-   "explanation": "Persists in the environment for centuries is linked to Plastic waste.",
+   "answer": 0,
+   "explanation": "Fine particles that reach deep into the lungs is linked to Particulate matter PM 2.5.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00538",
+   "id": "general-science-00531",
    "question": "Which element has the chemical symbol S?",
    "options": [
-    "Moscovium",
-    "Chromium",
+    "Radon",
+    "Tungsten",
     "Sulphur",
-    "Niobium"
+    "Neodymium"
    ],
    "answer": 2,
    "explanation": "S is the symbol of Sulphur.",
@@ -8085,103 +7980,103 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00539",
-   "question": "Which physical quantity is measured in Lux?",
+   "id": "general-science-00532",
+   "question": "Which physical quantity is measured in Pascal second?",
    "options": [
-    "Electrical resistance",
-    "Absorbed dose",
-    "Viscosity (dynamic)",
-    "Illuminance"
+    "Magnetic flux",
+    "Capacitance",
+    "Radioactivity",
+    "Viscosity (dynamic)"
    ],
    "answer": 3,
-   "explanation": "Lux is the SI unit of Illuminance.",
+   "explanation": "Pascal second is the SI unit of Viscosity (dynamic).",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00540",
+   "id": "general-science-00533",
    "question": "Which instrument is used to measure Humidity?",
    "options": [
-    "Odometer",
     "Hygroscope",
-    "Periscope",
-    "Tachometer"
+    "Endoscope",
+    "Odometer and Speedometer",
+    "Thermometer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Hygroscope is used to measure Humidity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00541",
+   "id": "general-science-00534",
    "question": "What is the main function of the Thyroid gland in the human body?",
    "options": [
-    "Largest artery",
-    "Filtration of blood and urine formation",
-    "Hearing in the ear",
-    "Secretion of thyroxine"
+    "Clotting of blood",
+    "Absorption of water",
+    "Secretion of thyroxine",
+    "Digestion of food"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Thyroid gland is responsible for Secretion of thyroxine.",
    "topic": "Human Body",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00542",
-   "question": "Which disease is caused by the deficiency of Vitamin E?",
+   "id": "general-science-00535",
+   "question": "Which disease is caused by the deficiency of Magnesium?",
    "options": [
-    "Pellagra",
-    "Dermatitis",
-    "Anaemia",
-    "Haemolysis of red blood cells"
+    "Tetany",
+    "Scurvy",
+    "Paresthesia",
+    "Excessive bleeding"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
+   "answer": 0,
+   "explanation": "Deficiency of Magnesium causes Tetany.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00543",
+   "id": "general-science-00536",
    "question": "Which of the following causes Plague?",
    "options": [
-    "Trypanosoma brucei",
-    "Salmonella typhi bacteria",
-    "Varicella zoster virus",
-    "Yersinia pestis bacteria"
+    "Mycobacterium tuberculosis bacteria",
+    "Poliovirus",
+    "Yersinia pestis bacteria",
+    "Treponema pallidum bacteria"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Plague is caused by Yersinia pestis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00544",
+   "id": "general-science-00537",
    "question": "Who is credited with Circulation of blood?",
    "options": [
+    "Johannes Kepler",
     "William Harvey",
-    "Wilhelm Roentgen",
-    "Guglielmo Marconi",
-    "Alexander Fleming"
+    "James Young Simpson",
+    "Karl Landsteiner"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Circulation of blood — William Harvey.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00545",
+   "id": "general-science-00538",
    "question": "What is the chemical name of Vinegar?",
    "options": [
-    "Sodium bicarbonate and tartaric acid",
+    "Potassium aluminium sulphate",
     "Acetic acid (CH3COOH)",
-    "Ferrous sulphate (FeSO4.7H2O)",
-    "Sodium sulphate (Na2SO4)"
+    "Potassium nitrate (KNO3)",
+    "Sodium bicarbonate (NaHCO3)"
    ],
    "answer": 1,
    "explanation": "Vinegar is Acetic acid (CH3COOH).",
@@ -8190,58 +8085,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00546",
+   "id": "general-science-00539",
    "question": "Which branch of science deals with Oceans?",
    "options": [
+    "Microbiology",
+    "Astronomy",
     "Oceanography",
-    "Biochemistry",
-    "Zoology",
-    "Pathology"
+    "Bacteriology"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Oceanography deals with Oceans.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00547",
-   "question": "Which of the following statements about Uranus is correct?",
+   "id": "general-science-00540",
+   "question": "Which of the following statements about Meteorite is correct?",
    "options": [
-    "Solar eclipse",
-    "Hottest planet",
-    "Mercury",
-    "Seventh"
+    "Powerful explosive death of a massive star",
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Rocky body orbiting the Sun, mostly between Mars and Jupiter"
    ],
-   "answer": 3,
-   "explanation": "Uranus: Seventh.",
+   "answer": 2,
+   "explanation": "Meteorite: Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00548",
+   "id": "general-science-00541",
    "question": "Dmitri Mendeleev is known for which of the following?",
    "options": [
+    "Electromagnetic induction",
+    "Electromagnetic theory",
     "Periodic table of elements",
-    "Discovery of radium and polonium",
-    "Laws of planetary motion",
-    "Germ theory and pasteurisation"
+    "Centigrade temperature scale"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Dmitri Mendeleev is known for Periodic table of elements.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00549",
-   "question": "Which planet has the shortest day?",
+   "id": "general-science-00542",
+   "question": "In geography and Earth science, which answer matches: Which planet has the shortest day?",
    "options": [
-    "Loo",
-    "Metamorphic rock",
+    "Venus",
+    "Jaisalmer",
     "Jupiter",
-    "Hygrometer"
+    "Igneous rock"
    ],
    "answer": 2,
    "explanation": "Which planet has the shortest day — Jupiter.",
@@ -8250,13 +8145,13 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00550",
+   "id": "general-science-00543",
    "question": "HRIDAY is associated with which of the following?",
    "options": [
     "Heritage city development and rejuvenation",
-    "Instant bank to bank payments system",
-    "Adoption of electric vehicles",
-    "Cultural integration across states"
+    "Lifestyle for environment movement",
+    "Discovery of water molecules on the Moon",
+    "Reintroduction of cheetahs in India"
    ],
    "answer": 0,
    "explanation": "HRIDAY — Heritage city development and rejuvenation.",
@@ -8265,133 +8160,133 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00551",
+   "id": "general-science-00544",
    "question": "Application software is best described as which of the following?",
    "options": [
+    "Data storage on remote internet servers",
+    "Program that converts assembly language to machine code",
     "Program that performs a user task",
-    "Output device that prints large technical drawings",
-    "Object oriented programming language",
-    "Devices that work as soon as they are connected"
+    "High level general purpose programming language"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Application software — Program that performs a user task.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00552",
-   "question": "Which pollutant is described as: Fine particles that reach deep into the lungs?",
+   "id": "general-science-00545",
+   "question": "Which pollutant is described as: Persists in the environment for centuries?",
    "options": [
+    "Chlorofluorocarbons",
+    "Plastic waste",
     "Electronic waste",
-    "Phosphate detergents",
-    "Particulate matter PM 2.5",
-    "Thermal discharge from power plants"
+    "Methane"
    ],
-   "answer": 2,
-   "explanation": "Fine particles that reach deep into the lungs is linked to Particulate matter PM 2.5.",
+   "answer": 1,
+   "explanation": "Persists in the environment for centuries is linked to Plastic waste.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00553",
+   "id": "general-science-00546",
    "question": "Which element has the chemical symbol Ne?",
    "options": [
+    "Promethium",
+    "Molybdenum",
     "Neon",
-    "Lithium",
-    "Actinium",
-    "Manganese"
+    "Lawrencium"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ne is the symbol of Neon.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00554",
-   "question": "Which physical quantity is measured in Siemens?",
+   "id": "general-science-00547",
+   "question": "Which physical quantity is measured in Gray?",
    "options": [
-    "Force",
-    "Electric current",
-    "Luminous flux",
-    "Electrical conductance"
+    "Solid angle",
+    "Energy",
+    "Absorbed dose",
+    "Capacitance"
    ],
-   "answer": 3,
-   "explanation": "Siemens is the SI unit of Electrical conductance.",
+   "answer": 2,
+   "explanation": "Gray is the SI unit of Absorbed dose.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00555",
+   "id": "general-science-00548",
    "question": "Which instrument is used to measure Heart electrical activity?",
    "options": [
-    "Tachometer",
-    "Hygroscope",
+    "Crescograph",
     "Electrocardiogram machine",
-    "Radiometer"
+    "Microscope",
+    "Manometer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Electrocardiogram machine is used to measure Heart electrical activity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00556",
-   "question": "Which body part performs the function of Exchange of oxygen and carbon dioxide?",
+   "id": "general-science-00549",
+   "question": "Which body part performs the function of Taste and speech?",
    "options": [
-    "Brain",
-    "Hemoglobin",
-    "Alveoli",
-    "Pancreas"
+    "Tongue",
+    "Insulin",
+    "Aorta",
+    "Stomach"
    ],
-   "answer": 2,
-   "explanation": "Exchange of oxygen and carbon dioxide is performed by the Alveoli.",
+   "answer": 0,
+   "explanation": "Taste and speech is performed by the Tongue.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00557",
-   "question": "Which disease is caused by the deficiency of Zinc?",
+   "id": "general-science-00550",
+   "question": "Which disease is caused by the deficiency of Vitamin C?",
    "options": [
     "Rickets in children",
-    "Osteoporosis",
+    "Scurvy",
     "Anaemia",
-    "Growth retardation"
+    "Xerophthalmia"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Zinc causes Growth retardation.",
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin C causes Scurvy.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00558",
-   "question": "Human Immunodeficiency Virus causes which of the following diseases?",
+   "id": "general-science-00551",
+   "question": "Trypanosoma brucei causes which of the following diseases?",
    "options": [
+    "Sleeping sickness",
+    "Measles",
     "Cholera",
-    "Common cold",
-    "AIDS",
-    "Diphtheria"
+    "Athlete's foot"
    ],
-   "answer": 2,
-   "explanation": "Human Immunodeficiency Virus causes AIDS.",
+   "answer": 0,
+   "explanation": "Trypanosoma brucei causes Sleeping sickness.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00559",
+   "id": "general-science-00552",
    "question": "Who is credited with Transistor?",
    "options": [
-    "Henry Cavendish",
-    "Johannes Kepler",
+    "Rudolf Diesel",
+    "Karl Landsteiner",
     "John Bardeen and colleagues",
-    "Isaac Newton"
+    "Edward Jenner"
    ],
    "answer": 2,
    "explanation": "Transistor — John Bardeen and colleagues.",
@@ -8400,163 +8295,163 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00560",
+   "id": "general-science-00553",
    "question": "What is the chemical name of Carbolic acid?",
    "options": [
-    "Sodium sulphate (Na2SO4)",
-    "Acetic acid (CH3COOH)",
     "Phenol (C6H5OH)",
-    "Nitrous oxide (N2O)"
+    "Hydrated magnesium silicate",
+    "Calcium hydroxide (Ca(OH)2)",
+    "Sodium hydroxide (NaOH)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Carbolic acid is Phenol (C6H5OH).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00561",
+   "id": "general-science-00554",
    "question": "Which branch of science deals with Tissues?",
    "options": [
-    "Nuclear physics",
-    "Herpetology",
     "Histology",
-    "Astronomy"
+    "Astronomy",
+    "Ichthyology",
+    "Seismology"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Histology deals with Tissues.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00562",
-   "question": "Which of the following statements about Earth is correct?",
+   "id": "general-science-00555",
+   "question": "Which of the following statements about Uranus is correct?",
    "options": [
-    "Jupiter",
-    "Venus",
-    "Fourth",
-    "Third"
+    "Icy Solar System body that develops a glowing coma and tail near the Sun",
+    "Seventh planet from the Sun",
+    "Brightest planet in the sky as seen from Earth",
+    "Average distance between Earth and the Sun"
    ],
-   "answer": 3,
-   "explanation": "Earth: Third.",
+   "answer": 1,
+   "explanation": "Uranus: Seventh planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00563",
+   "id": "general-science-00556",
    "question": "Alessandro Volta is known for which of the following?",
    "options": [
-    "Missile and space launch technology",
-    "Charles's law of gases",
     "Electric battery",
-    "Electromagnetic theory"
+    "Electromagnetic theory",
+    "Boyle's law of gases",
+    "Father of modern chemistry"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Alessandro Volta is known for Electric battery.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00564",
-   "question": "Which instrument measures humidity?",
+   "id": "general-science-00557",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures humidity?",
    "options": [
-    "Rain gauge",
-    "Diamond",
+    "Venus",
     "Hygrometer",
-    "About 21 per cent"
+    "About 21 per cent",
+    "Richter scale"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which instrument measures humidity — Hygrometer.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00565",
+   "id": "general-science-00558",
    "question": "Faster Adoption and Manufacturing of Electric Vehicles is associated with which of the following?",
    "options": [
+    "Skilling and vocational training",
+    "Eight national missions on climate",
     "Electric vehicle promotion",
-    "Free online courses platform",
-    "Instant bank to bank payments system",
-    "Adoption of electric vehicles"
+    "Green hydrogen production and export hub"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Faster Adoption and Manufacturing of Electric Vehicles — Electric vehicle promotion.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00566",
+   "id": "general-science-00559",
    "question": "Switch is best described as which of the following?",
    "options": [
-    "Program that converts assembly language to machine code",
     "Device that connects devices inside a network",
-    "Object oriented programming language",
-    "Input device that converts paper documents to digital form"
+    "Step by step method to solve a problem",
+    "Malicious program that attaches to files",
+    "Amount of data a connection can carry"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Switch — Device that connects devices inside a network.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00567",
-   "question": "Which pollutant is described as: Traps heat and causes global warming?",
+   "id": "general-science-00560",
+   "question": "Which pollutant is described as: Reduces oxygen carrying capacity of blood?",
    "options": [
-    "Carbon dioxide",
-    "Electronic waste",
-    "Fluoride",
-    "Chlorofluorocarbons"
+    "Oil spills",
+    "Carbon monoxide",
+    "Fly ash from thermal plants",
+    "Noise above 85 decibels"
    ],
-   "answer": 0,
-   "explanation": "Traps heat and causes global warming is linked to Carbon dioxide.",
+   "answer": 1,
+   "explanation": "Reduces oxygen carrying capacity of blood is linked to Carbon monoxide.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00568",
+   "id": "general-science-00561",
    "question": "Which element has the chemical symbol Ba?",
    "options": [
-    "Polonium",
-    "Hassium",
-    "Thorium",
-    "Barium"
+    "Strontium",
+    "Hafnium",
+    "Barium",
+    "Lithium"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ba is the symbol of Barium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00569",
-   "question": "Which physical quantity is measured in Ampere?",
+   "id": "general-science-00562",
+   "question": "Which physical quantity is measured in Lumen?",
    "options": [
-    "Power",
-    "Illuminance",
-    "Luminous flux",
-    "Electric current"
+    "Electrical conductance",
+    "Wave number",
+    "Capacitance",
+    "Luminous flux"
    ],
    "answer": 3,
-   "explanation": "Ampere is the SI unit of Electric current.",
+   "explanation": "Lumen is the SI unit of Luminous flux.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00570",
+   "id": "general-science-00563",
    "question": "Which instrument is used to measure Water absorption by plants?",
    "options": [
-    "Galvanometer",
+    "Chronometer",
     "Potometer",
-    "Radiometer",
-    "Odometer"
+    "Electrocardiogram machine",
+    "Spectrometer"
    ],
    "answer": 1,
    "explanation": "Potometer is used to measure Water absorption by plants.",
@@ -8565,147 +8460,147 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00571",
-   "question": "Which body part performs the function of Protection and temperature regulation?",
+   "id": "general-science-00564",
+   "question": "Which body part performs the function of Increase surface area for absorption?",
    "options": [
-    "Alveoli",
-    "Adrenal gland",
-    "Heart",
-    "Skin"
+    "Brain",
+    "Insulin",
+    "Villi",
+    "Pancreas"
    ],
-   "answer": 3,
-   "explanation": "Protection and temperature regulation is performed by the Skin.",
+   "answer": 2,
+   "explanation": "Increase surface area for absorption is performed by the Villi.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00572",
-   "question": "Which disease is caused by the deficiency of Vitamin B9?",
+   "id": "general-science-00565",
+   "question": "Which disease is caused by the deficiency of Sodium?",
    "options": [
+    "Tooth decay",
     "Growth retardation",
-    "Goitre",
-    "Megaloblastic anaemia",
-    "Anaemia"
+    "Dehydration",
+    "Paresthesia"
    ],
    "answer": 2,
-   "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
+   "explanation": "Deficiency of Sodium causes Dehydration.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00573",
-   "question": "Poliovirus causes which of the following diseases?",
+   "id": "general-science-00566",
+   "question": "Salmonella typhi bacteria causes which of the following diseases?",
    "options": [
-    "AIDS",
-    "Rabies",
+    "Typhoid",
     "Malaria",
-    "Poliomyelitis"
+    "Gonorrhoea",
+    "Amoebic dysentery"
    ],
-   "answer": 3,
-   "explanation": "Poliovirus causes Poliomyelitis.",
+   "answer": 0,
+   "explanation": "Salmonella typhi bacteria causes Typhoid.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00574",
+   "id": "general-science-00567",
    "question": "Who is credited with Nitrogen?",
    "options": [
-    "Albert Einstein",
-    "Guglielmo Marconi",
-    "George Cayley",
-    "Daniel Rutherford"
+    "Edward Jenner",
+    "J. J. Thomson",
+    "Daniel Rutherford",
+    "Gregor Mendel"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Nitrogen — Daniel Rutherford.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00575",
+   "id": "general-science-00568",
    "question": "What is the chemical name of TNT?",
    "options": [
     "Calcium carbonate (CaCO3)",
+    "Ethanol (C2H5OH)",
     "Trinitrotoluene",
-    "Nitrous oxide (N2O)",
-    "Sodium bicarbonate and tartaric acid"
+    "Ferrous sulphate (FeSO4.7H2O)"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "TNT is Trinitrotoluene.",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00576",
+   "id": "general-science-00569",
    "question": "Which branch of science deals with Postage stamps?",
    "options": [
-    "Astrophysics",
-    "Zoology",
-    "Entomology",
-    "Philately"
+    "Philately",
+    "Astronomy",
+    "Ornithology",
+    "Mycology"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Philately deals with Postage stamps.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00577",
-   "question": "Which of the following statements about Venus is correct?",
+   "id": "general-science-00570",
+   "question": "Which of the following statements about Saturn is correct?",
    "options": [
-    "Earth",
-    "Moon",
-    "Ceres",
-    "Second"
+    "Fifth planet from the Sun",
+    "Sixth planet from the Sun",
+    "Dwarf planet in the Kuiper belt, formerly classified as the ninth planet",
+    "Fourth planet from the Sun"
    ],
-   "answer": 3,
-   "explanation": "Venus: Second.",
+   "answer": 1,
+   "explanation": "Saturn: Sixth planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00578",
+   "id": "general-science-00571",
    "question": "P. C. Mahalanobis is known for which of the following?",
    "options": [
-    "Quantum theory",
-    "Laws of planetary motion",
-    "Atomic theory",
-    "Statistics and Indian planning"
+    "Statistics and Indian planning",
+    "Electromagnetic theory",
+    "Molecular theory and Avogadro's law",
+    "Kinetic theory of gases"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "P. C. Mahalanobis is known for Statistics and Indian planning.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00579",
-   "question": "Which type of rock is formed from sediments?",
+   "id": "general-science-00572",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed from sediments?",
    "options": [
-    "Ionosphere",
-    "Monsoon",
+    "Barometer",
     "Sedimentary rock",
-    "Andhi"
+    "Ionosphere",
+    "Mango showers"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which type of rock is formed from sediments — Sedimentary rock.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00580",
+   "id": "general-science-00573",
    "question": "GSLV Mk III is associated with which of the following?",
    "options": [
-    "Lunar orbiter studying the Moon",
-    "Workhorse polar satellite launch vehicle",
-    "Human spaceflight programme of India",
+    "Urban water supply and sewerage improvement",
+    "Integrated bill payment platform",
+    "Global cooperation on solar energy",
     "India's heavy lift launch vehicle"
    ],
    "answer": 3,
@@ -8715,72 +8610,72 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00581",
+   "id": "general-science-00574",
    "question": "Worm is best described as which of the following?",
    "options": [
-    "Malicious program that spreads on its own",
-    "Processor that handles graphics and images",
-    "Address of a resource on the internet",
-    "Devices that work as soon as they are connected"
+    "Program that performs a user task",
+    "Secure version of the web transfer protocol",
+    "Core part of an operating system",
+    "Malicious program that spreads on its own"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Worm — Malicious program that spreads on its own.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00582",
-   "question": "Which pollutant is described as: Raises water temperature and harms aquatic life?",
+   "id": "general-science-00575",
+   "question": "Which pollutant is described as: Causes acid rain?",
    "options": [
-    "Radioactive waste",
+    "Sulphur dioxide",
     "Nitrogen oxides",
-    "Thermal discharge from power plants",
-    "Arsenic"
+    "Phosphate detergents",
+    "Mercury"
    ],
-   "answer": 2,
-   "explanation": "Raises water temperature and harms aquatic life is linked to Thermal discharge from power plants.",
+   "answer": 0,
+   "explanation": "Causes acid rain is linked to Sulphur dioxide.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00583",
+   "id": "general-science-00576",
    "question": "Which element has the chemical symbol Rg?",
    "options": [
-    "Roentgenium",
-    "Ytterbium",
-    "Hassium",
-    "Calcium"
+    "Iridium",
+    "Nitrogen",
+    "Technetium",
+    "Roentgenium"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rg is the symbol of Roentgenium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00584",
+   "id": "general-science-00577",
    "question": "Which physical quantity is measured in Farad?",
    "options": [
-    "Radioactivity",
-    "Absorbed dose",
-    "Magnetic flux density",
-    "Capacitance"
+    "Electric current",
+    "Capacitance",
+    "Energy",
+    "Mass"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Farad is the SI unit of Capacitance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00585",
+   "id": "general-science-00578",
    "question": "Which instrument is used to measure Hearing sensitivity?",
    "options": [
-    "Chronometer",
-    "Hygrometer",
-    "Stethoscope",
+    "Odometer and Speedometer",
+    "Radiometer",
+    "Voltmeter",
     "Audiometer"
    ],
    "answer": 3,
@@ -8790,222 +8685,222 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00586",
-   "question": "Which body part performs the function of Pumping blood?",
+   "id": "general-science-00579",
+   "question": "Which body part performs the function of Oxygen carrying pigment?",
    "options": [
     "Hemoglobin",
-    "Thyroxine",
-    "Diaphragm",
+    "Pituitary gland",
+    "Thyroid gland",
     "Heart"
    ],
-   "answer": 3,
-   "explanation": "Pumping blood is performed by the Heart.",
+   "answer": 0,
+   "explanation": "Oxygen carrying pigment is performed by the Hemoglobin.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00587",
-   "question": "Which disease is caused by the deficiency of Vitamin A?",
+   "id": "general-science-00580",
+   "question": "Which disease is caused by the deficiency of Phosphorus?",
    "options": [
-    "Haemolysis of red blood cells",
-    "Night blindness",
-    "Anaemia",
-    "Tooth decay"
+    "Megaloblastic anaemia",
+    "Goitre",
+    "Rickets in children",
+    "Rickets"
    ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin A causes Night blindness.",
+   "answer": 2,
+   "explanation": "Deficiency of Phosphorus causes Rickets in children.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00588",
-   "question": "Plasmodium causes which of the following diseases?",
+   "id": "general-science-00581",
+   "question": "Varicella zoster virus causes which of the following diseases?",
    "options": [
-    "Common cold",
-    "Pneumonia",
-    "Kala-azar",
-    "Malaria"
+    "Whooping cough",
+    "Plague",
+    "Chickenpox",
+    "Amoebic dysentery"
    ],
-   "answer": 3,
-   "explanation": "Plasmodium causes Malaria.",
+   "answer": 2,
+   "explanation": "Varicella zoster virus causes Chickenpox.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00589",
+   "id": "general-science-00582",
    "question": "Who is credited with Law of heredity?",
    "options": [
-    "Isaac Newton",
-    "Karl Benz",
     "Gregor Mendel",
-    "Dmitri Mendeleev"
+    "Marie Curie",
+    "Edward Jenner",
+    "Watson and Crick"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Law of heredity — Gregor Mendel.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00590",
+   "id": "general-science-00583",
    "question": "What is the chemical name of Milk of magnesia?",
    "options": [
-    "Deuterium oxide (D2O)",
-    "Sodium carbonate (Na2CO3)",
-    "Calcium hydroxide (Ca(OH)2)",
-    "Magnesium hydroxide (Mg(OH)2)"
+    "Magnesium hydroxide (Mg(OH)2)",
+    "Potassium nitrate (KNO3)",
+    "Ferrous sulphate (FeSO4.7H2O)",
+    "Hydrated magnesium silicate"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Milk of magnesia is Magnesium hydroxide (Mg(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00591",
+   "id": "general-science-00584",
    "question": "Which branch of science deals with Earthquakes?",
    "options": [
-    "Astronomy",
-    "Virology",
-    "Seismology",
-    "Dermatology"
+    "Ophthalmology",
+    "Horticulture",
+    "Biology",
+    "Seismology"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Seismology deals with Earthquakes.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00592",
-   "question": "Which of the following statements about Jupiter is correct?",
+   "id": "general-science-00585",
+   "question": "Which of the following statements about Mars is correct?",
    "options": [
-    "Jupiter",
-    "Smallest planet",
-    "Solar eclipse",
-    "Andromeda"
+    "Nearest star to Earth",
+    "Fourth planet from the Sun",
+    "Hottest planet in the Solar System",
+    "Farthest known major planet from the Sun"
    ],
-   "answer": 0,
-   "explanation": "Jupiter: Jupiter.",
+   "answer": 1,
+   "explanation": "Mars: Fourth planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00593",
+   "id": "general-science-00586",
    "question": "Antoine Lavoisier is known for which of the following?",
    "options": [
-    "Electromagnetic theory",
-    "Fahrenheit temperature scale",
-    "Father of modern chemistry",
-    "Phonograph and practical electric bulb"
+    "Telephone",
+    "Number theory",
+    "Laws of falling bodies and telescope studies",
+    "Father of modern chemistry"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Antoine Lavoisier is known for Father of modern chemistry.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00594",
-   "question": "What is the seasonal reversal of winds called?",
+   "id": "general-science-00587",
+   "question": "In geography and Earth science, which answer matches: What is the seasonal reversal of winds called?",
    "options": [
-    "Ionosphere",
-    "Hygrometer",
-    "Jaisalmer",
-    "Monsoon"
+    "Aluminium",
+    "Barometer",
+    "Monsoon",
+    "Cherry blossom showers"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "What is the seasonal reversal of winds called — Monsoon.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00595",
+   "id": "general-science-00588",
    "question": "Ek Bharat Shreshtha Bharat is associated with which of the following?",
    "options": [
-    "Integrated bill payment platform",
-    "Green hydrogen production and export hub",
-    "Soft landing near the lunar south pole",
-    "Cultural integration across states"
+    "Discovery of water molecules on the Moon",
+    "Communication and weather satellites",
+    "Cultural integration across states",
+    "Reintroduction of cheetahs in India"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ek Bharat Shreshtha Bharat — Cultural integration across states.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00596",
+   "id": "general-science-00589",
    "question": "DBMS is best described as which of the following?",
    "options": [
-    "L1, L2 and L3 are cache levels",
-    "Malicious program disguised as useful software",
-    "Device that forwards data between networks",
-    "Software that manages databases"
+    "Input device that captures sound",
+    "Interface that accepts typed commands",
+    "Software that manages databases",
+    "Data storage on remote internet servers"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "DBMS — Software that manages databases.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00597",
-   "question": "Which pollutant is described as: Causes acid rain?",
+   "id": "general-science-00590",
+   "question": "Which pollutant is described as: Traps heat and causes global warming?",
    "options": [
-    "Noise above 85 decibels",
     "Carbon dioxide",
-    "Sulphur dioxide",
-    "Mercury"
+    "Plastic waste",
+    "Phosphate detergents",
+    "Fluoride"
    ],
-   "answer": 2,
-   "explanation": "Causes acid rain is linked to Sulphur dioxide.",
+   "answer": 0,
+   "explanation": "Traps heat and causes global warming is linked to Carbon dioxide.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00598",
+   "id": "general-science-00591",
    "question": "Which element has the chemical symbol Kr?",
    "options": [
-    "Copernicium",
-    "Boron",
     "Krypton",
-    "Lutetium"
+    "Sulphur",
+    "Bismuth",
+    "Carbon"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Kr is the symbol of Krypton.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00599",
-   "question": "Which physical quantity is measured in Volt?",
+   "id": "general-science-00592",
+   "question": "Which physical quantity is measured in Siemens?",
    "options": [
-    "Temperature",
-    "Electric potential",
-    "Mass",
-    "Electrical conductance"
+    "Electrical conductance",
+    "Power",
+    "Electric charge",
+    "Luminous intensity"
    ],
-   "answer": 1,
-   "explanation": "Volt is the SI unit of Electric potential.",
+   "answer": 0,
+   "explanation": "Siemens is the SI unit of Electrical conductance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00600",
+   "id": "general-science-00593",
    "question": "Which instrument is used to measure Wind speed?",
    "options": [
-    "Spherometer",
-    "Transducer",
-    "Spectrometer",
+    "Pyrometer",
+    "Lactometer",
+    "Hygrometer",
     "Anemometer"
    ],
    "answer": 3,
@@ -9015,57 +8910,57 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00601",
-   "question": "Which body part performs the function of Basic filtering units of the kidney?",
+   "id": "general-science-00594",
+   "question": "Which body part performs the function of Absorption of digested food?",
    "options": [
-    "Nephrons",
-    "Hemoglobin",
-    "Villi",
-    "Pituitary gland"
+    "Heart",
+    "Small intestine",
+    "Red blood cells",
+    "Kidneys"
    ],
-   "answer": 0,
-   "explanation": "Basic filtering units of the kidney is performed by the Nephrons.",
+   "answer": 1,
+   "explanation": "Absorption of digested food is performed by the Small intestine.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00602",
-   "question": "Which disease is caused by the deficiency of Vitamin B7?",
+   "id": "general-science-00595",
+   "question": "Which disease is caused by the deficiency of Calcium?",
    "options": [
-    "Dermatitis",
-    "Beri Beri",
-    "Night blindness",
-    "Pellagra"
+    "Paresthesia",
+    "Osteoporosis",
+    "Pernicious anaemia",
+    "Tetany"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
+   "answer": 1,
+   "explanation": "Deficiency of Calcium causes Osteoporosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00603",
-   "question": "Hepatitis A virus causes which of the following diseases?",
+   "id": "general-science-00596",
+   "question": "Poliovirus causes which of the following diseases?",
    "options": [
-    "Hepatitis A",
-    "Common cold",
-    "Scabies",
-    "Anthrax"
+    "Tuberculosis",
+    "Dengue",
+    "Kala-azar",
+    "Poliomyelitis"
    ],
-   "answer": 0,
-   "explanation": "Hepatitis A virus causes Hepatitis A.",
+   "answer": 3,
+   "explanation": "Poliovirus causes Poliomyelitis.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00604",
+   "id": "general-science-00597",
    "question": "Who is credited with DNA double helix structure?",
    "options": [
-    "Daniel Gabriel Fahrenheit",
-    "Albert Einstein",
-    "Marie Curie",
+    "George Cayley",
+    "Rene Laennec",
+    "Joseph Lister",
     "Watson and Crick"
    ],
    "answer": 3,
@@ -9075,253 +8970,253 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00605",
+   "id": "general-science-00598",
    "question": "What is the chemical name of Lime water?",
    "options": [
-    "Ethanol (C2H5OH)",
-    "Hydrochloric acid (HCl)",
-    "Solid carbon dioxide (CO2)",
-    "Calcium hydroxide (Ca(OH)2)"
+    "Acetic acid (CH3COOH)",
+    "Calcium hydroxide (Ca(OH)2)",
+    "Calcium sulphate dihydrate (CaSO4.2H2O)",
+    "Ferrous sulphate (FeSO4.7H2O)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Lime water is Calcium hydroxide (Ca(OH)2).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00606",
+   "id": "general-science-00599",
    "question": "Which branch of science deals with Sound?",
    "options": [
-    "Apiculture",
-    "Astrophysics",
-    "Microbiology",
-    "Acoustics"
+    "Mycology",
+    "Acoustics",
+    "Ichthyology",
+    "Pisciculture"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Acoustics deals with Sound.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00607",
-   "question": "Which of the following statements about Andromeda is correct?",
+   "id": "general-science-00600",
+   "question": "Which of the following statements about Saturn is correct?",
    "options": [
-    "First",
-    "Solar eclipse",
-    "Andromeda",
-    "Mars"
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Has the most prominent ring system",
+    "Brightest star in the night sky",
+    "Largest object in the main asteroid belt"
    ],
-   "answer": 2,
-   "explanation": "Andromeda: Andromeda.",
+   "answer": 1,
+   "explanation": "Saturn: Has the most prominent ring system.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00608",
+   "id": "general-science-00601",
    "question": "S. N. Bose is known for which of the following?",
    "options": [
-    "Triple helical structure of collagen",
-    "Quantum theory",
-    "Electromagnetic induction",
-    "Bose-Einstein statistics"
+    "Kinetic theory of gases",
+    "Bose-Einstein statistics",
+    "Boyle's law of gases",
+    "Genetic code"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "S. N. Bose is known for Bose-Einstein statistics.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00609",
-   "question": "What is the local storm of West Bengal in summer called?",
+   "id": "general-science-00602",
+   "question": "In geography and Earth science, which answer matches: What is the local storm of West Bengal in summer called?",
    "options": [
-    "Epicentre",
-    "Richter scale",
-    "Lava",
-    "Norwester (Kal Baisakhi)"
+    "Mango showers",
+    "Tropical monsoon climate",
+    "Norwester (Kal Baisakhi)",
+    "Richter scale"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "What is the local storm of West Bengal in summer called — Norwester (Kal Baisakhi).",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00610",
+   "id": "general-science-00603",
    "question": "Navic-1 is associated with which of the following?",
    "options": [
+    "Conservation of elephants and corridors",
     "Regional navigation satellite",
-    "Workhorse polar satellite launch vehicle",
-    "Grassroots sports development",
-    "Discovery of water molecules on the Moon"
+    "India's first Mars orbiter mission",
+    "Lunar orbiter studying the Moon"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Navic-1 — Regional navigation satellite.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00611",
+   "id": "general-science-00604",
    "question": "Assembler is best described as which of the following?",
    "options": [
-    "Field that uniquely identifies a record",
-    "Organised collection of data",
     "Program that converts assembly language to machine code",
-    "Running a processor above its rated speed"
+    "Basic device that connects network devices",
+    "Input device used for typing",
+    "Software that manages databases"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Assembler — Program that converts assembly language to machine code.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00612",
-   "question": "Which pollutant is described as: Potent greenhouse gas from livestock and paddy fields?",
+   "id": "general-science-00605",
+   "question": "Which pollutant is described as: Causes genetic damage and cancer?",
    "options": [
-    "Particulate matter PM 2.5",
-    "Phosphate detergents",
+    "Radioactive waste",
     "Methane",
-    "Carbon monoxide"
+    "Carbon dioxide",
+    "Phosphate detergents"
    ],
-   "answer": 2,
-   "explanation": "Potent greenhouse gas from livestock and paddy fields is linked to Methane.",
+   "answer": 0,
+   "explanation": "Causes genetic damage and cancer is linked to Radioactive waste.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00613",
+   "id": "general-science-00606",
    "question": "Which element has the chemical symbol Rh?",
    "options": [
+    "Lawrencium",
+    "Uranium",
     "Rhodium",
-    "Zirconium",
-    "Americium",
-    "Argon"
+    "Cerium"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rh is the symbol of Rhodium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00614",
-   "question": "Which physical quantity is measured in Watt?",
+   "id": "general-science-00607",
+   "question": "Which physical quantity is measured in Reciprocal metre?",
    "options": [
-    "Power",
-    "Force",
-    "Amount of substance",
-    "Viscosity (dynamic)"
+    "Time",
+    "Viscosity (dynamic)",
+    "Luminous flux",
+    "Wave number"
    ],
-   "answer": 0,
-   "explanation": "Watt is the SI unit of Power.",
+   "answer": 3,
+   "explanation": "Reciprocal metre is the SI unit of Wave number.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00615",
+   "id": "general-science-00608",
    "question": "Which instrument is used to measure Distant objects?",
    "options": [
-    "Speedometer",
-    "Radiometer",
-    "Telescope",
-    "Geiger counter"
+    "Kymograph",
+    "Anemometer",
+    "Chronometer",
+    "Telescope"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Telescope is used to measure Distant objects.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00616",
-   "question": "Which body part performs the function of Secretion of insulin?",
+   "id": "general-science-00609",
+   "question": "Which body part performs the function of Body immunity?",
    "options": [
-    "Kidneys",
-    "Large intestine",
-    "Pancreas",
-    "Cochlea"
+    "Adrenal gland",
+    "Hemoglobin",
+    "White blood cells",
+    "Vena cava"
    ],
    "answer": 2,
-   "explanation": "Secretion of insulin is performed by the Pancreas.",
+   "explanation": "Body immunity is performed by the White blood cells.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00617",
-   "question": "Which disease is caused by the deficiency of Iron?",
+   "id": "general-science-00610",
+   "question": "Which disease is caused by the deficiency of Iodine?",
    "options": [
-    "Tetany",
-    "Anaemia",
-    "Xerophthalmia",
-    "Beri Beri"
+    "Scurvy",
+    "Goitre",
+    "Pernicious anaemia",
+    "Night blindness"
    ],
    "answer": 1,
-   "explanation": "Deficiency of Iron causes Anaemia.",
+   "explanation": "Deficiency of Iodine causes Goitre.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00618",
-   "question": "Corynebacterium diphtheriae bacteria causes which of the following diseases?",
+   "id": "general-science-00611",
+   "question": "Mycobacterium leprae bacteria causes which of the following diseases?",
    "options": [
-    "Typhoid",
-    "Tetanus",
-    "Diphtheria",
-    "Chickenpox"
+    "Leprosy",
+    "Yellow fever",
+    "Rabies",
+    "Whooping cough"
    ],
-   "answer": 2,
-   "explanation": "Corynebacterium diphtheriae bacteria causes Diphtheria.",
+   "answer": 0,
+   "explanation": "Mycobacterium leprae bacteria causes Leprosy.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00619",
+   "id": "general-science-00612",
    "question": "Who is credited with Stethoscope?",
    "options": [
-    "James Young Simpson",
+    "J. J. Thomson",
+    "Alfred Nobel",
     "Rene Laennec",
-    "Tim Berners-Lee",
-    "Watson and Crick"
+    "Wilhelm Roentgen"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Stethoscope — Rene Laennec.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00620",
+   "id": "general-science-00613",
    "question": "What is the chemical name of Blue vitriol?",
    "options": [
-    "Magnesium sulphate (MgSO4.7H2O)",
-    "Nitrous oxide (N2O)",
     "Copper sulphate (CuSO4.5H2O)",
-    "Magnesium oxide (MgO)"
+    "Deuterium oxide (D2O)",
+    "Nitrous oxide (N2O)",
+    "Calcium carbonate (CaCO3)"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Blue vitriol is Copper sulphate (CuSO4.5H2O).",
    "topic": "Chemical Names",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00621",
+   "id": "general-science-00614",
    "question": "Which branch of science deals with Motion and forces?",
    "options": [
-    "Etymology",
+    "Ecology",
     "Mechanics",
-    "Cardiology",
-    "Acoustics"
+    "Palaeontology",
+    "Gerontology"
    ],
    "answer": 1,
    "explanation": "Mechanics deals with Motion and forces.",
@@ -9330,28 +9225,28 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00622",
-   "question": "Which of the following statements about Mars is correct?",
+   "id": "general-science-00615",
+   "question": "Which of the following statements about Lunar eclipse is correct?",
    "options": [
-    "Third",
-    "Jupiter",
-    "Neptune",
-    "Red Planet"
+    "Occurs when Earth passes directly between the Sun and the Moon",
+    "Eighth planet from the Sun",
+    "First planet from the Sun",
+    "Ice giant with the coldest planetary atmosphere in the Solar System"
    ],
-   "answer": 3,
-   "explanation": "Mars: Red Planet.",
+   "answer": 0,
+   "explanation": "Lunar eclipse: Occurs when Earth passes directly between the Sun and the Moon.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00623",
+   "id": "general-science-00616",
    "question": "Homi Bhabha is known for which of the following?",
    "options": [
-    "Palaeobotany in India",
+    "Bacteriology and tuberculosis bacillus",
     "Indian nuclear programme",
-    "Wireless telegraphy",
-    "Bose-Einstein statistics"
+    "Ohm's law",
+    "ABO blood group system"
    ],
    "answer": 1,
    "explanation": "Homi Bhabha is known for Indian nuclear programme.",
@@ -9360,237 +9255,237 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00624",
-   "question": "What is the calm centre of a cyclone called?",
+   "id": "general-science-00617",
+   "question": "In geography and Earth science, which answer matches: What is the calm centre of a cyclone called?",
    "options": [
-    "Stratosphere",
-    "Focus",
-    "Mars",
-    "Eye"
+    "Epicentre",
+    "Eye",
+    "Seismograph",
+    "Magma"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "What is the calm centre of a cyclone called — Eye.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00625",
+   "id": "general-science-00618",
    "question": "RISAT is associated with which of the following?",
    "options": [
-    "India's first Mars orbiter mission",
-    "Human spaceflight programme of India",
-    "Solar observation from the Lagrange point L1",
-    "Radar imaging satellites for all-weather observation"
+    "Reintroduction of cheetahs in India",
+    "Radar imaging satellites for all-weather observation",
+    "Electronic delivery of government services",
+    "Communication and weather satellites"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "RISAT — Radar imaging satellites for all-weather observation.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00626",
+   "id": "general-science-00619",
    "question": "Pen drive is best described as which of the following?",
    "options": [
-    "Small file stored by a website in the browser",
     "Portable USB flash storage device",
-    "Device that modulates signals for data transmission",
-    "Procedural programming language"
+    "Network covering a small area",
+    "Processor that handles graphics and images",
+    "Volatile main memory used for running programs"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Pen drive — Portable USB flash storage device.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00627",
-   "question": "Which pollutant is described as: Bioaccumulates and damages the brain?",
+   "id": "general-science-00620",
+   "question": "Which pollutant is described as: Causes eutrophication of water bodies?",
    "options": [
-    "Methane",
-    "Fluoride",
-    "Mercury",
-    "Arsenic"
+    "Noise above 85 decibels",
+    "Nitrate from fertilisers",
+    "Chlorofluorocarbons",
+    "Particulate matter PM 2.5"
    ],
-   "answer": 2,
-   "explanation": "Bioaccumulates and damages the brain is linked to Mercury.",
+   "answer": 1,
+   "explanation": "Causes eutrophication of water bodies is linked to Nitrate from fertilisers.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00628",
+   "id": "general-science-00621",
    "question": "Which element has the chemical symbol Ga?",
    "options": [
-    "Plutonium",
-    "Protactinium",
-    "Mercury",
-    "Gallium"
+    "Osmium",
+    "Lawrencium",
+    "Gallium",
+    "Thorium"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ga is the symbol of Gallium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00629",
-   "question": "Which physical quantity is measured in Joule per Kelvin?",
+   "id": "general-science-00622",
+   "question": "Which physical quantity is measured in Henry?",
    "options": [
+    "Radioactivity",
+    "Pressure",
     "Capacitance",
-    "Catalytic activity",
-    "Frequency",
-    "Entropy"
+    "Inductance"
    ],
    "answer": 3,
-   "explanation": "Joule per Kelvin is the SI unit of Entropy.",
+   "explanation": "Henry is the SI unit of Inductance.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00630",
-   "question": "Voltmeter is used for which of the following purposes?",
+   "id": "general-science-00623",
+   "question": "Speedometer is used for which of the following purposes?",
    "options": [
-    "Electric potential difference",
-    "Rotational speed",
-    "Earthquakes",
-    "Heart activity"
+    "Speed of a vehicle",
+    "Magnified view of tiny objects",
+    "Turbidity of liquid",
+    "Blood pressure"
    ],
    "answer": 0,
-   "explanation": "Voltmeter measures Electric potential difference.",
+   "explanation": "Speedometer measures Speed of a vehicle.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00631",
-   "question": "Which body part performs the function of Taste and speech?",
+   "id": "general-science-00624",
+   "question": "Which body part performs the function of Control centre of the body?",
    "options": [
-    "Plasma",
-    "Brain",
-    "Stomach",
-    "Tongue"
+    "Platelets",
+    "Liver",
+    "Kidneys",
+    "Brain"
    ],
    "answer": 3,
-   "explanation": "Taste and speech is performed by the Tongue.",
+   "explanation": "Control centre of the body is performed by the Brain.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00632",
-   "question": "Which disease is caused by the deficiency of Fluorine?",
+   "id": "general-science-00625",
+   "question": "Which disease is caused by the deficiency of Vitamin B1?",
    "options": [
-    "Tooth decay",
-    "Rickets",
-    "Pellagra",
-    "Paresthesia"
+    "Anaemia",
+    "Osteoporosis",
+    "Beri Beri",
+    "Pernicious anaemia"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Fluorine causes Tooth decay.",
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00633",
-   "question": "Variola virus causes which of the following diseases?",
+   "id": "general-science-00626",
+   "question": "Mycobacterium tuberculosis bacteria causes which of the following diseases?",
    "options": [
-    "Athlete's foot",
-    "Cholera",
+    "Smallpox",
+    "Chikungunya",
     "Tuberculosis",
-    "Smallpox"
+    "Dengue"
    ],
-   "answer": 3,
-   "explanation": "Variola virus causes Smallpox.",
+   "answer": 2,
+   "explanation": "Mycobacterium tuberculosis bacteria causes Tuberculosis.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00634",
+   "id": "general-science-00627",
    "question": "Who is credited with Refrigerator?",
    "options": [
-    "Jacob Perkins",
-    "Joseph Lister",
-    "Thomas Alva Edison",
-    "Daniel Rutherford"
+    "John Bardeen and colleagues",
+    "Wright Brothers",
+    "Jonas Salk",
+    "Jacob Perkins"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Refrigerator — Jacob Perkins.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00635",
-   "question": "Calcium carbonate (CaCO3) is commonly known as which of the following?",
+   "id": "general-science-00628",
+   "question": "Sodium carbonate (Na2CO3) is commonly known as which of the following?",
    "options": [
-    "Chalk",
-    "Salt cake",
-    "Plaster of Paris",
-    "Chloroform"
+    "Slaked lime",
+    "Talc",
+    "Washing soda",
+    "Caustic potash"
    ],
-   "answer": 0,
-   "explanation": "Calcium carbonate (CaCO3) is commonly known as Chalk.",
+   "answer": 2,
+   "explanation": "Sodium carbonate (Na2CO3) is commonly known as Washing soda.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00636",
+   "id": "general-science-00629",
    "question": "Which branch of science deals with Classification of organisms?",
    "options": [
+    "Pharmacology",
+    "Biochemistry",
     "Taxonomy",
-    "Thermodynamics",
-    "Biology",
-    "Philately"
+    "Meteorology"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Taxonomy deals with Classification of organisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00637",
-   "question": "Which of the following statements about Jupiter is correct?",
+   "id": "general-science-00630",
+   "question": "Which of the following statements about Titan is correct?",
    "options": [
-    "Aurora",
-    "Largest planet",
-    "Asteroid",
-    "Red Planet"
+    "Nearest large spiral galaxy to the Milky Way",
+    "Average distance between Earth and the Sun",
+    "Largest moon of Saturn",
+    "Rocky body orbiting the Sun, mostly between Mars and Jupiter"
    ],
-   "answer": 1,
-   "explanation": "Jupiter: Largest planet.",
+   "answer": 2,
+   "explanation": "Titan: Largest moon of Saturn.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00638",
+   "id": "general-science-00631",
    "question": "Lord Kelvin is known for which of the following?",
    "options": [
+    "Double helix structure of DNA",
+    "Discovery of radium and polonium",
     "Absolute temperature scale",
-    "Ionisation theory of stars",
-    "Laws of falling bodies and telescope studies",
-    "Statistics and Indian planning"
+    "Nuclear model of the atom"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Lord Kelvin is known for Absolute temperature scale.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00639",
-   "question": "Which gas is most abundant in the Earth's atmosphere?",
+   "id": "general-science-00632",
+   "question": "In geography and Earth science, which answer matches: Which gas is most abundant in the Earth's atmosphere?",
    "options": [
-    "Norwester (Kal Baisakhi)",
-    "Mars",
-    "October to November",
+    "October to December",
+    "Geology",
+    "Venus",
     "Nitrogen"
    ],
    "answer": 3,
@@ -9600,58 +9495,58 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00640",
+   "id": "general-science-00633",
    "question": "Project Dolphin is associated with which of the following?",
    "options": [
-    "Cloud computing initiative of the government",
-    "Electronic delivery of government services",
     "Conservation of river and marine dolphins",
-    "Radar imaging satellites for all-weather observation"
+    "Regional navigation satellite",
+    "Lunar orbiter studying the Moon",
+    "Discovery of water molecules on the Moon"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Project Dolphin — Conservation of river and marine dolphins.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00641",
+   "id": "general-science-00634",
    "question": "Spyware is best described as which of the following?",
    "options": [
-    "Smallest unit of digital data",
-    "L1, L2 and L3 are cache levels",
-    "Standard code for representing characters",
-    "Software that secretly collects information"
+    "Software that secretly collects information",
+    "Address of a resource on the internet",
+    "Software that manages hardware and applications",
+    "Wireless local area networking technology"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Spyware — Software that secretly collects information.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00642",
+   "id": "general-science-00635",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Lead - Bioaccumulates and damages the brain",
-    "Lead - Damage marine life and coastlines",
-    "Lead - Causes eutrophication of water bodies",
-    "Lead - Damages the nervous system"
+    "Sulphur dioxide - Causes acid rain",
+    "Sulphur dioxide - Causes hearing loss",
+    "Sulphur dioxide - Air pollution with fine particulate matter",
+    "Sulphur dioxide - Releases heavy metals when dumped improperly"
    ],
-   "answer": 3,
-   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Sulphur dioxide - Causes acid rain is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00643",
+   "id": "general-science-00636",
    "question": "Which element has the chemical symbol Pm?",
    "options": [
-    "Thallium",
-    "Chlorine",
+    "Americium",
+    "Gadolinium",
     "Promethium",
-    "Seaborgium"
+    "Gold"
    ],
    "answer": 2,
    "explanation": "Pm is the symbol of Promethium.",
@@ -9660,193 +9555,193 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00644",
-   "question": "Which physical quantity is measured in Newton?",
+   "id": "general-science-00637",
+   "question": "Which physical quantity is measured in Tesla?",
    "options": [
-    "Force",
-    "Amount of substance",
-    "Electrical conductance",
-    "Length"
+    "Inductance",
+    "Energy",
+    "Magnetic flux density",
+    "Force"
    ],
-   "answer": 0,
-   "explanation": "Newton is the SI unit of Force.",
+   "answer": 2,
+   "explanation": "Tesla is the SI unit of Magnetic flux density.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00645",
-   "question": "Spherometer is used for which of the following purposes?",
+   "id": "general-science-00638",
+   "question": "Geiger counter is used for which of the following purposes?",
    "options": [
-    "Curvature of surfaces",
-    "Heart activity",
-    "Electric current",
-    "Atmospheric pressure"
+    "Ionising radiation",
+    "Earthquakes",
+    "Heat change in reactions",
+    "Heart activity"
    ],
    "answer": 0,
-   "explanation": "Spherometer measures Curvature of surfaces.",
+   "explanation": "Geiger counter measures Ionising radiation.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00646",
-   "question": "Which body part performs the function of Control centre of the body?",
+   "id": "general-science-00639",
+   "question": "Which body part performs the function of Refraction of light in the eye?",
    "options": [
-    "Brain",
-    "Nephrons",
-    "Plasma",
-    "Pancreas"
+    "Cornea",
+    "White blood cells",
+    "Liver",
+    "Bone marrow"
    ],
    "answer": 0,
-   "explanation": "Control centre of the body is performed by the Brain.",
+   "explanation": "Refraction of light in the eye is performed by the Cornea.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00647",
-   "question": "Which disease is caused by the deficiency of Calcium?",
+   "id": "general-science-00640",
+   "question": "Which disease is caused by the deficiency of Vitamin A?",
    "options": [
-    "Scurvy",
-    "Haemolysis of red blood cells",
-    "Goitre",
-    "Osteoporosis"
+    "Xerophthalmia",
+    "Pellagra",
+    "Growth retardation",
+    "Excessive bleeding"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Calcium causes Osteoporosis.",
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin A causes Xerophthalmia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00648",
-   "question": "Vibrio cholerae bacteria causes which of the following diseases?",
+   "id": "general-science-00641",
+   "question": "Variola virus causes which of the following diseases?",
    "options": [
-    "Cholera",
-    "Hepatitis A",
-    "Athlete's foot",
-    "Diphtheria"
+    "Anthrax",
+    "Tuberculosis",
+    "Smallpox",
+    "Amoebic dysentery"
    ],
-   "answer": 0,
-   "explanation": "Vibrio cholerae bacteria causes Cholera.",
+   "answer": 2,
+   "explanation": "Variola virus causes Smallpox.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00649",
+   "id": "general-science-00642",
    "question": "Who is credited with Electron?",
    "options": [
+    "Charles Babbage",
     "J. J. Thomson",
-    "Karl von Drais",
-    "Wilhelm Roentgen",
-    "Michael Faraday"
+    "James Chadwick",
+    "Ernest Rutherford"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Electron — J. J. Thomson.",
    "topic": "Inventions and Discoveries",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00650",
-   "question": "Ethanol (C2H5OH) is commonly known as which of the following?",
+   "id": "general-science-00643",
+   "question": "Copper sulphate (CuSO4.5H2O) is commonly known as which of the following?",
    "options": [
-    "Alcohol",
-    "Chloroform",
-    "Gypsum",
-    "Common salt"
+    "Alum",
+    "Talc",
+    "Blue vitriol",
+    "Alcohol"
    ],
-   "answer": 0,
-   "explanation": "Ethanol (C2H5OH) is commonly known as Alcohol.",
+   "answer": 2,
+   "explanation": "Copper sulphate (CuSO4.5H2O) is commonly known as Blue vitriol.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00651",
+   "id": "general-science-00644",
    "question": "Which branch of science deals with Eyes?",
    "options": [
-    "Ophthalmology",
-    "Bacteriology",
-    "Biochemistry",
-    "Geology"
+    "Taxonomy",
+    "Mycology",
+    "Cytology",
+    "Ophthalmology"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ophthalmology deals with Eyes.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00652",
-   "question": "Which of the following statements about Milky Way is correct?",
+   "id": "general-science-00645",
+   "question": "Which of the following statements about Venus is correct?",
    "options": [
-    "Smallest planet",
-    "Milky Way",
-    "Comet",
-    "Jupiter"
+    "Second planet from the Sun",
+    "Brightest star in the night sky",
+    "Icy moon of Jupiter with a subsurface ocean",
+    "Icy Solar System body that develops a glowing coma and tail near the Sun"
    ],
-   "answer": 1,
-   "explanation": "Milky Way: Milky Way.",
+   "answer": 0,
+   "explanation": "Venus: Second planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00653",
+   "id": "general-science-00646",
    "question": "Alexander Graham Bell is known for which of the following?",
    "options": [
-    "Telephone",
-    "Centigrade temperature scale",
-    "Discovery of radium and polonium",
-    "Atomic model"
+    "Absolute temperature scale",
+    "Kinetic theory of gases",
+    "Electrodynamics",
+    "Telephone"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Alexander Graham Bell is known for Telephone.",
    "topic": "Scientists",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00654",
-   "question": "What are the pre-monsoon showers in Karnataka called?",
+   "id": "general-science-00647",
+   "question": "In geography and Earth science, which answer matches: What are the pre-monsoon showers in Karnataka called?",
    "options": [
-    "October to November",
     "Cherry blossom showers",
-    "Monsoon",
-    "Venus"
+    "Carbon dioxide",
+    "Magma",
+    "Lava"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "What are the pre-monsoon showers in Karnataka called — Cherry blossom showers.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00655",
+   "id": "general-science-00648",
    "question": "GSAT is associated with which of the following?",
    "options": [
-    "Free online courses platform",
     "Communication satellites of India",
-    "Broadband for all by 2024",
-    "Human spaceflight programme of India"
+    "Solar observation from the Lagrange point L1",
+    "Heritage city development and rejuvenation",
+    "Technology driven urban development"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "GSAT — Communication satellites of India.",
    "topic": "Missions and Programmes",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00656",
+   "id": "general-science-00649",
    "question": "Bandwidth is best described as which of the following?",
    "options": [
-    "Program that maintains and optimises the system",
+    "L1, L2 and L3 are cache levels",
     "Amount of data a connection can carry",
-    "Object oriented programming language",
-    "Network covering a city"
+    "Smallest unit of digital data",
+    "Small file stored by a website in the browser"
    ],
    "answer": 1,
    "explanation": "Bandwidth — Amount of data a connection can carry.",
@@ -9855,27 +9750,27 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00657",
+   "id": "general-science-00650",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Lead - Reduces oxygen carrying capacity of blood",
-    "Lead - Releases heavy metals when dumped improperly",
-    "Lead - Damages the nervous system",
-    "Lead - Raises water temperature and harms aquatic life"
+    "Sulphur dioxide - Fine particles that reach deep into the lungs",
+    "Sulphur dioxide - Causes acid rain",
+    "Sulphur dioxide - Raises water temperature and harms aquatic life",
+    "Sulphur dioxide - Causes eutrophication of water bodies"
    ],
-   "answer": 2,
-   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Sulphur dioxide - Causes acid rain is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00658",
+   "id": "general-science-00651",
    "question": "Which element has the chemical symbol Mo?",
    "options": [
-    "Tellurium",
-    "Indium",
-    "Darmstadtium",
+    "Terbium",
+    "Thallium",
+    "Strontium",
     "Molybdenum"
    ],
    "answer": 3,
@@ -9885,4347 +9780,72 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00659",
-   "question": "Which physical quantity is measured in Second?",
+   "id": "general-science-00652",
+   "question": "Which physical quantity is measured in Volt?",
    "options": [
-    "Time",
-    "Electric charge",
-    "Capacitance",
-    "Catalytic activity"
+    "Viscosity (dynamic)",
+    "Inductance",
+    "Electric potential",
+    "Frequency"
    ],
-   "answer": 0,
-   "explanation": "Second is the SI unit of Time.",
+   "answer": 2,
+   "explanation": "Volt is the SI unit of Electric potential.",
    "topic": "SI Units",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00660",
-   "question": "Stethoscope is used for which of the following purposes?",
+   "id": "general-science-00653",
+   "question": "Radiometer is used for which of the following purposes?",
    "options": [
-    "Plant growth",
-    "Radiant energy",
-    "Heartbeats",
-    "Altitude"
+    "Small electric currents",
+    "Temperature",
+    "High temperature",
+    "Radiant energy"
    ],
-   "answer": 2,
-   "explanation": "Stethoscope measures Heartbeats.",
+   "answer": 3,
+   "explanation": "Radiometer measures Radiant energy.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00661",
-   "question": "Which body part performs the function of Body immunity?",
+   "id": "general-science-00654",
+   "question": "Which body part performs the function of Production of blood cells?",
    "options": [
     "Adrenal gland",
-    "White blood cells",
-    "Cornea",
-    "Pituitary gland"
+    "Bone marrow",
+    "Testes",
+    "Neurons"
    ],
    "answer": 1,
-   "explanation": "Body immunity is performed by the White blood cells.",
+   "explanation": "Production of blood cells is performed by the Bone marrow.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00662",
+   "id": "general-science-00655",
    "question": "Which disease is caused by the deficiency of Vitamin K?",
    "options": [
-    "Pernicious anaemia",
-    "Anaemia",
+    "Scurvy",
     "Excessive bleeding",
-    "Haemolysis of red blood cells"
+    "Paresthesia",
+    "Muscle weakness"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00663",
-   "question": "Fungi causes which of the following diseases?",
-   "options": [
-    "Rabies",
-    "Ringworm",
-    "Mumps",
-    "Anthrax"
-   ],
-   "answer": 1,
-   "explanation": "Fungi causes Ringworm.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00664",
-   "question": "Who is credited with Bicycle?",
-   "options": [
-    "Charles Darwin",
-    "John Logie Baird",
-    "Karl von Drais",
-    "Willis Carrier"
-   ],
-   "answer": 2,
-   "explanation": "Bicycle — Karl von Drais.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00665",
-   "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
-   "options": [
-    "Borax",
-    "Laughing gas",
-    "Slaked lime",
-    "White vitriol"
-   ],
-   "answer": 2,
-   "explanation": "Calcium hydroxide (Ca(OH)2) is commonly known as Slaked lime.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00666",
-   "question": "Which branch of science deals with Bacteria?",
-   "options": [
-    "Meteorology",
-    "Botany",
-    "Bacteriology",
-    "Palaeontology"
-   ],
-   "answer": 2,
-   "explanation": "Bacteriology deals with Bacteria.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00667",
-   "question": "Which of the following statements about Ceres is correct?",
-   "options": [
-    "Ceres",
-    "Venus",
-    "Jupiter",
-    "Andromeda"
-   ],
-   "answer": 0,
-   "explanation": "Ceres: Ceres.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00668",
-   "question": "Anders Celsius is known for which of the following?",
-   "options": [
-    "Nuclear model of the atom",
-    "Heliocentric model of the Solar System",
-    "Centigrade temperature scale",
-    "Ohm's law"
-   ],
-   "answer": 2,
-   "explanation": "Anders Celsius is known for Centigrade temperature scale.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00669",
-   "question": "Which layer of the atmosphere contains the ozone layer?",
-   "options": [
-    "Metamorphic rock",
-    "About 21 per cent",
-    "Hygrometer",
-    "Stratosphere"
-   ],
-   "answer": 3,
-   "explanation": "Which layer of the atmosphere contains the ozone layer — Stratosphere.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00670",
-   "question": "Cartosat is associated with which of the following?",
-   "options": [
-    "Discovery of water molecules on the Moon",
-    "Earth observation satellites for mapping",
-    "Promotion of fitness and sports",
-    "Multi-wavelength space observatory"
-   ],
-   "answer": 1,
-   "explanation": "Cartosat — Earth observation satellites for mapping.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00671",
-   "question": "SQL is best described as which of the following?",
-   "options": [
-    "Network covering a city",
-    "Tool that finds information on the web",
-    "Language used to query databases",
-    "Small file stored by a website in the browser"
-   ],
-   "answer": 2,
-   "explanation": "SQL — Language used to query databases.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00672",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Noise above 85 decibels - Causes hearing loss",
-    "Noise above 85 decibels - Persists in the environment for centuries",
-    "Noise above 85 decibels - Traps heat and causes global warming",
-    "Noise above 85 decibels - Destroy the ozone layer"
-   ],
-   "answer": 0,
-   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00673",
-   "question": "Which element has the chemical symbol Lu?",
-   "options": [
-    "Magnesium",
-    "Lutetium",
-    "Einsteinium",
-    "Carbon"
-   ],
-   "answer": 1,
-   "explanation": "Lu is the symbol of Lutetium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00674",
-   "question": "Which physical quantity is measured in Pascal second?",
-   "options": [
-    "Mass",
-    "Viscosity (dynamic)",
-    "Electrical resistance",
-    "Solid angle"
-   ],
-   "answer": 1,
-   "explanation": "Pascal second is the SI unit of Viscosity (dynamic).",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00675",
-   "question": "Anemometer is used for which of the following purposes?",
-   "options": [
-    "Internal body organs",
-    "Distance travelled",
-    "Wind speed",
-    "Rotational speed"
-   ],
-   "answer": 2,
-   "explanation": "Anemometer measures Wind speed.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00676",
-   "question": "Which body part performs the function of Controls body metabolism?",
-   "options": [
-    "Aorta",
-    "Villi",
-    "Cochlea",
-    "Thyroxine"
-   ],
-   "answer": 3,
-   "explanation": "Controls body metabolism is performed by the Thyroxine.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00677",
-   "question": "Which disease is caused by the deficiency of Magnesium?",
-   "options": [
-    "Tetany",
-    "Tooth decay",
-    "Haemolysis of red blood cells",
-    "Paresthesia"
-   ],
-   "answer": 0,
-   "explanation": "Deficiency of Magnesium causes Tetany.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00678",
-   "question": "Streptococcus pneumoniae bacteria causes which of the following diseases?",
-   "options": [
-    "Sleeping sickness",
-    "Scabies",
-    "Chickenpox",
-    "Pneumonia"
-   ],
-   "answer": 3,
-   "explanation": "Streptococcus pneumoniae bacteria causes Pneumonia.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00679",
-   "question": "Who is credited with Laser?",
-   "options": [
-    "Theodore Maiman",
-    "Charles Darwin",
-    "Ernest Rutherford",
-    "Willis Carrier"
-   ],
-   "answer": 0,
-   "explanation": "Laser — Theodore Maiman.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00680",
-   "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
-   "options": [
-    "Aqua fortis",
-    "Baking powder",
-    "Lime water",
-    "Salt cake"
-   ],
-   "answer": 2,
-   "explanation": "Calcium hydroxide (Ca(OH)2) is commonly known as Lime water.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00681",
-   "question": "Which branch of science deals with Cells?",
-   "options": [
-    "Cytology",
-    "Meteorology",
-    "Gerontology",
-    "Palaeontology"
-   ],
-   "answer": 0,
-   "explanation": "Cytology deals with Cells.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00682",
-   "question": "Which of the following statements about Ganymede is correct?",
-   "options": [
-    "Eighth",
-    "Saturn",
-    "Jupiter",
-    "Uranus"
-   ],
-   "answer": 2,
-   "explanation": "Ganymede: Jupiter.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00683",
-   "question": "Andre Ampere is known for which of the following?",
-   "options": [
-    "Electrodynamics",
-    "Nuclear model of the atom",
-    "ABO blood group system",
-    "Ohm's law"
-   ],
-   "answer": 0,
-   "explanation": "Andre Ampere is known for Electrodynamics.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00684",
-   "question": "What is molten rock that reaches the surface called?",
-   "options": [
-    "Hygrometer",
-    "Loo",
-    "Lava",
-    "Mawsynram"
-   ],
-   "answer": 2,
-   "explanation": "What is molten rock that reaches the surface called — Lava.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00685",
-   "question": "PSLV is associated with which of the following?",
-   "options": [
-    "Green hydrogen production and export hub",
-    "Workhorse polar satellite launch vehicle",
-    "Urban water supply and sewerage improvement",
-    "Global cooperation on solar energy"
-   ],
-   "answer": 1,
-   "explanation": "PSLV — Workhorse polar satellite launch vehicle.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00686",
-   "question": "Cookie is best described as which of the following?",
-   "options": [
-    "Software designed to damage or intrude",
-    "Small file stored by a website in the browser",
-    "High level general purpose programming language",
-    "Software that manages databases"
-   ],
-   "answer": 1,
-   "explanation": "Cookie — Small file stored by a website in the browser.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00687",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Noise above 85 decibels - Causes genetic damage and cancer",
-    "Noise above 85 decibels - Causes hearing loss",
-    "Noise above 85 decibels - Damages the nervous system",
-    "Noise above 85 decibels - Reduces oxygen carrying capacity of blood"
-   ],
-   "answer": 1,
-   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00688",
-   "question": "Which element has the chemical symbol Es?",
-   "options": [
-    "Aluminium",
-    "Helium",
-    "Nickel",
-    "Einsteinium"
-   ],
-   "answer": 3,
-   "explanation": "Es is the symbol of Einsteinium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00689",
-   "question": "Which physical quantity is measured in Katal?",
-   "options": [
-    "Temperature",
-    "Electrical resistance",
-    "Catalytic activity",
-    "Energy"
-   ],
-   "answer": 2,
-   "explanation": "Katal is the SI unit of Catalytic activity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00690",
-   "question": "Thermometer is used for which of the following purposes?",
-   "options": [
-    "One form of energy into another",
-    "Blood pressure",
-    "Temperature",
-    "Atmospheric pressure"
-   ],
-   "answer": 2,
-   "explanation": "Thermometer measures Temperature.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00691",
-   "question": "Which body part performs the function of Absorption of digested food?",
-   "options": [
-    "Nephrons",
-    "Spleen",
-    "Small intestine",
-    "Kidneys"
-   ],
-   "answer": 2,
-   "explanation": "Absorption of digested food is performed by the Small intestine.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00692",
-   "question": "Which disease is caused by the deficiency of Vitamin B3?",
-   "options": [
-    "Night blindness",
-    "Anaemia",
-    "Pellagra",
-    "Tetany"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00693",
-   "question": "Mycobacterium leprae bacteria causes which of the following diseases?",
-   "options": [
-    "Hepatitis A",
-    "Whooping cough",
-    "Leprosy",
-    "Typhoid"
-   ],
-   "answer": 2,
-   "explanation": "Mycobacterium leprae bacteria causes Leprosy.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00694",
-   "question": "Who is credited with Proton?",
-   "options": [
-    "Edward Jenner",
-    "Gregor Mendel",
-    "Ernest Rutherford",
-    "Rudolf Diesel"
-   ],
-   "answer": 2,
-   "explanation": "Proton — Ernest Rutherford.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00695",
-   "question": "Sodium bicarbonate (NaHCO3) is commonly known as which of the following?",
-   "options": [
-    "Spirit of salt",
-    "Quick lime",
-    "Baking soda",
-    "Common salt"
-   ],
-   "answer": 2,
-   "explanation": "Sodium bicarbonate (NaHCO3) is commonly known as Baking soda.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00696",
-   "question": "Which branch of science deals with Ageing?",
-   "options": [
-    "Electromagnetism",
-    "Seismology",
-    "Gerontology",
-    "Pisciculture"
-   ],
-   "answer": 2,
-   "explanation": "Gerontology deals with Ageing.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00697",
-   "question": "Which of the following statements about Mercury is correct?",
-   "options": [
-    "Hottest planet",
-    "Milky Way",
-    "Mercury",
-    "Andromeda"
-   ],
-   "answer": 2,
-   "explanation": "Mercury: Mercury.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00698",
-   "question": "Karl Landsteiner is known for which of the following?",
-   "options": [
-    "Indian space programme",
-    "Father of modern chemistry",
-    "ABO blood group system",
-    "Genetic code"
-   ],
-   "answer": 2,
-   "explanation": "Karl Landsteiner is known for ABO blood group system.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00699",
-   "question": "Which wind is responsible for rainfall in the Indian summer?",
-   "options": [
-    "Igneous rock",
-    "Jupiter",
-    "Norwester (Kal Baisakhi)",
-    "South-west monsoon"
-   ],
-   "answer": 3,
-   "explanation": "Which wind is responsible for rainfall in the Indian summer — South-west monsoon.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00700",
-   "question": "Swachh Survekshan is associated with which of the following?",
-   "options": [
-    "Green hydrogen production and export hub",
-    "Cleanliness ranking of Indian cities",
-    "Regional satellite navigation system",
-    "Clean cooking fuel for poor households"
-   ],
-   "answer": 1,
-   "explanation": "Swachh Survekshan — Cleanliness ranking of Indian cities.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00701",
-   "question": "Algorithm is best described as which of the following?",
-   "options": [
-    "Output device that produces hard copies",
-    "Standard code for representing characters",
-    "Network covering a wide area",
-    "Step by step method to solve a problem"
-   ],
-   "answer": 3,
-   "explanation": "Algorithm — Step by step method to solve a problem.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00702",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Plastic waste - Causes skin lesions and cancer in groundwater",
-    "Plastic waste - Cause algal blooms in water",
-    "Plastic waste - Causes hearing loss",
-    "Plastic waste - Persists in the environment for centuries"
-   ],
-   "answer": 3,
-   "explanation": "Only Plastic waste - Persists in the environment for centuries is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00703",
-   "question": "Which element has the chemical symbol Rb?",
-   "options": [
-    "Thallium",
-    "Lithium",
-    "Rubidium",
-    "Tantalum"
-   ],
-   "answer": 2,
-   "explanation": "Rb is the symbol of Rubidium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00704",
-   "question": "Which physical quantity is measured in Mole?",
-   "options": [
-    "Plane angle",
-    "Magnetic flux",
-    "Amount of substance",
-    "Solid angle"
-   ],
-   "answer": 2,
-   "explanation": "Mole is the SI unit of Amount of substance.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00705",
-   "question": "Seismograph is used for which of the following purposes?",
-   "options": [
-    "High temperature",
-    "Turbidity of liquid",
-    "Objects above obstacles",
-    "Earthquakes"
-   ],
-   "answer": 3,
-   "explanation": "Seismograph measures Earthquakes.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00706",
-   "question": "Which body part performs the function of Transport of nutrients?",
-   "options": [
-    "Brain",
-    "Villi",
-    "Tongue",
-    "Plasma"
-   ],
-   "answer": 3,
-   "explanation": "Transport of nutrients is performed by the Plasma.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00707",
-   "question": "Which disease is caused by the deficiency of Copper?",
-   "options": [
-    "Anaemia and bone disorders",
-    "Xerophthalmia",
-    "Megaloblastic anaemia",
-    "Muscle weakness"
-   ],
-   "answer": 0,
-   "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00708",
-   "question": "Fungi causes which of the following diseases?",
-   "options": [
-    "Cholera",
-    "Scabies",
-    "Smallpox",
-    "Athlete's foot"
-   ],
-   "answer": 3,
-   "explanation": "Fungi causes Athlete's foot.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00709",
-   "question": "Who is credited with Hydrogen?",
-   "options": [
-    "Guglielmo Marconi",
-    "Rene Laennec",
-    "Michael Faraday",
-    "Henry Cavendish"
-   ],
-   "answer": 3,
-   "explanation": "Hydrogen — Henry Cavendish.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00710",
-   "question": "Calcium sulphate hemihydrate (CaSO4.1/2H2O) is commonly known as which of the following?",
-   "options": [
-    "Alum",
-    "Butter of zinc",
-    "Green vitriol",
-    "Plaster of Paris"
-   ],
-   "answer": 3,
-   "explanation": "Calcium sulphate hemihydrate (CaSO4.1/2H2O) is commonly known as Plaster of Paris.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00711",
-   "question": "Which branch of science deals with Atomic nuclei?",
-   "options": [
-    "Zoology",
-    "Mechanics",
-    "Geology",
-    "Nuclear physics"
-   ],
-   "answer": 3,
-   "explanation": "Nuclear physics deals with Atomic nuclei.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00712",
-   "question": "Which of the following statements about Sirius is correct?",
-   "options": [
-    "Comet",
-    "Aurora",
-    "Sirius",
-    "Halley's Comet"
-   ],
-   "answer": 2,
-   "explanation": "Sirius: Sirius.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00713",
-   "question": "A. P. J. Abdul Kalam is known for which of the following?",
-   "options": [
-    "Laws of planetary motion",
-    "Indian nuclear programme",
-    "Atomic model",
-    "Missile and space launch technology"
-   ],
-   "answer": 3,
-   "explanation": "A. P. J. Abdul Kalam is known for Missile and space launch technology.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00714",
-   "question": "How many planets are there in the Solar System?",
-   "options": [
-    "Eight",
-    "Richter scale",
-    "Norwester (Kal Baisakhi)",
-    "From the sea to the land"
-   ],
-   "answer": 0,
-   "explanation": "How many planets are there in the Solar System — Eight.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00715",
-   "question": "INSAT is associated with which of the following?",
-   "options": [
-    "Free online courses platform",
-    "Communication and weather satellites",
-    "Radar imaging satellites for all-weather observation",
-    "X-ray polarimetry studies of black holes"
-   ],
-   "answer": 1,
-   "explanation": "INSAT — Communication and weather satellites.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00716",
-   "question": "Trojan horse is best described as which of the following?",
-   "options": [
-    "Input device that captures video",
-    "Number system with base sixteen",
-    "L1, L2 and L3 are cache levels",
-    "Malicious program disguised as useful software"
-   ],
-   "answer": 3,
-   "explanation": "Trojan horse — Malicious program disguised as useful software.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00717",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Plastic waste - Cause algal blooms in water",
-    "Plastic waste - Fine particles that reach deep into the lungs",
-    "Plastic waste - Causes genetic damage and cancer",
-    "Plastic waste - Persists in the environment for centuries"
-   ],
-   "answer": 3,
-   "explanation": "Only Plastic waste - Persists in the environment for centuries is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00718",
-   "question": "Which element has the chemical symbol Sm?",
-   "options": [
-    "Samarium",
-    "Copernicium",
-    "Europium",
-    "Actinium"
-   ],
-   "answer": 0,
-   "explanation": "Sm is the symbol of Samarium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00719",
-   "question": "Which physical quantity is measured in Kelvin?",
-   "options": [
-    "Frequency",
-    "Viscosity (dynamic)",
-    "Temperature",
-    "Plane angle"
-   ],
-   "answer": 2,
-   "explanation": "Kelvin is the SI unit of Temperature.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00720",
-   "question": "Hygroscope is used for which of the following purposes?",
-   "options": [
-    "Multiple physiological responses",
-    "Objects above obstacles",
-    "Humidity",
-    "Depth of the sea"
-   ],
-   "answer": 2,
-   "explanation": "Hygroscope measures Humidity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00721",
-   "question": "Which body part performs the function of Clotting of blood?",
-   "options": [
-    "Pituitary gland",
-    "Platelets",
-    "Villi",
-    "Ovaries"
-   ],
-   "answer": 1,
-   "explanation": "Clotting of blood is performed by the Platelets.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00722",
-   "question": "Which disease is caused by the deficiency of Vitamin A?",
-   "options": [
-    "Xerophthalmia",
-    "Rickets in children",
-    "Night blindness",
-    "Muscle weakness"
-   ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin A causes Xerophthalmia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00723",
-   "question": "Entamoeba histolytica causes which of the following diseases?",
-   "options": [
-    "Anthrax",
-    "Amoebic dysentery",
-    "Scabies",
-    "Syphilis"
-   ],
-   "answer": 1,
-   "explanation": "Entamoeba histolytica causes Amoebic dysentery.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00724",
-   "question": "Who is credited with Periodic table?",
-   "options": [
-    "Dmitri Mendeleev",
-    "Willis Carrier",
-    "Gregor Mendel",
-    "James Watt"
-   ],
-   "answer": 0,
-   "explanation": "Periodic table — Dmitri Mendeleev.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00725",
-   "question": "Acetic acid (CH3COOH) is commonly known as which of the following?",
-   "options": [
-    "Talc",
-    "Green vitriol",
-    "Vinegar",
-    "Nitre / saltpetre"
-   ],
-   "answer": 2,
-   "explanation": "Acetic acid (CH3COOH) is commonly known as Vinegar.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00726",
-   "question": "Which branch of science deals with Skin?",
-   "options": [
-    "Dermatology",
-    "Palaeontology",
-    "Seismology",
-    "Anatomy"
-   ],
-   "answer": 0,
-   "explanation": "Dermatology deals with Skin.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00727",
-   "question": "Which of the following statements about Meteorite is correct?",
-   "options": [
-    "Jupiter",
-    "First",
-    "Saturn",
-    "Meteorite"
-   ],
-   "answer": 3,
-   "explanation": "Meteorite: Meteorite.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00728",
-   "question": "Thomas Edison is known for which of the following?",
-   "options": [
-    "Phonograph and practical electric bulb",
-    "Ohm's law",
-    "Father of modern chemistry",
-    "Theory of evolution"
-   ],
-   "answer": 0,
-   "explanation": "Thomas Edison is known for Phonograph and practical electric bulb.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00729",
-   "question": "Which place in India receives the lowest rainfall?",
-   "options": [
-    "October to December",
-    "Tropical monsoon climate",
-    "Jaisalmer",
-    "Nitrogen"
-   ],
-   "answer": 2,
-   "explanation": "Which place in India receives the lowest rainfall — Jaisalmer.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00730",
-   "question": "Digital India Programme is associated with which of the following?",
-   "options": [
-    "Delivery of services through digital platforms",
-    "Conservation of river and marine dolphins",
-    "Soft landing near the lunar south pole",
-    "Urban water supply and sewerage improvement"
-   ],
-   "answer": 0,
-   "explanation": "Digital India Programme — Delivery of services through digital platforms.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00731",
-   "question": "Multiprocessing is best described as which of the following?",
-   "options": [
-    "Output device that produces hard copies",
-    "Portable USB flash storage device",
-    "Using more than one processor at a time",
-    "Informal description of a program"
-   ],
-   "answer": 2,
-   "explanation": "Multiprocessing — Using more than one processor at a time.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00732",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Chlorofluorocarbons - Potent greenhouse gas from livestock and paddy fields",
-    "Chlorofluorocarbons - Damage marine life and coastlines",
-    "Chlorofluorocarbons - Causes hearing loss",
-    "Chlorofluorocarbons - Destroy the ozone layer"
-   ],
-   "answer": 3,
-   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00733",
-   "question": "Which element has the chemical symbol Be?",
-   "options": [
-    "Erbium",
-    "Promethium",
-    "Beryllium",
-    "Lawrencium"
-   ],
-   "answer": 2,
-   "explanation": "Be is the symbol of Beryllium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00734",
-   "question": "Which physical quantity is measured in Steradian?",
-   "options": [
-    "Solid angle",
-    "Illuminance",
-    "Electrical conductance",
-    "Magnetic flux"
-   ],
-   "answer": 0,
-   "explanation": "Steradian is the SI unit of Solid angle.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00735",
-   "question": "Kymograph is used for which of the following purposes?",
-   "options": [
-    "Water absorption by plants",
-    "Internal body organs",
-    "Blood pressure variations",
-    "Rotational speed"
-   ],
-   "answer": 2,
-   "explanation": "Kymograph measures Blood pressure variations.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00736",
-   "question": "Which body part performs the function of Increase surface area for absorption?",
-   "options": [
-    "Kidneys",
-    "Heart",
-    "Ovaries",
-    "Villi"
-   ],
-   "answer": 3,
-   "explanation": "Increase surface area for absorption is performed by the Villi.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00737",
-   "question": "Which disease is caused by the deficiency of Vitamin B6?",
-   "options": [
-    "Anaemia",
-    "Dehydration",
-    "Scurvy",
-    "Rickets"
-   ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00738",
-   "question": "Sarcoptes scabiei mite causes which of the following diseases?",
-   "options": [
-    "Typhoid",
-    "Malaria",
-    "Syphilis",
-    "Scabies"
-   ],
-   "answer": 3,
-   "explanation": "Sarcoptes scabiei mite causes Scabies.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00739",
-   "question": "Who is credited with Jet engine?",
-   "options": [
-    "Johannes Kepler",
-    "Dmitri Mendeleev",
-    "Frank Whittle",
-    "Wright Brothers"
-   ],
-   "answer": 2,
-   "explanation": "Jet engine — Frank Whittle.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00740",
-   "question": "Aqueous formaldehyde (HCHO) is commonly known as which of the following?",
-   "options": [
-    "TNT",
-    "Aqua fortis",
-    "Formalin",
-    "Salt cake"
-   ],
-   "answer": 2,
-   "explanation": "Aqueous formaldehyde (HCHO) is commonly known as Formalin.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00741",
-   "question": "Which branch of science deals with Garden cultivation?",
-   "options": [
-    "Herpetology",
-    "Dermatology",
-    "Horticulture",
-    "Physics"
-   ],
-   "answer": 2,
-   "explanation": "Horticulture deals with Garden cultivation.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00742",
-   "question": "Which of the following statements about Saturn is correct?",
-   "options": [
-    "Uranus",
-    "Saturn",
-    "Fourth",
-    "Ceres"
-   ],
-   "answer": 1,
-   "explanation": "Saturn: Saturn.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00743",
-   "question": "Srinivasa Ramanujan is known for which of the following?",
-   "options": [
-    "Charles's law of gases",
-    "Phonograph and practical electric bulb",
-    "Number theory",
-    "Laws of motion and gravitation"
-   ],
-   "answer": 2,
-   "explanation": "Srinivasa Ramanujan is known for Number theory.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00744",
-   "question": "Which layer of the Earth is responsible for its magnetic field?",
-   "options": [
-    "Outer core",
-    "Richter scale",
-    "Aluminium",
-    "Cherry blossom showers"
-   ],
-   "answer": 0,
-   "explanation": "Which layer of the Earth is responsible for its magnetic field — Outer core.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00745",
-   "question": "MeghRaj is associated with which of the following?",
-   "options": [
-    "Instant bank to bank payments system",
-    "Cloud computing initiative of the government",
-    "Conservation of elephants and corridors",
-    "Communication and weather satellites"
-   ],
-   "answer": 1,
-   "explanation": "MeghRaj — Cloud computing initiative of the government.",
-   "topic": "Missions and Programmes",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00746",
-   "question": "Domain name is best described as which of the following?",
-   "options": [
-    "Interface that accepts typed commands",
-    "Human readable name of a website",
-    "Software used to view web pages",
-    "Input device used for typing"
-   ],
-   "answer": 1,
-   "explanation": "Domain name — Human readable name of a website.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00747",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Chlorofluorocarbons - Damages the nervous system",
-    "Chlorofluorocarbons - Destroy the ozone layer",
-    "Chlorofluorocarbons - Persists in the environment for centuries",
-    "Chlorofluorocarbons - Damage marine life and coastlines"
-   ],
-   "answer": 1,
-   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00748",
-   "question": "Which element has the chemical symbol Ta?",
-   "options": [
-    "Calcium",
-    "Hafnium",
-    "Tantalum",
-    "Phosphorus"
-   ],
-   "answer": 2,
-   "explanation": "Ta is the symbol of Tantalum.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00749",
-   "question": "Which physical quantity is measured in Reciprocal metre?",
-   "options": [
-    "Wave number",
-    "Entropy",
-    "Luminous flux",
-    "Capacitance"
-   ],
-   "answer": 0,
-   "explanation": "Reciprocal metre is the SI unit of Wave number.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00750",
-   "question": "Electrocardiogram machine is used for which of the following purposes?",
-   "options": [
-    "Heart electrical activity",
-    "Properties of light",
-    "Hearing sensitivity",
-    "Earthquakes"
-   ],
-   "answer": 0,
-   "explanation": "Electrocardiogram machine measures Heart electrical activity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00751",
-   "question": "Which body part performs the function of Transport of oxygen?",
-   "options": [
-    "Aorta",
-    "Red blood cells",
-    "Neurons",
-    "Brain"
-   ],
-   "answer": 1,
-   "explanation": "Transport of oxygen is performed by the Red blood cells.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00752",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin C - Pernicious anaemia",
-    "Vitamin C - Ariboflavinosis",
-    "Vitamin C - Scurvy",
-    "Vitamin C - Anaemia"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin C - Scurvy is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00753",
-   "question": "Wuchereria bancrofti causes which of the following diseases?",
-   "options": [
-    "Sleeping sickness",
-    "Filariasis",
-    "Hepatitis B",
-    "Cholera"
-   ],
-   "answer": 1,
-   "explanation": "Wuchereria bancrofti causes Filariasis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00754",
-   "question": "Who is credited with Atom (nuclear model)?",
-   "options": [
-    "Charles Darwin",
-    "Frank Whittle",
-    "Niels Bohr",
-    "Daniel Rutherford"
-   ],
-   "answer": 2,
-   "explanation": "Atom (nuclear model) — Niels Bohr.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00755",
-   "question": "Phenol (C6H5OH) is commonly known as which of the following?",
-   "options": [
-    "Carbolic acid",
-    "Dry ice",
-    "Milk of magnesia",
-    "Plaster of Paris"
-   ],
-   "answer": 0,
-   "explanation": "Phenol (C6H5OH) is commonly known as Carbolic acid.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00756",
-   "question": "Which branch of science deals with Drugs and medicines?",
-   "options": [
-    "Meteorology",
-    "Horticulture",
-    "Pharmacology",
-    "Philately"
-   ],
-   "answer": 2,
-   "explanation": "Pharmacology deals with Drugs and medicines.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00757",
-   "question": "Which of the following statements about Mercury is correct?",
-   "options": [
-    "Eighth",
-    "Halley's Comet",
-    "Smallest planet",
-    "Mars"
-   ],
-   "answer": 2,
-   "explanation": "Mercury: Smallest planet.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00758",
-   "question": "Watson and Crick is known for which of the following?",
-   "options": [
-    "Nuclear model of the atom",
-    "Number theory",
-    "Double helix structure of DNA",
-    "Statistics and Indian planning"
-   ],
-   "answer": 2,
-   "explanation": "Watson and Crick is known for Double helix structure of DNA.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00759",
-   "question": "What is the point of origin of an earthquake called?",
-   "options": [
-    "Troposphere",
-    "Focus",
-    "Talc",
-    "October to December"
-   ],
-   "answer": 1,
-   "explanation": "What is the point of origin of an earthquake called — Focus.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00760",
-   "question": "Which mission is described as: Adoption of electric vehicles?",
-   "options": [
-    "Khelo India",
-    "National Digital Library",
-    "National Electric Mobility Mission",
-    "National Action Plan on Climate Change"
-   ],
-   "answer": 2,
-   "explanation": "Adoption of electric vehicles describes National Electric Mobility Mission.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00761",
-   "question": "GUI is best described as which of the following?",
-   "options": [
-    "Processor that handles graphics and images",
-    "Restarting a computer",
-    "Software designed to damage or intrude",
-    "Interface that uses icons and windows"
-   ],
-   "answer": 3,
-   "explanation": "GUI — Interface that uses icons and windows.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00762",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Nitrogen oxides - Potent greenhouse gas from livestock and paddy fields",
-    "Nitrogen oxides - Traps heat and causes global warming",
-    "Nitrogen oxides - Cause acid rain and smog",
-    "Nitrogen oxides - Causes eutrophication of water bodies"
-   ],
-   "answer": 2,
-   "explanation": "Only Nitrogen oxides - Cause acid rain and smog is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00763",
-   "question": "Which element has the chemical symbol Cr?",
-   "options": [
-    "Thorium",
-    "Chromium",
-    "Europium",
-    "Uranium"
-   ],
-   "answer": 1,
-   "explanation": "Cr is the symbol of Chromium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00764",
-   "question": "Which physical quantity is measured in Gray?",
-   "options": [
-    "Temperature",
-    "Electrical resistance",
-    "Illuminance",
-    "Absorbed dose"
-   ],
-   "answer": 3,
-   "explanation": "Gray is the SI unit of Absorbed dose.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00765",
-   "question": "Odometer and Speedometer is used for which of the following purposes?",
-   "options": [
-    "Wind speed",
-    "Speed and distance",
-    "Humidity",
-    "Ionising radiation"
-   ],
-   "answer": 1,
-   "explanation": "Odometer and Speedometer measures Speed and distance.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00766",
-   "question": "Which body part performs the function of Controls blood sugar?",
-   "options": [
-    "Aorta",
-    "Insulin",
-    "Spleen",
-    "Red blood cells"
-   ],
-   "answer": 1,
-   "explanation": "Controls blood sugar is performed by the Insulin.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00767",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin C - Rickets",
-    "Vitamin C - Anaemia",
-    "Vitamin C - Scurvy",
-    "Vitamin C - Xerophthalmia"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin C - Scurvy is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00768",
-   "question": "Neisseria meningitidis bacteria causes which of the following diseases?",
-   "options": [
-    "Sleeping sickness",
-    "Meningitis",
-    "Whooping cough",
-    "Filariasis"
-   ],
-   "answer": 1,
-   "explanation": "Neisseria meningitidis bacteria causes Meningitis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00769",
-   "question": "Who is credited with Penicillin?",
-   "options": [
-    "Max Planck",
-    "William Harvey",
-    "Daniel Rutherford",
-    "Alexander Fleming"
-   ],
-   "answer": 3,
-   "explanation": "Penicillin — Alexander Fleming.",
-   "topic": "Inventions and Discoveries",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00770",
-   "question": "Silicon dioxide (SiO2) is commonly known as which of the following?",
-   "options": [
-    "Lime water",
-    "Quartz",
-    "Vinegar",
-    "Magnesia"
-   ],
-   "answer": 1,
-   "explanation": "Silicon dioxide (SiO2) is commonly known as Quartz.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00771",
-   "question": "Which branch of science deals with Diseases?",
-   "options": [
-    "Radiology",
-    "Oceanography",
-    "Philately",
-    "Pathology"
-   ],
-   "answer": 3,
-   "explanation": "Pathology deals with Diseases.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00772",
-   "question": "Which of the following statements about Supernova is correct?",
-   "options": [
-    "Mercury",
-    "Supernova",
-    "Halley's Comet",
-    "Earth"
-   ],
-   "answer": 1,
-   "explanation": "Supernova: Supernova.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00773",
-   "question": "Louis Pasteur is known for which of the following?",
-   "options": [
-    "Synthesis of nucleic acids",
-    "Periodic table of elements",
-    "Statistics and Indian planning",
-    "Germ theory and pasteurisation"
-   ],
-   "answer": 3,
-   "explanation": "Louis Pasteur is known for Germ theory and pasteurisation.",
-   "topic": "Scientists",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00774",
-   "question": "What is molten rock below the Earth's surface called?",
-   "options": [
-    "Magma",
-    "Ionosphere",
-    "Troposphere",
-    "Mawsynram"
-   ],
-   "answer": 0,
-   "explanation": "What is molten rock below the Earth's surface called — Magma.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00775",
-   "question": "Which mission is described as: Cleanliness ranking of Indian cities?",
-   "options": [
-    "Smart Cities Mission",
-    "Unified Payments Interface",
-    "Swachh Survekshan",
-    "Cartosat"
-   ],
-   "answer": 2,
-   "explanation": "Cleanliness ranking of Indian cities describes Swachh Survekshan.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00776",
-   "question": "Bluetooth is best described as which of the following?",
-   "options": [
-    "Short range wireless technology",
-    "Input device that captures video",
-    "Language used to style web pages",
-    "Language used to query databases"
-   ],
-   "answer": 0,
-   "explanation": "Bluetooth — Short range wireless technology.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00777",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Nitrogen oxides - Causes eutrophication of water bodies",
-    "Nitrogen oxides - Traps heat and causes global warming",
-    "Nitrogen oxides - Cause acid rain and smog",
-    "Nitrogen oxides - Damage marine life and coastlines"
-   ],
-   "answer": 2,
-   "explanation": "Only Nitrogen oxides - Cause acid rain and smog is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00778",
-   "question": "Which element has the chemical symbol Ac?",
-   "options": [
-    "Actinium",
-    "Cadmium",
-    "Rhodium",
-    "Rutherfordium"
-   ],
-   "answer": 0,
-   "explanation": "Ac is the symbol of Actinium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00779",
-   "question": "Which physical quantity is measured in Hertz?",
-   "options": [
-    "Electric current",
-    "Frequency",
-    "Power",
-    "Magnetic flux density"
-   ],
-   "answer": 1,
-   "explanation": "Hertz is the SI unit of Frequency.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00780",
-   "question": "Chronometer is used for which of the following purposes?",
-   "options": [
-    "Time accurately",
-    "Ionising radiation",
-    "One form of energy into another",
-    "Gas pressure"
-   ],
-   "answer": 0,
-   "explanation": "Chronometer measures Time accurately.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00781",
-   "question": "Which body part performs the function of Hearing in the ear?",
-   "options": [
-    "Cochlea",
-    "Red blood cells",
-    "Nephrons",
-    "Retina"
-   ],
-   "answer": 0,
-   "explanation": "Hearing in the ear is performed by the Cochlea.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00782",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin E - Dermatitis",
-    "Vitamin E - Haemolysis of red blood cells",
-    "Vitamin E - Rickets",
-    "Vitamin E - Anaemia and bone disorders"
-   ],
-   "answer": 1,
-   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00783",
-   "question": "Varicella zoster virus causes which of the following diseases?",
-   "options": [
-    "Chickenpox",
-    "Filariasis",
-    "Hepatitis A",
-    "Measles"
-   ],
-   "answer": 0,
-   "explanation": "Varicella zoster virus causes Chickenpox.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00784",
-   "question": "Galileo Galilei is associated with which of the following?",
-   "options": [
-    "Telescope (astronomical use)",
-    "Computer (analytical engine)",
-    "Vaccination against smallpox",
-    "DNA double helix structure"
-   ],
-   "answer": 0,
-   "explanation": "Galileo Galilei is associated with Telescope (astronomical use).",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00785",
-   "question": "Deuterium oxide (D2O) is commonly known as which of the following?",
-   "options": [
-    "Heavy water",
-    "Magnesia",
-    "Spirit of salt",
-    "Caustic potash"
-   ],
-   "answer": 0,
-   "explanation": "Deuterium oxide (D2O) is commonly known as Heavy water.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00786",
-   "question": "Ichthyology is the study of which of the following?",
-   "options": [
-    "Fishes",
-    "Nervous system",
-    "Organisms and their environment",
-    "Sound"
-   ],
-   "answer": 0,
-   "explanation": "Ichthyology is the study of Fishes.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00787",
-   "question": "Which of the following statements about Astronomical unit is correct?",
-   "options": [
-    "Astronomical unit",
-    "Mars",
-    "Smallest planet",
-    "Supernova"
-   ],
-   "answer": 0,
-   "explanation": "Astronomical unit: Astronomical unit.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00788",
-   "question": "Which scientist is associated with Boyle's law of gases?",
-   "options": [
-    "Robert Boyle",
-    "James Watt",
-    "Robert Koch",
-    "S. N. Bose"
-   ],
-   "answer": 0,
-   "explanation": "Boyle's law of gases is associated with Robert Boyle.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00789",
-   "question": "Which planet is nearest to the Earth?",
-   "options": [
-    "Venus",
-    "Jaisalmer",
-    "Carbon dioxide",
-    "Sedimentary rock"
-   ],
-   "answer": 0,
-   "explanation": "Which planet is nearest to the Earth — Venus.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00790",
-   "question": "Which mission is described as: Heritage city development and rejuvenation?",
-   "options": [
-    "Project Elephant",
-    "HRIDAY",
-    "National Digital Library",
-    "Project Dolphin"
-   ],
-   "answer": 1,
-   "explanation": "Heritage city development and rejuvenation describes HRIDAY.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00791",
-   "question": "Ransomware is best described as which of the following?",
-   "options": [
-    "Network covering a wide area",
-    "Malware that locks files and demands payment",
-    "Language used to query databases",
-    "Devices that work as soon as they are connected"
-   ],
-   "answer": 1,
-   "explanation": "Ransomware — Malware that locks files and demands payment.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00792",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Mercury - Causes genetic damage and cancer",
-    "Mercury - Causes eutrophication of water bodies",
-    "Mercury - Persists in the environment for centuries",
-    "Mercury - Bioaccumulates and damages the brain"
-   ],
-   "answer": 3,
-   "explanation": "Only Mercury - Bioaccumulates and damages the brain is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00793",
-   "question": "Which element has the chemical symbol Ts?",
-   "options": [
-    "Chlorine",
-    "Dubnium",
-    "Gold",
-    "Tennessine"
-   ],
-   "answer": 3,
-   "explanation": "Ts is the symbol of Tennessine.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00794",
-   "question": "Which physical quantity is measured in Candela?",
-   "options": [
-    "Electric current",
-    "Temperature",
-    "Pressure",
-    "Luminous intensity"
-   ],
-   "answer": 3,
-   "explanation": "Candela is the SI unit of Luminous intensity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00795",
-   "question": "Odometer is used for which of the following purposes?",
-   "options": [
-    "Heart electrical activity",
-    "Distant objects",
-    "Distance travelled",
-    "Electric current"
-   ],
-   "answer": 2,
-   "explanation": "Odometer measures Distance travelled.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00796",
-   "question": "Which body part performs the function of Absorption of water?",
-   "options": [
-    "Heart",
-    "Small intestine",
-    "Testes",
-    "Large intestine"
-   ],
-   "answer": 3,
-   "explanation": "Absorption of water is performed by the Large intestine.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00797",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin E - Megaloblastic anaemia",
-    "Vitamin E - Haemolysis of red blood cells",
-    "Vitamin E - Pellagra",
-    "Vitamin E - Growth retardation"
-   ],
-   "answer": 1,
-   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00798",
-   "question": "Clostridium tetani bacteria causes which of the following diseases?",
-   "options": [
-    "Malaria",
-    "Leprosy",
-    "Gonorrhoea",
-    "Tetanus"
-   ],
-   "answer": 3,
-   "explanation": "Clostridium tetani bacteria causes Tetanus.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00799",
-   "question": "Michael Faraday is associated with which of the following?",
-   "options": [
-    "Penicillin",
-    "Law of heredity",
-    "Bicycle",
-    "Electric generator"
-   ],
-   "answer": 3,
-   "explanation": "Michael Faraday is associated with Electric generator.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00800",
-   "question": "Sodium bicarbonate and tartaric acid is commonly known as which of the following?",
-   "options": [
-    "Carbolic acid",
-    "Blue vitriol",
-    "Baking powder",
-    "Gypsum"
-   ],
-   "answer": 2,
-   "explanation": "Sodium bicarbonate and tartaric acid is commonly known as Baking powder.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00801",
-   "question": "Sericulture is the study of which of the following?",
-   "options": [
-    "Diseases",
-    "Earthquakes",
-    "Bacteria",
-    "Silk production"
-   ],
-   "answer": 3,
-   "explanation": "Sericulture is the study of Silk production.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00802",
-   "question": "Which of the following statements about Mercury is correct?",
-   "options": [
-    "Eighth",
-    "Smallest planet",
-    "Andromeda",
-    "Mercury"
-   ],
-   "answer": 3,
-   "explanation": "Mercury: Mercury.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00803",
-   "question": "Which scientist is associated with Ornithology in India?",
-   "options": [
-    "Louis Pasteur",
-    "Antoine Lavoisier",
-    "Anders Celsius",
-    "Salim Ali"
-   ],
-   "answer": 3,
-   "explanation": "Ornithology in India is associated with Salim Ali.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00804",
-   "question": "Which is the thinnest layer of the Earth?",
-   "options": [
-    "Norwester (Kal Baisakhi)",
-    "Loo",
-    "From the sea to the land",
-    "Crust"
-   ],
-   "answer": 3,
-   "explanation": "Which is the thinnest layer of the Earth — Crust.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00805",
-   "question": "Which mission is described as: Reintroduction of cheetahs in India?",
-   "options": [
-    "Project Elephant",
-    "Project Cheetah",
-    "Smart Cities Mission",
-    "XPoSat"
-   ],
-   "answer": 1,
-   "explanation": "Reintroduction of cheetahs in India describes Project Cheetah.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00806",
-   "question": "Multitasking is best described as which of the following?",
-   "options": [
-    "Object oriented programming language",
-    "Program that converts assembly language to machine code",
-    "Running several tasks at the same time",
-    "Protocol for retrieving email"
-   ],
-   "answer": 2,
-   "explanation": "Multitasking — Running several tasks at the same time.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00807",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Mercury - Air pollution with fine particulate matter",
-    "Mercury - Raises water temperature and harms aquatic life",
-    "Mercury - Causes eutrophication of water bodies",
-    "Mercury - Bioaccumulates and damages the brain"
-   ],
-   "answer": 3,
-   "explanation": "Only Mercury - Bioaccumulates and damages the brain is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00808",
-   "question": "Which element has the chemical symbol Po?",
-   "options": [
-    "Calcium",
-    "Polonium",
-    "Zirconium",
-    "Niobium"
-   ],
-   "answer": 1,
-   "explanation": "Po is the symbol of Polonium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00809",
-   "question": "Which physical quantity is measured in Becquerel?",
-   "options": [
-    "Force",
-    "Luminous intensity",
-    "Viscosity (dynamic)",
-    "Radioactivity"
-   ],
-   "answer": 3,
-   "explanation": "Becquerel is the SI unit of Radioactivity.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00810",
-   "question": "Potometer is used for which of the following purposes?",
-   "options": [
-    "Gas pressure",
-    "Electric current",
-    "Speed of a vehicle",
-    "Water absorption by plants"
-   ],
-   "answer": 3,
-   "explanation": "Potometer measures Water absorption by plants.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00811",
-   "question": "Which body part performs the function of Digestion of food?",
-   "options": [
-    "Liver",
-    "Stomach",
-    "Spleen",
-    "Vena cava"
-   ],
-   "answer": 1,
-   "explanation": "Digestion of food is performed by the Stomach.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00812",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Iron - Rickets",
-    "Iron - Anaemia",
-    "Iron - Rickets in children",
-    "Iron - Tooth decay"
-   ],
-   "answer": 1,
-   "explanation": "Only Iron - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00813",
-   "question": "Mycobacterium tuberculosis bacteria causes which of the following diseases?",
-   "options": [
-    "Chikungunya",
-    "Tuberculosis",
-    "Whooping cough",
-    "Yellow fever"
-   ],
-   "answer": 1,
-   "explanation": "Mycobacterium tuberculosis bacteria causes Tuberculosis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00814",
-   "question": "Marie Curie is associated with which of the following?",
-   "options": [
-    "Circulation of blood",
-    "Oxygen",
-    "Radium",
-    "Polio vaccine"
-   ],
-   "answer": 2,
-   "explanation": "Marie Curie is associated with Radium.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00815",
-   "question": "Trinitrotoluene is commonly known as which of the following?",
-   "options": [
-    "Caustic potash",
-    "Gypsum",
-    "Epsom salt",
-    "TNT"
-   ],
-   "answer": 3,
-   "explanation": "Trinitrotoluene is commonly known as TNT.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00816",
-   "question": "Microbiology is the study of which of the following?",
-   "options": [
-    "Oceans",
-    "Coins",
-    "Microorganisms",
-    "Heredity and variation"
-   ],
-   "answer": 2,
-   "explanation": "Microbiology is the study of Microorganisms.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00817",
-   "question": "Which of the following statements about Mercury is correct?",
-   "options": [
-    "Venus",
-    "Saturn",
-    "First",
-    "Largest planet"
-   ],
-   "answer": 2,
-   "explanation": "Mercury: First.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00818",
-   "question": "Which scientist is associated with Electromagnetic induction?",
-   "options": [
-    "Dmitri Mendeleev",
-    "Jagadish Chandra Bose",
-    "Michael Faraday",
-    "Alexander Fleming"
-   ],
-   "answer": 2,
-   "explanation": "Electromagnetic induction is associated with Michael Faraday.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00819",
-   "question": "Which planet is known as the Morning Star?",
-   "options": [
-    "Cherry blossom showers",
-    "Venus",
-    "Rain gauge",
-    "Eight"
-   ],
-   "answer": 1,
-   "explanation": "Which planet is known as the Morning Star — Venus.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00820",
-   "question": "Which mission is described as: Skilling and vocational training?",
-   "options": [
-    "National Broadband Mission",
-    "National Digital Library",
-    "National Skill Development Mission",
-    "Chandrayaan-3"
-   ],
-   "answer": 2,
-   "explanation": "Skilling and vocational training describes National Skill Development Mission.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00821",
-   "question": "IP address is best described as which of the following?",
-   "options": [
-    "Unique address of a device on a network",
-    "Network covering a city",
-    "Running a processor above its rated speed",
-    "Malicious program disguised as useful software"
-   ],
-   "answer": 0,
-   "explanation": "IP address — Unique address of a device on a network.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00822",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Particulate matter PM 2.5 - Fine particles that reach deep into the lungs",
-    "Particulate matter PM 2.5 - Destroy the ozone layer",
-    "Particulate matter PM 2.5 - Causes eutrophication of water bodies",
-    "Particulate matter PM 2.5 - Air pollution with fine particulate matter"
-   ],
-   "answer": 0,
-   "explanation": "Only Particulate matter PM 2.5 - Fine particles that reach deep into the lungs is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00823",
-   "question": "Which element has the chemical symbol Tl?",
-   "options": [
-    "Boron",
-    "Thallium",
-    "Lanthanum",
-    "Argon"
-   ],
-   "answer": 1,
-   "explanation": "Tl is the symbol of Thallium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00824",
-   "question": "Which physical quantity is measured in Kilogram?",
-   "options": [
-    "Frequency",
-    "Mass",
-    "Amount of substance",
-    "Luminous intensity"
-   ],
-   "answer": 1,
-   "explanation": "Kilogram is the SI unit of Mass.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00825",
-   "question": "Fathometer is used for which of the following purposes?",
-   "options": [
-    "One form of energy into another",
-    "Depth of the sea",
-    "Heartbeats",
-    "Heart electrical activity"
-   ],
-   "answer": 1,
-   "explanation": "Fathometer measures Depth of the sea.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00826",
-   "question": "Which body part performs the function of Production of eggs?",
-   "options": [
-    "Platelets",
-    "Ovaries",
-    "Diaphragm",
-    "Retina"
-   ],
-   "answer": 1,
-   "explanation": "Production of eggs is performed by the Ovaries.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00827",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Iron - Paresthesia",
-    "Iron - Pernicious anaemia",
-    "Iron - Growth retardation",
-    "Iron - Anaemia"
-   ],
-   "answer": 3,
-   "explanation": "Only Iron - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00828",
-   "question": "Treponema pallidum bacteria causes which of the following diseases?",
-   "options": [
-    "Amoebic dysentery",
-    "Syphilis",
-    "Kala-azar",
-    "Measles"
-   ],
-   "answer": 1,
-   "explanation": "Treponema pallidum bacteria causes Syphilis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00829",
-   "question": "Watson and Crick is associated with which of the following?",
-   "options": [
-    "Theory of relativity",
-    "Law of heredity",
-    "DNA double helix structure",
-    "Steam engine"
-   ],
-   "answer": 2,
-   "explanation": "Watson and Crick is associated with DNA double helix structure.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00830",
-   "question": "Potassium nitrate (KNO3) is commonly known as which of the following?",
-   "options": [
-    "Spirit of salt",
-    "Nitre / saltpetre",
-    "Slaked lime",
-    "Carbolic acid"
-   ],
-   "answer": 1,
-   "explanation": "Potassium nitrate (KNO3) is commonly known as Nitre / saltpetre.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00831",
-   "question": "Acoustics is the study of which of the following?",
-   "options": [
-    "Physics of celestial objects",
-    "Earthquakes",
-    "Sound",
-    "Structure of the body"
-   ],
-   "answer": 2,
-   "explanation": "Acoustics is the study of Sound.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00832",
-   "question": "Which of the following statements about Venus is correct?",
-   "options": [
-    "Jupiter",
-    "Mercury",
-    "Venus",
-    "Sixth"
-   ],
-   "answer": 2,
-   "explanation": "Venus: Venus.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00833",
-   "question": "Which scientist is associated with Bose-Einstein statistics?",
-   "options": [
-    "Max Planck",
-    "Antoine Lavoisier",
-    "S. N. Bose",
-    "Charles Darwin"
-   ],
-   "answer": 2,
-   "explanation": "Bose-Einstein statistics is associated with S. N. Bose.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00834",
-   "question": "Which instrument measures wind direction?",
-   "options": [
-    "Norwester (Kal Baisakhi)",
-    "Nitrogen",
-    "Cherry blossom showers",
-    "Wind vane"
-   ],
-   "answer": 3,
-   "explanation": "Which instrument measures wind direction — Wind vane.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00835",
-   "question": "Which mission is described as: Technology driven urban development?",
-   "options": [
-    "HRIDAY",
-    "National Broadband Mission",
-    "Smart Cities Mission",
-    "MeghRaj"
-   ],
-   "answer": 2,
-   "explanation": "Technology driven urban development describes Smart Cities Mission.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00836",
-   "question": "ASCII is best described as which of the following?",
-   "options": [
-    "Number system with base sixteen",
-    "Standard code for representing characters",
-    "Very fast memory close to the CPU",
-    "Output device that prints large technical drawings"
-   ],
-   "answer": 1,
-   "explanation": "ASCII — Standard code for representing characters.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00837",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Particulate matter PM 2.5 - Reduces oxygen carrying capacity of blood",
-    "Particulate matter PM 2.5 - Fine particles that reach deep into the lungs",
-    "Particulate matter PM 2.5 - Damage marine life and coastlines",
-    "Particulate matter PM 2.5 - Causes genetic damage and cancer"
-   ],
-   "answer": 1,
-   "explanation": "Only Particulate matter PM 2.5 - Fine particles that reach deep into the lungs is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00838",
-   "question": "Which element has the chemical symbol Re?",
-   "options": [
-    "Rubidium",
-    "Lawrencium",
-    "Cerium",
-    "Rhenium"
-   ],
-   "answer": 3,
-   "explanation": "Re is the symbol of Rhenium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00839",
-   "question": "Which physical quantity is measured in Metre?",
-   "options": [
-    "Electrical conductance",
-    "Length",
-    "Magnetic flux",
-    "Force"
-   ],
-   "answer": 1,
-   "explanation": "Metre is the SI unit of Length.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00840",
-   "question": "Barometer is used for which of the following purposes?",
-   "options": [
-    "Atmospheric pressure",
-    "Blood pressure variations",
-    "Plant growth",
-    "Small electric currents"
-   ],
-   "answer": 0,
-   "explanation": "Barometer measures Atmospheric pressure.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00841",
-   "question": "Which body part performs the function of Largest artery?",
-   "options": [
-    "Aorta",
-    "Testes",
-    "Stomach",
-    "Pituitary gland"
-   ],
-   "answer": 0,
-   "explanation": "Largest artery is performed by the Aorta.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00842",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin D - Goitre",
-    "Vitamin D - Megaloblastic anaemia",
-    "Vitamin D - Rickets",
-    "Vitamin D - Excessive bleeding"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin D - Rickets is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00843",
-   "question": "Trypanosoma brucei causes which of the following diseases?",
-   "options": [
-    "Sleeping sickness",
-    "Gonorrhoea",
-    "Tuberculosis",
-    "Anthrax"
-   ],
-   "answer": 0,
-   "explanation": "Trypanosoma brucei causes Sleeping sickness.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00844",
-   "question": "Joseph Priestley is associated with which of the following?",
-   "options": [
-    "Electric bulb",
-    "Oxygen",
-    "Stethoscope",
-    "Dynamite"
-   ],
-   "answer": 1,
-   "explanation": "Joseph Priestley is associated with Oxygen.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00845",
-   "question": "Sodium chloride (NaCl) is commonly known as which of the following?",
-   "options": [
-    "Common salt",
-    "Formalin",
-    "Borax",
-    "Marble"
-   ],
-   "answer": 0,
-   "explanation": "Sodium chloride (NaCl) is commonly known as Common salt.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00846",
-   "question": "Numismatics is the study of which of the following?",
-   "options": [
-    "Living organisms",
-    "Coins",
-    "Motion and forces",
-    "Functions of living organisms"
-   ],
-   "answer": 1,
-   "explanation": "Numismatics is the study of Coins.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00847",
-   "question": "Which of the following statements about Neptune is correct?",
-   "options": [
-    "Third",
-    "Neptune",
-    "Meteorite",
-    "Seventh"
-   ],
-   "answer": 1,
-   "explanation": "Neptune: Neptune.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00848",
-   "question": "Which scientist is associated with Plant physiology and radio waves?",
-   "options": [
-    "Galileo Galilei",
-    "Jagadish Chandra Bose",
-    "Homi Bhabha",
-    "Gregor Mendel"
-   ],
-   "answer": 1,
-   "explanation": "Plant physiology and radio waves is associated with Jagadish Chandra Bose.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00849",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere contains the ozone layer - Cherry blossom showers",
-    "Which layer of the atmosphere contains the ozone layer - Sedimentary rock",
-    "Which layer of the atmosphere contains the ozone layer - Stratosphere",
-    "Which layer of the atmosphere contains the ozone layer - Aluminium"
-   ],
-   "answer": 2,
-   "explanation": "Only Which layer of the atmosphere contains the ozone layer - Stratosphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00850",
-   "question": "Which mission is described as: Radar imaging satellites for all-weather observation?",
-   "options": [
-    "Chandrayaan-3",
-    "XPoSat",
-    "RISAT",
-    "GSAT"
-   ],
-   "answer": 2,
-   "explanation": "Radar imaging satellites for all-weather observation describes RISAT.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00851",
-   "question": "Malware is best described as which of the following?",
-   "options": [
-    "Software designed to damage or intrude",
-    "Power supply unit of a computer",
-    "Pointing input device",
-    "Program that maintains and optimises the system"
-   ],
-   "answer": 0,
-   "explanation": "Malware — Software designed to damage or intrude.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00852",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Phosphate detergents - Causes fluorosis in excess",
-    "Phosphate detergents - Cause algal blooms in water",
-    "Phosphate detergents - Fine particles that reach deep into the lungs",
-    "Phosphate detergents - Causes hearing loss"
-   ],
-   "answer": 1,
-   "explanation": "Only Phosphate detergents - Cause algal blooms in water is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00853",
-   "question": "Which element has the chemical symbol Ir?",
-   "options": [
-    "Hassium",
-    "Hydrogen",
-    "Gallium",
-    "Iridium"
-   ],
-   "answer": 3,
-   "explanation": "Ir is the symbol of Iridium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00854",
-   "question": "Which physical quantity is measured in Tesla?",
-   "options": [
-    "Magnetic flux density",
-    "Luminous intensity",
-    "Energy",
-    "Plane angle"
-   ],
-   "answer": 0,
-   "explanation": "Tesla is the SI unit of Magnetic flux density.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00855",
-   "question": "Nephelometer is used for which of the following purposes?",
-   "options": [
-    "Turbidity of liquid",
-    "Objects above obstacles",
-    "Depth of the sea",
-    "Hearing sensitivity"
-   ],
-   "answer": 0,
-   "explanation": "Nephelometer measures Turbidity of liquid.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00856",
-   "question": "Which body part performs the function of Oxygen carrying pigment?",
-   "options": [
-    "Platelets",
-    "Red blood cells",
-    "Brain",
-    "Hemoglobin"
-   ],
-   "answer": 3,
-   "explanation": "Oxygen carrying pigment is performed by the Hemoglobin.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00857",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin D - Megaloblastic anaemia",
-    "Vitamin D - Tooth decay",
-    "Vitamin D - Excessive bleeding",
-    "Vitamin D - Rickets"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin D - Rickets is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00858",
-   "question": "Rhinovirus causes which of the following diseases?",
-   "options": [
-    "Amoebic dysentery",
-    "Filariasis",
-    "Cholera",
-    "Common cold"
-   ],
-   "answer": 3,
-   "explanation": "Rhinovirus causes Common cold.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00859",
-   "question": "James Chadwick is associated with which of the following?",
-   "options": [
-    "Diesel engine",
-    "Nitrogen",
-    "Law of planetary motion",
-    "Neutron"
-   ],
-   "answer": 3,
-   "explanation": "James Chadwick is associated with Neutron.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00860",
-   "question": "Zinc chloride (ZnCl2) is commonly known as which of the following?",
-   "options": [
-    "Butter of zinc",
-    "Green vitriol",
-    "Nitre / saltpetre",
-    "Milk of magnesia"
-   ],
-   "answer": 0,
-   "explanation": "Zinc chloride (ZnCl2) is commonly known as Butter of zinc.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00861",
-   "question": "Paediatrics is the study of which of the following?",
-   "options": [
-    "Fish farming",
-    "Postage stamps",
-    "Reptiles and amphibians",
-    "Child health"
-   ],
-   "answer": 3,
-   "explanation": "Paediatrics is the study of Child health.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00862",
-   "question": "Which of the following statements about Uranus is correct?",
-   "options": [
-    "Earth",
-    "Venus",
-    "Sirius",
-    "Uranus"
-   ],
-   "answer": 3,
-   "explanation": "Uranus: Uranus.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00863",
-   "question": "Which scientist is associated with First powered aeroplane flight?",
-   "options": [
-    "Har Gobind Khorana",
-    "P. C. Mahalanobis",
-    "Jacques Charles",
-    "Wright Brothers"
-   ],
-   "answer": 3,
-   "explanation": "First powered aeroplane flight is associated with Wright Brothers.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00864",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere contains the ozone layer - Eight",
-    "Which layer of the atmosphere contains the ozone layer - Stratosphere",
-    "Which layer of the atmosphere contains the ozone layer - Outer core",
-    "Which layer of the atmosphere contains the ozone layer - Troposphere"
-   ],
-   "answer": 1,
-   "explanation": "Only Which layer of the atmosphere contains the ozone layer - Stratosphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00865",
-   "question": "Which mission is described as: Cultural integration across states?",
-   "options": [
-    "Mission LiFE",
-    "Chandrayaan-3",
-    "Ek Bharat Shreshtha Bharat",
-    "Smart Cities Mission"
-   ],
-   "answer": 2,
-   "explanation": "Cultural integration across states describes Ek Bharat Shreshtha Bharat.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00866",
-   "question": "JavaScript is best described as which of the following?",
-   "options": [
-    "Using more than one processor at a time",
-    "Language that adds behaviour to web pages",
-    "Volatile main memory used for running programs",
-    "Input device that captures video"
-   ],
-   "answer": 1,
-   "explanation": "JavaScript — Language that adds behaviour to web pages.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00867",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Phosphate detergents - Causes acid rain",
-    "Phosphate detergents - Causes skin lesions and cancer in groundwater",
-    "Phosphate detergents - Destroy the ozone layer",
-    "Phosphate detergents - Cause algal blooms in water"
-   ],
-   "answer": 3,
-   "explanation": "Only Phosphate detergents - Cause algal blooms in water is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00868",
-   "question": "Which element has the chemical symbol Dy?",
-   "options": [
-    "Fermium",
-    "Sodium",
-    "Dysprosium",
-    "Manganese"
-   ],
-   "answer": 2,
-   "explanation": "Dy is the symbol of Dysprosium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00869",
-   "question": "Which physical quantity is measured in Coulomb?",
-   "options": [
-    "Magnetic flux density",
-    "Time",
-    "Electric charge",
-    "Wave number"
-   ],
-   "answer": 2,
-   "explanation": "Coulomb is the SI unit of Electric charge.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00870",
-   "question": "Tachometer is used for which of the following purposes?",
-   "options": [
-    "Magnified view of tiny objects",
-    "Small electric currents",
-    "Curvature of surfaces",
-    "Rotational speed"
-   ],
-   "answer": 3,
-   "explanation": "Tachometer measures Rotational speed.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00871",
-   "question": "Which body part performs the function of Production of sperm?",
-   "options": [
-    "Large intestine",
-    "Stomach",
-    "Thyroid gland",
-    "Testes"
-   ],
-   "answer": 3,
-   "explanation": "Production of sperm is performed by the Testes.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00872",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Phosphorus - Excessive bleeding",
-    "Phosphorus - Muscle weakness",
-    "Phosphorus - Xerophthalmia",
-    "Phosphorus - Rickets in children"
-   ],
-   "answer": 3,
-   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00873",
-   "question": "Neisseria gonorrhoeae bacteria causes which of the following diseases?",
-   "options": [
-    "Tetanus",
-    "Tuberculosis",
-    "Plague",
-    "Gonorrhoea"
-   ],
-   "answer": 3,
-   "explanation": "Neisseria gonorrhoeae bacteria causes Gonorrhoea.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00874",
-   "question": "Johannes Gutenberg is associated with which of the following?",
-   "options": [
-    "Printing press",
-    "Periodic table",
-    "Antiseptic surgery",
-    "Refrigerator"
-   ],
-   "answer": 0,
-   "explanation": "Johannes Gutenberg is associated with Printing press.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00875",
-   "question": "Sodium sulphate (Na2SO4) is commonly known as which of the following?",
-   "options": [
-    "Bleaching powder",
-    "Marble",
-    "Alcohol",
-    "Salt cake"
-   ],
-   "answer": 3,
-   "explanation": "Sodium sulphate (Na2SO4) is commonly known as Salt cake.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00876",
-   "question": "Ornithology is the study of which of the following?",
-   "options": [
-    "Birds",
-    "Skin",
-    "Heat and energy transfer",
-    "Classification of organisms"
-   ],
-   "answer": 0,
-   "explanation": "Ornithology is the study of Birds.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00877",
-   "question": "Which of the following statements about Neptune is correct?",
-   "options": [
-    "Eighth",
-    "Jupiter",
-    "Nebula",
-    "Astronomical unit"
-   ],
-   "answer": 0,
-   "explanation": "Neptune: Eighth.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00878",
-   "question": "Which scientist is associated with Molecular theory and Avogadro's law?",
-   "options": [
-    "Amedeo Avogadro",
-    "Thomas Edison",
-    "Meghnad Saha",
-    "Lord Kelvin"
-   ],
-   "answer": 0,
-   "explanation": "Molecular theory and Avogadro's law is associated with Amedeo Avogadro.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00879",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock that reaches the surface called - Coromandel Coast",
-    "What is molten rock that reaches the surface called - June to September",
-    "What is molten rock that reaches the surface called - From the land to the sea",
-    "What is molten rock that reaches the surface called - Lava"
-   ],
-   "answer": 3,
-   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00880",
-   "question": "Which mission is described as: Electric vehicle promotion?",
-   "options": [
-    "Bharat Bill Payment System",
-    "Faster Adoption and Manufacturing of Electric Vehicles",
-    "Gaganyaan",
-    "Fit India Movement"
-   ],
-   "answer": 1,
-   "explanation": "Electric vehicle promotion describes Faster Adoption and Manufacturing of Electric Vehicles.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00881",
-   "question": "Router is best described as which of the following?",
-   "options": [
-    "Two or more connected computers",
-    "High level general purpose programming language",
-    "Device that forwards data between networks",
-    "Software stored permanently on a hardware chip"
-   ],
-   "answer": 2,
-   "explanation": "Router — Device that forwards data between networks.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00882",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Carbon monoxide - Cause acid rain and smog",
-    "Carbon monoxide - Air pollution with fine particulate matter",
-    "Carbon monoxide - Causes genetic damage and cancer",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood"
-   ],
-   "answer": 3,
-   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00883",
-   "question": "Which element has the chemical symbol Mn?",
-   "options": [
-    "Fluorine",
-    "Palladium",
-    "Mercury",
-    "Manganese"
-   ],
-   "answer": 3,
-   "explanation": "Mn is the symbol of Manganese.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00884",
-   "question": "Which physical quantity is measured in Pascal?",
-   "options": [
-    "Mass",
-    "Luminous intensity",
-    "Pressure",
-    "Time"
-   ],
-   "answer": 2,
-   "explanation": "Pascal is the SI unit of Pressure.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00885",
-   "question": "Periscope is used for which of the following purposes?",
-   "options": [
-    "Purity of milk",
-    "Objects above obstacles",
-    "Gas pressure",
-    "Speed and distance"
-   ],
-   "answer": 1,
-   "explanation": "Periscope measures Objects above obstacles.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00886",
-   "question": "Which body part performs the function of Detoxification and bile secretion?",
-   "options": [
-    "Stomach",
-    "Liver",
-    "Alveoli",
-    "Spleen"
-   ],
-   "answer": 1,
-   "explanation": "Detoxification and bile secretion is performed by the Liver.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00887",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Phosphorus - Ariboflavinosis",
-    "Phosphorus - Goitre",
-    "Phosphorus - Megaloblastic anaemia",
-    "Phosphorus - Rickets in children"
-   ],
-   "answer": 3,
-   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00888",
-   "question": "Chikungunya virus causes which of the following diseases?",
-   "options": [
-    "Tuberculosis",
-    "Chikungunya",
-    "AIDS",
-    "Whooping cough"
-   ],
-   "answer": 1,
-   "explanation": "Chikungunya virus causes Chikungunya.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00889",
-   "question": "Ernest Rutherford is associated with which of the following?",
-   "options": [
-    "Law of planetary motion",
-    "Polio vaccine",
-    "Blood groups",
-    "Proton"
-   ],
-   "answer": 3,
-   "explanation": "Ernest Rutherford is associated with Proton.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00890",
-   "question": "Ferrous sulphate (FeSO4.7H2O) is commonly known as which of the following?",
-   "options": [
-    "Caustic soda",
-    "Green vitriol",
-    "Caustic potash",
-    "Quartz"
-   ],
-   "answer": 1,
-   "explanation": "Ferrous sulphate (FeSO4.7H2O) is commonly known as Green vitriol.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00891",
-   "question": "Gerontology is the study of which of the following?",
-   "options": [
-    "Reptiles and amphibians",
-    "Heredity and variation",
-    "Light",
-    "Ageing"
-   ],
-   "answer": 3,
-   "explanation": "Gerontology is the study of Ageing.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00892",
-   "question": "Which of the following statements about Saturn is correct?",
-   "options": [
-    "Sirius",
-    "Largest planet",
-    "Black hole",
-    "Sixth"
-   ],
-   "answer": 3,
-   "explanation": "Saturn: Sixth.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00893",
-   "question": "Which scientist is associated with ABO blood group system?",
-   "options": [
-    "Jacques Charles",
-    "Alexander Fleming",
-    "C. V. Raman",
-    "Karl Landsteiner"
-   ],
-   "answer": 3,
-   "explanation": "ABO blood group system is associated with Karl Landsteiner.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00894",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock that reaches the surface called - Venus",
-    "What is molten rock that reaches the surface called - Lava",
-    "What is molten rock that reaches the surface called - Rain gauge",
-    "What is molten rock that reaches the surface called - October to December"
-   ],
-   "answer": 1,
-   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00895",
-   "question": "Which mission is described as: Conservation of tigers and their habitats?",
-   "options": [
-    "Project Tiger",
-    "Mission LiFE",
-    "GSLV Mk III",
-    "Project Cheetah"
-   ],
-   "answer": 0,
-   "explanation": "Conservation of tigers and their habitats describes Project Tiger.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00896",
-   "question": "BIOS is best described as which of the following?",
-   "options": [
-    "Output device that produces sound",
-    "Portable USB flash storage device",
-    "Firmware that starts the computer",
-    "Software that secretly collects information"
-   ],
-   "answer": 2,
-   "explanation": "BIOS — Firmware that starts the computer.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00897",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Carbon monoxide - Damage marine life and coastlines",
-    "Carbon monoxide - Traps heat and causes global warming",
-    "Carbon monoxide - Destroy the ozone layer",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood"
-   ],
-   "answer": 3,
-   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00898",
-   "question": "Which element has the chemical symbol C?",
-   "options": [
-    "Americium",
-    "Carbon",
-    "Aluminium",
-    "Sulphur"
-   ],
-   "answer": 1,
-   "explanation": "C is the symbol of Carbon.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00899",
-   "question": "Which physical quantity is measured in Lumen?",
-   "options": [
-    "Luminous flux",
-    "Mass",
-    "Viscosity (dynamic)",
-    "Magnetic flux"
-   ],
-   "answer": 0,
-   "explanation": "Lumen is the SI unit of Luminous flux.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00900",
-   "question": "Hygrometer is used for which of the following purposes?",
-   "options": [
-    "Rotational speed",
-    "Electric current",
-    "Radiant energy",
-    "Humidity"
-   ],
-   "answer": 3,
-   "explanation": "Hygrometer measures Humidity.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00901",
-   "question": "Which body part performs the function of Refraction of light in the eye?",
-   "options": [
-    "Retina",
-    "Heart",
-    "Kidneys",
-    "Cornea"
-   ],
-   "answer": 3,
-   "explanation": "Refraction of light in the eye is performed by the Cornea.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00902",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Zinc - Haemolysis of red blood cells",
-    "Zinc - Megaloblastic anaemia",
-    "Zinc - Osteoporosis",
-    "Zinc - Growth retardation"
-   ],
-   "answer": 3,
-   "explanation": "Only Zinc - Growth retardation is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00903",
-   "question": "Mumps virus causes which of the following diseases?",
-   "options": [
-    "Measles",
-    "Malaria",
-    "Typhoid",
-    "Mumps"
-   ],
-   "answer": 3,
-   "explanation": "Mumps virus causes Mumps.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00904",
-   "question": "Isaac Newton is associated with which of the following?",
-   "options": [
-    "Blood groups",
-    "Gravity",
-    "Electric generator",
-    "Quantum theory"
-   ],
-   "answer": 1,
-   "explanation": "Isaac Newton is associated with Gravity.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00905",
-   "question": "Sodium carbonate (Na2CO3) is commonly known as which of the following?",
-   "options": [
-    "Salt cake",
-    "Gypsum",
-    "Laughing gas",
-    "Washing soda"
-   ],
-   "answer": 3,
-   "explanation": "Sodium carbonate (Na2CO3) is commonly known as Washing soda.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00906",
-   "question": "Astronomy is the study of which of the following?",
-   "options": [
-    "Light",
-    "Celestial objects and the universe",
-    "Silk production",
-    "Radiant energy in medicine"
-   ],
-   "answer": 1,
-   "explanation": "Astronomy is the study of Celestial objects and the universe.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00907",
-   "question": "Which of the following statements about Olympus Mons is correct?",
-   "options": [
-    "Black hole",
-    "Mars",
-    "Mercury",
-    "Aurora"
-   ],
-   "answer": 1,
-   "explanation": "Olympus Mons: Mars.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00908",
-   "question": "Which scientist is associated with Electromagnetic theory?",
-   "options": [
-    "C. V. Raman",
-    "James Clerk Maxwell",
-    "Salim Ali",
-    "Hargobind Khorana"
-   ],
-   "answer": 1,
-   "explanation": "Electromagnetic theory is associated with James Clerk Maxwell.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00909",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the seasonal reversal of winds called - Crust",
-    "What is the seasonal reversal of winds called - Monsoon",
-    "What is the seasonal reversal of winds called - Geology",
-    "What is the seasonal reversal of winds called - Talc"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00910",
-   "question": "Which mission is described as: Multi-wavelength space observatory?",
-   "options": [
-    "National Action Plan on Climate Change",
-    "Aditya-L1",
-    "AstroSat",
-    "GSAT"
-   ],
-   "answer": 2,
-   "explanation": "Multi-wavelength space observatory describes AstroSat.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00911",
-   "question": "Cache is best described as which of the following?",
-   "options": [
-    "Portable USB flash storage device",
-    "Device that modulates signals for data transmission",
-    "Temporary storage for frequently used data",
-    "Software whose source code is freely available"
-   ],
-   "answer": 2,
-   "explanation": "Cache — Temporary storage for frequently used data.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00912",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Nitrate from fertilisers - Causes eutrophication of water bodies",
-    "Nitrate from fertilisers - Persists in the environment for centuries",
-    "Nitrate from fertilisers - Damage marine life and coastlines",
-    "Nitrate from fertilisers - Air pollution with fine particulate matter"
-   ],
-   "answer": 0,
-   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00913",
-   "question": "Which element has the chemical symbol Ru?",
-   "options": [
-    "Ruthenium",
-    "Tungsten",
-    "Thallium",
-    "Fermium"
-   ],
-   "answer": 0,
-   "explanation": "Ru is the symbol of Ruthenium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00914",
-   "question": "Which physical quantity is measured in Weber?",
-   "options": [
-    "Temperature",
-    "Electric charge",
-    "Magnetic flux",
-    "Pressure"
-   ],
-   "answer": 2,
-   "explanation": "Weber is the SI unit of Magnetic flux.",
-   "topic": "SI Units",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00915",
-   "question": "Telescope is used for which of the following purposes?",
-   "options": [
-    "Altitude",
-    "Distant objects",
-    "Atmospheric pressure",
-    "Turbidity of liquid"
-   ],
-   "answer": 1,
-   "explanation": "Telescope measures Distant objects.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00916",
-   "question": "Which body part performs the function of Exchange of gases?",
-   "options": [
-    "Adrenal gland",
-    "Plasma",
-    "Lungs",
-    "Bone marrow"
-   ],
-   "answer": 2,
-   "explanation": "Exchange of gases is performed by the Lungs.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00917",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Zinc - Pernicious anaemia",
-    "Zinc - Delayed blood clotting",
-    "Zinc - Growth retardation",
-    "Zinc - Tetany"
-   ],
-   "answer": 2,
-   "explanation": "Only Zinc - Growth retardation is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00918",
-   "question": "Dengue virus causes which of the following diseases?",
-   "options": [
-    "Rabies",
-    "Athlete's foot",
-    "Dengue",
-    "Influenza"
-   ],
-   "answer": 2,
-   "explanation": "Dengue virus causes Dengue.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00919",
-   "question": "Alfred Nobel is associated with which of the following?",
-   "options": [
-    "Electric bulb",
-    "Dynamite",
-    "Printing press",
-    "Circulation of blood"
-   ],
-   "answer": 1,
-   "explanation": "Alfred Nobel is associated with Dynamite.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00920",
-   "question": "Copper sulphate (CuSO4.5H2O) is commonly known as which of the following?",
-   "options": [
-    "White vitriol",
-    "Blue vitriol",
-    "Common salt",
-    "Butter of zinc"
-   ],
-   "answer": 1,
-   "explanation": "Copper sulphate (CuSO4.5H2O) is commonly known as Blue vitriol.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00921",
-   "question": "Physiology is the study of which of the following?",
-   "options": [
-    "Living organisms",
-    "Functions of living organisms",
-    "Birds",
-    "Oceans"
-   ],
-   "answer": 1,
-   "explanation": "Physiology is the study of Functions of living organisms.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00922",
-   "question": "Which of the following statements about Moon is correct?",
-   "options": [
-    "Third",
-    "Moon",
-    "Jupiter",
-    "Venus"
-   ],
-   "answer": 1,
-   "explanation": "Moon: Moon.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00923",
-   "question": "Which scientist is associated with Laws of inheritance?",
-   "options": [
-    "Galileo Galilei",
-    "Gregor Mendel",
-    "Amedeo Avogadro",
-    "Dmitri Mendeleev"
-   ],
-   "answer": 1,
-   "explanation": "Laws of inheritance is associated with Gregor Mendel.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00924",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the seasonal reversal of winds called - Monsoon",
-    "What is the seasonal reversal of winds called - About 21 per cent",
-    "What is the seasonal reversal of winds called - Rain gauge",
-    "What is the seasonal reversal of winds called - Geology"
-   ],
-   "answer": 0,
-   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00925",
-   "question": "Which mission is described as: Regional satellite navigation system?",
-   "options": [
-    "Project Cheetah",
-    "XPoSat",
-    "Bharat Bill Payment System",
-    "NavIC"
-   ],
-   "answer": 3,
-   "explanation": "Regional satellite navigation system describes NavIC.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00926",
-   "question": "MAN is best described as which of the following?",
-   "options": [
-    "Network covering a city",
-    "L1, L2 and L3 are cache levels",
-    "Very fast memory close to the CPU",
-    "Software that manages hardware and applications"
-   ],
-   "answer": 0,
-   "explanation": "MAN — Network covering a city.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00927",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Nitrate from fertilisers - Causes eutrophication of water bodies",
-    "Nitrate from fertilisers - Traps heat and causes global warming",
-    "Nitrate from fertilisers - Potent greenhouse gas from livestock and paddy fields",
-    "Nitrate from fertilisers - Causes acid rain"
-   ],
-   "answer": 0,
-   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00928",
-   "question": "Which element has the chemical symbol Pu?",
-   "options": [
-    "Cadmium",
-    "Tennessine",
-    "Plutonium",
-    "Tungsten"
-   ],
-   "answer": 2,
-   "explanation": "Pu is the symbol of Plutonium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00929",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Viscosity (dynamic) - Pascal second",
-    "Viscosity (dynamic) - Joule per Kelvin",
-    "Viscosity (dynamic) - Pascal",
-    "Viscosity (dynamic) - Joule"
-   ],
-   "answer": 0,
-   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00930",
-   "question": "Sphygmomanometer is used for which of the following purposes?",
-   "options": [
-    "Gas pressure",
-    "Heartbeats",
-    "Blood pressure",
-    "One form of energy into another"
-   ],
-   "answer": 2,
-   "explanation": "Sphygmomanometer measures Blood pressure.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00931",
-   "question": "Which body part performs the function of Secretion of thyroxine?",
-   "options": [
-    "Diaphragm",
-    "Adrenal gland",
-    "Insulin",
-    "Thyroid gland"
-   ],
-   "answer": 3,
-   "explanation": "Secretion of thyroxine is performed by the Thyroid gland.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00932",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin A - Night blindness",
-    "Vitamin A - Dermatitis",
-    "Vitamin A - Tetany",
-    "Vitamin A - Anaemia"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00933",
-   "question": "Yersinia pestis bacteria causes which of the following diseases?",
-   "options": [
-    "Kala-azar",
-    "Rabies",
-    "Meningitis",
-    "Plague"
-   ],
-   "answer": 3,
-   "explanation": "Yersinia pestis bacteria causes Plague.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00934",
-   "question": "Karl Benz is associated with which of the following?",
-   "options": [
-    "Penicillin",
-    "Aerodynamics and flight principles",
-    "Electric generator",
-    "Motor car"
-   ],
-   "answer": 3,
-   "explanation": "Karl Benz is associated with Motor car.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00935",
-   "question": "Calcium oxide (CaO) is commonly known as which of the following?",
-   "options": [
-    "Caustic potash",
-    "Slaked lime",
-    "Quick lime",
-    "Spirit of salt"
-   ],
-   "answer": 2,
-   "explanation": "Calcium oxide (CaO) is commonly known as Quick lime.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00936",
-   "question": "Virology is the study of which of the following?",
-   "options": [
-    "Diseases",
-    "Insects",
-    "Silk production",
-    "Viruses"
-   ],
-   "answer": 3,
-   "explanation": "Virology is the study of Viruses.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00937",
-   "question": "Which of the following statements about Venus is correct?",
-   "options": [
-    "Eighth",
-    "Neptune",
-    "Mercury",
-    "Venus"
-   ],
-   "answer": 3,
-   "explanation": "Venus: Venus.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00938",
-   "question": "Which scientist is associated with Fahrenheit temperature scale?",
-   "options": [
-    "Louis Pasteur",
-    "John Dalton",
-    "Salim Ali",
-    "Daniel Fahrenheit"
-   ],
-   "answer": 3,
-   "explanation": "Fahrenheit temperature scale is associated with Daniel Fahrenheit.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00939",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the point on the surface above the earthquake focus called - Loo",
-    "What is the point on the surface above the earthquake focus called - Mango showers",
-    "What is the point on the surface above the earthquake focus called - Epicentre",
-    "What is the point on the surface above the earthquake focus called - October to December"
-   ],
-   "answer": 2,
-   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00940",
-   "question": "Which mission is described as: Conservation of river and marine dolphins?",
-   "options": [
-    "Project Dolphin",
-    "Ek Bharat Shreshtha Bharat",
-    "Khelo India",
-    "SWAYAM"
-   ],
-   "answer": 0,
-   "explanation": "Conservation of river and marine dolphins describes Project Dolphin.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00941",
-   "question": "Wi-Fi is best described as which of the following?",
-   "options": [
-    "Wireless local area networking technology",
-    "Organised collection of data",
-    "Copy of data kept for recovery",
-    "Main circuit board of a computer"
-   ],
-   "answer": 0,
-   "explanation": "Wi-Fi — Wireless local area networking technology.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00942",
-   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
-   "options": [
-    "Thermal discharge from power plants - Reduces oxygen carrying capacity of blood",
-    "Thermal discharge from power plants - Damages the nervous system",
-    "Thermal discharge from power plants - Raises water temperature and harms aquatic life",
-    "Thermal discharge from power plants - Bioaccumulates and damages the brain"
-   ],
-   "answer": 2,
-   "explanation": "Only Thermal discharge from power plants - Raises water temperature and harms aquatic life is correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00943",
-   "question": "Which element has the chemical symbol Rf?",
-   "options": [
-    "Lanthanum",
-    "Rutherfordium",
-    "Hassium",
-    "Boron"
-   ],
-   "answer": 1,
-   "explanation": "Rf is the symbol of Rutherfordium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00944",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Viscosity (dynamic) - Joule",
-    "Viscosity (dynamic) - Pascal second",
-    "Viscosity (dynamic) - Kilogram",
-    "Viscosity (dynamic) - Weber"
-   ],
-   "answer": 1,
-   "explanation": "Only Viscosity (dynamic) - Pascal second is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00945",
-   "question": "Microscope is used for which of the following purposes?",
-   "options": [
-    "Magnified view of tiny objects",
-    "Radiant energy",
-    "Ionising radiation",
-    "Distance travelled"
-   ],
-   "answer": 0,
-   "explanation": "Microscope measures Magnified view of tiny objects.",
-   "topic": "Scientific Instruments",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00946",
-   "question": "Which body part performs the function of Sensitive layer of the eye?",
-   "options": [
-    "Retina",
-    "Cochlea",
-    "Tongue",
-    "Large intestine"
-   ],
-   "answer": 0,
-   "explanation": "Sensitive layer of the eye is performed by the Retina.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00947",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin A - Night blindness",
-    "Vitamin A - Goitre",
-    "Vitamin A - Delayed blood clotting",
-    "Vitamin A - Rickets in children"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-science-00948",
+   "id": "general-science-00656",
    "question": "Measles virus causes which of the following diseases?",
    "options": [
     "Measles",
-    "Chickenpox",
-    "Smallpox",
+    "Influenza",
+    "Scabies",
     "Tetanus"
    ],
    "answer": 0,
@@ -14235,28 +9855,2953 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00949",
-   "question": "Jacob Perkins is associated with which of the following?",
+   "id": "general-science-00657",
+   "question": "Who is credited with Bicycle?",
    "options": [
-    "Telephone",
-    "Vaccination against smallpox",
-    "Refrigerator",
-    "Dynamite"
+    "Karl von Drais",
+    "Alfred Nobel",
+    "Rudolf Diesel",
+    "John Bardeen and colleagues"
+   ],
+   "answer": 0,
+   "explanation": "Bicycle — Karl von Drais.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00658",
+   "question": "Potassium hydroxide (KOH) is commonly known as which of the following?",
+   "options": [
+    "Gypsum",
+    "Caustic potash",
+    "Dry ice",
+    "Spirit of salt"
+   ],
+   "answer": 1,
+   "explanation": "Potassium hydroxide (KOH) is commonly known as Caustic potash.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00659",
+   "question": "Which branch of science deals with Bacteria?",
+   "options": [
+    "Bacteriology",
+    "Herpetology",
+    "Electromagnetism",
+    "Biology"
+   ],
+   "answer": 0,
+   "explanation": "Bacteriology deals with Bacteria.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00660",
+   "question": "Which of the following statements about Europa is correct?",
+   "options": [
+    "Largest moon of Saturn",
+    "Icy moon of Jupiter with a subsurface ocean",
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Smallest planet in the Solar System"
+   ],
+   "answer": 1,
+   "explanation": "Europa: Icy moon of Jupiter with a subsurface ocean.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00661",
+   "question": "Anders Celsius is known for which of the following?",
+   "options": [
+    "Centigrade temperature scale",
+    "Charles's law of gases",
+    "Indian space programme",
+    "Laws of falling bodies and telescope studies"
+   ],
+   "answer": 0,
+   "explanation": "Anders Celsius is known for Centigrade temperature scale.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00662",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere contains the ozone layer?",
+   "options": [
+    "South-west monsoon",
+    "Talc",
+    "Stratosphere",
+    "Focus"
    ],
    "answer": 2,
-   "explanation": "Jacob Perkins is associated with Refrigerator.",
+   "explanation": "Which layer of the atmosphere contains the ozone layer — Stratosphere.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00663",
+   "question": "Cartosat is associated with which of the following?",
+   "options": [
+    "Free online courses platform",
+    "Conservation of Asiatic lions",
+    "Global cooperation on solar energy",
+    "Earth observation satellites for mapping"
+   ],
+   "answer": 3,
+   "explanation": "Cartosat — Earth observation satellites for mapping.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00664",
+   "question": "SQL is best described as which of the following?",
+   "options": [
+    "Language used to query databases",
+    "Disk space used as an extension of RAM",
+    "Diagram of the steps of an algorithm",
+    "Language used to style web pages"
+   ],
+   "answer": 0,
+   "explanation": "SQL — Language used to query databases.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00665",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Chlorofluorocarbons - Cause algal blooms in water",
+    "Chlorofluorocarbons - Destroy the ozone layer",
+    "Chlorofluorocarbons - Air pollution with fine particulate matter",
+    "Chlorofluorocarbons - Cause acid rain and smog"
+   ],
+   "answer": 1,
+   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00666",
+   "question": "Which element has the chemical symbol Lu?",
+   "options": [
+    "Radon",
+    "Protactinium",
+    "Lutetium",
+    "Chlorine"
+   ],
+   "answer": 2,
+   "explanation": "Lu is the symbol of Lutetium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00667",
+   "question": "Which physical quantity is measured in Second?",
+   "options": [
+    "Length",
+    "Amount of substance",
+    "Energy",
+    "Time"
+   ],
+   "answer": 3,
+   "explanation": "Second is the SI unit of Time.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00668",
+   "question": "Chronometer is used for which of the following purposes?",
+   "options": [
+    "High temperature",
+    "Time accurately",
+    "Curvature of surfaces",
+    "Humidity"
+   ],
+   "answer": 1,
+   "explanation": "Chronometer measures Time accurately.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00669",
+   "question": "Which body part performs the function of Exchange of oxygen and carbon dioxide?",
+   "options": [
+    "Liver",
+    "Alveoli",
+    "Vena cava",
+    "Spleen"
+   ],
+   "answer": 1,
+   "explanation": "Exchange of oxygen and carbon dioxide is performed by the Alveoli.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00670",
+   "question": "Which disease is caused by the deficiency of Vitamin D?",
+   "options": [
+    "Ariboflavinosis",
+    "Tetany",
+    "Anaemia and bone disorders",
+    "Rickets"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Vitamin D causes Rickets.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00671",
+   "question": "Vibrio cholerae bacteria causes which of the following diseases?",
+   "options": [
+    "Cholera",
+    "Kala-azar",
+    "Yellow fever",
+    "Hepatitis A"
+   ],
+   "answer": 0,
+   "explanation": "Vibrio cholerae bacteria causes Cholera.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00672",
+   "question": "Who is credited with Laser?",
+   "options": [
+    "Theodore Maiman",
+    "Karl Benz",
+    "Antonie van Leeuwenhoek",
+    "Daniel Gabriel Fahrenheit"
+   ],
+   "answer": 0,
+   "explanation": "Laser — Theodore Maiman.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00673",
+   "question": "Nitrous oxide (N2O) is commonly known as which of the following?",
+   "options": [
+    "Blue vitriol",
+    "Marble",
+    "Spirit of salt",
+    "Laughing gas"
+   ],
+   "answer": 3,
+   "explanation": "Nitrous oxide (N2O) is commonly known as Laughing gas.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00674",
+   "question": "Which branch of science deals with Cells?",
+   "options": [
+    "Cytology",
+    "Bacteriology",
+    "Seismology",
+    "Electromagnetism"
+   ],
+   "answer": 0,
+   "explanation": "Cytology deals with Cells.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00675",
+   "question": "Which of the following statements about Jupiter is correct?",
+   "options": [
+    "Fifth planet from the Sun",
+    "Nearest large spiral galaxy to the Milky Way",
+    "Fourth planet from the Sun",
+    "Often called Earth's twin due to similar size"
+   ],
+   "answer": 0,
+   "explanation": "Jupiter: Fifth planet from the Sun.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00676",
+   "question": "Andre Ampere is known for which of the following?",
+   "options": [
+    "Electrodynamics",
+    "Centigrade temperature scale",
+    "Father of modern chemistry",
+    "Indian space programme"
+   ],
+   "answer": 0,
+   "explanation": "Andre Ampere is known for Electrodynamics.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00677",
+   "question": "In geography and Earth science, which answer matches: What is molten rock that reaches the surface called?",
+   "options": [
+    "Lava",
+    "From the sea to the land",
+    "Andhi",
+    "Jupiter"
+   ],
+   "answer": 0,
+   "explanation": "What is molten rock that reaches the surface called — Lava.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00678",
+   "question": "PSLV is associated with which of the following?",
+   "options": [
+    "Instant bank to bank payments system",
+    "India's first Mars orbiter mission",
+    "Broadband for all by 2024",
+    "Workhorse polar satellite launch vehicle"
+   ],
+   "answer": 3,
+   "explanation": "PSLV — Workhorse polar satellite launch vehicle.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00679",
+   "question": "Cookie is best described as which of the following?",
+   "options": [
+    "Small file stored by a website in the browser",
+    "Input device used for typing",
+    "Portable USB flash storage device",
+    "Output device that produces hard copies"
+   ],
+   "answer": 0,
+   "explanation": "Cookie — Small file stored by a website in the browser.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00680",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Chlorofluorocarbons - Air pollution with fine particulate matter",
+    "Chlorofluorocarbons - Bioaccumulates and damages the brain",
+    "Chlorofluorocarbons - Causes eutrophication of water bodies",
+    "Chlorofluorocarbons - Destroy the ozone layer"
+   ],
+   "answer": 3,
+   "explanation": "Only Chlorofluorocarbons - Destroy the ozone layer is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00681",
+   "question": "Which element has the chemical symbol Es?",
+   "options": [
+    "Argon",
+    "Molybdenum",
+    "Moscovium",
+    "Einsteinium"
+   ],
+   "answer": 3,
+   "explanation": "Es is the symbol of Einsteinium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00682",
+   "question": "Which physical quantity is measured in Pascal?",
+   "options": [
+    "Radioactivity",
+    "Plane angle",
+    "Pressure",
+    "Entropy"
+   ],
+   "answer": 2,
+   "explanation": "Pascal is the SI unit of Pressure.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00683",
+   "question": "Anemometer is used for which of the following purposes?",
+   "options": [
+    "Earthquakes",
+    "Wind speed",
+    "Curvature of surfaces",
+    "Humidity"
+   ],
+   "answer": 1,
+   "explanation": "Anemometer measures Wind speed.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00684",
+   "question": "Which body part performs the function of Hearing in the ear?",
+   "options": [
+    "Retina",
+    "Vena cava",
+    "Brain",
+    "Cochlea"
+   ],
+   "answer": 3,
+   "explanation": "Hearing in the ear is performed by the Cochlea.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00685",
+   "question": "Which disease is caused by the deficiency of Zinc?",
+   "options": [
+    "Delayed blood clotting",
+    "Scurvy",
+    "Megaloblastic anaemia",
+    "Growth retardation"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Zinc causes Growth retardation.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00686",
+   "question": "Fungi causes which of the following diseases?",
+   "options": [
+    "Athlete's foot",
+    "Tuberculosis",
+    "Meningitis",
+    "Measles"
+   ],
+   "answer": 0,
+   "explanation": "Fungi causes Athlete's foot.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00687",
+   "question": "Who is credited with Proton?",
+   "options": [
+    "Henry Cavendish",
+    "William Harvey",
+    "Watson and Crick",
+    "Ernest Rutherford"
+   ],
+   "answer": 3,
+   "explanation": "Proton — Ernest Rutherford.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00688",
+   "question": "Sodium hydroxide (NaOH) is commonly known as which of the following?",
+   "options": [
+    "Oil of vitriol",
+    "Caustic soda",
+    "Epsom salt",
+    "Quick lime"
+   ],
+   "answer": 1,
+   "explanation": "Sodium hydroxide (NaOH) is commonly known as Caustic soda.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00689",
+   "question": "Which branch of science deals with Ageing?",
+   "options": [
+    "Bacteriology",
+    "Horticulture",
+    "Paediatrics",
+    "Gerontology"
+   ],
+   "answer": 3,
+   "explanation": "Gerontology deals with Ageing.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00690",
+   "question": "Which of the following statements about Light year is correct?",
+   "options": [
+    "Rotates on its side with extreme axial tilt",
+    "Giant cloud of gas and dust in space",
+    "Unit of astronomical distance equal to light travel in one year",
+    "Terrestrial planet with two small moons named Phobos and Deimos"
+   ],
+   "answer": 2,
+   "explanation": "Light year: Unit of astronomical distance equal to light travel in one year.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00691",
+   "question": "Karl Landsteiner is known for which of the following?",
+   "options": [
+    "Centigrade temperature scale",
+    "Number theory",
+    "First powered aeroplane flight",
+    "ABO blood group system"
+   ],
+   "answer": 3,
+   "explanation": "Karl Landsteiner is known for ABO blood group system.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00692",
+   "question": "In geography and Earth science, which answer matches: Which wind is responsible for rainfall in the Indian summer?",
+   "options": [
+    "Mawsynram",
+    "Barometer",
+    "South-west monsoon",
+    "Geology"
+   ],
+   "answer": 2,
+   "explanation": "Which wind is responsible for rainfall in the Indian summer — South-west monsoon.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00693",
+   "question": "Swachh Survekshan is associated with which of the following?",
+   "options": [
+    "Cleanliness ranking of Indian cities",
+    "Grassroots sports development",
+    "India's first Mars orbiter mission",
+    "Electric vehicle promotion"
+   ],
+   "answer": 0,
+   "explanation": "Swachh Survekshan — Cleanliness ranking of Indian cities.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00694",
+   "question": "Algorithm is best described as which of the following?",
+   "options": [
+    "Volatile main memory used for running programs",
+    "Interface that accepts typed commands",
+    "Number system with base two",
+    "Step by step method to solve a problem"
+   ],
+   "answer": 3,
+   "explanation": "Algorithm — Step by step method to solve a problem.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00695",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Nitrate from fertilisers - Reduces oxygen carrying capacity of blood",
+    "Nitrate from fertilisers - Raises water temperature and harms aquatic life",
+    "Nitrate from fertilisers - Cause algal blooms in water",
+    "Nitrate from fertilisers - Causes eutrophication of water bodies"
+   ],
+   "answer": 3,
+   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00696",
+   "question": "Which element has the chemical symbol Rb?",
+   "options": [
+    "Oxygen",
+    "Indium",
+    "Molybdenum",
+    "Rubidium"
+   ],
+   "answer": 3,
+   "explanation": "Rb is the symbol of Rubidium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00697",
+   "question": "Which physical quantity is measured in Joule?",
+   "options": [
+    "Mass",
+    "Inductance",
+    "Energy",
+    "Absorbed dose"
+   ],
+   "answer": 2,
+   "explanation": "Joule is the SI unit of Energy.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00698",
+   "question": "Potometer is used for which of the following purposes?",
+   "options": [
+    "Time accurately",
+    "Gas pressure",
+    "Electric current",
+    "Water absorption by plants"
+   ],
+   "answer": 3,
+   "explanation": "Potometer measures Water absorption by plants.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00699",
+   "question": "Which body part performs the function of Digestion of food?",
+   "options": [
+    "Insulin",
+    "Diaphragm",
+    "Stomach",
+    "Heart"
+   ],
+   "answer": 2,
+   "explanation": "Digestion of food is performed by the Stomach.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00700",
+   "question": "Which disease is caused by the deficiency of Vitamin B3?",
+   "options": [
+    "Dehydration",
+    "Delayed blood clotting",
+    "Pellagra",
+    "Growth retardation"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00701",
+   "question": "Sarcoptes scabiei mite causes which of the following diseases?",
+   "options": [
+    "Sleeping sickness",
+    "Typhoid",
+    "Malaria",
+    "Scabies"
+   ],
+   "answer": 3,
+   "explanation": "Sarcoptes scabiei mite causes Scabies.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00702",
+   "question": "Who is credited with Hydrogen?",
+   "options": [
+    "Watson and Crick",
+    "Alexander Graham Bell",
+    "Henry Cavendish",
+    "John Bardeen and colleagues"
+   ],
+   "answer": 2,
+   "explanation": "Hydrogen — Henry Cavendish.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00703",
+   "question": "Ethanol (C2H5OH) is commonly known as which of the following?",
+   "options": [
+    "Alcohol",
+    "Dry ice",
+    "Butter of zinc",
+    "Caustic soda"
+   ],
+   "answer": 0,
+   "explanation": "Ethanol (C2H5OH) is commonly known as Alcohol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00704",
+   "question": "Which branch of science deals with Atomic nuclei?",
+   "options": [
+    "Virology",
+    "Philately",
+    "Nuclear physics",
+    "Neurology"
+   ],
+   "answer": 2,
+   "explanation": "Nuclear physics deals with Atomic nuclei.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00705",
+   "question": "Which of the following statements about Asteroid is correct?",
+   "options": [
+    "Farthest known major planet from the Sun",
+    "Short-period comet visible from Earth roughly every 76 years",
+    "Rocky body orbiting the Sun, mostly between Mars and Jupiter",
+    "Gas giant with the Great Red Spot and Galilean moons"
+   ],
+   "answer": 2,
+   "explanation": "Asteroid: Rocky body orbiting the Sun, mostly between Mars and Jupiter.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00706",
+   "question": "A. P. J. Abdul Kalam is known for which of the following?",
+   "options": [
+    "Fahrenheit temperature scale",
+    "Statistics and Indian planning",
+    "Missile and space launch technology",
+    "Improvements to the steam engine"
+   ],
+   "answer": 2,
+   "explanation": "A. P. J. Abdul Kalam is known for Missile and space launch technology.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00707",
+   "question": "In geography and Earth science, which answer matches: How many planets are there in the Solar System?",
+   "options": [
+    "Igneous rock",
+    "Jupiter",
+    "Norwester (Kal Baisakhi)",
+    "Eight"
+   ],
+   "answer": 3,
+   "explanation": "How many planets are there in the Solar System — Eight.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00708",
+   "question": "INSAT is associated with which of the following?",
+   "options": [
+    "Communication and weather satellites",
+    "Global cooperation on solar energy",
+    "Earth observation satellites for mapping",
+    "X-ray polarimetry studies of black holes"
+   ],
+   "answer": 0,
+   "explanation": "INSAT — Communication and weather satellites.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00709",
+   "question": "Trojan horse is best described as which of the following?",
+   "options": [
+    "Software that manages databases",
+    "Malicious program disguised as useful software",
+    "Basic device that connects network devices",
+    "Portable USB flash storage device"
+   ],
+   "answer": 1,
+   "explanation": "Trojan horse — Malicious program disguised as useful software.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00710",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Nitrate from fertilisers - Potent greenhouse gas from livestock and paddy fields",
+    "Nitrate from fertilisers - Persists in the environment for centuries",
+    "Nitrate from fertilisers - Causes eutrophication of water bodies",
+    "Nitrate from fertilisers - Causes skin lesions and cancer in groundwater"
+   ],
+   "answer": 2,
+   "explanation": "Only Nitrate from fertilisers - Causes eutrophication of water bodies is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00711",
+   "question": "Which element has the chemical symbol Sm?",
+   "options": [
+    "Thallium",
+    "Mercury",
+    "Dysprosium",
+    "Samarium"
+   ],
+   "answer": 3,
+   "explanation": "Sm is the symbol of Samarium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00712",
+   "question": "Which physical quantity is measured in Katal?",
+   "options": [
+    "Luminous intensity",
+    "Radioactivity",
+    "Catalytic activity",
+    "Wave number"
+   ],
+   "answer": 2,
+   "explanation": "Katal is the SI unit of Catalytic activity.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00713",
+   "question": "Microscope is used for which of the following purposes?",
+   "options": [
+    "Heart electrical activity",
+    "Magnified view of tiny objects",
+    "Multiple physiological responses",
+    "Speed of a vehicle"
+   ],
+   "answer": 1,
+   "explanation": "Microscope measures Magnified view of tiny objects.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00714",
+   "question": "Which body part performs the function of Helps in breathing?",
+   "options": [
+    "Brain",
+    "Ovaries",
+    "Pituitary gland",
+    "Diaphragm"
+   ],
+   "answer": 3,
+   "explanation": "Helps in breathing is performed by the Diaphragm.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00715",
+   "question": "Which disease is caused by the deficiency of Vitamin B7?",
+   "options": [
+    "Night blindness",
+    "Delayed blood clotting",
+    "Anaemia and bone disorders",
+    "Dermatitis"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00716",
+   "question": "Mumps virus causes which of the following diseases?",
+   "options": [
+    "Yellow fever",
+    "Mumps",
+    "Leprosy",
+    "Hepatitis B"
+   ],
+   "answer": 1,
+   "explanation": "Mumps virus causes Mumps.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00717",
+   "question": "Who is credited with Periodic table?",
+   "options": [
+    "Jacob Perkins",
+    "Niels Bohr",
+    "Dmitri Mendeleev",
+    "Charles Darwin"
+   ],
+   "answer": 2,
+   "explanation": "Periodic table — Dmitri Mendeleev.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00718",
+   "question": "Zinc sulphate (ZnSO4.7H2O) is commonly known as which of the following?",
+   "options": [
+    "White vitriol",
+    "Oil of vitriol",
+    "Carbolic acid",
+    "Washing soda"
+   ],
+   "answer": 0,
+   "explanation": "Zinc sulphate (ZnSO4.7H2O) is commonly known as White vitriol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00719",
+   "question": "Which branch of science deals with Skin?",
+   "options": [
+    "Thermodynamics",
+    "Mechanics",
+    "Physiology",
+    "Dermatology"
+   ],
+   "answer": 3,
+   "explanation": "Dermatology deals with Skin.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00720",
+   "question": "Which of the following statements about Jupiter is correct?",
+   "options": [
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Nearest star to Earth",
+    "Rotates on its side with extreme axial tilt",
+    "Icy moon of Jupiter with a subsurface ocean"
+   ],
+   "answer": 0,
+   "explanation": "Jupiter: Gas giant with the Great Red Spot and Galilean moons.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00721",
+   "question": "Thomas Edison is known for which of the following?",
+   "options": [
+    "Ionisation theory of stars",
+    "Indian nuclear programme",
+    "Laws of inheritance",
+    "Phonograph and practical electric bulb"
+   ],
+   "answer": 3,
+   "explanation": "Thomas Edison is known for Phonograph and practical electric bulb.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00722",
+   "question": "In geography and Earth science, which answer matches: Which place in India receives the lowest rainfall?",
+   "options": [
+    "Richter scale",
+    "Metamorphic rock",
+    "Jaisalmer",
+    "Venus"
+   ],
+   "answer": 2,
+   "explanation": "Which place in India receives the lowest rainfall — Jaisalmer.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00723",
+   "question": "Digital India Programme is associated with which of the following?",
+   "options": [
+    "Global cooperation on solar energy",
+    "Clean cooking fuel for poor households",
+    "Electronic delivery of government services",
+    "Delivery of services through digital platforms"
+   ],
+   "answer": 3,
+   "explanation": "Digital India Programme — Delivery of services through digital platforms.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00724",
+   "question": "Multiprocessing is best described as which of the following?",
+   "options": [
+    "Running several tasks at the same time",
+    "Using more than one processor at a time",
+    "Program that executes code line by line",
+    "Malicious program disguised as useful software"
+   ],
+   "answer": 1,
+   "explanation": "Multiprocessing — Using more than one processor at a time.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00725",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Plastic waste - Reduces oxygen carrying capacity of blood",
+    "Plastic waste - Causes skin lesions and cancer in groundwater",
+    "Plastic waste - Causes eutrophication of water bodies",
+    "Plastic waste - Persists in the environment for centuries"
+   ],
+   "answer": 3,
+   "explanation": "Only Plastic waste - Persists in the environment for centuries is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00726",
+   "question": "Which element has the chemical symbol Be?",
+   "options": [
+    "Helium",
+    "Beryllium",
+    "Cerium",
+    "Hafnium"
+   ],
+   "answer": 1,
+   "explanation": "Be is the symbol of Beryllium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00727",
+   "question": "Which physical quantity is measured in Watt?",
+   "options": [
+    "Power",
+    "Magnetic flux",
+    "Electric current",
+    "Solid angle"
+   ],
+   "answer": 0,
+   "explanation": "Watt is the SI unit of Power.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00728",
+   "question": "Altimeter is used for which of the following purposes?",
+   "options": [
+    "Radiant energy",
+    "Altitude",
+    "Water absorption by plants",
+    "Rotational speed"
+   ],
+   "answer": 1,
+   "explanation": "Altimeter measures Altitude.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00729",
+   "question": "Which body part performs the function of Sensitive layer of the eye?",
+   "options": [
+    "Retina",
+    "Adrenal gland",
+    "Bone marrow",
+    "Thyroxine"
+   ],
+   "answer": 0,
+   "explanation": "Sensitive layer of the eye is performed by the Retina.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00730",
+   "question": "Which disease is caused by the deficiency of Fluorine?",
+   "options": [
+    "Tooth decay",
+    "Excessive bleeding",
+    "Megaloblastic anaemia",
+    "Muscle weakness"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Fluorine causes Tooth decay.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00731",
+   "question": "Wuchereria bancrofti causes which of the following diseases?",
+   "options": [
+    "Plague",
+    "Poliomyelitis",
+    "Smallpox",
+    "Filariasis"
+   ],
+   "answer": 3,
+   "explanation": "Wuchereria bancrofti causes Filariasis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00732",
+   "question": "Who is credited with Jet engine?",
+   "options": [
+    "Frank Whittle",
+    "Willis Carrier",
+    "Gregor Mendel",
+    "James Watt"
+   ],
+   "answer": 0,
+   "explanation": "Jet engine — Frank Whittle.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00733",
+   "question": "Trichloromethane (CHCl3) is commonly known as which of the following?",
+   "options": [
+    "Salt cake",
+    "Magnesia",
+    "Bleaching powder",
+    "Chloroform"
+   ],
+   "answer": 3,
+   "explanation": "Trichloromethane (CHCl3) is commonly known as Chloroform.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00734",
+   "question": "Which branch of science deals with Garden cultivation?",
+   "options": [
+    "Entomology",
+    "Electromagnetism",
+    "Apiculture",
+    "Horticulture"
+   ],
+   "answer": 3,
+   "explanation": "Horticulture deals with Garden cultivation.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00735",
+   "question": "Which of the following statements about Moon is correct?",
+   "options": [
+    "Natural satellite of Earth",
+    "Farthest known major planet from the Sun",
+    "Closest planet to the Sun",
+    "Ice giant with the coldest planetary atmosphere in the Solar System"
+   ],
+   "answer": 0,
+   "explanation": "Moon: Natural satellite of Earth.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00736",
+   "question": "Srinivasa Ramanujan is known for which of the following?",
+   "options": [
+    "Atomic theory",
+    "Indian space programme",
+    "Triple helical structure of collagen",
+    "Number theory"
+   ],
+   "answer": 3,
+   "explanation": "Srinivasa Ramanujan is known for Number theory.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00737",
+   "question": "In geography and Earth science, which answer matches: Which layer of the Earth is responsible for its magnetic field?",
+   "options": [
+    "Core",
+    "Tropical monsoon climate",
+    "Troposphere",
+    "Outer core"
+   ],
+   "answer": 3,
+   "explanation": "Which layer of the Earth is responsible for its magnetic field — Outer core.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00738",
+   "question": "MeghRaj is associated with which of the following?",
+   "options": [
+    "Soft landing near the lunar south pole",
+    "Radar imaging satellites for all-weather observation",
+    "Cloud computing initiative of the government",
+    "Discovery of water molecules on the Moon"
+   ],
+   "answer": 2,
+   "explanation": "MeghRaj — Cloud computing initiative of the government.",
+   "topic": "Missions and Programmes",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00739",
+   "question": "Domain name is best described as which of the following?",
+   "options": [
+    "Human readable name of a website",
+    "Program that maintains and optimises the system",
+    "Object oriented programming language",
+    "L1, L2 and L3 are cache levels"
+   ],
+   "answer": 0,
+   "explanation": "Domain name — Human readable name of a website.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00740",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Plastic waste - Causes genetic damage and cancer",
+    "Plastic waste - Cause acid rain and smog",
+    "Plastic waste - Persists in the environment for centuries",
+    "Plastic waste - Reduces oxygen carrying capacity of blood"
+   ],
+   "answer": 2,
+   "explanation": "Only Plastic waste - Persists in the environment for centuries is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00741",
+   "question": "Which element has the chemical symbol Ta?",
+   "options": [
+    "Indium",
+    "Argon",
+    "Krypton",
+    "Tantalum"
+   ],
+   "answer": 3,
+   "explanation": "Ta is the symbol of Tantalum.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00742",
+   "question": "Which physical quantity is measured in Ohm?",
+   "options": [
+    "Viscosity (dynamic)",
+    "Luminous flux",
+    "Energy",
+    "Electrical resistance"
+   ],
+   "answer": 3,
+   "explanation": "Ohm is the SI unit of Electrical resistance.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00743",
+   "question": "Pyrometer is used for which of the following purposes?",
+   "options": [
+    "Blood pressure variations",
+    "High temperature",
+    "Temperature",
+    "Hearing sensitivity"
+   ],
+   "answer": 1,
+   "explanation": "Pyrometer measures High temperature.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00744",
+   "question": "Which body part performs the function of Transport of oxygen?",
+   "options": [
+    "Vena cava",
+    "Spleen",
+    "Red blood cells",
+    "Skin"
+   ],
+   "answer": 2,
+   "explanation": "Transport of oxygen is performed by the Red blood cells.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00745",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Potassium - Excessive bleeding",
+    "Potassium - Muscle weakness",
+    "Potassium - Ariboflavinosis",
+    "Potassium - Rickets"
+   ],
+   "answer": 1,
+   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00746",
+   "question": "Rhinovirus causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Common cold",
+    "AIDS",
+    "Chikungunya"
+   ],
+   "answer": 1,
+   "explanation": "Rhinovirus causes Common cold.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00747",
+   "question": "Who is credited with Atom (nuclear model)?",
+   "options": [
+    "Galileo Galilei",
+    "Tim Berners-Lee",
+    "Niels Bohr",
+    "Wright Brothers"
+   ],
+   "answer": 2,
+   "explanation": "Atom (nuclear model) — Niels Bohr.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00748",
+   "question": "Magnesium hydroxide (Mg(OH)2) is commonly known as which of the following?",
+   "options": [
+    "Milk of magnesia",
+    "Vinegar",
+    "Epsom salt",
+    "Gypsum"
+   ],
+   "answer": 0,
+   "explanation": "Magnesium hydroxide (Mg(OH)2) is commonly known as Milk of magnesia.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00749",
+   "question": "Which branch of science deals with Drugs and medicines?",
+   "options": [
+    "Ornithology",
+    "Physics",
+    "Neurology",
+    "Pharmacology"
+   ],
+   "answer": 3,
+   "explanation": "Pharmacology deals with Drugs and medicines.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00750",
+   "question": "Which of the following statements about Venus is correct?",
+   "options": [
+    "Third planet from the Sun",
+    "Often called Earth's twin due to similar size",
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Brightest star in the night sky"
+   ],
+   "answer": 1,
+   "explanation": "Venus: Often called Earth's twin due to similar size.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00751",
+   "question": "Watson and Crick is known for which of the following?",
+   "options": [
+    "Molecular theory and Avogadro's law",
+    "Laws of motion and gravitation",
+    "Improvements to the steam engine",
+    "Double helix structure of DNA"
+   ],
+   "answer": 3,
+   "explanation": "Watson and Crick is known for Double helix structure of DNA.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00752",
+   "question": "In geography and Earth science, which answer matches: What is the point of origin of an earthquake called?",
+   "options": [
+    "Oxygen",
+    "Troposphere",
+    "Magma",
+    "Focus"
+   ],
+   "answer": 3,
+   "explanation": "What is the point of origin of an earthquake called — Focus.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00753",
+   "question": "Which mission is described as: Heritage city development and rejuvenation?",
+   "options": [
+    "Khelo India",
+    "Digital India Programme",
+    "Navic-1",
+    "HRIDAY"
+   ],
+   "answer": 3,
+   "explanation": "Heritage city development and rejuvenation describes HRIDAY.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00754",
+   "question": "GUI is best described as which of the following?",
+   "options": [
+    "L1, L2 and L3 are cache levels",
+    "Interface that uses icons and windows",
+    "Wireless local area networking technology",
+    "Language used to style web pages"
+   ],
+   "answer": 1,
+   "explanation": "GUI — Interface that uses icons and windows.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00755",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Carbon monoxide - Cause algal blooms in water",
+    "Carbon monoxide - Raises water temperature and harms aquatic life",
+    "Carbon monoxide - Cause acid rain and smog",
+    "Carbon monoxide - Reduces oxygen carrying capacity of blood"
+   ],
+   "answer": 3,
+   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00756",
+   "question": "Which element has the chemical symbol Cr?",
+   "options": [
+    "Chromium",
+    "Polonium",
+    "Rhenium",
+    "Gadolinium"
+   ],
+   "answer": 0,
+   "explanation": "Cr is the symbol of Chromium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00757",
+   "question": "Which physical quantity is measured in Kelvin?",
+   "options": [
+    "Energy",
+    "Entropy",
+    "Temperature",
+    "Electric current"
+   ],
+   "answer": 2,
+   "explanation": "Kelvin is the SI unit of Temperature.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00758",
+   "question": "Manometer is used for which of the following purposes?",
+   "options": [
+    "Time accurately",
+    "Heartbeats",
+    "Humidity",
+    "Gas pressure"
+   ],
+   "answer": 3,
+   "explanation": "Manometer measures Gas pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00759",
+   "question": "Which body part performs the function of Transport of nutrients?",
+   "options": [
+    "Cornea",
+    "Hemoglobin",
+    "Vena cava",
+    "Plasma"
+   ],
+   "answer": 3,
+   "explanation": "Transport of nutrients is performed by the Plasma.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00760",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Potassium - Tetany",
+    "Potassium - Pernicious anaemia",
+    "Potassium - Muscle weakness",
+    "Potassium - Anaemia"
+   ],
+   "answer": 2,
+   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00761",
+   "question": "Fungi causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Leprosy",
+    "Ringworm",
+    "Hepatitis B"
+   ],
+   "answer": 2,
+   "explanation": "Fungi causes Ringworm.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00762",
+   "question": "Who is credited with Penicillin?",
+   "options": [
+    "John Logie Baird",
+    "Isaac Newton",
+    "Alexander Fleming",
+    "Charles Babbage"
+   ],
+   "answer": 2,
+   "explanation": "Penicillin — Alexander Fleming.",
+   "topic": "Inventions and Discoveries",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00763",
+   "question": "Nitric acid (HNO3) is commonly known as which of the following?",
+   "options": [
+    "Alcohol",
+    "Quick lime",
+    "Aqua fortis",
+    "Formalin"
+   ],
+   "answer": 2,
+   "explanation": "Nitric acid (HNO3) is commonly known as Aqua fortis.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00764",
+   "question": "Which branch of science deals with Diseases?",
+   "options": [
+    "Astronomy",
+    "Pathology",
+    "Nuclear physics",
+    "Oceanography"
+   ],
+   "answer": 1,
+   "explanation": "Pathology deals with Diseases.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00765",
+   "question": "Which of the following statements about Earth is correct?",
+   "options": [
+    "Seventh planet from the Sun",
+    "Known as the Blue Planet because of its liquid water oceans",
+    "Giant cloud of gas and dust in space",
+    "Fourth planet from the Sun"
+   ],
+   "answer": 1,
+   "explanation": "Earth: Known as the Blue Planet because of its liquid water oceans.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00766",
+   "question": "Louis Pasteur is known for which of the following?",
+   "options": [
+    "Electromagnetic theory",
+    "Germ theory and pasteurisation",
+    "Missile and space launch technology",
+    "Periodic table of elements"
+   ],
+   "answer": 1,
+   "explanation": "Louis Pasteur is known for Germ theory and pasteurisation.",
+   "topic": "Scientists",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00767",
+   "question": "In geography and Earth science, which answer matches: What is molten rock below the Earth's surface called?",
+   "options": [
+    "Magma",
+    "Mango showers",
+    "Mars",
+    "Eye"
+   ],
+   "answer": 0,
+   "explanation": "What is molten rock below the Earth's surface called — Magma.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00768",
+   "question": "Which mission is described as: Cloud computing initiative of the government?",
+   "options": [
+    "National Skill Development Mission",
+    "National Digital Library",
+    "MeghRaj",
+    "National Action Plan on Climate Change"
+   ],
+   "answer": 2,
+   "explanation": "Cloud computing initiative of the government describes MeghRaj.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00769",
+   "question": "Bluetooth is best described as which of the following?",
+   "options": [
+    "Address of a resource on the internet",
+    "Number system with base sixteen",
+    "Short range wireless technology",
+    "Temporary storage for frequently used data"
+   ],
+   "answer": 2,
+   "explanation": "Bluetooth — Short range wireless technology.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00770",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Carbon monoxide - Causes skin lesions and cancer in groundwater",
+    "Carbon monoxide - Damage marine life and coastlines",
+    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
+    "Carbon monoxide - Causes hearing loss"
+   ],
+   "answer": 2,
+   "explanation": "Only Carbon monoxide - Reduces oxygen carrying capacity of blood is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00771",
+   "question": "Which element has the chemical symbol Ac?",
+   "options": [
+    "Actinium",
+    "Tennessine",
+    "Tungsten",
+    "Vanadium"
+   ],
+   "answer": 0,
+   "explanation": "Ac is the symbol of Actinium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00772",
+   "question": "Which physical quantity is measured in Coulomb?",
+   "options": [
+    "Electric charge",
+    "Radioactivity",
+    "Inductance",
+    "Frequency"
+   ],
+   "answer": 0,
+   "explanation": "Coulomb is the SI unit of Electric charge.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00773",
+   "question": "Barometer is used for which of the following purposes?",
+   "options": [
+    "Humidity",
+    "Atmospheric pressure",
+    "Wind speed",
+    "Distant objects"
+   ],
+   "answer": 1,
+   "explanation": "Barometer measures Atmospheric pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00774",
+   "question": "Which body part performs the function of Largest artery?",
+   "options": [
+    "Aorta",
+    "Adrenal gland",
+    "Insulin",
+    "Pancreas"
+   ],
+   "answer": 0,
+   "explanation": "Largest artery is performed by the Aorta.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00775",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Muscle weakness",
+    "Vitamin A - Beri Beri",
+    "Vitamin A - Night blindness",
+    "Vitamin A - Tooth decay"
+   ],
+   "answer": 2,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00776",
+   "question": "Yersinia pestis bacteria causes which of the following diseases?",
+   "options": [
+    "Malaria",
+    "Poliomyelitis",
+    "Plague",
+    "Hepatitis A"
+   ],
+   "answer": 2,
+   "explanation": "Yersinia pestis bacteria causes Plague.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00777",
+   "question": "Wilhelm Roentgen is associated with which of the following?",
+   "options": [
+    "Periodic table",
+    "X-ray",
+    "Circulation of blood",
+    "Television"
+   ],
+   "answer": 1,
+   "explanation": "Wilhelm Roentgen is associated with X-ray.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00950",
+   "id": "general-science-00778",
+   "question": "Sodium sulphate (Na2SO4) is commonly known as which of the following?",
+   "options": [
+    "Spirit of salt",
+    "Salt cake",
+    "Bleaching powder",
+    "Laughing gas"
+   ],
+   "answer": 1,
+   "explanation": "Sodium sulphate (Na2SO4) is commonly known as Salt cake.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00779",
+   "question": "Mechanics is the study of which of the following?",
+   "options": [
+    "Motion and forces",
+    "Viruses",
+    "Silk production",
+    "Chemical processes in living organisms"
+   ],
+   "answer": 0,
+   "explanation": "Mechanics is the study of Motion and forces.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00780",
+   "question": "Which of the following statements about Mars is correct?",
+   "options": [
+    "Dwarf planet in the Kuiper belt, formerly classified as the ninth planet",
+    "Known as the Red Planet",
+    "Often called Earth's twin due to similar size",
+    "Largest canyon system in the Solar System, located on Mars"
+   ],
+   "answer": 1,
+   "explanation": "Mars: Known as the Red Planet.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00781",
+   "question": "Which scientist is associated with Indian nuclear programme?",
+   "options": [
+    "Homi Bhabha",
+    "Daniel Fahrenheit",
+    "Salim Ali",
+    "Marie Curie"
+   ],
+   "answer": 0,
+   "explanation": "Indian nuclear programme is associated with Homi Bhabha.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00782",
+   "question": "In geography and Earth science, which answer matches: Which planet is nearest to the Earth?",
+   "options": [
+    "Saturn",
+    "Aluminium",
+    "October to November",
+    "Venus"
+   ],
+   "answer": 3,
+   "explanation": "Which planet is nearest to the Earth — Venus.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00783",
+   "question": "Which mission is described as: Free online courses platform?",
+   "options": [
+    "Project Lion",
+    "SWAYAM",
+    "Gaganyaan",
+    "RISAT"
+   ],
+   "answer": 1,
+   "explanation": "Free online courses platform describes SWAYAM.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00784",
+   "question": "Ransomware is best described as which of the following?",
+   "options": [
+    "Standard code for representing characters",
+    "Main circuit board of a computer",
+    "Malware that locks files and demands payment",
+    "Output device that produces hard copies"
+   ],
+   "answer": 2,
+   "explanation": "Ransomware — Malware that locks files and demands payment.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00785",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Lead - Damages the nervous system",
+    "Lead - Persists in the environment for centuries",
+    "Lead - Cause acid rain and smog",
+    "Lead - Damage marine life and coastlines"
+   ],
+   "answer": 0,
+   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00786",
+   "question": "Which element has the chemical symbol Ts?",
+   "options": [
+    "Tennessine",
+    "Thorium",
+    "Rutherfordium",
+    "Sulphur"
+   ],
+   "answer": 0,
+   "explanation": "Ts is the symbol of Tennessine.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00787",
+   "question": "Which physical quantity is measured in Weber?",
+   "options": [
+    "Magnetic flux",
+    "Radioactivity",
+    "Plane angle",
+    "Luminous intensity"
+   ],
+   "answer": 0,
+   "explanation": "Weber is the SI unit of Magnetic flux.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00788",
+   "question": "Odometer and Speedometer is used for which of the following purposes?",
+   "options": [
+    "Properties of light",
+    "Rotational speed",
+    "Ionising radiation",
+    "Speed and distance"
+   ],
+   "answer": 3,
+   "explanation": "Odometer and Speedometer measures Speed and distance.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00789",
+   "question": "Which body part performs the function of Basic filtering units of the kidney?",
+   "options": [
+    "Nephrons",
+    "Alveoli",
+    "Testes",
+    "Cornea"
+   ],
+   "answer": 0,
+   "explanation": "Basic filtering units of the kidney is performed by the Nephrons.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00790",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Muscle weakness",
+    "Vitamin A - Night blindness",
+    "Vitamin A - Anaemia and bone disorders",
+    "Vitamin A - Anaemia"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00791",
+   "question": "Entamoeba histolytica causes which of the following diseases?",
+   "options": [
+    "Amoebic dysentery",
+    "Chickenpox",
+    "Influenza",
+    "Measles"
+   ],
+   "answer": 0,
+   "explanation": "Entamoeba histolytica causes Amoebic dysentery.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00792",
+   "question": "Charles Babbage is associated with which of the following?",
+   "options": [
+    "Computer (analytical engine)",
+    "Quantum theory",
+    "Polio vaccine",
+    "Nitrogen"
+   ],
+   "answer": 0,
+   "explanation": "Charles Babbage is associated with Computer (analytical engine).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00793",
+   "question": "Calcium hydroxide (Ca(OH)2) is commonly known as which of the following?",
+   "options": [
+    "Talc",
+    "Lime water",
+    "Quartz",
+    "Aspirin"
+   ],
+   "answer": 1,
+   "explanation": "Calcium hydroxide (Ca(OH)2) is commonly known as Lime water.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00794",
+   "question": "Physics is the study of which of the following?",
+   "options": [
+    "Matter, energy and their interactions",
+    "Heart",
+    "Heredity and variation",
+    "Heat and energy transfer"
+   ],
+   "answer": 0,
+   "explanation": "Physics is the study of Matter, energy and their interactions.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00795",
+   "question": "Which of the following statements about Neptune is correct?",
+   "options": [
+    "Eighth planet from the Sun",
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Occurs when the Moon passes directly between the Sun and Earth",
+    "Brightest star in the night sky"
+   ],
+   "answer": 0,
+   "explanation": "Neptune: Eighth planet from the Sun.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00796",
+   "question": "Which scientist is associated with Laws of motion and gravitation?",
+   "options": [
+    "Isaac Newton",
+    "Guglielmo Marconi",
+    "Alexander Fleming",
+    "Meghnad Saha"
+   ],
+   "answer": 0,
+   "explanation": "Laws of motion and gravitation is associated with Isaac Newton.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00797",
+   "question": "In geography and Earth science, which answer matches: Which is the thinnest layer of the Earth?",
+   "options": [
+    "Wind vane",
+    "Crust",
+    "Mawsynram",
+    "Venus"
+   ],
+   "answer": 1,
+   "explanation": "Which is the thinnest layer of the Earth — Crust.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00798",
+   "question": "Which mission is described as: Lunar orbiter studying the Moon?",
+   "options": [
+    "GSLV Mk III",
+    "Chandrayaan-2",
+    "e-Kranti",
+    "Ujjwala Mission"
+   ],
+   "answer": 1,
+   "explanation": "Lunar orbiter studying the Moon describes Chandrayaan-2.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00799",
+   "question": "Multitasking is best described as which of the following?",
+   "options": [
+    "Protocol for transferring files",
+    "Input device that captures sound",
+    "Running several tasks at the same time",
+    "Small file stored by a website in the browser"
+   ],
+   "answer": 2,
+   "explanation": "Multitasking — Running several tasks at the same time.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00800",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Lead - Causes eutrophication of water bodies",
+    "Lead - Damage marine life and coastlines",
+    "Lead - Damages the nervous system",
+    "Lead - Potent greenhouse gas from livestock and paddy fields"
+   ],
+   "answer": 2,
+   "explanation": "Only Lead - Damages the nervous system is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00801",
+   "question": "Which element has the chemical symbol Po?",
+   "options": [
+    "Darmstadtium",
+    "Zinc",
+    "Polonium",
+    "Astatine"
+   ],
+   "answer": 2,
+   "explanation": "Po is the symbol of Polonium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00802",
+   "question": "Which physical quantity is measured in Becquerel?",
+   "options": [
+    "Viscosity (dynamic)",
+    "Plane angle",
+    "Frequency",
+    "Radioactivity"
+   ],
+   "answer": 3,
+   "explanation": "Becquerel is the SI unit of Radioactivity.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00803",
+   "question": "Kymograph is used for which of the following purposes?",
+   "options": [
+    "Speed of a vehicle",
+    "Turbidity of liquid",
+    "Heartbeats",
+    "Blood pressure variations"
+   ],
+   "answer": 3,
+   "explanation": "Kymograph measures Blood pressure variations.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00804",
+   "question": "Which body part performs the function of Master gland of the body?",
+   "options": [
+    "Vena cava",
+    "Insulin",
+    "Bone marrow",
+    "Pituitary gland"
+   ],
+   "answer": 3,
+   "explanation": "Master gland of the body is performed by the Pituitary gland.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00805",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Phosphorus - Osteoporosis",
+    "Phosphorus - Rickets in children",
+    "Phosphorus - Paresthesia",
+    "Phosphorus - Ariboflavinosis"
+   ],
+   "answer": 1,
+   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00806",
+   "question": "Treponema pallidum bacteria causes which of the following diseases?",
+   "options": [
+    "Syphilis",
+    "Rabies",
+    "Cholera",
+    "Measles"
+   ],
+   "answer": 0,
+   "explanation": "Treponema pallidum bacteria causes Syphilis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00807",
+   "question": "Michael Faraday is associated with which of the following?",
+   "options": [
+    "Jet engine",
+    "Atom (nuclear model)",
+    "Electron",
+    "Electromagnetic induction"
+   ],
+   "answer": 3,
+   "explanation": "Michael Faraday is associated with Electromagnetic induction.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00808",
+   "question": "Ferrous sulphate (FeSO4.7H2O) is commonly known as which of the following?",
+   "options": [
+    "Oil of vitriol",
+    "Green vitriol",
+    "Spirit of salt",
+    "Borax"
+   ],
+   "answer": 1,
+   "explanation": "Ferrous sulphate (FeSO4.7H2O) is commonly known as Green vitriol.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00809",
+   "question": "Palaeontology is the study of which of the following?",
+   "options": [
+    "Diseases",
+    "Reptiles and amphibians",
+    "Motion and forces",
+    "Fossils"
+   ],
+   "answer": 3,
+   "explanation": "Palaeontology is the study of Fossils.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00810",
+   "question": "Which of the following statements about Ceres is correct?",
+   "options": [
+    "Largest moon of Saturn",
+    "Largest object in the main asteroid belt",
+    "Galaxy containing the Solar System",
+    "Occurs when Earth passes directly between the Sun and the Moon"
+   ],
+   "answer": 1,
+   "explanation": "Ceres: Largest object in the main asteroid belt.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00811",
+   "question": "Which scientist is associated with Ohm's law?",
+   "options": [
+    "Louis Pasteur",
+    "Jacques Charles",
+    "Homi Bhabha",
+    "Georg Ohm"
+   ],
+   "answer": 3,
+   "explanation": "Ohm's law is associated with Georg Ohm.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00812",
+   "question": "In geography and Earth science, which answer matches: Which planet is known as the Morning Star?",
+   "options": [
+    "Lava",
+    "Igneous rock",
+    "Venus",
+    "Jupiter"
+   ],
+   "answer": 2,
+   "explanation": "Which planet is known as the Morning Star — Venus.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00813",
+   "question": "Which mission is described as: Conservation of river and marine dolphins?",
+   "options": [
+    "Navic-1",
+    "HRIDAY",
+    "Project Dolphin",
+    "BharatNet"
+   ],
+   "answer": 2,
+   "explanation": "Conservation of river and marine dolphins describes Project Dolphin.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00814",
+   "question": "IP address is best described as which of the following?",
+   "options": [
+    "Device that forwards data between networks",
+    "Program that converts assembly language to machine code",
+    "Unique address of a device on a network",
+    "Power supply unit of a computer"
+   ],
+   "answer": 2,
+   "explanation": "IP address — Unique address of a device on a network.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00815",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Mercury - Damage marine life and coastlines",
+    "Mercury - Causes eutrophication of water bodies",
+    "Mercury - Causes skin lesions and cancer in groundwater",
+    "Mercury - Bioaccumulates and damages the brain"
+   ],
+   "answer": 3,
+   "explanation": "Only Mercury - Bioaccumulates and damages the brain is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00816",
+   "question": "Which element has the chemical symbol Tl?",
+   "options": [
+    "Lawrencium",
+    "Bohrium",
+    "Thallium",
+    "Gadolinium"
+   ],
+   "answer": 2,
+   "explanation": "Tl is the symbol of Thallium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00817",
+   "question": "Which physical quantity is measured in Ampere?",
+   "options": [
+    "Magnetic flux density",
+    "Absorbed dose",
+    "Solid angle",
+    "Electric current"
+   ],
+   "answer": 3,
+   "explanation": "Ampere is the SI unit of Electric current.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00818",
+   "question": "Transducer is used for which of the following purposes?",
+   "options": [
+    "Plant growth",
+    "Small electric currents",
+    "One form of energy into another",
+    "Electric potential difference"
+   ],
+   "answer": 2,
+   "explanation": "Transducer measures One form of energy into another.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00819",
+   "question": "Which body part performs the function of Controls blood sugar?",
+   "options": [
+    "Platelets",
+    "Aorta",
+    "Insulin",
+    "Pituitary gland"
+   ],
+   "answer": 2,
+   "explanation": "Controls blood sugar is performed by the Insulin.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00820",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Phosphorus - Tooth decay",
+    "Phosphorus - Rickets in children",
+    "Phosphorus - Paresthesia",
+    "Phosphorus - Pernicious anaemia"
+   ],
+   "answer": 1,
+   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00821",
+   "question": "Chikungunya virus causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Rabies",
+    "Diphtheria",
+    "Chikungunya"
+   ],
+   "answer": 3,
+   "explanation": "Chikungunya virus causes Chikungunya.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00822",
+   "question": "Ernest Rutherford is associated with which of the following?",
+   "options": [
+    "Polio vaccine",
+    "Vaccination against smallpox",
+    "Jet engine",
+    "Proton"
+   ],
+   "answer": 3,
+   "explanation": "Ernest Rutherford is associated with Proton.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00823",
+   "question": "Acetylsalicylic acid is commonly known as which of the following?",
+   "options": [
+    "TNT",
+    "Aspirin",
+    "Talc",
+    "Bleaching powder"
+   ],
+   "answer": 1,
+   "explanation": "Acetylsalicylic acid is commonly known as Aspirin.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00824",
+   "question": "Horticulture is the study of which of the following?",
+   "options": [
+    "Insects",
+    "Garden cultivation",
+    "Microorganisms",
+    "Nervous system"
+   ],
+   "answer": 1,
+   "explanation": "Horticulture is the study of Garden cultivation.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00825",
+   "question": "Which of the following statements about Ganymede is correct?",
+   "options": [
+    "Often called Earth's twin due to similar size",
+    "Largest moon in the Solar System, orbiting Jupiter",
+    "Largest planet in the Solar System",
+    "Fourth planet from the Sun"
+   ],
+   "answer": 1,
+   "explanation": "Ganymede: Largest moon in the Solar System, orbiting Jupiter.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00826",
+   "question": "Which scientist is associated with Number theory?",
+   "options": [
+    "John Dalton",
+    "Srinivasa Ramanujan",
+    "Michael Faraday",
+    "James Watt"
+   ],
+   "answer": 1,
+   "explanation": "Number theory is associated with Srinivasa Ramanujan.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00827",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures wind direction?",
+   "options": [
+    "Wind vane",
+    "Igneous rock",
+    "About 21 per cent",
+    "Diamond"
+   ],
+   "answer": 0,
+   "explanation": "Which instrument measures wind direction — Wind vane.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00828",
+   "question": "Which mission is described as: Urban water supply and sewerage improvement?",
+   "options": [
+    "Chandrayaan-3",
+    "BharatNet",
+    "AMRUT",
+    "National Green Hydrogen Mission"
+   ],
+   "answer": 2,
+   "explanation": "Urban water supply and sewerage improvement describes AMRUT.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00829",
+   "question": "ASCII is best described as which of the following?",
+   "options": [
+    "Standard code for representing characters",
+    "Wireless local area networking technology",
+    "Software whose source code is freely available",
+    "Software that manages databases"
+   ],
+   "answer": 0,
+   "explanation": "ASCII — Standard code for representing characters.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00830",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Mercury - Persists in the environment for centuries",
+    "Mercury - Bioaccumulates and damages the brain",
+    "Mercury - Causes genetic damage and cancer",
+    "Mercury - Causes skin lesions and cancer in groundwater"
+   ],
+   "answer": 1,
+   "explanation": "Only Mercury - Bioaccumulates and damages the brain is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00831",
+   "question": "Which element has the chemical symbol Re?",
+   "options": [
+    "Rhenium",
+    "Zirconium",
+    "Yttrium",
+    "Silver"
+   ],
+   "answer": 0,
+   "explanation": "Re is the symbol of Rhenium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00832",
+   "question": "Which physical quantity is measured in Joule per Kelvin?",
+   "options": [
+    "Magnetic flux",
+    "Entropy",
+    "Force",
+    "Electric potential"
+   ],
+   "answer": 1,
+   "explanation": "Joule per Kelvin is the SI unit of Entropy.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00833",
+   "question": "Periscope is used for which of the following purposes?",
+   "options": [
+    "Magnified view of tiny objects",
+    "Wind speed",
+    "Humidity",
+    "Objects above obstacles"
+   ],
+   "answer": 3,
+   "explanation": "Periscope measures Objects above obstacles.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00834",
+   "question": "Which body part performs the function of Filtration of blood and urine formation?",
+   "options": [
+    "Villi",
+    "Liver",
+    "Pancreas",
+    "Kidneys"
+   ],
+   "answer": 3,
+   "explanation": "Filtration of blood and urine formation is performed by the Kidneys.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00835",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Fluorine - Tooth decay",
+    "Fluorine - Paresthesia",
+    "Fluorine - Night blindness",
+    "Fluorine - Ariboflavinosis"
+   ],
+   "answer": 0,
+   "explanation": "Only Fluorine - Tooth decay is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00836",
+   "question": "Hepatitis A virus causes which of the following diseases?",
+   "options": [
+    "Smallpox",
+    "Hepatitis A",
+    "Filariasis",
+    "Influenza"
+   ],
+   "answer": 1,
+   "explanation": "Hepatitis A virus causes Hepatitis A.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00837",
+   "question": "Henry Cavendish is associated with which of the following?",
+   "options": [
+    "Hydrogen",
+    "Air conditioner",
+    "Diesel engine",
+    "Radio"
+   ],
+   "answer": 0,
+   "explanation": "Henry Cavendish is associated with Hydrogen.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00838",
+   "question": "Silicon dioxide (SiO2) is commonly known as which of the following?",
+   "options": [
+    "Chloroform",
+    "Quartz",
+    "Marble",
+    "Baking soda"
+   ],
+   "answer": 1,
+   "explanation": "Silicon dioxide (SiO2) is commonly known as Quartz.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00839",
+   "question": "Apiculture is the study of which of the following?",
+   "options": [
+    "Beekeeping",
+    "Fishes",
+    "Skin",
+    "Microorganisms"
+   ],
+   "answer": 0,
+   "explanation": "Apiculture is the study of Beekeeping.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00840",
+   "question": "Which of the following statements about Mercury is correct?",
+   "options": [
+    "Giant cloud of gas and dust in space",
+    "Smallest planet in the Solar System",
+    "Largest volcano in the Solar System, located on Mars",
+    "Fifth planet from the Sun"
+   ],
+   "answer": 1,
+   "explanation": "Mercury: Smallest planet in the Solar System.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00841",
+   "question": "Which scientist is associated with Triple helical structure of collagen?",
+   "options": [
+    "G. N. Ramachandran",
+    "Robert Boyle",
+    "Thomas Edison",
+    "Michael Faraday"
+   ],
+   "answer": 0,
+   "explanation": "Triple helical structure of collagen is associated with G. N. Ramachandran.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00842",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the seasonal reversal of winds called - Lava",
+    "What is the seasonal reversal of winds called - Monsoon",
+    "What is the seasonal reversal of winds called - June to September",
+    "What is the seasonal reversal of winds called - Jupiter"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00843",
+   "question": "Which mission is described as: Regional navigation satellite?",
+   "options": [
+    "Ek Bharat Shreshtha Bharat",
+    "Navic-1",
+    "Project Tiger",
+    "Digital India Programme"
+   ],
+   "answer": 1,
+   "explanation": "Regional navigation satellite describes Navic-1.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00844",
+   "question": "Malware is best described as which of the following?",
+   "options": [
+    "Software designed to damage or intrude",
+    "Security system that filters network traffic",
+    "When data requested is found in cache memory",
+    "Wireless local area networking technology"
+   ],
+   "answer": 0,
+   "explanation": "Malware — Software designed to damage or intrude.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00845",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Radioactive waste - Causes genetic damage and cancer",
+    "Radioactive waste - Cause acid rain and smog",
+    "Radioactive waste - Air pollution with fine particulate matter",
+    "Radioactive waste - Damages the nervous system"
+   ],
+   "answer": 0,
+   "explanation": "Only Radioactive waste - Causes genetic damage and cancer is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00846",
+   "question": "Which element has the chemical symbol Ir?",
+   "options": [
+    "Iridium",
+    "Boron",
+    "Hassium",
+    "Erbium"
+   ],
+   "answer": 0,
+   "explanation": "Ir is the symbol of Iridium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00847",
+   "question": "Which physical quantity is measured in Newton?",
+   "options": [
+    "Force",
+    "Luminous intensity",
+    "Electrical conductance",
+    "Illuminance"
+   ],
+   "answer": 0,
+   "explanation": "Newton is the SI unit of Force.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00848",
+   "question": "Spectrometer is used for which of the following purposes?",
+   "options": [
+    "Distance travelled",
+    "Properties of light",
+    "Distant objects",
+    "Electric current"
+   ],
+   "answer": 1,
+   "explanation": "Spectrometer measures Properties of light.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00849",
+   "question": "Which body part performs the function of Detoxification and bile secretion?",
+   "options": [
+    "Lungs",
+    "Cornea",
+    "Liver",
+    "Diaphragm"
+   ],
+   "answer": 2,
+   "explanation": "Detoxification and bile secretion is performed by the Liver.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00850",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Fluorine - Dehydration",
+    "Fluorine - Tooth decay",
+    "Fluorine - Ariboflavinosis",
+    "Fluorine - Muscle weakness"
+   ],
+   "answer": 1,
+   "explanation": "Only Fluorine - Tooth decay is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00851",
+   "question": "Dengue virus causes which of the following diseases?",
+   "options": [
+    "Chikungunya",
+    "Athlete's foot",
+    "Dengue",
+    "Syphilis"
+   ],
+   "answer": 2,
+   "explanation": "Dengue virus causes Dengue.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00852",
+   "question": "James Chadwick is associated with which of the following?",
+   "options": [
+    "Motor car",
+    "DNA double helix structure",
+    "Blood groups",
+    "Neutron"
+   ],
+   "answer": 3,
+   "explanation": "James Chadwick is associated with Neutron.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00853",
    "question": "Calcium oxychloride (CaOCl2) is commonly known as which of the following?",
    "options": [
     "Bleaching powder",
-    "Laughing gas",
-    "Magnesia",
-    "Baking powder"
+    "Caustic soda",
+    "Lime water",
+    "Aspirin"
    ],
    "answer": 0,
    "explanation": "Calcium oxychloride (CaOCl2) is commonly known as Bleaching powder.",
@@ -14265,357 +12810,1032 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00951",
-   "question": "Taxonomy is the study of which of the following?",
+   "id": "general-science-00854",
+   "question": "Microbiology is the study of which of the following?",
    "options": [
-    "Composition and properties of substances",
-    "Organisms and their environment",
-    "Classification of organisms",
-    "Functions of living organisms"
+    "Microorganisms",
+    "Postage stamps",
+    "Reptiles and amphibians",
+    "Composition and properties of substances"
    ],
-   "answer": 2,
-   "explanation": "Taxonomy is the study of Classification of organisms.",
+   "answer": 0,
+   "explanation": "Microbiology is the study of Microorganisms.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00952",
-   "question": "Which of the following statements about Mars is correct?",
+   "id": "general-science-00855",
+   "question": "Which of the following statements about Mercury is correct?",
    "options": [
-    "Second",
-    "Smallest planet",
-    "Mars",
-    "Seventh"
+    "First planet from the Sun",
+    "Largest planet in the Solar System",
+    "Giant cloud of gas and dust in space",
+    "Galaxy containing the Solar System"
    ],
-   "answer": 2,
-   "explanation": "Mars: Mars.",
+   "answer": 0,
+   "explanation": "Mercury: First planet from the Sun.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00953",
-   "question": "Which scientist is associated with Absolute temperature scale?",
+   "id": "general-science-00856",
+   "question": "Which scientist is associated with Electromagnetic induction?",
    "options": [
-    "Albert Einstein",
-    "Robert Koch",
-    "Lord Kelvin",
-    "Gregor Mendel"
+    "Michael Faraday",
+    "P. C. Mahalanobis",
+    "Jacques Charles",
+    "Albert Einstein"
    ],
-   "answer": 2,
-   "explanation": "Absolute temperature scale is associated with Lord Kelvin.",
+   "answer": 0,
+   "explanation": "Electromagnetic induction is associated with Michael Faraday.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00954",
+   "id": "general-science-00857",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the point on the surface above the earthquake focus called - Venus",
-    "What is the point on the surface above the earthquake focus called - Loo",
-    "What is the point on the surface above the earthquake focus called - Jupiter",
-    "What is the point on the surface above the earthquake focus called - Epicentre"
+    "What is the seasonal reversal of winds called - Stratosphere",
+    "What is the seasonal reversal of winds called - Monsoon",
+    "What is the seasonal reversal of winds called - Mars",
+    "What is the seasonal reversal of winds called - Saturn"
    ],
-   "answer": 3,
-   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
+   "answer": 1,
+   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00955",
-   "question": "Which mission is described as: Green hydrogen production and export hub?",
+   "id": "general-science-00858",
+   "question": "Which mission is described as: Eight national missions on climate?",
    "options": [
-    "National Green Hydrogen Mission",
-    "Khelo India",
-    "International Solar Alliance",
-    "Ek Bharat Shreshtha Bharat"
+    "Project Tiger",
+    "Fit India Movement",
+    "National Action Plan on Climate Change",
+    "Chandrayaan-3"
    ],
-   "answer": 0,
-   "explanation": "Green hydrogen production and export hub describes National Green Hydrogen Mission.",
+   "answer": 2,
+   "explanation": "Eight national missions on climate describes National Action Plan on Climate Change.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00956",
-   "question": "Hard disk is best described as which of the following?",
+   "id": "general-science-00859",
+   "question": "JavaScript is best described as which of the following?",
    "options": [
-    "Protocol used to transfer web pages",
-    "Magnetic secondary storage device",
-    "Program that converts source code into machine code",
-    "Disk space used as an extension of RAM"
+    "Organised collection of data",
+    "Copy of data kept for recovery",
+    "Language that adds behaviour to web pages",
+    "When data requested is found in cache memory"
    ],
-   "answer": 1,
-   "explanation": "Hard disk — Magnetic secondary storage device.",
+   "answer": 2,
+   "explanation": "JavaScript — Language that adds behaviour to web pages.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00957",
+   "id": "general-science-00860",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Thermal discharge from power plants - Causes hearing loss",
-    "Thermal discharge from power plants - Causes acid rain",
-    "Thermal discharge from power plants - Causes fluorosis in excess",
-    "Thermal discharge from power plants - Raises water temperature and harms aquatic life"
+    "Radioactive waste - Fine particles that reach deep into the lungs",
+    "Radioactive waste - Raises water temperature and harms aquatic life",
+    "Radioactive waste - Persists in the environment for centuries",
+    "Radioactive waste - Causes genetic damage and cancer"
    ],
    "answer": 3,
-   "explanation": "Only Thermal discharge from power plants - Raises water temperature and harms aquatic life is correctly matched.",
+   "explanation": "Only Radioactive waste - Causes genetic damage and cancer is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00958",
-   "question": "Which element has the chemical symbol Hf?",
+   "id": "general-science-00861",
+   "question": "Which element has the chemical symbol Dy?",
    "options": [
-    "Germanium",
-    "Bohrium",
-    "Osmium",
-    "Hafnium"
+    "Rutherfordium",
+    "Nobelium",
+    "Cobalt",
+    "Dysprosium"
    ],
    "answer": 3,
-   "explanation": "Hf is the symbol of Hafnium.",
+   "explanation": "Dy is the symbol of Dysprosium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00959",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "id": "general-science-00862",
+   "question": "Which physical quantity is measured in Metre?",
    "options": [
-    "Electric charge - Joule",
-    "Electric charge - Coulomb",
-    "Electric charge - Farad",
-    "Electric charge - Hertz"
+    "Magnetic flux",
+    "Length",
+    "Plane angle",
+    "Wave number"
    ],
    "answer": 1,
-   "explanation": "Only Electric charge - Coulomb is correctly matched.",
+   "explanation": "Metre is the SI unit of Length.",
    "topic": "SI Units",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00960",
-   "question": "Pyrometer is used for which of the following purposes?",
+   "id": "general-science-00863",
+   "question": "Audiometer is used for which of the following purposes?",
    "options": [
-    "High temperature",
-    "Blood pressure",
-    "Water absorption by plants",
-    "Plant growth"
+    "Altitude",
+    "Hearing sensitivity",
+    "Internal body organs",
+    "Gas pressure"
    ],
-   "answer": 0,
-   "explanation": "Pyrometer measures High temperature.",
+   "answer": 1,
+   "explanation": "Audiometer measures Hearing sensitivity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00961",
-   "question": "Which body part performs the function of Master gland of the body?",
+   "id": "general-science-00864",
+   "question": "Which body part performs the function of Controls body metabolism?",
    "options": [
-    "Pituitary gland",
-    "Red blood cells",
-    "Platelets",
-    "Stomach"
+    "Plasma",
+    "Thyroxine",
+    "Nephrons",
+    "Hemoglobin"
    ],
-   "answer": 0,
-   "explanation": "Master gland of the body is performed by the Pituitary gland.",
+   "answer": 1,
+   "explanation": "Controls body metabolism is performed by the Thyroxine.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00962",
+   "id": "general-science-00865",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B5 - Megaloblastic anaemia",
-    "Vitamin B5 - Anaemia",
-    "Vitamin B5 - Beri Beri",
-    "Vitamin B5 - Paresthesia"
+    "Iron - Megaloblastic anaemia",
+    "Iron - Anaemia",
+    "Iron - Beri Beri",
+    "Iron - Dehydration"
    ],
-   "answer": 3,
-   "explanation": "Only Vitamin B5 - Paresthesia is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Iron - Anaemia is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00963",
+   "id": "general-science-00866",
    "question": "Bacillus anthracis bacteria causes which of the following diseases?",
    "options": [
-    "Anthrax",
-    "Filariasis",
-    "Amoebic dysentery",
-    "Tuberculosis"
+    "Pneumonia",
+    "Measles",
+    "Syphilis",
+    "Anthrax"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Bacillus anthracis bacteria causes Anthrax.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00964",
-   "question": "Max Planck is associated with which of the following?",
+   "id": "general-science-00867",
+   "question": "Tim Berners-Lee is associated with which of the following?",
    "options": [
-    "Telephone",
-    "X-ray",
-    "Stethoscope",
-    "Quantum theory"
+    "Jet engine",
+    "Neutron",
+    "World Wide Web",
+    "Computer (analytical engine)"
    ],
-   "answer": 3,
-   "explanation": "Max Planck is associated with Quantum theory.",
+   "answer": 2,
+   "explanation": "Tim Berners-Lee is associated with World Wide Web.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00965",
-   "question": "Potassium aluminium sulphate is commonly known as which of the following?",
+   "id": "general-science-00868",
+   "question": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as which of the following?",
    "options": [
-    "Alum",
-    "Quick lime",
-    "TNT",
-    "Borax"
+    "Carbolic acid",
+    "Borax",
+    "White vitriol",
+    "Blue vitriol"
    ],
-   "answer": 0,
-   "explanation": "Potassium aluminium sulphate is commonly known as Alum.",
+   "answer": 1,
+   "explanation": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as Borax.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00966",
-   "question": "Radiology is the study of which of the following?",
+   "id": "general-science-00869",
+   "question": "Thermodynamics is the study of which of the following?",
    "options": [
-    "Composition and properties of substances",
+    "Fossils",
     "Chemical processes in living organisms",
-    "Motion and forces",
-    "Radiant energy in medicine"
+    "Garden cultivation",
+    "Heat and energy transfer"
    ],
    "answer": 3,
-   "explanation": "Radiology is the study of Radiant energy in medicine.",
+   "explanation": "Thermodynamics is the study of Heat and energy transfer.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00967",
-   "question": "Which of the following statements about Aurora is correct?",
+   "id": "general-science-00870",
+   "question": "Which of the following statements about Jupiter is correct?",
    "options": [
-    "Second",
-    "Hottest planet",
-    "Meteorite",
-    "Aurora"
+    "Eighth planet from the Sun",
+    "Famous for the Great Red Spot",
+    "Farthest known major planet from the Sun",
+    "Brightest planet in the sky as seen from Earth"
    ],
-   "answer": 3,
-   "explanation": "Aurora: Aurora.",
+   "answer": 1,
+   "explanation": "Jupiter: Famous for the Great Red Spot.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00968",
-   "question": "Which scientist is associated with Synthesis of nucleic acids?",
+   "id": "general-science-00871",
+   "question": "Which scientist is associated with Ionisation theory of stars?",
    "options": [
-    "Albert Einstein",
+    "Georg Ohm",
     "Marie Curie",
-    "Homi Bhabha",
-    "Hargobind Khorana"
+    "Srinivasa Ramanujan",
+    "Meghnad Saha"
    ],
    "answer": 3,
-   "explanation": "Synthesis of nucleic acids is associated with Hargobind Khorana.",
+   "explanation": "Ionisation theory of stars is associated with Meghnad Saha.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00969",
+   "id": "general-science-00872",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which place receives the highest rainfall in India - Norwester (Kal Baisakhi)",
-    "Which place receives the highest rainfall in India - Venus",
-    "Which place receives the highest rainfall in India - Geology",
-    "Which place receives the highest rainfall in India - Mawsynram"
+    "What is the scale used to measure earthquake magnitude - Eight",
+    "What is the scale used to measure earthquake magnitude - Richter scale",
+    "What is the scale used to measure earthquake magnitude - Core",
+    "What is the scale used to measure earthquake magnitude - Focus"
    ],
-   "answer": 3,
-   "explanation": "Only Which place receives the highest rainfall in India - Mawsynram is correctly matched.",
+   "answer": 1,
+   "explanation": "Only What is the scale used to measure earthquake magnitude - Richter scale is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00970",
-   "question": "Which mission is described as: Delivery of services through digital platforms?",
+   "id": "general-science-00873",
+   "question": "Which mission is described as: X-ray polarimetry studies of black holes?",
    "options": [
-    "Mission LiFE",
-    "Digital India Programme",
-    "Bharat Bill Payment System",
-    "GSAT"
+    "Swachh Survekshan",
+    "XPoSat",
+    "Project Elephant",
+    "Project Dolphin"
    ],
    "answer": 1,
-   "explanation": "Delivery of services through digital platforms describes Digital India Programme.",
+   "explanation": "X-ray polarimetry studies of black holes describes XPoSat.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00971",
-   "question": "FTP is best described as which of the following?",
+   "id": "general-science-00874",
+   "question": "Router is best described as which of the following?",
    "options": [
-    "Restarting a computer",
-    "Language used to query databases",
-    "Protocol for transferring files",
-    "Number system with base sixteen"
+    "Copy of data kept for recovery",
+    "Secure version of the web transfer protocol",
+    "Step by step method to solve a problem",
+    "Device that forwards data between networks"
    ],
-   "answer": 2,
-   "explanation": "FTP — Protocol for transferring files.",
+   "answer": 3,
+   "explanation": "Router — Device that forwards data between networks.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00972",
+   "id": "general-science-00875",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Arsenic - Causes hearing loss",
-    "Arsenic - Causes skin lesions and cancer in groundwater",
-    "Arsenic - Causes genetic damage and cancer",
-    "Arsenic - Causes fluorosis in excess"
+    "Methane - Damage marine life and coastlines",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Methane - Reduces oxygen carrying capacity of blood",
+    "Methane - Causes genetic damage and cancer"
    ],
    "answer": 1,
-   "explanation": "Only Arsenic - Causes skin lesions and cancer in groundwater is correctly matched.",
+   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00973",
-   "question": "Which element has the chemical symbol Nb?",
+   "id": "general-science-00876",
+   "question": "Which element has the chemical symbol Mn?",
    "options": [
-    "Niobium",
-    "Carbon",
-    "Chlorine",
-    "Xenon"
+    "Rubidium",
+    "Uranium",
+    "Manganese",
+    "Hafnium"
    ],
-   "answer": 0,
-   "explanation": "Nb is the symbol of Niobium.",
+   "answer": 2,
+   "explanation": "Mn is the symbol of Manganese.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00974",
+   "id": "general-science-00877",
+   "question": "Which physical quantity is measured in Hertz?",
+   "options": [
+    "Power",
+    "Frequency",
+    "Luminous intensity",
+    "Capacitance"
+   ],
+   "answer": 1,
+   "explanation": "Hertz is the SI unit of Frequency.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00878",
+   "question": "Telescope is used for which of the following purposes?",
+   "options": [
+    "Distant objects",
+    "Humidity",
+    "Gas pressure",
+    "Properties of light"
+   ],
+   "answer": 0,
+   "explanation": "Telescope measures Distant objects.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00879",
+   "question": "Which body part performs the function of Exchange of gases?",
+   "options": [
+    "Bone marrow",
+    "Alveoli",
+    "Aorta",
+    "Lungs"
+   ],
+   "answer": 3,
+   "explanation": "Exchange of gases is performed by the Lungs.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00880",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Iron - Anaemia",
+    "Iron - Tetany",
+    "Iron - Pellagra",
+    "Iron - Dehydration"
+   ],
+   "answer": 0,
+   "explanation": "Only Iron - Anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00881",
+   "question": "Yellow fever virus causes which of the following diseases?",
+   "options": [
+    "Yellow fever",
+    "Filariasis",
+    "Mumps",
+    "Malaria"
+   ],
+   "answer": 0,
+   "explanation": "Yellow fever virus causes Yellow fever.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00882",
+   "question": "Wright Brothers is associated with which of the following?",
+   "options": [
+    "Radio",
+    "Electric bulb",
+    "Aeroplane",
+    "Stethoscope"
+   ],
+   "answer": 2,
+   "explanation": "Wright Brothers is associated with Aeroplane.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00883",
+   "question": "Calcium carbonate (CaCO3) is commonly known as which of the following?",
+   "options": [
+    "Green vitriol",
+    "Baking soda",
+    "Formalin",
+    "Chalk"
+   ],
+   "answer": 3,
+   "explanation": "Calcium carbonate (CaCO3) is commonly known as Chalk.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00884",
+   "question": "Neurology is the study of which of the following?",
+   "options": [
+    "Nervous system",
+    "Light",
+    "Oceans",
+    "Fossils"
+   ],
+   "answer": 0,
+   "explanation": "Neurology is the study of Nervous system.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00885",
+   "question": "Which of the following statements about Mercury is correct?",
+   "options": [
+    "Region of spacetime with gravity so strong that even light cannot escape",
+    "Known as the Blue Planet because of its liquid water oceans",
+    "Unit of astronomical distance equal to light travel in one year",
+    "Closest planet to the Sun"
+   ],
+   "answer": 3,
+   "explanation": "Mercury: Closest planet to the Sun.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00886",
+   "question": "Which scientist is associated with Improvements to the steam engine?",
+   "options": [
+    "James Watt",
+    "C. V. Raman",
+    "Dmitri Mendeleev",
+    "Georg Ohm"
+   ],
+   "answer": 0,
+   "explanation": "Improvements to the steam engine is associated with James Watt.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00887",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the scale used to measure earthquake magnitude - South-west monsoon",
+    "What is the scale used to measure earthquake magnitude - Richter scale",
+    "What is the scale used to measure earthquake magnitude - Ionosphere",
+    "What is the scale used to measure earthquake magnitude - Loo"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the scale used to measure earthquake magnitude - Richter scale is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00888",
+   "question": "Which mission is described as: Electric vehicle promotion?",
+   "options": [
+    "Faster Adoption and Manufacturing of Electric Vehicles",
+    "Mangalyaan",
+    "National Digital Library",
+    "DIKSHA"
+   ],
+   "answer": 0,
+   "explanation": "Electric vehicle promotion describes Faster Adoption and Manufacturing of Electric Vehicles.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00889",
+   "question": "BIOS is best described as which of the following?",
+   "options": [
+    "Malicious program that spreads on its own",
+    "Firmware that starts the computer",
+    "Software that secretly collects information",
+    "Network covering a wide area"
+   ],
+   "answer": 1,
+   "explanation": "BIOS — Firmware that starts the computer.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00890",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Methane - Causes fluorosis in excess",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Methane - Fine particles that reach deep into the lungs",
+    "Methane - Causes hearing loss"
+   ],
+   "answer": 1,
+   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00891",
+   "question": "Which element has the chemical symbol C?",
+   "options": [
+    "Carbon",
+    "Argon",
+    "Seaborgium",
+    "Darmstadtium"
+   ],
+   "answer": 0,
+   "explanation": "C is the symbol of Carbon.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00892",
+   "question": "Which physical quantity is measured in Kilogram?",
+   "options": [
+    "Amount of substance",
+    "Electrical conductance",
+    "Temperature",
+    "Mass"
+   ],
+   "answer": 3,
+   "explanation": "Kilogram is the SI unit of Mass.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00893",
+   "question": "Voltmeter is used for which of the following purposes?",
+   "options": [
+    "Electric potential difference",
+    "Wind speed",
+    "Time accurately",
+    "Speed and distance"
+   ],
+   "answer": 0,
+   "explanation": "Voltmeter measures Electric potential difference.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00894",
+   "question": "Which body part performs the function of Secretion of adrenaline?",
+   "options": [
+    "Pituitary gland",
+    "Cornea",
+    "Adrenal gland",
+    "Red blood cells"
+   ],
+   "answer": 2,
+   "explanation": "Secretion of adrenaline is performed by the Adrenal gland.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00895",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Iodine - Goitre",
+    "Iodine - Rickets in children",
+    "Iodine - Pernicious anaemia",
+    "Iodine - Megaloblastic anaemia"
+   ],
+   "answer": 0,
+   "explanation": "Only Iodine - Goitre is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00896",
+   "question": "Neisseria gonorrhoeae bacteria causes which of the following diseases?",
+   "options": [
+    "Smallpox",
+    "Poliomyelitis",
+    "Anthrax",
+    "Gonorrhoea"
+   ],
+   "answer": 3,
+   "explanation": "Neisseria gonorrhoeae bacteria causes Gonorrhoea.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00897",
+   "question": "Theodore Maiman is associated with which of the following?",
+   "options": [
+    "Law of planetary motion",
+    "Neutron",
+    "Dynamite",
+    "Laser"
+   ],
+   "answer": 3,
+   "explanation": "Theodore Maiman is associated with Laser.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00898",
+   "question": "Potassium nitrate (KNO3) is commonly known as which of the following?",
+   "options": [
+    "Lime water",
+    "Bleaching powder",
+    "Nitre / saltpetre",
+    "Alum"
+   ],
+   "answer": 2,
+   "explanation": "Potassium nitrate (KNO3) is commonly known as Nitre / saltpetre.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00899",
+   "question": "Gerontology is the study of which of the following?",
+   "options": [
+    "Child health",
+    "Birds",
+    "Living organisms",
+    "Ageing"
+   ],
+   "answer": 3,
+   "explanation": "Gerontology is the study of Ageing.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00900",
+   "question": "Which of the following statements about Venus is correct?",
+   "options": [
+    "Brightest planet in the sky as seen from Earth",
+    "Has the most prominent ring system",
+    "Galaxy containing the Solar System",
+    "Gas giant with the Great Red Spot and Galilean moons"
+   ],
+   "answer": 0,
+   "explanation": "Venus: Brightest planet in the sky as seen from Earth.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00901",
+   "question": "Which scientist is associated with ABO blood group system?",
+   "options": [
+    "Wright Brothers",
+    "Amedeo Avogadro",
+    "Galileo Galilei",
+    "Karl Landsteiner"
+   ],
+   "answer": 3,
+   "explanation": "ABO blood group system is associated with Karl Landsteiner.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00902",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which place receives the highest rainfall in the world - Stratosphere",
+    "Which place receives the highest rainfall in the world - Mawsynram",
+    "Which place receives the highest rainfall in the world - Norwester (Kal Baisakhi)",
+    "Which place receives the highest rainfall in the world - Cherry blossom showers"
+   ],
+   "answer": 1,
+   "explanation": "Only Which place receives the highest rainfall in the world - Mawsynram is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00903",
+   "question": "Which mission is described as: Grassroots sports development?",
+   "options": [
+    "Project Tiger",
+    "Project Cheetah",
+    "Khelo India",
+    "National Digital Library"
+   ],
+   "answer": 2,
+   "explanation": "Grassroots sports development describes Khelo India.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00904",
+   "question": "Cache is best described as which of the following?",
+   "options": [
+    "Temporary storage for frequently used data",
+    "Language used to query databases",
+    "Small file stored by a website in the browser",
+    "Output device that produces hard copies"
+   ],
+   "answer": 0,
+   "explanation": "Cache — Temporary storage for frequently used data.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00905",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Fluoride - Causes acid rain",
+    "Fluoride - Causes skin lesions and cancer in groundwater",
+    "Fluoride - Destroy the ozone layer",
+    "Fluoride - Causes fluorosis in excess"
+   ],
+   "answer": 3,
+   "explanation": "Only Fluoride - Causes fluorosis in excess is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00906",
+   "question": "Which element has the chemical symbol Ru?",
+   "options": [
+    "Zinc",
+    "Ruthenium",
+    "Rhenium",
+    "Einsteinium"
+   ],
+   "answer": 1,
+   "explanation": "Ru is the symbol of Ruthenium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00907",
+   "question": "Which physical quantity is measured in Lux?",
+   "options": [
+    "Illuminance",
+    "Magnetic flux",
+    "Electric current",
+    "Inductance"
+   ],
+   "answer": 0,
+   "explanation": "Lux is the SI unit of Illuminance.",
+   "topic": "SI Units",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00908",
+   "question": "Nephelometer is used for which of the following purposes?",
+   "options": [
+    "Blood pressure",
+    "Magnified view of tiny objects",
+    "Viscosity of liquids",
+    "Turbidity of liquid"
+   ],
+   "answer": 3,
+   "explanation": "Nephelometer measures Turbidity of liquid.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00909",
+   "question": "Which body part performs the function of Secretion of insulin?",
+   "options": [
+    "Retina",
+    "Thyroid gland",
+    "Heart",
+    "Pancreas"
+   ],
+   "answer": 3,
+   "explanation": "Secretion of insulin is performed by the Pancreas.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00910",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Iodine - Pernicious anaemia",
+    "Iodine - Growth retardation",
+    "Iodine - Goitre",
+    "Iodine - Excessive bleeding"
+   ],
+   "answer": 2,
+   "explanation": "Only Iodine - Goitre is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00911",
+   "question": "Human Immunodeficiency Virus causes which of the following diseases?",
+   "options": [
+    "Chickenpox",
+    "Malaria",
+    "Mumps",
+    "AIDS"
+   ],
+   "answer": 3,
+   "explanation": "Human Immunodeficiency Virus causes AIDS.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00912",
+   "question": "Rudolf Diesel is associated with which of the following?",
+   "options": [
+    "Aeroplane",
+    "Steam engine",
+    "Transistor",
+    "Diesel engine"
+   ],
+   "answer": 3,
+   "explanation": "Rudolf Diesel is associated with Diesel engine.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00913",
+   "question": "Sodium bicarbonate (NaHCO3) is commonly known as which of the following?",
+   "options": [
+    "Baking soda",
+    "Aqua fortis",
+    "Laughing gas",
+    "Quick lime"
+   ],
+   "answer": 0,
+   "explanation": "Sodium bicarbonate (NaHCO3) is commonly known as Baking soda.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00914",
+   "question": "Virology is the study of which of the following?",
+   "options": [
+    "Cells",
+    "Heredity and variation",
+    "Garden cultivation",
+    "Viruses"
+   ],
+   "answer": 3,
+   "explanation": "Virology is the study of Viruses.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00915",
+   "question": "Which of the following statements about Halley's Comet is correct?",
+   "options": [
+    "Short-period comet visible from Earth roughly every 76 years",
+    "Has the most prominent ring system",
+    "Powerful explosive death of a massive star",
+    "Brightest star in the night sky"
+   ],
+   "answer": 0,
+   "explanation": "Halley's Comet: Short-period comet visible from Earth roughly every 76 years.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00916",
+   "question": "Which scientist is associated with Fahrenheit temperature scale?",
+   "options": [
+    "Andre Ampere",
+    "Alexander Fleming",
+    "Srinivasa Ramanujan",
+    "Daniel Fahrenheit"
+   ],
+   "answer": 3,
+   "explanation": "Fahrenheit temperature scale is associated with Daniel Fahrenheit.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00917",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which place receives the highest rainfall in the world - Mawsynram",
+    "Which place receives the highest rainfall in the world - About 21 per cent",
+    "Which place receives the highest rainfall in the world - Oxygen",
+    "Which place receives the highest rainfall in the world - Rain gauge"
+   ],
+   "answer": 0,
+   "explanation": "Only Which place receives the highest rainfall in the world - Mawsynram is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00918",
+   "question": "Which mission is described as: Radar imaging satellites for all-weather observation?",
+   "options": [
+    "Bharat Bill Payment System",
+    "International Solar Alliance",
+    "PSLV",
+    "RISAT"
+   ],
+   "answer": 3,
+   "explanation": "Radar imaging satellites for all-weather observation describes RISAT.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00919",
+   "question": "MAN is best described as which of the following?",
+   "options": [
+    "Network covering a city",
+    "Short range wireless technology",
+    "Interface that uses icons and windows",
+    "Volatile main memory used for running programs"
+   ],
+   "answer": 0,
+   "explanation": "MAN — Network covering a city.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00920",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Fluoride - Cause acid rain and smog",
+    "Fluoride - Air pollution with fine particulate matter",
+    "Fluoride - Causes genetic damage and cancer",
+    "Fluoride - Causes fluorosis in excess"
+   ],
+   "answer": 3,
+   "explanation": "Only Fluoride - Causes fluorosis in excess is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00921",
+   "question": "Which element has the chemical symbol Pu?",
+   "options": [
+    "Thallium",
+    "Hassium",
+    "Mercury",
+    "Plutonium"
+   ],
+   "answer": 3,
+   "explanation": "Pu is the symbol of Plutonium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00922",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric charge - Reciprocal metre",
-    "Electric charge - Lux",
-    "Electric charge - Henry",
+    "Electric charge - Gray",
+    "Electric charge - Newton",
+    "Electric charge - Second",
     "Electric charge - Coulomb"
    ],
    "answer": 3,
@@ -14625,57 +13845,282 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00975",
-   "question": "Geiger counter is used for which of the following purposes?",
+   "id": "general-science-00923",
+   "question": "Tachometer is used for which of the following purposes?",
    "options": [
-    "Wind speed",
-    "Hearing sensitivity",
-    "Ionising radiation",
-    "Blood pressure variations"
+    "Humidity",
+    "Rotational speed",
+    "Electric current",
+    "Multiple physiological responses"
    ],
-   "answer": 2,
-   "explanation": "Geiger counter measures Ionising radiation.",
+   "answer": 1,
+   "explanation": "Tachometer measures Rotational speed.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00976",
-   "question": "Which body part performs the function of Secretion of adrenaline?",
+   "id": "general-science-00924",
+   "question": "Which body part performs the function of Formation of blood cells?",
    "options": [
-    "Vena cava",
-    "Thyroxine",
-    "Neurons",
-    "Adrenal gland"
+    "Ovaries",
+    "Spleen",
+    "Alveoli",
+    "Thyroxine"
    ],
-   "answer": 3,
-   "explanation": "Secretion of adrenaline is performed by the Adrenal gland.",
+   "answer": 1,
+   "explanation": "Formation of blood cells is performed by the Spleen.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00977",
+   "id": "general-science-00925",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B5 - Paresthesia",
-    "Vitamin B5 - Xerophthalmia",
-    "Vitamin B5 - Anaemia",
-    "Vitamin B5 - Muscle weakness"
+    "Vitamin D - Haemolysis of red blood cells",
+    "Vitamin D - Night blindness",
+    "Vitamin D - Delayed blood clotting",
+    "Vitamin D - Rickets"
    ],
-   "answer": 0,
-   "explanation": "Only Vitamin B5 - Paresthesia is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Vitamin D - Rickets is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00978",
+   "id": "general-science-00926",
+   "question": "Plasmodium causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Scabies",
+    "Malaria",
+    "Gonorrhoea"
+   ],
+   "answer": 2,
+   "explanation": "Plasmodium causes Malaria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00927",
+   "question": "Antonie van Leeuwenhoek is associated with which of the following?",
+   "options": [
+    "Electric generator",
+    "Dynamite",
+    "Microscope",
+    "Circulation of blood"
+   ],
+   "answer": 2,
+   "explanation": "Antonie van Leeuwenhoek is associated with Microscope.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00928",
+   "question": "Acetic acid (CH3COOH) is commonly known as which of the following?",
+   "options": [
+    "Bleaching powder",
+    "Marble",
+    "Blue vitriol",
+    "Vinegar"
+   ],
+   "answer": 3,
+   "explanation": "Acetic acid (CH3COOH) is commonly known as Vinegar.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00929",
+   "question": "Acoustics is the study of which of the following?",
+   "options": [
+    "Drugs and medicines",
+    "Chemical processes in living organisms",
+    "Sound",
+    "Silk production"
+   ],
+   "answer": 2,
+   "explanation": "Acoustics is the study of Sound.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00930",
+   "question": "Which of the following statements about Comet is correct?",
+   "options": [
+    "Largest moon in the Solar System, orbiting Jupiter",
+    "Occurs when Earth passes directly between the Sun and the Moon",
+    "Icy Solar System body that develops a glowing coma and tail near the Sun",
+    "Sixth planet from the Sun"
+   ],
+   "answer": 2,
+   "explanation": "Comet: Icy Solar System body that develops a glowing coma and tail near the Sun.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00931",
+   "question": "Which scientist is associated with Bose-Einstein statistics?",
+   "options": [
+    "Watson and Crick",
+    "Marie Curie",
+    "S. N. Bose",
+    "Salim Ali"
+   ],
+   "answer": 2,
+   "explanation": "Bose-Einstein statistics is associated with S. N. Bose.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00932",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is nearest to the Earth - Sedimentary rock",
+    "Which planet is nearest to the Earth - Mars",
+    "Which planet is nearest to the Earth - Geology",
+    "Which planet is nearest to the Earth - Venus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00933",
+   "question": "Which mission is described as: Electronic delivery of government services?",
+   "options": [
+    "e-Kranti",
+    "National Skill Development Mission",
+    "XPoSat",
+    "Smart Cities Mission"
+   ],
+   "answer": 0,
+   "explanation": "Electronic delivery of government services describes e-Kranti.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00934",
+   "question": "Wi-Fi is best described as which of the following?",
+   "options": [
+    "Wireless local area networking technology",
+    "The processing unit that executes instructions",
+    "Language used to query databases",
+    "Address of a resource on the internet"
+   ],
+   "answer": 0,
+   "explanation": "Wi-Fi — Wireless local area networking technology.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00935",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Arsenic - Damage marine life and coastlines",
+    "Arsenic - Traps heat and causes global warming",
+    "Arsenic - Destroy the ozone layer",
+    "Arsenic - Causes skin lesions and cancer in groundwater"
+   ],
+   "answer": 3,
+   "explanation": "Only Arsenic - Causes skin lesions and cancer in groundwater is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00936",
+   "question": "Which element has the chemical symbol Rf?",
+   "options": [
+    "Radium",
+    "Darmstadtium",
+    "Rutherfordium",
+    "Dysprosium"
+   ],
+   "answer": 2,
+   "explanation": "Rf is the symbol of Rutherfordium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00937",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Electric charge - Pascal second",
+    "Electric charge - Radian",
+    "Electric charge - Coulomb",
+    "Electric charge - Farad"
+   ],
+   "answer": 2,
+   "explanation": "Only Electric charge - Coulomb is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00938",
+   "question": "Hygrometer is used for which of the following purposes?",
+   "options": [
+    "Hearing sensitivity",
+    "Humidity",
+    "Blood pressure",
+    "Time accurately"
+   ],
+   "answer": 1,
+   "explanation": "Hygrometer measures Humidity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00939",
+   "question": "Which body part performs the function of Transmission of nerve impulses?",
+   "options": [
+    "White blood cells",
+    "Neurons",
+    "Red blood cells",
+    "Liver"
+   ],
+   "answer": 1,
+   "explanation": "Transmission of nerve impulses is performed by the Neurons.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00940",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin D - Pellagra",
+    "Vitamin D - Anaemia",
+    "Vitamin D - Rickets",
+    "Vitamin D - Tooth decay"
+   ],
+   "answer": 2,
+   "explanation": "Only Vitamin D - Rickets is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00941",
    "question": "Rabies virus causes which of the following diseases?",
    "options": [
-    "Yellow fever",
-    "Pneumonia",
-    "Hepatitis B",
+    "Amoebic dysentery",
+    "Kala-azar",
+    "Hepatitis A",
     "Rabies"
    ],
    "answer": 3,
@@ -14685,332 +14130,887 @@
    "source": "generated"
   },
   {
-   "id": "general-science-00979",
-   "question": "Guglielmo Marconi is associated with which of the following?",
+   "id": "general-science-00942",
+   "question": "Jonas Salk is associated with which of the following?",
    "options": [
-    "Radio",
-    "Steam engine",
-    "Stethoscope",
-    "Bicycle"
+    "Printing press",
+    "Transistor",
+    "Electromagnetic induction",
+    "Polio vaccine"
    ],
-   "answer": 0,
-   "explanation": "Guglielmo Marconi is associated with Radio.",
+   "answer": 3,
+   "explanation": "Jonas Salk is associated with Polio vaccine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00980",
-   "question": "Magnesium oxide (MgO) is commonly known as which of the following?",
+   "id": "general-science-00943",
+   "question": "Potassium aluminium sulphate is commonly known as which of the following?",
    "options": [
-    "Lime water",
-    "Milk of magnesia",
-    "Magnesia",
-    "Formalin"
+    "Common salt",
+    "Alum",
+    "Carbolic acid",
+    "Marble"
    ],
-   "answer": 2,
-   "explanation": "Magnesium oxide (MgO) is commonly known as Magnesia.",
+   "answer": 1,
+   "explanation": "Potassium aluminium sulphate is commonly known as Alum.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00981",
-   "question": "Zoology is the study of which of the following?",
+   "id": "general-science-00944",
+   "question": "Seismology is the study of which of the following?",
    "options": [
-    "Animals",
-    "Structure of the body",
-    "Motion and forces",
-    "Bacteria"
+    "Ageing",
+    "Bacteria",
+    "Oceans",
+    "Earthquakes"
    ],
-   "answer": 0,
-   "explanation": "Zoology is the study of Animals.",
+   "answer": 3,
+   "explanation": "Seismology is the study of Earthquakes.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00982",
-   "question": "Which of the following statements about Mars is correct?",
+   "id": "general-science-00945",
+   "question": "Which of the following statements about Valles Marineris is correct?",
    "options": [
-    "Fourth",
-    "Sixth",
-    "Meteorite",
-    "Andromeda"
+    "Seventh planet from the Sun",
+    "Largest canyon system in the Solar System, located on Mars",
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Dwarf planet in the Kuiper belt, formerly classified as the ninth planet"
    ],
-   "answer": 0,
-   "explanation": "Mars: Fourth.",
+   "answer": 1,
+   "explanation": "Valles Marineris: Largest canyon system in the Solar System, located on Mars.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00983",
-   "question": "Which scientist is associated with Laws of planetary motion?",
+   "id": "general-science-00946",
+   "question": "Which scientist is associated with Father of modern chemistry?",
    "options": [
-    "Johannes Kepler",
-    "Charles Darwin",
-    "Homi Bhabha",
-    "Anders Celsius"
+    "Karl Landsteiner",
+    "Anders Celsius",
+    "Dmitri Mendeleev",
+    "Antoine Lavoisier"
    ],
-   "answer": 0,
-   "explanation": "Laws of planetary motion is associated with Johannes Kepler.",
+   "answer": 3,
+   "explanation": "Father of modern chemistry is associated with Antoine Lavoisier.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00984",
+   "id": "general-science-00947",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which place receives the highest rainfall in India - From the sea to the land",
-    "Which place receives the highest rainfall in India - Mawsynram",
-    "Which place receives the highest rainfall in India - Cherry blossom showers",
-    "Which place receives the highest rainfall in India - Metamorphic rock"
+    "Which planet is nearest to the Earth - Sedimentary rock",
+    "Which planet is nearest to the Earth - Wind vane",
+    "Which planet is nearest to the Earth - Venus",
+    "Which planet is nearest to the Earth - Mars"
    ],
-   "answer": 1,
-   "explanation": "Only Which place receives the highest rainfall in India - Mawsynram is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00985",
-   "question": "Which mission is described as: Broadband for all by 2024?",
+   "id": "general-science-00948",
+   "question": "Which mission is described as: Workhorse polar satellite launch vehicle?",
    "options": [
-    "Swachh Survekshan",
-    "Reusable Launch Vehicle",
-    "PMAY-Urban",
-    "National Broadband Mission"
+    "Mangalyaan",
+    "PSLV",
+    "MeghRaj",
+    "Project Cheetah"
    ],
-   "answer": 3,
-   "explanation": "Broadband for all by 2024 describes National Broadband Mission.",
+   "answer": 1,
+   "explanation": "Workhorse polar satellite launch vehicle describes PSLV.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00986",
-   "question": "Keyboard is best described as which of the following?",
+   "id": "general-science-00949",
+   "question": "Hard disk is best described as which of the following?",
    "options": [
-    "High level general purpose programming language",
-    "Output device that displays visuals",
-    "Informal description of a program",
-    "Input device used for typing"
+    "Eight bits of digital data",
+    "Output device that produces hard copies",
+    "Data storage on remote internet servers",
+    "Magnetic secondary storage device"
    ],
    "answer": 3,
-   "explanation": "Keyboard — Input device used for typing.",
+   "explanation": "Hard disk — Magnetic secondary storage device.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00987",
+   "id": "general-science-00950",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Arsenic - Releases heavy metals when dumped improperly",
-    "Arsenic - Damages the nervous system",
     "Arsenic - Causes skin lesions and cancer in groundwater",
-    "Arsenic - Reduces oxygen carrying capacity of blood"
+    "Arsenic - Persists in the environment for centuries",
+    "Arsenic - Damage marine life and coastlines",
+    "Arsenic - Air pollution with fine particulate matter"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Only Arsenic - Causes skin lesions and cancer in groundwater is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00988",
-   "question": "Which element has the chemical symbol Hg?",
+   "id": "general-science-00951",
+   "question": "Which element has the chemical symbol Hf?",
    "options": [
-    "Mercury",
-    "Polonium",
-    "Vanadium",
-    "Tin"
+    "Hafnium",
+    "Lanthanum",
+    "Palladium",
+    "Arsenic"
    ],
    "answer": 0,
+   "explanation": "Hf is the symbol of Hafnium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00952",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Wave number - Farad",
+    "Wave number - Mole",
+    "Wave number - Reciprocal metre",
+    "Wave number - Joule per Kelvin"
+   ],
+   "answer": 2,
+   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00953",
+   "question": "Lactometer is used for which of the following purposes?",
+   "options": [
+    "Heart activity",
+    "Internal body organs",
+    "Gas pressure",
+    "Purity of milk"
+   ],
+   "answer": 3,
+   "explanation": "Lactometer measures Purity of milk.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00954",
+   "question": "Which body part performs the function of Pumping blood?",
+   "options": [
+    "Cornea",
+    "Aorta",
+    "Tongue",
+    "Heart"
+   ],
+   "answer": 3,
+   "explanation": "Pumping blood is performed by the Heart.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00955",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Sodium - Dehydration",
+    "Sodium - Rickets in children",
+    "Sodium - Tooth decay",
+    "Sodium - Beri Beri"
+   ],
+   "answer": 0,
+   "explanation": "Only Sodium - Dehydration is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00956",
+   "question": "Leishmania donovani causes which of the following diseases?",
+   "options": [
+    "Hepatitis B",
+    "Malaria",
+    "Rabies",
+    "Kala-azar"
+   ],
+   "answer": 3,
+   "explanation": "Leishmania donovani causes Kala-azar.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00957",
+   "question": "Karl Landsteiner is associated with which of the following?",
+   "options": [
+    "Dynamite",
+    "Refrigerator",
+    "Blood groups",
+    "Transistor"
+   ],
+   "answer": 2,
+   "explanation": "Karl Landsteiner is associated with Blood groups.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00958",
+   "question": "Phenol (C6H5OH) is commonly known as which of the following?",
+   "options": [
+    "Plaster of Paris",
+    "Washing soda",
+    "Carbolic acid",
+    "Baking powder"
+   ],
+   "answer": 2,
+   "explanation": "Phenol (C6H5OH) is commonly known as Carbolic acid.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00959",
+   "question": "Ophthalmology is the study of which of the following?",
+   "options": [
+    "Eyes",
+    "Nervous system",
+    "Oceans",
+    "Cells"
+   ],
+   "answer": 0,
+   "explanation": "Ophthalmology is the study of Eyes.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00960",
+   "question": "Which of the following statements about Sirius is correct?",
+   "options": [
+    "Known as the Blue Planet because of its liquid water oceans",
+    "Brightest star in the night sky",
+    "Gas giant with the Great Red Spot and Galilean moons",
+    "Short-period comet visible from Earth roughly every 76 years"
+   ],
+   "answer": 1,
+   "explanation": "Sirius: Brightest star in the night sky.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00961",
+   "question": "Which scientist is associated with Telephone?",
+   "options": [
+    "Alexander Graham Bell",
+    "James Watt",
+    "Dmitri Mendeleev",
+    "Andre Ampere"
+   ],
+   "answer": 0,
+   "explanation": "Telephone is associated with Alexander Graham Bell.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00962",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which layer of the atmosphere reflects radio waves - Rain gauge",
+    "Which layer of the atmosphere reflects radio waves - Ionosphere",
+    "Which layer of the atmosphere reflects radio waves - South-west monsoon",
+    "Which layer of the atmosphere reflects radio waves - Tropical monsoon climate"
+   ],
+   "answer": 1,
+   "explanation": "Only Which layer of the atmosphere reflects radio waves - Ionosphere is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00963",
+   "question": "Which mission is described as: Discovery of water molecules on the Moon?",
+   "options": [
+    "SWAYAM",
+    "Chandrayaan-1",
+    "Smart Cities Mission",
+    "Mangalyaan"
+   ],
+   "answer": 1,
+   "explanation": "Discovery of water molecules on the Moon describes Chandrayaan-1.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00964",
+   "question": "FTP is best described as which of the following?",
+   "options": [
+    "Very fast memory close to the CPU",
+    "Protocol for transferring files",
+    "Input device that captures sound",
+    "Protocol used to transfer web pages"
+   ],
+   "answer": 1,
+   "explanation": "FTP — Protocol for transferring files.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00965",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Noise above 85 decibels - Causes hearing loss",
+    "Noise above 85 decibels - Traps heat and causes global warming",
+    "Noise above 85 decibels - Potent greenhouse gas from livestock and paddy fields",
+    "Noise above 85 decibels - Causes acid rain"
+   ],
+   "answer": 0,
+   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00966",
+   "question": "Which element has the chemical symbol Nb?",
+   "options": [
+    "Strontium",
+    "Niobium",
+    "Hafnium",
+    "Nobelium"
+   ],
+   "answer": 1,
+   "explanation": "Nb is the symbol of Niobium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00967",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Wave number - Reciprocal metre",
+    "Wave number - Candela",
+    "Wave number - Gray",
+    "Wave number - Joule"
+   ],
+   "answer": 0,
+   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00968",
+   "question": "Sphygmomanometer is used for which of the following purposes?",
+   "options": [
+    "Blood pressure",
+    "Turbidity of liquid",
+    "Earthquakes",
+    "Multiple physiological responses"
+   ],
+   "answer": 0,
+   "explanation": "Sphygmomanometer measures Blood pressure.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00969",
+   "question": "Which body part performs the function of Protection and temperature regulation?",
+   "options": [
+    "Plasma",
+    "Diaphragm",
+    "Platelets",
+    "Skin"
+   ],
+   "answer": 3,
+   "explanation": "Protection and temperature regulation is performed by the Skin.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00970",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Sodium - Megaloblastic anaemia",
+    "Sodium - Excessive bleeding",
+    "Sodium - Dermatitis",
+    "Sodium - Dehydration"
+   ],
+   "answer": 3,
+   "explanation": "Only Sodium - Dehydration is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00971",
+   "question": "Bordetella pertussis bacteria causes which of the following diseases?",
+   "options": [
+    "Smallpox",
+    "Hepatitis B",
+    "Rabies",
+    "Whooping cough"
+   ],
+   "answer": 3,
+   "explanation": "Bordetella pertussis bacteria causes Whooping cough.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00972",
+   "question": "Michael Faraday is associated with which of the following?",
+   "options": [
+    "Electric generator",
+    "Printing press",
+    "Telephone",
+    "Chloroform as anaesthetic"
+   ],
+   "answer": 0,
+   "explanation": "Michael Faraday is associated with Electric generator.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00973",
+   "question": "Hydrated magnesium silicate is commonly known as which of the following?",
+   "options": [
+    "Formalin",
+    "Alum",
+    "Slaked lime",
+    "Talc"
+   ],
+   "answer": 3,
+   "explanation": "Hydrated magnesium silicate is commonly known as Talc.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00974",
+   "question": "Biochemistry is the study of which of the following?",
+   "options": [
+    "Chemical processes in living organisms",
+    "Classification of organisms",
+    "Living organisms",
+    "Functions of living organisms"
+   ],
+   "answer": 0,
+   "explanation": "Biochemistry is the study of Chemical processes in living organisms.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00975",
+   "question": "Which of the following statements about Milky Way is correct?",
+   "options": [
+    "Fifth planet from the Sun",
+    "Largest canyon system in the Solar System, located on Mars",
+    "Known as the Red Planet",
+    "Galaxy containing the Solar System"
+   ],
+   "answer": 3,
+   "explanation": "Milky Way: Galaxy containing the Solar System.",
+   "topic": "Astronomy",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00976",
+   "question": "Which scientist is associated with Discovery of radium and polonium?",
+   "options": [
+    "Marie Curie",
+    "Lord Kelvin",
+    "Galileo Galilei",
+    "Gregor Mendel"
+   ],
+   "answer": 0,
+   "explanation": "Discovery of radium and polonium is associated with Marie Curie.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00977",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which layer of the atmosphere reflects radio waves - Jupiter",
+    "Which layer of the atmosphere reflects radio waves - Outer core",
+    "Which layer of the atmosphere reflects radio waves - South-west monsoon",
+    "Which layer of the atmosphere reflects radio waves - Ionosphere"
+   ],
+   "answer": 3,
+   "explanation": "Only Which layer of the atmosphere reflects radio waves - Ionosphere is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00978",
+   "question": "Which mission is described as: Reintroduction of cheetahs in India?",
+   "options": [
+    "Project Cheetah",
+    "International Solar Alliance",
+    "AMRUT",
+    "INSAT"
+   ],
+   "answer": 0,
+   "explanation": "Reintroduction of cheetahs in India describes Project Cheetah.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00979",
+   "question": "Keyboard is best described as which of the following?",
+   "options": [
+    "Unique address of a device on a network",
+    "Input device that captures sound",
+    "Input device used for typing",
+    "Two or more connected computers"
+   ],
+   "answer": 2,
+   "explanation": "Keyboard — Input device used for typing.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00980",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Noise above 85 decibels - Reduces oxygen carrying capacity of blood",
+    "Noise above 85 decibels - Damages the nervous system",
+    "Noise above 85 decibels - Causes hearing loss",
+    "Noise above 85 decibels - Bioaccumulates and damages the brain"
+   ],
+   "answer": 2,
+   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00981",
+   "question": "Which element has the chemical symbol Hg?",
+   "options": [
+    "Iron",
+    "Radium",
+    "Seaborgium",
+    "Mercury"
+   ],
+   "answer": 3,
    "explanation": "Hg is the symbol of Mercury.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-science-00989",
+   "id": "general-science-00982",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Inductance - Henry",
-    "Inductance - Kilogram",
-    "Inductance - Gray",
-    "Inductance - Candela"
+    "Mass - Reciprocal metre",
+    "Mass - Farad",
+    "Mass - Ohm",
+    "Mass - Kilogram"
    ],
-   "answer": 0,
-   "explanation": "Only Inductance - Henry is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Mass - Kilogram is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00990",
-   "question": "Calorimeter is used for which of the following purposes?",
+   "id": "general-science-00983",
+   "question": "Hygroscope is used for which of the following purposes?",
    "options": [
-    "Heat change in reactions",
-    "Atmospheric pressure",
-    "Blood pressure",
-    "Heartbeats"
+    "Humidity",
+    "Heartbeats",
+    "Properties of light",
+    "Multiple physiological responses"
    ],
    "answer": 0,
-   "explanation": "Calorimeter measures Heat change in reactions.",
+   "explanation": "Hygroscope measures Humidity.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00991",
-   "question": "Which body part performs the function of Production of blood cells?",
+   "id": "general-science-00984",
+   "question": "Which body part performs the function of Largest vein?",
    "options": [
+    "Vena cava",
+    "Large intestine",
     "Skin",
-    "Ovaries",
-    "Testes",
-    "Bone marrow"
+    "Tongue"
    ],
-   "answer": 3,
-   "explanation": "Production of blood cells is performed by the Bone marrow.",
+   "answer": 0,
+   "explanation": "Largest vein is performed by the Vena cava.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00992",
+   "id": "general-science-00985",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Magnesium - Tetany",
-    "Magnesium - Excessive bleeding",
-    "Magnesium - Haemolysis of red blood cells",
-    "Magnesium - Delayed blood clotting"
+    "Vitamin B7 - Goitre",
+    "Vitamin B7 - Dermatitis",
+    "Vitamin B7 - Anaemia",
+    "Vitamin B7 - Pellagra"
    ],
-   "answer": 0,
-   "explanation": "Only Magnesium - Tetany is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00993",
-   "question": "Influenza virus causes which of the following diseases?",
+   "id": "general-science-00986",
+   "question": "Clostridium tetani bacteria causes which of the following diseases?",
    "options": [
-    "Poliomyelitis",
-    "Syphilis",
-    "Gonorrhoea",
-    "Influenza"
+    "Mumps",
+    "Tetanus",
+    "Filariasis",
+    "Dengue"
    ],
-   "answer": 3,
-   "explanation": "Influenza virus causes Influenza.",
+   "answer": 1,
+   "explanation": "Clostridium tetani bacteria causes Tetanus.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00994",
-   "question": "John Bardeen and colleagues is associated with which of the following?",
+   "id": "general-science-00987",
+   "question": "Frank Whittle is associated with which of the following?",
    "options": [
-    "Blood groups",
-    "Transistor",
-    "Microscope",
-    "Stethoscope"
+    "Chloroform as anaesthetic",
+    "Thermometer (mercury)",
+    "Telescope (astronomical use)",
+    "Jet engine"
    ],
-   "answer": 1,
-   "explanation": "John Bardeen and colleagues is associated with Transistor.",
+   "answer": 3,
+   "explanation": "Frank Whittle is associated with Jet engine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00995",
-   "question": "Acetylsalicylic acid is commonly known as which of the following?",
+   "id": "general-science-00988",
+   "question": "Deuterium oxide (D2O) is commonly known as which of the following?",
    "options": [
-    "Aspirin",
-    "Common salt",
-    "Quick lime",
-    "Slaked lime"
+    "Chloroform",
+    "Magnesia",
+    "Alum",
+    "Heavy water"
    ],
-   "answer": 0,
-   "explanation": "Acetylsalicylic acid is commonly known as Aspirin.",
+   "answer": 3,
+   "explanation": "Deuterium oxide (D2O) is commonly known as Heavy water.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00996",
-   "question": "Histology is the study of which of the following?",
+   "id": "general-science-00989",
+   "question": "Electromagnetism is the study of which of the following?",
    "options": [
-    "Light",
-    "Tissues",
-    "Fungi",
-    "Motion and forces"
+    "Earthquakes",
+    "Electricity and magnetism",
+    "Plants",
+    "Sound"
    ],
    "answer": 1,
-   "explanation": "Histology is the study of Tissues.",
+   "explanation": "Electromagnetism is the study of Electricity and magnetism.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-science-00997",
-   "question": "Which of the following statements about Sun is correct?",
+   "id": "general-science-00990",
+   "question": "Which of the following statements about Jupiter is correct?",
    "options": [
-    "Black hole",
-    "Sun",
-    "Milky Way",
-    "Meteorite"
+    "Fragment of a meteoroid that survives passage through the atmosphere to reach Earth's surface",
+    "Largest planet in the Solar System",
+    "Largest moon in the Solar System, orbiting Jupiter",
+    "Known as the Red Planet"
    ],
    "answer": 1,
-   "explanation": "Sun: Sun.",
+   "explanation": "Jupiter: Largest planet in the Solar System.",
    "topic": "Astronomy",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00998",
-   "question": "Which scientist is associated with Electric battery?",
+   "id": "general-science-00991",
+   "question": "Which scientist is associated with Indian space programme?",
    "options": [
-    "C. V. Raman",
-    "Alessandro Volta",
-    "Daniel Bernoulli",
-    "Homi Bhabha"
+    "Antoine Lavoisier",
+    "Vikram Sarabhai",
+    "Nicolaus Copernicus",
+    "S. N. Bose"
    ],
    "answer": 1,
-   "explanation": "Electric battery is associated with Alessandro Volta.",
+   "explanation": "Indian space programme is associated with Vikram Sarabhai.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-00999",
+   "id": "general-science-00992",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which wind is responsible for rainfall in the Indian summer - Jaisalmer",
-    "Which wind is responsible for rainfall in the Indian summer - Epicentre",
-    "Which wind is responsible for rainfall in the Indian summer - South-west monsoon",
-    "Which wind is responsible for rainfall in the Indian summer - Saturn"
+    "Which layer of the Earth is responsible for its magnetic field - From the sea to the land",
+    "Which layer of the Earth is responsible for its magnetic field - From the land to the sea",
+    "Which layer of the Earth is responsible for its magnetic field - Outer core",
+    "Which layer of the Earth is responsible for its magnetic field - Jaisalmer"
    ],
    "answer": 2,
-   "explanation": "Only Which wind is responsible for rainfall in the Indian summer - South-west monsoon is correctly matched.",
+   "explanation": "Only Which layer of the Earth is responsible for its magnetic field - Outer core is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-science-01000",
-   "question": "Which mission is described as: Human spaceflight programme of India?",
+   "id": "general-science-00993",
+   "question": "Which mission is described as: Digital infrastructure for school education?",
    "options": [
-    "Gaganyaan",
-    "National Action Plan on Climate Change",
-    "HRIDAY",
-    "Smart Cities Mission"
+    "Project Elephant",
+    "Mangalyaan",
+    "SWAYAM",
+    "DIKSHA"
+   ],
+   "answer": 3,
+   "explanation": "Digital infrastructure for school education describes DIKSHA.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00994",
+   "question": "SSD is best described as which of the following?",
+   "options": [
+    "Language used to style web pages",
+    "Delivery of computing services over the internet",
+    "Storage device with no moving parts",
+    "Eight bits of digital data"
+   ],
+   "answer": 2,
+   "explanation": "SSD — Storage device with no moving parts.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00995",
+   "question": "Which of the following pairs of pollutant and effect is correctly matched?",
+   "options": [
+    "Oil spills - Raises water temperature and harms aquatic life",
+    "Oil spills - Causes fluorosis in excess",
+    "Oil spills - Causes hearing loss",
+    "Oil spills - Damage marine life and coastlines"
+   ],
+   "answer": 3,
+   "explanation": "Only Oil spills - Damage marine life and coastlines is correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00996",
+   "question": "Which element has the chemical symbol Tm?",
+   "options": [
+    "Thulium",
+    "Neodymium",
+    "Platinum",
+    "Oganesson"
    ],
    "answer": 0,
-   "explanation": "Human spaceflight programme of India describes Gaganyaan.",
-   "topic": "Missions and Programmes",
+   "explanation": "Tm is the symbol of Thulium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00997",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Mass - Pascal",
+    "Mass - Joule",
+    "Mass - Kilogram",
+    "Mass - Candela"
+   ],
+   "answer": 2,
+   "explanation": "Only Mass - Kilogram is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00998",
+   "question": "Electrocardiogram machine is used for which of the following purposes?",
+   "options": [
+    "Atmospheric pressure",
+    "Purity of milk",
+    "Internal body organs",
+    "Heart electrical activity"
+   ],
+   "answer": 3,
+   "explanation": "Electrocardiogram machine measures Heart electrical activity.",
+   "topic": "Scientific Instruments",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-00999",
+   "question": "Which body part performs the function of Secretion of thyroxine?",
+   "options": [
+    "Red blood cells",
+    "Thyroxine",
+    "Alveoli",
+    "Thyroid gland"
+   ],
+   "answer": 3,
+   "explanation": "Secretion of thyroxine is performed by the Thyroid gland.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-science-01000",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B7 - Excessive bleeding",
+    "Vitamin B7 - Muscle weakness",
+    "Vitamin B7 - Xerophthalmia",
+    "Vitamin B7 - Dermatitis"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },

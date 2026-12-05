@@ -316,6 +316,37 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
   }
+  function captureFocusSelector() {
+    var active = document.activeElement;
+    if (!active || !app || !app.contains(active)) return null;
+    if (active.id) return "#" + active.id;
+    if (active.hasAttribute && active.hasAttribute("data-i")) return '.opt[data-i="' + active.getAttribute("data-i") + '"]';
+    if (active.hasAttribute && active.hasAttribute("data-pal")) return '#palette [data-pal="' + active.getAttribute("data-pal") + '"]';
+    if (active.hasAttribute && active.hasAttribute("data-step-idx")) return '[data-step-idx="' + active.getAttribute("data-step-idx") + '"]';
+    return null;
+  }
+  function restoreFocus(selector) {
+    if (!selector || !app) return;
+    var node = app.querySelector(selector);
+    if (node && typeof node.focus === "function") node.focus();
+  }
+  function renderLoadError(label, retryHash) {
+    state.mode = null;
+    state.session = null;
+    app.innerHTML = "";
+    app.appendChild(el('<section class="card center">' +
+      '<h1>Could not load ' + esc(label) + '</h1>' +
+      '<p class="muted">A question file could not be loaded right now. Check your connection and try again.</p>' +
+      '<div class="toolbar center-x">' +
+        '<button class="primary" id="retry-load" type="button">Try again</button>' +
+        '<button class="secondary" id="error-home" type="button">Back to home</button>' +
+      '</div></section>'));
+    document.getElementById("retry-load").addEventListener("click", function () {
+      if (location.hash === retryHash) route();
+      else location.hash = retryHash;
+    });
+    document.getElementById("error-home").addEventListener("click", function () { location.hash = "#/"; });
+  }
   function letter(i) { return "ABCD"[i]; }
   function answerExplanation(q) {
     return '<p class="explain-line"><strong>Correct answer: ' + letter(q.answer) + '. ' + esc(q.options[q.answer]) + '</strong></p>' +
@@ -549,7 +580,11 @@
         '<h2>Loading ' + esc(prettyDate(dateStr)) + ' paper\u2026</h2>' +
         '<p class="muted">Fetching date paper questions on demand.</p>' +
       '</section>'));
-      window.QBANK_LOADER.ensureDailyDate(dateStr, function () {
+      window.QBANK_LOADER.ensureDailyDate(dateStr, function (err) {
+        if (err instanceof Error) {
+          renderLoadError(prettyDate(dateStr) + " paper", "#/daily/" + dateStr);
+          return;
+        }
         cb(dailySets());
       });
       return;
@@ -657,26 +692,52 @@
     document.getElementById("edit-drill").addEventListener("click", function () { location.hash = "#/practice"; });
   }
 
-  function viewPractice(slug) {
+  function viewPractice(slug, loadedOnce) {
     var meta = manifest().filter(function (c) { return c.slug === slug; })[0];
     if (!meta) { location.hash = "#/practice"; return; }
-    if (!isCategoryLoaded(slug) && window.QBANK_LOADER && typeof window.QBANK_LOADER.ensure === "function") {
+    var loader = window.QBANK_LOADER;
+    var needsLoad = !isCategoryLoaded(slug) ||
+      (!loadedOnce && loader && typeof loader.hasMoreParts === "function" && loader.hasMoreParts(slug));
+    if (needsLoad && loader && typeof loader.ensure === "function") {
+      if (loadedOnce && !isCategoryLoaded(slug)) {
+        renderLoadError(meta.name, "#/practice/" + slug);
+        return;
+      }
       app.innerHTML = "";
       app.appendChild(el('<section class="card center loading-card">' +
         '<span class="loading-emoji" aria-hidden="true">\uD83D\uDCDA</span>' +
         '<h2>Loading ' + esc(meta.name) + '\u2026</h2>' +
         '<p class="muted">Fetching this category on demand.</p>' +
       '</section>'));
-      window.QBANK_LOADER.ensure([slug], function () {
+      loader.ensure([slug], function (err) {
+        if (err) {
+          renderLoadError(meta.name, "#/practice/" + slug);
+          return;
+        }
         updateStats();
-        viewPractice(slug);
-      });
+        viewPractice(slug, true);
+      }, { loadAnother: true });
       return;
     }
     var levels = levelsForTarget(currentTarget());
     var pool = questionsFor(slug).filter(function (q) { return levels.indexOf(q.level) !== -1; });
     var length = drillLength();
     var set = shuffle(pool).slice(0, length);
+    if (!set.length) {
+      state.mode = null;
+      state.session = null;
+      app.innerHTML = "";
+      app.appendChild(el('<section class="card center">' +
+        '<h1>No matching questions yet</h1>' +
+        '<p class="muted">No questions in <strong>' + esc(meta.name) + '</strong> match the difficulty levels for <strong>' + esc(currentTarget().name) + '</strong>.</p>' +
+        '<div class="toolbar center-x">' +
+          '<button class="primary" id="empty-cats" type="button">All categories</button>' +
+          '<button class="secondary" id="empty-home" type="button">Back to home</button>' +
+        '</div></section>'));
+      document.getElementById("empty-cats").addEventListener("click", function () { location.hash = "#/practice"; });
+      document.getElementById("empty-home").addEventListener("click", function () { location.hash = "#/"; });
+      return;
+    }
     state.mode = "practice";
     state.session = { slug: slug, name: meta.name, questions: set, index: 0, answers: [], revealed: [], length: length };
     renderQuestion();
@@ -742,7 +803,8 @@
    * Unified Daily Hub header shown only inside Daily views (`#/daily*`),
    * housing the Date Picker and segmented tabs (10-Q Challenge, Full Paper, Old Date Archive).
    */
-  function buildDailyHubHeader(activeTab, currentDate, sets, poolSize) {
+  function buildDailyHubHeader(activeTab, currentDate, sets, poolSize, headingTag) {
+    var hTag = headingTag || "h1";
     var dateList = availableDailyDates(sets);
     var selectedDate = currentDate || (dateList[0] && dateList[0].date) || todayLocal();
     var idx = -1;
@@ -773,7 +835,7 @@
       '<div class="daily-hub-top">' +
         '<div class="daily-hub-title">' +
           '<span class="daily-eyebrow">' + esc(eyebrowText) + '</span>' +
-          '<h1>' + esc(titleText) + '</h1>' +
+          '<' + hTag + '>' + esc(titleText) + '</' + hTag + '>' +
           '<p>' + esc(subText) + '</p>' +
         '</div>' +
         '<div class="daily-controls">' +
@@ -1040,6 +1102,7 @@
     if (!s) { viewHome(); return; }
     var q = s.questions[s.index];
     if (!q) { renderPracticeSummary(); return; }
+    var focusSel = captureFocusSelector();
     var chosen = s.answers[s.index];
     var revealed = s.revealed[s.index];
 
@@ -1095,7 +1158,9 @@
       '</div>' +
       '<div class="progress thin" role="presentation"><div class="bar" style="width:' + pct + '%"></div></div>' +
       dailySubbarHtml +
-      '<h1 class="sr-only">' + esc(s.name) + ' drill, question ' + (s.index + 1) + ' of ' + s.questions.length + '</h1>' +
+      (s.kind === "daily"
+        ? '<h2 class="sr-only">' + esc(s.name) + ' drill, question ' + (s.index + 1) + ' of ' + s.questions.length + '</h2>'
+        : '<h1 class="sr-only">' + esc(s.name) + ' drill, question ' + (s.index + 1) + ' of ' + s.questions.length + '</h1>') +
       '<p class="qtext">' + esc(q.question) + '</p>' +
       '<div class="options" id="opts"></div>' +
       '<div id="feedback" aria-live="polite"></div>' +
@@ -1154,6 +1219,7 @@
       if (s.index === s.questions.length - 1) renderPracticeSummary();
       else { s.index++; renderQuestion(); }
     });
+    restoreFocus(focusSel);
   }
 
   function renderPracticeSummary() {
@@ -1181,7 +1247,7 @@
         '<button class="secondary" id="home" type="button">Back to home</button>' +
       '</div></section>'));
     if (s.kind === "daily") {
-      app.appendChild(buildDailyHubHeader(s.fullPaper ? "all" : "drill", s.date, dailySets(), s.poolSize || s.questions.length));
+      app.appendChild(buildDailyHubHeader(s.fullPaper ? "all" : "drill", s.date, dailySets(), s.poolSize || s.questions.length, "h2"));
     }
     document.getElementById("again").addEventListener("click", function () {
       if (s.kind === "daily") viewDaily(s.date, s.fullPaper); else viewPractice(s.slug);
@@ -1341,19 +1407,23 @@
     document.getElementById("begin").addEventListener("click", beginExam);
   }
 
-  function beginExam() {
+  function beginExam(loadedOnce) {
     var target = currentTarget();
     var sections = targetSections(target);
     var missing = sections.filter(function (slug) { return !isCategoryLoaded(slug); });
-    if (missing.length && window.QBANK_LOADER && typeof window.QBANK_LOADER.ensure === "function") {
+    if (missing.length && !loadedOnce && window.QBANK_LOADER && typeof window.QBANK_LOADER.ensure === "function") {
       var beginBtn = document.getElementById("begin");
       if (beginBtn) {
         beginBtn.disabled = true;
         beginBtn.textContent = "Loading paper questions\u2026";
       }
-      window.QBANK_LOADER.ensure(missing, function () {
+      window.QBANK_LOADER.ensure(missing, function (err) {
+        if (err) {
+          renderLoadError(target.name + " exam paper", "#/exam");
+          return;
+        }
         updateStats();
-        beginExam();
+        beginExam(true);
       });
       return;
     }
@@ -1376,7 +1446,10 @@
       });
       questions = questions.concat(shuffle(spare).slice(0, wanted - questions.length));
     }
+    if (!target.sections) questions = shuffle(questions);
     if (questions.length < 5) { alert("Not enough questions for this target yet. Try another target."); return; }
+    var now = Date.now();
+    var totalSeconds = Math.max(1, settings.minutes) * 60;
     state.mode = "exam";
     state.session = {
       target: target, name: target.name, questions: questions, index: 0,
@@ -1385,8 +1458,9 @@
         questions: wanted, minutes: settings.minutes,
         marks: settings.marks, penalty: settings.penalty
       },
-      start: Date.now(), left: Math.max(1, settings.minutes) * 60,
-      warnAt: Math.min(300, Math.max(30, Math.round(settings.minutes * 60 * 0.25)))
+      start: now, endsAt: now + totalSeconds * 1000, left: totalSeconds,
+      submitted: false,
+      warnAt: Math.min(300, Math.max(30, Math.round(totalSeconds * 0.25)))
     };
     startTimer();
     renderExam();
@@ -1396,8 +1470,8 @@
     clearInterval(state.timer);
     state.timer = setInterval(function () {
       var s = state.session;
-      if (!s || state.mode !== "exam") return;
-      s.left--;
+      if (!s || state.mode !== "exam" || s.submitted) return;
+      s.left = Math.max(0, Math.ceil((s.endsAt - Date.now()) / 1000));
       var t = document.getElementById("clock");
       if (t) t.textContent = formatTime(s.left);
       var box = document.getElementById("timer");
@@ -1413,6 +1487,7 @@
   function renderExam() {
     var s = state.session;
     var q = s.questions[s.index];
+    var focusSel = captureFocusSelector();
     app.innerHTML = "";
     var answered = s.answers.filter(function (a) { return a != null; }).length;
     var card = el('<section class="card">' +
@@ -1437,6 +1512,7 @@
       '<div class="toolbar">' +
         '<button class="secondary" id="prev" type="button"' + (s.index === 0 ? " disabled" : "") + '>\u2190 Previous</button>' +
         '<button class="secondary" id="next" type="button"' + (s.index === s.questions.length - 1 ? " disabled" : "") + '>Next \u2192</button>' +
+        '<button class="ghost" id="clear-ans" type="button"' + (s.answers[s.index] == null ? " disabled" : "") + '>Clear response</button>' +
         '<button class="primary spacer" id="submit" type="button">Submit paper</button>' +
       '</div>' +
       '<p class="muted small">' + esc(q.topic || "") + ' \u00B7 level ' + q.level + ' \u00B7 ' + esc(markingText(s.settings || DEFAULT_SETTINGS)) + ' \u00B7 explanations unlock after you submit</p>' +
@@ -1445,30 +1521,37 @@
 
     var opts = card.querySelector("#opts");
     q.options.forEach(function (text, i) {
-      var b = el('<button class="opt' + (s.answers[s.index] === i ? " selected" : "") + '" type="button"><span class="letter">' + letter(i) + '</span><span>' + esc(text) + '</span></button>');
+      var b = el('<button class="opt' + (s.answers[s.index] === i ? " selected" : "") + '" type="button" data-i="' + i + '" aria-pressed="' + (s.answers[s.index] === i ? "true" : "false") + '"><span class="letter">' + letter(i) + '</span><span>' + esc(text) + '</span></button>');
       b.addEventListener("click", function () { s.answers[s.index] = i; renderExam(); });
       opts.appendChild(b);
     });
 
     var pal = card.querySelector("#palette");
     s.questions.forEach(function (_, i) {
-      var b = el('<button type="button" title="Go to question ' + (i + 1) + '" class="' + (s.answers[i] != null ? "answered" : "") + (i === s.index ? " current" : "") + '">' + (i + 1) + '</button>');
+      var b = el('<button type="button" data-pal="' + i + '" title="Go to question ' + (i + 1) + '" class="' + (s.answers[i] != null ? "answered" : "") + (i === s.index ? " current" : "") + '">' + (i + 1) + '</button>');
       b.addEventListener("click", function () { s.index = i; renderExam(); });
       pal.appendChild(b);
     });
 
     card.querySelector("#prev").addEventListener("click", function () { s.index--; renderExam(); });
     card.querySelector("#next").addEventListener("click", function () { s.index++; renderExam(); });
+    card.querySelector("#clear-ans").addEventListener("click", function () {
+      s.answers[s.index] = null;
+      renderExam();
+    });
     card.querySelector("#submit").addEventListener("click", function () {
       var left = s.answers.filter(function (a) { return a == null; }).length;
       if (left && !confirm(left + " question(s) are still unanswered. Submit anyway?")) return;
       finishExam();
     });
+    restoreFocus(focusSel);
   }
 
   function finishExam() {
     clearInterval(state.timer);
     var s = state.session;
+    if (!s || state.mode !== "exam" || s.submitted) return;
+    s.submitted = true;
     var limits = s.settings || DEFAULT_SETTINGS;
     var correct = 0, wrong = 0, skipped = 0;
     s.questions.forEach(function (q, i) {
@@ -1534,7 +1617,7 @@
       '</div>' +
       '<div class="filter-bar">' +
         '<span class="chips" id="review-filters">' +
-          '<button class="secondary" data-filter="all" type="button">All ' + s.questions.length + '</button>' +
+          '<button class="secondary is-active" data-filter="all" type="button">All ' + s.questions.length + '</button>' +
           '<button class="secondary" data-filter="wrong" type="button">Wrong only</button>' +
           '<button class="secondary" data-filter="skipped" type="button">Skipped only</button>' +
         '</span>' +
@@ -1674,7 +1757,7 @@
   function mergeCount() {
     var meta = window.QBANK_META || {};
     var n = Number(meta.mergeCount);
-    return Number.isInteger(n) && n > 0 ? n : 12;
+    return Number.isInteger(n) && n > 0 ? n : 13;
   }
 
   function updateStats() {
@@ -1701,35 +1784,45 @@
     if (typeof window.fetch !== "function") return;
     if (!location.hostname || location.hostname === "examsathi.test") return;
     try {
-      window.fetch("https://api.github.com/repos/Kyabtao/COMP/pulls?state=closed&per_page=100")
-        .then(function (r) { return r && r.ok ? r.json() : null; })
-        .then(function (list) {
-          if (!Array.isArray(list)) return;
-          var mergedPrs = list.filter(function (pr) { return pr && pr.merged_at; }).length;
-          /* +1 for the initial branch merge (bbcadff) before PR #2 */
-          var totalMerges = mergedPrs + 1;
-          if (totalMerges > 0 && totalMerges !== mergeCount()) {
-            window.QBANK_META = window.QBANK_META || {};
-            window.QBANK_META.mergeCount = totalMerges;
-            window.QBANK_META.version = "v" + totalMerges + ".0";
-            updateStats();
-          }
-        })
-        .catch(function () {});
+      var mergedPrs = 0;
+      function fetchPage(page) {
+        return window.fetch("https://api.github.com/repos/Kyabtao/COMP/pulls?state=closed&per_page=100&page=" + page)
+          .then(function (r) { return r && r.ok ? r.json() : null; })
+          .then(function (list) {
+            if (!Array.isArray(list)) return null;
+            mergedPrs += list.filter(function (pr) { return pr && pr.merged_at; }).length;
+            if (list.length === 100 && page < 5) return fetchPage(page + 1);
+            return mergedPrs;
+          });
+      }
+      fetchPage(1).then(function (count) {
+        if (count == null) return;
+        /* +1 for the initial branch merge (bbcadff) before PR #2 */
+        var totalMerges = count + 1;
+        if (totalMerges > 0 && totalMerges !== mergeCount()) {
+          window.QBANK_META = window.QBANK_META || {};
+          window.QBANK_META.mergeCount = totalMerges;
+          window.QBANK_META.version = "v" + totalMerges + ".0";
+          updateStats();
+        }
+      }).catch(function () {});
     } catch (e) {}
   }
 
   /**
    * Keyboard shortcuts: A–D (or 1–4) answer, arrows move, Enter goes next.
-   * Ignored while the focus is in a text field, so search stays usable.
+   * Ignored while focus is in a text field, or on Enter when a button/link is focused.
    */
   function handleKeys(e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     var t = e.target;
     if (t && (t.tagName === "INPUT" || t.tagName === "SELECT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+    var key = e.key || "";
+    if (key === "Enter" && t && (t.tagName === "BUTTON" || t.tagName === "A" || (t.getAttribute && t.getAttribute("role") === "button"))) {
+      return;
+    }
     var s = state.session;
     if (!s || !s.questions) return;
-    var key = e.key || "";
     var picked = key.length === 1 ? "abcd".indexOf(key.toLowerCase()) : -1;
     if (picked === -1 && key.length === 1) picked = "1234".indexOf(key);
     if (state.mode === "practice") {

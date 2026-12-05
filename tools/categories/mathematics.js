@@ -377,12 +377,12 @@
    "id": "mathematics-00025",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "37",
-    "36",
-    "38",
-    "40"
+    "42",
+    "39",
+    "44",
+    "37"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "37 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
@@ -392,10 +392,10 @@
    "id": "mathematics-00026",
    "question": "What is the value of sin 45 degrees?",
    "options": [
-    "1/2",
-    "root 3/2",
+    "1",
+    "0",
     "1/root 2",
-    "0"
+    "root 3/2"
    ],
    "answer": 2,
    "explanation": "Sin 45 degrees = 1/root 2.",
@@ -405,717 +405,282 @@
   },
   {
    "id": "mathematics-00027",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 2 available items? (nPr)",
    "options": [
+    "5",
+    "3",
     "2",
-    "16",
-    "12",
-    "6"
+    "4"
    ],
    "answer": 2,
-   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "explanation": "nPr = 2! / (2 - 1)! = 2.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-00028",
-   "question": "What is the median of the numbers 2, 3, 5, 16, 16?",
+   "question": "What is the median of the numbers 7, 13, 15, 16, 16?",
    "options": [
-    "6",
-    "5",
-    "2",
+    "13.4",
+    "7",
+    "15",
     "16"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 3, 5, 16, 16 is 5.",
+   "answer": 2,
+   "explanation": "The middle value of 7, 13, 15, 16, 16 is 15.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-00029",
-   "question": "What is 12 to the power 2?",
+   "question": "What is 4 to the power 2?",
    "options": [
-    "144",
-    "288",
-    "156",
-    "12"
+    "32",
+    "64",
+    "16",
+    "4"
    ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
+   "answer": 2,
+   "explanation": "4^2 = 16.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-00030",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 4 cm?",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 3 cm?",
    "options": [
-    "9 sq cm",
-    "22 sq cm",
+    "13.5 sq cm",
+    "5.25 sq cm",
     "36 sq cm",
-    "18 sq cm"
+    "10.5 sq cm"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 3 = 10.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-00031",
-   "question": "What is the distance between the points (4, 3) and (0, 0)?",
+   "question": "What is the distance between the points (0, 0) and (2, 7)?",
    "options": [
-    "6 units",
-    "7 units",
-    "5 units",
-    "3 units"
+    "7.28 units",
+    "8.28 units",
+    "14.56 units",
+    "9 units"
    ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (-3)^2) = 5.",
+   "answer": 0,
+   "explanation": "Distance = sqrt((2)^2 + (7)^2) = 7.28.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-00032",
-   "question": "If 9x + 13 = 103, what is the value of x?",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "10",
-    "9",
-    "20",
-    "11.444444444444445"
+    "0.5",
+    "0.25",
+    "1",
+    "0.44"
    ],
    "answer": 0,
-   "explanation": "9x = 103 - 13 = 90, so x = 10.",
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00033",
+   "question": "If 3x + 5 = 29, what is the value of x?",
+   "options": [
+    "8",
+    "9.67",
+    "16",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "3x = 29 - 5 = 24, so x = 8.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00033",
-   "question": "What is the square of 3?",
+   "id": "mathematics-00034",
+   "question": "What is the square of 10?",
    "options": [
-    "18",
-    "12",
-    "9",
-    "6"
+    "110",
+    "100",
+    "90",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00035",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "131",
+    "132",
+    "135",
+    "136"
+   ],
+   "answer": 0,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00036",
+   "question": "What is the value of sin 0 degrees?",
+   "options": [
+    "0",
+    "root 3/2",
+    "1/2",
+    "1/root 2"
+   ],
+   "answer": 0,
+   "explanation": "Sin 0 degrees = 0.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00037",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 2 available items? (nPr)",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 2! / (2 - 1)! = 2.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00038",
+   "question": "What is the median of the numbers 1, 6, 10, 17, 17?",
+   "options": [
+    "10",
+    "11",
+    "10.2",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 6, 10, 17, 17 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00039",
+   "question": "What is 4 to the power 2?",
+   "options": [
+    "20",
+    "32",
+    "4",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "4^2 = 16.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00040",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 2 cm and height 10 cm?",
+   "options": [
+    "70 sq cm",
+    "35 sq cm",
+    "17.5 sq cm",
+    "100 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00041",
+   "question": "What is the distance between the points (5, 5) and (5, 1)?",
+   "options": [
+    "8 units",
+    "4 units",
+    "5 units",
+    "0 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00042",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.5",
+    "1"
    ],
    "answer": 2,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00043",
+   "question": "If 8x + 9 = 41, what is the value of x?",
+   "options": [
+    "8",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "8x = 41 - 9 = 32, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00044",
+   "question": "What is the square of 3?",
+   "options": [
+    "9",
+    "18",
+    "16",
+    "6"
+   ],
+   "answer": 0,
    "explanation": "3^2 = 9.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00034",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "62",
-    "64",
-    "60",
-    "59"
-   ],
-   "answer": 3,
-   "explanation": "59 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00035",
-   "question": "What is the value of sin 30 degrees?",
-   "options": [
-    "1",
-    "1/2",
-    "0",
-    "1/root 2"
-   ],
-   "answer": 1,
-   "explanation": "Sin 30 degrees = 1/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00036",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "12",
-    "1",
-    "720",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 1)! = 6.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00037",
-   "question": "What is the median of the numbers 1, 3, 7, 11, 14?",
-   "options": [
-    "7",
-    "14",
-    "7.2",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 3, 7, 11, 14 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00038",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "30",
-    "50",
-    "25",
-    "36"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00039",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 5 cm and height 2 cm?",
-   "options": [
-    "11 sq cm",
-    "60 sq cm",
-    "5.5 sq cm",
-    "13 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00040",
-   "question": "If 9x + 13 = 85, what is the value of x?",
-   "options": [
-    "7",
-    "8",
-    "9.444444444444445",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "9x = 85 - 13 = 72, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00041",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "47",
-    "50",
-    "48",
-    "52"
-   ],
-   "answer": 0,
-   "explanation": "47 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00042",
-   "question": "What is the value of sin 45 degrees?",
-   "options": [
-    "1/2",
-    "1",
-    "1/root 2",
-    "0"
-   ],
-   "answer": 2,
-   "explanation": "Sin 45 degrees = 1/root 2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00043",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 3 available items? (nPr)",
-   "options": [
-    "1.5",
-    "6",
-    "3",
-    "1"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 3! / (3 - 1)! = 3.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00044",
-   "question": "What is the median of the numbers 3, 6, 9, 15, 16?",
-   "options": [
-    "9",
-    "16",
-    "10",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 6, 9, 15, 16 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "mathematics-00045",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "1331",
-    "2662",
-    "14641",
-    "121"
-   ],
-   "answer": 0,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00046",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 7 cm?",
-   "options": [
-    "22.75 sq cm",
-    "280 sq cm",
-    "91 sq cm",
-    "45.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00047",
-   "question": "If 9x + 19 = 109, what is the value of x?",
-   "options": [
-    "11",
-    "20",
-    "10",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "9x = 109 - 19 = 90, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00048",
-   "question": "What is the square of 8?",
-   "options": [
-    "128",
-    "56",
-    "72",
-    "64"
-   ],
-   "answer": 3,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00049",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "31",
-    "33",
-    "35",
-    "39"
-   ],
-   "answer": 0,
-   "explanation": "31 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00050",
-   "question": "What is the value of sin 90 degrees?",
-   "options": [
-    "1",
-    "1/2",
-    "0",
-    "1/root 2"
-   ],
-   "answer": 0,
-   "explanation": "Sin 90 degrees = 1.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00051",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "8",
-    "5040",
-    "20160",
-    "40320"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00052",
-   "question": "What is the median of the numbers 3, 4, 5, 10, 14?",
-   "options": [
-    "5",
-    "14",
-    "3",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 4, 5, 10, 14 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00053",
-   "question": "What is 7 to the power 4?",
-   "options": [
-    "4802",
-    "16807",
-    "4096",
-    "2401"
-   ],
-   "answer": 3,
-   "explanation": "7^4 = 2401.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00054",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 2 cm?",
-   "options": [
-    "11 sq cm",
-    "60 sq cm",
-    "22 sq cm",
-    "13 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00055",
-   "question": "What is the distance between the points (3, 6) and (5, 8)?",
-   "options": [
-    "5.66 units",
-    "4 units",
-    "2.83 units",
-    "3.83 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00056",
-   "question": "If 8x + 16 = 40, what is the value of x?",
-   "options": [
-    "5",
-    "4",
-    "3",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "8x = 40 - 16 = 24, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00057",
-   "question": "What is the square of 9?",
-   "options": [
-    "18",
-    "81",
-    "72",
-    "90"
-   ],
-   "answer": 1,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00058",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "40",
-    "37",
-    "38",
-    "42"
-   ],
-   "answer": 1,
-   "explanation": "37 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00059",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "4",
-    "24",
-    "6",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 4! / (4 - 3)! = 24.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00060",
-   "question": "What is the median of the numbers 3, 4, 7, 13, 18?",
-   "options": [
-    "7",
-    "9",
-    "3",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 4, 7, 13, 18 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00061",
-   "question": "What is 5 to the power 4?",
-   "options": [
-    "625",
-    "1250",
-    "630",
-    "1296"
-   ],
-   "answer": 0,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00062",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 7 cm and height 4 cm?",
-   "options": [
-    "280 sq cm",
-    "68 sq cm",
-    "34 sq cm",
-    "38 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 4 = 34.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00063",
-   "question": "What is the distance between the points (9, 0) and (3, 0)?",
-   "options": [
-    "7 units",
-    "12 units",
-    "6 units",
-    "0 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-6)^2 + (0)^2) = 6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00064",
-   "question": "If 8x + 18 = 66, what is the value of x?",
-   "options": [
-    "5",
-    "8.25",
-    "6",
-    "7"
-   ],
-   "answer": 2,
-   "explanation": "8x = 66 - 18 = 48, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00065",
-   "question": "What is the square of 12?",
-   "options": [
-    "288",
-    "144",
-    "169",
-    "24"
-   ],
-   "answer": 1,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00066",
-   "question": "What is the value of sin 90 degrees?",
-   "options": [
-    "1",
-    "root 3/2",
-    "1/root 2",
-    "0"
-   ],
-   "answer": 0,
-   "explanation": "Sin 90 degrees = 1.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00067",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "1",
-    "4",
-    "8",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 4! / (4 - 1)! = 4.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00068",
-   "question": "What is the median of the numbers 4, 5, 7, 12, 18?",
-   "options": [
-    "4",
-    "9.2",
-    "7",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 4, 5, 7, 12, 18 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00069",
-   "question": "What is 7 to the power 2?",
-   "options": [
-    "64",
-    "49",
-    "343",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "7^2 = 49.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00070",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 6 cm and height 6 cm?",
-   "options": [
-    "27 sq cm",
-    "108 sq cm",
-    "13.5 sq cm",
-    "54 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 6 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00071",
-   "question": "What is the distance between the points (7, 9) and (9, 6)?",
-   "options": [
-    "3.61 units",
-    "2 units",
-    "7.21 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((2)^2 + (-3)^2) = 3.61.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00072",
-   "question": "If 5x + 4 = 44, what is the value of x?",
-   "options": [
-    "9",
-    "8",
-    "8.8",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "5x = 44 - 4 = 40, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00073",
-   "question": "What is the square of 7?",
-   "options": [
-    "14",
-    "98",
-    "49",
-    "56"
-   ],
-   "answer": 2,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00074",
    "question": "Which of the following numbers is prime?",
    "options": [
     "97",
-    "102",
-    "100",
-    "98"
+    "99",
+    "104",
+    "102"
    ],
    "answer": 0,
    "explanation": "97 has no factor other than 1 and itself.",
@@ -1124,1183 +689,148 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00075",
-   "question": "What is the value of sin 30 degrees?",
+   "id": "mathematics-00046",
+   "question": "What is the value of sin 90 degrees?",
    "options": [
-    "1/root 2",
     "1",
-    "root 3/2",
+    "0",
+    "1/root 2",
     "1/2"
    ],
-   "answer": 3,
-   "explanation": "Sin 30 degrees = 1/2.",
+   "answer": 0,
+   "explanation": "Sin 90 degrees = 1.",
    "topic": "Trigonometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00076",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "id": "mathematics-00047",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
    "options": [
-    "28",
+    "21",
+    "5040",
+    "45",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00048",
+   "question": "What is the median of the numbers 1, 2, 4, 10, 12?",
+   "options": [
     "4",
     "12",
-    "24"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 4! / (4 - 3)! = 24.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00077",
-   "question": "What is the median of the numbers 1, 13, 15, 17, 18?",
-   "options": [
-    "12.8",
-    "18",
     "1",
-    "15"
+    "5.8"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 13, 15, 17, 18 is 15.",
+   "answer": 0,
+   "explanation": "The middle value of 1, 2, 4, 10, 12 is 4.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00078",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "1458",
-    "738",
-    "729",
-    "1000"
-   ],
-   "answer": 2,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00079",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 6 cm?",
-   "options": [
-    "42 sq cm",
-    "48 sq cm",
-    "84 sq cm",
-    "270 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00080",
-   "question": "What is the distance between the points (2, 4) and (3, 0)?",
-   "options": [
-    "4.12 units",
-    "5.12 units",
-    "4 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (-4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00081",
-   "question": "If 10x + 15 = 85, what is the value of x?",
-   "options": [
-    "7",
-    "14",
-    "9",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "10x = 85 - 15 = 70, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00082",
-   "question": "What is the square of 11?",
-   "options": [
-    "121",
-    "132",
-    "242",
-    "144"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00083",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "113",
-    "116",
-    "114",
-    "118"
-   ],
-   "answer": 0,
-   "explanation": "113 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00084",
-   "question": "What is the value of sin 60 degrees?",
-   "options": [
-    "1/2",
-    "1",
-    "0",
-    "root 3/2"
-   ],
-   "answer": 3,
-   "explanation": "Sin 60 degrees = root 3/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00085",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "2520",
-    "5047",
-    "720",
-    "5040"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00086",
-   "question": "What is the median of the numbers 9, 10, 10, 11, 17?",
-   "options": [
-    "11.4",
-    "9",
-    "17",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 9, 10, 10, 11, 17 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00087",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "14641",
-    "2662",
-    "1331",
-    "1342"
-   ],
-   "answer": 2,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00088",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 2 cm and height 3 cm?",
-   "options": [
-    "15 sq cm",
-    "18 sq cm",
-    "7.5 sq cm",
-    "30 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00089",
-   "question": "If 7x + 0 = 49, what is the value of x?",
-   "options": [
-    "9",
-    "8",
-    "14",
-    "7"
-   ],
-   "answer": 3,
-   "explanation": "7x = 49 - 0 = 49, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00090",
-   "question": "What is the square of 9?",
-   "options": [
-    "81",
-    "100",
-    "18",
-    "72"
-   ],
-   "answer": 0,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00091",
-   "question": "What is the value of sin 0 degrees?",
-   "options": [
-    "1/2",
-    "0",
-    "1/root 2",
-    "root 3/2"
-   ],
-   "answer": 1,
-   "explanation": "Sin 0 degrees = 0.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00092",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "60480",
-    "60489",
-    "84",
-    "362880"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 9! / (9 - 6)! = 60480.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00093",
-   "question": "What is the median of the numbers 5, 8, 13, 14, 19?",
-   "options": [
-    "13",
-    "11.8",
-    "14",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 8, 13, 14, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00094",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "144",
-    "1728",
-    "12",
-    "169"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00095",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 2 cm?",
-   "options": [
-    "6.5 sq cm",
-    "15 sq cm",
-    "26 sq cm",
-    "13 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00096",
-   "question": "What is the distance between the points (0, 8) and (1, 4)?",
-   "options": [
-    "4 units",
-    "1 units",
-    "4.12 units",
-    "5.12 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00097",
-   "question": "If 5x + 3 = 53, what is the value of x?",
-   "options": [
-    "12",
-    "10",
-    "10.6",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "5x = 53 - 3 = 50, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00098",
-   "question": "What is the square of 6?",
-   "options": [
-    "72",
-    "42",
-    "30",
-    "36"
-   ],
-   "answer": 3,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00099",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "126",
-    "128",
-    "130",
-    "127"
-   ],
-   "answer": 3,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00100",
-   "question": "What is the value of sin 60 degrees?",
-   "options": [
-    "root 3/2",
-    "1",
-    "0",
-    "1/root 2"
-   ],
-   "answer": 0,
-   "explanation": "Sin 60 degrees = root 3/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00101",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "6",
-    "12",
-    "720",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 1)! = 6.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00102",
-   "question": "What is the median of the numbers 1, 4, 7, 9, 11?",
-   "options": [
-    "11",
-    "6.4",
-    "7",
-    "8"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 4, 7, 9, 11 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00103",
-   "question": "What is 3 to the power 2?",
-   "options": [
-    "27",
-    "9",
-    "18",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "3^2 = 9.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00104",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 6 cm?",
-   "options": [
-    "54 sq cm",
-    "48 sq cm",
-    "24 sq cm",
-    "360 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 6 = 48.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00105",
-   "question": "What is the distance between the points (5, 1) and (7, 3)?",
-   "options": [
-    "3.83 units",
-    "5.66 units",
-    "2.83 units",
-    "4 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00106",
-   "question": "If 10x + 11 = 131, what is the value of x?",
-   "options": [
-    "12",
-    "24",
-    "13",
-    "13.1"
-   ],
-   "answer": 0,
-   "explanation": "10x = 131 - 11 = 120, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00107",
-   "question": "What is the square of 3?",
-   "options": [
-    "6",
-    "9",
-    "16",
-    "18"
-   ],
-   "answer": 1,
-   "explanation": "3^2 = 9.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00108",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "79",
-    "76",
-    "78",
-    "80"
-   ],
-   "answer": 0,
-   "explanation": "79 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00109",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "181440",
-    "90720",
-    "36",
-    "181449"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 9! / (9 - 7)! = 181440.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00110",
-   "question": "What is the median of the numbers 9, 9, 12, 15, 16?",
-   "options": [
-    "13",
-    "12",
-    "16",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 9, 9, 12, 15, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00111",
+   "id": "mathematics-00049",
    "question": "What is 5 to the power 3?",
    "options": [
-    "130",
     "625",
     "125",
-    "216"
+    "25",
+    "130"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "5^3 = 125.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00112",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 8 cm and height 2 cm?",
+   "id": "mathematics-00050",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 4 cm?",
    "options": [
-    "18 sq cm",
-    "9 sq cm",
-    "160 sq cm",
-    "20 sq cm"
+    "28 sq cm",
+    "14 sq cm",
+    "56 sq cm",
+    "32 sq cm"
    ],
    "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 2 = 18.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 4 = 28.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00113",
-   "question": "What is the distance between the points (2, 9) and (0, 4)?",
+   "id": "mathematics-00051",
+   "question": "What is the distance between the points (7, 9) and (1, 7)?",
    "options": [
-    "5.39 units",
-    "5 units",
-    "2 units",
-    "10.77 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-2)^2 + (-5)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00114",
-   "question": "If 8x + 16 = 88, what is the value of x?",
-   "options": [
-    "11",
-    "18",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "8x = 88 - 16 = 72, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00115",
-   "question": "What is the square of 10?",
-   "options": [
-    "100",
-    "121",
-    "20",
-    "110"
-   ],
-   "answer": 0,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00116",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "72",
-    "76",
-    "71",
-    "74"
-   ],
-   "answer": 2,
-   "explanation": "71 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00117",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "6720",
-    "120",
-    "6728",
-    "3360"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 5)! = 6720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00118",
-   "question": "What is the median of the numbers 4, 10, 11, 16, 19?",
-   "options": [
-    "11",
-    "19",
-    "4",
-    "12"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 10, 11, 16, 19 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00119",
-   "question": "What is 6 to the power 3?",
-   "options": [
-    "216",
-    "1296",
-    "432",
-    "222"
-   ],
-   "answer": 0,
-   "explanation": "6^3 = 216.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00120",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 3 cm and height 5 cm?",
-   "options": [
-    "6.25 sq cm",
-    "25 sq cm",
-    "12.5 sq cm",
-    "30 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 5 = 12.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00121",
-   "question": "What is the distance between the points (1, 5) and (8, 0)?",
-   "options": [
-    "8.6 units",
-    "12 units",
-    "17.2 units",
-    "9.6 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((7)^2 + (-5)^2) = 8.6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00122",
-   "question": "If 3x + 7 = 31, what is the value of x?",
-   "options": [
-    "8",
-    "10.333333333333334",
-    "16",
-    "9"
-   ],
-   "answer": 0,
-   "explanation": "3x = 31 - 7 = 24, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00123",
-   "question": "What is the square of 11?",
-   "options": [
-    "144",
-    "121",
-    "110",
-    "22"
-   ],
-   "answer": 1,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00124",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "93",
-    "95",
-    "91",
-    "89"
-   ],
-   "answer": 3,
-   "explanation": "89 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00125",
-   "question": "What is the value of sin 60 degrees?",
-   "options": [
-    "root 3/2",
-    "1",
-    "1/2",
-    "1/root 2"
-   ],
-   "answer": 0,
-   "explanation": "Sin 60 degrees = root 3/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00126",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "36",
-    "2",
-    "720",
-    "30"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 2)! = 30.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00127",
-   "question": "What is the median of the numbers 8, 10, 10, 12, 19?",
-   "options": [
-    "19",
-    "11",
-    "10",
-    "11.8"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 8, 10, 10, 12, 19 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00128",
-   "question": "What is 4 to the power 3?",
-   "options": [
-    "68",
-    "16",
-    "125",
-    "64"
-   ],
-   "answer": 3,
-   "explanation": "4^3 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00129",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 10 cm and height 7 cm?",
-   "options": [
-    "49 sq cm",
-    "84 sq cm",
-    "21 sq cm",
-    "42 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00130",
-   "question": "What is the distance between the points (6, 7) and (8, 0)?",
-   "options": [
-    "8.28 units",
-    "2 units",
-    "14.56 units",
-    "7.28 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((2)^2 + (-7)^2) = 7.28.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00131",
-   "question": "If 10x + 17 = 107, what is the value of x?",
-   "options": [
-    "10.7",
-    "9",
-    "8",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "10x = 107 - 17 = 90, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00132",
-   "question": "What is the square of 8?",
-   "options": [
-    "56",
-    "128",
-    "64",
-    "16"
-   ],
-   "answer": 2,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00133",
-   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "40320",
-    "362880",
-    "181440",
-    "362889"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00134",
-   "question": "What is the median of the numbers 4, 9, 13, 16, 17?",
-   "options": [
-    "13",
-    "17",
-    "14",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 9, 13, 16, 17 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00135",
-   "question": "What is 6 to the power 3?",
-   "options": [
-    "216",
-    "36",
-    "343",
-    "1296"
-   ],
-   "answer": 0,
-   "explanation": "6^3 = 216.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00136",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 11 cm and height 6 cm?",
-   "options": [
-    "30 sq cm",
-    "120 sq cm",
-    "60 sq cm",
-    "66 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 6 = 60.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00137",
-   "question": "What is the distance between the points (5, 3) and (2, 7)?",
-   "options": [
-    "7 units",
     "6 units",
-    "3 units",
-    "5 units"
+    "7.32 units",
+    "12.65 units",
+    "6.32 units"
    ],
    "answer": 3,
-   "explanation": "Distance = sqrt((-3)^2 + (4)^2) = 5.",
+   "explanation": "Distance = sqrt((-6)^2 + (-2)^2) = 6.32.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00138",
-   "question": "If 4x + 9 = 37, what is the value of x?",
+   "id": "mathematics-00052",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "7",
-    "14",
-    "6",
-    "9"
-   ],
-   "answer": 0,
-   "explanation": "4x = 37 - 9 = 28, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00139",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "123",
-    "119",
-    "121",
-    "127"
-   ],
-   "answer": 3,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00140",
-   "question": "What is the median of the numbers 6, 8, 15, 15, 18?",
-   "options": [
-    "15",
-    "12.4",
-    "18",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 6, 8, 15, 15, 18 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00141",
-   "question": "What is 10 to the power 2?",
-   "options": [
-    "110",
-    "10",
-    "100",
-    "200"
-   ],
-   "answer": 2,
-   "explanation": "10^2 = 100.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00142",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 7 cm and height 7 cm?",
-   "options": [
-    "42 sq cm",
-    "245 sq cm",
-    "49 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00143",
-   "question": "What is the distance between the points (6, 9) and (1, 8)?",
-   "options": [
-    "5 units",
-    "6.1 units",
-    "5.1 units",
-    "1 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-5)^2 + (-1)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00144",
-   "question": "If 5x + 6 = 41, what is the value of x?",
-   "options": [
-    "6",
-    "8.2",
-    "7",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "5x = 41 - 6 = 35, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00145",
-   "question": "What is the square of 7?",
-   "options": [
-    "14",
-    "42",
-    "98",
-    "49"
-   ],
-   "answer": 3,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00146",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "4",
-    "24",
-    "6",
-    "28"
+    "0.67",
+    "0.5",
+    "0.75",
+    "0.25"
    ],
    "answer": 1,
-   "explanation": "nPr = 4! / (4 - 3)! = 24.",
-   "topic": "Permutations",
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00147",
-   "question": "What is the median of the numbers 11, 12, 15, 15, 18?",
+   "id": "mathematics-00053",
+   "question": "If 8x + 11 = 43, what is the value of x?",
    "options": [
-    "18",
-    "16",
-    "15",
-    "14.2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 11, 12, 15, 15, 18 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00148",
-   "question": "What is 11 to the power 4?",
-   "options": [
-    "1331",
-    "20736",
-    "14641",
-    "14652"
-   ],
-   "answer": 2,
-   "explanation": "11^4 = 14641.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00149",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 6 cm?",
-   "options": [
-    "39 sq cm",
-    "78 sq cm",
-    "180 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 6 = 39.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00150",
-   "question": "What is the distance between the points (0, 6) and (8, 3)?",
-   "options": [
-    "9.54 units",
-    "17.09 units",
-    "11 units",
-    "8.54 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((8)^2 + (-3)^2) = 8.54.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00151",
-   "question": "If 5x + 18 = 48, what is the value of x?",
-   "options": [
-    "7",
-    "8",
     "6",
-    "9.6"
-   ],
-   "answer": 2,
-   "explanation": "5x = 48 - 18 = 30, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00152",
-   "question": "What is the square of 4?",
-   "options": [
-    "25",
-    "16",
-    "32",
+    "5.38",
+    "4",
     "8"
    ],
-   "answer": 1,
-   "explanation": "4^2 = 16.",
+   "answer": 2,
+   "explanation": "8x = 43 - 11 = 32, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00054",
+   "question": "What is the square of 12?",
+   "options": [
+    "24",
+    "288",
+    "156",
+    "144"
+   ],
+   "answer": 3,
+   "explanation": "12^2 = 144.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00153",
+   "id": "mathematics-00055",
    "question": "Which of the following numbers is prime?",
    "options": [
     "67",
-    "68",
-    "64",
-    "66"
+    "74",
+    "69",
+    "70"
    ],
    "answer": 0,
    "explanation": "67 has no factor other than 1 and itself.",
@@ -2309,268 +839,193 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00154",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
+   "id": "mathematics-00056",
+   "question": "What is the value of sin 45 degrees?",
    "options": [
-    "2527",
-    "2520",
-    "1260",
-    "5040"
+    "1",
+    "1/root 2",
+    "0",
+    "1/2"
    ],
    "answer": 1,
-   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
-   "topic": "Permutations",
+   "explanation": "Sin 45 degrees = 1/root 2.",
+   "topic": "Trigonometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00155",
-   "question": "What is the median of the numbers 6, 8, 11, 15, 15?",
+   "id": "mathematics-00057",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
    "options": [
-    "15",
-    "12",
-    "11",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 6, 8, 11, 15, 15 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00156",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "729",
-    "6570",
-    "10000",
-    "6561"
-   ],
-   "answer": 3,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00157",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 11 cm and height 5 cm?",
-   "options": [
-    "110 sq cm",
-    "32.5 sq cm",
-    "16.25 sq cm",
-    "65 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00158",
-   "question": "What is the distance between the points (4, 7) and (3, 9)?",
-   "options": [
-    "2.24 units",
-    "3.24 units",
-    "3 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00159",
-   "question": "If 3x + 12 = 51, what is the value of x?",
-   "options": [
-    "15",
     "13",
-    "26",
+    "6",
+    "2",
     "12"
    ],
-   "answer": 1,
-   "explanation": "3x = 51 - 12 = 39, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00160",
-   "question": "What is the square of 10?",
-   "options": [
-    "100",
-    "110",
-    "90",
-    "20"
-   ],
-   "answer": 0,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00161",
-   "question": "What is the value of sin 90 degrees?",
-   "options": [
-    "1/2",
-    "1",
-    "0",
-    "root 3/2"
-   ],
-   "answer": 1,
-   "explanation": "Sin 90 degrees = 1.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00162",
-   "question": "What is the median of the numbers 1, 5, 11, 16, 19?",
-   "options": [
-    "19",
-    "10.4",
-    "11",
-    "1"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 5, 11, 16, 19 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00163",
-   "question": "What is 12 to the power 3?",
-   "options": [
-    "3456",
-    "1728",
-    "1740",
-    "20736"
-   ],
-   "answer": 1,
-   "explanation": "12^3 = 1728.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00164",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 3 cm and height 8 cm?",
-   "options": [
-    "16 sq cm",
-    "120 sq cm",
-    "64 sq cm",
-    "32 sq cm"
-   ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 8 = 32.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00165",
-   "question": "What is the distance between the points (6, 8) and (3, 3)?",
-   "options": [
-    "8 units",
-    "6.83 units",
-    "11.66 units",
-    "5.83 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-3)^2 + (-5)^2) = 5.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00166",
-   "question": "If 2x + 4 = 14, what is the value of x?",
-   "options": [
-    "10",
-    "4",
-    "5",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "2x = 14 - 4 = 10, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00167",
-   "question": "What is the square of 11?",
-   "options": [
-    "132",
-    "144",
-    "22",
-    "121"
-   ],
-   "answer": 3,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00168",
-   "question": "What is the value of sin 90 degrees?",
-   "options": [
-    "1/2",
-    "root 3/2",
-    "1",
-    "1/root 2"
-   ],
-   "answer": 2,
-   "explanation": "Sin 90 degrees = 1.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00169",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "14",
-    "3.5",
-    "7",
-    "5040"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 1)! = 7.",
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00170",
-   "question": "What is the median of the numbers 6, 10, 13, 14, 16?",
+   "id": "mathematics-00058",
+   "question": "What is the median of the numbers 2, 14, 15, 17, 18?",
    "options": [
-    "13",
-    "11.8",
-    "6",
-    "16"
+    "13.2",
+    "16",
+    "15",
+    "18"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 6, 10, 13, 14, 16 is 13.",
+   "answer": 2,
+   "explanation": "The middle value of 2, 14, 15, 17, 18 is 15.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00171",
+   "id": "mathematics-00059",
+   "question": "What is 13 to the power 4?",
+   "options": [
+    "2197",
+    "28561",
+    "28574",
+    "371293"
+   ],
+   "answer": 1,
+   "explanation": "13^4 = 28561.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00060",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 9 cm?",
+   "options": [
+    "288 sq cm",
+    "27 sq cm",
+    "63 sq cm",
+    "54 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 9 = 54.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00061",
+   "question": "What is the distance between the points (3, 2) and (6, 6)?",
+   "options": [
+    "5 units",
+    "4 units",
+    "3 units",
+    "6 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00062",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.67",
+    "0.5",
+    "0.25",
+    "0.33"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00063",
+   "question": "If 5x + 15 = 25, what is the value of x?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "5x = 25 - 15 = 10, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00064",
+   "question": "What is the square of 4?",
+   "options": [
+    "20",
+    "16",
+    "25",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00065",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "133",
+    "129",
+    "128",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00066",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "3",
+    "7",
+    "9",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00067",
+   "question": "What is the median of the numbers 9, 10, 13, 16, 19?",
+   "options": [
+    "13",
+    "19",
+    "14",
+    "13.4"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 9, 10, 13, 16, 19 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00068",
    "question": "What is 3 to the power 3?",
    "options": [
     "27",
-    "54",
     "64",
-    "81"
+    "9",
+    "54"
    ],
    "answer": 0,
    "explanation": "3^3 = 27.",
@@ -2579,3641 +1034,11 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00172",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 4 cm?",
+   "id": "mathematics-00069",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 10 cm and height 11 cm?",
    "options": [
-    "36 sq cm",
-    "220 sq cm",
-    "64 sq cm",
-    "32 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 4 = 32.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00173",
-   "question": "What is the distance between the points (1, 6) and (9, 0)?",
-   "options": [
-    "20 units",
-    "6 units",
-    "10 units",
-    "8 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((8)^2 + (-6)^2) = 10.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00174",
-   "question": "If 7x + 18 = 39, what is the value of x?",
-   "options": [
-    "5.571428571428571",
-    "6",
-    "3",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "7x = 39 - 18 = 21, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00175",
-   "question": "What is the square of 4?",
-   "options": [
-    "12",
-    "16",
-    "20",
-    "8"
-   ],
-   "answer": 1,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00176",
-   "question": "What is the median of the numbers 5, 6, 8, 16, 19?",
-   "options": [
-    "10.8",
-    "19",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 5, 6, 8, 16, 19 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00177",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "9",
-    "729",
-    "162",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00178",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 11 cm?",
-   "options": [
-    "209 sq cm",
-    "52.25 sq cm",
-    "104.5 sq cm",
-    "115.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 11 = 104.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00179",
-   "question": "What is the distance between the points (8, 1) and (6, 7)?",
-   "options": [
-    "2 units",
-    "6.32 units",
-    "7.32 units",
-    "8 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-2)^2 + (6)^2) = 6.32.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00180",
-   "question": "If 6x + 18 = 84, what is the value of x?",
-   "options": [
-    "11",
-    "22",
-    "14",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "6x = 84 - 18 = 66, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00181",
-   "question": "What is the square of 10?",
-   "options": [
-    "100",
-    "90",
-    "121",
-    "110"
-   ],
-   "answer": 0,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00182",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "67",
-    "69",
-    "75",
-    "73"
-   ],
-   "answer": 0,
-   "explanation": "67 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00183",
-   "question": "What is the value of sin 60 degrees?",
-   "options": [
-    "1/root 2",
-    "root 3/2",
-    "1/2",
-    "0"
-   ],
-   "answer": 1,
-   "explanation": "Sin 60 degrees = root 3/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00184",
-   "question": "What is the median of the numbers 9, 10, 14, 16, 17?",
-   "options": [
-    "14",
-    "17",
-    "9",
-    "13.2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 9, 10, 14, 16, 17 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00185",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "156",
-    "169",
-    "144",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00186",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 2 cm?",
-   "options": [
-    "12 sq cm",
-    "6 sq cm",
-    "64 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 2 = 12.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00187",
-   "question": "What is the distance between the points (4, 5) and (7, 9)?",
-   "options": [
-    "10 units",
-    "3 units",
-    "6 units",
-    "5 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((3)^2 + (4)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00188",
-   "question": "If 5x + 13 = 33, what is the value of x?",
-   "options": [
-    "4",
-    "5",
-    "6.6",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "5x = 33 - 13 = 20, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00189",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "10",
-    "6",
-    "60",
-    "65"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 5! / (5 - 3)! = 60.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00190",
-   "question": "What is the median of the numbers 6, 6, 9, 12, 19?",
-   "options": [
-    "9",
-    "10",
-    "6",
-    "10.4"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 6, 6, 9, 12, 19 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00191",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "1458",
-    "1000",
-    "729",
-    "81"
-   ],
-   "answer": 2,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00192",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 5 cm?",
-   "options": [
-    "16.25 sq cm",
-    "32.5 sq cm",
-    "65 sq cm",
-    "37.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00193",
-   "question": "What is the distance between the points (5, 9) and (8, 3)?",
-   "options": [
-    "13.42 units",
-    "6.71 units",
-    "9 units",
-    "3 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((3)^2 + (-6)^2) = 6.71.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00194",
-   "question": "If 4x + 6 = 22, what is the value of x?",
-   "options": [
-    "3",
-    "8",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "4x = 22 - 6 = 16, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00195",
-   "question": "What is the square of 12?",
-   "options": [
-    "169",
-    "24",
-    "156",
-    "144"
-   ],
-   "answer": 3,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00196",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "18",
-    "22",
-    "17",
-    "20"
-   ],
-   "answer": 2,
-   "explanation": "17 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00197",
-   "question": "What is the value of sin 0 degrees?",
-   "options": [
-    "1",
-    "1/2",
-    "root 3/2",
-    "0"
-   ],
-   "answer": 3,
-   "explanation": "Sin 0 degrees = 0.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00198",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "30",
-    "36",
-    "2",
-    "15"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 2)! = 30.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00199",
-   "question": "What is the median of the numbers 3, 13, 17, 18, 20?",
-   "options": [
-    "18",
-    "17",
-    "3",
-    "14.2"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 13, 17, 18, 20 is 17.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00200",
-   "question": "What is 11 to the power 4?",
-   "options": [
-    "29282",
-    "1331",
-    "14641",
-    "161051"
-   ],
-   "answer": 2,
-   "explanation": "11^4 = 14641.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00201",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 3 cm?",
-   "options": [
-    "39 sq cm",
-    "22.5 sq cm",
-    "120 sq cm",
-    "19.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 3 = 19.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00202",
-   "question": "What is the distance between the points (6, 2) and (5, 8)?",
-   "options": [
-    "1 units",
-    "7 units",
-    "6.08 units",
-    "12.17 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-1)^2 + (6)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00203",
-   "question": "If 8x + 18 = 34, what is the value of x?",
-   "options": [
-    "2",
-    "1",
-    "3",
-    "4.25"
-   ],
-   "answer": 0,
-   "explanation": "8x = 34 - 18 = 16, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00204",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "37",
-    "36",
-    "38",
-    "34"
-   ],
-   "answer": 0,
-   "explanation": "37 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00205",
-   "question": "What is the value of sin 0 degrees?",
-   "options": [
-    "root 3/2",
-    "1/root 2",
-    "1",
-    "0"
-   ],
-   "answer": 3,
-   "explanation": "Sin 0 degrees = 0.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00206",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "1512",
-    "126",
-    "3024",
-    "362880"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00207",
-   "question": "What is the median of the numbers 1, 2, 7, 18, 19?",
-   "options": [
-    "9.4",
-    "8",
-    "7",
-    "19"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 2, 7, 18, 19 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00208",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "196",
-    "338",
-    "169",
-    "182"
-   ],
-   "answer": 2,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00209",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 4 cm and height 2 cm?",
-   "options": [
-    "22 sq cm",
-    "11 sq cm",
-    "5.5 sq cm",
-    "56 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00210",
-   "question": "What is the distance between the points (4, 0) and (9, 1)?",
-   "options": [
-    "5 units",
-    "10.2 units",
-    "6.1 units",
-    "5.1 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((5)^2 + (1)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00211",
-   "question": "If 7x + 14 = 84, what is the value of x?",
-   "options": [
-    "10",
-    "12",
-    "9",
-    "11"
-   ],
-   "answer": 0,
-   "explanation": "7x = 84 - 14 = 70, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00212",
-   "question": "What is the square of 12?",
-   "options": [
-    "144",
-    "24",
-    "132",
-    "169"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00213",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "86",
-    "88",
-    "84",
-    "83"
-   ],
-   "answer": 3,
-   "explanation": "83 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00214",
-   "question": "What is the value of sin 45 degrees?",
-   "options": [
-    "1/root 2",
-    "root 3/2",
-    "0",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "Sin 45 degrees = 1/root 2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00215",
-   "question": "What is the median of the numbers 2, 8, 14, 17, 19?",
-   "options": [
-    "12",
-    "14",
-    "2",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 8, 14, 17, 19 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00216",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "10000",
-    "6570",
-    "6561",
-    "13122"
-   ],
-   "answer": 2,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00217",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 11 cm and height 2 cm?",
-   "options": [
-    "16 sq cm",
-    "8 sq cm",
-    "32 sq cm",
-    "18 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 2 = 16.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00218",
-   "question": "What is the distance between the points (9, 6) and (2, 2)?",
-   "options": [
-    "16.12 units",
-    "8.06 units",
-    "11 units",
-    "9.06 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-7)^2 + (-4)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00219",
-   "question": "If 8x + 19 = 123, what is the value of x?",
-   "options": [
-    "15.375",
-    "12",
-    "26",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "8x = 123 - 19 = 104, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00220",
-   "question": "What is the square of 7?",
-   "options": [
-    "42",
-    "49",
-    "98",
-    "64"
-   ],
-   "answer": 1,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00221",
-   "question": "What is the value of sin 45 degrees?",
-   "options": [
-    "1/root 2",
-    "1/2",
-    "1",
-    "root 3/2"
-   ],
-   "answer": 0,
-   "explanation": "Sin 45 degrees = 1/root 2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00222",
-   "question": "What is the median of the numbers 7, 8, 9, 11, 17?",
-   "options": [
-    "10.4",
-    "17",
-    "9",
-    "7"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 7, 8, 9, 11, 17 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00223",
-   "question": "What is 10 to the power 2?",
-   "options": [
-    "110",
-    "100",
-    "10",
-    "121"
-   ],
-   "answer": 1,
-   "explanation": "10^2 = 100.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00224",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 8 cm and height 8 cm?",
-   "options": [
-    "704 sq cm",
-    "76 sq cm",
-    "38 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 8 = 76.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00225",
-   "question": "What is the distance between the points (2, 7) and (1, 1)?",
-   "options": [
-    "6 units",
-    "7 units",
-    "1 units",
-    "6.08 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-6)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00226",
-   "question": "If 4x + 1 = 45, what is the value of x?",
-   "options": [
-    "13",
-    "11",
-    "10",
-    "11.25"
-   ],
-   "answer": 1,
-   "explanation": "4x = 45 - 1 = 44, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00227",
-   "question": "What is the square of 2?",
-   "options": [
-    "4",
-    "9",
-    "8",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "2^2 = 4.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00228",
-   "question": "What is the median of the numbers 1, 3, 9, 16, 18?",
-   "options": [
-    "18",
-    "9",
-    "10",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 3, 9, 16, 18 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00229",
-   "question": "What is 14 to the power 3?",
-   "options": [
-    "2744",
-    "5488",
-    "3375",
-    "2758"
-   ],
-   "answer": 0,
-   "explanation": "14^3 = 2744.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00230",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 5 cm and height 2 cm?",
-   "options": [
-    "8 sq cm",
-    "16 sq cm",
-    "30 sq cm",
-    "10 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 2 = 8.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00231",
-   "question": "What is the distance between the points (5, 6) and (9, 5)?",
-   "options": [
-    "5.12 units",
-    "4.12 units",
-    "5 units",
-    "8.25 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((4)^2 + (-1)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00232",
-   "question": "If 7x + 15 = 57, what is the value of x?",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "8.142857142857142"
-   ],
-   "answer": 1,
-   "explanation": "7x = 57 - 15 = 42, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00233",
-   "question": "What is the square of 10?",
-   "options": [
-    "100",
-    "20",
-    "200",
-    "121"
-   ],
-   "answer": 0,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00234",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "132",
-    "128",
-    "130",
-    "127"
-   ],
-   "answer": 3,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00235",
-   "question": "What is the median of the numbers 1, 5, 6, 10, 20?",
-   "options": [
-    "8.4",
-    "6",
-    "20",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 5, 6, 10, 20 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00236",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "1728",
-    "144",
-    "12",
-    "156"
-   ],
-   "answer": 1,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00237",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 2 cm and height 5 cm?",
-   "options": [
-    "40 sq cm",
-    "20 sq cm",
-    "30 sq cm",
-    "15 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 5 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00238",
-   "question": "What is the distance between the points (5, 0) and (1, 3)?",
-   "options": [
-    "3 units",
-    "10 units",
-    "5 units",
-    "6 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (3)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00239",
-   "question": "If 7x + 16 = 100, what is the value of x?",
-   "options": [
-    "24",
-    "14.285714285714286",
-    "12",
-    "13"
-   ],
-   "answer": 2,
-   "explanation": "7x = 100 - 16 = 84, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00240",
-   "question": "What is the square of 6?",
-   "options": [
-    "36",
-    "12",
-    "72",
-    "30"
-   ],
-   "answer": 0,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00241",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "847",
-    "5040",
-    "24",
-    "840"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 4)! = 840.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00242",
-   "question": "What is the median of the numbers 10, 13, 14, 16, 20?",
-   "options": [
-    "14",
-    "14.6",
-    "10",
-    "15"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 10, 13, 14, 16, 20 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00243",
-   "question": "What is 6 to the power 4?",
-   "options": [
-    "216",
-    "2401",
-    "1296",
-    "2592"
-   ],
-   "answer": 2,
-   "explanation": "6^4 = 1296.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00244",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 7 cm and height 10 cm?",
-   "options": [
-    "170 sq cm",
-    "700 sq cm",
-    "95 sq cm",
-    "85 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 10 = 85.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00245",
-   "question": "What is the distance between the points (6, 9) and (9, 1)?",
-   "options": [
-    "8.54 units",
-    "17.09 units",
-    "8 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (-8)^2) = 8.54.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00246",
-   "question": "If 10x + 18 = 58, what is the value of x?",
-   "options": [
-    "5.8",
-    "8",
-    "6",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "10x = 58 - 18 = 40, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00247",
-   "question": "What is the square of 6?",
-   "options": [
-    "30",
-    "36",
-    "72",
-    "49"
-   ],
-   "answer": 1,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00248",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "98",
-    "96",
-    "100",
-    "97"
-   ],
-   "answer": 3,
-   "explanation": "97 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00249",
-   "question": "What is the median of the numbers 3, 7, 12, 14, 19?",
-   "options": [
-    "3",
-    "19",
-    "13",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 7, 12, 14, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00250",
-   "question": "What is 3 to the power 2?",
-   "options": [
-    "9",
-    "27",
-    "18",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "3^2 = 9.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00251",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 10 cm?",
-   "options": [
-    "17.5 sq cm",
-    "45 sq cm",
-    "35 sq cm",
-    "120 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00252",
-   "question": "What is the distance between the points (8, 5) and (6, 4)?",
-   "options": [
-    "2 units",
-    "1 units",
-    "4.47 units",
-    "2.24 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-2)^2 + (-1)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00253",
-   "question": "If 2x + 13 = 25, what is the value of x?",
-   "options": [
-    "7",
-    "12",
-    "5",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "2x = 25 - 13 = 12, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00254",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "720",
-    "360",
-    "120",
-    "726"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 5)! = 720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00255",
-   "question": "What is the median of the numbers 10, 11, 14, 17, 18?",
-   "options": [
-    "18",
-    "14",
-    "10",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 10, 11, 14, 17, 18 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00256",
-   "question": "What is 6 to the power 4?",
-   "options": [
-    "2592",
-    "1296",
-    "2401",
-    "7776"
-   ],
-   "answer": 1,
-   "explanation": "6^4 = 1296.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00257",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 9 cm?",
-   "options": [
-    "540 sq cm",
-    "81 sq cm",
-    "72 sq cm",
-    "144 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00258",
-   "question": "What is the distance between the points (1, 3) and (5, 8)?",
-   "options": [
-    "6.4 units",
-    "12.81 units",
-    "4 units",
-    "5 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((4)^2 + (5)^2) = 6.4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00259",
-   "question": "If 9x + 4 = 85, what is the value of x?",
-   "options": [
-    "10",
-    "11",
-    "9",
-    "8"
-   ],
-   "answer": 2,
-   "explanation": "9x = 85 - 4 = 81, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00260",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "1",
-    "9",
-    "362880",
-    "4.5"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 1)! = 9.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00261",
-   "question": "What is the median of the numbers 4, 5, 8, 17, 18?",
-   "options": [
-    "8",
-    "18",
-    "10.4",
-    "9"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 5, 8, 17, 18 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00262",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 11 cm and height 4 cm?",
-   "options": [
-    "80 sq cm",
-    "396 sq cm",
-    "20 sq cm",
-    "40 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 4 = 40.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00263",
-   "question": "What is the distance between the points (5, 9) and (7, 4)?",
-   "options": [
-    "5.39 units",
-    "5 units",
-    "7 units",
-    "2 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((2)^2 + (-5)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00264",
-   "question": "If 5x + 14 = 49, what is the value of x?",
-   "options": [
-    "14",
-    "9",
-    "8",
-    "7"
-   ],
-   "answer": 3,
-   "explanation": "5x = 49 - 14 = 35, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00265",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "71",
-    "72",
-    "74",
-    "70"
-   ],
-   "answer": 0,
-   "explanation": "71 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00266",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "120",
-    "1260",
-    "5040",
-    "2520"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00267",
-   "question": "What is the median of the numbers 1, 8, 10, 11, 18?",
-   "options": [
-    "18",
-    "10",
-    "9.6",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 8, 10, 11, 18 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00268",
-   "question": "What is 6 to the power 4?",
-   "options": [
-    "1296",
-    "7776",
-    "2592",
-    "216"
-   ],
-   "answer": 0,
-   "explanation": "6^4 = 1296.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00269",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 9 cm?",
-   "options": [
-    "126 sq cm",
-    "72 sq cm",
-    "297 sq cm",
-    "63 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 9 = 63.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00270",
-   "question": "What is the distance between the points (4, 2) and (6, 1)?",
-   "options": [
-    "1 units",
-    "3.24 units",
-    "4.47 units",
-    "2.24 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((2)^2 + (-1)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00271",
-   "question": "If 9x + 0 = 27, what is the value of x?",
-   "options": [
-    "3",
-    "5",
-    "4",
-    "2"
-   ],
-   "answer": 0,
-   "explanation": "9x = 27 - 0 = 27, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00272",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "128",
-    "124",
-    "127",
-    "126"
-   ],
-   "answer": 2,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00273",
-   "question": "What is the median of the numbers 1, 4, 4, 4, 19?",
-   "options": [
-    "6.4",
-    "1",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 4, 4, 4, 19 is 4.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00274",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 4 cm?",
-   "options": [
-    "240 sq cm",
-    "32 sq cm",
-    "64 sq cm",
-    "36 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 4 = 32.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00275",
-   "question": "What is the distance between the points (1, 3) and (0, 4)?",
-   "options": [
-    "2.83 units",
-    "2.41 units",
-    "1 units",
-    "1.41 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00276",
-   "question": "If 3x + 7 = 19, what is the value of x?",
-   "options": [
-    "8",
-    "4",
-    "5",
-    "6.333333333333333"
-   ],
-   "answer": 1,
-   "explanation": "3x = 19 - 7 = 12, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00277",
-   "question": "What is the square of 11?",
-   "options": [
-    "121",
-    "242",
-    "110",
-    "22"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00278",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "24",
-    "420",
-    "35",
-    "840"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 4)! = 840.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00279",
-   "question": "What is the median of the numbers 1, 4, 5, 6, 20?",
-   "options": [
-    "5",
-    "7.2",
-    "6",
-    "20"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 4, 5, 6, 20 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00280",
-   "question": "What is 13 to the power 4?",
-   "options": [
-    "28561",
-    "57122",
-    "28574",
-    "38416"
-   ],
-   "answer": 0,
-   "explanation": "13^4 = 28561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00281",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 8 cm and height 3 cm?",
-   "options": [
-    "13.5 sq cm",
-    "54 sq cm",
-    "30 sq cm",
-    "27 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 3 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00282",
-   "question": "What is the distance between the points (1, 1) and (5, 3)?",
-   "options": [
-    "8.94 units",
-    "4.47 units",
-    "6 units",
-    "4 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((4)^2 + (2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00283",
-   "question": "If 3x + 11 = 17, what is the value of x?",
-   "options": [
-    "5.666666666666667",
-    "2",
-    "4",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "3x = 17 - 11 = 6, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00284",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "29",
-    "30",
-    "32",
-    "34"
-   ],
-   "answer": 0,
-   "explanation": "29 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00285",
-   "question": "What is the median of the numbers 2, 10, 18, 18, 19?",
-   "options": [
-    "13.4",
-    "19",
-    "2",
-    "18"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 10, 18, 18, 19 is 18.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00286",
-   "question": "What is 12 to the power 4?",
-   "options": [
-    "28561",
-    "41472",
-    "20736",
-    "1728"
-   ],
-   "answer": 2,
-   "explanation": "12^4 = 20736.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00287",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 3 cm and height 5 cm?",
-   "options": [
-    "7.5 sq cm",
-    "20 sq cm",
-    "45 sq cm",
-    "15 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 5 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00288",
-   "question": "What is the distance between the points (1, 8) and (7, 3)?",
-   "options": [
-    "11 units",
-    "7.81 units",
-    "6 units",
-    "8.81 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((6)^2 + (-5)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00289",
-   "question": "If 10x + 9 = 29, what is the value of x?",
-   "options": [
-    "4",
-    "1",
-    "3",
-    "2"
-   ],
-   "answer": 3,
-   "explanation": "10x = 29 - 9 = 20, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00290",
-   "question": "What is the square of 11?",
-   "options": [
-    "121",
-    "144",
-    "242",
-    "110"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00291",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "22",
-    "26",
-    "24",
-    "23"
-   ],
-   "answer": 3,
-   "explanation": "23 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00292",
-   "question": "What is the value of sin 0 degrees?",
-   "options": [
-    "1/root 2",
-    "1/2",
-    "1",
-    "0"
-   ],
-   "answer": 3,
-   "explanation": "Sin 0 degrees = 0.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00293",
-   "question": "What is the median of the numbers 5, 11, 12, 17, 19?",
-   "options": [
-    "12",
-    "19",
-    "12.8",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 11, 12, 17, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00294",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "125",
-    "5",
-    "25",
-    "36"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00295",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 4 cm and height 3 cm?",
-   "options": [
-    "9 sq cm",
-    "4.5 sq cm",
-    "12 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 3 = 9.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00296",
-   "question": "What is the distance between the points (5, 7) and (3, 1)?",
-   "options": [
-    "6.32 units",
-    "7.32 units",
-    "12.65 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-2)^2 + (-6)^2) = 6.32.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00297",
-   "question": "If 10x + 14 = 34, what is the value of x?",
-   "options": [
-    "3.4",
-    "2",
-    "1",
-    "4"
-   ],
-   "answer": 1,
-   "explanation": "10x = 34 - 14 = 20, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00298",
-   "question": "What is the square of 2?",
-   "options": [
-    "9",
-    "4",
-    "6",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "2^2 = 4.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00299",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "120",
-    "24",
-    "5",
-    "60"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 5! / (5 - 4)! = 120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00300",
-   "question": "What is the median of the numbers 2, 3, 11, 11, 14?",
-   "options": [
-    "14",
-    "12",
-    "11",
-    "8.2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 3, 11, 11, 14 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00301",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "196",
-    "2197",
-    "13",
-    "169"
-   ],
-   "answer": 3,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00302",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 5 cm?",
-   "options": [
-    "25 sq cm",
-    "120 sq cm",
-    "12.5 sq cm",
-    "50 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 5 = 25.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00303",
-   "question": "What is the distance between the points (0, 6) and (1, 1)?",
-   "options": [
-    "1 units",
-    "6 units",
-    "5.1 units",
-    "5 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00304",
-   "question": "If 6x + 16 = 88, what is the value of x?",
-   "options": [
-    "12",
-    "14",
-    "14.666666666666666",
-    "24"
-   ],
-   "answer": 0,
-   "explanation": "6x = 88 - 16 = 72, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00305",
-   "question": "What is the square of 9?",
-   "options": [
-    "100",
-    "72",
-    "81",
-    "162"
-   ],
-   "answer": 2,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00306",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "32",
-    "29",
-    "30",
-    "28"
-   ],
-   "answer": 1,
-   "explanation": "29 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00307",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
-   "options": [
-    "3",
-    "6",
-    "2",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 3! / (3 - 2)! = 6.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00308",
-   "question": "What is the median of the numbers 5, 6, 12, 13, 13?",
-   "options": [
-    "12",
-    "9.8",
-    "5",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 6, 12, 13, 13 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00309",
-   "question": "What is 8 to the power 4?",
-   "options": [
-    "512",
-    "32768",
-    "8192",
-    "4096"
-   ],
-   "answer": 3,
-   "explanation": "8^4 = 4096.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00310",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 3 cm and height 9 cm?",
-   "options": [
-    "90 sq cm",
-    "54 sq cm",
-    "189 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00311",
-   "question": "What is the distance between the points (0, 6) and (7, 7)?",
-   "options": [
-    "8.07 units",
-    "7.07 units",
-    "8 units",
-    "14.14 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((7)^2 + (1)^2) = 7.07.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00312",
-   "question": "If 3x + 6 = 15, what is the value of x?",
-   "options": [
-    "3",
-    "2",
-    "6",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "3x = 15 - 6 = 9, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00313",
-   "question": "What is the square of 2?",
-   "options": [
-    "4",
-    "9",
-    "8",
-    "2"
-   ],
-   "answer": 0,
-   "explanation": "2^2 = 4.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00314",
-   "question": "What is the median of the numbers 2, 5, 8, 8, 19?",
-   "options": [
-    "8.4",
-    "19",
-    "8",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 5, 8, 8, 19 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00315",
-   "question": "What is 5 to the power 3?",
-   "options": [
-    "25",
-    "250",
-    "216",
-    "125"
-   ],
-   "answer": 3,
-   "explanation": "5^3 = 125.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00316",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 6 cm and height 7 cm?",
-   "options": [
-    "31.5 sq cm",
-    "38.5 sq cm",
-    "15.75 sq cm",
-    "63 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 7 = 31.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00317",
-   "question": "What is the distance between the points (3, 1) and (7, 3)?",
-   "options": [
-    "4.47 units",
-    "6 units",
-    "5.47 units",
-    "2 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((4)^2 + (2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00318",
-   "question": "If 5x + 2 = 52, what is the value of x?",
-   "options": [
-    "20",
-    "10",
-    "10.4",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "5x = 52 - 2 = 50, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00319",
-   "question": "What is the square of 6?",
-   "options": [
-    "12",
-    "42",
-    "72",
-    "36"
-   ],
-   "answer": 3,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00320",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "89",
-    "88",
-    "92",
-    "90"
-   ],
-   "answer": 0,
-   "explanation": "89 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00321",
-   "question": "What is the median of the numbers 6, 7, 9, 12, 13?",
-   "options": [
-    "13",
-    "9",
-    "10",
-    "9.4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 7, 9, 12, 13 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00322",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "90",
-    "100",
-    "81",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00323",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 2 cm and height 9 cm?",
-   "options": [
-    "36 sq cm",
-    "27 sq cm",
-    "18 sq cm",
-    "9 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 4 x 9 = 18.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00324",
-   "question": "What is the distance between the points (4, 9) and (1, 7)?",
-   "options": [
-    "5 units",
-    "7.21 units",
-    "3 units",
-    "3.61 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-3)^2 + (-2)^2) = 3.61.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00325",
-   "question": "If 5x + 14 = 74, what is the value of x?",
-   "options": [
-    "14.8",
-    "24",
-    "12",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "5x = 74 - 14 = 60, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00326",
-   "question": "What is the square of 7?",
-   "options": [
-    "42",
-    "56",
-    "98",
-    "49"
-   ],
-   "answer": 3,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00327",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "60489",
-    "60480",
-    "30240",
-    "720"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 6)! = 60480.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00328",
-   "question": "What is the median of the numbers 7, 11, 11, 17, 20?",
-   "options": [
-    "7",
-    "20",
-    "12",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 7, 11, 11, 17, 20 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00329",
-   "question": "What is 3 to the power 2?",
-   "options": [
-    "16",
-    "27",
-    "9",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "3^2 = 9.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00330",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 4 cm and height 3 cm?",
-   "options": [
-    "7.5 sq cm",
-    "72 sq cm",
-    "18 sq cm",
-    "15 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00331",
-   "question": "If 6x + 19 = 85, what is the value of x?",
-   "options": [
-    "22",
-    "12",
-    "11",
-    "14.166666666666666"
-   ],
-   "answer": 2,
-   "explanation": "6x = 85 - 19 = 66, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00332",
-   "question": "What is the square of 8?",
-   "options": [
-    "72",
-    "64",
-    "81",
-    "128"
-   ],
-   "answer": 1,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00333",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "74",
-    "78",
-    "76",
-    "73"
-   ],
-   "answer": 3,
-   "explanation": "73 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00334",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "9",
-    "362880",
-    "18",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 9! / (9 - 1)! = 9.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00335",
-   "question": "What is the median of the numbers 7, 8, 9, 12, 17?",
-   "options": [
-    "10.6",
-    "10",
-    "7",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 7, 8, 9, 12, 17 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00336",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 9 cm?",
-   "options": [
-    "72 sq cm",
-    "81 sq cm",
-    "540 sq cm",
-    "36 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00337",
-   "question": "What is the distance between the points (7, 0) and (0, 6)?",
-   "options": [
-    "9.22 units",
-    "10.22 units",
-    "18.44 units",
-    "7 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-7)^2 + (6)^2) = 9.22.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00338",
-   "question": "If 10x + 4 = 134, what is the value of x?",
-   "options": [
-    "12",
-    "13",
-    "26",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "10x = 134 - 4 = 130, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00339",
-   "question": "What is the square of 3?",
-   "options": [
-    "6",
-    "12",
-    "16",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "3^2 = 9.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00340",
-   "question": "What is the median of the numbers 9, 11, 11, 13, 20?",
-   "options": [
-    "11",
-    "20",
-    "12",
-    "12.8"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 9, 11, 11, 13, 20 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00341",
-   "question": "What is 11 to the power 4?",
-   "options": [
-    "14652",
-    "14641",
-    "20736",
-    "161051"
-   ],
-   "answer": 1,
-   "explanation": "11^4 = 14641.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00342",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 10 cm?",
-   "options": [
-    "330 sq cm",
-    "35 sq cm",
-    "140 sq cm",
-    "70 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 10 = 70.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00343",
-   "question": "What is the distance between the points (2, 0) and (0, 8)?",
-   "options": [
-    "8 units",
-    "10 units",
-    "2 units",
-    "8.25 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-2)^2 + (8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00344",
-   "question": "If 2x + 10 = 14, what is the value of x?",
-   "options": [
-    "2",
-    "3",
-    "7",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "2x = 14 - 10 = 4, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00345",
-   "question": "What is the square of 5?",
-   "options": [
-    "30",
-    "50",
-    "25",
-    "36"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00346",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "83",
-    "86",
-    "82",
-    "84"
-   ],
-   "answer": 0,
-   "explanation": "83 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00347",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "36",
-    "362880",
-    "181440",
-    "181449"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 7)! = 181440.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00348",
-   "question": "What is the median of the numbers 3, 11, 12, 14, 15?",
-   "options": [
-    "15",
-    "13",
-    "12",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 11, 12, 14, 15 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00349",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "1331",
-    "121",
-    "1728",
-    "2662"
-   ],
-   "answer": 0,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00350",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 2 cm and height 10 cm?",
-   "options": [
-    "12.5 sq cm",
-    "50 sq cm",
-    "35 sq cm",
-    "25 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 10 = 25.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00351",
-   "question": "What is the distance between the points (2, 4) and (4, 0)?",
-   "options": [
-    "6 units",
-    "8.94 units",
-    "4.47 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (-4)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00352",
-   "question": "If 3x + 0 = 30, what is the value of x?",
-   "options": [
-    "10",
-    "9",
-    "11",
-    "12"
-   ],
-   "answer": 0,
-   "explanation": "3x = 30 - 0 = 30, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00353",
-   "question": "What is the median of the numbers 3, 13, 16, 17, 18?",
-   "options": [
-    "3",
-    "16",
-    "13.4",
-    "18"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 13, 16, 17, 18 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00354",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "156",
-    "1728",
-    "144",
-    "169"
-   ],
-   "answer": 2,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00355",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 8 cm?",
-   "options": [
-    "48 sq cm",
-    "24 sq cm",
-    "56 sq cm",
-    "256 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00356",
-   "question": "What is the distance between the points (4, 4) and (0, 1)?",
-   "options": [
-    "5 units",
-    "7 units",
-    "3 units",
-    "10 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-4)^2 + (-3)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00357",
-   "question": "If 6x + 14 = 68, what is the value of x?",
-   "options": [
-    "9",
-    "8",
-    "11",
-    "11.333333333333334"
-   ],
-   "answer": 0,
-   "explanation": "6x = 68 - 14 = 54, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00358",
-   "question": "What is the median of the numbers 9, 13, 16, 18, 18?",
-   "options": [
-    "9",
-    "18",
-    "16",
-    "14.8"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 9, 13, 16, 18, 18 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00359",
-   "question": "What is 8 to the power 3?",
-   "options": [
-    "520",
-    "4096",
-    "729",
-    "512"
-   ],
-   "answer": 3,
-   "explanation": "8^3 = 512.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00360",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 11 cm and height 5 cm?",
-   "options": [
-    "495 sq cm",
-    "100 sq cm",
-    "25 sq cm",
-    "50 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 5 = 50.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00361",
-   "question": "If 8x + 16 = 40, what is the value of x?",
-   "options": [
-    "6",
-    "4",
-    "2",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "8x = 40 - 16 = 24, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00362",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "720",
-    "726",
-    "6",
-    "360"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 5)! = 720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00363",
-   "question": "What is the median of the numbers 3, 9, 11, 12, 18?",
-   "options": [
-    "10.6",
-    "11",
-    "3",
-    "18"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 9, 11, 12, 18 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00364",
-   "question": "What is 8 to the power 4?",
-   "options": [
-    "32768",
-    "8192",
-    "6561",
-    "4096"
-   ],
-   "answer": 3,
-   "explanation": "8^4 = 4096.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00365",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 4 cm and height 3 cm?",
-   "options": [
-    "10.5 sq cm",
-    "13.5 sq cm",
-    "5.25 sq cm",
-    "36 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 3 = 10.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00366",
-   "question": "What is the distance between the points (7, 2) and (5, 8)?",
-   "options": [
-    "12.65 units",
-    "7.32 units",
-    "6.32 units",
-    "8 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (6)^2) = 6.32.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00367",
-   "question": "If 10x + 13 = 63, what is the value of x?",
-   "options": [
-    "7",
-    "6.3",
-    "5",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "10x = 63 - 13 = 50, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00368",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "54",
-    "50",
-    "52",
-    "53"
-   ],
-   "answer": 3,
-   "explanation": "53 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00369",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "2527",
-    "2520",
-    "1260",
-    "21"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00370",
-   "question": "What is the median of the numbers 1, 10, 12, 16, 16?",
-   "options": [
-    "11",
-    "1",
-    "12",
-    "16"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 10, 12, 16, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00371",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 3 cm and height 9 cm?",
-   "options": [
-    "27 sq cm",
-    "54 sq cm",
-    "108 sq cm",
-    "243 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 9 = 54.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00372",
-   "question": "What is the distance between the points (5, 2) and (2, 9)?",
-   "options": [
-    "7 units",
-    "8.62 units",
-    "7.62 units",
-    "3 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (7)^2) = 7.62.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00373",
-   "question": "If 10x + 15 = 85, what is the value of x?",
-   "options": [
-    "9",
-    "8",
-    "7",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "10x = 85 - 15 = 70, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00374",
-   "question": "What is the square of 9?",
-   "options": [
-    "18",
-    "90",
-    "81",
-    "100"
-   ],
-   "answer": 2,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00375",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "46",
-    "41",
-    "44",
-    "42"
-   ],
-   "answer": 1,
-   "explanation": "41 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00376",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "1",
-    "6",
-    "3",
-    "720"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 6! / (6 - 1)! = 6.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00377",
-   "question": "What is the median of the numbers 3, 4, 6, 11, 12?",
-   "options": [
-    "7.2",
-    "6",
-    "3",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 4, 6, 11, 12 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00378",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "2662",
-    "1331",
-    "1728",
-    "14641"
-   ],
-   "answer": 1,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00379",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 7 cm and height 9 cm?",
-   "options": [
-    "72 sq cm",
-    "36 sq cm",
-    "81 sq cm",
-    "567 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00380",
-   "question": "What is the distance between the points (6, 4) and (4, 9)?",
-   "options": [
-    "10.77 units",
-    "5.39 units",
-    "2 units",
-    "6.39 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-2)^2 + (5)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00381",
-   "question": "If 5x + 16 = 51, what is the value of x?",
-   "options": [
-    "6",
-    "7",
-    "9",
-    "14"
-   ],
-   "answer": 1,
-   "explanation": "5x = 51 - 16 = 35, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00382",
-   "question": "What is the square of 5?",
-   "options": [
-    "30",
-    "36",
-    "25",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00383",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "90",
-    "86",
-    "89",
-    "88"
-   ],
-   "answer": 2,
-   "explanation": "89 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00384",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "362880",
-    "4.5",
-    "9",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 1)! = 9.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00385",
-   "question": "What is the median of the numbers 6, 8, 8, 15, 18?",
-   "options": [
-    "6",
-    "8",
-    "9",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 8, 8, 15, 18 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00386",
-   "question": "What is 7 to the power 3?",
-   "options": [
-    "49",
-    "343",
-    "512",
-    "686"
-   ],
-   "answer": 1,
-   "explanation": "7^3 = 343.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00387",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 5 cm?",
-   "options": [
-    "210 sq cm",
-    "37.5 sq cm",
-    "32.5 sq cm",
-    "65 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00388",
-   "question": "What is the distance between the points (9, 1) and (7, 9)?",
-   "options": [
-    "9.25 units",
-    "10 units",
-    "2 units",
-    "8.25 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-2)^2 + (8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00389",
-   "question": "If 4x + 9 = 25, what is the value of x?",
-   "options": [
-    "4",
-    "5",
-    "3",
-    "6.25"
-   ],
-   "answer": 0,
-   "explanation": "4x = 25 - 9 = 16, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00390",
-   "question": "What is the square of 8?",
-   "options": [
-    "72",
-    "16",
-    "64",
-    "56"
-   ],
-   "answer": 2,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00391",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "126",
-    "127",
-    "122",
-    "124"
-   ],
-   "answer": 1,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00392",
-   "question": "What is the median of the numbers 3, 3, 8, 16, 20?",
-   "options": [
-    "20",
-    "8",
-    "10",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 3, 8, 16, 20 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00393",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "6561",
-    "729",
-    "738",
-    "81"
-   ],
-   "answer": 1,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00394",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 7 cm and height 9 cm?",
-   "options": [
-    "40.5 sq cm",
-    "20.25 sq cm",
-    "81 sq cm",
-    "49.5 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00395",
-   "question": "What is the distance between the points (3, 0) and (2, 5)?",
-   "options": [
-    "6 units",
-    "5 units",
-    "6.1 units",
-    "5.1 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00396",
-   "question": "If 5x + 13 = 58, what is the value of x?",
-   "options": [
-    "8",
-    "10",
-    "11.6",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "5x = 58 - 13 = 45, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00397",
-   "question": "What is the median of the numbers 1, 8, 13, 15, 17?",
-   "options": [
-    "13",
-    "10.8",
-    "14",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 8, 13, 15, 17 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00398",
-   "question": "What is 7 to the power 3?",
-   "options": [
-    "2401",
-    "49",
-    "343",
-    "350"
-   ],
-   "answer": 2,
-   "explanation": "7^3 = 343.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00399",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 9 cm and height 7 cm?",
-   "options": [
-    "19.25 sq cm",
-    "38.5 sq cm",
-    "126 sq cm",
-    "77 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 7 = 38.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00400",
-   "question": "What is the distance between the points (0, 4) and (6, 4)?",
-   "options": [
-    "12 units",
-    "0 units",
-    "7 units",
-    "6 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((6)^2 + (0)^2) = 6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00401",
-   "question": "If 2x + 2 = 14, what is the value of x?",
-   "options": [
-    "5",
-    "6",
-    "8",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "2x = 14 - 2 = 12, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00402",
-   "question": "What is the square of 7?",
-   "options": [
-    "64",
-    "98",
-    "49",
-    "56"
-   ],
-   "answer": 2,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00403",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "42",
-    "41",
-    "40",
-    "44"
-   ],
-   "answer": 1,
-   "explanation": "41 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00404",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "2",
-    "42",
-    "5040",
-    "49"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 7! / (7 - 2)! = 42.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00405",
-   "question": "What is the median of the numbers 10, 10, 12, 13, 16?",
-   "options": [
-    "12.2",
-    "16",
-    "13",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 10, 10, 12, 13, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00406",
-   "question": "What is 13 to the power 4?",
-   "options": [
-    "38416",
-    "2197",
-    "28561",
-    "371293"
-   ],
-   "answer": 2,
-   "explanation": "13^4 = 28561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00407",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 4 cm and height 3 cm?",
-   "options": [
-    "45 sq cm",
-    "22.5 sq cm",
-    "25.5 sq cm",
-    "11.25 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00408",
-   "question": "What is the distance between the points (3, 3) and (0, 9)?",
-   "options": [
-    "6.71 units",
-    "7.71 units",
-    "9 units",
-    "13.42 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-3)^2 + (6)^2) = 6.71.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00409",
-   "question": "If 4x + 11 = 31, what is the value of x?",
-   "options": [
-    "5",
-    "6",
-    "7.75",
-    "7"
-   ],
-   "answer": 0,
-   "explanation": "4x = 31 - 11 = 20, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00410",
-   "question": "What is the square of 10?",
-   "options": [
-    "200",
-    "100",
-    "110",
-    "121"
-   ],
-   "answer": 1,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00411",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "2.5",
-    "120",
-    "5",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 5! / (5 - 1)! = 5.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00412",
-   "question": "What is the median of the numbers 2, 3, 9, 12, 19?",
-   "options": [
-    "2",
-    "9",
-    "19",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 3, 9, 12, 19 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00413",
-   "question": "What is 13 to the power 3?",
-   "options": [
-    "2197",
-    "28561",
-    "2744",
-    "2210"
-   ],
-   "answer": 0,
-   "explanation": "13^3 = 2197.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00414",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 9 cm and height 11 cm?",
-   "options": [
-    "104.5 sq cm",
     "46.75 sq cm",
+    "770 sq cm",
     "187 sq cm",
     "93.5 sq cm"
    ],
@@ -6224,2936 +1049,266 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00415",
-   "question": "If 7x + 10 = 66, what is the value of x?",
+   "id": "mathematics-00070",
+   "question": "What is the distance between the points (0, 6) and (9, 4)?",
    "options": [
-    "9.428571428571429",
-    "8",
-    "16",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "7x = 66 - 10 = 56, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00416",
-   "question": "What is the square of 7?",
-   "options": [
-    "49",
-    "64",
-    "56",
-    "42"
-   ],
-   "answer": 0,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00417",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "28",
-    "40320",
-    "20160",
-    "720"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00418",
-   "question": "What is the median of the numbers 3, 3, 12, 13, 16?",
-   "options": [
-    "12",
-    "16",
-    "9.4",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 3, 12, 13, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00419",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "81",
-    "128",
-    "64",
-    "72"
-   ],
-   "answer": 2,
-   "explanation": "8^2 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00420",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 5 cm and height 2 cm?",
-   "options": [
-    "24 sq cm",
-    "12 sq cm",
-    "14 sq cm",
-    "70 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 2 = 12.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00421",
-   "question": "What is the distance between the points (5, 5) and (0, 7)?",
-   "options": [
-    "5 units",
-    "10.77 units",
+    "18.44 units",
+    "9.22 units",
     "2 units",
-    "5.39 units"
+    "10.22 units"
    ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (2)^2) = 5.39.",
+   "answer": 1,
+   "explanation": "Distance = sqrt((9)^2 + (-2)^2) = 9.22.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00422",
-   "question": "If 8x + 15 = 87, what is the value of x?",
+   "id": "mathematics-00071",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "11",
+    "0.25",
+    "0.75",
+    "0.43",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00072",
+   "question": "If 10x + 2 = 92, what is the value of x?",
+   "options": [
+    "8",
     "9",
-    "10.875",
-    "18"
+    "9.2",
+    "11"
    ],
    "answer": 1,
-   "explanation": "8x = 87 - 15 = 72, so x = 9.",
+   "explanation": "10x = 92 - 2 = 90, so x = 9.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00423",
-   "question": "What is the square of 5?",
+   "id": "mathematics-00073",
+   "question": "What is the square of 8?",
    "options": [
-    "20",
-    "25",
-    "50",
-    "30"
+    "128",
+    "81",
+    "64",
+    "16"
    ],
-   "answer": 1,
-   "explanation": "5^2 = 25.",
+   "answer": 2,
+   "explanation": "8^2 = 64.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00424",
+   "id": "mathematics-00074",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "97",
-    "94",
-    "98",
-    "96"
+    "44",
+    "48",
+    "43",
+    "45"
    ],
-   "answer": 0,
-   "explanation": "97 has no factor other than 1 and itself.",
+   "answer": 2,
+   "explanation": "43 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00425",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
+   "id": "mathematics-00075",
+   "question": "What is the value of sin 30 degrees?",
    "options": [
-    "4",
-    "2",
-    "24",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 4! / (4 - 1)! = 4.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00426",
-   "question": "What is the median of the numbers 4, 5, 6, 13, 14?",
-   "options": [
-    "8.4",
-    "6",
-    "4",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 4, 5, 6, 13, 14 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00427",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "6561",
-    "59049",
-    "13122",
-    "10000"
-   ],
-   "answer": 0,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00428",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 2 cm?",
-   "options": [
-    "13 sq cm",
-    "11 sq cm",
-    "22 sq cm",
-    "5.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00429",
-   "question": "What is the distance between the points (0, 9) and (9, 6)?",
-   "options": [
-    "9.49 units",
-    "12 units",
-    "18.97 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((9)^2 + (-3)^2) = 9.49.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00430",
-   "question": "If 5x + 14 = 79, what is the value of x?",
-   "options": [
-    "15",
-    "26",
-    "13",
-    "14"
-   ],
-   "answer": 2,
-   "explanation": "5x = 79 - 14 = 65, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00431",
-   "question": "What is the square of 4?",
-   "options": [
-    "32",
-    "8",
-    "20",
-    "16"
-   ],
-   "answer": 3,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00432",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "336",
-    "6",
-    "40320",
-    "168"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 3)! = 336.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00433",
-   "question": "What is the median of the numbers 8, 16, 16, 16, 19?",
-   "options": [
-    "16",
-    "17",
-    "8",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 16, 16, 16, 19 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00434",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 7 cm and height 9 cm?",
-   "options": [
-    "67.5 sq cm",
-    "58.5 sq cm",
-    "378 sq cm",
-    "29.25 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 9 = 58.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00435",
-   "question": "What is the distance between the points (9, 3) and (9, 8)?",
-   "options": [
-    "5 units",
-    "6 units",
-    "0 units",
-    "10 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (5)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00436",
-   "question": "If 2x + 6 = 30, what is the value of x?",
-   "options": [
-    "24",
-    "14",
-    "12",
-    "15"
-   ],
-   "answer": 2,
-   "explanation": "2x = 30 - 6 = 24, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00437",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "6",
-    "28",
-    "12",
-    "24"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 4! / (4 - 3)! = 24.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00438",
-   "question": "What is the median of the numbers 1, 10, 10, 12, 15?",
-   "options": [
-    "11",
-    "15",
+    "1/2",
     "1",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 10, 10, 12, 15 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00439",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "169",
-    "338",
-    "182",
-    "13"
+    "1/root 2",
+    "0"
    ],
    "answer": 0,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00440",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 2 cm and height 11 cm?",
-   "options": [
-    "22 sq cm",
-    "44 sq cm",
-    "11 sq cm",
-    "33 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 4 x 11 = 22.",
-   "topic": "Mensuration",
+   "explanation": "Sin 30 degrees = 1/2.",
+   "topic": "Trigonometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00441",
-   "question": "What is the distance between the points (0, 7) and (9, 8)?",
+   "id": "mathematics-00076",
+   "question": "What is the median of the numbers 3, 6, 6, 18, 18?",
    "options": [
-    "10.06 units",
-    "18.11 units",
-    "10 units",
-    "9.06 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((9)^2 + (1)^2) = 9.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00442",
-   "question": "If 7x + 8 = 92, what is the value of x?",
-   "options": [
-    "12",
-    "11",
-    "24",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "7x = 92 - 8 = 84, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00443",
-   "question": "What is the square of 5?",
-   "options": [
-    "30",
-    "10",
-    "20",
-    "25"
-   ],
-   "answer": 3,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00444",
-   "question": "What is the median of the numbers 8, 8, 8, 12, 15?",
-   "options": [
+    "6",
     "10.2",
-    "9",
-    "8",
-    "15"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 8, 8, 8, 12, 15 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00445",
-   "question": "What is 10 to the power 2?",
-   "options": [
-    "200",
-    "100",
-    "1000",
-    "121"
-   ],
-   "answer": 1,
-   "explanation": "10^2 = 100.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00446",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 5 cm?",
-   "options": [
-    "8.75 sq cm",
-    "60 sq cm",
-    "17.5 sq cm",
-    "22.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 5 = 17.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00447",
-   "question": "What is the distance between the points (8, 9) and (5, 9)?",
-   "options": [
-    "6 units",
-    "3 units",
-    "4 units",
-    "0 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-3)^2 + (0)^2) = 3.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00448",
-   "question": "If 8x + 12 = 76, what is the value of x?",
-   "options": [
-    "16",
-    "8",
-    "9.5",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "8x = 76 - 12 = 64, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00449",
-   "question": "What is the square of 11?",
-   "options": [
-    "242",
-    "121",
-    "132",
-    "110"
-   ],
-   "answer": 1,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00450",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "2",
-    "120",
-    "20",
-    "25"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 5! / (5 - 2)! = 20.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00451",
-   "question": "What is the median of the numbers 10, 10, 14, 16, 20?",
-   "options": [
-    "10",
-    "15",
-    "14",
-    "20"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 10, 10, 14, 16, 20 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00452",
-   "question": "What is 12 to the power 4?",
-   "options": [
-    "28561",
-    "41472",
-    "248832",
-    "20736"
-   ],
-   "answer": 3,
-   "explanation": "12^4 = 20736.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00453",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 2 cm?",
-   "options": [
-    "6.5 sq cm",
-    "72 sq cm",
-    "13 sq cm",
-    "26 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00454",
-   "question": "What is the distance between the points (4, 9) and (6, 1)?",
-   "options": [
-    "10 units",
-    "8 units",
-    "8.25 units",
-    "9.25 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (-8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00455",
-   "question": "If 3x + 13 = 34, what is the value of x?",
-   "options": [
-    "9",
-    "14",
-    "11.333333333333334",
+    "18",
     "7"
    ],
-   "answer": 3,
-   "explanation": "3x = 34 - 13 = 21, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00456",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "20",
-    "126",
-    "720",
-    "120"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 3)! = 120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00457",
-   "question": "What is the median of the numbers 9, 11, 18, 18, 20?",
-   "options": [
-    "20",
-    "15.2",
-    "18",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 9, 11, 18, 18, 20 is 18.",
+   "answer": 0,
+   "explanation": "The middle value of 3, 6, 6, 18, 18 is 6.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00458",
+   "id": "mathematics-00077",
    "question": "What is 13 to the power 4?",
    "options": [
-    "28561",
     "57122",
+    "38416",
     "371293",
-    "28574"
+    "28561"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "13^4 = 28561.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00459",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 7 cm and height 9 cm?",
+   "id": "mathematics-00078",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 4 cm?",
    "options": [
-    "567 sq cm",
-    "72 sq cm",
-    "144 sq cm",
-    "36 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00460",
-   "question": "What is the distance between the points (1, 4) and (2, 2)?",
-   "options": [
-    "1 units",
-    "3.24 units",
-    "2.24 units",
-    "4.47 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00461",
-   "question": "If 4x + 6 = 50, what is the value of x?",
-   "options": [
-    "12",
-    "22",
-    "11",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "4x = 50 - 6 = 44, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00462",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "60",
-    "65",
-    "30",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 5! / (5 - 3)! = 60.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00463",
-   "question": "What is the median of the numbers 4, 10, 11, 12, 17?",
-   "options": [
-    "11",
-    "10.8",
-    "12",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 10, 11, 12, 17 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00464",
-   "question": "What is 4 to the power 4?",
-   "options": [
-    "625",
-    "1024",
-    "512",
-    "256"
-   ],
-   "answer": 3,
-   "explanation": "4^4 = 256.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00465",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 5 cm and height 9 cm?",
-   "options": [
-    "24.75 sq cm",
-    "99 sq cm",
-    "270 sq cm",
-    "49.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 9 = 49.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00466",
-   "question": "What is the distance between the points (7, 3) and (6, 2)?",
-   "options": [
-    "2.41 units",
-    "2.83 units",
-    "2 units",
-    "1.41 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00467",
-   "question": "If 5x + 11 = 36, what is the value of x?",
-   "options": [
-    "7",
-    "4",
-    "10",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "5x = 36 - 11 = 25, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00468",
-   "question": "What is the square of 11?",
-   "options": [
-    "110",
-    "144",
-    "132",
-    "121"
-   ],
-   "answer": 3,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00469",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "56",
-    "28",
-    "64",
-    "40320"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 2)! = 56.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00470",
-   "question": "What is the median of the numbers 3, 6, 11, 14, 18?",
-   "options": [
-    "12",
-    "3",
-    "11",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 6, 11, 14, 18 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00471",
-   "question": "What is 10 to the power 3?",
-   "options": [
-    "1331",
-    "1000",
-    "1010",
-    "100"
-   ],
-   "answer": 1,
-   "explanation": "10^3 = 1000.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00472",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 7 cm and height 7 cm?",
-   "options": [
-    "70 sq cm",
-    "42 sq cm",
-    "147 sq cm",
-    "35 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 7 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00473",
-   "question": "What is the distance between the points (4, 5) and (8, 9)?",
-   "options": [
-    "4 units",
-    "6.66 units",
-    "8 units",
-    "5.66 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((4)^2 + (4)^2) = 5.66.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00474",
-   "question": "If 7x + 17 = 45, what is the value of x?",
-   "options": [
-    "3",
-    "4",
-    "6",
-    "5"
-   ],
-   "answer": 1,
-   "explanation": "7x = 45 - 17 = 28, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00475",
-   "question": "What is the square of 6?",
-   "options": [
-    "49",
-    "42",
-    "30",
-    "36"
-   ],
-   "answer": 3,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00476",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "45",
-    "43",
-    "39",
-    "37"
-   ],
-   "answer": 3,
-   "explanation": "37 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00477",
-   "question": "What is the median of the numbers 2, 4, 12, 15, 20?",
-   "options": [
-    "13",
-    "12",
-    "2",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 4, 12, 15, 20 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00478",
-   "question": "What is 4 to the power 2?",
-   "options": [
-    "16",
-    "20",
-    "64",
-    "25"
-   ],
-   "answer": 0,
-   "explanation": "4^2 = 16.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00479",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 5 cm and height 10 cm?",
-   "options": [
-    "55 sq cm",
-    "110 sq cm",
-    "27.5 sq cm",
-    "65 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00480",
-   "question": "What is the distance between the points (9, 8) and (7, 7)?",
-   "options": [
-    "1 units",
-    "3 units",
-    "2.24 units",
-    "3.24 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (-1)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00481",
-   "question": "If 8x + 19 = 123, what is the value of x?",
-   "options": [
-    "26",
-    "15",
-    "13",
-    "15.375"
-   ],
-   "answer": 2,
-   "explanation": "8x = 123 - 19 = 104, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00482",
-   "question": "What is the median of the numbers 4, 12, 16, 19, 19?",
-   "options": [
-    "19",
-    "16",
-    "14",
-    "4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 4, 12, 16, 19, 19 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00483",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "1728",
-    "144",
-    "288",
-    "156"
-   ],
-   "answer": 1,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00484",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 4 cm and height 10 cm?",
-   "options": [
-    "37.5 sq cm",
-    "75 sq cm",
-    "150 sq cm",
-    "440 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 10 = 75.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00485",
-   "question": "What is the distance between the points (9, 2) and (0, 3)?",
-   "options": [
-    "10.06 units",
-    "9.06 units",
-    "18.11 units",
-    "1 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-9)^2 + (1)^2) = 9.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00486",
-   "question": "If 4x + 15 = 23, what is the value of x?",
-   "options": [
-    "3",
-    "5.75",
-    "1",
-    "2"
-   ],
-   "answer": 3,
-   "explanation": "4x = 23 - 15 = 8, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00487",
-   "question": "What is the square of 4?",
-   "options": [
-    "12",
-    "20",
-    "16",
-    "32"
-   ],
-   "answer": 2,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00488",
-   "question": "What is the value of sin 30 degrees?",
-   "options": [
-    "1",
-    "root 3/2",
-    "0",
-    "1/2"
-   ],
-   "answer": 3,
-   "explanation": "Sin 30 degrees = 1/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00489",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "2",
-    "720",
-    "15",
-    "30"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 2)! = 30.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00490",
-   "question": "What is the median of the numbers 6, 10, 10, 14, 19?",
-   "options": [
-    "11",
-    "6",
-    "11.8",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 6, 10, 10, 14, 19 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00491",
-   "question": "What is 7 to the power 3?",
-   "options": [
-    "343",
-    "512",
-    "2401",
-    "49"
-   ],
-   "answer": 0,
-   "explanation": "7^3 = 343.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00492",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 4 cm and height 8 cm?",
-   "options": [
-    "320 sq cm",
-    "64 sq cm",
-    "56 sq cm",
-    "112 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 8 = 56.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00493",
-   "question": "What is the distance between the points (0, 1) and (3, 6)?",
-   "options": [
-    "3 units",
-    "5.83 units",
-    "5 units",
-    "11.66 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((3)^2 + (5)^2) = 5.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00494",
-   "question": "If 7x + 6 = 34, what is the value of x?",
-   "options": [
-    "4.857142857142857",
-    "6",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "7x = 34 - 6 = 28, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00495",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "720",
-    "60",
-    "120",
-    "126"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 6! / (6 - 3)! = 120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00496",
-   "question": "What is the median of the numbers 1, 2, 9, 9, 14?",
-   "options": [
-    "1",
-    "14",
-    "9",
-    "7"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 2, 9, 9, 14 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00497",
-   "question": "What is 3 to the power 3?",
-   "options": [
-    "30",
-    "27",
-    "64",
-    "81"
-   ],
-   "answer": 1,
-   "explanation": "3^3 = 27.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00498",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 5 cm and height 8 cm?",
-   "options": [
-    "160 sq cm",
     "36 sq cm",
-    "44 sq cm",
-    "72 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 8 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00499",
-   "question": "What is the distance between the points (5, 4) and (9, 2)?",
-   "options": [
-    "8.94 units",
-    "4.47 units",
-    "2 units",
-    "4 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((4)^2 + (-2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00500",
-   "question": "If 7x + 16 = 100, what is the value of x?",
-   "options": [
-    "14",
-    "12",
-    "24",
-    "14.285714285714286"
-   ],
-   "answer": 1,
-   "explanation": "7x = 100 - 16 = 84, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00501",
-   "question": "What is the square of 8?",
-   "options": [
-    "81",
-    "128",
-    "64",
-    "56"
-   ],
-   "answer": 2,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00502",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "120",
-    "10",
-    "60",
-    "30"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 5! / (5 - 3)! = 60.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00503",
-   "question": "What is the median of the numbers 2, 8, 14, 16, 16?",
-   "options": [
-    "14",
-    "11.2",
-    "15",
-    "16"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 8, 14, 16, 16 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00504",
-   "question": "What is 7 to the power 2?",
-   "options": [
-    "56",
-    "49",
-    "64",
-    "343"
-   ],
-   "answer": 1,
-   "explanation": "7^2 = 49.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00505",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 6 cm?",
-   "options": [
-    "39 sq cm",
-    "78 sq cm",
-    "240 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 6 = 39.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00506",
-   "question": "What is the distance between the points (0, 6) and (9, 3)?",
-   "options": [
-    "9.49 units",
-    "3 units",
-    "9 units",
-    "10.49 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((9)^2 + (-3)^2) = 9.49.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00507",
-   "question": "If 2x + 11 = 23, what is the value of x?",
-   "options": [
-    "6",
-    "11.5",
-    "12",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "2x = 23 - 11 = 12, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00508",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "127",
-    "116",
-    "120",
-    "118"
-   ],
-   "answer": 0,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00509",
-   "question": "What is the median of the numbers 1, 7, 12, 17, 19?",
-   "options": [
-    "1",
-    "12",
-    "11.2",
-    "13"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 7, 12, 17, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00510",
-   "question": "What is 14 to the power 4?",
-   "options": [
-    "537824",
-    "2744",
-    "38416",
-    "76832"
-   ],
-   "answer": 2,
-   "explanation": "14^4 = 38416.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00511",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 2 cm and height 2 cm?",
-   "options": [
-    "40 sq cm",
-    "14 sq cm",
-    "12 sq cm",
-    "6 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 2 = 12.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00512",
-   "question": "What is the distance between the points (9, 1) and (4, 8)?",
-   "options": [
-    "12 units",
-    "7 units",
-    "5 units",
-    "8.6 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (7)^2) = 8.6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00513",
-   "question": "If 2x + 18 = 38, what is the value of x?",
-   "options": [
-    "10",
-    "20",
-    "12",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "2x = 38 - 18 = 20, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00514",
-   "question": "What is the square of 12?",
-   "options": [
-    "156",
-    "144",
-    "288",
-    "132"
-   ],
-   "answer": 1,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00515",
-   "question": "What is the median of the numbers 1, 1, 12, 16, 19?",
-   "options": [
-    "13",
-    "1",
-    "9.8",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 1, 12, 16, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00516",
-   "question": "What is 11 to the power 2?",
-   "options": [
-    "121",
-    "242",
-    "11",
-    "144"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00517",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 5 cm?",
-   "options": [
-    "120 sq cm",
-    "50 sq cm",
-    "25 sq cm",
-    "30 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 5 = 25.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00518",
-   "question": "What is the distance between the points (7, 3) and (3, 1)?",
-   "options": [
-    "4 units",
-    "4.47 units",
-    "2 units",
-    "8.94 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-4)^2 + (-2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00519",
-   "question": "If 5x + 0 = 20, what is the value of x?",
-   "options": [
-    "3",
-    "8",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "5x = 20 - 0 = 20, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00520",
-   "question": "What is the median of the numbers 8, 8, 13, 17, 19?",
-   "options": [
-    "19",
-    "8",
-    "13",
-    "14"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 8, 8, 13, 17, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00521",
-   "question": "What is 6 to the power 3?",
-   "options": [
-    "1296",
-    "222",
-    "36",
-    "216"
-   ],
-   "answer": 3,
-   "explanation": "6^3 = 216.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00522",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 6 cm and height 3 cm?",
-   "options": [
-    "42 sq cm",
-    "21 sq cm",
-    "144 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 3 = 21.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00523",
-   "question": "What is the distance between the points (9, 0) and (1, 2)?",
-   "options": [
-    "16.49 units",
-    "8 units",
-    "9.25 units",
-    "8.25 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-8)^2 + (2)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00524",
-   "question": "If 6x + 1 = 67, what is the value of x?",
-   "options": [
-    "13",
-    "12",
-    "22",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "6x = 67 - 1 = 66, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00525",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "69",
-    "61",
-    "65",
-    "63"
-   ],
-   "answer": 1,
-   "explanation": "61 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00526",
-   "question": "What is the median of the numbers 8, 8, 9, 16, 18?",
-   "options": [
-    "18",
-    "11.8",
-    "8",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 8, 8, 9, 16, 18 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00527",
-   "question": "What is 5 to the power 4?",
-   "options": [
-    "125",
-    "625",
-    "3125",
-    "1296"
-   ],
-   "answer": 1,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00528",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 5 cm and height 7 cm?",
-   "options": [
-    "49 sq cm",
-    "245 sq cm",
-    "42 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00529",
-   "question": "What is the distance between the points (9, 6) and (4, 6)?",
-   "options": [
-    "5 units",
-    "10 units",
-    "0 units",
-    "6 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-5)^2 + (0)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00530",
-   "question": "If 2x + 12 = 18, what is the value of x?",
-   "options": [
-    "2",
-    "9",
-    "3",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "2x = 18 - 12 = 6, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00531",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40328",
-    "20160",
-    "5040",
-    "40320"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00532",
-   "question": "What is the median of the numbers 10, 10, 11, 14, 14?",
-   "options": [
-    "11.8",
-    "12",
-    "11",
-    "14"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 10, 10, 11, 14, 14 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00533",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 4 cm and height 3 cm?",
-   "options": [
     "9 sq cm",
-    "24 sq cm",
-    "18 sq cm",
-    "4.5 sq cm"
+    "22 sq cm",
+    "18 sq cm"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 3 = 9.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00534",
-   "question": "What is the distance between the points (5, 2) and (7, 9)?",
-   "options": [
-    "14.56 units",
-    "7.28 units",
-    "2 units",
-    "9 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((2)^2 + (7)^2) = 7.28.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00535",
-   "question": "If 10x + 10 = 50, what is the value of x?",
-   "options": [
-    "6",
-    "4",
-    "3",
-    "5"
-   ],
-   "answer": 1,
-   "explanation": "10x = 50 - 10 = 40, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00536",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "20160",
-    "10080",
-    "20168",
-    "28"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00537",
-   "question": "What is the median of the numbers 2, 6, 13, 14, 20?",
-   "options": [
-    "20",
-    "13",
-    "14",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 6, 13, 14, 20 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00538",
-   "question": "What is 13 to the power 3?",
-   "options": [
-    "2210",
-    "169",
-    "2197",
-    "2744"
-   ],
-   "answer": 2,
-   "explanation": "13^3 = 2197.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00539",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 7 cm and height 2 cm?",
-   "options": [
-    "112 sq cm",
-    "15 sq cm",
-    "30 sq cm",
-    "7.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 2 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00540",
-   "question": "What is the distance between the points (5, 9) and (2, 4)?",
+   "id": "mathematics-00079",
+   "question": "What is the distance between the points (4, 8) and (2, 5)?",
    "options": [
     "5 units",
-    "3 units",
-    "8 units",
-    "5.83 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-3)^2 + (-5)^2) = 5.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00541",
-   "question": "If 2x + 15 = 23, what is the value of x?",
-   "options": [
-    "11.5",
-    "6",
-    "4",
-    "8"
+    "7.21 units",
+    "3.61 units",
+    "3 units"
    ],
    "answer": 2,
-   "explanation": "2x = 23 - 15 = 8, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00542",
-   "question": "What is the median of the numbers 3, 6, 18, 19, 19?",
-   "options": [
-    "13",
-    "18",
-    "3",
-    "19"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 6, 18, 19, 19 is 18.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00543",
-   "question": "What is 10 to the power 2?",
-   "options": [
-    "200",
-    "121",
-    "10",
-    "100"
-   ],
-   "answer": 3,
-   "explanation": "10^2 = 100.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00544",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 2 cm and height 10 cm?",
-   "options": [
-    "35 sq cm",
-    "17.5 sq cm",
-    "45 sq cm",
-    "70 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00545",
-   "question": "What is the distance between the points (8, 2) and (1, 8)?",
-   "options": [
-    "18.44 units",
-    "9.22 units",
-    "7 units",
-    "13 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-7)^2 + (6)^2) = 9.22.",
+   "explanation": "Distance = sqrt((-2)^2 + (-3)^2) = 3.61.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00546",
-   "question": "If 5x + 8 = 33, what is the value of x?",
-   "options": [
-    "4",
-    "6.6",
-    "7",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "5x = 33 - 8 = 25, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00547",
-   "question": "What is the square of 9?",
-   "options": [
-    "100",
-    "162",
-    "90",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00548",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "18",
-    "16",
-    "14",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "13 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00549",
-   "question": "What is the value of sin 30 degrees?",
-   "options": [
-    "root 3/2",
-    "1/root 2",
-    "0",
-    "1/2"
-   ],
-   "answer": 3,
-   "explanation": "Sin 30 degrees = 1/2.",
-   "topic": "Trigonometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00550",
-   "question": "What is the median of the numbers 1, 3, 4, 10, 14?",
-   "options": [
-    "5",
-    "4",
-    "14",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 3, 4, 10, 14 is 4.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00551",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 5 cm?",
-   "options": [
-    "70 sq cm",
-    "225 sq cm",
-    "35 sq cm",
-    "17.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 5 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00552",
-   "question": "What is the distance between the points (4, 0) and (8, 8)?",
-   "options": [
-    "8.94 units",
-    "8 units",
-    "9.94 units",
-    "12 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((4)^2 + (8)^2) = 8.94.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00553",
-   "question": "If 2x + 6 = 16, what is the value of x?",
-   "options": [
-    "8",
-    "10",
-    "4",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "2x = 16 - 6 = 10, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00554",
-   "question": "What is the square of 2?",
-   "options": [
-    "6",
-    "4",
-    "8",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "2^2 = 4.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00555",
-   "question": "What is the median of the numbers 3, 4, 6, 18, 19?",
-   "options": [
-    "6",
-    "7",
-    "10",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 4, 6, 18, 19 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00556",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 4 cm and height 2 cm?",
-   "options": [
-    "3.5 sq cm",
-    "24 sq cm",
-    "14 sq cm",
-    "7 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 2 = 7.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00557",
-   "question": "What is the distance between the points (1, 3) and (9, 3)?",
-   "options": [
-    "9 units",
-    "0 units",
-    "8 units",
-    "16 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((8)^2 + (0)^2) = 8.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00558",
-   "question": "If 5x + 7 = 72, what is the value of x?",
-   "options": [
-    "14",
-    "26",
-    "12",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "5x = 72 - 7 = 65, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00559",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "6",
-    "336",
-    "344",
-    "168"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 8! / (8 - 3)! = 336.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00560",
-   "question": "What is the median of the numbers 5, 7, 10, 12, 19?",
-   "options": [
-    "19",
-    "10.6",
-    "11",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 5, 7, 10, 12, 19 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00561",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "64",
-    "72",
-    "128",
-    "512"
-   ],
-   "answer": 0,
-   "explanation": "8^2 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00562",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 8 cm and height 8 cm?",
-   "options": [
-    "76 sq cm",
-    "152 sq cm",
-    "38 sq cm",
-    "704 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 8 = 76.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00563",
-   "question": "What is the distance between the points (0, 2) and (1, 3)?",
-   "options": [
-    "1.41 units",
-    "2.83 units",
-    "2 units",
-    "2.41 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00564",
-   "question": "If 6x + 17 = 65, what is the value of x?",
-   "options": [
-    "10.833333333333334",
-    "7",
-    "8",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "6x = 65 - 17 = 48, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00565",
-   "question": "What is the median of the numbers 3, 11, 12, 15, 18?",
-   "options": [
-    "12",
-    "11.8",
-    "3",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 11, 12, 15, 18 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00566",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "196",
-    "169",
-    "182",
-    "13"
-   ],
-   "answer": 1,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00567",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 9 cm?",
-   "options": [
-    "49.5 sq cm",
-    "180 sq cm",
-    "20.25 sq cm",
-    "40.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00568",
-   "question": "What is the distance between the points (8, 7) and (7, 4)?",
-   "options": [
-    "3.16 units",
-    "4 units",
-    "6.32 units",
-    "4.16 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00569",
-   "question": "If 6x + 6 = 18, what is the value of x?",
+   "id": "mathematics-00080",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
    "options": [
     "1",
-    "3",
-    "4",
-    "2"
+    "0.33",
+    "0.67",
+    "0.5"
    ],
    "answer": 3,
-   "explanation": "6x = 18 - 6 = 12, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00570",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "125",
-    "60",
-    "24",
-    "120"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 5! / (5 - 4)! = 120.",
-   "topic": "Permutations",
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00571",
-   "question": "What is the median of the numbers 1, 1, 2, 5, 16?",
+   "id": "mathematics-00081",
+   "question": "If 6x + 13 = 79, what is the value of x?",
    "options": [
-    "2",
-    "3",
-    "1",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 1, 2, 5, 16 is 2.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00572",
-   "question": "What is 12 to the power 3?",
-   "options": [
-    "144",
-    "1740",
-    "1728",
-    "2197"
-   ],
-   "answer": 2,
-   "explanation": "12^3 = 1728.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00573",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 5 cm and height 8 cm?",
-   "options": [
-    "200 sq cm",
-    "80 sq cm",
-    "20 sq cm",
-    "40 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 8 = 40.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00574",
-   "question": "What is the distance between the points (4, 5) and (1, 8)?",
-   "options": [
-    "5.24 units",
-    "4.24 units",
-    "3 units",
-    "8.49 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-3)^2 + (3)^2) = 4.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00575",
-   "question": "If 10x + 11 = 131, what is the value of x?",
-   "options": [
-    "14",
-    "13",
-    "13.1",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "10x = 131 - 11 = 120, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00576",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "27",
-    "33",
-    "29",
-    "31"
-   ],
-   "answer": 2,
-   "explanation": "29 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00577",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "24",
-    "12",
-    "6",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 4! / (4 - 2)! = 12.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00578",
-   "question": "What is the median of the numbers 3, 12, 13, 17, 19?",
-   "options": [
-    "14",
-    "12.8",
-    "13",
-    "19"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 12, 13, 17, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00579",
-   "question": "What is 11 to the power 4?",
-   "options": [
-    "161051",
-    "20736",
-    "1331",
-    "14641"
-   ],
-   "answer": 3,
-   "explanation": "11^4 = 14641.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00580",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 9 cm and height 6 cm?",
-   "options": [
-    "18 sq cm",
-    "42 sq cm",
-    "36 sq cm",
-    "72 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 6 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00581",
-   "question": "What is the distance between the points (0, 3) and (6, 4)?",
-   "options": [
-    "6 units",
-    "1 units",
-    "7.08 units",
-    "6.08 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((6)^2 + (1)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00582",
-   "question": "If 7x + 1 = 85, what is the value of x?",
-   "options": [
-    "12",
+    "13.17",
     "11",
-    "24",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "7x = 85 - 1 = 84, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00583",
-   "question": "What is the square of 11?",
-   "options": [
-    "110",
-    "132",
-    "121",
+    "13",
     "22"
    ],
-   "answer": 2,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00584",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "2",
-    "56",
-    "28"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 8! / (8 - 2)! = 56.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00585",
-   "question": "What is the median of the numbers 7, 9, 11, 14, 17?",
-   "options": [
-    "11.6",
-    "11",
-    "7",
-    "17"
-   ],
    "answer": 1,
-   "explanation": "The middle value of 7, 9, 11, 14, 17 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00586",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "729",
-    "59049",
-    "10000",
-    "6561"
-   ],
-   "answer": 3,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00587",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 9 cm?",
-   "options": [
-    "378 sq cm",
-    "29.25 sq cm",
-    "67.5 sq cm",
-    "58.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 9 = 58.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00588",
-   "question": "What is the distance between the points (6, 3) and (1, 4)?",
-   "options": [
-    "6 units",
-    "5 units",
-    "10.2 units",
-    "5.1 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (1)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00589",
-   "question": "If 2x + 0 = 16, what is the value of x?",
-   "options": [
-    "9",
-    "7",
-    "10",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "2x = 16 - 0 = 16, so x = 8.",
+   "explanation": "6x = 79 - 13 = 66, so x = 11.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00590",
-   "question": "Which of the following numbers is prime?",
+   "id": "mathematics-00082",
+   "question": "What is the square of 7?",
    "options": [
-    "79",
-    "80",
-    "82",
-    "78"
-   ],
-   "answer": 0,
-   "explanation": "79 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00591",
-   "question": "What is the median of the numbers 2, 4, 6, 10, 10?",
-   "options": [
-    "10",
-    "7",
-    "6",
-    "2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 4, 6, 10, 10 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00592",
-   "question": "What is 14 to the power 2?",
-   "options": [
-    "2744",
-    "196",
-    "225",
-    "14"
-   ],
-   "answer": 1,
-   "explanation": "14^2 = 196.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00593",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 11 cm and height 10 cm?",
-   "options": [
-    "660 sq cm",
-    "85 sq cm",
-    "42.5 sq cm",
-    "95 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 10 = 85.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00594",
-   "question": "What is the distance between the points (9, 0) and (0, 0)?",
-   "options": [
-    "18 units",
-    "10 units",
-    "0 units",
-    "9 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-9)^2 + (0)^2) = 9.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00595",
-   "question": "If 10x + 12 = 42, what is the value of x?",
-   "options": [
-    "6",
-    "3",
-    "4.2",
-    "5"
-   ],
-   "answer": 1,
-   "explanation": "10x = 42 - 12 = 30, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00596",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "5040",
-    "40328",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00597",
-   "question": "What is the median of the numbers 1, 3, 6, 9, 12?",
-   "options": [
-    "6.2",
-    "6",
-    "7",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 3, 6, 9, 12 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00598",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 6 cm?",
-   "options": [
-    "21 sq cm",
-    "10.5 sq cm",
-    "72 sq cm",
-    "42 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 6 = 21.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00599",
-   "question": "What is the distance between the points (5, 5) and (9, 1)?",
-   "options": [
-    "5.66 units",
-    "6.66 units",
-    "4 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((4)^2 + (-4)^2) = 5.66.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00600",
-   "question": "If 9x + 5 = 32, what is the value of x?",
-   "options": [
-    "3",
-    "2",
-    "3.5555555555555554",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "9x = 32 - 5 = 27, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00601",
-   "question": "What is the square of 8?",
-   "options": [
-    "81",
-    "64",
-    "72",
-    "56"
-   ],
-   "answer": 1,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00602",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "66",
-    "62",
-    "61",
-    "64"
-   ],
-   "answer": 2,
-   "explanation": "61 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00603",
-   "question": "What is the median of the numbers 4, 8, 15, 17, 17?",
-   "options": [
-    "4",
-    "17",
-    "15",
-    "12.2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 4, 8, 15, 17, 17 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00604",
-   "question": "What is 7 to the power 2?",
-   "options": [
-    "7",
+    "98",
     "49",
-    "56",
-    "343"
+    "14",
+    "64"
    ],
    "answer": 1,
    "explanation": "7^2 = 49.",
-   "topic": "Indices",
+   "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00605",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 5 cm and height 4 cm?",
+   "id": "mathematics-00083",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "60 sq cm",
-    "16 sq cm",
-    "32 sq cm",
-    "8 sq cm"
+    "57",
+    "56",
+    "53",
+    "54"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 4 = 16.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00606",
-   "question": "What is the distance between the points (1, 1) and (8, 3)?",
-   "options": [
-    "9 units",
-    "7.28 units",
-    "8.28 units",
-    "14.56 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((7)^2 + (2)^2) = 7.28.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00607",
-   "question": "If 6x + 15 = 33, what is the value of x?",
-   "options": [
-    "4",
-    "6",
-    "5",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "6x = 33 - 15 = 18, so x = 3.",
-   "topic": "Simple Equations",
+   "answer": 2,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00608",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
+   "id": "mathematics-00084",
+   "question": "What is the value of sin 30 degrees?",
    "options": [
-    "362880",
-    "504",
-    "84",
-    "513"
+    "0",
+    "root 3/2",
+    "1/2",
+    "1/root 2"
    ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 3)! = 504.",
+   "answer": 2,
+   "explanation": "Sin 30 degrees = 1/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00085",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00609",
-   "question": "What is the median of the numbers 9, 13, 19, 19, 20?",
+   "id": "mathematics-00086",
+   "question": "What is the median of the numbers 4, 5, 10, 16, 19?",
    "options": [
-    "20",
-    "16",
-    "9",
+    "10",
+    "10.8",
+    "11",
     "19"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 9, 13, 19, 19, 20 is 19.",
+   "answer": 0,
+   "explanation": "The middle value of 4, 5, 10, 16, 19 is 10.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00610",
+   "id": "mathematics-00087",
    "question": "What is 3 to the power 4?",
    "options": [
     "84",
-    "27",
+    "243",
     "81",
     "162"
    ],
@@ -9164,142 +1319,3517 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00611",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 4 cm and height 8 cm?",
+   "id": "mathematics-00088",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 8 cm and height 4 cm?",
    "options": [
-    "40 sq cm",
-    "64 sq cm",
-    "128 sq cm",
-    "32 sq cm"
+    "38 sq cm",
+    "288 sq cm",
+    "17 sq cm",
+    "34 sq cm"
    ],
    "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 4 = 34.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00089",
+   "question": "What is the distance between the points (1, 6) and (4, 0)?",
+   "options": [
+    "3 units",
+    "9 units",
+    "7.71 units",
+    "6.71 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((3)^2 + (-6)^2) = 6.71.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00090",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.44",
+    "0.75",
+    "0.25"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00091",
+   "question": "If 5x + 16 = 36, what is the value of x?",
+   "options": [
+    "3",
+    "5",
+    "7.2",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "5x = 36 - 16 = 20, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00092",
+   "question": "What is the square of 10?",
+   "options": [
+    "100",
+    "121",
+    "200",
+    "110"
+   ],
+   "answer": 0,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00093",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "128",
+    "127",
+    "132",
+    "133"
+   ],
+   "answer": 1,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00094",
+   "question": "What is the value of sin 90 degrees?",
+   "options": [
+    "1",
+    "1/2",
+    "0",
+    "root 3/2"
+   ],
+   "answer": 0,
+   "explanation": "Sin 90 degrees = 1.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00095",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "2.5",
+    "5",
+    "120",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 5! / (5 - 1)! = 5.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00096",
+   "question": "What is the median of the numbers 1, 6, 18, 18, 19?",
+   "options": [
+    "18",
+    "1",
+    "12.4",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 6, 18, 18, 19 is 18.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00097",
+   "question": "What is 8 to the power 3?",
+   "options": [
+    "520",
+    "729",
+    "512",
+    "4096"
+   ],
+   "answer": 2,
+   "explanation": "8^3 = 512.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00098",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 4 cm?",
+   "options": [
+    "38 sq cm",
+    "76 sq cm",
+    "352 sq cm",
+    "19 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 4 = 38.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00099",
+   "question": "What is the distance between the points (5, 7) and (3, 5)?",
+   "options": [
+    "4 units",
+    "5.66 units",
+    "2 units",
+    "2.83 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-2)^2 + (-2)^2) = 2.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00100",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.5",
+    "0.55",
+    "0.43"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00101",
+   "question": "If 3x + 17 = 35, what is the value of x?",
+   "options": [
+    "5",
+    "11.67",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "3x = 35 - 17 = 18, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00102",
+   "question": "What is the square of 3?",
+   "options": [
+    "16",
+    "12",
+    "18",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "3^2 = 9.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00103",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "91",
+    "92",
+    "89",
+    "93"
+   ],
+   "answer": 2,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00104",
+   "question": "What is the value of sin 45 degrees?",
+   "options": [
+    "root 3/2",
+    "1/2",
+    "0",
+    "1/root 2"
+   ],
+   "answer": 3,
+   "explanation": "Sin 45 degrees = 1/root 2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00105",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "42",
+    "84",
+    "43",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00106",
+   "question": "What is the median of the numbers 3, 8, 11, 16, 20?",
+   "options": [
+    "3",
+    "20",
+    "11",
+    "11.6"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 8, 11, 16, 20 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00107",
+   "question": "What is 11 to the power 2?",
+   "options": [
+    "242",
+    "144",
+    "121",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "11^2 = 121.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00108",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 7 cm and height 5 cm?",
+   "options": [
+    "42.5 sq cm",
+    "18.75 sq cm",
+    "280 sq cm",
+    "37.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 5 = 37.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00109",
+   "question": "What is the distance between the points (0, 9) and (5, 3)?",
+   "options": [
+    "5 units",
+    "8.81 units",
+    "7.81 units",
+    "15.62 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((5)^2 + (-6)^2) = 7.81.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00110",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.54",
+    "0.44",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00111",
+   "question": "If 8x + 0 = 40, what is the value of x?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "8x = 40 - 0 = 40, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00112",
+   "question": "What is the square of 6?",
+   "options": [
+    "49",
+    "42",
+    "72",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00113",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "47",
+    "49",
+    "52",
+    "51"
+   ],
+   "answer": 0,
+   "explanation": "47 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00114",
+   "question": "What is the value of sin 30 degrees?",
+   "options": [
+    "root 3/2",
+    "1/2",
+    "1",
+    "0"
+   ],
+   "answer": 1,
+   "explanation": "Sin 30 degrees = 1/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00115",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "10080",
+    "20163",
+    "20160",
+    "40320"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00116",
+   "question": "What is the median of the numbers 2, 7, 7, 16, 19?",
+   "options": [
+    "19",
+    "7",
+    "8",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 7, 7, 16, 19 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00117",
+   "question": "What is 4 to the power 2?",
+   "options": [
+    "64",
+    "25",
+    "32",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "4^2 = 16.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00118",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 8 cm?",
+   "options": [
+    "52 sq cm",
+    "60 sq cm",
+    "104 sq cm",
+    "240 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00119",
+   "question": "What is the distance between the points (7, 4) and (1, 5)?",
+   "options": [
+    "6.08 units",
+    "12.17 units",
+    "7 units",
+    "6 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-6)^2 + (1)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00120",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.38",
+    "0.6",
+    "1",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00121",
+   "question": "If 9x + 2 = 20, what is the value of x?",
+   "options": [
+    "3",
+    "2",
+    "2.22",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "9x = 20 - 2 = 18, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00122",
+   "question": "What is the square of 6?",
+   "options": [
+    "36",
+    "30",
+    "72",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00123",
+   "question": "What is the value of sin 90 degrees?",
+   "options": [
+    "1/root 2",
+    "1",
+    "root 3/2",
+    "1/2"
+   ],
+   "answer": 1,
+   "explanation": "Sin 90 degrees = 1.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00124",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "40320",
+    "56",
+    "28",
+    "57"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 2)! = 56.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00125",
+   "question": "What is the median of the numbers 1, 4, 5, 10, 18?",
+   "options": [
+    "1",
+    "18",
+    "7.6",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 4, 5, 10, 18 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00126",
+   "question": "What is 10 to the power 4?",
+   "options": [
+    "10010",
+    "1000",
+    "100000",
+    "10000"
+   ],
+   "answer": 3,
+   "explanation": "10^4 = 10000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00127",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 5 cm and height 3 cm?",
+   "options": [
+    "33 sq cm",
+    "19.5 sq cm",
+    "90 sq cm",
+    "16.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 3 = 16.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00128",
+   "question": "What is the distance between the points (3, 0) and (9, 2)?",
+   "options": [
+    "6.32 units",
+    "8 units",
+    "12.65 units",
+    "7.32 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((6)^2 + (2)^2) = 6.32.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00129",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.75",
+    "0.5",
+    "0.33"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00130",
+   "question": "If 9x + 3 = 21, what is the value of x?",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "9x = 21 - 3 = 18, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00131",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "74",
+    "69",
+    "72",
+    "67"
+   ],
+   "answer": 3,
+   "explanation": "67 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00132",
+   "question": "What is the value of sin 0 degrees?",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "1/root 2"
+   ],
+   "answer": 2,
+   "explanation": "Sin 0 degrees = 0.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00133",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "24",
+    "1680",
+    "40320",
+    "1681"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 4)! = 1680.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00134",
+   "question": "What is the median of the numbers 1, 9, 13, 16, 17?",
+   "options": [
+    "11.2",
+    "17",
+    "14",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 9, 13, 16, 17 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00135",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "182",
+    "169",
+    "2197",
+    "196"
+   ],
+   "answer": 1,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00136",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 9 cm and height 11 cm?",
+   "options": [
+    "52.25 sq cm",
+    "990 sq cm",
+    "104.5 sq cm",
+    "115.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 11 = 104.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00137",
+   "question": "What is the distance between the points (3, 5) and (3, 2)?",
+   "options": [
+    "4 units",
+    "6 units",
+    "0 units",
+    "3 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((0)^2 + (-3)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00138",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.53",
+    "0.5",
+    "0.45",
+    "0.75"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00139",
+   "question": "If 3x + 4 = 19, what is the value of x?",
+   "options": [
+    "7",
+    "5",
+    "10",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "3x = 19 - 4 = 15, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00140",
+   "question": "What is the square of 7?",
+   "options": [
+    "98",
+    "56",
+    "42",
+    "49"
+   ],
+   "answer": 3,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00141",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "59",
+    "62",
+    "65",
+    "63"
+   ],
+   "answer": 0,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00142",
+   "question": "What is the value of sin 90 degrees?",
+   "options": [
+    "1",
+    "0",
+    "root 3/2",
+    "1/root 2"
+   ],
+   "answer": 0,
+   "explanation": "Sin 90 degrees = 1.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00143",
+   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362889",
+    "9",
+    "362880",
+    "725760"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00144",
+   "question": "What is the median of the numbers 2, 4, 8, 14, 15?",
+   "options": [
+    "2",
+    "9",
+    "8",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 4, 8, 14, 15 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00145",
+   "question": "What is 9 to the power 2?",
+   "options": [
+    "81",
+    "729",
+    "100",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "9^2 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00146",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 4 cm?",
+   "options": [
+    "18 sq cm",
+    "22 sq cm",
+    "36 sq cm",
+    "72 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00147",
+   "question": "What is the distance between the points (5, 8) and (2, 4)?",
+   "options": [
+    "5 units",
+    "6 units",
+    "3 units",
+    "4 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-3)^2 + (-4)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00148",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.54",
+    "0.44",
+    "0.25"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00149",
+   "question": "If 6x + 4 = 34, what is the value of x?",
+   "options": [
+    "10",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "6x = 34 - 4 = 30, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00150",
+   "question": "What is the square of 6?",
+   "options": [
+    "12",
+    "42",
+    "36",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00151",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "110",
+    "111",
+    "109",
+    "114"
+   ],
+   "answer": 2,
+   "explanation": "109 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00152",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 2 available items? (nPr)",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 2! / (2 - 1)! = 2.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00153",
+   "question": "What is the median of the numbers 7, 9, 13, 17, 18?",
+   "options": [
+    "18",
+    "14",
+    "12.8",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 7, 9, 13, 17, 18 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00154",
+   "question": "What is 7 to the power 4?",
+   "options": [
+    "16807",
+    "343",
+    "2401",
+    "4802"
+   ],
+   "answer": 2,
+   "explanation": "7^4 = 2401.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00155",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 2 cm and height 4 cm?",
+   "options": [
+    "10 sq cm",
+    "20 sq cm",
+    "5 sq cm",
+    "24 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 4 = 10.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00156",
+   "question": "What is the distance between the points (8, 2) and (1, 5)?",
+   "options": [
+    "7.62 units",
+    "10 units",
+    "15.23 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-7)^2 + (3)^2) = 7.62.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00157",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "1",
+    "0.5",
+    "0.67"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00158",
+   "question": "If 5x + 7 = 62, what is the value of x?",
+   "options": [
+    "22",
+    "12",
+    "13",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "5x = 62 - 7 = 55, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00159",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "60",
+    "59",
+    "63",
+    "62"
+   ],
+   "answer": 1,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00160",
+   "question": "What is the value of sin 60 degrees?",
+   "options": [
+    "1/root 2",
+    "1/2",
+    "0",
+    "root 3/2"
+   ],
+   "answer": 3,
+   "explanation": "Sin 60 degrees = root 3/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00161",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "337",
+    "40320",
+    "6",
+    "336"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00162",
+   "question": "What is the median of the numbers 1, 7, 13, 14, 17?",
+   "options": [
+    "10.4",
+    "17",
+    "14",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 7, 13, 14, 17 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00163",
+   "question": "What is 7 to the power 3?",
+   "options": [
+    "350",
+    "512",
+    "343",
+    "686"
+   ],
+   "answer": 2,
+   "explanation": "7^3 = 343.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00164",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 8 cm and height 4 cm?",
+   "options": [
+    "34 sq cm",
+    "15 sq cm",
+    "30 sq cm",
+    "60 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 4 = 30.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00165",
+   "question": "What is the distance between the points (8, 2) and (8, 4)?",
+   "options": [
+    "2 units",
+    "3 units",
+    "4 units",
+    "0 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((0)^2 + (2)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00166",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.44",
+    "0.5",
+    "0.53",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00167",
+   "question": "If 4x + 6 = 38, what is the value of x?",
+   "options": [
+    "16",
+    "8",
+    "7",
+    "9.5"
+   ],
+   "answer": 1,
+   "explanation": "4x = 38 - 6 = 32, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00168",
+   "question": "What is the square of 10?",
+   "options": [
+    "90",
+    "121",
+    "100",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00169",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "720",
+    "366",
+    "363",
+    "360"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 4)! = 360.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00170",
+   "question": "What is the median of the numbers 1, 2, 13, 16, 20?",
+   "options": [
+    "1",
+    "10.4",
+    "14",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 2, 13, 16, 20 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00171",
+   "question": "What is 14 to the power 3?",
+   "options": [
+    "2744",
+    "38416",
+    "5488",
+    "3375"
+   ],
+   "answer": 0,
+   "explanation": "14^3 = 2744.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00172",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 8 cm?",
+   "options": [
+    "52 sq cm",
+    "60 sq cm",
+    "288 sq cm",
+    "104 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00173",
+   "question": "What is the distance between the points (0, 5) and (4, 5)?",
+   "options": [
+    "0 units",
+    "5 units",
+    "4 units",
+    "8 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((4)^2 + (0)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00174",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.57",
+    "1",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00175",
+   "question": "If 3x + 19 = 49, what is the value of x?",
+   "options": [
+    "10",
+    "20",
+    "9",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "3x = 49 - 19 = 30, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00176",
+   "question": "What is the square of 8?",
+   "options": [
+    "64",
+    "56",
+    "16",
+    "128"
+   ],
+   "answer": 0,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00177",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "92",
+    "90",
+    "91",
+    "89"
+   ],
+   "answer": 3,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00178",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "1680",
+    "840",
+    "847",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00179",
+   "question": "What is the median of the numbers 5, 6, 12, 17, 19?",
+   "options": [
+    "11.8",
+    "12",
+    "19",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 5, 6, 12, 17, 19 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00180",
+   "question": "What is 13 to the power 3?",
+   "options": [
+    "2210",
+    "4394",
+    "2744",
+    "2197"
+   ],
+   "answer": 3,
+   "explanation": "13^3 = 2197.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00181",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 2 cm and height 8 cm?",
+   "options": [
+    "32 sq cm",
+    "64 sq cm",
+    "40 sq cm",
+    "96 sq cm"
+   ],
+   "answer": 0,
    "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 8 = 32.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00612",
-   "question": "What is the distance between the points (6, 0) and (8, 5)?",
+   "id": "mathematics-00182",
+   "question": "What is the distance between the points (4, 4) and (8, 1)?",
    "options": [
-    "2 units",
-    "6.39 units",
-    "5.39 units",
-    "10.77 units"
+    "10 units",
+    "4 units",
+    "5 units",
+    "7 units"
    ],
    "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (5)^2) = 5.39.",
+   "explanation": "Distance = sqrt((4)^2 + (-3)^2) = 5.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00613",
+   "id": "mathematics-00183",
    "question": "If 2x + 18 = 26, what is the value of x?",
    "options": [
-    "13",
+    "8",
+    "3",
     "4",
-    "6",
-    "8"
+    "5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "2x = 26 - 18 = 8, so x = 4.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00614",
-   "question": "What is the median of the numbers 1, 5, 7, 15, 17?",
+   "id": "mathematics-00184",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "9",
-    "8",
-    "17",
-    "7"
+    "85",
+    "79",
+    "81",
+    "82"
+   ],
+   "answer": 1,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00185",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 2 available items? (nPr)",
+   "options": [
+    "1",
+    "5",
+    "3",
+    "2"
    ],
    "answer": 3,
-   "explanation": "The middle value of 1, 5, 7, 15, 17 is 7.",
+   "explanation": "nPr = 2! / (2 - 1)! = 2.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00186",
+   "question": "What is the median of the numbers 1, 5, 6, 9, 16?",
+   "options": [
+    "16",
+    "6",
+    "7",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 5, 6, 9, 16 is 6.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00615",
-   "question": "What is 12 to the power 3?",
+   "id": "mathematics-00187",
+   "question": "What is 10 to the power 3?",
    "options": [
-    "2197",
-    "1740",
-    "3456",
-    "1728"
+    "100",
+    "1000",
+    "1010",
+    "2000"
    ],
-   "answer": 3,
-   "explanation": "12^3 = 1728.",
+   "answer": 1,
+   "explanation": "10^3 = 1000.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00616",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 10 cm and height 8 cm?",
+   "id": "mathematics-00188",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 6 cm and height 7 cm?",
    "options": [
-    "48 sq cm",
-    "160 sq cm",
-    "96 sq cm",
-    "24 sq cm"
+    "49 sq cm",
+    "42 sq cm",
+    "84 sq cm",
+    "252 sq cm"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00617",
-   "question": "What is the distance between the points (1, 6) and (4, 9)?",
+   "id": "mathematics-00189",
+   "question": "What is the distance between the points (8, 6) and (2, 3)?",
    "options": [
-    "4.24 units",
-    "6 units",
-    "5.24 units",
-    "8.49 units"
+    "7.71 units",
+    "6.71 units",
+    "9 units",
+    "3 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (3)^2) = 4.24.",
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (-3)^2) = 6.71.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00618",
-   "question": "If 8x + 18 = 114, what is the value of x?",
+   "id": "mathematics-00190",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "13",
-    "11",
-    "12",
-    "14"
+    "0.25",
+    "1",
+    "0.75",
+    "0.5"
    ],
-   "answer": 2,
-   "explanation": "8x = 114 - 18 = 96, so x = 12.",
+   "answer": 3,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00191",
+   "question": "If 9x + 0 = 90, what is the value of x?",
+   "options": [
+    "11",
+    "10",
+    "12",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "9x = 90 - 0 = 90, so x = 10.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00619",
+   "id": "mathematics-00192",
+   "question": "What is the square of 7?",
+   "options": [
+    "49",
+    "98",
+    "42",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00193",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "44",
-    "48",
-    "43",
-    "46"
+    "100",
+    "102",
+    "97",
+    "98"
    ],
    "answer": 2,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00194",
+   "question": "What is the value of sin 30 degrees?",
+   "options": [
+    "1/2",
+    "1",
+    "root 3/2",
+    "1/root 2"
+   ],
+   "answer": 0,
+   "explanation": "Sin 30 degrees = 1/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00195",
+   "question": "What is the median of the numbers 1, 6, 9, 17, 18?",
+   "options": [
+    "1",
+    "18",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 6, 9, 17, 18 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00196",
+   "question": "What is 12 to the power 2?",
+   "options": [
+    "156",
+    "12",
+    "144",
+    "169"
+   ],
+   "answer": 2,
+   "explanation": "12^2 = 144.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00197",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 7 cm and height 4 cm?",
+   "options": [
+    "224 sq cm",
+    "30 sq cm",
+    "15 sq cm",
+    "60 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 4 = 30.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00198",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.25",
+    "0.42",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00199",
+   "question": "If 4x + 4 = 12, what is the value of x?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "4x = 12 - 4 = 8, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00200",
+   "question": "What is the square of 2?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "2^2 = 4.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00201",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "32",
+    "33",
+    "30",
+    "29"
+   ],
+   "answer": 3,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00202",
+   "question": "What is the value of sin 60 degrees?",
+   "options": [
+    "root 3/2",
+    "1",
+    "1/2",
+    "0"
+   ],
+   "answer": 0,
+   "explanation": "Sin 60 degrees = root 3/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00203",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "120",
+    "721",
+    "1440",
+    "720"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00204",
+   "question": "What is the median of the numbers 6, 11, 14, 16, 18?",
+   "options": [
+    "13",
+    "6",
+    "14",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 6, 11, 14, 16, 18 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00205",
+   "question": "What is 11 to the power 2?",
+   "options": [
+    "121",
+    "144",
+    "1331",
+    "242"
+   ],
+   "answer": 0,
+   "explanation": "11^2 = 121.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00206",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 9 cm and height 9 cm?",
+   "options": [
+    "108 sq cm",
+    "54 sq cm",
+    "243 sq cm",
+    "63 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 9 = 54.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00207",
+   "question": "What is the distance between the points (7, 5) and (1, 6)?",
+   "options": [
+    "6 units",
+    "12.17 units",
+    "1 units",
+    "6.08 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-6)^2 + (1)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00208",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.53",
+    "0.5",
+    "0.45"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00209",
+   "question": "If 4x + 1 = 53, what is the value of x?",
+   "options": [
+    "13",
+    "15",
+    "12",
+    "13.25"
+   ],
+   "answer": 0,
+   "explanation": "4x = 53 - 1 = 52, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00210",
+   "question": "What is the square of 11?",
+   "options": [
+    "132",
+    "121",
+    "110",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00211",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "19",
+    "21",
+    "25",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "19 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00212",
+   "question": "What is the value of sin 0 degrees?",
+   "options": [
+    "root 3/2",
+    "0",
+    "1/root 2",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Sin 0 degrees = 0.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00213",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "1",
+    "1.5",
+    "6",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 3! / (3 - 1)! = 3.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00214",
+   "question": "What is the median of the numbers 10, 15, 15, 19, 20?",
+   "options": [
+    "15.8",
+    "10",
+    "16",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 10, 15, 15, 19, 20 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00215",
+   "question": "What is 10 to the power 3?",
+   "options": [
+    "1010",
+    "1000",
+    "1331",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "10^3 = 1000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00216",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 4 cm?",
+   "options": [
+    "28 sq cm",
+    "32 sq cm",
+    "132 sq cm",
+    "14 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 4 = 28.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00217",
+   "question": "What is the distance between the points (0, 1) and (1, 2)?",
+   "options": [
+    "1.41 units",
+    "1 units",
+    "2 units",
+    "2.83 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00218",
+   "question": "If 7x + 11 = 25, what is the value of x?",
+   "options": [
+    "2",
+    "1",
+    "3.57",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "7x = 25 - 11 = 14, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00219",
+   "question": "What is the square of 3?",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "3^2 = 9.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00220",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "90",
+    "92",
+    "93",
+    "89"
+   ],
+   "answer": 3,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00221",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "12",
+    "16",
+    "2",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00222",
+   "question": "What is the median of the numbers 2, 4, 5, 17, 18?",
+   "options": [
+    "2",
+    "5",
+    "6",
+    "9.2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 4, 5, 17, 18 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00223",
+   "question": "What is 6 to the power 2?",
+   "options": [
+    "42",
+    "36",
+    "49",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "6^2 = 36.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00224",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 10 cm and height 5 cm?",
+   "options": [
+    "18.75 sq cm",
+    "250 sq cm",
+    "42.5 sq cm",
+    "37.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 5 = 37.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00225",
+   "question": "What is the distance between the points (4, 3) and (6, 1)?",
+   "options": [
+    "3.83 units",
+    "5.66 units",
+    "2 units",
+    "2.83 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((2)^2 + (-2)^2) = 2.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00226",
+   "question": "If 8x + 4 = 100, what is the value of x?",
+   "options": [
+    "11",
+    "24",
+    "12",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "8x = 100 - 4 = 96, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00227",
+   "question": "What is the square of 11?",
+   "options": [
+    "110",
+    "121",
+    "144",
+    "242"
+   ],
+   "answer": 1,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00228",
+   "question": "What is the median of the numbers 2, 3, 15, 16, 18?",
+   "options": [
+    "15",
+    "2",
+    "16",
+    "10.8"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 3, 15, 16, 18 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00229",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "18",
+    "3",
+    "27",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00230",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 3 cm?",
+   "options": [
+    "13.5 sq cm",
+    "27 sq cm",
+    "240 sq cm",
+    "30 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 3 = 27.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00231",
+   "question": "What is the distance between the points (7, 7) and (5, 6)?",
+   "options": [
+    "4.47 units",
+    "3 units",
+    "2.24 units",
+    "1 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-2)^2 + (-1)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00232",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.53",
+    "1",
+    "0.25",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00233",
+   "question": "If 5x + 11 = 21, what is the value of x?",
+   "options": [
+    "4.2",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "5x = 21 - 11 = 10, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00234",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "23",
+    "28",
+    "24",
+    "27"
+   ],
+   "answer": 0,
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00235",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "4",
+    "24",
+    "48",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00236",
+   "question": "What is the median of the numbers 2, 7, 9, 12, 16?",
+   "options": [
+    "10",
+    "9.2",
+    "2",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 7, 9, 12, 16 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00237",
+   "question": "What is 13 to the power 3?",
+   "options": [
+    "28561",
+    "2197",
+    "2744",
+    "4394"
+   ],
+   "answer": 1,
+   "explanation": "13^3 = 2197.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00238",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 6 cm and height 6 cm?",
+   "options": [
+    "102 sq cm",
+    "25.5 sq cm",
+    "396 sq cm",
+    "51 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 6 = 51.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00239",
+   "question": "What is the distance between the points (5, 6) and (3, 3)?",
+   "options": [
+    "4.61 units",
+    "3 units",
+    "7.21 units",
+    "3.61 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-2)^2 + (-3)^2) = 3.61.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00240",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.38",
+    "0.75",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00241",
+   "question": "If 6x + 7 = 61, what is the value of x?",
+   "options": [
+    "10",
+    "10.17",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "6x = 61 - 7 = 54, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00242",
+   "question": "What is the square of 11?",
+   "options": [
+    "242",
+    "132",
+    "144",
+    "121"
+   ],
+   "answer": 3,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00243",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362880",
+    "126",
+    "15120",
+    "7560"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00244",
+   "question": "What is the median of the numbers 2, 3, 5, 7, 20?",
+   "options": [
+    "7.4",
+    "2",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 3, 5, 7, 20 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00245",
+   "question": "What is 3 to the power 3?",
+   "options": [
+    "27",
+    "54",
+    "81",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "3^3 = 27.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00246",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 2 cm and height 5 cm?",
+   "options": [
+    "12.5 sq cm",
+    "80 sq cm",
+    "25 sq cm",
+    "30 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 5 = 25.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00247",
+   "question": "If 9x + 19 = 37, what is the value of x?",
+   "options": [
+    "1",
+    "4.11",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "9x = 37 - 19 = 18, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00248",
+   "question": "What is the square of 5?",
+   "options": [
+    "20",
+    "30",
+    "25",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00249",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "41",
+    "42",
+    "46",
+    "45"
+   ],
+   "answer": 0,
+   "explanation": "41 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00250",
+   "question": "What is the value of sin 45 degrees?",
+   "options": [
+    "1",
+    "1/2",
+    "1/root 2",
+    "root 3/2"
+   ],
+   "answer": 2,
+   "explanation": "Sin 45 degrees = 1/root 2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00251",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "6",
+    "12",
+    "2",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00252",
+   "question": "What is the median of the numbers 3, 8, 9, 18, 20?",
+   "options": [
+    "3",
+    "20",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 3, 8, 9, 18, 20 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00253",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 8 cm and height 7 cm?",
+   "options": [
+    "98 sq cm",
+    "24.5 sq cm",
+    "49 sq cm",
+    "336 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 7 = 49.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00254",
+   "question": "What is the distance between the points (8, 8) and (1, 8)?",
+   "options": [
+    "0 units",
+    "14 units",
+    "8 units",
+    "7 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-7)^2 + (0)^2) = 7.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00255",
+   "question": "A bag contains 1 red and 1 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.5",
+    "0.25",
+    "0.75"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 1 of 2, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00256",
+   "question": "If 9x + 13 = 76, what is the value of x?",
+   "options": [
+    "7",
+    "6",
+    "14",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "9x = 76 - 13 = 63, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00257",
+   "question": "What is the square of 9?",
+   "options": [
+    "100",
+    "81",
+    "72",
+    "90"
+   ],
+   "answer": 1,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00258",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "113",
+    "117",
+    "114",
+    "115"
+   ],
+   "answer": 0,
+   "explanation": "113 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00259",
+   "question": "What is the median of the numbers 10, 11, 13, 15, 16?",
+   "options": [
+    "10",
+    "14",
+    "16",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 10, 11, 13, 15, 16 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00260",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "9",
+    "18",
+    "27",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00261",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 10 cm and height 6 cm?",
+   "options": [
+    "114 sq cm",
+    "540 sq cm",
+    "57 sq cm",
+    "63 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 6 = 57.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00262",
+   "question": "What is the distance between the points (4, 7) and (9, 2)?",
+   "options": [
+    "7.07 units",
+    "5 units",
+    "8.07 units",
+    "14.14 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((5)^2 + (-5)^2) = 7.07.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00263",
+   "question": "If 6x + 14 = 80, what is the value of x?",
+   "options": [
+    "13.33",
+    "12",
+    "11",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "6x = 80 - 14 = 66, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00264",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "108",
+    "103",
+    "110",
+    "104"
+   ],
+   "answer": 1,
+   "explanation": "103 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00265",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "5040",
+    "40320",
+    "40323",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00266",
+   "question": "What is the median of the numbers 3, 6, 10, 13, 19?",
+   "options": [
+    "11",
+    "10",
+    "3",
+    "19"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 6, 10, 13, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00267",
+   "question": "What is 12 to the power 2?",
+   "options": [
+    "169",
+    "156",
+    "144",
+    "1728"
+   ],
+   "answer": 2,
+   "explanation": "12^2 = 144.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00268",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 6 cm?",
+   "options": [
+    "27 sq cm",
+    "462 sq cm",
+    "60 sq cm",
+    "54 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 6 = 54.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00269",
+   "question": "What is the distance between the points (6, 6) and (0, 3)?",
+   "options": [
+    "7.71 units",
+    "6 units",
+    "6.71 units",
+    "9 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-6)^2 + (-3)^2) = 6.71.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00270",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.55",
+    "1",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00271",
+   "question": "If 9x + 18 = 117, what is the value of x?",
+   "options": [
+    "12",
+    "11",
+    "22",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "9x = 117 - 18 = 99, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00272",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "181441",
+    "181449",
+    "181440",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 7)! = 181440.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00273",
+   "question": "What is the median of the numbers 1, 5, 11, 12, 12?",
+   "options": [
+    "8.2",
+    "11",
+    "12",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 5, 11, 12, 12 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00274",
+   "question": "What is 5 to the power 2?",
+   "options": [
+    "5",
+    "36",
+    "50",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "5^2 = 25.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00275",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 9 cm?",
+   "options": [
+    "40.5 sq cm",
+    "81 sq cm",
+    "20.25 sq cm",
+    "49.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00276",
+   "question": "What is the distance between the points (6, 9) and (8, 4)?",
+   "options": [
+    "7 units",
+    "5.39 units",
+    "6.39 units",
+    "2 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((2)^2 + (-5)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00277",
+   "question": "If 3x + 4 = 43, what is the value of x?",
+   "options": [
+    "15",
+    "14",
+    "14.33",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "3x = 43 - 4 = 39, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00278",
+   "question": "What is the square of 5?",
+   "options": [
+    "20",
+    "10",
+    "25",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00279",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "130",
+    "129",
+    "132",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00280",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "252",
+    "1008",
+    "504",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 3)! = 504.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00281",
+   "question": "What is the median of the numbers 1, 1, 15, 17, 20?",
+   "options": [
+    "1",
+    "20",
+    "16",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 1, 15, 17, 20 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00282",
+   "question": "What is 14 to the power 4?",
+   "options": [
+    "50625",
+    "76832",
+    "38416",
+    "537824"
+   ],
+   "answer": 2,
+   "explanation": "14^4 = 38416.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00283",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 8 cm and height 3 cm?",
+   "options": [
+    "10.5 sq cm",
+    "24 sq cm",
+    "42 sq cm",
+    "21 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 3 = 21.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00284",
+   "question": "What is the distance between the points (8, 0) and (6, 1)?",
+   "options": [
+    "1 units",
+    "2.24 units",
+    "2 units",
+    "3.24 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-2)^2 + (1)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00285",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.33",
+    "0.25",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00286",
+   "question": "If 6x + 3 = 15, what is the value of x?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "6x = 15 - 3 = 12, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00287",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "43",
+    "49",
+    "46",
+    "45"
+   ],
+   "answer": 0,
    "explanation": "43 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00620",
+   "id": "mathematics-00288",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "1.5"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 3! / (3 - 1)! = 3.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00289",
+   "question": "What is the median of the numbers 4, 7, 8, 16, 19?",
+   "options": [
+    "10.8",
+    "8",
+    "19",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 7, 8, 16, 19 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00290",
+   "question": "What is 8 to the power 2?",
+   "options": [
+    "128",
+    "81",
+    "8",
+    "64"
+   ],
+   "answer": 3,
+   "explanation": "8^2 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00291",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 7 cm and height 8 cm?",
+   "options": [
+    "560 sq cm",
+    "76 sq cm",
+    "136 sq cm",
+    "68 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 8 = 68.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00292",
+   "question": "What is the distance between the points (2, 6) and (3, 7)?",
+   "options": [
+    "1 units",
+    "1.41 units",
+    "2.41 units",
+    "2.83 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00293",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.6",
+    "0.38",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00294",
+   "question": "If 7x + 0 = 84, what is the value of x?",
+   "options": [
+    "24",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "7x = 84 - 0 = 84, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00295",
+   "question": "What is the square of 7?",
+   "options": [
+    "56",
+    "14",
+    "49",
+    "42"
+   ],
+   "answer": 2,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00296",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "88",
+    "85",
+    "87",
+    "83"
+   ],
+   "answer": 3,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00297",
+   "question": "What is the value of sin 60 degrees?",
+   "options": [
+    "0",
+    "1/root 2",
+    "root 3/2",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Sin 60 degrees = root 3/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00298",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "80640",
+    "40323",
+    "40320",
+    "5040"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00299",
+   "question": "What is the median of the numbers 5, 13, 14, 15, 18?",
+   "options": [
+    "18",
+    "13",
+    "15",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 5, 13, 14, 15, 18 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00300",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "3",
+    "12",
+    "9",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00301",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 9 cm and height 2 cm?",
+   "options": [
+    "16 sq cm",
+    "126 sq cm",
+    "32 sq cm",
+    "8 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 2 = 16.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00302",
+   "question": "What is the distance between the points (8, 4) and (9, 7)?",
+   "options": [
+    "6.32 units",
+    "3 units",
+    "4 units",
+    "3.16 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((1)^2 + (3)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00303",
+   "question": "If 4x + 17 = 57, what is the value of x?",
+   "options": [
+    "20",
+    "9",
+    "12",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "4x = 57 - 17 = 40, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00304",
+   "question": "What is the square of 5?",
+   "options": [
+    "10",
+    "30",
+    "25",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00305",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "81",
+    "79",
+    "84",
+    "82"
+   ],
+   "answer": 1,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00306",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "344",
+    "336",
+    "6",
+    "56"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00307",
+   "question": "What is the median of the numbers 3, 11, 14, 18, 20?",
+   "options": [
+    "15",
+    "14",
+    "20",
+    "13.2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 11, 14, 18, 20 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00308",
+   "question": "What is 5 to the power 3?",
+   "options": [
+    "125",
+    "216",
+    "250",
+    "625"
+   ],
+   "answer": 0,
+   "explanation": "5^3 = 125.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00309",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 7 cm and height 7 cm?",
+   "options": [
+    "42 sq cm",
+    "245 sq cm",
+    "84 sq cm",
+    "21 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00310",
+   "question": "What is the distance between the points (6, 9) and (8, 4)?",
+   "options": [
+    "7 units",
+    "5 units",
+    "5.39 units",
+    "2 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (-5)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00311",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.56",
+    "0.42"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00312",
+   "question": "If 5x + 16 = 41, what is the value of x?",
+   "options": [
+    "7",
+    "8.2",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "5x = 41 - 16 = 25, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00313",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "58",
+    "56",
+    "53",
+    "57"
+   ],
+   "answer": 2,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00314",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "5040",
+    "2520",
+    "2523",
+    "2527"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00315",
+   "question": "What is the median of the numbers 7, 11, 11, 16, 18?",
+   "options": [
+    "18",
+    "7",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 7, 11, 11, 16, 18 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00316",
+   "question": "What is 4 to the power 2?",
+   "options": [
+    "32",
+    "16",
+    "64",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00317",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 4 cm and height 3 cm?",
+   "options": [
+    "9 sq cm",
+    "24 sq cm",
+    "12 sq cm",
+    "18 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 3 = 9.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00318",
+   "question": "What is the distance between the points (1, 4) and (9, 5)?",
+   "options": [
+    "8.06 units",
+    "8 units",
+    "9.06 units",
+    "16.12 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((8)^2 + (1)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00319",
+   "question": "If 3x + 13 = 31, what is the value of x?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "10.33"
+   ],
+   "answer": 0,
+   "explanation": "3x = 31 - 13 = 18, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00320",
+   "question": "What is the square of 4?",
+   "options": [
+    "8",
+    "16",
+    "25",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00321",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "55",
+    "58",
+    "53",
+    "57"
+   ],
+   "answer": 2,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00322",
    "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
    "options": [
     "15",
@@ -9314,26 +4844,1346 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00621",
-   "question": "What is the median of the numbers 2, 11, 11, 17, 20?",
+   "id": "mathematics-00323",
+   "question": "What is the median of the numbers 4, 4, 7, 8, 8?",
    "options": [
-    "2",
-    "12",
-    "11",
-    "20"
+    "7",
+    "4",
+    "8",
+    "6.2"
    ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 11, 11, 17, 20 is 11.",
+   "answer": 0,
+   "explanation": "The middle value of 4, 4, 7, 8, 8 is 7.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00622",
+   "id": "mathematics-00324",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "3",
+    "16",
+    "18",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00325",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 4 cm?",
+   "options": [
+    "19 sq cm",
+    "352 sq cm",
+    "38 sq cm",
+    "42 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 4 = 38.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00326",
+   "question": "What is the distance between the points (1, 5) and (8, 3)?",
+   "options": [
+    "7.28 units",
+    "7 units",
+    "9 units",
+    "2 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((7)^2 + (-2)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00327",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.5",
+    "0.55",
+    "0.75"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00328",
+   "question": "If 3x + 18 = 51, what is the value of x?",
+   "options": [
+    "10",
+    "22",
+    "11",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "3x = 51 - 18 = 33, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00329",
+   "question": "What is the square of 8?",
+   "options": [
+    "64",
+    "81",
+    "56",
+    "128"
+   ],
+   "answer": 0,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00330",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "28",
+    "20163",
+    "20168",
+    "20160"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00331",
+   "question": "What is the median of the numbers 4, 5, 7, 9, 18?",
+   "options": [
+    "8",
+    "4",
+    "8.6",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 4, 5, 7, 9, 18 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00332",
+   "question": "What is 10 to the power 4?",
+   "options": [
+    "100000",
+    "14641",
+    "10000",
+    "10010"
+   ],
+   "answer": 2,
+   "explanation": "10^4 = 10000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00333",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 8 cm?",
+   "options": [
+    "52 sq cm",
+    "104 sq cm",
+    "320 sq cm",
+    "26 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00334",
+   "question": "What is the distance between the points (4, 4) and (1, 0)?",
+   "options": [
+    "3 units",
+    "5 units",
+    "10 units",
+    "4 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-3)^2 + (-4)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00335",
+   "question": "If 10x + 8 = 38, what is the value of x?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "3.8"
+   ],
+   "answer": 0,
+   "explanation": "10x = 38 - 8 = 30, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00336",
+   "question": "What is the square of 11?",
+   "options": [
+    "22",
+    "144",
+    "132",
+    "121"
+   ],
+   "answer": 3,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00337",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "30",
+    "29",
+    "33",
+    "35"
+   ],
+   "answer": 1,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00338",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "7",
+    "8",
+    "1",
+    "5040"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 1)! = 7.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00339",
+   "question": "What is the median of the numbers 1, 9, 12, 17, 19?",
+   "options": [
+    "1",
+    "12",
+    "19",
+    "11.6"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 9, 12, 17, 19 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00340",
+   "question": "What is 6 to the power 3?",
+   "options": [
+    "432",
+    "343",
+    "216",
+    "1296"
+   ],
+   "answer": 2,
+   "explanation": "6^3 = 216.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00341",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 3 cm and height 6 cm?",
+   "options": [
+    "162 sq cm",
+    "72 sq cm",
+    "18 sq cm",
+    "36 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 6 = 36.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00342",
+   "question": "What is the distance between the points (3, 6) and (0, 7)?",
+   "options": [
+    "3 units",
+    "3.16 units",
+    "4 units",
+    "6.32 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-3)^2 + (1)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00343",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.6",
+    "1",
+    "0.75"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00344",
+   "question": "If 7x + 16 = 72, what is the value of x?",
+   "options": [
+    "16",
+    "10.29",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "7x = 72 - 16 = 56, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00345",
+   "question": "What is the square of 10?",
+   "options": [
+    "100",
+    "121",
+    "90",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00346",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "15",
+    "16",
+    "12",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "11 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00347",
+   "question": "What is the value of sin 60 degrees?",
+   "options": [
+    "1",
+    "root 3/2",
+    "1/root 2",
+    "1/2"
+   ],
+   "answer": 1,
+   "explanation": "Sin 60 degrees = root 3/2.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00348",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "7",
+    "12",
+    "6",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00349",
+   "question": "What is the median of the numbers 2, 10, 12, 17, 18?",
+   "options": [
+    "13",
+    "18",
+    "12",
+    "11.8"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 10, 12, 17, 18 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00350",
+   "question": "What is 3 to the power 4?",
+   "options": [
+    "81",
+    "84",
+    "243",
+    "27"
+   ],
+   "answer": 0,
+   "explanation": "3^4 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00351",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 3 cm and height 11 cm?",
+   "options": [
+    "33 sq cm",
+    "16.5 sq cm",
+    "99 sq cm",
+    "66 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 11 = 33.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00352",
+   "question": "What is the distance between the points (2, 3) and (2, 6)?",
+   "options": [
+    "0 units",
+    "4 units",
+    "6 units",
+    "3 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((0)^2 + (3)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00353",
+   "question": "If 8x + 18 = 50, what is the value of x?",
+   "options": [
+    "8",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "8x = 50 - 18 = 32, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00354",
+   "question": "What is the square of 11?",
+   "options": [
+    "242",
+    "22",
+    "110",
+    "121"
+   ],
+   "answer": 3,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00355",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "13",
+    "15",
+    "14",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "13 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00356",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "726",
+    "1440",
+    "720",
+    "723"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00357",
+   "question": "What is the median of the numbers 5, 8, 10, 15, 19?",
+   "options": [
+    "5",
+    "11",
+    "10",
+    "11.4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 5, 8, 10, 15, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00358",
+   "question": "What is 10 to the power 2?",
+   "options": [
+    "10",
+    "1000",
+    "100",
+    "121"
+   ],
+   "answer": 2,
+   "explanation": "10^2 = 100.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00359",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 9 cm and height 3 cm?",
+   "options": [
+    "16.5 sq cm",
+    "54 sq cm",
+    "33 sq cm",
+    "8.25 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 3 = 16.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00360",
+   "question": "What is the distance between the points (5, 6) and (2, 6)?",
+   "options": [
+    "3 units",
+    "4 units",
+    "0 units",
+    "6 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-3)^2 + (0)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00361",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.5",
+    "0.25",
+    "0.4"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00362",
+   "question": "If 2x + 19 = 37, what is the value of x?",
+   "options": [
+    "10",
+    "9",
+    "18.5",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "2x = 37 - 19 = 18, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00363",
+   "question": "What is the square of 6?",
+   "options": [
+    "36",
+    "12",
+    "30",
+    "72"
+   ],
+   "answer": 0,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00364",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "24",
+    "27",
+    "23",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00365",
+   "question": "What is the median of the numbers 1, 13, 16, 18, 18?",
+   "options": [
+    "1",
+    "16",
+    "17",
+    "13.2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 13, 16, 18, 18 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00366",
+   "question": "What is 10 to the power 3?",
+   "options": [
+    "2000",
+    "10000",
+    "1331",
+    "1000"
+   ],
+   "answer": 3,
+   "explanation": "10^3 = 1000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00367",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 9 cm and height 11 cm?",
+   "options": [
+    "198 sq cm",
+    "60.5 sq cm",
+    "30.25 sq cm",
+    "71.5 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 11 = 60.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00368",
+   "question": "What is the distance between the points (3, 5) and (6, 5)?",
+   "options": [
+    "3 units",
+    "6 units",
+    "4 units",
+    "0 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((3)^2 + (0)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00369",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.75",
+    "0.25",
+    "0.42"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00370",
+   "question": "If 9x + 14 = 86, what is the value of x?",
+   "options": [
+    "10",
+    "16",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "9x = 86 - 14 = 72, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00371",
+   "question": "What is the square of 3?",
+   "options": [
+    "12",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "3^2 = 9.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00372",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "73",
+    "76",
+    "78",
+    "74"
+   ],
+   "answer": 0,
+   "explanation": "73 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00373",
+   "question": "What is the median of the numbers 3, 3, 5, 13, 18?",
+   "options": [
+    "5",
+    "8.4",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 3, 5, 13, 18 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00374",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 4 cm and height 11 cm?",
+   "options": [
+    "41.25 sq cm",
+    "93.5 sq cm",
+    "82.5 sq cm",
+    "484 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 11 = 82.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00375",
+   "question": "What is the distance between the points (2, 2) and (1, 3)?",
+   "options": [
+    "2.41 units",
+    "2 units",
+    "2.83 units",
+    "1.41 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (1)^2) = 1.41.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00376",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.44",
+    "1",
+    "0.5",
+    "0.75"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00377",
+   "question": "If 6x + 9 = 63, what is the value of x?",
+   "options": [
+    "11",
+    "9",
+    "18",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "6x = 63 - 9 = 54, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00378",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "86",
+    "88",
+    "83",
+    "85"
+   ],
+   "answer": 2,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00379",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "3360",
+    "40320",
+    "6723",
+    "6720"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 8! / (8 - 5)! = 6720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00380",
+   "question": "What is the median of the numbers 3, 5, 6, 7, 19?",
+   "options": [
+    "19",
+    "3",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 5, 6, 7, 19 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00381",
+   "question": "What is 8 to the power 4?",
+   "options": [
+    "512",
+    "32768",
+    "4096",
+    "6561"
+   ],
+   "answer": 2,
+   "explanation": "8^4 = 4096.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00382",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 5 cm and height 4 cm?",
+   "options": [
+    "14 sq cm",
+    "32 sq cm",
+    "180 sq cm",
+    "28 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 4 = 28.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00383",
+   "question": "What is the distance between the points (5, 8) and (1, 8)?",
+   "options": [
+    "5 units",
+    "0 units",
+    "4 units",
+    "8 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-4)^2 + (0)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00384",
+   "question": "If 3x + 5 = 38, what is the value of x?",
+   "options": [
+    "10",
+    "11",
+    "22",
+    "12.67"
+   ],
+   "answer": 1,
+   "explanation": "3x = 38 - 5 = 33, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00385",
+   "question": "What is the square of 12?",
+   "options": [
+    "156",
+    "288",
+    "144",
+    "169"
+   ],
+   "answer": 2,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00386",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "30",
+    "32",
+    "35",
+    "29"
+   ],
+   "answer": 3,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00387",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "20",
+    "21",
+    "2",
+    "40"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 5! / (5 - 2)! = 20.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00388",
+   "question": "What is the median of the numbers 1, 8, 9, 15, 17?",
+   "options": [
+    "1",
+    "9",
+    "17",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 8, 9, 15, 17 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00389",
+   "question": "What is 12 to the power 2?",
+   "options": [
+    "1728",
+    "144",
+    "12",
+    "169"
+   ],
+   "answer": 1,
+   "explanation": "12^2 = 144.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00390",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 8 cm and height 9 cm?",
+   "options": [
+    "24.75 sq cm",
+    "49.5 sq cm",
+    "99 sq cm",
+    "216 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 9 = 49.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00391",
+   "question": "What is the distance between the points (5, 1) and (9, 0)?",
+   "options": [
+    "5 units",
+    "4 units",
+    "4.12 units",
+    "1 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((4)^2 + (-1)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00392",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.4",
+    "0.57",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00393",
+   "question": "If 8x + 1 = 33, what is the value of x?",
+   "options": [
+    "4",
+    "8",
+    "4.13",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "8x = 33 - 1 = 32, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00394",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "32",
+    "35",
+    "34",
+    "31"
+   ],
+   "answer": 3,
+   "explanation": "31 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00395",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 3! / (3 - 1)! = 3.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00396",
+   "question": "What is the median of the numbers 5, 13, 16, 17, 18?",
+   "options": [
+    "13.8",
+    "17",
+    "18",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 5, 13, 16, 17, 18 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00397",
+   "question": "What is 5 to the power 4?",
+   "options": [
+    "125",
+    "630",
+    "1250",
+    "625"
+   ],
+   "answer": 3,
+   "explanation": "5^4 = 625.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00398",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 3 cm and height 9 cm?",
+   "options": [
+    "135 sq cm",
+    "45 sq cm",
+    "18 sq cm",
+    "36 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 9 = 36.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00399",
+   "question": "What is the distance between the points (1, 8) and (5, 5)?",
+   "options": [
+    "3 units",
+    "5 units",
+    "7 units",
+    "4 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((4)^2 + (-3)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00400",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.75",
+    "0.43",
+    "0.55"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00401",
+   "question": "If 3x + 16 = 40, what is the value of x?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "3x = 40 - 16 = 24, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00402",
+   "question": "What is the square of 8?",
+   "options": [
+    "81",
+    "72",
+    "64",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00403",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "83",
+    "86",
+    "88",
+    "84"
+   ],
+   "answer": 0,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00404",
+   "question": "What is the median of the numbers 1, 4, 14, 16, 16?",
+   "options": [
+    "10.2",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 4, 14, 16, 16 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00405",
+   "question": "What is 9 to the power 2?",
+   "options": [
+    "162",
+    "729",
+    "90",
+    "81"
+   ],
+   "answer": 3,
+   "explanation": "9^2 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00406",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 5 cm and height 10 cm?",
+   "options": [
+    "50 sq cm",
+    "40 sq cm",
+    "150 sq cm",
+    "20 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 10 = 40.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00407",
+   "question": "If 5x + 8 = 53, what is the value of x?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "5x = 53 - 8 = 45, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00408",
+   "question": "What is the square of 5?",
+   "options": [
+    "20",
+    "25",
+    "10",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00409",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "72",
+    "74",
+    "67",
+    "68"
+   ],
+   "answer": 2,
+   "explanation": "67 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00410",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "84",
+    "42",
+    "21",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00411",
+   "question": "What is the median of the numbers 6, 10, 13, 15, 19?",
+   "options": [
+    "12.6",
+    "13",
+    "14",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 6, 10, 13, 15, 19 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00412",
    "question": "What is 14 to the power 3?",
    "options": [
-    "5488",
     "38416",
+    "2758",
     "3375",
     "2744"
    ],
@@ -9344,507 +6194,237 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00623",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 3 cm?",
+   "id": "mathematics-00413",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 11 cm?",
    "options": [
-    "9 sq cm",
-    "36 sq cm",
-    "96 sq cm",
-    "18 sq cm"
+    "38.5 sq cm",
+    "132 sq cm",
+    "49.5 sq cm",
+    "77 sq cm"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 3 = 18.",
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 11 = 38.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00624",
-   "question": "What is the distance between the points (6, 6) and (0, 5)?",
+   "id": "mathematics-00414",
+   "question": "What is the distance between the points (0, 3) and (3, 3)?",
    "options": [
-    "7 units",
-    "7.08 units",
-    "6 units",
-    "6.08 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-6)^2 + (-1)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00625",
-   "question": "If 6x + 19 = 91, what is the value of x?",
-   "options": [
-    "12",
-    "15.166666666666666",
-    "11",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "6x = 91 - 19 = 72, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00626",
-   "question": "What is the square of 9?",
-   "options": [
-    "81",
-    "72",
-    "162",
-    "90"
-   ],
-   "answer": 0,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00627",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "24",
-    "35",
-    "847",
-    "840"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 4)! = 840.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00628",
-   "question": "What is the median of the numbers 6, 11, 12, 12, 14?",
-   "options": [
-    "6",
-    "12",
-    "13",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 11, 12, 12, 14 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00629",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "64",
-    "8",
-    "81",
-    "128"
-   ],
-   "answer": 0,
-   "explanation": "8^2 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00630",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 8 cm and height 8 cm?",
-   "options": [
-    "192 sq cm",
-    "44 sq cm",
-    "88 sq cm",
-    "22 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 8 = 44.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00631",
-   "question": "What is the distance between the points (1, 3) and (0, 0)?",
-   "options": [
-    "6.32 units",
     "3 units",
-    "1 units",
-    "3.16 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00632",
-   "question": "If 6x + 16 = 94, what is the value of x?",
-   "options": [
-    "15.666666666666666",
-    "14",
-    "13",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "6x = 94 - 16 = 78, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00633",
-   "question": "What is the square of 12?",
-   "options": [
-    "144",
-    "156",
-    "169",
-    "288"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00634",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "31",
-    "25",
-    "23",
-    "27"
-   ],
-   "answer": 2,
-   "explanation": "23 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00635",
-   "question": "What is the median of the numbers 8, 11, 13, 17, 18?",
-   "options": [
-    "18",
-    "14",
-    "13.4",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 8, 11, 13, 17, 18 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00636",
-   "question": "What is 12 to the power 4?",
-   "options": [
-    "20736",
-    "41472",
-    "248832",
-    "20748"
-   ],
-   "answer": 0,
-   "explanation": "12^4 = 20736.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00637",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 3 cm and height 9 cm?",
-   "options": [
-    "54 sq cm",
-    "11.25 sq cm",
-    "45 sq cm",
-    "22.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 9 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00638",
-   "question": "What is the distance between the points (1, 8) and (3, 6)?",
-   "options": [
-    "3.83 units",
-    "4 units",
-    "5.66 units",
-    "2.83 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((2)^2 + (-2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00639",
-   "question": "If 6x + 19 = 31, what is the value of x?",
-   "options": [
-    "2",
-    "4",
-    "1",
-    "5.166666666666667"
-   ],
-   "answer": 0,
-   "explanation": "6x = 31 - 19 = 12, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00640",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "106",
-    "107",
-    "110",
-    "108"
-   ],
-   "answer": 1,
-   "explanation": "107 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00641",
-   "question": "What is the median of the numbers 3, 7, 7, 13, 20?",
-   "options": [
-    "3",
-    "10",
-    "20",
-    "7"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 7, 7, 13, 20 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00642",
-   "question": "What is 14 to the power 2?",
-   "options": [
-    "392",
-    "2744",
-    "196",
-    "14"
-   ],
-   "answer": 2,
-   "explanation": "14^2 = 196.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00643",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 10 cm and height 2 cm?",
-   "options": [
-    "21 sq cm",
-    "10.5 sq cm",
-    "23 sq cm",
-    "42 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 2 = 21.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00644",
-   "question": "What is the distance between the points (1, 7) and (4, 3)?",
-   "options": [
-    "5 units",
-    "10 units",
+    "0 units",
     "6 units",
-    "7 units"
+    "4 units"
    ],
    "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (-4)^2) = 5.",
+   "explanation": "Distance = sqrt((3)^2 + (0)^2) = 3.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00645",
-   "question": "If 3x + 7 = 43, what is the value of x?",
+   "id": "mathematics-00415",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "14",
-    "12",
-    "24",
-    "11"
-   ],
-   "answer": 1,
-   "explanation": "3x = 43 - 7 = 36, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00646",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "109",
-    "112",
-    "114",
-    "110"
-   ],
-   "answer": 0,
-   "explanation": "109 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00647",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "14",
-    "3.5",
-    "7",
+    "0.25",
+    "0.75",
+    "0.5",
     "1"
    ],
    "answer": 2,
-   "explanation": "nPr = 7! / (7 - 1)! = 7.",
-   "topic": "Permutations",
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00648",
-   "question": "What is the median of the numbers 2, 12, 15, 15, 19?",
+   "id": "mathematics-00416",
+   "question": "If 5x + 17 = 77, what is the value of x?",
    "options": [
-    "12.6",
-    "15",
-    "2",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 12, 15, 15, 19 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00649",
-   "question": "What is 8 to the power 3?",
-   "options": [
-    "729",
-    "520",
-    "64",
-    "512"
-   ],
-   "answer": 3,
-   "explanation": "8^3 = 512.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00650",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 10 cm and height 9 cm?",
-   "options": [
-    "171 sq cm",
-    "810 sq cm",
-    "85.5 sq cm",
-    "42.75 sq cm"
+    "13",
+    "15.4",
+    "12",
+    "11"
    ],
    "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 9 = 85.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00651",
-   "question": "What is the distance between the points (9, 7) and (3, 3)?",
-   "options": [
-    "10 units",
-    "8.21 units",
-    "4 units",
-    "7.21 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-6)^2 + (-4)^2) = 7.21.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00652",
-   "question": "If 4x + 15 = 47, what is the value of x?",
-   "options": [
-    "8",
-    "9",
-    "11.75",
-    "16"
-   ],
-   "answer": 0,
-   "explanation": "4x = 47 - 15 = 32, so x = 8.",
+   "explanation": "5x = 77 - 17 = 60, so x = 12.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00653",
-   "question": "What is the square of 4?",
-   "options": [
-    "12",
-    "16",
-    "25",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00654",
+   "id": "mathematics-00417",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "83",
-    "85",
-    "91",
-    "87"
+    "65",
+    "59",
+    "64",
+    "60"
    ],
-   "answer": 0,
-   "explanation": "83 has no factor other than 1 and itself.",
+   "answer": 1,
+   "explanation": "59 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00655",
-   "question": "What is the median of the numbers 5, 9, 9, 10, 20?",
+   "id": "mathematics-00418",
+   "question": "What is the value of sin 0 degrees?",
    "options": [
-    "9",
-    "20",
-    "10",
-    "5"
+    "root 3/2",
+    "0",
+    "1",
+    "1/2"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 9, 9, 10, 20 is 9.",
+   "answer": 1,
+   "explanation": "Sin 0 degrees = 0.",
+   "topic": "Trigonometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00419",
+   "question": "What is the median of the numbers 4, 9, 10, 14, 15?",
+   "options": [
+    "10.4",
+    "10",
+    "4",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 9, 10, 14, 15 is 10.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00656",
+   "id": "mathematics-00420",
+   "question": "What is 7 to the power 2?",
+   "options": [
+    "49",
+    "56",
+    "98",
+    "343"
+   ],
+   "answer": 0,
+   "explanation": "7^2 = 49.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00421",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 3 cm?",
+   "options": [
+    "13.5 sq cm",
+    "54 sq cm",
+    "231 sq cm",
+    "27 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 3 = 27.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00422",
+   "question": "What is the distance between the points (6, 5) and (5, 0)?",
+   "options": [
+    "6 units",
+    "6.1 units",
+    "1 units",
+    "5.1 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00423",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.53",
+    "1",
+    "0.5",
+    "0.25"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00424",
+   "question": "If 7x + 2 = 72, what is the value of x?",
+   "options": [
+    "9",
+    "20",
+    "10",
+    "10.29"
+   ],
+   "answer": 2,
+   "explanation": "7x = 72 - 2 = 70, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00425",
+   "question": "What is the square of 6?",
+   "options": [
+    "36",
+    "30",
+    "42",
+    "72"
+   ],
+   "answer": 0,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00426",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "49",
+    "45",
+    "43",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "43 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00427",
+   "question": "What is the median of the numbers 1, 1, 7, 19, 19?",
+   "options": [
+    "7",
+    "9.4",
+    "1",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 1, 7, 19, 19 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00428",
    "question": "What is 3 to the power 2?",
    "options": [
     "9",
+    "27",
     "3",
-    "16",
     "12"
    ],
    "answer": 0,
@@ -9854,956 +6434,86 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00657",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 7 cm?",
+   "id": "mathematics-00429",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 4 cm?",
    "options": [
-    "45.5 sq cm",
-    "77 sq cm",
-    "19.25 sq cm",
-    "38.5 sq cm"
+    "13 sq cm",
+    "52 sq cm",
+    "30 sq cm",
+    "26 sq cm"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 7 = 38.5.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 4 = 26.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00658",
-   "question": "What is the distance between the points (5, 0) and (2, 3)?",
-   "options": [
-    "5.24 units",
-    "6 units",
-    "4.24 units",
-    "8.49 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (3)^2) = 4.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00659",
-   "question": "If 2x + 11 = 15, what is the value of x?",
-   "options": [
-    "4",
-    "3",
-    "2",
-    "7.5"
-   ],
-   "answer": 2,
-   "explanation": "2x = 15 - 11 = 4, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00660",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "8",
-    "1",
-    "4",
-    "24"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 4! / (4 - 1)! = 4.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00661",
-   "question": "What is the median of the numbers 2, 3, 5, 12, 18?",
-   "options": [
-    "2",
-    "8",
-    "5",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 3, 5, 12, 18 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00662",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "1728",
-    "12",
-    "144",
-    "288"
-   ],
-   "answer": 2,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00663",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 9 cm and height 11 cm?",
-   "options": [
-    "88 sq cm",
-    "176 sq cm",
-    "99 sq cm",
-    "693 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 11 = 88.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00664",
-   "question": "What is the distance between the points (8, 4) and (2, 6)?",
+   "id": "mathematics-00430",
+   "question": "What is the distance between the points (7, 5) and (9, 8)?",
    "options": [
     "2 units",
-    "12.65 units",
-    "6.32 units",
-    "8 units"
+    "4.61 units",
+    "3.61 units",
+    "5 units"
    ],
    "answer": 2,
-   "explanation": "Distance = sqrt((-6)^2 + (2)^2) = 6.32.",
+   "explanation": "Distance = sqrt((2)^2 + (3)^2) = 3.61.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00665",
-   "question": "If 2x + 15 = 41, what is the value of x?",
+   "id": "mathematics-00431",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "12",
-    "20.5",
-    "13",
-    "26"
-   ],
-   "answer": 2,
-   "explanation": "2x = 41 - 15 = 26, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00666",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "16",
-    "11",
-    "14",
-    "12"
+    "0.75",
+    "0.5",
+    "0.25",
+    "0.56"
    ],
    "answer": 1,
-   "explanation": "11 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00667",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "120",
-    "10",
-    "60",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 5! / (5 - 3)! = 60.",
-   "topic": "Permutations",
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00668",
-   "question": "What is the median of the numbers 10, 13, 14, 17, 20?",
+   "id": "mathematics-00432",
+   "question": "If 5x + 6 = 36, what is the value of x?",
    "options": [
-    "10",
-    "14",
-    "20",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 10, 13, 14, 17, 20 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00669",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 5 cm and height 2 cm?",
-   "options": [
-    "4.5 sq cm",
-    "18 sq cm",
-    "11 sq cm",
-    "9 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 2 = 9.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00670",
-   "question": "What is the distance between the points (4, 9) and (0, 7)?",
-   "options": [
-    "2 units",
-    "4.47 units",
-    "8.94 units",
-    "5.47 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-4)^2 + (-2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00671",
-   "question": "If 6x + 14 = 68, what is the value of x?",
-   "options": [
-    "11.333333333333334",
-    "11",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "6x = 68 - 14 = 54, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00672",
-   "question": "What is the square of 5?",
-   "options": [
-    "30",
-    "25",
-    "20",
-    "36"
-   ],
-   "answer": 1,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00673",
-   "question": "What is the median of the numbers 1, 1, 10, 14, 20?",
-   "options": [
-    "10",
-    "9.2",
-    "11",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 1, 10, 14, 20 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00674",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 7 cm?",
-   "options": [
-    "63 sq cm",
-    "56 sq cm",
-    "28 sq cm",
-    "112 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00675",
-   "question": "What is the distance between the points (1, 3) and (0, 1)?",
-   "options": [
-    "2.24 units",
-    "3.24 units",
-    "4.47 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00676",
-   "question": "If 6x + 5 = 71, what is the value of x?",
-   "options": [
-    "11.833333333333334",
-    "11",
-    "22",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "6x = 71 - 5 = 66, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00677",
-   "question": "What is the median of the numbers 7, 7, 15, 16, 20?",
-   "options": [
-    "7",
-    "16",
-    "15",
-    "13"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 7, 7, 15, 16, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00678",
-   "question": "What is 5 to the power 4?",
-   "options": [
-    "625",
-    "125",
-    "1250",
-    "3125"
-   ],
-   "answer": 0,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00679",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 7 cm?",
-   "options": [
-    "252 sq cm",
-    "52.5 sq cm",
-    "45.5 sq cm",
-    "22.75 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00680",
-   "question": "If 5x + 0 = 20, what is the value of x?",
-   "options": [
-    "8",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "5x = 20 - 0 = 20, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00681",
-   "question": "What is the median of the numbers 8, 12, 15, 17, 20?",
-   "options": [
-    "15",
-    "14.4",
-    "20",
-    "16"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 12, 15, 17, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00682",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 3 cm?",
-   "options": [
-    "22.5 sq cm",
-    "162 sq cm",
-    "45 sq cm",
-    "11.25 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00683",
-   "question": "What is the distance between the points (7, 4) and (3, 9)?",
-   "options": [
-    "12.81 units",
-    "5 units",
-    "6.4 units",
-    "4 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (5)^2) = 6.4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00684",
-   "question": "If 10x + 0 = 90, what is the value of x?",
-   "options": [
-    "8",
-    "11",
-    "10",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "10x = 90 - 0 = 90, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00685",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
-   "options": [
-    "4",
-    "8",
-    "2",
-    "24"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 4! / (4 - 1)! = 4.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00686",
-   "question": "What is the median of the numbers 1, 3, 5, 16, 19?",
-   "options": [
-    "19",
     "6",
-    "8.8",
+    "8",
+    "7",
     "5"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 3, 5, 16, 19 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00687",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 2 cm?",
-   "options": [
-    "8 sq cm",
-    "18 sq cm",
-    "120 sq cm",
-    "16 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 2 = 16.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00688",
-   "question": "What is the distance between the points (6, 1) and (0, 6)?",
-   "options": [
-    "7.81 units",
-    "8.81 units",
-    "6 units",
-    "15.62 units"
-   ],
    "answer": 0,
-   "explanation": "Distance = sqrt((-6)^2 + (5)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00689",
-   "question": "If 8x + 13 = 109, what is the value of x?",
-   "options": [
-    "13.625",
-    "13",
-    "12",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "8x = 109 - 13 = 96, so x = 12.",
+   "explanation": "5x = 36 - 6 = 30, so x = 6.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00690",
-   "question": "What is the square of 5?",
+   "id": "mathematics-00433",
+   "question": "What is the square of 9?",
    "options": [
-    "10",
-    "50",
-    "25",
-    "30"
+    "90",
+    "81",
+    "162",
+    "100"
    ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
+   "answer": 1,
+   "explanation": "9^2 = 81.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00691",
-   "question": "What is the median of the numbers 5, 7, 12, 16, 16?",
-   "options": [
-    "13",
-    "12",
-    "11.2",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 5, 7, 12, 16, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00692",
-   "question": "What is 4 to the power 3?",
-   "options": [
-    "64",
-    "16",
-    "256",
-    "68"
-   ],
-   "answer": 0,
-   "explanation": "4^3 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00693",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 4 cm and height 5 cm?",
-   "options": [
-    "35 sq cm",
-    "60 sq cm",
-    "17.5 sq cm",
-    "22.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 5 = 17.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00694",
-   "question": "What is the distance between the points (5, 3) and (5, 1)?",
-   "options": [
-    "0 units",
-    "2 units",
-    "4 units",
-    "3 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((0)^2 + (-2)^2) = 2.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00695",
-   "question": "If 8x + 0 = 40, what is the value of x?",
-   "options": [
-    "10",
-    "5",
-    "6",
-    "4"
-   ],
-   "answer": 1,
-   "explanation": "8x = 40 - 0 = 40, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00696",
-   "question": "What is the square of 6?",
-   "options": [
-    "42",
-    "36",
-    "72",
-    "49"
-   ],
-   "answer": 1,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00697",
+   "id": "mathematics-00434",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "105",
-    "97",
-    "99",
-    "103"
-   ],
-   "answer": 1,
-   "explanation": "97 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00698",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "7",
-    "5040",
-    "720",
-    "2520"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00699",
-   "question": "What is the median of the numbers 6, 9, 10, 13, 18?",
-   "options": [
-    "6",
-    "18",
-    "11.2",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 6, 9, 10, 13, 18 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00700",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 10 cm and height 11 cm?",
-   "options": [
-    "1210 sq cm",
-    "231 sq cm",
-    "115.5 sq cm",
-    "126.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 11 = 115.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00701",
-   "question": "What is the distance between the points (3, 6) and (4, 5)?",
-   "options": [
-    "1 units",
-    "2.83 units",
-    "1.41 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00702",
-   "question": "If 3x + 7 = 40, what is the value of x?",
-   "options": [
-    "11",
-    "12",
-    "22",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "3x = 40 - 7 = 33, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00703",
-   "question": "What is the square of 5?",
-   "options": [
-    "25",
-    "50",
-    "10",
-    "20"
-   ],
-   "answer": 0,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00704",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "19",
-    "15",
-    "13",
-    "21"
-   ],
-   "answer": 2,
-   "explanation": "13 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00705",
-   "question": "What is the median of the numbers 5, 10, 11, 16, 17?",
-   "options": [
-    "17",
-    "5",
-    "11",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 5, 10, 11, 16, 17 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00706",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "5",
-    "30",
-    "50",
-    "25"
-   ],
-   "answer": 3,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00707",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 2 cm and height 9 cm?",
-   "options": [
-    "24.75 sq cm",
-    "49.5 sq cm",
-    "162 sq cm",
-    "99 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 9 = 49.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00708",
-   "question": "What is the distance between the points (0, 9) and (6, 7)?",
-   "options": [
-    "7.32 units",
-    "8 units",
-    "6.32 units",
-    "12.65 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((6)^2 + (-2)^2) = 6.32.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00709",
-   "question": "If 6x + 5 = 83, what is the value of x?",
-   "options": [
-    "12",
-    "15",
-    "13",
-    "14"
-   ],
-   "answer": 2,
-   "explanation": "6x = 83 - 5 = 78, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00710",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "10080",
-    "720",
-    "28",
-    "20160"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00711",
-   "question": "What is the median of the numbers 7, 8, 12, 13, 16?",
-   "options": [
-    "16",
-    "12",
-    "13",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 7, 8, 12, 13, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00712",
-   "question": "What is 6 to the power 2?",
-   "options": [
-    "216",
-    "6",
-    "36",
-    "42"
-   ],
-   "answer": 2,
-   "explanation": "6^2 = 36.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00713",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 2 cm?",
-   "options": [
-    "48 sq cm",
-    "10 sq cm",
-    "5 sq cm",
-    "12 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 2 = 10.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00714",
-   "question": "What is the distance between the points (1, 6) and (9, 5)?",
-   "options": [
-    "9 units",
-    "16.12 units",
-    "8.06 units",
-    "9.06 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((8)^2 + (-1)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00715",
-   "question": "If 6x + 4 = 76, what is the value of x?",
-   "options": [
-    "24",
-    "14",
-    "12",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "6x = 76 - 4 = 72, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00716",
-   "question": "What is the median of the numbers 5, 8, 11, 12, 18?",
-   "options": [
-    "18",
-    "10.8",
-    "11",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 5, 8, 11, 12, 18 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00717",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 11 cm and height 9 cm?",
-   "options": [
-    "85.5 sq cm",
-    "76.5 sq cm",
-    "594 sq cm",
-    "153 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 9 = 76.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00718",
-   "question": "What is the distance between the points (7, 7) and (6, 8)?",
-   "options": [
-    "1 units",
-    "1.41 units",
-    "2.83 units",
-    "2.41 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00719",
-   "question": "If 6x + 16 = 70, what is the value of x?",
-   "options": [
-    "9",
-    "11",
-    "8",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "6x = 70 - 16 = 54, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00720",
-   "question": "Which of the following numbers is prime?",
-   "options": [
+    "55",
     "54",
-    "52",
     "56",
     "53"
    ],
@@ -10814,236 +6524,191 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00721",
-   "question": "What is the median of the numbers 1, 11, 14, 15, 20?",
+   "id": "mathematics-00435",
+   "question": "What is the median of the numbers 3, 9, 10, 13, 17?",
    "options": [
-    "1",
-    "14",
-    "15",
-    "12.2"
+    "10.4",
+    "17",
+    "11",
+    "10"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 11, 14, 15, 20 is 14.",
+   "answer": 3,
+   "explanation": "The middle value of 3, 9, 10, 13, 17 is 10.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00722",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 9 cm and height 4 cm?",
+   "id": "mathematics-00436",
+   "question": "What is 14 to the power 3?",
    "options": [
-    "36 sq cm",
-    "72 sq cm",
-    "40 sq cm",
-    "18 sq cm"
+    "2744",
+    "3375",
+    "5488",
+    "196"
    ],
    "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00723",
-   "question": "What is the distance between the points (6, 2) and (9, 3)?",
-   "options": [
-    "3.16 units",
-    "1 units",
-    "4 units",
-    "4.16 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00724",
-   "question": "If 10x + 0 = 40, what is the value of x?",
-   "options": [
-    "8",
-    "6",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "10x = 40 - 0 = 40, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00725",
-   "question": "What is the median of the numbers 6, 12, 12, 15, 19?",
-   "options": [
-    "19",
-    "12",
-    "13",
-    "12.8"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 12, 12, 15, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00726",
-   "question": "What is 10 to the power 3?",
-   "options": [
-    "10000",
-    "100",
-    "1010",
-    "1000"
-   ],
-   "answer": 3,
-   "explanation": "10^3 = 1000.",
+   "explanation": "14^3 = 2744.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00727",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 9 cm and height 6 cm?",
+   "id": "mathematics-00437",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 8 cm and height 11 cm?",
    "options": [
-    "120 sq cm",
-    "60 sq cm",
-    "594 sq cm",
-    "66 sq cm"
+    "165 sq cm",
+    "93.5 sq cm",
+    "41.25 sq cm",
+    "82.5 sq cm"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 6 = 60.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 11 = 82.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00728",
-   "question": "What is the distance between the points (1, 2) and (9, 3)?",
+   "id": "mathematics-00438",
+   "question": "What is the distance between the points (7, 8) and (5, 2)?",
    "options": [
-    "8.06 units",
-    "9.06 units",
-    "16.12 units",
-    "9 units"
+    "6.32 units",
+    "7.32 units",
+    "2 units",
+    "6 units"
    ],
    "answer": 0,
-   "explanation": "Distance = sqrt((8)^2 + (1)^2) = 8.06.",
+   "explanation": "Distance = sqrt((-2)^2 + (-6)^2) = 6.32.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00729",
-   "question": "If 7x + 1 = 43, what is the value of x?",
+   "id": "mathematics-00439",
+   "question": "If 9x + 7 = 106, what is the value of x?",
    "options": [
-    "5",
-    "8",
-    "7",
-    "6"
+    "11",
+    "11.78",
+    "12",
+    "10"
    ],
-   "answer": 3,
-   "explanation": "7x = 43 - 1 = 42, so x = 6.",
+   "answer": 0,
+   "explanation": "9x = 106 - 7 = 99, so x = 11.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00730",
-   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
+   "id": "mathematics-00440",
+   "question": "What is the square of 10?",
    "options": [
-    "362880",
-    "9",
-    "362889",
-    "40320"
+    "121",
+    "100",
+    "110",
+    "20"
    ],
-   "answer": 0,
-   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "answer": 1,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00441",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "3025",
+    "3027",
+    "3024",
+    "6048"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00731",
-   "question": "What is the median of the numbers 1, 1, 4, 17, 20?",
+   "id": "mathematics-00442",
+   "question": "What is the median of the numbers 2, 8, 11, 15, 18?",
    "options": [
-    "1",
-    "4",
-    "20",
-    "5"
+    "11",
+    "10.8",
+    "2",
+    "18"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 1, 4, 17, 20 is 4.",
+   "answer": 0,
+   "explanation": "The middle value of 2, 8, 11, 15, 18 is 11.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00732",
-   "question": "What is 13 to the power 3?",
+   "id": "mathematics-00443",
+   "question": "What is 9 to the power 4?",
    "options": [
-    "169",
-    "2210",
-    "4394",
-    "2197"
+    "13122",
+    "6570",
+    "729",
+    "6561"
    ],
    "answer": 3,
-   "explanation": "13^3 = 2197.",
+   "explanation": "9^4 = 6561.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00733",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 9 cm and height 8 cm?",
+   "id": "mathematics-00444",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 4 cm?",
    "options": [
-    "80 sq cm",
-    "160 sq cm",
-    "88 sq cm",
-    "792 sq cm"
+    "16 sq cm",
+    "36 sq cm",
+    "220 sq cm",
+    "32 sq cm"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 8 = 80.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 4 = 32.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00734",
-   "question": "What is the distance between the points (1, 1) and (4, 2)?",
+   "id": "mathematics-00445",
+   "question": "What is the distance between the points (8, 8) and (9, 2)?",
    "options": [
-    "3.16 units",
     "1 units",
-    "6.32 units",
-    "3 units"
+    "7.08 units",
+    "6.08 units",
+    "6 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (1)^2) = 3.16.",
+   "answer": 2,
+   "explanation": "Distance = sqrt((1)^2 + (-6)^2) = 6.08.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00735",
-   "question": "If 10x + 1 = 131, what is the value of x?",
+   "id": "mathematics-00446",
+   "question": "If 6x + 6 = 72, what is the value of x?",
    "options": [
+    "11",
     "13",
     "12",
-    "26",
-    "15"
+    "10"
    ],
    "answer": 0,
-   "explanation": "10x = 131 - 1 = 130, so x = 13.",
+   "explanation": "6x = 72 - 6 = 66, so x = 11.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00736",
+   "id": "mathematics-00447",
    "question": "What is the square of 11?",
    "options": [
-    "144",
     "22",
+    "132",
     "242",
     "121"
    ],
@@ -11054,537 +6719,177 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00737",
+   "id": "mathematics-00448",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "89",
-    "94",
-    "90",
-    "92"
+    "108",
+    "107",
+    "111",
+    "110"
    ],
-   "answer": 0,
-   "explanation": "89 has no factor other than 1 and itself.",
+   "answer": 1,
+   "explanation": "107 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00738",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "id": "mathematics-00449",
+   "question": "What is the median of the numbers 1, 12, 13, 13, 17?",
    "options": [
-    "720",
-    "6",
-    "360",
-    "120"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 5)! = 720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00739",
-   "question": "What is the median of the numbers 2, 6, 14, 19, 20?",
-   "options": [
-    "15",
-    "2",
-    "14",
-    "12.2"
+    "17",
+    "1",
+    "13",
+    "11.2"
    ],
    "answer": 2,
-   "explanation": "The middle value of 2, 6, 14, 19, 20 is 14.",
+   "explanation": "The middle value of 1, 12, 13, 13, 17 is 13.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00740",
-   "question": "What is 6 to the power 3?",
+   "id": "mathematics-00450",
+   "question": "What is 7 to the power 3?",
    "options": [
-    "216",
-    "36",
-    "222",
-    "343"
+    "512",
+    "49",
+    "343",
+    "350"
    ],
-   "answer": 0,
-   "explanation": "6^3 = 216.",
+   "answer": 2,
+   "explanation": "7^3 = 343.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00741",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 7 cm?",
+   "id": "mathematics-00451",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 5 cm and height 9 cm?",
    "options": [
-    "420 sq cm",
-    "63 sq cm",
-    "56 sq cm",
-    "112 sq cm"
+    "90 sq cm",
+    "225 sq cm",
+    "45 sq cm",
+    "22.5 sq cm"
    ],
    "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00742",
-   "question": "What is the distance between the points (3, 4) and (8, 0)?",
+   "id": "mathematics-00452",
+   "question": "What is the distance between the points (6, 0) and (4, 7)?",
    "options": [
-    "5 units",
-    "4 units",
-    "9 units",
-    "6.4 units"
+    "8.28 units",
+    "14.56 units",
+    "7 units",
+    "7.28 units"
    ],
    "answer": 3,
-   "explanation": "Distance = sqrt((5)^2 + (-4)^2) = 6.4.",
+   "explanation": "Distance = sqrt((-2)^2 + (7)^2) = 7.28.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00743",
-   "question": "If 9x + 19 = 46, what is the value of x?",
+   "id": "mathematics-00453",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "5",
-    "3",
-    "4",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "9x = 46 - 19 = 27, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00744",
-   "question": "What is the median of the numbers 1, 2, 6, 14, 18?",
-   "options": [
-    "7",
-    "1",
-    "6",
-    "8.2"
+    "0.75",
+    "0.4",
+    "0.5",
+    "1"
    ],
    "answer": 2,
-   "explanation": "The middle value of 1, 2, 6, 14, 18 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00745",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 5 cm and height 2 cm?",
-   "options": [
-    "30 sq cm",
-    "17 sq cm",
-    "7.5 sq cm",
-    "15 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 2 = 15.",
-   "topic": "Mensuration",
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00746",
-   "question": "What is the distance between the points (7, 3) and (5, 1)?",
-   "options": [
-    "2 units",
-    "4 units",
-    "2.83 units",
-    "5.66 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (-2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00747",
-   "question": "If 3x + 2 = 20, what is the value of x?",
-   "options": [
-    "5",
-    "6",
-    "8",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "3x = 20 - 2 = 18, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00748",
-   "question": "What is the median of the numbers 2, 8, 9, 10, 10?",
+   "id": "mathematics-00454",
+   "question": "If 10x + 19 = 109, what is the value of x?",
    "options": [
     "10",
-    "2",
     "9",
-    "7.8"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 8, 9, 10, 10 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00749",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "6570",
-    "59049",
-    "6561",
-    "13122"
-   ],
-   "answer": 2,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00750",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 8 cm and height 2 cm?",
-   "options": [
-    "20 sq cm",
-    "10 sq cm",
-    "32 sq cm",
-    "12 sq cm"
+    "18",
+    "8"
    ],
    "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 2 = 10.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00751",
-   "question": "What is the distance between the points (1, 8) and (2, 9)?",
-   "options": [
-    "2.83 units",
-    "2.41 units",
-    "1.41 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00752",
-   "question": "If 3x + 5 = 23, what is the value of x?",
-   "options": [
-    "12",
-    "5",
-    "7.666666666666667",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "3x = 23 - 5 = 18, so x = 6.",
+   "explanation": "10x = 109 - 19 = 90, so x = 9.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00753",
-   "question": "What is the square of 5?",
+   "id": "mathematics-00455",
+   "question": "What is the square of 8?",
    "options": [
-    "50",
-    "36",
-    "25",
-    "20"
+    "64",
+    "128",
+    "72",
+    "16"
    ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
+   "answer": 0,
+   "explanation": "8^2 = 64.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00754",
-   "question": "What is the median of the numbers 2, 5, 9, 14, 15?",
-   "options": [
-    "10",
-    "2",
-    "9",
-    "15"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 5, 9, 14, 15 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00755",
-   "question": "What is 5 to the power 4?",
-   "options": [
-    "125",
-    "1250",
-    "625",
-    "630"
-   ],
-   "answer": 2,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00756",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 7 cm and height 4 cm?",
-   "options": [
-    "20 sq cm",
-    "40 sq cm",
-    "10 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 4 = 20.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00757",
-   "question": "What is the distance between the points (0, 7) and (3, 3)?",
-   "options": [
-    "5 units",
-    "10 units",
-    "3 units",
-    "7 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (-4)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00758",
-   "question": "If 8x + 0 = 80, what is the value of x?",
-   "options": [
-    "20",
-    "11",
-    "10",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "8x = 80 - 0 = 80, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00759",
-   "question": "What is the median of the numbers 7, 12, 14, 16, 18?",
-   "options": [
-    "18",
-    "13.4",
-    "14",
-    "15"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 7, 12, 14, 16, 18 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00760",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "1000",
-    "81",
-    "738",
-    "729"
-   ],
-   "answer": 3,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00761",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 6 cm?",
-   "options": [
-    "33 sq cm",
-    "27 sq cm",
-    "120 sq cm",
-    "54 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 6 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00762",
-   "question": "What is the distance between the points (3, 9) and (2, 1)?",
-   "options": [
-    "8 units",
-    "9.06 units",
-    "1 units",
-    "8.06 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-8)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00763",
-   "question": "If 9x + 6 = 105, what is the value of x?",
-   "options": [
-    "10",
-    "22",
-    "13",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "9x = 105 - 6 = 99, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00764",
+   "id": "mathematics-00456",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "120",
-    "122",
-    "127",
-    "118"
+    "68",
+    "72",
+    "70",
+    "67"
    ],
-   "answer": 2,
-   "explanation": "127 has no factor other than 1 and itself.",
+   "answer": 3,
+   "explanation": "67 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00765",
-   "question": "What is the median of the numbers 1, 6, 9, 10, 11?",
-   "options": [
-    "9",
-    "1",
-    "11",
-    "7.4"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 6, 9, 10, 11 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00766",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "125",
-    "50",
-    "5",
-    "25"
-   ],
-   "answer": 3,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00767",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 2 cm?",
-   "options": [
-    "18 sq cm",
-    "9 sq cm",
-    "36 sq cm",
-    "154 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 2 = 18.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00768",
-   "question": "What is the distance between the points (0, 2) and (9, 7)?",
-   "options": [
-    "20.59 units",
-    "10.3 units",
-    "5 units",
-    "9 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((9)^2 + (5)^2) = 10.3.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00769",
-   "question": "If 9x + 2 = 65, what is the value of x?",
-   "options": [
-    "8",
-    "7",
-    "9",
-    "7.222222222222222"
-   ],
-   "answer": 1,
-   "explanation": "9x = 65 - 2 = 63, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00770",
+   "id": "mathematics-00457",
    "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
    "options": [
+    "23",
+    "120",
     "20",
-    "2",
-    "10",
-    "120"
+    "25"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "nPr = 5! / (5 - 2)! = 20.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00771",
-   "question": "What is the median of the numbers 15, 15, 15, 18, 18?",
+   "id": "mathematics-00458",
+   "question": "What is the median of the numbers 10, 10, 14, 16, 20?",
    "options": [
-    "16.2",
-    "18",
-    "16",
-    "15"
+    "10",
+    "15",
+    "14",
+    "20"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 15, 15, 15, 18, 18 is 15.",
+   "answer": 2,
+   "explanation": "The middle value of 10, 10, 14, 16, 20 is 14.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00772",
+   "id": "mathematics-00459",
    "question": "What is 12 to the power 4?",
    "options": [
-    "248832",
-    "1728",
     "28561",
+    "41472",
+    "248832",
     "20736"
    ],
    "answer": 3,
@@ -11594,71 +6899,671 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00773",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 9 cm?",
+   "id": "mathematics-00460",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 2 cm?",
    "options": [
-    "29.25 sq cm",
-    "360 sq cm",
-    "117 sq cm",
-    "58.5 sq cm"
+    "6.5 sq cm",
+    "72 sq cm",
+    "13 sq cm",
+    "26 sq cm"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 9 = 58.5.",
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00774",
-   "question": "What is the distance between the points (3, 6) and (3, 9)?",
+   "id": "mathematics-00461",
+   "question": "What is the distance between the points (4, 9) and (6, 1)?",
    "options": [
-    "0 units",
-    "3 units",
-    "4 units",
-    "6 units"
+    "10 units",
+    "8 units",
+    "8.25 units",
+    "9.25 units"
    ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((0)^2 + (3)^2) = 3.",
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (-8)^2) = 8.25.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00775",
-   "question": "If 2x + 13 = 31, what is the value of x?",
+   "id": "mathematics-00462",
+   "question": "If 5x + 8 = 23, what is the value of x?",
    "options": [
-    "8",
-    "15.5",
-    "9",
-    "18"
+    "5",
+    "6",
+    "3",
+    "2"
    ],
    "answer": 2,
-   "explanation": "2x = 31 - 13 = 18, so x = 9.",
+   "explanation": "5x = 23 - 8 = 15, so x = 3.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00776",
-   "question": "What is the median of the numbers 2, 3, 5, 16, 17?",
+   "id": "mathematics-00463",
+   "question": "What is the square of 10?",
+   "options": [
+    "200",
+    "121",
+    "100",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00464",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "79",
+    "80",
+    "84",
+    "85"
+   ],
+   "answer": 0,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00465",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "6",
+    "362880",
+    "504",
+    "252"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 3)! = 504.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00466",
+   "question": "What is the median of the numbers 2, 4, 10, 12, 15?",
    "options": [
     "8.6",
-    "5",
-    "6",
-    "2"
+    "15",
+    "2",
+    "10"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 3, 5, 16, 17 is 5.",
+   "answer": 3,
+   "explanation": "The middle value of 2, 4, 10, 12, 15 is 10.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00777",
+   "id": "mathematics-00467",
+   "question": "What is 14 to the power 2?",
+   "options": [
+    "392",
+    "196",
+    "2744",
+    "210"
+   ],
+   "answer": 1,
+   "explanation": "14^2 = 196.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00468",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 2 cm and height 11 cm?",
+   "options": [
+    "55 sq cm",
+    "27.5 sq cm",
+    "13.75 sq cm",
+    "38.5 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 11 = 27.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00469",
+   "question": "What is the distance between the points (0, 1) and (2, 4)?",
+   "options": [
+    "2 units",
+    "4.61 units",
+    "3.61 units",
+    "5 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (3)^2) = 3.61.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00470",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "1",
+    "0.53",
+    "0.75"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00471",
+   "question": "If 2x + 5 = 9, what is the value of x?",
+   "options": [
+    "1",
+    "4.5",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "2x = 9 - 5 = 4, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00472",
+   "question": "What is the square of 4?",
+   "options": [
+    "32",
+    "12",
+    "16",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00473",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "81",
+    "84",
+    "80",
+    "79"
+   ],
+   "answer": 3,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00474",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "144",
+    "72",
+    "73",
+    "362880"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 2)! = 72.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00475",
+   "question": "What is the median of the numbers 1, 5, 7, 13, 15?",
+   "options": [
+    "8",
+    "15",
+    "1",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 5, 7, 13, 15 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00476",
+   "question": "What is 7 to the power 2?",
+   "options": [
+    "64",
+    "49",
+    "56",
+    "98"
+   ],
+   "answer": 1,
+   "explanation": "7^2 = 49.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00477",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 10 cm and height 11 cm?",
+   "options": [
+    "165 sq cm",
+    "41.25 sq cm",
+    "550 sq cm",
+    "82.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 11 = 82.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00478",
+   "question": "What is the distance between the points (5, 6) and (6, 0)?",
+   "options": [
+    "6.08 units",
+    "12.17 units",
+    "7 units",
+    "6 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((1)^2 + (-6)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00479",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00480",
+   "question": "If 9x + 10 = 37, what is the value of x?",
+   "options": [
+    "2",
+    "4.11",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "9x = 37 - 10 = 27, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00481",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "32",
+    "29",
+    "34",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00482",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "40323",
+    "8",
+    "20160",
+    "40320"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00483",
+   "question": "What is the median of the numbers 4, 8, 11, 12, 16?",
+   "options": [
+    "4",
+    "11",
+    "12",
+    "10.2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 8, 11, 12, 16 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00484",
+   "question": "What is 4 to the power 3?",
+   "options": [
+    "64",
+    "256",
+    "125",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "4^3 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00485",
+   "question": "What is the distance between the points (6, 9) and (8, 9)?",
+   "options": [
+    "2 units",
+    "0 units",
+    "4 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((2)^2 + (0)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00486",
+   "question": "If 8x + 5 = 77, what is the value of x?",
+   "options": [
+    "10",
+    "9.63",
+    "11",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "8x = 77 - 5 = 72, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00487",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "102",
+    "98",
+    "97",
+    "104"
+   ],
+   "answer": 2,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00488",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "23",
+    "40",
+    "25",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 5! / (5 - 2)! = 20.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00489",
+   "question": "What is the median of the numbers 1, 5, 6, 12, 19?",
+   "options": [
+    "6",
+    "8.6",
+    "7",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 5, 6, 12, 19 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00490",
+   "question": "What is 5 to the power 4?",
+   "options": [
+    "630",
+    "1296",
+    "125",
+    "625"
+   ],
+   "answer": 3,
+   "explanation": "5^4 = 625.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00491",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 9 cm?",
+   "options": [
+    "31.5 sq cm",
+    "63 sq cm",
+    "72 sq cm",
+    "297 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 9 = 63.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00492",
+   "question": "What is the distance between the points (4, 0) and (8, 0)?",
+   "options": [
+    "8 units",
+    "0 units",
+    "4 units",
+    "5 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((4)^2 + (0)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00493",
+   "question": "If 7x + 1 = 71, what is the value of x?",
+   "options": [
+    "10",
+    "12",
+    "20",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "7x = 71 - 1 = 70, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00494",
+   "question": "What is the square of 8?",
+   "options": [
+    "64",
+    "128",
+    "72",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00495",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "672",
+    "339",
+    "336",
+    "40320"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00496",
+   "question": "What is the median of the numbers 6, 10, 10, 14, 19?",
+   "options": [
+    "10",
+    "11.8",
+    "19",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 6, 10, 10, 14, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00497",
+   "question": "What is 7 to the power 4?",
+   "options": [
+    "2401",
+    "343",
+    "16807",
+    "4096"
+   ],
+   "answer": 0,
+   "explanation": "7^4 = 2401.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00498",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 8 cm and height 11 cm?",
+   "options": [
+    "33 sq cm",
+    "66 sq cm",
+    "77 sq cm",
+    "132 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 11 = 66.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00499",
+   "question": "What is the distance between the points (1, 3) and (6, 1)?",
+   "options": [
+    "5.39 units",
+    "5 units",
+    "2 units",
+    "6.39 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((5)^2 + (-2)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00500",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.5",
+    "0.38",
+    "0.6"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00501",
+   "question": "If 9x + 12 = 84, what is the value of x?",
+   "options": [
+    "7",
+    "10",
+    "8",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "9x = 84 - 12 = 72, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00502",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "23",
+    "24",
+    "27",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00503",
+   "question": "What is the median of the numbers 1, 10, 11, 14, 17?",
+   "options": [
+    "17",
+    "1",
+    "11",
+    "10.6"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 10, 11, 14, 17 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00504",
    "question": "What is 10 to the power 4?",
    "options": [
-    "14641",
     "10010",
+    "20000",
     "10000",
     "1000"
    ],
@@ -11669,73 +7574,418 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00778",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 7 cm and height 2 cm?",
+   "id": "mathematics-00505",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 4 cm and height 10 cm?",
    "options": [
-    "42 sq cm",
-    "12 sq cm",
-    "20 sq cm",
-    "10 sq cm"
+    "150 sq cm",
+    "75 sq cm",
+    "37.5 sq cm",
+    "85 sq cm"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 2 = 10.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 10 = 75.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00779",
-   "question": "What is the distance between the points (0, 7) and (9, 7)?",
+   "id": "mathematics-00506",
+   "question": "What is the distance between the points (6, 8) and (8, 0)?",
    "options": [
-    "18 units",
-    "0 units",
-    "10 units",
-    "9 units"
+    "9.25 units",
+    "8 units",
+    "2 units",
+    "8.25 units"
    ],
    "answer": 3,
-   "explanation": "Distance = sqrt((9)^2 + (0)^2) = 9.",
+   "explanation": "Distance = sqrt((2)^2 + (-8)^2) = 8.25.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00780",
-   "question": "If 5x + 4 = 19, what is the value of x?",
+   "id": "mathematics-00507",
+   "question": "If 9x + 4 = 58, what is the value of x?",
    "options": [
-    "4",
-    "5",
-    "3",
-    "3.8"
+    "6",
+    "8",
+    "6.44",
+    "7"
    ],
-   "answer": 2,
-   "explanation": "5x = 19 - 4 = 15, so x = 3.",
+   "answer": 0,
+   "explanation": "9x = 58 - 4 = 54, so x = 6.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00781",
-   "question": "What is the square of 4?",
+   "id": "mathematics-00508",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 8 available items? (nPr)",
    "options": [
-    "8",
-    "25",
-    "16",
-    "12"
+    "64",
+    "59",
+    "56",
+    "40320"
    ],
    "answer": 2,
-   "explanation": "4^2 = 16.",
+   "explanation": "nPr = 8! / (8 - 2)! = 56.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00509",
+   "question": "What is the median of the numbers 1, 4, 14, 16, 19?",
+   "options": [
+    "15",
+    "14",
+    "10.8",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 4, 14, 16, 19 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00510",
+   "question": "What is 6 to the power 3?",
+   "options": [
+    "216",
+    "36",
+    "222",
+    "432"
+   ],
+   "answer": 0,
+   "explanation": "6^3 = 216.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00511",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 7 cm and height 6 cm?",
+   "options": [
+    "294 sq cm",
+    "84 sq cm",
+    "42 sq cm",
+    "48 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00512",
+   "question": "What is the distance between the points (9, 0) and (8, 3)?",
+   "options": [
+    "3.16 units",
+    "4 units",
+    "4.16 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-1)^2 + (3)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00513",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "1",
+    "0.5",
+    "0.57",
+    "0.25"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00514",
+   "question": "If 9x + 16 = 52, what is the value of x?",
+   "options": [
+    "3",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "9x = 52 - 16 = 36, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00515",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "130",
+    "128",
+    "132",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00516",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "12",
+    "2",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00517",
+   "question": "What is the median of the numbers 2, 12, 14, 19, 20?",
+   "options": [
+    "20",
+    "13.4",
+    "14",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 12, 14, 19, 20 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00518",
+   "question": "What is 9 to the power 4?",
+   "options": [
+    "59049",
+    "6561",
+    "6570",
+    "10000"
+   ],
+   "answer": 1,
+   "explanation": "9^4 = 6561.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00519",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 9 cm and height 9 cm?",
+   "options": [
+    "567 sq cm",
+    "144 sq cm",
+    "72 sq cm",
+    "81 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00520",
+   "question": "What is the distance between the points (7, 7) and (0, 0)?",
+   "options": [
+    "19.8 units",
+    "9.9 units",
+    "7 units",
+    "10.9 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-7)^2 + (-7)^2) = 9.9.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00521",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.5",
+    "0.53"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00522",
+   "question": "If 6x + 16 = 40, what is the value of x?",
+   "options": [
+    "8",
+    "6.67",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "6x = 40 - 16 = 24, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00523",
+   "question": "What is the square of 9?",
+   "options": [
+    "72",
+    "100",
+    "81",
+    "162"
+   ],
+   "answer": 2,
+   "explanation": "9^2 = 81.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00782",
+   "id": "mathematics-00524",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "43",
+    "49",
+    "44",
+    "48"
+   ],
+   "answer": 0,
+   "explanation": "43 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00525",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "6048",
+    "3025",
+    "126",
+    "3024"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00526",
+   "question": "What is the median of the numbers 1, 2, 11, 11, 16?",
+   "options": [
+    "8.2",
+    "1",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 2, 11, 11, 16 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00527",
+   "question": "What is 9 to the power 4?",
+   "options": [
+    "729",
+    "6561",
+    "10000",
+    "6570"
+   ],
+   "answer": 1,
+   "explanation": "9^4 = 6561.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00528",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 10 cm and height 8 cm?",
+   "options": [
+    "48 sq cm",
+    "24 sq cm",
+    "96 sq cm",
+    "56 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00529",
+   "question": "What is the distance between the points (2, 5) and (8, 4)?",
+   "options": [
+    "7.08 units",
+    "6.08 units",
+    "1 units",
+    "7 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((6)^2 + (-1)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00530",
+   "question": "If 2x + 4 = 22, what is the value of x?",
+   "options": [
+    "11",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "2x = 22 - 4 = 18, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00531",
+   "question": "What is the square of 9?",
+   "options": [
+    "162",
+    "18",
+    "81",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00532",
    "question": "Which of the following numbers is prime?",
    "options": [
     "103",
-    "108",
-    "104",
-    "106"
+    "110",
+    "106",
+    "108"
    ],
    "answer": 0,
    "explanation": "103 has no factor other than 1 and itself.",
@@ -11744,2202 +7994,117 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00783",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "10",
-    "20",
-    "2",
-    "25"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 5! / (5 - 2)! = 20.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00784",
-   "question": "What is the median of the numbers 4, 4, 12, 13, 15?",
-   "options": [
-    "12",
-    "9.6",
-    "15",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 4, 12, 13, 15 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00785",
-   "question": "What is 3 to the power 2?",
-   "options": [
-    "18",
-    "9",
-    "16",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "3^2 = 9.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00786",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 10 cm and height 9 cm?",
-   "options": [
-    "900 sq cm",
-    "45 sq cm",
-    "90 sq cm",
-    "99 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 9 = 90.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00787",
-   "question": "What is the distance between the points (0, 9) and (5, 1)?",
-   "options": [
-    "10.43 units",
-    "9.43 units",
-    "5 units",
-    "18.87 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((5)^2 + (-8)^2) = 9.43.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00788",
-   "question": "If 7x + 6 = 55, what is the value of x?",
-   "options": [
-    "7",
-    "6",
-    "14",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "7x = 55 - 6 = 49, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00789",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "130",
-    "131",
-    "134",
-    "132"
-   ],
-   "answer": 1,
-   "explanation": "131 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00790",
-   "question": "What is the median of the numbers 1, 5, 10, 11, 14?",
-   "options": [
-    "10",
-    "1",
-    "8.2",
-    "11"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 5, 10, 11, 14 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00791",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "5",
-    "25",
-    "125",
-    "30"
-   ],
-   "answer": 1,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00792",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 11 cm?",
-   "options": [
-    "71.5 sq cm",
-    "330 sq cm",
-    "82.5 sq cm",
-    "35.75 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 11 = 71.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00793",
-   "question": "What is the distance between the points (5, 6) and (6, 5)?",
-   "options": [
-    "2 units",
-    "2.41 units",
-    "1.41 units",
-    "2.83 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00794",
-   "question": "If 9x + 7 = 124, what is the value of x?",
-   "options": [
-    "14",
-    "13",
-    "15",
-    "26"
-   ],
-   "answer": 1,
-   "explanation": "9x = 124 - 7 = 117, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00795",
-   "question": "What is the median of the numbers 8, 10, 13, 18, 19?",
-   "options": [
-    "13",
-    "13.6",
-    "19",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 10, 13, 18, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00796",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 11 cm?",
-   "options": [
-    "495 sq cm",
-    "38.5 sq cm",
-    "88 sq cm",
-    "77 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 11 = 77.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00797",
-   "question": "What is the distance between the points (7, 8) and (5, 0)?",
-   "options": [
-    "8 units",
-    "16.49 units",
-    "8.25 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (-8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00798",
-   "question": "If 8x + 0 = 96, what is the value of x?",
-   "options": [
-    "24",
-    "11",
-    "12",
-    "13"
-   ],
-   "answer": 2,
-   "explanation": "8x = 96 - 0 = 96, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00799",
-   "question": "What is the square of 11?",
-   "options": [
-    "22",
-    "132",
-    "242",
-    "121"
-   ],
-   "answer": 3,
-   "explanation": "11^2 = 121.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00800",
-   "question": "What is the median of the numbers 8, 8, 9, 18, 19?",
-   "options": [
-    "9",
-    "19",
-    "12.4",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 8, 9, 18, 19 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00801",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "338",
-    "13",
-    "169",
-    "2197"
-   ],
-   "answer": 2,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00802",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 8 cm and height 7 cm?",
-   "options": [
-    "105 sq cm",
-    "392 sq cm",
-    "26.25 sq cm",
-    "52.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 7 = 52.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00803",
-   "question": "What is the distance between the points (4, 7) and (3, 0)?",
-   "options": [
-    "8.07 units",
-    "14.14 units",
-    "7.07 units",
-    "1 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-1)^2 + (-7)^2) = 7.07.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00804",
-   "question": "If 5x + 8 = 58, what is the value of x?",
-   "options": [
-    "12",
-    "10",
-    "11.6",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "5x = 58 - 8 = 50, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00805",
-   "question": "What is the square of 10?",
-   "options": [
-    "20",
-    "100",
-    "121",
-    "90"
-   ],
-   "answer": 1,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00806",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "73",
-    "81",
-    "75",
-    "77"
-   ],
-   "answer": 0,
-   "explanation": "73 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00807",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "1",
-    "14",
-    "7",
-    "5040"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 1)! = 7.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00808",
-   "question": "What is the median of the numbers 3, 7, 9, 13, 15?",
-   "options": [
-    "10",
-    "3",
-    "9.4",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 7, 9, 13, 15 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00809",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 7 cm?",
-   "options": [
-    "63 sq cm",
-    "112 sq cm",
-    "56 sq cm",
-    "448 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00810",
-   "question": "What is the distance between the points (0, 6) and (2, 6)?",
-   "options": [
-    "3 units",
-    "2 units",
-    "0 units",
-    "4 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((2)^2 + (0)^2) = 2.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00811",
-   "question": "If 3x + 12 = 42, what is the value of x?",
-   "options": [
-    "20",
-    "10",
-    "11",
-    "14"
-   ],
-   "answer": 1,
-   "explanation": "3x = 42 - 12 = 30, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00812",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "112",
-    "107",
-    "108",
-    "110"
-   ],
-   "answer": 1,
-   "explanation": "107 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00813",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "6720",
-    "40320",
-    "6728",
-    "120"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 5)! = 6720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00814",
-   "question": "What is the median of the numbers 3, 4, 9, 11, 15?",
-   "options": [
-    "9",
-    "8.4",
-    "15",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 4, 9, 11, 15 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00815",
-   "question": "What is 3 to the power 3?",
-   "options": [
-    "27",
-    "30",
-    "54",
-    "64"
-   ],
-   "answer": 0,
-   "explanation": "3^3 = 27.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00816",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 4 cm and height 9 cm?",
-   "options": [
-    "45 sq cm",
-    "90 sq cm",
-    "22.5 sq cm",
-    "216 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00817",
-   "question": "What is the distance between the points (7, 3) and (8, 5)?",
-   "options": [
-    "4.47 units",
-    "2.24 units",
-    "3.24 units",
-    "2 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((1)^2 + (2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00818",
-   "question": "If 10x + 2 = 102, what is the value of x?",
-   "options": [
-    "10",
-    "20",
-    "9",
-    "11"
-   ],
-   "answer": 0,
-   "explanation": "10x = 102 - 2 = 100, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00819",
-   "question": "What is the median of the numbers 2, 12, 13, 16, 18?",
-   "options": [
-    "18",
-    "13",
-    "12.2",
-    "2"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 12, 13, 16, 18 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00820",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 8 cm and height 7 cm?",
-   "options": [
-    "336 sq cm",
-    "98 sq cm",
-    "56 sq cm",
-    "49 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 7 = 49.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00821",
-   "question": "What is the distance between the points (7, 0) and (9, 8)?",
-   "options": [
-    "2 units",
-    "8.25 units",
-    "8 units",
-    "10 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((2)^2 + (8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00822",
-   "question": "If 10x + 10 = 50, what is the value of x?",
-   "options": [
-    "5",
-    "4",
-    "8",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "10x = 50 - 10 = 40, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00823",
-   "question": "What is the median of the numbers 2, 8, 13, 19, 20?",
-   "options": [
-    "13",
-    "12.4",
-    "2",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 8, 13, 19, 20 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00824",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "1342",
-    "2662",
-    "1331",
-    "121"
-   ],
-   "answer": 2,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00825",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 3 cm?",
-   "options": [
-    "30 sq cm",
-    "27 sq cm",
-    "13.5 sq cm",
-    "54 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 3 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00826",
-   "question": "What is the distance between the points (2, 2) and (3, 0)?",
-   "options": [
-    "2 units",
-    "4.47 units",
-    "2.24 units",
-    "3.24 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00827",
-   "question": "If 5x + 18 = 38, what is the value of x?",
-   "options": [
-    "3",
-    "8",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "5x = 38 - 18 = 20, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00828",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "2",
-    "49",
-    "42",
-    "21"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 2)! = 42.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00829",
-   "question": "What is the median of the numbers 5, 11, 11, 13, 20?",
-   "options": [
-    "20",
-    "12",
-    "5",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 5, 11, 11, 13, 20 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00830",
-   "question": "What is 5 to the power 3?",
-   "options": [
-    "130",
-    "216",
-    "250",
-    "125"
-   ],
-   "answer": 3,
-   "explanation": "5^3 = 125.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00831",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 2 cm?",
-   "options": [
-    "22 sq cm",
-    "48 sq cm",
-    "5.5 sq cm",
-    "11 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00832",
-   "question": "What is the distance between the points (7, 9) and (7, 0)?",
-   "options": [
-    "0 units",
-    "18 units",
-    "9 units",
-    "10 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((0)^2 + (-9)^2) = 9.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00833",
-   "question": "If 8x + 13 = 93, what is the value of x?",
-   "options": [
-    "11",
-    "10",
-    "9",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "8x = 93 - 13 = 80, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00834",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "3033",
-    "362880",
-    "3024",
-    "24"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00835",
-   "question": "What is the median of the numbers 1, 6, 6, 11, 12?",
-   "options": [
-    "12",
-    "6",
-    "7.2",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 6, 6, 11, 12 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00836",
-   "question": "What is 4 to the power 3?",
-   "options": [
-    "64",
-    "128",
-    "16",
-    "125"
-   ],
-   "answer": 0,
-   "explanation": "4^3 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00837",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 2 cm and height 2 cm?",
-   "options": [
-    "10 sq cm",
-    "24 sq cm",
-    "8 sq cm",
-    "4 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 2 = 8.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00838",
-   "question": "What is the distance between the points (8, 5) and (7, 2)?",
-   "options": [
-    "1 units",
-    "3 units",
-    "4.16 units",
-    "3.16 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00839",
-   "question": "If 10x + 15 = 75, what is the value of x?",
-   "options": [
-    "6",
-    "7",
-    "5",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "10x = 75 - 15 = 60, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00840",
-   "question": "What is the square of 12?",
-   "options": [
-    "144",
-    "132",
-    "288",
-    "169"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00841",
-   "question": "What is the median of the numbers 9, 11, 14, 14, 17?",
-   "options": [
-    "14",
-    "13",
-    "9",
-    "17"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 9, 11, 14, 14, 17 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00842",
-   "question": "What is 7 to the power 3?",
-   "options": [
-    "686",
-    "2401",
-    "49",
-    "343"
-   ],
-   "answer": 3,
-   "explanation": "7^3 = 343.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00843",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 6 cm and height 5 cm?",
-   "options": [
-    "42.5 sq cm",
-    "21.25 sq cm",
-    "330 sq cm",
-    "85 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 5 = 42.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00844",
-   "question": "What is the distance between the points (5, 5) and (5, 1)?",
-   "options": [
-    "5 units",
-    "8 units",
-    "4 units",
-    "0 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00845",
-   "question": "If 2x + 5 = 31, what is the value of x?",
-   "options": [
-    "15",
-    "14",
-    "13",
-    "26"
-   ],
-   "answer": 2,
-   "explanation": "2x = 31 - 5 = 26, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00846",
-   "question": "What is the median of the numbers 10, 12, 12, 14, 16?",
-   "options": [
-    "12",
-    "12.8",
-    "13",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 10, 12, 12, 14, 16 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00847",
-   "question": "What is 14 to the power 4?",
-   "options": [
-    "38416",
-    "76832",
-    "2744",
-    "38430"
-   ],
-   "answer": 0,
-   "explanation": "14^4 = 38416.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00848",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 6 cm?",
-   "options": [
-    "90 sq cm",
-    "324 sq cm",
-    "51 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00849",
-   "question": "What is the distance between the points (2, 8) and (8, 8)?",
-   "options": [
-    "7 units",
-    "6 units",
-    "12 units",
-    "0 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((6)^2 + (0)^2) = 6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00850",
-   "question": "If 7x + 3 = 73, what is the value of x?",
-   "options": [
-    "9",
-    "10",
-    "12",
-    "10.428571428571429"
-   ],
-   "answer": 1,
-   "explanation": "7x = 73 - 3 = 70, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00851",
-   "question": "What is the square of 3?",
-   "options": [
-    "16",
-    "12",
-    "18",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "3^2 = 9.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00852",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "1",
-    "120",
-    "2.5",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 5! / (5 - 1)! = 5.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00853",
-   "question": "What is the median of the numbers 2, 4, 10, 16, 20?",
-   "options": [
-    "11",
-    "10",
-    "2",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 4, 10, 16, 20 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00854",
-   "question": "What is 6 to the power 3?",
-   "options": [
-    "432",
-    "216",
-    "343",
-    "1296"
-   ],
-   "answer": 1,
-   "explanation": "6^3 = 216.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00855",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 8 cm?",
-   "options": [
-    "104 sq cm",
-    "26 sq cm",
-    "240 sq cm",
-    "52 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00856",
-   "question": "What is the distance between the points (2, 1) and (7, 7)?",
-   "options": [
-    "11 units",
-    "7.81 units",
-    "6 units",
-    "8.81 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((5)^2 + (6)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00857",
-   "question": "If 10x + 1 = 51, what is the value of x?",
-   "options": [
-    "5.1",
-    "5",
-    "6",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "10x = 51 - 1 = 50, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00858",
-   "question": "What is the square of 8?",
-   "options": [
-    "81",
-    "16",
-    "64",
-    "128"
-   ],
-   "answer": 2,
-   "explanation": "8^2 = 64.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00859",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "123",
-    "127",
-    "125",
-    "129"
-   ],
-   "answer": 1,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00860",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "120",
-    "1",
-    "10",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 5! / (5 - 1)! = 5.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00861",
-   "question": "What is the median of the numbers 3, 12, 13, 14, 19?",
-   "options": [
-    "12.2",
-    "14",
-    "13",
-    "19"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 12, 13, 14, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00862",
-   "question": "What is 3 to the power 3?",
-   "options": [
-    "81",
-    "9",
-    "54",
-    "27"
-   ],
-   "answer": 3,
-   "explanation": "3^3 = 27.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00863",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 8 cm and height 8 cm?",
-   "options": [
-    "104 sq cm",
-    "60 sq cm",
-    "320 sq cm",
-    "52 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00864",
-   "question": "What is the distance between the points (0, 6) and (9, 4)?",
-   "options": [
-    "11 units",
-    "9 units",
-    "10.22 units",
-    "9.22 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((9)^2 + (-2)^2) = 9.22.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00865",
-   "question": "If 6x + 2 = 20, what is the value of x?",
-   "options": [
-    "6",
-    "3.3333333333333335",
-    "3",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "6x = 20 - 2 = 18, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00866",
-   "question": "What is the square of 4?",
-   "options": [
-    "16",
-    "8",
-    "32",
-    "12"
-   ],
-   "answer": 0,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00867",
-   "question": "What is the median of the numbers 1, 6, 12, 16, 17?",
-   "options": [
-    "13",
-    "1",
-    "10.4",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 6, 12, 16, 17 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00868",
-   "question": "What is 4 to the power 4?",
-   "options": [
-    "64",
-    "256",
-    "512",
-    "260"
-   ],
-   "answer": 1,
-   "explanation": "4^4 = 256.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00869",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 2 cm?",
-   "options": [
-    "26 sq cm",
-    "6.5 sq cm",
-    "60 sq cm",
-    "13 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00870",
-   "question": "What is the distance between the points (2, 4) and (3, 7)?",
-   "options": [
-    "4 units",
-    "3.16 units",
-    "3 units",
-    "1 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((1)^2 + (3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00871",
-   "question": "If 9x + 3 = 102, what is the value of x?",
-   "options": [
-    "11.333333333333334",
-    "13",
-    "22",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "9x = 102 - 3 = 99, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00872",
-   "question": "What is the median of the numbers 1, 6, 8, 17, 19?",
-   "options": [
-    "10.2",
-    "8",
-    "9",
-    "19"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 6, 8, 17, 19 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00873",
-   "question": "What is 4 to the power 4?",
-   "options": [
-    "512",
-    "64",
-    "256",
-    "625"
-   ],
-   "answer": 2,
-   "explanation": "4^4 = 256.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00874",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 4 cm?",
-   "options": [
-    "36 sq cm",
-    "72 sq cm",
-    "308 sq cm",
-    "18 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00875",
-   "question": "What is the distance between the points (0, 9) and (9, 1)?",
-   "options": [
-    "12.04 units",
-    "9 units",
-    "17 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((9)^2 + (-8)^2) = 12.04.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00876",
-   "question": "If 9x + 6 = 105, what is the value of x?",
-   "options": [
-    "10",
-    "11.666666666666666",
-    "22",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "9x = 105 - 6 = 99, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00877",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "1",
-    "3.5",
-    "7",
-    "5040"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 1)! = 7.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00878",
-   "question": "What is the median of the numbers 3, 4, 4, 8, 20?",
-   "options": [
-    "3",
-    "7.8",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 4, 4, 8, 20 is 4.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00879",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 3 cm?",
-   "options": [
-    "30 sq cm",
-    "18 sq cm",
-    "15 sq cm",
-    "72 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00880",
-   "question": "What is the distance between the points (6, 2) and (4, 0)?",
-   "options": [
-    "4 units",
-    "3.83 units",
-    "2.83 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (-2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00881",
-   "question": "If 4x + 10 = 22, what is the value of x?",
-   "options": [
-    "3",
-    "4",
-    "6",
-    "5"
-   ],
-   "answer": 0,
-   "explanation": "4x = 22 - 10 = 12, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00882",
-   "question": "What is the square of 12?",
-   "options": [
-    "144",
-    "24",
-    "132",
-    "288"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00883",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "720",
-    "6",
-    "120",
-    "726"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 6! / (6 - 5)! = 720.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00884",
-   "question": "What is the median of the numbers 6, 7, 15, 16, 20?",
-   "options": [
-    "16",
-    "6",
-    "15",
-    "12.8"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 6, 7, 15, 16, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00885",
-   "question": "What is 6 to the power 2?",
-   "options": [
-    "42",
-    "72",
-    "36",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "6^2 = 36.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00886",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 3 cm and height 9 cm?",
-   "options": [
-    "189 sq cm",
-    "45 sq cm",
-    "90 sq cm",
-    "22.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00887",
-   "question": "What is the distance between the points (0, 4) and (1, 3)?",
-   "options": [
-    "2.83 units",
-    "1 units",
-    "1.41 units",
-    "2.41 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00888",
-   "question": "If 5x + 14 = 64, what is the value of x?",
-   "options": [
-    "11",
-    "9",
-    "10",
-    "12.8"
-   ],
-   "answer": 2,
-   "explanation": "5x = 64 - 14 = 50, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00889",
-   "question": "What is the median of the numbers 9, 15, 16, 19, 20?",
-   "options": [
-    "15.8",
-    "17",
-    "16",
-    "20"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 9, 15, 16, 19, 20 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00890",
-   "question": "What is 8 to the power 3?",
-   "options": [
-    "729",
-    "64",
-    "512",
-    "4096"
-   ],
-   "answer": 2,
-   "explanation": "8^3 = 512.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00891",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 7 cm and height 5 cm?",
-   "options": [
-    "35 sq cm",
-    "60 sq cm",
-    "175 sq cm",
-    "30 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 5 = 30.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00892",
-   "question": "What is the distance between the points (0, 1) and (2, 5)?",
-   "options": [
-    "8.94 units",
-    "6 units",
-    "4.47 units",
-    "5.47 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (4)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00893",
-   "question": "What is the median of the numbers 1, 4, 5, 10, 19?",
-   "options": [
-    "7.8",
-    "5",
-    "19",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 4, 5, 10, 19 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00894",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 3 cm?",
-   "options": [
-    "6.75 sq cm",
-    "13.5 sq cm",
-    "27 sq cm",
-    "16.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 3 = 13.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00895",
-   "question": "What is the distance between the points (4, 6) and (3, 2)?",
-   "options": [
-    "5 units",
-    "1 units",
-    "8.25 units",
-    "4.12 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00896",
-   "question": "If 5x + 18 = 53, what is the value of x?",
-   "options": [
-    "14",
-    "9",
-    "7",
-    "10.6"
-   ],
-   "answer": 2,
-   "explanation": "5x = 53 - 18 = 35, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00897",
-   "question": "What is the median of the numbers 2, 6, 13, 15, 15?",
-   "options": [
-    "10.2",
-    "13",
-    "2",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 6, 13, 15, 15 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00898",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "1458",
-    "729",
-    "6561",
-    "81"
-   ],
-   "answer": 1,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00899",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 2 cm and height 10 cm?",
-   "options": [
-    "22.5 sq cm",
-    "45 sq cm",
-    "140 sq cm",
-    "90 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 10 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00900",
-   "question": "What is the distance between the points (8, 7) and (7, 4)?",
-   "options": [
-    "4.16 units",
-    "3.16 units",
-    "3 units",
-    "6.32 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-1)^2 + (-3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00901",
-   "question": "If 7x + 0 = 21, what is the value of x?",
-   "options": [
-    "4",
-    "2",
-    "5",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "7x = 21 - 0 = 21, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00902",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "20168",
-    "20160",
-    "10080"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00903",
-   "question": "What is the median of the numbers 4, 11, 12, 14, 19?",
-   "options": [
-    "13",
-    "4",
-    "19",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 4, 11, 12, 14, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00904",
-   "question": "What is 6 to the power 2?",
-   "options": [
-    "6",
-    "49",
-    "36",
-    "42"
-   ],
-   "answer": 2,
-   "explanation": "6^2 = 36.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00905",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 3 cm?",
-   "options": [
-    "45 sq cm",
-    "22.5 sq cm",
-    "11.25 sq cm",
-    "25.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00906",
-   "question": "What is the distance between the points (5, 9) and (4, 8)?",
-   "options": [
-    "1.41 units",
-    "2.83 units",
-    "2 units",
-    "2.41 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00907",
-   "question": "If 8x + 13 = 93, what is the value of x?",
-   "options": [
-    "9",
-    "20",
-    "10",
-    "11.625"
-   ],
-   "answer": 2,
-   "explanation": "8x = 93 - 13 = 80, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00908",
-   "question": "What is the square of 6?",
-   "options": [
-    "12",
-    "49",
-    "36",
-    "72"
-   ],
-   "answer": 2,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00909",
-   "question": "What is the median of the numbers 1, 6, 6, 8, 18?",
-   "options": [
-    "7",
-    "7.8",
-    "1",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 6, 6, 8, 18 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00910",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 11 cm and height 6 cm?",
-   "options": [
-    "45 sq cm",
-    "264 sq cm",
-    "22.5 sq cm",
-    "90 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00911",
-   "question": "What is the distance between the points (7, 7) and (5, 5)?",
-   "options": [
-    "3.83 units",
-    "4 units",
-    "5.66 units",
-    "2.83 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-2)^2 + (-2)^2) = 2.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00912",
-   "question": "If 3x + 2 = 35, what is the value of x?",
-   "options": [
-    "11",
-    "22",
-    "11.666666666666666",
-    "12"
-   ],
-   "answer": 0,
-   "explanation": "3x = 35 - 2 = 33, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00913",
+   "id": "mathematics-00533",
    "question": "In how many ways can 1 distinct items be arranged in order out of 8 available items? (nPr)",
    "options": [
-    "16",
-    "1",
+    "40320",
     "8",
-    "4"
+    "1",
+    "9"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "nPr = 8! / (8 - 1)! = 8.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00914",
-   "question": "What is the median of the numbers 5, 11, 13, 19, 19?",
+   "id": "mathematics-00534",
+   "question": "What is the median of the numbers 2, 4, 15, 20, 20?",
    "options": [
-    "14",
-    "19",
-    "13.4",
-    "13"
+    "16",
+    "12.2",
+    "15",
+    "20"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 5, 11, 13, 19, 19 is 13.",
+   "answer": 2,
+   "explanation": "The middle value of 2, 4, 15, 20, 20 is 15.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00915",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 6 cm and height 10 cm?",
+   "id": "mathematics-00535",
+   "question": "What is 4 to the power 4?",
    "options": [
-    "45 sq cm",
-    "22.5 sq cm",
-    "90 sq cm",
-    "180 sq cm"
+    "512",
+    "1024",
+    "260",
+    "256"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 10 = 45.",
+   "answer": 3,
+   "explanation": "4^4 = 256.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00536",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 8 cm?",
+   "options": [
+    "120 sq cm",
+    "68 sq cm",
+    "432 sq cm",
+    "60 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 8 = 60.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00916",
-   "question": "What is the distance between the points (7, 6) and (9, 8)?",
+   "id": "mathematics-00537",
+   "question": "What is the distance between the points (8, 4) and (7, 7)?",
    "options": [
-    "3.83 units",
-    "2 units",
-    "5.66 units",
-    "2.83 units"
+    "4 units",
+    "3 units",
+    "3.16 units",
+    "4.16 units"
    ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((2)^2 + (2)^2) = 2.83.",
+   "answer": 2,
+   "explanation": "Distance = sqrt((-1)^2 + (3)^2) = 3.16.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00917",
-   "question": "If 5x + 5 = 20, what is the value of x?",
+   "id": "mathematics-00538",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "4",
-    "3",
-    "2",
-    "6"
+    "1",
+    "0.25",
+    "0.5",
+    "0.75"
    ],
-   "answer": 1,
-   "explanation": "5x = 20 - 5 = 15, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00918",
-   "question": "What is the median of the numbers 7, 8, 8, 13, 13?",
+   "id": "mathematics-00539",
+   "question": "If 8x + 3 = 83, what is the value of x?",
    "options": [
-    "9.8",
-    "8",
-    "7",
+    "10.38",
+    "10",
+    "20",
     "9"
    ],
    "answer": 1,
-   "explanation": "The middle value of 7, 8, 8, 13, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00919",
-   "question": "What is 13 to the power 2?",
-   "options": [
-    "338",
-    "13",
-    "169",
-    "196"
-   ],
-   "answer": 2,
-   "explanation": "13^2 = 169.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00920",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 8 cm and height 4 cm?",
-   "options": [
-    "48 sq cm",
-    "28 sq cm",
-    "128 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 4 = 24.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00921",
-   "question": "What is the distance between the points (0, 1) and (0, 6)?",
-   "options": [
-    "0 units",
-    "10 units",
-    "6 units",
-    "5 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (5)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00922",
-   "question": "If 2x + 19 = 39, what is the value of x?",
-   "options": [
-    "20",
-    "9",
-    "10",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "2x = 39 - 19 = 20, so x = 10.",
+   "explanation": "8x = 83 - 3 = 80, so x = 10.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00923",
-   "question": "What is the square of 5?",
-   "options": [
-    "10",
-    "20",
-    "25",
-    "36"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00924",
-   "question": "What is the median of the numbers 6, 7, 14, 16, 18?",
-   "options": [
-    "6",
-    "14",
-    "18",
-    "12.2"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 7, 14, 16, 18 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00925",
-   "question": "What is 12 to the power 3?",
-   "options": [
-    "20736",
-    "3456",
-    "1728",
-    "2197"
-   ],
-   "answer": 2,
-   "explanation": "12^3 = 1728.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00926",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 2 cm and height 4 cm?",
-   "options": [
-    "64 sq cm",
-    "20 sq cm",
-    "10 sq cm",
-    "40 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 4 = 20.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00927",
-   "question": "What is the distance between the points (2, 6) and (3, 1)?",
-   "options": [
-    "5.1 units",
-    "1 units",
-    "6 units",
-    "10.2 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00928",
-   "question": "If 9x + 6 = 114, what is the value of x?",
-   "options": [
-    "12",
-    "11",
-    "14",
-    "12.666666666666666"
-   ],
-   "answer": 0,
-   "explanation": "9x = 114 - 6 = 108, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00929",
+   "id": "mathematics-00540",
    "question": "What is the square of 8?",
    "options": [
+    "56",
     "72",
-    "128",
-    "16",
+    "81",
     "64"
    ],
    "answer": 3,
@@ -13949,145 +8114,85 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00930",
+   "id": "mathematics-00541",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "115",
-    "119",
-    "117",
-    "113"
+    "59",
+    "63",
+    "64",
+    "60"
    ],
-   "answer": 3,
-   "explanation": "113 has no factor other than 1 and itself.",
+   "answer": 0,
+   "explanation": "59 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00931",
-   "question": "What is the median of the numbers 1, 3, 4, 6, 11?",
+   "id": "mathematics-00542",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
    "options": [
-    "4",
-    "1",
-    "5",
-    "11"
+    "60",
+    "125",
+    "120",
+    "24"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 3, 4, 6, 11 is 4.",
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 4)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00543",
+   "question": "What is the median of the numbers 1, 2, 4, 16, 18?",
+   "options": [
+    "18",
+    "1",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 2, 4, 16, 18 is 4.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00932",
-   "question": "What is 12 to the power 3?",
+   "id": "mathematics-00544",
+   "question": "What is 10 to the power 4?",
    "options": [
-    "1728",
-    "3456",
-    "2197",
-    "144"
+    "10000",
+    "1000",
+    "14641",
+    "10010"
    ],
    "answer": 0,
-   "explanation": "12^3 = 1728.",
+   "explanation": "10^4 = 10000.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00933",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 5 cm?",
+   "id": "mathematics-00545",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 6 cm and height 7 cm?",
    "options": [
-    "20 sq cm",
-    "80 sq cm",
-    "45 sq cm",
-    "40 sq cm"
+    "14 sq cm",
+    "56 sq cm",
+    "84 sq cm",
+    "28 sq cm"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 5 = 40.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 7 = 28.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00934",
-   "question": "What is the distance between the points (6, 2) and (0, 3)?",
+   "id": "mathematics-00546",
+   "question": "What is the distance between the points (1, 4) and (6, 6)?",
    "options": [
-    "7.08 units",
-    "12.17 units",
-    "6.08 units",
-    "1 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-6)^2 + (1)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00935",
-   "question": "If 4x + 13 = 53, what is the value of x?",
-   "options": [
-    "20",
-    "13.25",
-    "10",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "4x = 53 - 13 = 40, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00936",
-   "question": "What is the median of the numbers 2, 11, 12, 15, 18?",
-   "options": [
-    "12",
-    "11.6",
-    "18",
-    "2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 11, 12, 15, 18 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00937",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "738",
-    "729",
-    "1458",
-    "6561"
-   ],
-   "answer": 1,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00938",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 6 cm?",
-   "options": [
-    "21 sq cm",
-    "42 sq cm",
-    "48 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00939",
-   "question": "What is the distance between the points (3, 4) and (8, 6)?",
-   "options": [
-    "6.39 units",
+    "10.77 units",
     "7 units",
     "5 units",
     "5.39 units"
@@ -14099,3117 +8204,192 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-00940",
-   "question": "If 9x + 18 = 135, what is the value of x?",
+   "id": "mathematics-00547",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "15",
-    "12",
-    "26",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "9x = 135 - 18 = 117, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00941",
-   "question": "What is the median of the numbers 2, 2, 13, 14, 16?",
-   "options": [
-    "9.4",
-    "16",
-    "13",
-    "2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 2, 13, 14, 16 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00942",
-   "question": "What is 11 to the power 2?",
-   "options": [
-    "121",
-    "11",
-    "132",
-    "242"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00943",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 10 cm and height 11 cm?",
-   "options": [
-    "93.5 sq cm",
-    "46.75 sq cm",
-    "187 sq cm",
-    "770 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 11 = 93.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00944",
-   "question": "What is the distance between the points (6, 2) and (3, 9)?",
-   "options": [
-    "7 units",
-    "15.23 units",
-    "7.62 units",
-    "8.62 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (7)^2) = 7.62.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00945",
-   "question": "If 2x + 19 = 39, what is the value of x?",
-   "options": [
-    "10",
-    "11",
-    "20",
-    "19.5"
-   ],
-   "answer": 0,
-   "explanation": "2x = 39 - 19 = 20, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00946",
-   "question": "What is the median of the numbers 1, 5, 8, 13, 18?",
-   "options": [
-    "8",
-    "1",
-    "18",
-    "9"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 5, 8, 13, 18 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00947",
-   "question": "What is 11 to the power 2?",
-   "options": [
-    "1331",
-    "144",
-    "132",
-    "121"
-   ],
-   "answer": 3,
-   "explanation": "11^2 = 121.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00948",
-   "question": "What is the distance between the points (0, 0) and (4, 2)?",
-   "options": [
-    "6 units",
-    "5.47 units",
-    "4 units",
-    "4.47 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((4)^2 + (2)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00949",
-   "question": "If 8x + 10 = 26, what is the value of x?",
-   "options": [
-    "3",
-    "2",
-    "4",
+    "0.75",
+    "0.43",
+    "0.5",
     "1"
    ],
-   "answer": 1,
-   "explanation": "8x = 26 - 10 = 16, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
+   "answer": 2,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00950",
-   "question": "What is the median of the numbers 3, 3, 13, 13, 16?",
+   "id": "mathematics-00548",
+   "question": "If 2x + 11 = 29, what is the value of x?",
    "options": [
-    "13",
-    "3",
-    "16",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 3, 13, 13, 16 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00951",
-   "question": "What is 3 to the power 3?",
-   "options": [
-    "27",
-    "64",
-    "54",
+    "10",
+    "11",
+    "18",
     "9"
    ],
-   "answer": 0,
-   "explanation": "3^3 = 27.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00952",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 2 cm and height 10 cm?",
-   "options": [
-    "40 sq cm",
-    "30 sq cm",
-    "20 sq cm",
-    "10 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 4 x 10 = 20.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00953",
-   "question": "What is the distance between the points (5, 7) and (8, 8)?",
-   "options": [
-    "3 units",
-    "3.16 units",
-    "4.16 units",
-    "4 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((3)^2 + (1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00954",
-   "question": "If 4x + 18 = 38, what is the value of x?",
-   "options": [
-    "6",
-    "5",
-    "4",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "4x = 38 - 18 = 20, so x = 5.",
+   "answer": 3,
+   "explanation": "2x = 29 - 11 = 18, so x = 9.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00955",
-   "question": "What is the median of the numbers 5, 6, 8, 8, 14?",
+   "id": "mathematics-00549",
+   "question": "What is the square of 12?",
    "options": [
-    "8",
-    "9",
-    "14",
-    "8.2"
+    "156",
+    "288",
+    "144",
+    "132"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 6, 8, 8, 14 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00956",
-   "question": "What is 3 to the power 4?",
-   "options": [
-    "84",
-    "162",
-    "243",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "3^4 = 81.",
-   "topic": "Indices",
+   "answer": 2,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-00957",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 9 cm and height 2 cm?",
+   "id": "mathematics-00550",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "72 sq cm",
-    "6.5 sq cm",
-    "15 sq cm",
-    "13 sq cm"
+    "21",
+    "24",
+    "20",
+    "19"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00958",
-   "question": "What is the distance between the points (7, 4) and (7, 9)?",
-   "options": [
-    "6 units",
-    "10 units",
-    "0 units",
-    "5 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (5)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00959",
-   "question": "If 7x + 14 = 42, what is the value of x?",
-   "options": [
-    "4",
-    "6",
-    "3",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "7x = 42 - 14 = 28, so x = 4.",
-   "topic": "Simple Equations",
+   "explanation": "19 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-00960",
-   "question": "What is the median of the numbers 8, 9, 10, 18, 18?",
-   "options": [
-    "12.6",
-    "10",
-    "18",
-    "8"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 8, 9, 10, 18, 18 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00961",
-   "question": "What is 10 to the power 4?",
-   "options": [
-    "10000",
-    "10010",
-    "100000",
-    "20000"
-   ],
-   "answer": 0,
-   "explanation": "10^4 = 10000.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00962",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 2 cm and height 5 cm?",
-   "options": [
-    "35 sq cm",
-    "50 sq cm",
-    "8.75 sq cm",
-    "17.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 5 = 17.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00963",
-   "question": "What is the distance between the points (3, 3) and (4, 7)?",
-   "options": [
-    "5 units",
-    "1 units",
-    "8.25 units",
-    "4.12 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((1)^2 + (4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00964",
-   "question": "If 4x + 13 = 53, what is the value of x?",
-   "options": [
-    "13.25",
-    "9",
-    "10",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "4x = 53 - 13 = 40, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00965",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "180",
-    "360",
-    "15",
-    "720"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 6! / (6 - 4)! = 360.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00966",
-   "question": "What is the median of the numbers 2, 6, 9, 16, 17?",
-   "options": [
-    "9",
-    "10",
-    "2",
-    "17"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 6, 9, 16, 17 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00967",
-   "question": "What is 3 to the power 4?",
-   "options": [
-    "243",
-    "27",
-    "81",
-    "256"
-   ],
-   "answer": 2,
-   "explanation": "3^4 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00968",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 10 cm and height 10 cm?",
-   "options": [
-    "35 sq cm",
-    "140 sq cm",
-    "70 sq cm",
-    "400 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 10 = 70.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00969",
-   "question": "What is the distance between the points (1, 1) and (2, 2)?",
-   "options": [
-    "2 units",
-    "2.83 units",
-    "1.41 units",
-    "2.41 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00970",
-   "question": "If 9x + 18 = 126, what is the value of x?",
-   "options": [
-    "14",
-    "12",
-    "13",
-    "24"
-   ],
-   "answer": 1,
-   "explanation": "9x = 126 - 18 = 108, so x = 12.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00971",
+   "id": "mathematics-00551",
    "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
    "options": [
-    "6",
-    "30",
     "60",
+    "10",
+    "63",
     "65"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "nPr = 5! / (5 - 3)! = 60.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-00972",
-   "question": "What is the median of the numbers 9, 10, 12, 12, 13?",
+   "id": "mathematics-00552",
+   "question": "What is the median of the numbers 3, 4, 5, 9, 13?",
    "options": [
-    "9",
     "13",
-    "11.2",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 9, 10, 12, 12, 13 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00973",
-   "question": "What is 12 to the power 2?",
-   "options": [
-    "144",
-    "1728",
-    "288",
-    "169"
-   ],
-   "answer": 0,
-   "explanation": "12^2 = 144.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00974",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 4 cm and height 11 cm?",
-   "options": [
-    "44 sq cm",
-    "22 sq cm",
-    "88 sq cm",
-    "55 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 11 = 44.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00975",
-   "question": "What is the distance between the points (3, 2) and (1, 2)?",
-   "options": [
-    "3 units",
-    "0 units",
-    "2 units",
-    "4 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-2)^2 + (0)^2) = 2.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00976",
-   "question": "If 4x + 9 = 49, what is the value of x?",
-   "options": [
-    "12.25",
-    "10",
-    "12",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "4x = 49 - 9 = 40, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00977",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "36",
-    "31",
-    "32",
-    "34"
-   ],
-   "answer": 1,
-   "explanation": "31 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00978",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "81",
-    "362880",
-    "2",
-    "72"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 9! / (9 - 2)! = 72.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00979",
-   "question": "What is the median of the numbers 4, 12, 14, 15, 18?",
-   "options": [
-    "18",
-    "14",
-    "12.6",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 4, 12, 14, 15, 18 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00980",
-   "question": "What is 14 to the power 3?",
-   "options": [
-    "2744",
-    "196",
-    "3375",
-    "5488"
-   ],
-   "answer": 0,
-   "explanation": "14^3 = 2744.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00981",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 10 cm?",
-   "options": [
-    "37.5 sq cm",
-    "85 sq cm",
-    "150 sq cm",
-    "75 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 10 = 75.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00982",
-   "question": "What is the distance between the points (2, 3) and (7, 3)?",
-   "options": [
-    "10 units",
-    "5 units",
-    "6 units",
-    "0 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((5)^2 + (0)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00983",
-   "question": "If 7x + 19 = 75, what is the value of x?",
-   "options": [
-    "10",
-    "8",
-    "10.714285714285714",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "7x = 75 - 19 = 56, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00984",
-   "question": "What is the square of 7?",
-   "options": [
-    "56",
-    "14",
-    "49",
-    "42"
-   ],
-   "answer": 2,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00985",
-   "question": "What is the median of the numbers 2, 4, 7, 9, 19?",
-   "options": [
-    "2",
-    "19",
-    "7",
-    "8.2"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 4, 7, 9, 19 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00986",
-   "question": "What is 5 to the power 2?",
-   "options": [
-    "36",
-    "30",
-    "25",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "5^2 = 25.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00987",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 6 cm?",
-   "options": [
-    "66 sq cm",
-    "39 sq cm",
-    "33 sq cm",
-    "16.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 6 = 33.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00988",
-   "question": "What is the distance between the points (7, 9) and (5, 4)?",
-   "options": [
-    "6.39 units",
-    "5.39 units",
-    "7 units",
-    "10.77 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-2)^2 + (-5)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00989",
-   "question": "If 3x + 18 = 24, what is the value of x?",
-   "options": [
-    "4",
-    "8",
-    "2",
-    "3"
-   ],
-   "answer": 2,
-   "explanation": "3x = 24 - 18 = 6, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00990",
-   "question": "What is the median of the numbers 2, 6, 15, 16, 16?",
-   "options": [
-    "15",
-    "11",
-    "2",
-    "16"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 6, 15, 16, 16 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00991",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 6 cm and height 7 cm?",
-   "options": [
-    "38.5 sq cm",
-    "31.5 sq cm",
-    "126 sq cm",
-    "15.75 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 7 = 31.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00992",
-   "question": "What is the distance between the points (4, 5) and (0, 5)?",
-   "options": [
-    "5 units",
-    "4 units",
-    "0 units",
-    "8 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-4)^2 + (0)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00993",
-   "question": "If 8x + 10 = 26, what is the value of x?",
-   "options": [
     "3",
-    "1",
-    "3.25",
-    "2"
-   ],
-   "answer": 3,
-   "explanation": "8x = 26 - 10 = 16, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00994",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "15",
-    "720",
-    "366",
-    "360"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 4)! = 360.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00995",
-   "question": "What is the median of the numbers 8, 11, 11, 12, 14?",
-   "options": [
-    "11",
-    "8",
-    "11.2",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 11, 11, 12, 14 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00996",
-   "question": "What is 4 to the power 2?",
-   "options": [
-    "16",
-    "4",
-    "25",
-    "32"
-   ],
-   "answer": 0,
-   "explanation": "4^2 = 16.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00997",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 10 cm?",
-   "options": [
-    "65 sq cm",
-    "110 sq cm",
-    "55 sq cm",
-    "240 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00998",
-   "question": "What is the distance between the points (4, 6) and (0, 9)?",
-   "options": [
-    "4 units",
-    "3 units",
-    "5 units",
-    "6 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (3)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-00999",
-   "question": "If 6x + 10 = 76, what is the value of x?",
-   "options": [
-    "10",
-    "11",
-    "12.666666666666666",
-    "22"
-   ],
-   "answer": 1,
-   "explanation": "6x = 76 - 10 = 66, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01000",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "79",
-    "84",
-    "82",
-    "80"
-   ],
-   "answer": 0,
-   "explanation": "79 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01001",
-   "question": "What is the median of the numbers 8, 9, 19, 20, 20?",
-   "options": [
-    "8",
-    "15.2",
-    "19",
-    "20"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 8, 9, 19, 20, 20 is 19.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01002",
-   "question": "What is 5 to the power 4?",
-   "options": [
-    "625",
-    "1296",
-    "125",
-    "1250"
-   ],
-   "answer": 0,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01003",
-   "question": "What is the distance between the points (6, 4) and (5, 8)?",
-   "options": [
-    "4.12 units",
-    "1 units",
-    "8.25 units",
-    "4 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01004",
-   "question": "If 7x + 16 = 93, what is the value of x?",
-   "options": [
-    "10",
-    "22",
-    "13.285714285714286",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "7x = 93 - 16 = 77, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01005",
-   "question": "What is the square of 12?",
-   "options": [
-    "288",
-    "144",
-    "156",
-    "24"
-   ],
-   "answer": 1,
-   "explanation": "12^2 = 144.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01006",
-   "question": "What is the median of the numbers 3, 8, 9, 12, 13?",
-   "options": [
-    "3",
-    "9",
-    "13",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 8, 9, 12, 13 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01007",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 2 cm and height 11 cm?",
-   "options": [
-    "49.5 sq cm",
-    "60.5 sq cm",
-    "154 sq cm",
-    "99 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 11 = 49.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01008",
-   "question": "What is the distance between the points (7, 2) and (1, 7)?",
-   "options": [
-    "11 units",
-    "15.62 units",
-    "5 units",
-    "7.81 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-6)^2 + (5)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01009",
-   "question": "If 6x + 9 = 27, what is the value of x?",
-   "options": [
-    "3",
-    "2",
     "5",
-    "6"
+    "6.8"
    ],
-   "answer": 0,
-   "explanation": "6x = 27 - 9 = 18, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01010",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "2520",
-    "5040",
-    "2527",
-    "21"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01011",
-   "question": "What is the median of the numbers 7, 8, 9, 12, 18?",
-   "options": [
-    "10.8",
-    "9",
-    "10",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 7, 8, 9, 12, 18 is 9.",
+   "answer": 2,
+   "explanation": "The middle value of 3, 4, 5, 9, 13 is 5.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01012",
-   "question": "What is 10 to the power 2?",
+   "id": "mathematics-00553",
+   "question": "What is 6 to the power 2?",
    "options": [
-    "1000",
-    "10",
-    "200",
-    "100"
+    "6",
+    "42",
+    "36",
+    "216"
    ],
-   "answer": 3,
-   "explanation": "10^2 = 100.",
+   "answer": 2,
+   "explanation": "6^2 = 36.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01013",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 3 cm?",
+   "id": "mathematics-00554",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 5 cm and height 10 cm?",
    "options": [
-    "162 sq cm",
-    "25.5 sq cm",
-    "22.5 sq cm",
+    "35 sq cm",
+    "100 sq cm",
+    "70 sq cm",
     "45 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01014",
-   "question": "What is the distance between the points (4, 6) and (1, 9)?",
-   "options": [
-    "6 units",
-    "3 units",
-    "4.24 units",
-    "5.24 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (3)^2) = 4.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01015",
-   "question": "If 8x + 18 = 82, what is the value of x?",
-   "options": [
-    "10",
-    "8",
-    "7",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "8x = 82 - 18 = 64, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01016",
-   "question": "What is the median of the numbers 4, 14, 19, 20, 20?",
-   "options": [
-    "4",
-    "19",
-    "20",
-    "15.4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 4, 14, 19, 20, 20 is 19.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01017",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 10 cm?",
-   "options": [
-    "75 sq cm",
-    "85 sq cm",
-    "540 sq cm",
-    "37.5 sq cm"
-   ],
    "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 10 = 75.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01018",
-   "question": "What is the distance between the points (7, 5) and (2, 4)?",
+   "id": "mathematics-00555",
+   "question": "What is the distance between the points (7, 1) and (5, 8)?",
    "options": [
-    "6 units",
-    "5.1 units",
-    "5 units",
-    "1 units"
+    "14.56 units",
+    "7 units",
+    "9 units",
+    "7.28 units"
    ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-5)^2 + (-1)^2) = 5.1.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((-2)^2 + (7)^2) = 7.28.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01019",
-   "question": "If 6x + 11 = 65, what is the value of x?",
+   "id": "mathematics-00556",
+   "question": "If 4x + 16 = 36, what is the value of x?",
    "options": [
-    "8",
-    "9",
-    "18",
-    "10.833333333333334"
+    "7",
+    "5",
+    "6",
+    "4"
    ],
    "answer": 1,
-   "explanation": "6x = 65 - 11 = 54, so x = 9.",
+   "explanation": "4x = 36 - 16 = 20, so x = 5.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01020",
-   "question": "What is the median of the numbers 1, 4, 5, 11, 16?",
+   "id": "mathematics-00557",
+   "question": "What is the median of the numbers 1, 1, 2, 6, 9?",
    "options": [
-    "6",
-    "7.4",
-    "5",
+    "9",
+    "2",
+    "3.8",
     "1"
    ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 4, 5, 11, 16 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01021",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 6 cm and height 4 cm?",
-   "options": [
-    "144 sq cm",
-    "12 sq cm",
-    "28 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 4 = 24.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01022",
-   "question": "What is the distance between the points (1, 9) and (1, 5)?",
-   "options": [
-    "5 units",
-    "8 units",
-    "4 units",
-    "0 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01023",
-   "question": "If 2x + 7 = 19, what is the value of x?",
-   "options": [
-    "8",
-    "7",
-    "12",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "2x = 19 - 7 = 12, so x = 6.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01024",
-   "question": "What is the square of 10?",
-   "options": [
-    "200",
-    "20",
-    "90",
-    "100"
-   ],
-   "answer": 3,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01025",
-   "question": "What is the median of the numbers 3, 4, 6, 12, 19?",
-   "options": [
-    "3",
-    "19",
-    "6",
-    "7"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 4, 6, 12, 19 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01026",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "162",
-    "90",
-    "81",
-    "9"
-   ],
-   "answer": 2,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01027",
-   "question": "What is the distance between the points (1, 3) and (2, 1)?",
-   "options": [
-    "1 units",
-    "2.24 units",
-    "3.24 units",
-    "4.47 units"
-   ],
    "answer": 1,
-   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01028",
-   "question": "If 2x + 17 = 23, what is the value of x?",
-   "options": [
-    "6",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "explanation": "2x = 23 - 17 = 6, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01029",
-   "question": "What is the median of the numbers 2, 11, 15, 16, 16?",
-   "options": [
-    "16",
-    "12",
-    "2",
-    "15"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 11, 15, 16, 16 is 15.",
+   "explanation": "The middle value of 1, 1, 2, 6, 9 is 2.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01030",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 7 cm and height 6 cm?",
-   "options": [
-    "294 sq cm",
-    "21 sq cm",
-    "42 sq cm",
-    "84 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01031",
-   "question": "What is the distance between the points (4, 0) and (3, 8)?",
-   "options": [
-    "16.12 units",
-    "9 units",
-    "8.06 units",
-    "8 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-1)^2 + (8)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01032",
-   "question": "If 2x + 0 = 18, what is the value of x?",
-   "options": [
-    "9",
-    "18",
-    "8",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "2x = 18 - 0 = 18, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01033",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "67",
-    "66",
-    "68",
-    "70"
-   ],
-   "answer": 0,
-   "explanation": "67 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01034",
-   "question": "What is the median of the numbers 5, 7, 7, 16, 17?",
-   "options": [
-    "8",
-    "7",
-    "17",
-    "10.4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 5, 7, 7, 16, 17 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01035",
-   "question": "What is 4 to the power 4?",
-   "options": [
-    "512",
-    "260",
-    "1024",
-    "256"
-   ],
-   "answer": 3,
-   "explanation": "4^4 = 256.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01036",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 7 cm and height 2 cm?",
-   "options": [
-    "5.5 sq cm",
-    "11 sq cm",
-    "22 sq cm",
-    "56 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01037",
-   "question": "What is the distance between the points (4, 5) and (3, 4)?",
-   "options": [
-    "1.41 units",
-    "2.83 units",
-    "1 units",
-    "2.41 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01038",
-   "question": "If 7x + 9 = 58, what is the value of x?",
-   "options": [
-    "6",
-    "14",
-    "7",
-    "8"
-   ],
-   "answer": 2,
-   "explanation": "7x = 58 - 9 = 49, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01039",
-   "question": "What is the square of 6?",
-   "options": [
-    "36",
-    "12",
-    "42",
-    "30"
-   ],
-   "answer": 0,
-   "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01040",
-   "question": "What is the median of the numbers 2, 9, 11, 14, 19?",
-   "options": [
-    "19",
-    "12",
-    "2",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 9, 11, 14, 19 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01041",
-   "question": "What is 13 to the power 4?",
-   "options": [
-    "371293",
-    "28561",
-    "2197",
-    "57122"
-   ],
-   "answer": 1,
-   "explanation": "13^4 = 28561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01042",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 11 cm and height 7 cm?",
-   "options": [
-    "28 sq cm",
-    "385 sq cm",
-    "112 sq cm",
-    "56 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01043",
-   "question": "What is the distance between the points (4, 7) and (5, 3)?",
-   "options": [
-    "1 units",
-    "5.12 units",
-    "4 units",
-    "4.12 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((1)^2 + (-4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01044",
-   "question": "If 9x + 0 = 45, what is the value of x?",
-   "options": [
-    "5",
-    "10",
-    "7",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "9x = 45 - 0 = 45, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01045",
-   "question": "What is the median of the numbers 4, 6, 7, 15, 20?",
-   "options": [
-    "20",
-    "7",
-    "8",
-    "4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 4, 6, 7, 15, 20 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01046",
-   "question": "What is 11 to the power 2?",
-   "options": [
-    "121",
-    "144",
-    "242",
-    "132"
-   ],
-   "answer": 0,
-   "explanation": "11^2 = 121.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01047",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 5 cm?",
-   "options": [
-    "52.5 sq cm",
-    "95 sq cm",
-    "440 sq cm",
-    "47.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 5 = 47.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01048",
-   "question": "What is the distance between the points (7, 6) and (2, 0)?",
-   "options": [
-    "7.81 units",
-    "8.81 units",
-    "11 units",
-    "5 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-5)^2 + (-6)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01049",
-   "question": "If 3x + 14 = 41, what is the value of x?",
-   "options": [
-    "10",
-    "8",
-    "13.666666666666666",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "3x = 41 - 14 = 27, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01050",
-   "question": "What is the square of 6?",
+   "id": "mathematics-00558",
+   "question": "What is 6 to the power 2?",
    "options": [
     "49",
-    "36",
     "42",
-    "12"
+    "36",
+    "216"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "6^2 = 36.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01051",
-   "question": "What is the median of the numbers 2, 3, 6, 6, 17?",
-   "options": [
-    "6",
-    "6.8",
-    "7",
-    "17"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 3, 6, 6, 17 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01052",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "64",
-    "72",
-    "81",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "8^2 = 64.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01053",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 4 cm and height 6 cm?",
-   "options": [
-    "51 sq cm",
-    "264 sq cm",
-    "45 sq cm",
-    "90 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01054",
-   "question": "What is the distance between the points (0, 8) and (8, 7)?",
-   "options": [
-    "8.06 units",
-    "8 units",
-    "9.06 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((8)^2 + (-1)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01055",
-   "question": "If 10x + 2 = 22, what is the value of x?",
-   "options": [
-    "3",
-    "2.2",
-    "2",
-    "1"
-   ],
-   "answer": 2,
-   "explanation": "10x = 22 - 2 = 20, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01056",
-   "question": "What is the median of the numbers 10, 12, 14, 18, 19?",
-   "options": [
-    "14",
-    "10",
-    "19",
-    "15"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 10, 12, 14, 18, 19 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01057",
-   "question": "What is 3 to the power 4?",
-   "options": [
-    "256",
-    "162",
-    "243",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "3^4 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01058",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 5 cm?",
-   "options": [
-    "27.5 sq cm",
-    "32.5 sq cm",
-    "13.75 sq cm",
-    "150 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 5 = 27.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01059",
-   "question": "What is the distance between the points (7, 4) and (2, 9)?",
-   "options": [
-    "14.14 units",
-    "5 units",
-    "10 units",
-    "7.07 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (5)^2) = 7.07.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01060",
-   "question": "If 9x + 8 = 71, what is the value of x?",
-   "options": [
-    "14",
-    "6",
-    "7",
-    "8"
-   ],
-   "answer": 2,
-   "explanation": "9x = 71 - 8 = 63, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01061",
-   "question": "What is the median of the numbers 2, 4, 4, 12, 17?",
-   "options": [
-    "17",
-    "4",
-    "2",
-    "5"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 4, 4, 12, 17 is 4.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01062",
-   "question": "What is 8 to the power 3?",
-   "options": [
-    "520",
-    "512",
-    "64",
-    "1024"
-   ],
-   "answer": 1,
-   "explanation": "8^3 = 512.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01063",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 6 cm and height 11 cm?",
-   "options": [
-    "594 sq cm",
-    "41.25 sq cm",
-    "93.5 sq cm",
-    "82.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 11 = 82.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01064",
-   "question": "What is the distance between the points (3, 1) and (8, 3)?",
-   "options": [
-    "2 units",
-    "5.39 units",
-    "10.77 units",
-    "7 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((5)^2 + (2)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01065",
-   "question": "If 9x + 16 = 115, what is the value of x?",
-   "options": [
-    "11",
-    "12",
-    "22",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "9x = 115 - 16 = 99, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01066",
-   "question": "What is the median of the numbers 7, 16, 19, 20, 20?",
-   "options": [
-    "16.4",
-    "19",
-    "7",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 7, 16, 19, 20, 20 is 19.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01067",
-   "question": "What is 14 to the power 4?",
-   "options": [
-    "50625",
-    "38416",
-    "537824",
-    "2744"
-   ],
-   "answer": 1,
-   "explanation": "14^4 = 38416.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01068",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 11 cm and height 4 cm?",
-   "options": [
-    "30 sq cm",
-    "52 sq cm",
-    "88 sq cm",
-    "26 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 4 = 26.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01069",
-   "question": "What is the distance between the points (8, 8) and (8, 4)?",
-   "options": [
-    "4 units",
-    "5 units",
-    "0 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01070",
-   "question": "If 10x + 4 = 114, what is the value of x?",
-   "options": [
-    "11.4",
-    "11",
-    "22",
-    "13"
-   ],
-   "answer": 1,
-   "explanation": "10x = 114 - 4 = 110, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01071",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "20",
-    "17",
-    "16",
-    "18"
-   ],
-   "answer": 1,
-   "explanation": "17 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01072",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "362880",
-    "15129",
-    "126",
-    "15120"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01073",
-   "question": "What is the median of the numbers 3, 7, 12, 15, 17?",
-   "options": [
-    "10.8",
-    "17",
-    "12",
-    "3"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 7, 12, 15, 17 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01074",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 7 cm and height 6 cm?",
-   "options": [
-    "13.5 sq cm",
-    "54 sq cm",
-    "33 sq cm",
-    "27 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 6 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01075",
-   "question": "What is the distance between the points (4, 0) and (0, 8)?",
-   "options": [
-    "8.94 units",
-    "9.94 units",
-    "8 units",
-    "17.89 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-4)^2 + (8)^2) = 8.94.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01076",
-   "question": "If 5x + 19 = 29, what is the value of x?",
-   "options": [
-    "2",
-    "5.8",
-    "3",
-    "1"
-   ],
-   "answer": 0,
-   "explanation": "5x = 29 - 19 = 10, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01077",
-   "question": "What is the median of the numbers 6, 7, 7, 15, 18?",
-   "options": [
-    "8",
-    "7",
-    "10.6",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 7, 7, 15, 18 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01078",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 3 cm and height 8 cm?",
-   "options": [
-    "48 sq cm",
-    "12 sq cm",
-    "24 sq cm",
-    "32 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 8 = 24.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01079",
-   "question": "What is the distance between the points (6, 2) and (5, 3)?",
-   "options": [
-    "2 units",
-    "1.41 units",
-    "2.41 units",
-    "1 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-1)^2 + (1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01080",
-   "question": "If 6x + 4 = 16, what is the value of x?",
-   "options": [
-    "1",
-    "2.6666666666666665",
-    "2",
-    "4"
-   ],
-   "answer": 2,
-   "explanation": "6x = 16 - 4 = 12, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01081",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "50",
-    "47",
-    "48",
-    "46"
-   ],
-   "answer": 1,
-   "explanation": "47 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01082",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "5040",
-    "217",
-    "210",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 3)! = 210.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01083",
-   "question": "What is the median of the numbers 2, 6, 6, 8, 20?",
-   "options": [
-    "20",
-    "7",
-    "2",
-    "6"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 6, 6, 8, 20 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01084",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 6 cm and height 8 cm?",
-   "options": [
-    "24 sq cm",
-    "288 sq cm",
-    "56 sq cm",
-    "48 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01085",
-   "question": "What is the distance between the points (5, 2) and (6, 0)?",
-   "options": [
-    "1 units",
-    "4.47 units",
-    "2.24 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01086",
-   "question": "If 3x + 1 = 16, what is the value of x?",
-   "options": [
-    "5",
-    "5.333333333333333",
-    "4",
-    "7"
-   ],
-   "answer": 0,
-   "explanation": "3x = 16 - 1 = 15, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01087",
-   "question": "What is the square of 7?",
-   "options": [
-    "64",
-    "14",
-    "49",
-    "42"
-   ],
-   "answer": 2,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01088",
-   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "40328",
-    "20160",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01089",
-   "question": "What is the median of the numbers 1, 7, 10, 15, 18?",
-   "options": [
-    "18",
-    "1",
-    "11",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 7, 10, 15, 18 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01090",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 7 cm and height 10 cm?",
-   "options": [
-    "65 sq cm",
-    "27.5 sq cm",
-    "55 sq cm",
-    "280 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01091",
-   "question": "What is the distance between the points (4, 5) and (5, 0)?",
-   "options": [
-    "6 units",
-    "6.1 units",
-    "5 units",
-    "5.1 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01092",
-   "question": "If 4x + 11 = 43, what is the value of x?",
-   "options": [
-    "10",
-    "9",
-    "8",
-    "10.75"
-   ],
-   "answer": 2,
-   "explanation": "4x = 43 - 11 = 32, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01093",
-   "question": "What is the median of the numbers 3, 8, 8, 10, 11?",
-   "options": [
-    "11",
-    "8",
-    "3",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 8, 8, 10, 11 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01094",
-   "question": "What is the distance between the points (2, 8) and (2, 0)?",
-   "options": [
-    "0 units",
-    "16 units",
-    "9 units",
-    "8 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (-8)^2) = 8.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01095",
-   "question": "If 2x + 2 = 8, what is the value of x?",
-   "options": [
-    "4",
-    "2",
-    "3",
-    "6"
-   ],
-   "answer": 2,
-   "explanation": "2x = 8 - 2 = 6, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01096",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "60",
-    "5",
-    "125",
-    "120"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 5! / (5 - 4)! = 120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01097",
-   "question": "What is the median of the numbers 4, 9, 11, 14, 19?",
-   "options": [
-    "12",
-    "19",
-    "11",
-    "11.4"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 4, 9, 11, 14, 19 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01098",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 7 cm and height 11 cm?",
-   "options": [
-    "46.75 sq cm",
-    "93.5 sq cm",
-    "187 sq cm",
-    "104.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 11 = 93.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01099",
-   "question": "What is the distance between the points (9, 9) and (6, 6)?",
-   "options": [
-    "4.24 units",
-    "3 units",
-    "8.49 units",
-    "5.24 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-3)^2 + (-3)^2) = 4.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01100",
-   "question": "If 7x + 8 = 36, what is the value of x?",
-   "options": [
-    "5",
-    "8",
-    "6",
-    "4"
-   ],
-   "answer": 3,
-   "explanation": "7x = 36 - 8 = 28, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01101",
-   "question": "What is the median of the numbers 1, 3, 6, 10, 11?",
-   "options": [
-    "7",
-    "6.2",
-    "6",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 3, 6, 10, 11 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01102",
-   "question": "What is 9 to the power 4?",
-   "options": [
-    "6570",
-    "729",
-    "13122",
-    "6561"
-   ],
-   "answer": 3,
-   "explanation": "9^4 = 6561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01103",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 10 cm and height 3 cm?",
-   "options": [
-    "24 sq cm",
-    "42 sq cm",
-    "21 sq cm",
-    "10.5 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 3 = 21.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01104",
-   "question": "What is the distance between the points (0, 1) and (3, 5)?",
-   "options": [
-    "3 units",
-    "6 units",
-    "5 units",
-    "10 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((3)^2 + (4)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01105",
-   "question": "What is the square of 7?",
-   "options": [
-    "56",
-    "64",
-    "14",
-    "49"
-   ],
-   "answer": 3,
-   "explanation": "7^2 = 49.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01106",
-   "question": "What is the median of the numbers 1, 4, 8, 12, 13?",
-   "options": [
-    "7.6",
-    "8",
-    "13",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 4, 8, 12, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01107",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 7 cm?",
-   "options": [
-    "45.5 sq cm",
-    "22.75 sq cm",
-    "52.5 sq cm",
-    "210 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01108",
-   "question": "What is the distance between the points (1, 9) and (1, 4)?",
-   "options": [
-    "10 units",
-    "6 units",
-    "0 units",
-    "5 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (-5)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01109",
-   "question": "If 10x + 14 = 144, what is the value of x?",
-   "options": [
-    "13",
-    "15",
-    "12",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "10x = 144 - 14 = 130, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01110",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "362880",
-    "120",
-    "15120",
-    "126"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01111",
-   "question": "What is the median of the numbers 3, 7, 8, 16, 19?",
-   "options": [
-    "19",
-    "8",
-    "10.6",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 7, 8, 16, 19 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01112",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "81",
-    "729",
-    "9",
-    "90"
-   ],
-   "answer": 0,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01113",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 3 cm?",
-   "options": [
-    "9.75 sq cm",
-    "19.5 sq cm",
-    "22.5 sq cm",
-    "39 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 3 = 19.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01114",
-   "question": "What is the distance between the points (1, 5) and (2, 9)?",
-   "options": [
-    "4.12 units",
-    "1 units",
-    "5 units",
-    "8.25 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01115",
-   "question": "If 8x + 15 = 79, what is the value of x?",
-   "options": [
-    "9",
-    "7",
-    "8",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "8x = 79 - 15 = 64, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01116",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 7 available items? (nPr)",
-   "options": [
-    "105",
-    "35",
-    "210",
-    "217"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 7! / (7 - 3)! = 210.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01117",
-   "question": "What is the median of the numbers 10, 13, 15, 15, 20?",
-   "options": [
-    "20",
-    "16",
-    "15",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 10, 13, 15, 15, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01118",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 9 cm?",
-   "options": [
-    "36 sq cm",
-    "81 sq cm",
-    "72 sq cm",
-    "144 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01119",
-   "question": "What is the distance between the points (8, 5) and (8, 7)?",
-   "options": [
-    "4 units",
-    "3 units",
-    "0 units",
-    "2 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (2)^2) = 2.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01120",
-   "question": "If 10x + 18 = 88, what is the value of x?",
-   "options": [
-    "8.8",
-    "7",
-    "6",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "10x = 88 - 18 = 70, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01121",
-   "question": "What is the median of the numbers 3, 9, 12, 17, 18?",
-   "options": [
-    "11.8",
-    "3",
-    "13",
-    "12"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 9, 12, 17, 18 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01122",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 7 cm and height 4 cm?",
-   "options": [
-    "14 sq cm",
-    "196 sq cm",
-    "56 sq cm",
-    "28 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 4 = 28.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01123",
-   "question": "What is the distance between the points (0, 8) and (7, 1)?",
-   "options": [
-    "10.9 units",
-    "14 units",
-    "9.9 units",
-    "7 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((7)^2 + (-7)^2) = 9.9.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01124",
-   "question": "If 2x + 14 = 32, what is the value of x?",
-   "options": [
-    "16",
-    "9",
-    "11",
-    "8"
-   ],
-   "answer": 1,
-   "explanation": "2x = 32 - 14 = 18, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01125",
-   "question": "What is the median of the numbers 4, 7, 11, 13, 19?",
-   "options": [
-    "11",
-    "4",
-    "12",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 7, 11, 13, 19 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01126",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "100",
-    "162",
-    "9",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01127",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 4 cm and height 7 cm?",
-   "options": [
-    "280 sq cm",
-    "24.5 sq cm",
-    "49 sq cm",
-    "56 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 7 = 49.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01128",
-   "question": "What is the distance between the points (0, 6) and (4, 7)?",
-   "options": [
-    "4.12 units",
-    "8.25 units",
-    "5 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((4)^2 + (1)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01129",
-   "question": "If 2x + 14 = 36, what is the value of x?",
-   "options": [
-    "13",
-    "11",
-    "22",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "2x = 36 - 14 = 22, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01130",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "56",
-    "54",
-    "53",
-    "58"
-   ],
-   "answer": 2,
-   "explanation": "53 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01131",
-   "question": "What is the median of the numbers 6, 7, 8, 14, 17?",
-   "options": [
-    "6",
-    "9",
-    "10.4",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 6, 7, 8, 14, 17 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01132",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 5 cm and height 4 cm?",
-   "options": [
-    "28 sq cm",
-    "40 sq cm",
-    "14 sq cm",
-    "18 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 4 = 14.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01133",
-   "question": "What is the distance between the points (5, 9) and (1, 4)?",
-   "options": [
-    "9 units",
-    "5 units",
-    "6.4 units",
-    "4 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (-5)^2) = 6.4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01134",
-   "question": "If 10x + 11 = 111, what is the value of x?",
-   "options": [
-    "11.1",
-    "11",
-    "20",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "10x = 111 - 11 = 100, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01135",
-   "question": "What is the square of 9?",
-   "options": [
-    "100",
-    "162",
-    "18",
-    "81"
-   ],
-   "answer": 3,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01136",
-   "question": "What is the median of the numbers 4, 6, 14, 15, 20?",
-   "options": [
-    "15",
-    "11.8",
-    "20",
-    "14"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 4, 6, 14, 15, 20 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01137",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 11 cm?",
-   "options": [
-    "35.75 sq cm",
-    "143 sq cm",
-    "71.5 sq cm",
-    "242 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 11 = 71.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01138",
-   "question": "What is the distance between the points (6, 9) and (3, 3)?",
-   "options": [
-    "6.71 units",
-    "7.71 units",
-    "9 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-3)^2 + (-6)^2) = 6.71.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01139",
-   "question": "If 7x + 11 = 39, what is the value of x?",
-   "options": [
-    "4",
-    "5.571428571428571",
-    "5",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "7x = 39 - 11 = 28, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01140",
-   "question": "What is the square of 9?",
-   "options": [
-    "18",
-    "81",
-    "90",
-    "162"
-   ],
-   "answer": 1,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01141",
-   "question": "What is the median of the numbers 1, 7, 9, 14, 18?",
-   "options": [
-    "10",
-    "18",
-    "1",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 7, 9, 14, 18 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01142",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 4 cm and height 6 cm?",
-   "options": [
-    "24 sq cm",
-    "30 sq cm",
-    "12 sq cm",
-    "96 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 6 = 24.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01143",
-   "question": "What is the distance between the points (6, 8) and (5, 4)?",
-   "options": [
-    "4 units",
-    "4.12 units",
-    "1 units",
-    "5 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-1)^2 + (-4)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01144",
-   "question": "If 2x + 2 = 20, what is the value of x?",
-   "options": [
-    "9",
-    "10",
-    "8",
-    "11"
-   ],
-   "answer": 0,
-   "explanation": "2x = 20 - 2 = 18, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01145",
-   "question": "What is the median of the numbers 1, 4, 19, 19, 20?",
-   "options": [
-    "20",
-    "19",
-    "1",
-    "12.6"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 4, 19, 19, 20 is 19.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01146",
-   "question": "What is 11 to the power 4?",
-   "options": [
-    "14641",
-    "29282",
-    "14652",
-    "1331"
-   ],
-   "answer": 0,
-   "explanation": "11^4 = 14641.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01147",
+   "id": "mathematics-00559",
    "question": "What is the area of a trapezium with parallel sides 10 cm and 10 cm and height 4 cm?",
    "options": [
-    "400 sq cm",
-    "44 sq cm",
     "80 sq cm",
+    "20 sq cm",
+    "44 sq cm",
     "40 sq cm"
    ],
    "answer": 3,
@@ -17219,146 +8399,2186 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01148",
-   "question": "What is the distance between the points (4, 6) and (3, 8)?",
+   "id": "mathematics-00560",
+   "question": "What is the distance between the points (6, 9) and (1, 6)?",
    "options": [
-    "1 units",
-    "3.24 units",
-    "2.24 units",
-    "4.47 units"
+    "3 units",
+    "5.83 units",
+    "8 units",
+    "11.66 units"
    ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-1)^2 + (2)^2) = 2.24.",
+   "answer": 1,
+   "explanation": "Distance = sqrt((-5)^2 + (-3)^2) = 5.83.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01149",
-   "question": "If 5x + 13 = 28, what is the value of x?",
+   "id": "mathematics-00561",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "4",
-    "2",
-    "3",
-    "6"
+    "0.25",
+    "0.43",
+    "1",
+    "0.5"
    ],
-   "answer": 2,
-   "explanation": "5x = 28 - 13 = 15, so x = 3.",
+   "answer": 3,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00562",
+   "question": "If 3x + 6 = 39, what is the value of x?",
+   "options": [
+    "12",
+    "11",
+    "10",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "3x = 39 - 6 = 33, so x = 11.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01150",
-   "question": "What is the median of the numbers 4, 9, 11, 13, 18?",
+   "id": "mathematics-00563",
+   "question": "What is the square of 6?",
    "options": [
-    "12",
-    "4",
-    "11",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 4, 9, 11, 13, 18 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01151",
-   "question": "What is 6 to the power 2?",
-   "options": [
-    "49",
-    "42",
     "36",
-    "72"
+    "72",
+    "42",
+    "12"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "6^2 = 36.",
-   "topic": "Indices",
+   "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01152",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 4 cm and height 3 cm?",
+   "id": "mathematics-00564",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "24 sq cm",
-    "6 sq cm",
-    "48 sq cm",
-    "12 sq cm"
+    "33",
+    "35",
+    "32",
+    "29"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 3 = 12.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01153",
-   "question": "What is the distance between the points (6, 1) and (6, 9)?",
-   "options": [
-    "16 units",
-    "0 units",
-    "8 units",
-    "9 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((0)^2 + (8)^2) = 8.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01154",
-   "question": "If 2x + 10 = 22, what is the value of x?",
-   "options": [
-    "8",
-    "7",
-    "6",
-    "11"
-   ],
-   "answer": 2,
-   "explanation": "2x = 22 - 10 = 12, so x = 6.",
-   "topic": "Simple Equations",
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01155",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "id": "mathematics-00565",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
    "options": [
-    "5040",
-    "24",
-    "35",
-    "840"
+    "15",
+    "16",
+    "12",
+    "13"
    ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01156",
-   "question": "What is the median of the numbers 1, 2, 7, 9, 19?",
+   "id": "mathematics-00566",
+   "question": "What is the median of the numbers 1, 1, 14, 14, 18?",
    "options": [
-    "19",
-    "1",
-    "7",
-    "7.6"
+    "18",
+    "14",
+    "15",
+    "1"
    ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 2, 7, 9, 19 is 7.",
+   "answer": 1,
+   "explanation": "The middle value of 1, 1, 14, 14, 18 is 14.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01157",
+   "id": "mathematics-00567",
+   "question": "What is 8 to the power 3?",
+   "options": [
+    "64",
+    "729",
+    "512",
+    "520"
+   ],
+   "answer": 2,
+   "explanation": "8^3 = 512.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00568",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 11 cm and height 2 cm?",
+   "options": [
+    "15 sq cm",
+    "88 sq cm",
+    "30 sq cm",
+    "17 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 2 = 15.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00569",
+   "question": "What is the distance between the points (1, 1) and (5, 4)?",
+   "options": [
+    "5 units",
+    "3 units",
+    "6 units",
+    "10 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((4)^2 + (3)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00570",
+   "question": "If 8x + 12 = 76, what is the value of x?",
+   "options": [
+    "8",
+    "9.5",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "8x = 76 - 12 = 64, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00571",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "25",
+    "4",
+    "24",
+    "48"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00572",
+   "question": "What is the median of the numbers 2, 3, 6, 9, 13?",
+   "options": [
+    "7",
+    "6.6",
+    "13",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 3, 6, 9, 13 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00573",
+   "question": "What is 5 to the power 3?",
+   "options": [
+    "250",
+    "125",
+    "216",
+    "130"
+   ],
+   "answer": 1,
+   "explanation": "5^3 = 125.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00574",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 5 cm and height 7 cm?",
+   "options": [
+    "31.5 sq cm",
+    "24.5 sq cm",
+    "12.25 sq cm",
+    "70 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 7 = 24.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00575",
+   "question": "What is the distance between the points (6, 6) and (7, 7)?",
+   "options": [
+    "2.83 units",
+    "1.41 units",
+    "1 units",
+    "2 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00576",
+   "question": "If 6x + 10 = 28, what is the value of x?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "6x = 28 - 10 = 18, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00577",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "17",
+    "22",
+    "18",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00578",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "5040",
+    "7",
+    "5043",
+    "2520"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00579",
+   "question": "What is the median of the numbers 1, 6, 10, 17, 17?",
+   "options": [
+    "17",
+    "10.2",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 6, 10, 17, 17 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00580",
+   "question": "What is 10 to the power 3?",
+   "options": [
+    "2000",
+    "1000",
+    "1010",
+    "10000"
+   ],
+   "answer": 1,
+   "explanation": "10^3 = 1000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00581",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 10 cm and height 9 cm?",
+   "options": [
+    "90 sq cm",
+    "900 sq cm",
+    "45 sq cm",
+    "180 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 9 = 90.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00582",
+   "question": "What is the distance between the points (2, 7) and (7, 5)?",
+   "options": [
+    "2 units",
+    "6.39 units",
+    "5 units",
+    "5.39 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((5)^2 + (-2)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00583",
+   "question": "If 10x + 0 = 120, what is the value of x?",
+   "options": [
+    "11",
+    "13",
+    "24",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "10x = 120 - 0 = 120, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00584",
+   "question": "What is the square of 11?",
+   "options": [
+    "144",
+    "110",
+    "22",
+    "121"
+   ],
+   "answer": 3,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00585",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "130",
+    "128",
+    "129",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00586",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "344",
+    "336",
+    "672",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00587",
+   "question": "What is the median of the numbers 6, 13, 15, 18, 19?",
+   "options": [
+    "14.2",
+    "15",
+    "16",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 6, 13, 15, 18, 19 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00588",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "13",
+    "182",
+    "196",
+    "169"
+   ],
+   "answer": 3,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00589",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 10 cm?",
+   "options": [
+    "45 sq cm",
+    "55 sq cm",
+    "180 sq cm",
+    "90 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 10 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00590",
+   "question": "What is the distance between the points (1, 4) and (0, 8)?",
+   "options": [
+    "4 units",
+    "1 units",
+    "4.12 units",
+    "8.25 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-1)^2 + (4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00591",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.38",
+    "0.5",
+    "0.75"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00592",
+   "question": "If 7x + 5 = 40, what is the value of x?",
+   "options": [
+    "10",
+    "5.71",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "7x = 40 - 5 = 35, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00593",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "98",
+    "99",
+    "97",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00594",
+   "question": "What is the median of the numbers 1, 2, 8, 15, 20?",
+   "options": [
+    "1",
+    "9",
+    "20",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 2, 8, 15, 20 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00595",
+   "question": "What is 14 to the power 2?",
+   "options": [
+    "225",
+    "392",
+    "2744",
+    "196"
+   ],
+   "answer": 3,
+   "explanation": "14^2 = 196.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00596",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 10 cm?",
+   "options": [
+    "55 sq cm",
+    "65 sq cm",
+    "300 sq cm",
+    "110 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00597",
+   "question": "What is the distance between the points (6, 5) and (4, 9)?",
+   "options": [
+    "4.47 units",
+    "8.94 units",
+    "5.47 units",
+    "6 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-2)^2 + (4)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00598",
+   "question": "A bag contains 3 red and 3 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.6",
+    "0.75",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 3 of 6, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00599",
+   "question": "If 8x + 2 = 98, what is the value of x?",
+   "options": [
+    "13",
+    "12.25",
+    "12",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "8x = 98 - 2 = 96, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00600",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "1",
+    "9",
+    "18",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00601",
+   "question": "What is the median of the numbers 10, 12, 12, 16, 18?",
+   "options": [
+    "13.6",
+    "18",
+    "10",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 10, 12, 12, 16, 18 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00602",
+   "question": "What is 10 to the power 4?",
+   "options": [
+    "20000",
+    "10010",
+    "100000",
+    "10000"
+   ],
+   "answer": 3,
+   "explanation": "10^4 = 10000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00603",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 11 cm and height 5 cm?",
+   "options": [
+    "25 sq cm",
+    "50 sq cm",
+    "55 sq cm",
+    "100 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 5 = 50.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00604",
+   "question": "What is the distance between the points (0, 4) and (1, 6)?",
+   "options": [
+    "1 units",
+    "2.24 units",
+    "3 units",
+    "4.47 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((1)^2 + (2)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00605",
+   "question": "If 10x + 8 = 118, what is the value of x?",
+   "options": [
+    "11",
+    "13",
+    "22",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "10x = 118 - 8 = 110, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00606",
+   "question": "What is the square of 2?",
+   "options": [
+    "9",
+    "8",
+    "2",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "2^2 = 4.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00607",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "135",
+    "131",
+    "133",
+    "136"
+   ],
+   "answer": 1,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00608",
+   "question": "What is the median of the numbers 4, 11, 16, 17, 19?",
+   "options": [
+    "13.4",
+    "16",
+    "4",
+    "19"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 11, 16, 17, 19 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00609",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 9 cm and height 5 cm?",
+   "options": [
+    "95 sq cm",
+    "450 sq cm",
+    "52.5 sq cm",
+    "47.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 5 = 47.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00610",
+   "question": "What is the distance between the points (3, 6) and (9, 4)?",
+   "options": [
+    "7.32 units",
+    "6.32 units",
+    "6 units",
+    "2 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((6)^2 + (-2)^2) = 6.32.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00611",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.44",
+    "0.25",
+    "0.5",
+    "0.53"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00612",
+   "question": "If 2x + 2 = 16, what is the value of x?",
+   "options": [
+    "9",
+    "14",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "2x = 16 - 2 = 14, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00613",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "84",
+    "88",
+    "83",
+    "87"
+   ],
+   "answer": 2,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00614",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "12",
+    "16",
+    "24",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00615",
+   "question": "What is the median of the numbers 4, 8, 9, 17, 17?",
+   "options": [
+    "9",
+    "10",
+    "17",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 4, 8, 9, 17, 17 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00616",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 3 cm and height 5 cm?",
+   "options": [
+    "7.5 sq cm",
+    "15 sq cm",
+    "20 sq cm",
+    "30 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 5 = 15.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00617",
+   "question": "What is the distance between the points (5, 1) and (1, 8)?",
+   "options": [
+    "7 units",
+    "9.06 units",
+    "8.06 units",
+    "11 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-4)^2 + (7)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00618",
+   "question": "If 9x + 6 = 60, what is the value of x?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "6.67"
+   ],
+   "answer": 0,
+   "explanation": "9x = 60 - 6 = 54, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00619",
+   "question": "What is the square of 4?",
+   "options": [
+    "8",
+    "20",
+    "32",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00620",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "67",
+    "72",
+    "69",
+    "70"
+   ],
+   "answer": 0,
+   "explanation": "67 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00621",
+   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362883",
+    "362881",
+    "362889",
+    "362880"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00622",
+   "question": "What is the median of the numbers 3, 8, 8, 11, 14?",
+   "options": [
+    "14",
+    "8.8",
+    "8",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 8, 8, 11, 14 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00623",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "1728",
+    "144",
+    "3456",
+    "20736"
+   ],
+   "answer": 0,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00624",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 10 cm and height 11 cm?",
+   "options": [
+    "77 sq cm",
+    "132 sq cm",
+    "66 sq cm",
+    "220 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 11 = 66.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00625",
+   "question": "What is the distance between the points (9, 0) and (4, 6)?",
+   "options": [
+    "7.81 units",
+    "15.62 units",
+    "8.81 units",
+    "5 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-5)^2 + (6)^2) = 7.81.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00626",
+   "question": "If 10x + 4 = 134, what is the value of x?",
+   "options": [
+    "15",
+    "13.4",
+    "13",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "10x = 134 - 4 = 130, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00627",
+   "question": "What is the square of 12?",
+   "options": [
+    "156",
+    "144",
+    "24",
+    "169"
+   ],
+   "answer": 1,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00628",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "40",
+    "39",
+    "38",
+    "37"
+   ],
+   "answer": 3,
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00629",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "18",
+    "10",
+    "1",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00630",
+   "question": "What is the median of the numbers 3, 4, 10, 13, 20?",
+   "options": [
+    "10",
+    "3",
+    "11",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 4, 10, 13, 20 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00631",
+   "question": "What is 11 to the power 4?",
+   "options": [
+    "161051",
+    "14641",
+    "20736",
+    "29282"
+   ],
+   "answer": 1,
+   "explanation": "11^4 = 14641.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00632",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 2 cm and height 2 cm?",
+   "options": [
+    "11 sq cm",
+    "9 sq cm",
+    "4.5 sq cm",
+    "18 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 2 = 9.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00633",
+   "question": "What is the distance between the points (2, 2) and (6, 4)?",
+   "options": [
+    "4.47 units",
+    "6 units",
+    "5.47 units",
+    "2 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((4)^2 + (2)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00634",
+   "question": "If 4x + 3 = 31, what is the value of x?",
+   "options": [
+    "6",
+    "7.75",
+    "7",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "4x = 31 - 3 = 28, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00635",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "65",
+    "59",
+    "60",
+    "63"
+   ],
+   "answer": 1,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00636",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "7",
+    "5040",
+    "8",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 1)! = 7.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00637",
+   "question": "What is the median of the numbers 13, 14, 18, 18, 20?",
+   "options": [
+    "18",
+    "19",
+    "20",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 13, 14, 18, 18, 20 is 18.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00638",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 11 cm and height 4 cm?",
+   "options": [
+    "34 sq cm",
+    "15 sq cm",
+    "30 sq cm",
+    "176 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 4 = 30.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00639",
+   "question": "What is the distance between the points (3, 6) and (6, 1)?",
+   "options": [
+    "6.83 units",
+    "11.66 units",
+    "8 units",
+    "5.83 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((3)^2 + (-5)^2) = 5.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00640",
+   "question": "If 8x + 9 = 33, what is the value of x?",
+   "options": [
+    "5",
+    "3",
+    "4.13",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "8x = 33 - 9 = 24, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00641",
+   "question": "What is the square of 7?",
+   "options": [
+    "42",
+    "98",
+    "49",
+    "64"
+   ],
+   "answer": 2,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00642",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "102",
+    "97",
+    "104",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00643",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "6723",
+    "6720",
+    "6728",
+    "40320"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 5)! = 6720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00644",
+   "question": "What is the median of the numbers 1, 3, 5, 13, 16?",
+   "options": [
+    "5",
+    "7.6",
+    "1",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 3, 5, 13, 16 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00645",
+   "question": "What is 10 to the power 2?",
+   "options": [
+    "121",
+    "10",
+    "110",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "10^2 = 100.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00646",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 2 cm and height 10 cm?",
+   "options": [
+    "30 sq cm",
+    "60 sq cm",
+    "120 sq cm",
+    "70 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 10 = 60.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00647",
+   "question": "What is the distance between the points (6, 5) and (1, 6)?",
+   "options": [
+    "6.1 units",
+    "6 units",
+    "5 units",
+    "5.1 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-5)^2 + (1)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00648",
+   "question": "If 8x + 1 = 81, what is the value of x?",
+   "options": [
+    "11",
+    "10",
+    "9",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "8x = 81 - 1 = 80, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00649",
+   "question": "What is the square of 9?",
+   "options": [
+    "81",
+    "72",
+    "90",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00650",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "17",
+    "21",
+    "20",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00651",
+   "question": "What is the median of the numbers 6, 8, 11, 14, 19?",
+   "options": [
+    "11",
+    "12",
+    "6",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 6, 8, 11, 14, 19 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00652",
+   "question": "What is 14 to the power 4?",
+   "options": [
+    "38416",
+    "2744",
+    "537824",
+    "50625"
+   ],
+   "answer": 0,
+   "explanation": "14^4 = 38416.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00653",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 9 cm and height 7 cm?",
+   "options": [
+    "126 sq cm",
+    "70 sq cm",
+    "63 sq cm",
+    "567 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 7 = 63.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00654",
+   "question": "What is the distance between the points (2, 1) and (0, 5)?",
+   "options": [
+    "2 units",
+    "6 units",
+    "4.47 units",
+    "8.94 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-2)^2 + (4)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00655",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00656",
+   "question": "If 8x + 5 = 21, what is the value of x?",
+   "options": [
+    "1",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "8x = 21 - 5 = 16, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00657",
+   "question": "What is the square of 11?",
+   "options": [
+    "110",
+    "121",
+    "242",
+    "132"
+   ],
+   "answer": 1,
+   "explanation": "11^2 = 121.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00658",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "133",
+    "130",
+    "128",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00659",
+   "question": "What is the median of the numbers 8, 10, 11, 12, 15?",
+   "options": [
+    "12",
+    "11",
+    "15",
+    "11.2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 8, 10, 11, 12, 15 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00660",
+   "question": "What is 13 to the power 3?",
+   "options": [
+    "2197",
+    "169",
+    "4394",
+    "2210"
+   ],
+   "answer": 0,
+   "explanation": "13^3 = 2197.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00661",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 9 cm?",
+   "options": [
+    "270 sq cm",
+    "117 sq cm",
+    "58.5 sq cm",
+    "29.25 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 9 = 58.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00662",
+   "question": "What is the distance between the points (3, 7) and (8, 7)?",
+   "options": [
+    "6 units",
+    "5 units",
+    "10 units",
+    "0 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((5)^2 + (0)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00663",
+   "question": "If 4x + 1 = 41, what is the value of x?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "10.25"
+   ],
+   "answer": 0,
+   "explanation": "4x = 41 - 1 = 40, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00664",
+   "question": "What is the square of 9?",
+   "options": [
+    "72",
+    "100",
+    "81",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00665",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "53",
+    "55",
+    "57",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00666",
+   "question": "What is the median of the numbers 4, 10, 10, 12, 19?",
+   "options": [
+    "10",
+    "11",
+    "4",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 4, 10, 10, 12, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00667",
+   "question": "What is 9 to the power 2?",
+   "options": [
+    "729",
+    "81",
+    "90",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "9^2 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00668",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 11 cm and height 9 cm?",
+   "options": [
+    "189 sq cm",
+    "94.5 sq cm",
+    "47.25 sq cm",
+    "990 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 9 = 94.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00669",
+   "question": "What is the distance between the points (9, 2) and (0, 0)?",
+   "options": [
+    "10.22 units",
+    "9 units",
+    "9.22 units",
+    "18.44 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-9)^2 + (-2)^2) = 9.22.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00670",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.54",
+    "0.5",
+    "0.75",
+    "0.25"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00671",
+   "question": "If 2x + 1 = 7, what is the value of x?",
+   "options": [
+    "3",
+    "3.5",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "2x = 7 - 1 = 6, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00672",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "132",
+    "129",
+    "127",
+    "128"
+   ],
+   "answer": 2,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00673",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "15",
+    "24",
+    "12",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00674",
+   "question": "What is the median of the numbers 11, 11, 16, 17, 19?",
+   "options": [
+    "16",
+    "19",
+    "14.8",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 11, 11, 16, 17, 19 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00675",
+   "question": "What is 13 to the power 3?",
+   "options": [
+    "2210",
+    "2197",
+    "28561",
+    "4394"
+   ],
+   "answer": 1,
+   "explanation": "13^3 = 2197.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00676",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 7 cm and height 2 cm?",
+   "options": [
+    "12 sq cm",
+    "24 sq cm",
+    "14 sq cm",
+    "70 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 2 = 12.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00677",
+   "question": "What is the distance between the points (6, 6) and (0, 1)?",
+   "options": [
+    "8.81 units",
+    "7.81 units",
+    "11 units",
+    "6 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (-5)^2) = 7.81.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00678",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.42",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00679",
+   "question": "If 6x + 1 = 19, what is the value of x?",
+   "options": [
+    "4",
+    "6",
+    "3.17",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "6x = 19 - 1 = 18, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00680",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "104",
+    "101",
+    "105",
+    "106"
+   ],
+   "answer": 1,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00681",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "1",
+    "1.5",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 3! / (3 - 1)! = 3.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00682",
+   "question": "What is the median of the numbers 2, 3, 10, 16, 19?",
+   "options": [
+    "11",
+    "10",
+    "19",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 3, 10, 16, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00683",
+   "question": "What is 8 to the power 3?",
+   "options": [
+    "4096",
+    "729",
+    "512",
+    "64"
+   ],
+   "answer": 2,
+   "explanation": "8^3 = 512.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00684",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 5 cm and height 6 cm?",
+   "options": [
+    "300 sq cm",
+    "45 sq cm",
+    "90 sq cm",
+    "22.5 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00685",
+   "question": "What is the distance between the points (1, 2) and (6, 5)?",
+   "options": [
+    "11.66 units",
+    "8 units",
+    "5.83 units",
+    "3 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((5)^2 + (3)^2) = 5.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00686",
+   "question": "If 6x + 19 = 73, what is the value of x?",
+   "options": [
+    "12.17",
+    "10",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "6x = 73 - 19 = 54, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00687",
+   "question": "What is the square of 12?",
+   "options": [
+    "132",
+    "144",
+    "24",
+    "169"
+   ],
+   "answer": 1,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00688",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "90",
+    "91",
+    "89",
+    "94"
+   ],
+   "answer": 2,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00689",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "15120",
+    "362880",
+    "120",
+    "15121"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00690",
+   "question": "What is the median of the numbers 8, 11, 12, 14, 20?",
+   "options": [
+    "20",
+    "13",
+    "8",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 8, 11, 12, 14, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00691",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 8 cm and height 4 cm?",
+   "options": [
+    "34 sq cm",
+    "224 sq cm",
+    "30 sq cm",
+    "15 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 4 = 30.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00692",
+   "question": "What is the distance between the points (5, 0) and (1, 4)?",
+   "options": [
+    "5.66 units",
+    "11.31 units",
+    "6.66 units",
+    "8 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-4)^2 + (4)^2) = 5.66.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00693",
+   "question": "If 8x + 5 = 101, what is the value of x?",
+   "options": [
+    "12",
+    "13",
+    "12.63",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "8x = 101 - 5 = 96, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00694",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "101",
+    "106",
+    "104",
+    "102"
+   ],
+   "answer": 0,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00695",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "252",
+    "507",
+    "504",
+    "84"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 3)! = 504.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00696",
+   "question": "What is the median of the numbers 2, 4, 13, 16, 18?",
+   "options": [
+    "14",
+    "2",
+    "18",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 4, 13, 16, 18 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00697",
+   "question": "What is 7 to the power 4?",
+   "options": [
+    "2408",
+    "4096",
+    "343",
+    "2401"
+   ],
+   "answer": 3,
+   "explanation": "7^4 = 2401.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00698",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 5 cm and height 9 cm?",
+   "options": [
+    "54 sq cm",
+    "63 sq cm",
+    "108 sq cm",
+    "27 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 9 = 54.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00699",
+   "question": "What is the distance between the points (1, 5) and (8, 1)?",
+   "options": [
+    "9.06 units",
+    "11 units",
+    "4 units",
+    "8.06 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((7)^2 + (-4)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00700",
+   "question": "If 6x + 19 = 55, what is the value of x?",
+   "options": [
+    "5",
+    "9.17",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "6x = 55 - 19 = 36, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00701",
+   "question": "What is the square of 12?",
+   "options": [
+    "144",
+    "288",
+    "132",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00702",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "77",
+    "72",
+    "71",
+    "76"
+   ],
+   "answer": 2,
+   "explanation": "71 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00703",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "6",
+    "7",
+    "12",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00704",
+   "question": "What is the median of the numbers 3, 5, 6, 15, 16?",
+   "options": [
+    "16",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 5, 6, 15, 16 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00705",
    "question": "What is 12 to the power 4?",
    "options": [
     "1728",
-    "20748",
+    "28561",
     "248832",
     "20736"
    ],
@@ -17369,118 +10589,373 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01158",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 10 cm and height 3 cm?",
+   "id": "mathematics-00706",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 2 cm and height 3 cm?",
    "options": [
-    "12.75 sq cm",
-    "28.5 sq cm",
-    "25.5 sq cm",
-    "210 sq cm"
+    "6 sq cm",
+    "12 sq cm",
+    "15 sq cm",
+    "36 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 3 = 25.5.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 3 = 12.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01159",
-   "question": "What is the distance between the points (6, 4) and (3, 2)?",
+   "id": "mathematics-00707",
+   "question": "What is the distance between the points (9, 1) and (3, 6)?",
    "options": [
-    "5 units",
-    "3.61 units",
-    "2 units",
-    "3 units"
+    "6 units",
+    "7.81 units",
+    "15.62 units",
+    "5 units"
    ],
    "answer": 1,
-   "explanation": "Distance = sqrt((-3)^2 + (-2)^2) = 3.61.",
+   "explanation": "Distance = sqrt((-6)^2 + (5)^2) = 7.81.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01160",
-   "question": "If 6x + 4 = 58, what is the value of x?",
+   "id": "mathematics-00708",
+   "question": "If 9x + 13 = 85, what is the value of x?",
    "options": [
-    "10",
-    "11",
     "8",
-    "9"
+    "10",
+    "9.44",
+    "7"
    ],
-   "answer": 3,
-   "explanation": "6x = 58 - 4 = 54, so x = 9.",
+   "answer": 0,
+   "explanation": "9x = 85 - 13 = 72, so x = 8.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01161",
-   "question": "What is the median of the numbers 1, 8, 15, 15, 18?",
+   "id": "mathematics-00709",
+   "question": "What is the square of 4?",
    "options": [
-    "15",
-    "1",
-    "11.4",
-    "18"
+    "25",
+    "16",
+    "12",
+    "20"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 8, 15, 15, 18 is 15.",
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00710",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "2.5",
+    "10",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 5! / (5 - 1)! = 5.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00711",
+   "question": "What is the median of the numbers 3, 6, 9, 13, 20?",
+   "options": [
+    "10",
+    "20",
+    "3",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 3, 6, 9, 13, 20 is 9.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01162",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 9 cm?",
+   "id": "mathematics-00712",
+   "question": "What is 7 to the power 3?",
    "options": [
-    "31.5 sq cm",
-    "72 sq cm",
-    "405 sq cm",
-    "63 sq cm"
+    "49",
+    "512",
+    "686",
+    "343"
    ],
    "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 9 = 63.",
+   "explanation": "7^3 = 343.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00713",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 2 cm and height 7 cm?",
+   "options": [
+    "38.5 sq cm",
+    "19.25 sq cm",
+    "45.5 sq cm",
+    "126 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 7 = 38.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01163",
-   "question": "What is the distance between the points (1, 7) and (9, 4)?",
+   "id": "mathematics-00714",
+   "question": "What is the distance between the points (0, 7) and (2, 6)?",
    "options": [
-    "9.54 units",
-    "8.54 units",
-    "8 units",
-    "17.09 units"
+    "2 units",
+    "2.24 units",
+    "3.24 units",
+    "1 units"
    ],
    "answer": 1,
-   "explanation": "Distance = sqrt((8)^2 + (-3)^2) = 8.54.",
+   "explanation": "Distance = sqrt((2)^2 + (-1)^2) = 2.24.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01164",
-   "question": "If 2x + 18 = 44, what is the value of x?",
+   "id": "mathematics-00715",
+   "question": "If 10x + 14 = 134, what is the value of x?",
    "options": [
-    "14",
-    "26",
     "13",
-    "22"
+    "13.4",
+    "12",
+    "14"
    ],
    "answer": 2,
-   "explanation": "2x = 44 - 18 = 26, so x = 13.",
+   "explanation": "10x = 134 - 14 = 120, so x = 12.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01165",
+   "id": "mathematics-00716",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "28",
+    "31",
+    "36",
+    "33",
+    "35"
+   ],
+   "answer": 0,
+   "explanation": "31 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00717",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "144",
+    "2",
+    "72",
+    "73"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 2)! = 72.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00718",
+   "question": "What is the median of the numbers 7, 18, 19, 19, 20?",
+   "options": [
+    "19",
+    "20",
+    "16.6",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 7, 18, 19, 19, 20 is 19.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00719",
+   "question": "What is 10 to the power 3?",
+   "options": [
+    "1010",
+    "1331",
+    "1000",
+    "10000"
+   ],
+   "answer": 2,
+   "explanation": "10^3 = 1000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00720",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 5 cm?",
+   "options": [
+    "150 sq cm",
+    "37.5 sq cm",
+    "32.5 sq cm",
+    "16.25 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00721",
+   "question": "What is the distance between the points (1, 2) and (0, 8)?",
+   "options": [
+    "7.08 units",
+    "6 units",
+    "1 units",
+    "6.08 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (6)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00722",
+   "question": "If 10x + 15 = 125, what is the value of x?",
+   "options": [
+    "11",
+    "10",
+    "13",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "10x = 125 - 15 = 110, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00723",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "18",
+    "21",
+    "17",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00724",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "1680",
+    "420",
+    "840",
+    "5040"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00725",
+   "question": "What is the median of the numbers 3, 4, 5, 5, 18?",
+   "options": [
+    "6",
+    "5",
+    "18",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 4, 5, 5, 18 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00726",
+   "question": "What is 5 to the power 3?",
+   "options": [
+    "125",
+    "625",
+    "216",
+    "130"
+   ],
+   "answer": 0,
+   "explanation": "5^3 = 125.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00727",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 11 cm and height 9 cm?",
+   "options": [
+    "76.5 sq cm",
+    "396 sq cm",
+    "135 sq cm",
+    "67.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 9 = 67.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00728",
+   "question": "What is the distance between the points (4, 4) and (3, 2)?",
+   "options": [
+    "1 units",
+    "2.24 units",
+    "4.47 units",
+    "3 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-1)^2 + (-2)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00729",
+   "question": "If 8x + 4 = 68, what is the value of x?",
+   "options": [
+    "9",
+    "8",
+    "7",
+    "8.5"
+   ],
+   "answer": 1,
+   "explanation": "8x = 68 - 4 = 64, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00730",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "24",
     "23",
-    "26",
-    "24"
+    "28",
+    "26"
    ],
    "answer": 1,
    "explanation": "23 has no factor other than 1 and itself.",
@@ -17489,223 +10964,598 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01166",
-   "question": "What is the median of the numbers 10, 16, 18, 19, 20?",
+   "id": "mathematics-00731",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
    "options": [
-    "19",
-    "18",
-    "10",
-    "20"
+    "2",
+    "24",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00732",
+   "question": "What is the median of the numbers 1, 5, 16, 17, 17?",
+   "options": [
+    "1",
+    "16",
+    "11.2",
+    "17"
    ],
    "answer": 1,
-   "explanation": "The middle value of 10, 16, 18, 19, 20 is 18.",
+   "explanation": "The middle value of 1, 5, 16, 17, 17 is 16.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01167",
-   "question": "What is 6 to the power 3?",
+   "id": "mathematics-00733",
+   "question": "What is 4 to the power 3?",
    "options": [
-    "432",
-    "1296",
-    "216",
-    "36"
+    "125",
+    "16",
+    "64",
+    "68"
    ],
    "answer": 2,
-   "explanation": "6^3 = 216.",
+   "explanation": "4^3 = 64.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01168",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 5 cm and height 8 cm?",
+   "id": "mathematics-00734",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 2 cm and height 11 cm?",
    "options": [
-    "56 sq cm",
-    "14 sq cm",
-    "28 sq cm",
-    "36 sq cm"
+    "16.5 sq cm",
+    "66 sq cm",
+    "88 sq cm",
+    "33 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 8 = 28.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 11 = 33.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01169",
-   "question": "What is the distance between the points (7, 6) and (3, 0)?",
+   "id": "mathematics-00735",
+   "question": "What is the distance between the points (2, 5) and (1, 0)?",
    "options": [
-    "10 units",
-    "7.21 units",
-    "8.21 units",
-    "6 units"
+    "10.2 units",
+    "6 units",
+    "6.1 units",
+    "5.1 units"
    ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-4)^2 + (-6)^2) = 7.21.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01170",
-   "question": "If 2x + 11 = 21, what is the value of x?",
+   "id": "mathematics-00736",
+   "question": "If 3x + 16 = 22, what is the value of x?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "3x = 22 - 16 = 6, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00737",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
    "options": [
     "5",
-    "6",
-    "7",
-    "4"
+    "8",
+    "120",
+    "6"
    ],
    "answer": 0,
-   "explanation": "2x = 21 - 11 = 10, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
+   "explanation": "nPr = 5! / (5 - 1)! = 5.",
+   "topic": "Permutations",
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01171",
-   "question": "What is the median of the numbers 1, 2, 9, 13, 18?",
+   "id": "mathematics-00738",
+   "question": "What is the median of the numbers 7, 9, 14, 19, 19?",
    "options": [
-    "10",
-    "1",
-    "18",
-    "9"
+    "7",
+    "15",
+    "19",
+    "14"
    ],
    "answer": 3,
-   "explanation": "The middle value of 1, 2, 9, 13, 18 is 9.",
+   "explanation": "The middle value of 7, 9, 14, 19, 19 is 14.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01172",
-   "question": "What is 14 to the power 4?",
+   "id": "mathematics-00739",
+   "question": "What is 13 to the power 2?",
    "options": [
-    "537824",
-    "38430",
-    "38416",
-    "2744"
+    "2197",
+    "182",
+    "169",
+    "13"
    ],
    "answer": 2,
-   "explanation": "14^4 = 38416.",
+   "explanation": "13^2 = 169.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01173",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 8 cm and height 10 cm?",
+   "id": "mathematics-00740",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 7 cm?",
    "options": [
-    "90 sq cm",
-    "800 sq cm",
-    "100 sq cm",
-    "180 sq cm"
+    "22.75 sq cm",
+    "52.5 sq cm",
+    "91 sq cm",
+    "45.5 sq cm"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 10 = 90.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01174",
-   "question": "What is the distance between the points (3, 4) and (3, 6)?",
+   "id": "mathematics-00741",
+   "question": "What is the distance between the points (7, 5) and (5, 7)?",
    "options": [
+    "5.66 units",
+    "3.83 units",
     "2 units",
-    "3 units",
-    "0 units",
-    "4 units"
+    "2.83 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (2)^2) = 2.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((-2)^2 + (2)^2) = 2.83.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01175",
-   "question": "If 6x + 12 = 54, what is the value of x?",
+   "id": "mathematics-00742",
+   "question": "If 8x + 2 = 82, what is the value of x?",
    "options": [
-    "14",
-    "8",
-    "9",
-    "7"
+    "11",
+    "10.25",
+    "10",
+    "9"
    ],
-   "answer": 3,
-   "explanation": "6x = 54 - 12 = 42, so x = 7.",
+   "answer": 2,
+   "explanation": "8x = 82 - 2 = 80, so x = 10.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01176",
+   "id": "mathematics-00743",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "114",
-    "113",
-    "116",
-    "112"
+    "20",
+    "16",
+    "14",
+    "13"
    ],
-   "answer": 1,
-   "explanation": "113 has no factor other than 1 and itself.",
+   "answer": 3,
+   "explanation": "13 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01177",
-   "question": "What is the median of the numbers 2, 4, 9, 14, 17?",
+   "id": "mathematics-00744",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
-    "17",
-    "2",
-    "9.2",
-    "9"
+    "9",
+    "12",
+    "1",
+    "362880"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 4, 9, 14, 17 is 9.",
+   "answer": 0,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00745",
+   "question": "What is the median of the numbers 3, 11, 13, 15, 17?",
+   "options": [
+    "13",
+    "17",
+    "3",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 11, 13, 15, 17 is 13.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01178",
-   "question": "What is 12 to the power 4?",
+   "id": "mathematics-00746",
+   "question": "What is 14 to the power 3?",
    "options": [
-    "28561",
-    "20736",
-    "41472",
-    "20748"
+    "5488",
+    "3375",
+    "2744",
+    "2758"
    ],
-   "answer": 1,
-   "explanation": "12^4 = 20736.",
+   "answer": 2,
+   "explanation": "14^3 = 2744.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01179",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 7 cm?",
+   "id": "mathematics-00747",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 10 cm?",
    "options": [
-    "45.5 sq cm",
-    "19.25 sq cm",
-    "38.5 sq cm",
-    "168 sq cm"
+    "320 sq cm",
+    "120 sq cm",
+    "30 sq cm",
+    "60 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 7 = 38.5.",
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 10 = 60.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01180",
-   "question": "What is the distance between the points (5, 2) and (3, 5)?",
+   "id": "mathematics-00748",
+   "question": "If 8x + 9 = 57, what is the value of x?",
+   "options": [
+    "6",
+    "12",
+    "7.13",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "8x = 57 - 9 = 48, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00749",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "29",
+    "33",
+    "34",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00750",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "24",
+    "3024",
+    "3025",
+    "126"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00751",
+   "question": "What is the median of the numbers 4, 8, 9, 11, 14?",
+   "options": [
+    "9",
+    "9.2",
+    "4",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 4, 8, 9, 11, 14 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00752",
+   "question": "What is 4 to the power 3?",
+   "options": [
+    "256",
+    "128",
+    "16",
+    "64"
+   ],
+   "answer": 3,
+   "explanation": "4^3 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00753",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 3 cm?",
+   "options": [
+    "54 sq cm",
+    "27 sq cm",
+    "231 sq cm",
+    "30 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 3 = 27.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00754",
+   "question": "If 5x + 0 = 10, what is the value of x?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "5x = 10 - 0 = 10, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00755",
+   "question": "What is the square of 12?",
+   "options": [
+    "144",
+    "169",
+    "156",
+    "132"
+   ],
+   "answer": 0,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00756",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "67",
+    "70",
+    "72",
+    "74"
+   ],
+   "answer": 0,
+   "explanation": "67 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00757",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "5047",
+    "5043",
+    "5040",
+    "5041"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00758",
+   "question": "What is the median of the numbers 1, 4, 6, 11, 16?",
+   "options": [
+    "7.6",
+    "6",
+    "16",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 4, 6, 11, 16 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00759",
+   "question": "What is 10 to the power 4?",
+   "options": [
+    "10000",
+    "100000",
+    "20000",
+    "14641"
+   ],
+   "answer": 0,
+   "explanation": "10^4 = 10000.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00760",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 2 cm and height 10 cm?",
+   "options": [
+    "70 sq cm",
+    "30 sq cm",
+    "200 sq cm",
+    "60 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 10 = 60.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00761",
+   "question": "What is the distance between the points (7, 1) and (9, 8)?",
+   "options": [
+    "2 units",
+    "7 units",
+    "7.28 units",
+    "9 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (7)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00762",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.53",
+    "0.44",
+    "0.75",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00763",
+   "question": "If 2x + 13 = 37, what is the value of x?",
+   "options": [
+    "24",
+    "18.5",
+    "12",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "2x = 37 - 13 = 24, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00764",
+   "question": "What is the square of 12?",
+   "options": [
+    "169",
+    "288",
+    "24",
+    "144"
+   ],
+   "answer": 3,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00765",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "101",
+    "108",
+    "102",
+    "104"
+   ],
+   "answer": 0,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00766",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "840",
+    "1680",
+    "5040",
+    "843"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00767",
+   "question": "What is the median of the numbers 2, 10, 12, 18, 18?",
+   "options": [
+    "18",
+    "12",
+    "2",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 10, 12, 18, 18 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00768",
+   "question": "What is 7 to the power 3?",
+   "options": [
+    "343",
+    "49",
+    "2401",
+    "512"
+   ],
+   "answer": 0,
+   "explanation": "7^3 = 343.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00769",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 6 cm and height 5 cm?",
+   "options": [
+    "42.5 sq cm",
+    "85 sq cm",
+    "330 sq cm",
+    "47.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 5 = 42.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00770",
+   "question": "What is the distance between the points (8, 3) and (6, 6)?",
    "options": [
     "3.61 units",
-    "2 units",
-    "7.21 units",
-    "4.61 units"
+    "4.61 units",
+    "5 units",
+    "3 units"
    ],
    "answer": 0,
    "explanation": "Distance = sqrt((-2)^2 + (3)^2) = 3.61.",
@@ -17714,56 +11564,281 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01181",
-   "question": "If 2x + 18 = 22, what is the value of x?",
+   "id": "mathematics-00771",
+   "question": "If 6x + 0 = 48, what is the value of x?",
    "options": [
-    "3",
-    "2",
-    "11",
-    "1"
+    "8",
+    "10",
+    "7",
+    "9"
    ],
-   "answer": 1,
-   "explanation": "2x = 22 - 18 = 4, so x = 2.",
+   "answer": 0,
+   "explanation": "6x = 48 - 0 = 48, so x = 8.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01182",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
+   "id": "mathematics-00772",
+   "question": "What is the square of 7?",
    "options": [
-    "24",
-    "360",
-    "180",
-    "15"
+    "56",
+    "14",
+    "64",
+    "49"
    ],
-   "answer": 1,
-   "explanation": "nPr = 6! / (6 - 4)! = 360.",
-   "topic": "Permutations",
-   "level": 3,
+   "answer": 3,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01183",
-   "question": "What is the median of the numbers 3, 8, 8, 11, 16?",
+   "id": "mathematics-00773",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "62",
+    "61",
+    "64",
+    "66"
+   ],
+   "answer": 1,
+   "explanation": "61 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00774",
+   "question": "What is the median of the numbers 5, 6, 7, 8, 16?",
    "options": [
     "8",
-    "3",
     "16",
-    "9"
+    "7",
+    "8.4"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 8, 8, 11, 16 is 8.",
+   "answer": 2,
+   "explanation": "The middle value of 5, 6, 7, 8, 16 is 7.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01184",
+   "id": "mathematics-00775",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "1740",
+    "3456",
+    "1728",
+    "2197"
+   ],
+   "answer": 2,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00776",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 7 cm and height 9 cm?",
+   "options": [
+    "67.5 sq cm",
+    "117 sq cm",
+    "378 sq cm",
+    "58.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 9 = 58.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00777",
+   "question": "What is the distance between the points (9, 5) and (8, 9)?",
+   "options": [
+    "4.12 units",
+    "1 units",
+    "5.12 units",
+    "8.25 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-1)^2 + (4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00778",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.54",
+    "0.75",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00779",
+   "question": "If 4x + 2 = 54, what is the value of x?",
+   "options": [
+    "14",
+    "13",
+    "12",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "4x = 54 - 2 = 52, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00780",
+   "question": "What is the square of 7?",
+   "options": [
+    "49",
+    "98",
+    "64",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00781",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "18",
+    "24",
+    "21",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00782",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "6",
+    "420",
+    "35",
+    "210"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 3)! = 210.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00783",
+   "question": "What is the median of the numbers 2, 9, 12, 20, 20?",
+   "options": [
+    "12.6",
+    "2",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 9, 12, 20, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00784",
+   "question": "What is 4 to the power 4?",
+   "options": [
+    "625",
+    "512",
+    "256",
+    "64"
+   ],
+   "answer": 2,
+   "explanation": "4^4 = 256.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00785",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 4 cm and height 4 cm?",
+   "options": [
+    "14 sq cm",
+    "48 sq cm",
+    "28 sq cm",
+    "7 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 4 = 14.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00786",
+   "question": "What is the distance between the points (9, 2) and (7, 9)?",
+   "options": [
+    "2 units",
+    "7.28 units",
+    "7 units",
+    "9 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-2)^2 + (7)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00787",
+   "question": "If 3x + 19 = 37, what is the value of x?",
+   "options": [
+    "7",
+    "5",
+    "8",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "3x = 37 - 19 = 18, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00788",
+   "question": "What is the median of the numbers 1, 2, 3, 7, 10?",
+   "options": [
+    "3",
+    "4.6",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 2, 3, 7, 10 is 3.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00789",
    "question": "What is 3 to the power 3?",
    "options": [
-    "64",
     "30",
+    "54",
     "27",
     "9"
    ],
@@ -17774,52 +11849,6472 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01185",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 8 cm and height 10 cm?",
+   "id": "mathematics-00790",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 9 cm and height 2 cm?",
    "options": [
-    "190 sq cm",
-    "95 sq cm",
-    "47.5 sq cm",
-    "880 sq cm"
+    "40 sq cm",
+    "20 sq cm",
+    "22 sq cm",
+    "198 sq cm"
    ],
    "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 10 = 95.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 2 = 20.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01186",
-   "question": "What is the distance between the points (2, 9) and (6, 6)?",
+   "id": "mathematics-00791",
+   "question": "What is the distance between the points (7, 7) and (6, 1)?",
    "options": [
-    "5 units",
-    "10 units",
-    "3 units",
-    "4 units"
+    "12.17 units",
+    "1 units",
+    "6 units",
+    "6.08 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-6)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00792",
+   "question": "If 5x + 4 = 24, what is the value of x?",
+   "options": [
+    "4.8",
+    "3",
+    "8",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "5x = 24 - 4 = 20, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00793",
+   "question": "What is the square of 6?",
+   "options": [
+    "36",
+    "12",
+    "72",
+    "49"
    ],
    "answer": 0,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00794",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "104",
+    "105",
+    "103",
+    "106"
+   ],
+   "answer": 2,
+   "explanation": "103 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00795",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "20168",
+    "720",
+    "28",
+    "20160"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00796",
+   "question": "What is the median of the numbers 14, 16, 19, 19, 20?",
+   "options": [
+    "14",
+    "20",
+    "19",
+    "17.6"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 14, 16, 19, 19, 20 is 19.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00797",
+   "question": "What is 11 to the power 4?",
+   "options": [
+    "14641",
+    "1331",
+    "20736",
+    "161051"
+   ],
+   "answer": 0,
+   "explanation": "11^4 = 14641.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00798",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 8 cm?",
+   "options": [
+    "52 sq cm",
+    "176 sq cm",
+    "60 sq cm",
+    "104 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 8 = 52.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00799",
+   "question": "What is the distance between the points (6, 4) and (1, 0)?",
+   "options": [
+    "5 units",
+    "9 units",
+    "4 units",
+    "6.4 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-5)^2 + (-4)^2) = 6.4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00800",
+   "question": "If 6x + 17 = 65, what is the value of x?",
+   "options": [
+    "16",
+    "10.83",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "6x = 65 - 17 = 48, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00801",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "94",
+    "92",
+    "91",
+    "89"
+   ],
+   "answer": 3,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00802",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "42",
+    "45",
+    "49",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00803",
+   "question": "What is the median of the numbers 8, 13, 14, 16, 16?",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "13.4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 8, 13, 14, 16, 16 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00804",
+   "question": "What is 5 to the power 4?",
+   "options": [
+    "1296",
+    "625",
+    "3125",
+    "1250"
+   ],
+   "answer": 1,
+   "explanation": "5^4 = 625.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00805",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 6 cm and height 3 cm?",
+   "options": [
+    "12.75 sq cm",
+    "198 sq cm",
+    "28.5 sq cm",
+    "25.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 3 = 25.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00806",
+   "question": "What is the distance between the points (1, 0) and (0, 6)?",
+   "options": [
+    "6.08 units",
+    "12.17 units",
+    "7.08 units",
+    "7 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-1)^2 + (6)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00807",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.42",
+    "0.56",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00808",
+   "question": "If 3x + 11 = 23, what is the value of x?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7.67"
+   ],
+   "answer": 1,
+   "explanation": "3x = 23 - 11 = 12, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00809",
+   "question": "What is the square of 4?",
+   "options": [
+    "20",
+    "16",
+    "8",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00810",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "34",
+    "29",
+    "32",
+    "33"
+   ],
+   "answer": 1,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00811",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "65",
+    "60",
+    "6",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 5! / (5 - 3)! = 60.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00812",
+   "question": "What is the median of the numbers 1, 7, 10, 12, 13?",
+   "options": [
+    "13",
+    "11",
+    "1",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 7, 10, 12, 13 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00813",
+   "question": "What is 14 to the power 2?",
+   "options": [
+    "196",
+    "225",
+    "210",
+    "2744"
+   ],
+   "answer": 0,
+   "explanation": "14^2 = 196.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00814",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 8 cm and height 5 cm?",
+   "options": [
+    "23.75 sq cm",
+    "440 sq cm",
+    "47.5 sq cm",
+    "95 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 5 = 47.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00815",
+   "question": "What is the distance between the points (6, 0) and (1, 7)?",
+   "options": [
+    "17.2 units",
+    "5 units",
+    "8.6 units",
+    "9.6 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-5)^2 + (7)^2) = 8.6.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00816",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.75",
+    "0.4"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00817",
+   "question": "If 8x + 4 = 44, what is the value of x?",
+   "options": [
+    "5.5",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "8x = 44 - 4 = 40, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00818",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "46",
+    "45",
+    "41",
+    "48"
+   ],
+   "answer": 2,
+   "explanation": "41 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00819",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "5040",
+    "40323",
+    "40320",
+    "40321"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 8! / (8 - 7)! = 40320.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00820",
+   "question": "What is the median of the numbers 2, 5, 17, 18, 20?",
+   "options": [
+    "12.4",
+    "20",
+    "17",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 5, 17, 18, 20 is 17.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00821",
+   "question": "What is 5 to the power 4?",
+   "options": [
+    "625",
+    "1250",
+    "630",
+    "3125"
+   ],
+   "answer": 0,
+   "explanation": "5^4 = 625.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00822",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 8 cm and height 3 cm?",
+   "options": [
+    "57 sq cm",
+    "31.5 sq cm",
+    "264 sq cm",
+    "28.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 3 = 28.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00823",
+   "question": "What is the distance between the points (2, 6) and (6, 3)?",
+   "options": [
+    "3 units",
+    "7 units",
+    "5 units",
+    "6 units"
+   ],
+   "answer": 2,
    "explanation": "Distance = sqrt((4)^2 + (-3)^2) = 5.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01187",
-   "question": "If 2x + 9 = 19, what is the value of x?",
+   "id": "mathematics-00824",
+   "question": "If 3x + 10 = 43, what is the value of x?",
    "options": [
-    "5",
-    "7",
-    "9.5",
-    "4"
+    "10",
+    "14.33",
+    "11",
+    "12"
    ],
-   "answer": 0,
-   "explanation": "2x = 19 - 9 = 10, so x = 5.",
+   "answer": 2,
+   "explanation": "3x = 43 - 10 = 33, so x = 11.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
+   "id": "mathematics-00825",
+   "question": "What is the square of 5?",
+   "options": [
+    "20",
+    "10",
+    "25",
+    "50"
+   ],
+   "answer": 2,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00826",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "answer": 0,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00827",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "6",
+    "10",
+    "60",
+    "120"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 3)! = 60.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00828",
+   "question": "What is the median of the numbers 1, 4, 8, 8, 9?",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 4, 8, 8, 9 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00829",
+   "question": "What is 4 to the power 3?",
+   "options": [
+    "64",
+    "68",
+    "256",
+    "125"
+   ],
+   "answer": 0,
+   "explanation": "4^3 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00830",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 11 cm?",
+   "options": [
+    "330 sq cm",
+    "30.25 sq cm",
+    "60.5 sq cm",
+    "121 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 11 = 60.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00831",
+   "question": "What is the distance between the points (9, 6) and (1, 4)?",
+   "options": [
+    "9.25 units",
+    "8 units",
+    "10 units",
+    "8.25 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-8)^2 + (-2)^2) = 8.25.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00832",
+   "question": "If 8x + 4 = 60, what is the value of x?",
+   "options": [
+    "7",
+    "6",
+    "14",
+    "7.5"
+   ],
+   "answer": 0,
+   "explanation": "8x = 60 - 4 = 56, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00833",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "132",
+    "131",
+    "134",
+    "133"
+   ],
+   "answer": 1,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00834",
+   "question": "What is the median of the numbers 3, 5, 13, 16, 20?",
+   "options": [
+    "13",
+    "20",
+    "14",
+    "11.4"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 5, 13, 16, 20 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00835",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 7 cm and height 2 cm?",
+   "options": [
+    "20 sq cm",
+    "10 sq cm",
+    "5 sq cm",
+    "42 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 2 = 10.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00836",
+   "question": "What is the distance between the points (1, 7) and (2, 2)?",
+   "options": [
+    "6 units",
+    "5.1 units",
+    "10.2 units",
+    "6.1 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((1)^2 + (-5)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00837",
+   "question": "If 9x + 16 = 61, what is the value of x?",
+   "options": [
+    "7",
+    "5",
+    "10",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "9x = 61 - 16 = 45, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00838",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "48",
+    "25",
+    "6",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00839",
+   "question": "What is the median of the numbers 6, 11, 12, 16, 18?",
+   "options": [
+    "13",
+    "12",
+    "12.6",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 6, 11, 12, 16, 18 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00840",
+   "question": "What is 9 to the power 2?",
+   "options": [
+    "9",
+    "90",
+    "100",
+    "81"
+   ],
+   "answer": 3,
+   "explanation": "9^2 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00841",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 3 cm and height 9 cm?",
+   "options": [
+    "54 sq cm",
+    "27 sq cm",
+    "108 sq cm",
+    "243 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 9 = 54.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00842",
+   "question": "What is the distance between the points (2, 4) and (5, 1)?",
+   "options": [
+    "4.24 units",
+    "5.24 units",
+    "8.49 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((3)^2 + (-3)^2) = 4.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00843",
+   "question": "If 9x + 11 = 128, what is the value of x?",
+   "options": [
+    "13",
+    "14.22",
+    "15",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "9x = 128 - 11 = 117, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00844",
+   "question": "What is the square of 8?",
+   "options": [
+    "56",
+    "64",
+    "16",
+    "72"
+   ],
+   "answer": 1,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00845",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "108",
+    "106",
+    "101",
+    "104"
+   ],
+   "answer": 2,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00846",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "4",
+    "1",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 8! / (8 - 1)! = 8.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00847",
+   "question": "What is the median of the numbers 4, 7, 14, 19, 20?",
+   "options": [
+    "20",
+    "15",
+    "14",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 4, 7, 14, 19, 20 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00848",
+   "question": "What is 4 to the power 2?",
+   "options": [
+    "25",
+    "16",
+    "4",
+    "32"
+   ],
+   "answer": 1,
+   "explanation": "4^2 = 16.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00849",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 10 cm?",
+   "options": [
+    "130 sq cm",
+    "65 sq cm",
+    "300 sq cm",
+    "75 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 10 = 65.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00850",
+   "question": "What is the distance between the points (3, 3) and (7, 9)?",
+   "options": [
+    "6 units",
+    "4 units",
+    "14.42 units",
+    "7.21 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((4)^2 + (6)^2) = 7.21.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00851",
+   "question": "If 3x + 13 = 22, what is the value of x?",
+   "options": [
+    "6",
+    "4",
+    "7.33",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "3x = 22 - 13 = 9, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00852",
+   "question": "What is the square of 2?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "2^2 = 4.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00853",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "24",
+    "21",
+    "17",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00854",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "1",
+    "9",
+    "10",
+    "4.5"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00855",
+   "question": "What is the median of the numbers 2, 4, 7, 9, 18?",
+   "options": [
+    "7",
+    "8",
+    "18",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 4, 7, 9, 18 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00856",
+   "question": "What is 6 to the power 2?",
+   "options": [
+    "216",
+    "49",
+    "36",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "6^2 = 36.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00857",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 9 cm?",
+   "options": [
+    "45 sq cm",
+    "54 sq cm",
+    "216 sq cm",
+    "90 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00858",
+   "question": "What is the distance between the points (0, 8) and (3, 9)?",
+   "options": [
+    "1 units",
+    "4.16 units",
+    "3.16 units",
+    "6.32 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((3)^2 + (1)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00859",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.33",
+    "0.5",
+    "0.25",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00860",
+   "question": "If 10x + 18 = 78, what is the value of x?",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "10x = 78 - 18 = 60, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00861",
+   "question": "What is the square of 8?",
+   "options": [
+    "81",
+    "56",
+    "64",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "8^2 = 64.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00862",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "89",
+    "92",
+    "94",
+    "90"
+   ],
+   "answer": 0,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00863",
+   "question": "What is the median of the numbers 7, 8, 11, 13, 19?",
+   "options": [
+    "12",
+    "7",
+    "11",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 7, 8, 11, 13, 19 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00864",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 2 cm?",
+   "options": [
+    "8 sq cm",
+    "128 sq cm",
+    "16 sq cm",
+    "18 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 2 = 16.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00865",
+   "question": "What is the distance between the points (2, 7) and (4, 0)?",
+   "options": [
+    "2 units",
+    "8.28 units",
+    "7.28 units",
+    "7 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (-7)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00866",
+   "question": "If 9x + 15 = 105, what is the value of x?",
+   "options": [
+    "11",
+    "12",
+    "11.67",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "9x = 105 - 15 = 90, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00867",
+   "question": "What is the square of 7?",
+   "options": [
+    "98",
+    "56",
+    "49",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "7^2 = 49.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00868",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "12",
+    "9",
+    "3",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 1)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00869",
+   "question": "What is the median of the numbers 1, 8, 12, 12, 12?",
+   "options": [
+    "13",
+    "9",
+    "12",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 8, 12, 12, 12 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00870",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "13",
+    "2197",
+    "169",
+    "196"
+   ],
+   "answer": 2,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00871",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 2 cm?",
+   "options": [
+    "14 sq cm",
+    "7 sq cm",
+    "3.5 sq cm",
+    "24 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 2 = 7.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00872",
+   "question": "What is the distance between the points (7, 7) and (8, 6)?",
+   "options": [
+    "2.83 units",
+    "1.41 units",
+    "2.41 units",
+    "1 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((1)^2 + (-1)^2) = 1.41.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00873",
+   "question": "If 7x + 15 = 85, what is the value of x?",
+   "options": [
+    "20",
+    "11",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "7x = 85 - 15 = 70, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00874",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "24",
+    "23",
+    "28",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00875",
+   "question": "What is the median of the numbers 4, 4, 16, 19, 19?",
+   "options": [
+    "17",
+    "12.4",
+    "4",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 4, 4, 16, 19, 19 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00876",
+   "question": "What is 4 to the power 3?",
+   "options": [
+    "64",
+    "16",
+    "128",
+    "68"
+   ],
+   "answer": 0,
+   "explanation": "4^3 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00877",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 9 cm and height 6 cm?",
+   "options": [
+    "42 sq cm",
+    "18 sq cm",
+    "36 sq cm",
+    "162 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 6 = 36.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00878",
+   "question": "What is the distance between the points (1, 9) and (1, 5)?",
+   "options": [
+    "0 units",
+    "5 units",
+    "4 units",
+    "8 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00879",
+   "question": "If 5x + 10 = 65, what is the value of x?",
+   "options": [
+    "13",
+    "10",
+    "12",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "5x = 65 - 10 = 55, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00880",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "115",
+    "111",
+    "110",
+    "109"
+   ],
+   "answer": 3,
+   "explanation": "109 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00881",
+   "question": "What is the median of the numbers 2, 6, 7, 11, 20?",
+   "options": [
+    "8",
+    "7",
+    "9.2",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 6, 7, 11, 20 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00882",
+   "question": "What is 7 to the power 4?",
+   "options": [
+    "4096",
+    "2408",
+    "2401",
+    "4802"
+   ],
+   "answer": 2,
+   "explanation": "7^4 = 2401.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00883",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 11 cm and height 5 cm?",
+   "options": [
+    "60 sq cm",
+    "55 sq cm",
+    "605 sq cm",
+    "27.5 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 22 x 5 = 55.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00884",
+   "question": "What is the distance between the points (6, 5) and (7, 1)?",
+   "options": [
+    "5.12 units",
+    "1 units",
+    "4.12 units",
+    "5 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((1)^2 + (-4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00885",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.75",
+    "0.25",
+    "0.45"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00886",
+   "question": "If 3x + 11 = 17, what is the value of x?",
+   "options": [
+    "5.67",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "3x = 17 - 11 = 6, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00887",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "83",
+    "84",
+    "85",
+    "87"
+   ],
+   "answer": 0,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00888",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "15123",
+    "15120",
+    "15121",
+    "120"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00889",
+   "question": "What is the median of the numbers 2, 3, 4, 12, 16?",
+   "options": [
+    "4",
+    "7.4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 3, 4, 12, 16 is 4.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00890",
+   "question": "What is 6 to the power 4?",
+   "options": [
+    "1296",
+    "1302",
+    "216",
+    "7776"
+   ],
+   "answer": 0,
+   "explanation": "6^4 = 1296.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00891",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 8 cm and height 7 cm?",
+   "options": [
+    "49 sq cm",
+    "21 sq cm",
+    "84 sq cm",
+    "42 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00892",
+   "question": "What is the distance between the points (5, 9) and (9, 4)?",
+   "options": [
+    "12.81 units",
+    "6.4 units",
+    "7.4 units",
+    "4 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((4)^2 + (-5)^2) = 6.4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00893",
+   "question": "If 6x + 15 = 69, what is the value of x?",
+   "options": [
+    "9",
+    "18",
+    "10",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "6x = 69 - 15 = 54, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00894",
+   "question": "What is the square of 6?",
+   "options": [
+    "36",
+    "49",
+    "30",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00895",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "42",
+    "40",
+    "44",
+    "37"
+   ],
+   "answer": 3,
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00896",
+   "question": "What is the median of the numbers 8, 10, 14, 16, 17?",
+   "options": [
+    "14",
+    "13",
+    "8",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 8, 10, 14, 16, 17 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00897",
+   "question": "What is 5 to the power 2?",
+   "options": [
+    "25",
+    "30",
+    "36",
+    "125"
+   ],
+   "answer": 0,
+   "explanation": "5^2 = 25.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00898",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 7 cm and height 6 cm?",
+   "options": [
+    "168 sq cm",
+    "39 sq cm",
+    "66 sq cm",
+    "33 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 6 = 33.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00899",
+   "question": "What is the distance between the points (9, 9) and (3, 5)?",
+   "options": [
+    "6 units",
+    "7.21 units",
+    "10 units",
+    "14.42 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (-4)^2) = 7.21.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00900",
+   "question": "If 5x + 17 = 37, what is the value of x?",
+   "options": [
+    "5",
+    "7.4",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "5x = 37 - 17 = 20, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00901",
+   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362889",
+    "362880",
+    "40320",
+    "362881"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00902",
+   "question": "What is the median of the numbers 3, 4, 8, 15, 20?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 4, 8, 15, 20 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00903",
+   "question": "What is 12 to the power 4?",
+   "options": [
+    "1728",
+    "41472",
+    "20748",
+    "20736"
+   ],
+   "answer": 3,
+   "explanation": "12^4 = 20736.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00904",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 4 cm and height 6 cm?",
+   "options": [
+    "42 sq cm",
+    "21 sq cm",
+    "10.5 sq cm",
+    "27 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 6 = 21.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00905",
+   "question": "What is the distance between the points (2, 6) and (2, 4)?",
+   "options": [
+    "2 units",
+    "4 units",
+    "0 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((0)^2 + (-2)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00906",
+   "question": "If 4x + 8 = 60, what is the value of x?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "4x = 60 - 8 = 52, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00907",
+   "question": "What is the square of 9?",
+   "options": [
+    "18",
+    "162",
+    "81",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00908",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "29",
+    "34",
+    "33",
+    "35"
+   ],
+   "answer": 0,
+   "explanation": "29 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00909",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 3 available items? (nPr)",
+   "options": [
+    "12",
+    "3",
+    "9",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 3! / (3 - 2)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00910",
+   "question": "What is the median of the numbers 1, 4, 7, 10, 15?",
+   "options": [
+    "1",
+    "8",
+    "7",
+    "7.4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 4, 7, 10, 15 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00911",
+   "question": "What is 10 to the power 2?",
+   "options": [
+    "1000",
+    "100",
+    "121",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "10^2 = 100.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00912",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 6 cm and height 3 cm?",
+   "options": [
+    "12 sq cm",
+    "36 sq cm",
+    "15 sq cm",
+    "6 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 3 = 12.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00913",
+   "question": "What is the distance between the points (7, 3) and (7, 7)?",
+   "options": [
+    "5 units",
+    "4 units",
+    "8 units",
+    "0 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((0)^2 + (4)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00914",
+   "question": "If 8x + 8 = 72, what is the value of x?",
+   "options": [
+    "8",
+    "16",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "8x = 72 - 8 = 64, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00915",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "24",
+    "123",
+    "120",
+    "121"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 4)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00916",
+   "question": "What is the median of the numbers 3, 7, 12, 15, 20?",
+   "options": [
+    "3",
+    "20",
+    "12",
+    "11.4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 7, 12, 15, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00917",
+   "question": "What is 9 to the power 3?",
+   "options": [
+    "1000",
+    "81",
+    "6561",
+    "729"
+   ],
+   "answer": 3,
+   "explanation": "9^3 = 729.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00918",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 9 cm and height 9 cm?",
+   "options": [
+    "49.5 sq cm",
+    "58.5 sq cm",
+    "99 sq cm",
+    "162 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 9 = 49.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00919",
+   "question": "What is the distance between the points (0, 0) and (2, 8)?",
+   "options": [
+    "8 units",
+    "10 units",
+    "8.25 units",
+    "2 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (8)^2) = 8.25.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00920",
+   "question": "If 5x + 16 = 61, what is the value of x?",
+   "options": [
+    "9",
+    "11",
+    "18",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "5x = 61 - 16 = 45, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00921",
+   "question": "What is the median of the numbers 5, 6, 7, 15, 19?",
+   "options": [
+    "8",
+    "19",
+    "7",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 5, 6, 7, 15, 19 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00922",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "13",
+    "196",
+    "338",
+    "169"
+   ],
+   "answer": 3,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00923",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 8 cm and height 8 cm?",
+   "options": [
+    "48 sq cm",
+    "96 sq cm",
+    "24 sq cm",
+    "256 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00924",
+   "question": "What is the distance between the points (7, 6) and (5, 9)?",
+   "options": [
+    "4.61 units",
+    "7.21 units",
+    "3.61 units",
+    "5 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-2)^2 + (3)^2) = 3.61.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00925",
+   "question": "If 8x + 14 = 30, what is the value of x?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "8x = 30 - 14 = 16, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00926",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "62",
+    "64",
+    "65",
+    "59"
+   ],
+   "answer": 3,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00927",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "360",
+    "726",
+    "6",
+    "720"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00928",
+   "question": "What is the median of the numbers 8, 8, 9, 18, 19?",
+   "options": [
+    "10",
+    "19",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 8, 8, 9, 18, 19 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00929",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "169",
+    "338",
+    "13",
+    "182"
+   ],
+   "answer": 0,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00930",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 10 cm?",
+   "options": [
+    "40 sq cm",
+    "160 sq cm",
+    "90 sq cm",
+    "80 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 10 = 80.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00931",
+   "question": "What is the distance between the points (8, 5) and (6, 1)?",
+   "options": [
+    "4.47 units",
+    "8.94 units",
+    "6 units",
+    "5.47 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-2)^2 + (-4)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00932",
+   "question": "If 7x + 14 = 63, what is the value of x?",
+   "options": [
+    "7",
+    "14",
+    "9",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "7x = 63 - 14 = 49, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00933",
+   "question": "What is the median of the numbers 1, 8, 15, 18, 20?",
+   "options": [
+    "16",
+    "1",
+    "12.4",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 8, 15, 18, 20 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00934",
+   "question": "What is 13 to the power 4?",
+   "options": [
+    "2197",
+    "28574",
+    "28561",
+    "38416"
+   ],
+   "answer": 2,
+   "explanation": "13^4 = 28561.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00935",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 9 cm?",
+   "options": [
+    "45 sq cm",
+    "216 sq cm",
+    "22.5 sq cm",
+    "90 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00936",
+   "question": "What is the distance between the points (2, 5) and (1, 1)?",
+   "options": [
+    "8.25 units",
+    "5 units",
+    "5.12 units",
+    "4.12 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00937",
+   "question": "If 6x + 13 = 73, what is the value of x?",
+   "options": [
+    "20",
+    "10",
+    "12",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "6x = 73 - 13 = 60, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00938",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "56",
+    "58",
+    "53",
+    "54"
+   ],
+   "answer": 2,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00939",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "720"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 6! / (6 - 1)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00940",
+   "question": "What is the median of the numbers 7, 13, 15, 19, 19?",
+   "options": [
+    "14.6",
+    "15",
+    "19",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 7, 13, 15, 19, 19 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00941",
+   "question": "What is 14 to the power 4?",
+   "options": [
+    "2744",
+    "50625",
+    "38416",
+    "76832"
+   ],
+   "answer": 2,
+   "explanation": "14^4 = 38416.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00942",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 11 cm?",
+   "options": [
+    "71.5 sq cm",
+    "82.5 sq cm",
+    "35.75 sq cm",
+    "143 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 11 = 71.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00943",
+   "question": "What is the distance between the points (6, 5) and (1, 7)?",
+   "options": [
+    "5.39 units",
+    "5 units",
+    "7 units",
+    "10.77 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-5)^2 + (2)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00944",
+   "question": "If 6x + 15 = 57, what is the value of x?",
+   "options": [
+    "7",
+    "9.5",
+    "9",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "6x = 57 - 15 = 42, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00945",
+   "question": "What is the square of 10?",
+   "options": [
+    "200",
+    "100",
+    "20",
+    "110"
+   ],
+   "answer": 1,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00946",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "847",
+    "5040",
+    "840",
+    "35"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00947",
+   "question": "What is the median of the numbers 3, 3, 4, 17, 19?",
+   "options": [
+    "5",
+    "19",
+    "4",
+    "9.2"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 3, 4, 17, 19 is 4.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00948",
+   "question": "What is 12 to the power 4?",
+   "options": [
+    "1728",
+    "28561",
+    "20736",
+    "20748"
+   ],
+   "answer": 2,
+   "explanation": "12^4 = 20736.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00949",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 11 cm?",
+   "options": [
+    "110 sq cm",
+    "49.5 sq cm",
+    "99 sq cm",
+    "880 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 11 = 99.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00950",
+   "question": "What is the distance between the points (9, 1) and (8, 7)?",
+   "options": [
+    "6.08 units",
+    "7 units",
+    "7.08 units",
+    "12.17 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-1)^2 + (6)^2) = 6.08.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00951",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.5",
+    "0.44",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00952",
+   "question": "If 6x + 0 = 12, what is the value of x?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "6x = 12 - 0 = 12, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00953",
+   "question": "What is the median of the numbers 8, 11, 13, 16, 20?",
+   "options": [
+    "13",
+    "14",
+    "20",
+    "13.6"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 8, 11, 13, 16, 20 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00954",
+   "question": "What is 14 to the power 3?",
+   "options": [
+    "5488",
+    "196",
+    "2758",
+    "2744"
+   ],
+   "answer": 3,
+   "explanation": "14^3 = 2744.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00955",
+   "question": "What is the distance between the points (7, 3) and (8, 8)?",
+   "options": [
+    "6 units",
+    "6.1 units",
+    "10.2 units",
+    "5.1 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((1)^2 + (5)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00956",
+   "question": "A bag contains 6 red and 6 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.43",
+    "1",
+    "0.55",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 6 of 12, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00957",
+   "question": "If 8x + 6 = 78, what is the value of x?",
+   "options": [
+    "10",
+    "9.75",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "8x = 78 - 6 = 72, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00958",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "54",
+    "58",
+    "53",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "53 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00959",
+   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362880",
+    "362889",
+    "725760",
+    "181440"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00960",
+   "question": "What is the median of the numbers 1, 5, 6, 12, 15?",
+   "options": [
+    "6",
+    "15",
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 5, 6, 12, 15 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00961",
+   "question": "What is 11 to the power 4?",
+   "options": [
+    "20736",
+    "14652",
+    "161051",
+    "14641"
+   ],
+   "answer": 3,
+   "explanation": "11^4 = 14641.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00962",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 2 cm and height 9 cm?",
+   "options": [
+    "40.5 sq cm",
+    "20.25 sq cm",
+    "126 sq cm",
+    "81 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00963",
+   "question": "What is the distance between the points (0, 2) and (0, 4)?",
+   "options": [
+    "4 units",
+    "3 units",
+    "2 units",
+    "0 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((0)^2 + (2)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00964",
+   "question": "If 2x + 11 = 33, what is the value of x?",
+   "options": [
+    "11",
+    "16.5",
+    "13",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "2x = 33 - 11 = 22, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00965",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "125",
+    "5",
+    "120",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 4)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00966",
+   "question": "What is the median of the numbers 4, 6, 9, 15, 20?",
+   "options": [
+    "10.8",
+    "20",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 4, 6, 9, 15, 20 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00967",
+   "question": "What is 4 to the power 4?",
+   "options": [
+    "512",
+    "64",
+    "260",
+    "256"
+   ],
+   "answer": 3,
+   "explanation": "4^4 = 256.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00968",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 9 cm and height 11 cm?",
+   "options": [
+    "35.75 sq cm",
+    "71.5 sq cm",
+    "82.5 sq cm",
+    "143 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 11 = 71.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00969",
+   "question": "What is the distance between the points (7, 6) and (0, 0)?",
+   "options": [
+    "7 units",
+    "18.44 units",
+    "9.22 units",
+    "13 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-7)^2 + (-6)^2) = 9.22.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00970",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.54",
+    "0.75",
+    "0.5",
+    "0.44"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00971",
+   "question": "If 4x + 16 = 48, what is the value of x?",
+   "options": [
+    "8",
+    "12",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "4x = 48 - 16 = 32, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00972",
+   "question": "What is the square of 9?",
+   "options": [
+    "81",
+    "18",
+    "90",
+    "100"
+   ],
+   "answer": 0,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00973",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "48",
+    "49",
+    "51",
+    "47"
+   ],
+   "answer": 3,
+   "explanation": "47 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00974",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "12",
+    "9",
+    "720",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 1)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00975",
+   "question": "What is the median of the numbers 1, 4, 6, 8, 9?",
+   "options": [
+    "6",
+    "5.6",
+    "7",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 4, 6, 8, 9 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00976",
+   "question": "What is 3 to the power 3?",
+   "options": [
+    "30",
+    "54",
+    "81",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "3^3 = 27.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00977",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 7 cm and height 4 cm?",
+   "options": [
+    "252 sq cm",
+    "64 sq cm",
+    "16 sq cm",
+    "32 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 4 = 32.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00978",
+   "question": "What is the distance between the points (7, 8) and (1, 3)?",
+   "options": [
+    "8.81 units",
+    "7.81 units",
+    "11 units",
+    "5 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (-5)^2) = 7.81.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00979",
+   "question": "If 2x + 16 = 32, what is the value of x?",
+   "options": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "2x = 32 - 16 = 16, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00980",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "99",
+    "97",
+    "100",
+    "104"
+   ],
+   "answer": 1,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00981",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "2520",
+    "1260",
+    "2523",
+    "5040"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00982",
+   "question": "What is the median of the numbers 1, 1, 10, 14, 19?",
+   "options": [
+    "10",
+    "19",
+    "11",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 1, 10, 14, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00983",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "3",
+    "27",
+    "16",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00984",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 10 cm and height 10 cm?",
+   "options": [
+    "47.5 sq cm",
+    "105 sq cm",
+    "95 sq cm",
+    "900 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 10 = 95.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00985",
+   "question": "What is the distance between the points (8, 2) and (2, 9)?",
+   "options": [
+    "13 units",
+    "9.22 units",
+    "18.44 units",
+    "10.22 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (7)^2) = 9.22.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00986",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.33",
+    "0.5",
+    "0.67",
+    "0.75"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00987",
+   "question": "If 8x + 19 = 43, what is the value of x?",
+   "options": [
+    "5.38",
+    "6",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "8x = 43 - 19 = 24, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00988",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "1683",
+    "1680",
+    "3360",
+    "40320"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 4)! = 1680.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00989",
+   "question": "What is the median of the numbers 2, 4, 5, 13, 17?",
+   "options": [
+    "17",
+    "6",
+    "2",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 4, 5, 13, 17 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00990",
+   "question": "What is 8 to the power 4?",
+   "options": [
+    "4096",
+    "32768",
+    "8192",
+    "6561"
+   ],
+   "answer": 0,
+   "explanation": "8^4 = 4096.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00991",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 7 cm?",
+   "options": [
+    "91 sq cm",
+    "22.75 sq cm",
+    "45.5 sq cm",
+    "210 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00992",
+   "question": "What is the distance between the points (9, 6) and (5, 1)?",
+   "options": [
+    "12.81 units",
+    "9 units",
+    "6.4 units",
+    "7.4 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-4)^2 + (-5)^2) = 6.4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00993",
+   "question": "If 8x + 17 = 73, what is the value of x?",
+   "options": [
+    "9",
+    "8",
+    "9.13",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "8x = 73 - 17 = 56, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00994",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "59",
+    "60",
+    "65",
+    "62"
+   ],
+   "answer": 0,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00995",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "121",
+    "120",
+    "125",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 5! / (5 - 4)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00996",
+   "question": "What is the median of the numbers 3, 7, 8, 19, 20?",
+   "options": [
+    "11.4",
+    "8",
+    "9",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 7, 8, 19, 20 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00997",
+   "question": "What is 11 to the power 3?",
+   "options": [
+    "14641",
+    "121",
+    "1342",
+    "1331"
+   ],
+   "answer": 3,
+   "explanation": "11^3 = 1331.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00998",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 4 cm and height 2 cm?",
+   "options": [
+    "10 sq cm",
+    "5 sq cm",
+    "12 sq cm",
+    "20 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 2 = 10.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-00999",
+   "question": "What is the distance between the points (9, 7) and (3, 7)?",
+   "options": [
+    "12 units",
+    "6 units",
+    "0 units",
+    "7 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (0)^2) = 6.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01000",
+   "question": "If 2x + 8 = 32, what is the value of x?",
+   "options": [
+    "14",
+    "13",
+    "16",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "2x = 32 - 8 = 24, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01001",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "98",
+    "99",
+    "97",
+    "104"
+   ],
+   "answer": 2,
+   "explanation": "97 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01002",
+   "question": "What is 13 to the power 3?",
+   "options": [
+    "2744",
+    "28561",
+    "2197",
+    "2210"
+   ],
+   "answer": 2,
+   "explanation": "13^3 = 2197.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01003",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 7 cm?",
+   "options": [
+    "56 sq cm",
+    "112 sq cm",
+    "420 sq cm",
+    "28 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01004",
+   "question": "What is the distance between the points (5, 2) and (7, 0)?",
+   "options": [
+    "5.66 units",
+    "4 units",
+    "2 units",
+    "2.83 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((2)^2 + (-2)^2) = 2.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01005",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.75",
+    "0.4",
+    "0.57"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01006",
+   "question": "If 4x + 7 = 31, what is the value of x?",
+   "options": [
+    "7.75",
+    "6",
+    "12",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "4x = 31 - 7 = 24, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01007",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "337",
+    "336",
+    "40320",
+    "168"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01008",
+   "question": "What is the median of the numbers 5, 11, 12, 14, 20?",
+   "options": [
+    "12",
+    "12.4",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 5, 11, 12, 14, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01009",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 6 cm?",
+   "options": [
+    "48 sq cm",
+    "42 sq cm",
+    "21 sq cm",
+    "198 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01010",
+   "question": "What is the distance between the points (8, 0) and (4, 1)?",
+   "options": [
+    "4.12 units",
+    "8.25 units",
+    "5 units",
+    "1 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-4)^2 + (1)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01011",
+   "question": "A bag contains 4 red and 4 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.4",
+    "0.5",
+    "0.57",
+    "0.25"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 4 of 8, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01012",
+   "question": "If 10x + 7 = 37, what is the value of x?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "10x = 37 - 7 = 30, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01013",
+   "question": "What is the square of 12?",
+   "options": [
+    "132",
+    "288",
+    "144",
+    "169"
+   ],
+   "answer": 2,
+   "explanation": "12^2 = 144.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01014",
+   "question": "What is the median of the numbers 2, 13, 16, 18, 19?",
+   "options": [
+    "2",
+    "13.6",
+    "16",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 13, 16, 18, 19 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01015",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 2 cm?",
+   "options": [
+    "18 sq cm",
+    "8 sq cm",
+    "32 sq cm",
+    "16 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 2 = 16.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01016",
+   "question": "What is the distance between the points (4, 7) and (8, 4)?",
+   "options": [
+    "3 units",
+    "5 units",
+    "6 units",
+    "10 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((4)^2 + (-3)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01017",
+   "question": "If 7x + 12 = 54, what is the value of x?",
+   "options": [
+    "6",
+    "7.71",
+    "8",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "7x = 54 - 12 = 42, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01018",
+   "question": "What is the square of 4?",
+   "options": [
+    "32",
+    "12",
+    "20",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01019",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "72",
+    "77",
+    "74",
+    "71"
+   ],
+   "answer": 3,
+   "explanation": "71 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01020",
+   "question": "What is the median of the numbers 3, 5, 6, 9, 10?",
+   "options": [
+    "6",
+    "3",
+    "10",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 5, 6, 9, 10 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01021",
+   "question": "What is 11 to the power 3?",
+   "options": [
+    "1342",
+    "1728",
+    "2662",
+    "1331"
+   ],
+   "answer": 3,
+   "explanation": "11^3 = 1331.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01022",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 10 cm and height 9 cm?",
+   "options": [
+    "36 sq cm",
+    "72 sq cm",
+    "81 sq cm",
+    "144 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01023",
+   "question": "What is the distance between the points (1, 1) and (4, 1)?",
+   "options": [
+    "0 units",
+    "4 units",
+    "3 units",
+    "6 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((3)^2 + (0)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01024",
+   "question": "If 4x + 11 = 23, what is the value of x?",
+   "options": [
+    "3",
+    "4",
+    "5.75",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "4x = 23 - 11 = 12, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01025",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "74",
+    "76",
+    "75",
+    "73"
+   ],
+   "answer": 3,
+   "explanation": "73 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01026",
+   "question": "What is the median of the numbers 1, 10, 13, 14, 19?",
+   "options": [
+    "11.4",
+    "1",
+    "14",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 10, 13, 14, 19 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01027",
+   "question": "What is 8 to the power 3?",
+   "options": [
+    "4096",
+    "729",
+    "512",
+    "1024"
+   ],
+   "answer": 2,
+   "explanation": "8^3 = 512.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01028",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 7 cm and height 3 cm?",
+   "options": [
+    "126 sq cm",
+    "9.75 sq cm",
+    "19.5 sq cm",
+    "22.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 3 = 19.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01029",
+   "question": "What is the distance between the points (0, 5) and (9, 6)?",
+   "options": [
+    "9.06 units",
+    "10.06 units",
+    "1 units",
+    "18.11 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((9)^2 + (1)^2) = 9.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01030",
+   "question": "If 9x + 19 = 73, what is the value of x?",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "8.11"
+   ],
+   "answer": 1,
+   "explanation": "9x = 73 - 19 = 54, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01031",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "121",
+    "120",
+    "126",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 6! / (6 - 3)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01032",
+   "question": "What is the median of the numbers 1, 5, 12, 16, 17?",
+   "options": [
+    "1",
+    "12",
+    "10.2",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 5, 12, 16, 17 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01033",
+   "question": "What is 8 to the power 3?",
+   "options": [
+    "520",
+    "4096",
+    "64",
+    "512"
+   ],
+   "answer": 3,
+   "explanation": "8^3 = 512.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01034",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 10 cm and height 10 cm?",
+   "options": [
+    "105 sq cm",
+    "115 sq cm",
+    "210 sq cm",
+    "52.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 10 = 105.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01035",
+   "question": "What is the distance between the points (1, 1) and (0, 9)?",
+   "options": [
+    "8 units",
+    "9 units",
+    "1 units",
+    "8.06 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (8)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01036",
+   "question": "If 10x + 15 = 95, what is the value of x?",
+   "options": [
+    "9.5",
+    "8",
+    "16",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "10x = 95 - 15 = 80, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01037",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "45",
+    "21",
+    "84",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01038",
+   "question": "What is the median of the numbers 1, 8, 10, 12, 20?",
+   "options": [
+    "1",
+    "20",
+    "10",
+    "10.2"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 8, 10, 12, 20 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01039",
+   "question": "What is 5 to the power 4?",
+   "options": [
+    "3125",
+    "625",
+    "1296",
+    "630"
+   ],
+   "answer": 1,
+   "explanation": "5^4 = 625.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01040",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 9 cm and height 5 cm?",
+   "options": [
+    "80 sq cm",
+    "40 sq cm",
+    "315 sq cm",
+    "45 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 5 = 40.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01041",
+   "question": "What is the distance between the points (5, 0) and (7, 4)?",
+   "options": [
+    "5.47 units",
+    "8.94 units",
+    "4.47 units",
+    "4 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((2)^2 + (4)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01042",
+   "question": "If 10x + 5 = 125, what is the value of x?",
+   "options": [
+    "24",
+    "12",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "10x = 125 - 5 = 120, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01043",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "93",
+    "94",
+    "89",
+    "91"
+   ],
+   "answer": 2,
+   "explanation": "89 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01044",
+   "question": "What is the median of the numbers 3, 3, 16, 17, 17?",
+   "options": [
+    "3",
+    "17",
+    "16",
+    "11.2"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 3, 16, 17, 17 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01045",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 3 cm and height 4 cm?",
+   "options": [
+    "8 sq cm",
+    "20 sq cm",
+    "16 sq cm",
+    "32 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 4 = 16.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01046",
+   "question": "What is the distance between the points (4, 8) and (4, 5)?",
+   "options": [
+    "0 units",
+    "6 units",
+    "4 units",
+    "3 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((0)^2 + (-3)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01047",
+   "question": "If 9x + 12 = 84, what is the value of x?",
+   "options": [
+    "7",
+    "9.33",
+    "8",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "9x = 84 - 12 = 72, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01048",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "336",
+    "672",
+    "168",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01049",
+   "question": "What is the median of the numbers 12, 13, 14, 15, 19?",
+   "options": [
+    "14",
+    "14.6",
+    "19",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 12, 13, 14, 15, 19 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01050",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 11 cm?",
+   "options": [
+    "154 sq cm",
+    "88 sq cm",
+    "38.5 sq cm",
+    "77 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 11 = 77.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01051",
+   "question": "What is the distance between the points (4, 7) and (0, 3)?",
+   "options": [
+    "8 units",
+    "6.66 units",
+    "5.66 units",
+    "4 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-4)^2 + (-4)^2) = 5.66.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01052",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "0.53",
+    "0.75",
+    "0.25"
+   ],
+   "answer": 0,
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01053",
+   "question": "If 7x + 1 = 43, what is the value of x?",
+   "options": [
+    "5",
+    "6.14",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "7x = 43 - 1 = 42, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01054",
+   "question": "What is the square of 2?",
+   "options": [
+    "2",
+    "4",
+    "9",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "2^2 = 4.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01055",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "115",
+    "114",
+    "109",
+    "112"
+   ],
+   "answer": 2,
+   "explanation": "109 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01056",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "25",
+    "23",
+    "20",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 2)! = 20.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01057",
+   "question": "What is the median of the numbers 3, 6, 9, 9, 14?",
+   "options": [
+    "10",
+    "8.2",
+    "14",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 3, 6, 9, 9, 14 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01058",
+   "question": "What is 5 to the power 2?",
+   "options": [
+    "5",
+    "25",
+    "30",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "5^2 = 25.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01059",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 3 cm and height 10 cm?",
+   "options": [
+    "12.5 sq cm",
+    "25 sq cm",
+    "60 sq cm",
+    "35 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 10 = 25.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01060",
+   "question": "What is the distance between the points (4, 3) and (1, 5)?",
+   "options": [
+    "3.61 units",
+    "7.21 units",
+    "2 units",
+    "3 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-3)^2 + (2)^2) = 3.61.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01061",
+   "question": "If 4x + 11 = 31, what is the value of x?",
+   "options": [
+    "10",
+    "7.75",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "4x = 31 - 11 = 20, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01062",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "7",
+    "720",
+    "10080",
+    "5040"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01063",
+   "question": "What is the median of the numbers 4, 14, 15, 18, 18?",
+   "options": [
+    "13.8",
+    "15",
+    "16",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 14, 15, 18, 18 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01064",
+   "question": "What is 8 to the power 2?",
+   "options": [
+    "72",
+    "64",
+    "81",
+    "512"
+   ],
+   "answer": 1,
+   "explanation": "8^2 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01065",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 8 cm?",
+   "options": [
+    "64 sq cm",
+    "512 sq cm",
+    "32 sq cm",
+    "72 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 8 = 64.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01066",
+   "question": "What is the distance between the points (1, 2) and (5, 4)?",
+   "options": [
+    "4.47 units",
+    "6 units",
+    "4 units",
+    "5.47 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((4)^2 + (2)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01067",
+   "question": "If 4x + 15 = 67, what is the value of x?",
+   "options": [
+    "26",
+    "12",
+    "15",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "4x = 67 - 15 = 52, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01068",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "30",
+    "60",
+    "63",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 5! / (5 - 3)! = 60.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01069",
+   "question": "What is the median of the numbers 4, 5, 8, 11, 17?",
+   "options": [
+    "9",
+    "17",
+    "4",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 4, 5, 8, 11, 17 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01070",
+   "question": "What is 6 to the power 3?",
+   "options": [
+    "1296",
+    "36",
+    "216",
+    "343"
+   ],
+   "answer": 2,
+   "explanation": "6^3 = 216.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01071",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 9 cm and height 3 cm?",
+   "options": [
+    "60 sq cm",
+    "15 sq cm",
+    "297 sq cm",
+    "30 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 3 = 30.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01072",
+   "question": "What is the distance between the points (7, 4) and (6, 8)?",
+   "options": [
+    "4 units",
+    "5.12 units",
+    "8.25 units",
+    "4.12 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01073",
+   "question": "If 6x + 15 = 69, what is the value of x?",
+   "options": [
+    "11",
+    "9",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "6x = 69 - 15 = 54, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01074",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "111",
+    "112",
+    "107",
+    "114"
+   ],
+   "answer": 2,
+   "explanation": "107 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01075",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "363",
+    "24",
+    "720",
+    "360"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 6! / (6 - 4)! = 360.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01076",
+   "question": "What is the median of the numbers 1, 1, 2, 7, 14?",
+   "options": [
+    "5",
+    "14",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 1, 1, 2, 7, 14 is 2.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01077",
+   "question": "What is 11 to the power 2?",
+   "options": [
+    "132",
+    "121",
+    "144",
+    "242"
+   ],
+   "answer": 1,
+   "explanation": "11^2 = 121.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01078",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 5 cm?",
+   "options": [
+    "40 sq cm",
+    "320 sq cm",
+    "20 sq cm",
+    "80 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 5 = 40.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01079",
+   "question": "What is the distance between the points (4, 7) and (7, 2)?",
+   "options": [
+    "11.66 units",
+    "5.83 units",
+    "6.83 units",
+    "8 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((3)^2 + (-5)^2) = 5.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01080",
+   "question": "If 8x + 16 = 96, what is the value of x?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "8x = 96 - 16 = 80, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01081",
+   "question": "What is the square of 10?",
+   "options": [
+    "110",
+    "90",
+    "121",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01082",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 4! / (4 - 1)! = 4.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01083",
+   "question": "What is the median of the numbers 1, 2, 10, 12, 19?",
+   "options": [
+    "8.8",
+    "10",
+    "19",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 2, 10, 12, 19 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01084",
+   "question": "What is 8 to the power 4?",
+   "options": [
+    "6561",
+    "4104",
+    "8192",
+    "4096"
+   ],
+   "answer": 3,
+   "explanation": "8^4 = 4096.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01085",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 9 cm and height 2 cm?",
+   "options": [
+    "19 sq cm",
+    "21 sq cm",
+    "180 sq cm",
+    "9.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 2 = 19.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01086",
+   "question": "What is the distance between the points (9, 0) and (1, 5)?",
+   "options": [
+    "18.87 units",
+    "10.43 units",
+    "9.43 units",
+    "5 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-8)^2 + (5)^2) = 9.43.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01087",
+   "question": "If 5x + 14 = 79, what is the value of x?",
+   "options": [
+    "13",
+    "14",
+    "26",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "5x = 79 - 14 = 65, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01088",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "132",
+    "131",
+    "136",
+    "134"
+   ],
+   "answer": 1,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01089",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "30240",
+    "120",
+    "15120",
+    "15121"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01090",
+   "question": "What is the median of the numbers 2, 2, 6, 11, 18?",
+   "options": [
+    "2",
+    "7.8",
+    "18",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 2, 6, 11, 18 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01091",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 5 cm and height 5 cm?",
+   "options": [
+    "25 sq cm",
+    "125 sq cm",
+    "30 sq cm",
+    "12.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 5 = 25.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01092",
+   "question": "What is the distance between the points (0, 3) and (8, 9)?",
+   "options": [
+    "6 units",
+    "14 units",
+    "11 units",
+    "10 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((8)^2 + (6)^2) = 10.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01093",
+   "question": "If 7x + 2 = 16, what is the value of x?",
+   "options": [
+    "3",
+    "2.29",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "7x = 16 - 2 = 14, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01094",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "8",
+    "4",
+    "1",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 4! / (4 - 1)! = 4.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01095",
+   "question": "What is the median of the numbers 8, 16, 16, 17, 17?",
+   "options": [
+    "16",
+    "8",
+    "17",
+    "14.8"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 8, 16, 16, 17, 17 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01096",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 8 cm and height 4 cm?",
+   "options": [
+    "36 sq cm",
+    "72 sq cm",
+    "40 sq cm",
+    "320 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01097",
+   "question": "What is the distance between the points (4, 2) and (0, 0)?",
+   "options": [
+    "6 units",
+    "4.47 units",
+    "2 units",
+    "5.47 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-4)^2 + (-2)^2) = 4.47.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01098",
+   "question": "If 10x + 6 = 116, what is the value of x?",
+   "options": [
+    "11.6",
+    "11",
+    "13",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "10x = 116 - 6 = 110, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01099",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "113",
+    "118",
+    "114",
+    "117"
+   ],
+   "answer": 0,
+   "explanation": "113 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01100",
+   "question": "What is the median of the numbers 1, 4, 5, 13, 15?",
+   "options": [
+    "7.6",
+    "6",
+    "5",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 4, 5, 13, 15 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01101",
+   "question": "What is 13 to the power 2?",
+   "options": [
+    "338",
+    "2197",
+    "196",
+    "169"
+   ],
+   "answer": 3,
+   "explanation": "13^2 = 169.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01102",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 5 cm?",
+   "options": [
+    "45 sq cm",
+    "90 sq cm",
+    "22.5 sq cm",
+    "385 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 5 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01103",
+   "question": "What is the distance between the points (1, 3) and (4, 8)?",
+   "options": [
+    "8 units",
+    "6.83 units",
+    "5.83 units",
+    "11.66 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((3)^2 + (5)^2) = 5.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01104",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.44",
+    "0.5",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01105",
+   "question": "If 10x + 14 = 44, what is the value of x?",
+   "options": [
+    "3",
+    "4.4",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "10x = 44 - 14 = 30, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01106",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "840",
+    "5040",
+    "35",
+    "841"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01107",
+   "question": "What is the median of the numbers 1, 10, 15, 17, 20?",
+   "options": [
+    "16",
+    "1",
+    "15",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 10, 15, 17, 20 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01108",
+   "question": "What is 11 to the power 2?",
+   "options": [
+    "242",
+    "121",
+    "11",
+    "1331"
+   ],
+   "answer": 1,
+   "explanation": "11^2 = 121.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01109",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 3 cm and height 6 cm?",
+   "options": [
+    "15 sq cm",
+    "30 sq cm",
+    "36 sq cm",
+    "7.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 6 = 15.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01110",
+   "question": "What is the distance between the points (1, 1) and (6, 0)?",
+   "options": [
+    "5 units",
+    "5.1 units",
+    "10.2 units",
+    "6 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((5)^2 + (-1)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01111",
+   "question": "A bag contains 5 red and 5 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.56",
+    "0.5",
+    "0.42",
+    "0.75"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 5 of 10, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01112",
+   "question": "If 6x + 4 = 16, what is the value of x?",
+   "options": [
+    "1",
+    "2.67",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "6x = 16 - 4 = 12, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01113",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "51",
+    "50",
+    "48",
+    "47"
+   ],
+   "answer": 3,
+   "explanation": "47 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01114",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "60",
+    "6",
+    "63",
+    "61"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 5! / (5 - 3)! = 60.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01115",
+   "question": "What is the median of the numbers 8, 9, 15, 17, 18?",
+   "options": [
+    "8",
+    "16",
+    "13.4",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 8, 9, 15, 17, 18 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01116",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 10 cm?",
+   "options": [
+    "55 sq cm",
+    "180 sq cm",
+    "45 sq cm",
+    "22.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 10 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01117",
+   "question": "What is the distance between the points (1, 2) and (8, 4)?",
+   "options": [
+    "14.56 units",
+    "7.28 units",
+    "2 units",
+    "9 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((7)^2 + (2)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01118",
+   "question": "If 4x + 6 = 50, what is the value of x?",
+   "options": [
+    "12.5",
+    "22",
+    "11",
+    "13"
+   ],
+   "answer": 2,
+   "explanation": "4x = 50 - 6 = 44, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01119",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "31",
+    "30",
+    "720",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 6! / (6 - 2)! = 30.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01120",
+   "question": "What is the median of the numbers 6, 8, 10, 14, 15?",
+   "options": [
+    "10",
+    "15",
+    "11",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 6, 8, 10, 14, 15 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01121",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "18",
+    "16",
+    "9",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01122",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 10 cm and height 9 cm?",
+   "options": [
+    "171 sq cm",
+    "85.5 sq cm",
+    "94.5 sq cm",
+    "810 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 9 = 85.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01123",
+   "question": "What is the distance between the points (7, 1) and (1, 3)?",
+   "options": [
+    "6 units",
+    "12.65 units",
+    "8 units",
+    "6.32 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-6)^2 + (2)^2) = 6.32.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01124",
+   "question": "If 3x + 14 = 32, what is the value of x?",
+   "options": [
+    "6",
+    "10.67",
+    "12",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "3x = 32 - 14 = 18, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01125",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "86",
+    "87",
+    "83",
+    "88"
+   ],
+   "answer": 2,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01126",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "12",
+    "2",
+    "15",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01127",
+   "question": "What is the median of the numbers 2, 3, 10, 10, 20?",
+   "options": [
+    "11",
+    "2",
+    "10",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 2, 3, 10, 10, 20 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01128",
+   "question": "What is 10 to the power 2?",
+   "options": [
+    "100",
+    "121",
+    "10",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "10^2 = 100.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01129",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 5 cm and height 2 cm?",
+   "options": [
+    "13 sq cm",
+    "6.5 sq cm",
+    "80 sq cm",
+    "26 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01130",
+   "question": "What is the distance between the points (8, 0) and (6, 5)?",
+   "options": [
+    "5.39 units",
+    "7 units",
+    "2 units",
+    "6.39 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-2)^2 + (5)^2) = 5.39.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01131",
+   "question": "If 5x + 3 = 43, what is the value of x?",
+   "options": [
+    "7",
+    "8",
+    "8.6",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "5x = 43 - 3 = 40, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01132",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "114",
+    "113",
+    "118",
+    "115"
+   ],
+   "answer": 1,
+   "explanation": "113 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01133",
+   "question": "What is the median of the numbers 2, 7, 16, 20, 20?",
+   "options": [
+    "16",
+    "20",
+    "13",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 7, 16, 20, 20 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01134",
+   "question": "What is 11 to the power 4?",
+   "options": [
+    "14641",
+    "29282",
+    "14652",
+    "20736"
+   ],
+   "answer": 0,
+   "explanation": "11^4 = 14641.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01135",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 4 cm?",
+   "options": [
+    "168 sq cm",
+    "52 sq cm",
+    "13 sq cm",
+    "26 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 4 = 26.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01136",
+   "question": "What is the distance between the points (2, 9) and (3, 1)?",
+   "options": [
+    "8.06 units",
+    "9.06 units",
+    "9 units",
+    "8 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((1)^2 + (-8)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01137",
+   "question": "If 7x + 13 = 90, what is the value of x?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "7x = 90 - 13 = 77, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01138",
+   "question": "What is the square of 9?",
+   "options": [
+    "90",
+    "162",
+    "81",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "9^2 = 81.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01139",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "30",
+    "15",
+    "60",
+    "720"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 6! / (6 - 2)! = 30.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01140",
+   "question": "What is the median of the numbers 1, 2, 5, 9, 19?",
+   "options": [
+    "6",
+    "1",
+    "5",
+    "7.2"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 2, 5, 9, 19 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01141",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 3 cm and height 8 cm?",
+   "options": [
+    "16 sq cm",
+    "40 sq cm",
+    "64 sq cm",
+    "32 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 8 = 32.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01142",
+   "question": "What is the distance between the points (4, 9) and (0, 0)?",
+   "options": [
+    "4 units",
+    "9.85 units",
+    "13 units",
+    "9 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-4)^2 + (-9)^2) = 9.85.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01143",
+   "question": "If 3x + 2 = 41, what is the value of x?",
+   "options": [
+    "14",
+    "13.67",
+    "12",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "3x = 41 - 2 = 39, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01144",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "132",
+    "130",
+    "133",
+    "127"
+   ],
+   "answer": 3,
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01145",
+   "question": "What is the median of the numbers 6, 9, 11, 13, 14?",
+   "options": [
+    "11",
+    "14",
+    "12",
+    "10.6"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 6, 9, 11, 13, 14 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01146",
+   "question": "What is 6 to the power 4?",
+   "options": [
+    "1296",
+    "7776",
+    "216",
+    "2401"
+   ],
+   "answer": 0,
+   "explanation": "6^4 = 1296.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01147",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 5 cm and height 11 cm?",
+   "options": [
+    "60.5 sq cm",
+    "24.75 sq cm",
+    "49.5 sq cm",
+    "99 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 11 = 49.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01148",
+   "question": "If 2x + 8 = 34, what is the value of x?",
+   "options": [
+    "17",
+    "15",
+    "12",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "2x = 34 - 8 = 26, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01149",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "42",
+    "5040",
+    "43",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01150",
+   "question": "What is the median of the numbers 9, 13, 15, 15, 20?",
+   "options": [
+    "16",
+    "15",
+    "9",
+    "14.4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 9, 13, 15, 15, 20 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01151",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 11 cm and height 5 cm?",
+   "options": [
+    "35 sq cm",
+    "70 sq cm",
+    "40 sq cm",
+    "165 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 5 = 35.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01152",
+   "question": "What is the distance between the points (0, 8) and (5, 8)?",
+   "options": [
+    "0 units",
+    "5 units",
+    "6 units",
+    "10 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((5)^2 + (0)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01153",
+   "question": "If 4x + 16 = 56, what is the value of x?",
+   "options": [
+    "10",
+    "20",
+    "14",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "4x = 56 - 16 = 40, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01154",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "42",
+    "48",
+    "44",
+    "41"
+   ],
+   "answer": 3,
+   "explanation": "41 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01155",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "362880",
+    "12",
+    "9",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01156",
+   "question": "What is the median of the numbers 1, 3, 8, 16, 17?",
+   "options": [
+    "8",
+    "17",
+    "1",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 3, 8, 16, 17 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01157",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 4 cm and height 4 cm?",
+   "options": [
+    "20 sq cm",
+    "10 sq cm",
+    "24 sq cm",
+    "96 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 4 = 20.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01158",
+   "question": "What is the distance between the points (1, 0) and (5, 0)?",
+   "options": [
+    "4 units",
+    "0 units",
+    "5 units",
+    "8 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((4)^2 + (0)^2) = 4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01159",
+   "question": "If 10x + 17 = 37, what is the value of x?",
+   "options": [
+    "2",
+    "3.7",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "10x = 37 - 17 = 20, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01160",
+   "question": "What is the square of 4?",
+   "options": [
+    "16",
+    "8",
+    "20",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01161",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "720",
+    "726",
+    "6",
+    "721"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01162",
+   "question": "What is the median of the numbers 1, 1, 10, 13, 16?",
+   "options": [
+    "11",
+    "10",
+    "8.2",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 1, 10, 13, 16 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01163",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 4 cm?",
+   "options": [
+    "26 sq cm",
+    "13 sq cm",
+    "52 sq cm",
+    "88 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 4 = 26.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01164",
+   "question": "What is the distance between the points (4, 3) and (1, 7)?",
+   "options": [
+    "3 units",
+    "4 units",
+    "5 units",
+    "10 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-3)^2 + (4)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01165",
+   "question": "A bag contains 7 red and 7 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.25",
+    "0.75",
+    "1",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "Favourable outcomes 7 of 14, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01166",
+   "question": "If 10x + 4 = 104, what is the value of x?",
+   "options": [
+    "10.4",
+    "11",
+    "10",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "10x = 104 - 4 = 100, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01167",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "133",
+    "132",
+    "131",
+    "136"
+   ],
+   "answer": 2,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01168",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "12",
+    "10",
+    "9",
+    "362880"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 9! / (9 - 1)! = 9.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01169",
+   "question": "What is the median of the numbers 6, 10, 12, 14, 14?",
+   "options": [
+    "11.2",
+    "14",
+    "13",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 6, 10, 12, 14, 14 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01170",
+   "question": "What is 4 to the power 4?",
+   "options": [
+    "625",
+    "1024",
+    "64",
+    "256"
+   ],
+   "answer": 3,
+   "explanation": "4^4 = 256.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01171",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 2 cm?",
+   "options": [
+    "11 sq cm",
+    "13 sq cm",
+    "22 sq cm",
+    "5.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 2 = 11.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01172",
+   "question": "What is the distance between the points (6, 7) and (9, 5)?",
+   "options": [
+    "5 units",
+    "3.61 units",
+    "2 units",
+    "3 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((3)^2 + (-2)^2) = 3.61.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01173",
+   "question": "If 9x + 8 = 44, what is the value of x?",
+   "options": [
+    "5",
+    "8",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "9x = 44 - 8 = 36, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01174",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "31",
+    "36",
+    "30",
+    "720"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 6! / (6 - 2)! = 30.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01175",
+   "question": "What is the median of the numbers 3, 10, 11, 11, 18?",
+   "options": [
+    "11",
+    "18",
+    "10.6",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 10, 11, 11, 18 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01176",
+   "question": "What is 9 to the power 4?",
+   "options": [
+    "729",
+    "59049",
+    "13122",
+    "6561"
+   ],
+   "answer": 3,
+   "explanation": "9^4 = 6561.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01177",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 8 cm and height 6 cm?",
+   "options": [
+    "84 sq cm",
+    "48 sq cm",
+    "42 sq cm",
+    "288 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01178",
+   "question": "What is the distance between the points (0, 6) and (7, 4)?",
+   "options": [
+    "7 units",
+    "9 units",
+    "7.28 units",
+    "14.56 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((7)^2 + (-2)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01179",
+   "question": "If 4x + 9 = 29, what is the value of x?",
+   "options": [
+    "5",
+    "7.25",
+    "10",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "4x = 29 - 9 = 20, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01180",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "105",
+    "104",
+    "108",
+    "101"
+   ],
+   "answer": 3,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01181",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "27",
+    "12",
+    "24",
+    "25"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01182",
+   "question": "What is the median of the numbers 4, 4, 5, 18, 20?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "10.2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 4, 4, 5, 18, 20 is 5.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01183",
+   "question": "What is 12 to the power 4?",
+   "options": [
+    "41472",
+    "28561",
+    "1728",
+    "20736"
+   ],
+   "answer": 3,
+   "explanation": "12^4 = 20736.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01184",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 2 cm and height 9 cm?",
+   "options": [
+    "40.5 sq cm",
+    "49.5 sq cm",
+    "20.25 sq cm",
+    "126 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01185",
+   "question": "What is the distance between the points (8, 6) and (0, 5)?",
+   "options": [
+    "8.06 units",
+    "9 units",
+    "16.12 units",
+    "8 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-8)^2 + (-1)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01186",
+   "question": "If 4x + 8 = 48, what is the value of x?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "4x = 48 - 8 = 40, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01187",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "126",
+    "3027",
+    "1512",
+    "3024"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "mathematics-01188",
+   "question": "What is the median of the numbers 5, 9, 11, 13, 18?",
+   "options": [
+    "11.2",
+    "18",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 5, 9, 11, 13, 18 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01189",
+   "question": "What is 5 to the power 2?",
+   "options": [
+    "50",
+    "30",
+    "5",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "5^2 = 25.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01190",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 4 cm?",
+   "options": [
+    "22 sq cm",
+    "9 sq cm",
+    "18 sq cm",
+    "36 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01191",
+   "question": "What is the distance between the points (9, 6) and (1, 6)?",
+   "options": [
+    "16 units",
+    "9 units",
+    "8 units",
+    "0 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-8)^2 + (0)^2) = 8.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01192",
+   "question": "If 8x + 14 = 118, what is the value of x?",
+   "options": [
+    "14.75",
+    "13",
+    "12",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "8x = 118 - 14 = 104, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01193",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "44",
+    "49",
+    "46",
+    "43"
+   ],
+   "answer": 3,
+   "explanation": "43 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01194",
+   "question": "What is the median of the numbers 7, 8, 16, 16, 20?",
+   "options": [
+    "13.4",
+    "20",
+    "7",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 7, 8, 16, 16, 20 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01195",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 6 cm and height 5 cm?",
+   "options": [
+    "70 sq cm",
+    "17.5 sq cm",
+    "40 sq cm",
+    "35 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 5 = 35.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01196",
+   "question": "What is the distance between the points (6, 5) and (4, 6)?",
+   "options": [
+    "3.24 units",
+    "3 units",
+    "2 units",
+    "2.24 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-2)^2 + (1)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01197",
+   "question": "If 3x + 8 = 47, what is the value of x?",
+   "options": [
+    "13",
+    "15",
+    "14",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "3x = 47 - 8 = 39, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01198",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "11",
+    "18",
+    "15",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "11 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01199",
+   "question": "What is the median of the numbers 5, 6, 8, 15, 16?",
+   "options": [
+    "5",
+    "10",
+    "16",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 5, 6, 8, 15, 16 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01200",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "1728",
+    "3456",
+    "20736",
+    "1740"
+   ],
+   "answer": 0,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01201",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 7 cm?",
+   "options": [
+    "22.75 sq cm",
+    "52.5 sq cm",
+    "45.5 sq cm",
+    "294 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01202",
+   "question": "What is the distance between the points (9, 1) and (8, 9)?",
+   "options": [
+    "8 units",
+    "8.06 units",
+    "1 units",
+    "9 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-1)^2 + (8)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01203",
+   "question": "If 4x + 8 = 40, what is the value of x?",
+   "options": [
+    "10",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "4x = 40 - 8 = 32, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01204",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "132",
+    "135",
+    "131",
+    "134"
+   ],
+   "answer": 2,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01205",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "12",
+    "6",
+    "15",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01206",
+   "question": "What is the median of the numbers 9, 11, 13, 13, 14?",
+   "options": [
+    "14",
+    "12",
+    "13",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 9, 11, 13, 13, 14 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01207",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 11 cm and height 2 cm?",
+   "options": [
+    "19 sq cm",
+    "8.5 sq cm",
+    "17 sq cm",
+    "34 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 2 = 17.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01208",
+   "question": "What is the distance between the points (1, 6) and (8, 4)?",
+   "options": [
+    "7.28 units",
+    "8.28 units",
+    "7 units",
+    "14.56 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((7)^2 + (-2)^2) = 7.28.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01209",
+   "question": "If 8x + 11 = 67, what is the value of x?",
+   "options": [
+    "8.38",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "8x = 67 - 11 = 56, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01210",
+   "question": "What is the median of the numbers 2, 2, 9, 17, 18?",
+   "options": [
+    "2",
+    "9",
+    "9.6",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 2, 2, 9, 17, 18 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01211",
+   "question": "What is 5 to the power 2?",
+   "options": [
+    "50",
+    "36",
+    "30",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "5^2 = 25.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01212",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 8 cm?",
+   "options": [
+    "152 sq cm",
+    "38 sq cm",
+    "84 sq cm",
+    "76 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 8 = 76.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01213",
+   "question": "What is the distance between the points (7, 4) and (0, 8)?",
+   "options": [
+    "8.06 units",
+    "7 units",
+    "9.06 units",
+    "16.12 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-7)^2 + (4)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01214",
+   "question": "A bag contains 2 red and 2 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.75",
+    "0.5",
+    "1",
+    "0.67"
+   ],
+   "answer": 1,
+   "explanation": "Favourable outcomes 2 of 4, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01215",
+   "question": "If 6x + 2 = 80, what is the value of x?",
+   "options": [
+    "13.33",
+    "15",
+    "13",
+    "26"
+   ],
+   "answer": 2,
+   "explanation": "6x = 80 - 2 = 78, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01216",
+   "question": "What is the median of the numbers 4, 7, 12, 13, 15?",
+   "options": [
+    "15",
+    "4",
+    "13",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 4, 7, 12, 13, 15 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01217",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 7 cm and height 6 cm?",
+   "options": [
+    "24 sq cm",
+    "378 sq cm",
+    "54 sq cm",
+    "48 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 6 = 48.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01218",
+   "question": "What is the distance between the points (9, 3) and (6, 3)?",
+   "options": [
+    "3 units",
+    "0 units",
+    "6 units",
+    "4 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-3)^2 + (0)^2) = 3.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01219",
+   "question": "If 3x + 9 = 21, what is the value of x?",
+   "options": [
+    "8",
+    "5",
+    "4",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "3x = 21 - 9 = 12, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01220",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "135",
+    "132",
+    "131",
+    "133"
+   ],
+   "answer": 2,
+   "explanation": "131 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01221",
    "question": "What is the median of the numbers 3, 7, 9, 18, 20?",
    "options": [
     "10",
@@ -17834,7 +18329,22 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01189",
+   "id": "mathematics-01222",
+   "question": "What is 3 to the power 4?",
+   "options": [
+    "27",
+    "243",
+    "81",
+    "256"
+   ],
+   "answer": 2,
+   "explanation": "3^4 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01223",
    "question": "What is the area of a trapezium with parallel sides 10 cm and 11 cm and height 2 cm?",
    "options": [
     "21 sq cm",
@@ -17849,7 +18359,7 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01190",
+   "id": "mathematics-01224",
    "question": "What is the distance between the points (8, 7) and (8, 3)?",
    "options": [
     "0 units",
@@ -17864,222 +18374,87 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01191",
-   "question": "If 5x + 16 = 26, what is the value of x?",
+   "id": "mathematics-01225",
+   "question": "If 5x + 18 = 28, what is the value of x?",
    "options": [
+    "4",
     "3",
     "2",
-    "5.2",
     "1"
    ],
-   "answer": 1,
-   "explanation": "5x = 26 - 16 = 10, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01192",
-   "question": "What is the median of the numbers 2, 6, 12, 13, 19?",
-   "options": [
-    "12",
-    "10.4",
-    "2",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 6, 12, 13, 19 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01193",
-   "question": "What is 9 to the power 3?",
-   "options": [
-    "6561",
-    "729",
-    "1000",
-    "1458"
-   ],
-   "answer": 1,
-   "explanation": "9^3 = 729.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01194",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 4 cm and height 7 cm?",
-   "options": [
-    "224 sq cm",
-    "84 sq cm",
-    "42 sq cm",
-    "21 sq cm"
-   ],
    "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01195",
-   "question": "What is the distance between the points (9, 0) and (5, 7)?",
-   "options": [
-    "7 units",
-    "11 units",
-    "8.06 units",
-    "4 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (7)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01196",
-   "question": "If 5x + 2 = 27, what is the value of x?",
-   "options": [
-    "5",
-    "7",
-    "4",
-    "6"
-   ],
-   "answer": 0,
-   "explanation": "5x = 27 - 2 = 25, so x = 5.",
+   "explanation": "5x = 28 - 18 = 10, so x = 2.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01197",
-   "question": "What is the median of the numbers 3, 6, 11, 16, 18?",
+   "id": "mathematics-01226",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "11",
-    "12",
-    "10.8",
-    "3"
+    "72",
+    "75",
+    "77",
+    "71"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 6, 11, 16, 18 is 11.",
-   "topic": "Statistics",
+   "answer": 3,
+   "explanation": "71 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01198",
-   "question": "What is 10 to the power 3?",
+   "id": "mathematics-01227",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
-    "2000",
-    "10000",
-    "100",
-    "1000"
+    "6",
+    "504",
+    "505",
+    "1008"
    ],
-   "answer": 3,
-   "explanation": "10^3 = 1000.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01199",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 9 cm?",
-   "options": [
-    "108 sq cm",
-    "15.75 sq cm",
-    "63 sq cm",
-    "31.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 9 = 31.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01200",
-   "question": "What is the distance between the points (1, 7) and (8, 3)?",
-   "options": [
-    "8.06 units",
-    "4 units",
-    "7 units",
-    "9.06 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((7)^2 + (-4)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01201",
-   "question": "If 6x + 10 = 28, what is the value of x?",
-   "options": [
-    "3",
-    "5",
-    "4.666666666666667",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "6x = 28 - 10 = 18, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01202",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "720",
-    "20168",
-    "20160"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 8! / (8 - 6)! = 20160.",
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 3)! = 504.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01203",
-   "question": "What is the median of the numbers 3, 6, 8, 11, 17?",
+   "id": "mathematics-01228",
+   "question": "What is the median of the numbers 6, 8, 10, 11, 11?",
    "options": [
-    "9",
-    "8",
-    "3",
-    "17"
+    "10",
+    "11",
+    "6",
+    "9.2"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 6, 8, 11, 17 is 8.",
+   "answer": 0,
+   "explanation": "The middle value of 6, 8, 10, 11, 11 is 10.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01204",
-   "question": "What is 5 to the power 2?",
+   "id": "mathematics-01229",
+   "question": "What is 11 to the power 3?",
    "options": [
-    "30",
-    "25",
-    "36",
-    "125"
+    "2662",
+    "1342",
+    "14641",
+    "1331"
    ],
-   "answer": 1,
-   "explanation": "5^2 = 25.",
+   "answer": 3,
+   "explanation": "11^3 = 1331.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01205",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 5 cm?",
+   "id": "mathematics-01230",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 5 cm and height 5 cm?",
    "options": [
-    "165 sq cm",
+    "225 sq cm",
     "35 sq cm",
-    "40 sq cm",
+    "70 sq cm",
     "17.5 sq cm"
    ],
    "answer": 1,
@@ -18089,851 +18464,161 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01206",
-   "question": "What is the distance between the points (6, 7) and (2, 7)?",
-   "options": [
-    "4 units",
-    "5 units",
-    "0 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-4)^2 + (0)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01207",
-   "question": "If 2x + 4 = 10, what is the value of x?",
-   "options": [
-    "4",
-    "2",
-    "3",
-    "5"
-   ],
-   "answer": 2,
-   "explanation": "2x = 10 - 4 = 6, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01208",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "362880",
-    "15120",
-    "7560",
-    "15129"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01209",
-   "question": "What is the median of the numbers 1, 3, 6, 13, 19?",
-   "options": [
-    "1",
-    "7",
-    "6",
-    "19"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 3, 6, 13, 19 is 6.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01210",
-   "question": "What is 14 to the power 2?",
-   "options": [
-    "210",
-    "196",
-    "392",
-    "14"
-   ],
-   "answer": 1,
-   "explanation": "14^2 = 196.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01211",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 10 cm and height 2 cm?",
-   "options": [
-    "28 sq cm",
-    "80 sq cm",
-    "7 sq cm",
-    "14 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 2 = 14.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01212",
-   "question": "What is the distance between the points (0, 1) and (9, 6)?",
-   "options": [
-    "9 units",
-    "5 units",
-    "10.3 units",
-    "20.59 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((9)^2 + (5)^2) = 10.3.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01213",
-   "question": "If 5x + 10 = 60, what is the value of x?",
-   "options": [
-    "12",
-    "10",
-    "11",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "5x = 60 - 10 = 50, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01214",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "125",
-    "123",
-    "127",
-    "121"
-   ],
-   "answer": 2,
-   "explanation": "127 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01215",
-   "question": "In how many ways can 6 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "362880",
-    "60489",
-    "30240",
-    "60480"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 9! / (9 - 6)! = 60480.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01216",
-   "question": "What is the median of the numbers 10, 13, 13, 19, 20?",
-   "options": [
-    "14",
-    "15",
-    "10",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 10, 13, 13, 19, 20 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01217",
-   "question": "What is 5 to the power 3?",
-   "options": [
-    "25",
-    "216",
-    "125",
-    "130"
-   ],
-   "answer": 2,
-   "explanation": "5^3 = 125.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01218",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 4 cm?",
-   "options": [
-    "7 sq cm",
-    "18 sq cm",
-    "28 sq cm",
-    "14 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 4 = 14.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01219",
-   "question": "What is the distance between the points (7, 7) and (2, 3)?",
-   "options": [
-    "4 units",
-    "7.4 units",
-    "5 units",
-    "6.4 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (-4)^2) = 6.4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01220",
-   "question": "If 7x + 18 = 74, what is the value of x?",
-   "options": [
-    "10.571428571428571",
-    "7",
-    "10",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "7x = 74 - 18 = 56, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01221",
-   "question": "What is the median of the numbers 1, 10, 10, 13, 20?",
-   "options": [
-    "10.8",
-    "10",
-    "11",
-    "1"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 10, 10, 13, 20 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01222",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 4 cm?",
-   "options": [
-    "18 sq cm",
-    "36 sq cm",
-    "40 sq cm",
-    "308 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01223",
-   "question": "What is the distance between the points (5, 7) and (2, 8)?",
-   "options": [
-    "6.32 units",
-    "3.16 units",
-    "1 units",
-    "4.16 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-3)^2 + (1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01224",
-   "question": "If 10x + 0 = 110, what is the value of x?",
-   "options": [
-    "12",
-    "10",
-    "11",
-    "22"
-   ],
-   "answer": 2,
-   "explanation": "10x = 110 - 0 = 110, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01225",
-   "question": "What is the median of the numbers 2, 5, 11, 14, 18?",
-   "options": [
-    "2",
-    "10",
-    "18",
-    "11"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 5, 11, 14, 18 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01226",
-   "question": "What is 5 to the power 3?",
-   "options": [
-    "125",
-    "216",
-    "625",
-    "25"
-   ],
-   "answer": 0,
-   "explanation": "5^3 = 125.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01227",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 3 cm and height 5 cm?",
-   "options": [
-    "37.5 sq cm",
-    "150 sq cm",
-    "32.5 sq cm",
-    "16.25 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01228",
-   "question": "What is the distance between the points (7, 5) and (0, 6)?",
-   "options": [
-    "8.07 units",
-    "7.07 units",
-    "1 units",
-    "14.14 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-7)^2 + (1)^2) = 7.07.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01229",
-   "question": "If 10x + 17 = 97, what is the value of x?",
-   "options": [
-    "8",
-    "10",
-    "16",
-    "7"
-   ],
-   "answer": 0,
-   "explanation": "10x = 97 - 17 = 80, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01230",
-   "question": "What is the median of the numbers 1, 9, 9, 19, 19?",
-   "options": [
-    "9",
-    "11.4",
-    "10",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 1, 9, 9, 19, 19 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "mathematics-01231",
-   "question": "What is 6 to the power 3?",
+   "question": "What is the distance between the points (3, 1) and (8, 9)?",
    "options": [
-    "432",
-    "216",
-    "222",
-    "343"
+    "10.43 units",
+    "9.43 units",
+    "18.87 units",
+    "13 units"
    ],
    "answer": 1,
-   "explanation": "6^3 = 216.",
-   "topic": "Indices",
-   "level": 1,
+   "explanation": "Distance = sqrt((5)^2 + (8)^2) = 9.43.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01232",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 6 cm and height 11 cm?",
+   "question": "If 6x + 17 = 89, what is the value of x?",
    "options": [
-    "49.5 sq cm",
-    "24.75 sq cm",
-    "198 sq cm",
-    "60.5 sq cm"
+    "12",
+    "24",
+    "13",
+    "14.83"
    ],
    "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 11 = 49.5.",
-   "topic": "Mensuration",
-   "level": 3,
+   "explanation": "6x = 89 - 17 = 72, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01233",
-   "question": "What is the distance between the points (1, 1) and (4, 0)?",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 4 available items? (nPr)",
    "options": [
-    "1 units",
-    "4 units",
-    "3.16 units",
-    "6.32 units"
+    "2",
+    "12",
+    "15",
+    "13"
    ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((3)^2 + (-1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
+   "answer": 1,
+   "explanation": "nPr = 4! / (4 - 2)! = 12.",
+   "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01234",
-   "question": "If 8x + 14 = 102, what is the value of x?",
+   "question": "What is the median of the numbers 10, 11, 17, 19, 20?",
    "options": [
-    "11",
+    "20",
     "10",
-    "12.75",
-    "12"
+    "18",
+    "17"
    ],
-   "answer": 0,
-   "explanation": "8x = 102 - 14 = 88, so x = 11.",
-   "topic": "Simple Equations",
+   "answer": 3,
+   "explanation": "The middle value of 10, 11, 17, 19, 20 is 17.",
+   "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01235",
-   "question": "Which of the following numbers is prime?",
+   "question": "What is 7 to the power 2?",
    "options": [
-    "19",
-    "20",
-    "24",
-    "22"
+    "49",
+    "64",
+    "56",
+    "343"
    ],
    "answer": 0,
-   "explanation": "19 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01236",
-   "question": "What is the median of the numbers 2, 3, 9, 10, 20?",
-   "options": [
-    "10",
-    "8.8",
-    "20",
-    "9"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 3, 9, 10, 20 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01237",
-   "question": "What is 13 to the power 3?",
-   "options": [
-    "2744",
-    "28561",
-    "2197",
-    "4394"
-   ],
-   "answer": 2,
-   "explanation": "13^3 = 2197.",
+   "explanation": "7^2 = 49.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01238",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 3 cm?",
+   "id": "mathematics-01236",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 7 cm?",
    "options": [
-    "19.5 sq cm",
-    "8.25 sq cm",
-    "16.5 sq cm",
-    "90 sq cm"
+    "63 sq cm",
+    "112 sq cm",
+    "56 sq cm",
+    "385 sq cm"
    ],
    "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 3 = 16.5.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 7 = 56.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01239",
-   "question": "What is the distance between the points (4, 4) and (7, 3)?",
+   "id": "mathematics-01237",
+   "question": "What is the distance between the points (0, 3) and (3, 7)?",
    "options": [
-    "3.16 units",
-    "4.16 units",
-    "1 units",
-    "4 units"
+    "6 units",
+    "4 units",
+    "3 units",
+    "5 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (-1)^2) = 3.16.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((3)^2 + (4)^2) = 5.",
    "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01238",
+   "question": "If 3x + 18 = 51, what is the value of x?",
+   "options": [
+    "22",
+    "17",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "3x = 51 - 18 = 33, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01239",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "5040",
+    "2523",
+    "2521",
+    "2520"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
+   "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01240",
-   "question": "If 9x + 13 = 103, what is the value of x?",
+   "question": "What is the median of the numbers 3, 5, 13, 16, 17?",
    "options": [
-    "12",
-    "10",
-    "11",
-    "9"
+    "13",
+    "3",
+    "14",
+    "10.8"
    ],
-   "answer": 1,
-   "explanation": "9x = 103 - 13 = 90, so x = 10.",
-   "topic": "Simple Equations",
+   "answer": 0,
+   "explanation": "The middle value of 3, 5, 13, 16, 17 is 13.",
+   "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01241",
-   "question": "What is the median of the numbers 1, 1, 10, 12, 17?",
-   "options": [
-    "11",
-    "8.2",
-    "1",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 1, 10, 12, 17 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01242",
-   "question": "What is 4 to the power 2?",
-   "options": [
-    "16",
-    "4",
-    "25",
-    "64"
-   ],
-   "answer": 0,
-   "explanation": "4^2 = 16.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01243",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 8 cm and height 9 cm?",
-   "options": [
-    "144 sq cm",
-    "45 sq cm",
-    "54 sq cm",
-    "22.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01244",
-   "question": "What is the distance between the points (5, 5) and (2, 5)?",
-   "options": [
-    "0 units",
-    "4 units",
-    "6 units",
-    "3 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-3)^2 + (0)^2) = 3.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01245",
-   "question": "If 7x + 10 = 80, what is the value of x?",
-   "options": [
-    "20",
-    "11",
-    "9",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "7x = 80 - 10 = 70, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01246",
-   "question": "What is the median of the numbers 6, 15, 15, 20, 20?",
-   "options": [
-    "16",
-    "15",
-    "6",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 15, 15, 20, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01247",
-   "question": "What is 4 to the power 4?",
-   "options": [
-    "1024",
-    "256",
-    "64",
-    "625"
-   ],
-   "answer": 1,
-   "explanation": "4^4 = 256.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01248",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 3 cm?",
-   "options": [
-    "22.5 sq cm",
-    "11.25 sq cm",
-    "25.5 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01249",
-   "question": "What is the distance between the points (1, 3) and (8, 8)?",
-   "options": [
-    "9.6 units",
-    "17.2 units",
-    "8.6 units",
-    "12 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((7)^2 + (5)^2) = 8.6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01250",
-   "question": "If 3x + 7 = 46, what is the value of x?",
-   "options": [
-    "26",
-    "12",
-    "14",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "3x = 46 - 7 = 39, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01251",
-   "question": "What is the median of the numbers 1, 12, 17, 19, 20?",
-   "options": [
-    "20",
-    "13.8",
-    "17",
-    "1"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 12, 17, 19, 20 is 17.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01252",
-   "question": "What is 10 to the power 4?",
-   "options": [
-    "10010",
-    "14641",
-    "10000",
-    "100000"
-   ],
-   "answer": 2,
-   "explanation": "10^4 = 10000.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01253",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 9 cm and height 8 cm?",
-   "options": [
-    "576 sq cm",
-    "136 sq cm",
-    "76 sq cm",
-    "68 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 8 = 68.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01254",
-   "question": "What is the distance between the points (8, 0) and (1, 6)?",
-   "options": [
-    "9.22 units",
-    "6 units",
-    "10.22 units",
-    "13 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-7)^2 + (6)^2) = 9.22.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01255",
-   "question": "If 2x + 14 = 36, what is the value of x?",
-   "options": [
-    "13",
-    "11",
-    "22",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "2x = 36 - 14 = 22, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01256",
-   "question": "What is the median of the numbers 4, 7, 8, 10, 13?",
-   "options": [
-    "4",
-    "13",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 4, 7, 8, 10, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01257",
-   "question": "What is 12 to the power 4?",
-   "options": [
-    "20748",
-    "20736",
-    "28561",
-    "1728"
-   ],
-   "answer": 1,
-   "explanation": "12^4 = 20736.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01258",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 7 cm and height 11 cm?",
-   "options": [
-    "49.5 sq cm",
-    "847 sq cm",
-    "99 sq cm",
-    "198 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 11 = 99.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01259",
-   "question": "What is the distance between the points (6, 1) and (1, 2)?",
-   "options": [
-    "10.2 units",
-    "6.1 units",
-    "5.1 units",
-    "5 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-5)^2 + (1)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01260",
-   "question": "If 4x + 16 = 48, what is the value of x?",
-   "options": [
-    "12",
-    "8",
-    "10",
-    "9"
-   ],
-   "answer": 1,
-   "explanation": "4x = 48 - 16 = 32, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01261",
-   "question": "What is the median of the numbers 4, 5, 8, 11, 13?",
-   "options": [
-    "8",
-    "4",
-    "8.2",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 5, 8, 11, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01262",
    "question": "What is 14 to the power 3?",
    "options": [
     "2744",
-    "3375",
+    "5488",
     "38416",
     "2758"
    ],
@@ -18944,387 +18629,87 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01263",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 2 cm and height 7 cm?",
+   "id": "mathematics-01242",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 8 cm?",
    "options": [
-    "17.5 sq cm",
-    "35 sq cm",
-    "42 sq cm",
-    "70 sq cm"
+    "72 sq cm",
+    "36 sq cm",
+    "144 sq cm",
+    "640 sq cm"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 7 = 35.",
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 8 = 72.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01264",
-   "question": "What is the distance between the points (0, 4) and (6, 0)?",
+   "id": "mathematics-01243",
+   "question": "What is the distance between the points (9, 5) and (3, 4)?",
    "options": [
-    "8.21 units",
-    "7.21 units",
-    "14.42 units",
-    "6 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((6)^2 + (-4)^2) = 7.21.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01265",
-   "question": "If 5x + 7 = 27, what is the value of x?",
-   "options": [
-    "5.4",
-    "4",
-    "8",
-    "5"
-   ],
-   "answer": 1,
-   "explanation": "5x = 27 - 7 = 20, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01266",
-   "question": "What is the median of the numbers 3, 10, 13, 14, 18?",
-   "options": [
-    "13",
-    "18",
-    "11.6",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 10, 13, 14, 18 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01267",
-   "question": "What is 11 to the power 2?",
-   "options": [
-    "132",
-    "121",
-    "11",
-    "144"
-   ],
-   "answer": 1,
-   "explanation": "11^2 = 121.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01268",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 2 cm and height 10 cm?",
-   "options": [
-    "35 sq cm",
-    "45 sq cm",
-    "70 sq cm",
-    "100 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01269",
-   "question": "What is the distance between the points (6, 1) and (8, 5)?",
-   "options": [
-    "8.94 units",
-    "5.47 units",
-    "4.47 units",
-    "6 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((2)^2 + (4)^2) = 4.47.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01270",
-   "question": "If 4x + 3 = 15, what is the value of x?",
-   "options": [
-    "5",
-    "6",
-    "3.75",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "4x = 15 - 3 = 12, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01271",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "1",
-    "6",
-    "12",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 6! / (6 - 1)! = 6.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01272",
-   "question": "What is the median of the numbers 1, 3, 7, 11, 13?",
-   "options": [
-    "13",
-    "7",
-    "1",
-    "8"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 3, 7, 11, 13 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01273",
-   "question": "What is 7 to the power 4?",
-   "options": [
-    "4802",
-    "343",
-    "4096",
-    "2401"
-   ],
-   "answer": 3,
-   "explanation": "7^4 = 2401.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01274",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 11 cm and height 6 cm?",
-   "options": [
-    "84 sq cm",
-    "21 sq cm",
-    "198 sq cm",
-    "42 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 6 = 42.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01275",
-   "question": "What is the distance between the points (7, 7) and (8, 4)?",
-   "options": [
-    "3.16 units",
-    "4.16 units",
-    "4 units",
-    "6.32 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (-3)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01276",
-   "question": "If 3x + 17 = 32, what is the value of x?",
-   "options": [
-    "10",
-    "6",
-    "5",
-    "10.666666666666666"
-   ],
-   "answer": 2,
-   "explanation": "3x = 32 - 17 = 15, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01277",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "15",
-    "360",
-    "720",
-    "24"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 6! / (6 - 4)! = 360.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01278",
-   "question": "What is the median of the numbers 1, 11, 15, 16, 16?",
-   "options": [
-    "16",
-    "15",
-    "1",
-    "11.8"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 11, 15, 16, 16 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01279",
-   "question": "What is 10 to the power 4?",
-   "options": [
-    "10000",
-    "1000",
-    "14641",
-    "100000"
-   ],
-   "answer": 0,
-   "explanation": "10^4 = 10000.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01280",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 6 cm and height 8 cm?",
-   "options": [
-    "48 sq cm",
-    "288 sq cm",
-    "24 sq cm",
-    "96 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01281",
-   "question": "What is the distance between the points (6, 8) and (5, 1)?",
-   "options": [
-    "7.07 units",
-    "8 units",
-    "8.07 units",
-    "14.14 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-7)^2) = 7.07.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01282",
-   "question": "If 7x + 18 = 88, what is the value of x?",
-   "options": [
-    "12.571428571428571",
-    "9",
-    "10",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "7x = 88 - 18 = 70, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01283",
-   "question": "What is the median of the numbers 1, 11, 15, 17, 20?",
-   "options": [
-    "20",
-    "15",
-    "1",
-    "16"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 11, 15, 17, 20 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01284",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 4 cm and height 2 cm?",
-   "options": [
-    "15 sq cm",
-    "26 sq cm",
-    "6.5 sq cm",
-    "13 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 2 = 13.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01285",
-   "question": "What is the distance between the points (8, 3) and (2, 0)?",
-   "options": [
-    "9 units",
-    "3 units",
     "6 units",
-    "6.71 units"
+    "6.08 units",
+    "7.08 units",
+    "1 units"
    ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-6)^2 + (-3)^2) = 6.71.",
+   "answer": 1,
+   "explanation": "Distance = sqrt((-6)^2 + (-1)^2) = 6.08.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01286",
-   "question": "If 8x + 2 = 98, what is the value of x?",
+   "id": "mathematics-01244",
+   "question": "If 2x + 1 = 5, what is the value of x?",
    "options": [
-    "12.25",
-    "13",
-    "12",
-    "11"
+    "4",
+    "3",
+    "2",
+    "1"
    ],
    "answer": 2,
-   "explanation": "8x = 98 - 2 = 96, so x = 12.",
+   "explanation": "2x = 5 - 1 = 4, so x = 2.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01287",
-   "question": "What is the median of the numbers 2, 6, 13, 13, 18?",
+   "id": "mathematics-01245",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
    "options": [
-    "10.4",
-    "13",
-    "18",
-    "14"
+    "25",
+    "24",
+    "27",
+    "6"
    ],
    "answer": 1,
-   "explanation": "The middle value of 2, 6, 13, 13, 18 is 13.",
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01246",
+   "question": "What is the median of the numbers 7, 9, 17, 19, 20?",
+   "options": [
+    "14.4",
+    "20",
+    "17",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 7, 9, 17, 19, 20 is 17.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01288",
+   "id": "mathematics-01247",
    "question": "What is 4 to the power 2?",
    "options": [
-    "64",
+    "20",
+    "4",
     "25",
-    "32",
     "16"
    ],
    "answer": 3,
@@ -19334,927 +18719,762 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01289",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 11 cm and height 6 cm?",
+   "id": "mathematics-01248",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 6 cm and height 5 cm?",
    "options": [
-    "33 sq cm",
-    "66 sq cm",
-    "72 sq cm",
-    "726 sq cm"
+    "27.5 sq cm",
+    "13.75 sq cm",
+    "32.5 sq cm",
+    "55 sq cm"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 22 x 6 = 66.",
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 5 = 27.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01290",
-   "question": "What is the distance between the points (3, 7) and (5, 4)?",
+   "id": "mathematics-01249",
+   "question": "What is the distance between the points (4, 6) and (6, 4)?",
    "options": [
-    "3.61 units",
-    "4.61 units",
     "2 units",
-    "7.21 units"
+    "3.83 units",
+    "5.66 units",
+    "2.83 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((2)^2 + (-3)^2) = 3.61.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((2)^2 + (-2)^2) = 2.83.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01291",
-   "question": "If 9x + 13 = 112, what is the value of x?",
+   "id": "mathematics-01250",
+   "question": "If 4x + 4 = 16, what is the value of x?",
    "options": [
-    "22",
-    "10",
-    "12",
-    "11"
+    "6",
+    "5",
+    "2",
+    "3"
    ],
    "answer": 3,
-   "explanation": "9x = 112 - 13 = 99, so x = 11.",
+   "explanation": "4x = 16 - 4 = 12, so x = 3.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01292",
-   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
+   "id": "mathematics-01251",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "5",
-    "1",
-    "2.5",
-    "10"
+    "111",
+    "108",
+    "112",
+    "107"
    ],
-   "answer": 0,
-   "explanation": "nPr = 5! / (5 - 1)! = 5.",
+   "answer": 3,
+   "explanation": "107 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01252",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "43",
+    "5040",
+    "42",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01293",
-   "question": "What is the median of the numbers 5, 7, 13, 17, 19?",
+   "id": "mathematics-01253",
+   "question": "What is the median of the numbers 5, 10, 14, 18, 18?",
    "options": [
-    "12.2",
-    "19",
+    "5",
+    "15",
     "13",
     "14"
    ],
-   "answer": 2,
-   "explanation": "The middle value of 5, 7, 13, 17, 19 is 13.",
+   "answer": 3,
+   "explanation": "The middle value of 5, 10, 14, 18, 18 is 14.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01294",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 7 cm and height 8 cm?",
+   "id": "mathematics-01254",
+   "question": "What is 11 to the power 4?",
    "options": [
-    "44 sq cm",
-    "18 sq cm",
-    "72 sq cm",
-    "36 sq cm"
+    "20736",
+    "1331",
+    "14641",
+    "29282"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 8 = 36.",
+   "answer": 2,
+   "explanation": "11^4 = 14641.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01255",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 6 cm and height 5 cm?",
+   "options": [
+    "40 sq cm",
+    "60 sq cm",
+    "20 sq cm",
+    "25 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 5 = 20.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01295",
-   "question": "What is the distance between the points (7, 0) and (9, 5)?",
+   "id": "mathematics-01256",
+   "question": "If 7x + 8 = 36, what is the value of x?",
    "options": [
-    "5 units",
-    "5.39 units",
-    "2 units",
-    "10.77 units"
+    "3",
+    "4",
+    "5.14",
+    "5"
    ],
    "answer": 1,
-   "explanation": "Distance = sqrt((2)^2 + (5)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
+   "explanation": "7x = 36 - 8 = 28, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01296",
-   "question": "If 10x + 15 = 145, what is the value of x?",
+   "id": "mathematics-01257",
+   "question": "What is the median of the numbers 2, 2, 10, 11, 18?",
    "options": [
+    "10",
+    "11",
+    "18",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 2, 10, 11, 18 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01258",
+   "question": "What is 3 to the power 4?",
+   "options": [
+    "27",
+    "162",
+    "81",
+    "84"
+   ],
+   "answer": 2,
+   "explanation": "3^4 = 81.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01259",
+   "question": "If 6x + 16 = 40, what is the value of x?",
+   "options": [
+    "4",
+    "3",
+    "6.67",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "6x = 40 - 16 = 24, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01260",
+   "question": "What is the median of the numbers 3, 9, 13, 16, 19?",
+   "options": [
+    "3",
     "14",
     "13",
-    "26",
-    "12"
-   ],
-   "answer": 1,
-   "explanation": "10x = 145 - 15 = 130, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01297",
-   "question": "What is the median of the numbers 13, 13, 14, 16, 19?",
-   "options": [
-    "14",
-    "15",
-    "19",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 13, 13, 14, 16, 19 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01298",
-   "question": "What is 5 to the power 3?",
-   "options": [
-    "125",
-    "250",
-    "130",
-    "625"
-   ],
-   "answer": 0,
-   "explanation": "5^3 = 125.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01299",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 5 cm and height 6 cm?",
-   "options": [
-    "210 sq cm",
-    "42 sq cm",
-    "72 sq cm",
-    "36 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 6 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01300",
-   "question": "What is the distance between the points (1, 5) and (0, 0)?",
-   "options": [
-    "1 units",
-    "6 units",
-    "5 units",
-    "5.1 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01301",
-   "question": "If 2x + 6 = 22, what is the value of x?",
-   "options": [
-    "10",
-    "16",
-    "7",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "2x = 22 - 6 = 16, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01302",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 6 available items? (nPr)",
-   "options": [
-    "60",
-    "20",
-    "720",
-    "120"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 6! / (6 - 3)! = 120.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01303",
-   "question": "What is the median of the numbers 1, 8, 10, 13, 19?",
-   "options": [
-    "10.2",
-    "1",
-    "10",
-    "19"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 8, 10, 13, 19 is 10.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01304",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "512",
-    "72",
-    "8",
-    "64"
-   ],
-   "answer": 3,
-   "explanation": "8^2 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01305",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 9 cm and height 10 cm?",
-   "options": [
-    "55 sq cm",
-    "27.5 sq cm",
-    "110 sq cm",
-    "180 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01306",
-   "question": "What is the distance between the points (4, 1) and (3, 0)?",
-   "options": [
-    "1 units",
-    "2.41 units",
-    "2 units",
-    "1.41 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-1)^2 + (-1)^2) = 1.41.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01307",
-   "question": "If 4x + 17 = 57, what is the value of x?",
-   "options": [
-    "12",
-    "9",
-    "11",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "4x = 57 - 17 = 40, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01308",
-   "question": "What is the median of the numbers 4, 5, 5, 7, 20?",
-   "options": [
-    "5",
-    "4",
-    "6",
-    "8.2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 5, 5, 7, 20 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01309",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 5 cm and height 11 cm?",
-   "options": [
-    "550 sq cm",
-    "165 sq cm",
-    "82.5 sq cm",
-    "41.25 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 11 = 82.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01310",
-   "question": "What is the distance between the points (0, 3) and (6, 2)?",
-   "options": [
-    "7 units",
-    "7.08 units",
-    "1 units",
-    "6.08 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((6)^2 + (-1)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01311",
-   "question": "If 4x + 16 = 52, what is the value of x?",
-   "options": [
-    "11",
-    "10",
-    "9",
-    "13"
-   ],
-   "answer": 2,
-   "explanation": "4x = 52 - 16 = 36, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01312",
-   "question": "What is the median of the numbers 1, 3, 11, 12, 16?",
-   "options": [
-    "1",
-    "8.6",
-    "11",
     "12"
    ],
    "answer": 2,
-   "explanation": "The middle value of 1, 3, 11, 12, 16 is 11.",
+   "explanation": "The middle value of 3, 9, 13, 16, 19 is 13.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01313",
-   "question": "What is 3 to the power 3?",
+   "id": "mathematics-01261",
+   "question": "What is 3 to the power 4?",
    "options": [
     "81",
-    "27",
-    "9",
-    "30"
+    "84",
+    "162",
+    "256"
    ],
-   "answer": 1,
-   "explanation": "3^3 = 27.",
+   "answer": 0,
+   "explanation": "3^4 = 81.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01314",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 10 cm and height 11 cm?",
+   "id": "mathematics-01262",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 7 cm and height 10 cm?",
    "options": [
-    "35.75 sq cm",
-    "82.5 sq cm",
-    "143 sq cm",
-    "71.5 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 11 = 71.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01315",
-   "question": "What is the distance between the points (4, 5) and (5, 0)?",
-   "options": [
-    "1 units",
-    "5.1 units",
-    "6 units",
-    "5 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01316",
-   "question": "If 7x + 14 = 105, what is the value of x?",
-   "options": [
-    "14",
-    "13",
-    "12",
-    "15"
-   ],
-   "answer": 1,
-   "explanation": "7x = 105 - 14 = 91, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01317",
-   "question": "What is the square of 5?",
-   "options": [
-    "36",
-    "25",
-    "10",
-    "50"
-   ],
-   "answer": 1,
-   "explanation": "5^2 = 25.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01318",
-   "question": "What is the median of the numbers 3, 5, 8, 14, 19?",
-   "options": [
-    "9.8",
-    "3",
-    "8",
-    "9"
+    "75 sq cm",
+    "420 sq cm",
+    "65 sq cm",
+    "32.5 sq cm"
    ],
    "answer": 2,
-   "explanation": "The middle value of 3, 5, 8, 14, 19 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01319",
-   "question": "What is 14 to the power 4?",
-   "options": [
-    "2744",
-    "38416",
-    "76832",
-    "50625"
-   ],
-   "answer": 1,
-   "explanation": "14^4 = 38416.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01320",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 5 cm and height 10 cm?",
-   "options": [
-    "32.5 sq cm",
-    "400 sq cm",
-    "130 sq cm",
-    "65 sq cm"
-   ],
-   "answer": 3,
    "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 10 = 65.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01321",
-   "question": "What is the distance between the points (6, 5) and (0, 2)?",
-   "options": [
-    "3 units",
-    "7.71 units",
-    "6.71 units",
-    "6 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-6)^2 + (-3)^2) = 6.71.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01322",
-   "question": "If 6x + 13 = 31, what is the value of x?",
-   "options": [
-    "5",
-    "2",
-    "6",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "6x = 31 - 13 = 18, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01323",
-   "question": "What is the median of the numbers 6, 7, 9, 14, 15?",
-   "options": [
-    "9",
-    "6",
-    "10",
-    "10.2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 6, 7, 9, 14, 15 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01324",
-   "question": "What is the area of a trapezium with parallel sides 9 cm and 2 cm and height 4 cm?",
-   "options": [
-    "22 sq cm",
-    "11 sq cm",
-    "72 sq cm",
-    "26 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 4 = 22.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01325",
-   "question": "What is the distance between the points (8, 7) and (1, 2)?",
-   "options": [
-    "7 units",
-    "9.6 units",
-    "17.2 units",
-    "8.6 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-7)^2 + (-5)^2) = 8.6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01326",
-   "question": "If 7x + 8 = 57, what is the value of x?",
-   "options": [
-    "8.142857142857142",
-    "7",
-    "14",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "7x = 57 - 8 = 49, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01327",
-   "question": "What is the median of the numbers 3, 5, 5, 8, 18?",
-   "options": [
-    "7.8",
-    "5",
-    "3",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 5, 5, 8, 18 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01328",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 9 cm and height 3 cm?",
-   "options": [
-    "21 sq cm",
-    "135 sq cm",
-    "10.5 sq cm",
-    "24 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 3 = 21.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01329",
-   "question": "What is the distance between the points (2, 8) and (6, 2)?",
+   "id": "mathematics-01263",
+   "question": "What is the distance between the points (0, 4) and (6, 7)?",
    "options": [
     "6 units",
-    "10 units",
-    "4 units",
-    "7.21 units"
+    "7.71 units",
+    "6.71 units",
+    "3 units"
    ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((4)^2 + (-6)^2) = 7.21.",
+   "answer": 2,
+   "explanation": "Distance = sqrt((6)^2 + (3)^2) = 6.71.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01330",
-   "question": "If 9x + 1 = 19, what is the value of x?",
+   "id": "mathematics-01264",
+   "question": "A bag contains 9 red and 9 blue balls. What is the probability of drawing a red ball?",
    "options": [
-    "2.111111111111111",
-    "3",
-    "2",
+    "0.45",
+    "0.25",
+    "0.5",
     "1"
    ],
    "answer": 2,
-   "explanation": "9x = 19 - 1 = 18, so x = 2.",
+   "explanation": "Favourable outcomes 9 of 18, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01265",
+   "question": "If 3x + 7 = 46, what is the value of x?",
+   "options": [
+    "12",
+    "26",
+    "13",
+    "15.33"
+   ],
+   "answer": 2,
+   "explanation": "3x = 46 - 7 = 39, so x = 13.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01331",
+   "id": "mathematics-01266",
    "question": "Which of the following numbers is prime?",
    "options": [
-    "68",
-    "72",
-    "67",
-    "70"
+    "27",
+    "23",
+    "25",
+    "26"
    ],
-   "answer": 2,
-   "explanation": "67 has no factor other than 1 and itself.",
+   "answer": 1,
+   "explanation": "23 has no factor other than 1 and itself.",
    "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01332",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 9 available items? (nPr)",
+   "id": "mathematics-01267",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
    "options": [
-    "504",
-    "84",
-    "252",
+    "1",
+    "120",
+    "5",
     "6"
    ],
-   "answer": 0,
-   "explanation": "nPr = 9! / (9 - 3)! = 504.",
+   "answer": 2,
+   "explanation": "nPr = 5! / (5 - 1)! = 5.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01333",
-   "question": "What is the median of the numbers 1, 12, 15, 15, 18?",
+   "id": "mathematics-01268",
+   "question": "What is the median of the numbers 3, 8, 8, 9, 20?",
    "options": [
-    "16",
-    "1",
-    "15",
-    "18"
+    "9",
+    "20",
+    "8",
+    "9.6"
    ],
    "answer": 2,
-   "explanation": "The middle value of 1, 12, 15, 15, 18 is 15.",
+   "explanation": "The middle value of 3, 8, 8, 9, 20 is 8.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01334",
-   "question": "What is 6 to the power 4?",
+   "id": "mathematics-01269",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 9 cm and height 8 cm?",
    "options": [
-    "1296",
-    "1302",
-    "2401",
-    "7776"
+    "72 sq cm",
+    "144 sq cm",
+    "648 sq cm",
+    "80 sq cm"
    ],
    "answer": 0,
-   "explanation": "6^4 = 1296.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01335",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 9 cm and height 5 cm?",
-   "options": [
-    "42.5 sq cm",
-    "47.5 sq cm",
-    "85 sq cm",
-    "360 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 5 = 42.5.",
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 8 = 72.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01336",
-   "question": "What is the distance between the points (7, 8) and (4, 4)?",
+   "id": "mathematics-01270",
+   "question": "What is the distance between the points (0, 7) and (4, 0)?",
    "options": [
-    "5 units",
-    "7 units",
-    "6 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-3)^2 + (-4)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01337",
-   "question": "If 7x + 17 = 94, what is the value of x?",
-   "options": [
-    "13",
-    "11",
-    "22",
-    "13.428571428571429"
-   ],
-   "answer": 1,
-   "explanation": "7x = 94 - 17 = 77, so x = 11.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01338",
-   "question": "What is the median of the numbers 3, 5, 7, 8, 17?",
-   "options": [
-    "7",
-    "17",
-    "3",
-    "8"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 5, 7, 8, 17 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01339",
-   "question": "What is 7 to the power 4?",
-   "options": [
-    "4096",
-    "2408",
-    "4802",
-    "2401"
-   ],
-   "answer": 3,
-   "explanation": "7^4 = 2401.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01340",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 8 cm and height 10 cm?",
-   "options": [
-    "90 sq cm",
-    "640 sq cm",
-    "80 sq cm",
-    "40 sq cm"
+    "11 units",
+    "9.06 units",
+    "8.06 units",
+    "4 units"
    ],
    "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 10 = 80.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01341",
-   "question": "What is the distance between the points (9, 8) and (4, 1)?",
-   "options": [
-    "12 units",
-    "5 units",
-    "17.2 units",
-    "8.6 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (-7)^2) = 8.6.",
+   "explanation": "Distance = sqrt((4)^2 + (-7)^2) = 8.06.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01342",
-   "question": "If 7x + 8 = 99, what is the value of x?",
+   "id": "mathematics-01271",
+   "question": "If 8x + 15 = 95, what is the value of x?",
    "options": [
-    "13",
-    "14",
-    "15",
+    "9",
+    "20",
+    "10",
     "12"
    ],
-   "answer": 0,
-   "explanation": "7x = 99 - 8 = 91, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01343",
-   "question": "What is the median of the numbers 3, 12, 14, 18, 19?",
-   "options": [
-    "14",
-    "19",
-    "15",
-    "13.2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 12, 14, 18, 19 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01344",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 2 cm and height 3 cm?",
-   "options": [
-    "10.5 sq cm",
-    "30 sq cm",
-    "5.25 sq cm",
-    "13.5 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 3 = 10.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01345",
-   "question": "What is the distance between the points (2, 0) and (0, 8)?",
-   "options": [
-    "8.25 units",
-    "2 units",
-    "9.25 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-2)^2 + (8)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01346",
-   "question": "If 9x + 1 = 109, what is the value of x?",
-   "options": [
-    "14",
-    "12.11111111111111",
-    "12",
-    "13"
-   ],
    "answer": 2,
-   "explanation": "9x = 109 - 1 = 108, so x = 12.",
+   "explanation": "8x = 95 - 15 = 80, so x = 10.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01347",
-   "question": "In how many ways can 3 distinct items be arranged in order out of 7 available items? (nPr)",
+   "id": "mathematics-01272",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "217",
-    "35",
-    "6",
-    "210"
+    "28",
+    "23",
+    "27",
+    "25"
    ],
-   "answer": 3,
-   "explanation": "nPr = 7! / (7 - 3)! = 210.",
+   "answer": 1,
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01273",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "24",
+    "360",
+    "361",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 6! / (6 - 4)! = 360.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01348",
-   "question": "What is the median of the numbers 10, 12, 13, 16, 18?",
+   "id": "mathematics-01274",
+   "question": "What is the median of the numbers 3, 11, 14, 14, 16?",
    "options": [
     "14",
-    "13.8",
-    "13",
-    "10"
+    "3",
+    "11.6",
+    "15"
    ],
-   "answer": 2,
-   "explanation": "The middle value of 10, 12, 13, 16, 18 is 13.",
+   "answer": 0,
+   "explanation": "The middle value of 3, 11, 14, 14, 16 is 14.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01349",
-   "question": "What is 11 to the power 3?",
+   "id": "mathematics-01275",
+   "question": "What is 14 to the power 4?",
    "options": [
-    "1342",
-    "1728",
-    "2662",
-    "1331"
+    "38416",
+    "2744",
+    "38430",
+    "50625"
    ],
-   "answer": 3,
-   "explanation": "11^3 = 1331.",
+   "answer": 0,
+   "explanation": "14^4 = 38416.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01350",
+   "id": "mathematics-01276",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 8 cm and height 3 cm?",
+   "options": [
+    "19.5 sq cm",
+    "16.5 sq cm",
+    "8.25 sq cm",
+    "33 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 3 = 16.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01277",
+   "question": "What is the distance between the points (0, 4) and (6, 1)?",
+   "options": [
+    "9 units",
+    "6 units",
+    "7.71 units",
+    "6.71 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((6)^2 + (-3)^2) = 6.71.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01278",
+   "question": "If 4x + 5 = 45, what is the value of x?",
+   "options": [
+    "12",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "4x = 45 - 5 = 40, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01279",
+   "question": "What is the square of 4?",
+   "options": [
+    "8",
+    "32",
+    "12",
+    "16"
+   ],
+   "answer": 3,
+   "explanation": "4^2 = 16.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01280",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "83",
+    "85",
+    "84",
+    "88"
+   ],
+   "answer": 0,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01281",
+   "question": "What is the median of the numbers 1, 6, 11, 13, 19?",
+   "options": [
+    "11",
+    "12",
+    "1",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 6, 11, 13, 19 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01282",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 8 cm and height 2 cm?",
+   "options": [
+    "34 sq cm",
+    "144 sq cm",
+    "17 sq cm",
+    "8.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 2 = 17.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01283",
+   "question": "What is the distance between the points (0, 7) and (6, 9)?",
+   "options": [
+    "7.32 units",
+    "12.65 units",
+    "2 units",
+    "6.32 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((6)^2 + (2)^2) = 6.32.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01284",
+   "question": "If 10x + 3 = 43, what is the value of x?",
+   "options": [
+    "4.3",
+    "8",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "10x = 43 - 3 = 40, so x = 4.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01285",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "42",
+    "46",
+    "44",
+    "41"
+   ],
+   "answer": 3,
+   "explanation": "41 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01286",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "45",
+    "21",
+    "2",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01287",
+   "question": "What is the median of the numbers 6, 6, 8, 10, 14?",
+   "options": [
+    "8",
+    "8.8",
+    "9",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 6, 6, 8, 10, 14 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01288",
+   "question": "What is 8 to the power 2?",
+   "options": [
+    "72",
+    "64",
+    "512",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "8^2 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01289",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 5 cm and height 3 cm?",
+   "options": [
+    "75 sq cm",
+    "15 sq cm",
+    "30 sq cm",
+    "7.5 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01290",
+   "question": "What is the distance between the points (4, 6) and (8, 9)?",
+   "options": [
+    "6 units",
+    "5 units",
+    "10 units",
+    "4 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((4)^2 + (3)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01291",
+   "question": "If 2x + 2 = 20, what is the value of x?",
+   "options": [
+    "18",
+    "11",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "2x = 20 - 2 = 18, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01292",
+   "question": "What is the median of the numbers 3, 8, 11, 14, 16?",
+   "options": [
+    "3",
+    "11",
+    "10.4",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 8, 11, 14, 16 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01293",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 10 cm and height 9 cm?",
+   "options": [
+    "85.5 sq cm",
+    "76.5 sq cm",
+    "38.25 sq cm",
+    "630 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 9 = 76.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01294",
+   "question": "What is the distance between the points (5, 0) and (6, 3)?",
+   "options": [
+    "6.32 units",
+    "1 units",
+    "3.16 units",
+    "4.16 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((1)^2 + (3)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01295",
+   "question": "If 3x + 5 = 23, what is the value of x?",
+   "options": [
+    "12",
+    "7",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "3x = 23 - 5 = 18, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01296",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "45",
+    "21",
+    "43",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01297",
+   "question": "What is the median of the numbers 7, 13, 14, 15, 18?",
+   "options": [
+    "15",
+    "14",
+    "13.4",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 7, 13, 14, 15, 18 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01298",
    "question": "What is the area of a trapezium with parallel sides 8 cm and 3 cm and height 10 cm?",
    "options": [
-    "65 sq cm",
-    "27.5 sq cm",
     "110 sq cm",
+    "27.5 sq cm",
+    "240 sq cm",
     "55 sq cm"
    ],
    "answer": 3,
@@ -20264,221 +19484,1511 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01351",
-   "question": "What is the distance between the points (6, 3) and (6, 9)?",
+   "id": "mathematics-01299",
+   "question": "What is the distance between the points (3, 5) and (2, 1)?",
    "options": [
-    "6 units",
-    "12 units",
-    "7 units",
-    "0 units"
+    "1 units",
+    "4 units",
+    "8.25 units",
+    "4.12 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (6)^2) = 6.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-4)^2) = 4.12.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01352",
-   "question": "If 9x + 18 = 72, what is the value of x?",
+   "id": "mathematics-01300",
+   "question": "If 9x + 6 = 42, what is the value of x?",
    "options": [
-    "8",
-    "6",
-    "7",
-    "12"
+    "4",
+    "3",
+    "5",
+    "8"
    ],
-   "answer": 1,
-   "explanation": "9x = 72 - 18 = 54, so x = 6.",
+   "answer": 0,
+   "explanation": "9x = 42 - 6 = 36, so x = 4.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01353",
-   "question": "What is the median of the numbers 10, 11, 19, 19, 19?",
+   "id": "mathematics-01301",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "20",
-    "10",
-    "19",
-    "15.6"
+    "133",
+    "129",
+    "127",
+    "130"
    ],
    "answer": 2,
-   "explanation": "The middle value of 10, 11, 19, 19, 19 is 19.",
+   "explanation": "127 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01302",
+   "question": "What is the median of the numbers 2, 2, 14, 17, 18?",
+   "options": [
+    "2",
+    "10.6",
+    "18",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 2, 2, 14, 17, 18 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01303",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 5 cm and height 10 cm?",
+   "options": [
+    "65 sq cm",
+    "110 sq cm",
+    "55 sq cm",
+    "27.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 10 = 55.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01304",
+   "question": "What is the distance between the points (2, 0) and (7, 7)?",
+   "options": [
+    "8.6 units",
+    "5 units",
+    "9.6 units",
+    "12 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((5)^2 + (7)^2) = 8.6.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01305",
+   "question": "If 6x + 14 = 80, what is the value of x?",
+   "options": [
+    "13",
+    "10",
+    "13.33",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "6x = 80 - 14 = 66, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01306",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "114",
+    "116",
+    "113",
+    "118"
+   ],
+   "answer": 2,
+   "explanation": "113 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01307",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "721",
+    "723",
+    "720",
+    "1440"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01308",
+   "question": "What is the median of the numbers 3, 12, 15, 17, 19?",
+   "options": [
+    "3",
+    "16",
+    "15",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 12, 15, 17, 19 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01309",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 4 cm?",
+   "options": [
+    "32 sq cm",
+    "220 sq cm",
+    "36 sq cm",
+    "64 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 4 = 32.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01310",
+   "question": "What is the distance between the points (0, 3) and (9, 0)?",
+   "options": [
+    "3 units",
+    "12 units",
+    "10.49 units",
+    "9.49 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((9)^2 + (-3)^2) = 9.49.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01311",
+   "question": "If 8x + 16 = 104, what is the value of x?",
+   "options": [
+    "11",
+    "22",
+    "10",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "8x = 104 - 16 = 88, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01312",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "65",
+    "64",
+    "63",
+    "59"
+   ],
+   "answer": 3,
+   "explanation": "59 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01313",
+   "question": "What is the median of the numbers 1, 3, 9, 13, 19?",
+   "options": [
+    "9",
+    "1",
+    "19",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 3, 9, 13, 19 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01314",
+   "question": "What is 4 to the power 3?",
+   "options": [
+    "128",
+    "64",
+    "68",
+    "256"
+   ],
+   "answer": 1,
+   "explanation": "4^3 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01315",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 2 cm?",
+   "options": [
+    "9 sq cm",
+    "160 sq cm",
+    "18 sq cm",
+    "20 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 2 = 18.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01316",
+   "question": "What is the distance between the points (2, 4) and (1, 0)?",
+   "options": [
+    "5 units",
+    "8.25 units",
+    "4 units",
+    "4.12 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01317",
+   "question": "If 6x + 14 = 44, what is the value of x?",
+   "options": [
+    "10",
+    "6",
+    "5",
+    "7.33"
+   ],
+   "answer": 2,
+   "explanation": "6x = 44 - 14 = 30, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01318",
+   "question": "What is the median of the numbers 5, 8, 10, 10, 14?",
+   "options": [
+    "10",
+    "11",
+    "14",
+    "9.4"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 5, 8, 10, 10, 14 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01319",
+   "question": "What is the distance between the points (0, 7) and (9, 9)?",
+   "options": [
+    "18.44 units",
+    "10.22 units",
+    "2 units",
+    "9.22 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((9)^2 + (2)^2) = 9.22.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01320",
+   "question": "If 8x + 10 = 82, what is the value of x?",
+   "options": [
+    "18",
+    "11",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "8x = 82 - 10 = 72, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01321",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "18",
+    "21",
+    "17",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01322",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "40320",
+    "6720",
+    "13440",
+    "6721"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 8! / (8 - 5)! = 6720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01323",
+   "question": "What is the median of the numbers 4, 5, 11, 13, 15?",
+   "options": [
+    "9.6",
+    "11",
+    "12",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 5, 11, 13, 15 is 11.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01324",
+   "question": "What is 5 to the power 3?",
+   "options": [
+    "625",
+    "250",
+    "25",
+    "125"
+   ],
+   "answer": 3,
+   "explanation": "5^3 = 125.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01325",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 3 cm and height 7 cm?",
+   "options": [
+    "49 sq cm",
+    "21 sq cm",
+    "42 sq cm",
+    "84 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 7 = 42.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01326",
+   "question": "What is the distance between the points (8, 8) and (4, 1)?",
+   "options": [
+    "11 units",
+    "7 units",
+    "8.06 units",
+    "9.06 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-4)^2 + (-7)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01327",
+   "question": "If 3x + 5 = 20, what is the value of x?",
+   "options": [
+    "7",
+    "5",
+    "10",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "3x = 20 - 5 = 15, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01328",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "10",
+    "1",
+    "120",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 5! / (5 - 1)! = 5.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01329",
+   "question": "What is the median of the numbers 5, 10, 12, 15, 18?",
+   "options": [
+    "5",
+    "12",
+    "13",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 5, 10, 12, 15, 18 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01330",
+   "question": "What is the distance between the points (4, 8) and (1, 5)?",
+   "options": [
+    "5.24 units",
+    "6 units",
+    "4.24 units",
+    "8.49 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-3)^2 + (-3)^2) = 4.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01331",
+   "question": "If 8x + 14 = 94, what is the value of x?",
+   "options": [
+    "20",
+    "11",
+    "9",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "8x = 94 - 14 = 80, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01332",
+   "question": "What is the median of the numbers 6, 6, 13, 14, 16?",
+   "options": [
+    "6",
+    "11",
+    "16",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 6, 6, 13, 14, 16 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01333",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 7 cm and height 7 cm?",
+   "options": [
+    "91 sq cm",
+    "52.5 sq cm",
+    "22.75 sq cm",
+    "45.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01334",
+   "question": "What is the distance between the points (8, 9) and (0, 5)?",
+   "options": [
+    "17.89 units",
+    "12 units",
+    "8.94 units",
+    "9.94 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-8)^2 + (-4)^2) = 8.94.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01335",
+   "question": "If 8x + 13 = 77, what is the value of x?",
+   "options": [
+    "9.63",
+    "7",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "8x = 77 - 13 = 64, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01336",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "43",
+    "45",
+    "46",
+    "44"
+   ],
+   "answer": 0,
+   "explanation": "43 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01337",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "720",
+    "2520",
+    "5040",
+    "5047"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01338",
+   "question": "What is the median of the numbers 9, 11, 18, 18, 18?",
+   "options": [
+    "18",
+    "19",
+    "14.8",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 9, 11, 18, 18, 18 is 18.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01339",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 11 cm and height 11 cm?",
+   "options": [
+    "99 sq cm",
+    "847 sq cm",
+    "49.5 sq cm",
+    "198 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 11 = 99.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01340",
+   "question": "If 5x + 13 = 73, what is the value of x?",
+   "options": [
+    "13",
+    "14.6",
+    "24",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "5x = 73 - 13 = 60, so x = 12.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01341",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "45",
+    "49",
+    "48",
+    "43"
+   ],
+   "answer": 3,
+   "explanation": "43 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01342",
+   "question": "What is the median of the numbers 1, 3, 12, 18, 20?",
+   "options": [
+    "13",
+    "10.8",
+    "12",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 1, 3, 12, 18, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01343",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 2 cm and height 11 cm?",
+   "options": [
+    "66 sq cm",
+    "55 sq cm",
+    "38.5 sq cm",
+    "27.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 11 = 27.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01344",
+   "question": "What is the distance between the points (1, 4) and (6, 8)?",
+   "options": [
+    "6.4 units",
+    "12.81 units",
+    "5 units",
+    "7.4 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((5)^2 + (4)^2) = 6.4.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01345",
+   "question": "If 8x + 17 = 105, what is the value of x?",
+   "options": [
+    "10",
+    "13",
+    "11",
+    "22"
+   ],
+   "answer": 2,
+   "explanation": "8x = 105 - 17 = 88, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01346",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "60",
+    "30",
+    "31",
+    "33"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 6! / (6 - 2)! = 30.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01347",
+   "question": "What is the median of the numbers 1, 2, 3, 6, 16?",
+   "options": [
+    "3",
+    "1",
+    "5.6",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 2, 3, 6, 16 is 3.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01348",
+   "question": "What is 3 to the power 2?",
+   "options": [
+    "12",
+    "9",
+    "18",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "3^2 = 9.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01349",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 11 cm and height 5 cm?",
+   "options": [
+    "385 sq cm",
+    "50 sq cm",
+    "90 sq cm",
+    "45 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 5 = 45.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01350",
+   "question": "What is the distance between the points (3, 3) and (0, 4)?",
+   "options": [
+    "3 units",
+    "1 units",
+    "3.16 units",
+    "4 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-3)^2 + (1)^2) = 3.16.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01351",
+   "question": "If 4x + 19 = 43, what is the value of x?",
+   "options": [
+    "7",
+    "5",
+    "10.75",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "4x = 43 - 19 = 24, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01352",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "8",
+    "24",
+    "4",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 4! / (4 - 1)! = 4.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01353",
+   "question": "What is the median of the numbers 1, 4, 8, 14, 15?",
+   "options": [
+    "1",
+    "8",
+    "8.4",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 4, 8, 14, 15 is 8.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01354",
-   "question": "What is 7 to the power 2?",
+   "question": "What is 14 to the power 4?",
    "options": [
-    "343",
-    "49",
-    "7",
-    "98"
+    "2744",
+    "76832",
+    "537824",
+    "38416"
    ],
-   "answer": 1,
-   "explanation": "7^2 = 49.",
+   "answer": 3,
+   "explanation": "14^4 = 38416.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-01355",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 9 cm and height 11 cm?",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 3 cm?",
    "options": [
-    "77 sq cm",
-    "132 sq cm",
-    "66 sq cm",
-    "297 sq cm"
+    "11.25 sq cm",
+    "22.5 sq cm",
+    "45 sq cm",
+    "162 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 11 = 66.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 3 = 22.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01356",
-   "question": "What is the distance between the points (3, 3) and (1, 9)?",
+   "question": "What is the distance between the points (4, 0) and (7, 3)?",
    "options": [
-    "6.32 units",
-    "7.32 units",
-    "12.65 units",
-    "8 units"
+    "5.24 units",
+    "3 units",
+    "8.49 units",
+    "4.24 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-2)^2 + (6)^2) = 6.32.",
+   "answer": 3,
+   "explanation": "Distance = sqrt((3)^2 + (3)^2) = 4.24.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01357",
-   "question": "If 4x + 5 = 53, what is the value of x?",
+   "question": "If 10x + 5 = 135, what is the value of x?",
    "options": [
-    "13.25",
+    "12",
     "13",
-    "11",
-    "12"
+    "26",
+    "13.5"
    ],
-   "answer": 3,
-   "explanation": "4x = 53 - 5 = 48, so x = 12.",
+   "answer": 1,
+   "explanation": "10x = 135 - 5 = 130, so x = 13.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01358",
-   "question": "In how many ways can 5 distinct items be arranged in order out of 9 available items? (nPr)",
+   "question": "What is the square of 5?",
    "options": [
-    "126",
-    "15120",
-    "7560",
-    "362880"
+    "25",
+    "10",
+    "50",
+    "36"
    ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 5)! = 15120.",
-   "topic": "Permutations",
-   "level": 3,
+   "answer": 0,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-01359",
-   "question": "What is the median of the numbers 1, 4, 9, 10, 11?",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "9",
-    "1",
-    "10",
-    "11"
+    "37",
+    "42",
+    "38",
+    "40"
    ],
    "answer": 0,
-   "explanation": "The middle value of 1, 4, 9, 10, 11 is 9.",
-   "topic": "Statistics",
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01360",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 5 cm?",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 8 available items? (nPr)",
    "options": [
-    "42.5 sq cm",
-    "18.75 sq cm",
-    "270 sq cm",
-    "37.5 sq cm"
+    "56",
+    "59",
+    "28",
+    "57"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 5 = 37.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01361",
-   "question": "What is the distance between the points (1, 8) and (4, 7)?",
-   "options": [
-    "3 units",
-    "4.16 units",
-    "3.16 units",
-    "1 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((3)^2 + (-1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01362",
-   "question": "If 6x + 5 = 65, what is the value of x?",
-   "options": [
-    "12",
-    "9",
-    "10",
-    "10.833333333333334"
-   ],
-   "answer": 2,
-   "explanation": "6x = 65 - 5 = 60, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01363",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "1512",
-    "3024",
-    "24",
-    "126"
-   ],
-   "answer": 1,
-   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
+   "answer": 0,
+   "explanation": "nPr = 8! / (8 - 2)! = 56.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01364",
-   "question": "What is the median of the numbers 2, 3, 8, 8, 13?",
+   "id": "mathematics-01361",
+   "question": "What is the median of the numbers 4, 5, 8, 18, 19?",
    "options": [
-    "2",
-    "6.8",
-    "13",
-    "8"
+    "19",
+    "4",
+    "8",
+    "9"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 3, 8, 8, 13 is 8.",
+   "answer": 2,
+   "explanation": "The middle value of 4, 5, 8, 18, 19 is 8.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
+   "id": "mathematics-01362",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 9 cm and height 3 cm?",
+   "options": [
+    "24 sq cm",
+    "48 sq cm",
+    "27 sq cm",
+    "12 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 3 = 24.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01363",
+   "question": "What is the distance between the points (9, 1) and (8, 9)?",
+   "options": [
+    "16.12 units",
+    "1 units",
+    "8.06 units",
+    "8 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-1)^2 + (8)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01364",
+   "question": "What is the square of 6?",
+   "options": [
+    "42",
+    "12",
+    "49",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "6^2 = 36.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
    "id": "mathematics-01365",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 3 cm and height 10 cm?",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "32",
+    "35",
+    "31",
+    "36"
+   ],
+   "answer": 2,
+   "explanation": "31 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01366",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 4 available items? (nPr)",
+   "options": [
+    "12",
+    "4",
+    "27",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 4! / (4 - 3)! = 24.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01367",
+   "question": "What is the median of the numbers 2, 13, 15, 18, 19?",
+   "options": [
+    "15",
+    "16",
+    "13.4",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 13, 15, 18, 19 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01368",
+   "question": "What is 6 to the power 4?",
+   "options": [
+    "216",
+    "1302",
+    "1296",
+    "2401"
+   ],
+   "answer": 2,
+   "explanation": "6^4 = 1296.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01369",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 8 cm and height 6 cm?",
+   "options": [
+    "33 sq cm",
+    "16.5 sq cm",
+    "66 sq cm",
+    "144 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 6 = 33.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01370",
+   "question": "What is the distance between the points (6, 8) and (7, 4)?",
+   "options": [
+    "4.12 units",
+    "5.12 units",
+    "5 units",
+    "8.25 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((1)^2 + (-4)^2) = 4.12.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01371",
+   "question": "If 2x + 2 = 22, what is the value of x?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "2x = 22 - 2 = 20, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01372",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "30",
+    "60",
+    "720",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 6! / (6 - 2)! = 30.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01373",
+   "question": "What is the median of the numbers 5, 6, 8, 14, 20?",
+   "options": [
+    "9",
+    "8",
+    "20",
+    "10.6"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 5, 6, 8, 14, 20 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01374",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "20736",
+    "144",
+    "2197",
+    "1728"
+   ],
+   "answer": 3,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01375",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 9 cm and height 9 cm?",
+   "options": [
+    "67.5 sq cm",
+    "33.75 sq cm",
+    "135 sq cm",
+    "486 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 9 = 67.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01376",
+   "question": "What is the distance between the points (4, 9) and (3, 1)?",
+   "options": [
+    "1 units",
+    "8 units",
+    "9 units",
+    "8.06 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-1)^2 + (-8)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01377",
+   "question": "If 8x + 6 = 78, what is the value of x?",
+   "options": [
+    "9",
+    "9.75",
+    "18",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "8x = 78 - 6 = 72, so x = 9.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01378",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "113",
+    "115",
+    "117",
+    "118"
+   ],
+   "answer": 0,
+   "explanation": "113 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01379",
+   "question": "What is the median of the numbers 4, 9, 10, 12, 18?",
+   "options": [
+    "11",
+    "10.6",
+    "10",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 4, 9, 10, 12, 18 is 10.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01380",
+   "question": "What is 9 to the power 3?",
+   "options": [
+    "738",
+    "1000",
+    "81",
+    "729"
+   ],
+   "answer": 3,
+   "explanation": "9^3 = 729.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01381",
+   "question": "What is the area of a trapezium with parallel sides 5 cm and 4 cm and height 4 cm?",
+   "options": [
+    "22 sq cm",
+    "36 sq cm",
+    "80 sq cm",
+    "18 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01382",
+   "question": "What is the distance between the points (4, 7) and (0, 4)?",
+   "options": [
+    "7 units",
+    "3 units",
+    "6 units",
+    "5 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-4)^2 + (-3)^2) = 5.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01383",
+   "question": "If 3x + 17 = 41, what is the value of x?",
+   "options": [
+    "7",
+    "8",
+    "10",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "3x = 41 - 17 = 24, so x = 8.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01384",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "18",
+    "17",
+    "20",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "17 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01385",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "14",
+    "5040",
+    "7",
+    "3.5"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 1)! = 7.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01386",
+   "question": "What is the median of the numbers 8, 10, 12, 16, 20?",
+   "options": [
+    "13",
+    "8",
+    "13.2",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 8, 10, 12, 16, 20 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01387",
+   "question": "What is 14 to the power 4?",
+   "options": [
+    "38416",
+    "2744",
+    "38430",
+    "76832"
+   ],
+   "answer": 0,
+   "explanation": "14^4 = 38416.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01388",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 6 cm and height 10 cm?",
+   "options": [
+    "25 sq cm",
+    "50 sq cm",
+    "240 sq cm",
+    "100 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 10 = 50.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01389",
+   "question": "What is the distance between the points (7, 6) and (8, 4)?",
+   "options": [
+    "4.47 units",
+    "3.24 units",
+    "2.24 units",
+    "1 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01390",
+   "question": "If 10x + 3 = 63, what is the value of x?",
+   "options": [
+    "6",
+    "6.3",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "10x = 63 - 3 = 60, so x = 6.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01391",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "82",
+    "85",
+    "79",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01392",
+   "question": "What is the median of the numbers 4, 6, 7, 8, 11?",
+   "options": [
+    "7.2",
+    "7",
+    "8",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 6, 7, 8, 11 is 7.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01393",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "144",
+    "3456",
+    "2197",
+    "1728"
+   ],
+   "answer": 3,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01394",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 2 cm and height 10 cm?",
+   "options": [
+    "120 sq cm",
+    "50 sq cm",
+    "80 sq cm",
+    "40 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 10 = 40.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01395",
+   "question": "What is the distance between the points (1, 2) and (1, 0)?",
+   "options": [
+    "0 units",
+    "3 units",
+    "2 units",
+    "4 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((0)^2 + (-2)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01396",
+   "question": "If 5x + 5 = 40, what is the value of x?",
+   "options": [
+    "14",
+    "8",
+    "7",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "5x = 40 - 5 = 35, so x = 7.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01397",
+   "question": "What is the square of 10?",
+   "options": [
+    "20",
+    "90",
+    "200",
+    "100"
+   ],
+   "answer": 3,
+   "explanation": "10^2 = 100.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01398",
+   "question": "What is the median of the numbers 4, 6, 8, 11, 17?",
+   "options": [
+    "9",
+    "8",
+    "9.2",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 6, 8, 11, 17 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01399",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 2 cm and height 10 cm?",
    "options": [
     "60 sq cm",
-    "100 sq cm",
+    "160 sq cm",
     "25 sq cm",
     "50 sq cm"
    ],
@@ -20489,776 +20999,386 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01366",
-   "question": "What is the distance between the points (8, 8) and (2, 5)?",
+   "id": "mathematics-01400",
+   "question": "What is the distance between the points (2, 8) and (2, 0)?",
    "options": [
-    "6.71 units",
-    "9 units",
-    "7.71 units",
-    "3 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-6)^2 + (-3)^2) = 6.71.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01367",
-   "question": "If 7x + 19 = 68, what is the value of x?",
-   "options": [
-    "8",
-    "14",
-    "6",
-    "7"
-   ],
-   "answer": 3,
-   "explanation": "7x = 68 - 19 = 49, so x = 7.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01368",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 9 available items? (nPr)",
-   "options": [
-    "1512",
-    "362880",
-    "3024",
-    "3033"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 9! / (9 - 4)! = 3024.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01369",
-   "question": "What is the median of the numbers 5, 9, 11, 19, 20?",
-   "options": [
-    "12",
-    "11",
-    "12.8",
-    "20"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 5, 9, 11, 19, 20 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01370",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 7 cm and height 2 cm?",
-   "options": [
-    "14 sq cm",
-    "28 sq cm",
-    "16 sq cm",
-    "7 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 2 = 14.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01371",
-   "question": "What is the distance between the points (4, 6) and (1, 4)?",
-   "options": [
-    "5 units",
-    "3 units",
-    "3.61 units",
-    "7.21 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (-2)^2) = 3.61.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01372",
-   "question": "If 6x + 7 = 85, what is the value of x?",
-   "options": [
-    "14",
-    "26",
-    "15",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "6x = 85 - 7 = 78, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01373",
-   "question": "In how many ways can 2 distinct items be arranged in order out of 5 available items? (nPr)",
-   "options": [
-    "120",
-    "10",
-    "25",
-    "20"
-   ],
-   "answer": 3,
-   "explanation": "nPr = 5! / (5 - 2)! = 20.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01374",
-   "question": "What is the median of the numbers 2, 8, 13, 14, 17?",
-   "options": [
-    "2",
-    "10.8",
-    "14",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 2, 8, 13, 14, 17 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01375",
-   "question": "What is 14 to the power 3?",
-   "options": [
-    "2744",
-    "2758",
-    "196",
-    "3375"
-   ],
-   "answer": 0,
-   "explanation": "14^3 = 2744.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01376",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 7 cm and height 6 cm?",
-   "options": [
-    "51 sq cm",
-    "336 sq cm",
-    "90 sq cm",
-    "45 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01377",
-   "question": "What is the distance between the points (4, 5) and (0, 9)?",
-   "options": [
-    "6.66 units",
-    "11.31 units",
-    "5.66 units",
-    "8 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-4)^2 + (4)^2) = 5.66.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01378",
-   "question": "If 9x + 4 = 40, what is the value of x?",
-   "options": [
-    "5",
-    "4",
-    "4.444444444444445",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "9x = 40 - 4 = 36, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01379",
-   "question": "What is the median of the numbers 3, 5, 14, 18, 20?",
-   "options": [
-    "20",
-    "3",
-    "15",
-    "14"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 5, 14, 18, 20 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01380",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 10 cm and height 10 cm?",
-   "options": [
-    "400 sq cm",
-    "35 sq cm",
-    "80 sq cm",
-    "70 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 10 = 70.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01381",
-   "question": "What is the distance between the points (0, 9) and (0, 5)?",
-   "options": [
-    "5 units",
-    "4 units",
+    "16 units",
     "8 units",
+    "9 units",
     "0 units"
    ],
    "answer": 1,
-   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
+   "explanation": "Distance = sqrt((0)^2 + (-8)^2) = 8.",
    "topic": "Coordinate Geometry",
    "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01382",
-   "question": "If 10x + 10 = 140, what is the value of x?",
-   "options": [
-    "13",
-    "15",
-    "12",
-    "14"
-   ],
-   "answer": 0,
-   "explanation": "10x = 140 - 10 = 130, so x = 13.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01383",
-   "question": "What is the median of the numbers 1, 3, 12, 17, 18?",
-   "options": [
-    "10.2",
-    "13",
-    "12",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 1, 3, 12, 17, 18 is 12.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01384",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 4 cm and height 5 cm?",
-   "options": [
-    "30 sq cm",
-    "12.5 sq cm",
-    "120 sq cm",
-    "25 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 5 = 25.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01385",
-   "question": "What is the distance between the points (0, 6) and (0, 0)?",
-   "options": [
-    "7 units",
-    "12 units",
-    "0 units",
-    "6 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((0)^2 + (-6)^2) = 6.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01386",
-   "question": "If 9x + 11 = 47, what is the value of x?",
-   "options": [
-    "6",
-    "4",
-    "3",
-    "5.222222222222222"
-   ],
-   "answer": 1,
-   "explanation": "9x = 47 - 11 = 36, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01387",
-   "question": "In how many ways can 4 distinct items be arranged in order out of 8 available items? (nPr)",
-   "options": [
-    "40320",
-    "70",
-    "1680",
-    "1688"
-   ],
-   "answer": 2,
-   "explanation": "nPr = 8! / (8 - 4)! = 1680.",
-   "topic": "Permutations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01388",
-   "question": "What is the median of the numbers 1, 2, 5, 11, 17?",
-   "options": [
-    "1",
-    "6",
-    "17",
-    "5"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 1, 2, 5, 11, 17 is 5.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01389",
-   "question": "What is 9 to the power 2?",
-   "options": [
-    "729",
-    "81",
-    "162",
-    "100"
-   ],
-   "answer": 1,
-   "explanation": "9^2 = 81.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01390",
-   "question": "What is the distance between the points (7, 0) and (2, 0)?",
-   "options": [
-    "6 units",
-    "0 units",
-    "10 units",
-    "5 units"
-   ],
-   "answer": 3,
-   "explanation": "Distance = sqrt((-5)^2 + (0)^2) = 5.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01391",
-   "question": "If 7x + 9 = 79, what is the value of x?",
-   "options": [
-    "20",
-    "11",
-    "9",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "7x = 79 - 9 = 70, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01392",
-   "question": "What is the median of the numbers 9, 13, 16, 18, 18?",
-   "options": [
-    "16",
-    "14.8",
-    "18",
-    "17"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 9, 13, 16, 18, 18 is 16.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01393",
-   "question": "What is 8 to the power 2?",
-   "options": [
-    "8",
-    "64",
-    "512",
-    "81"
-   ],
-   "answer": 1,
-   "explanation": "8^2 = 64.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01394",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 8 cm and height 5 cm?",
-   "options": [
-    "32.5 sq cm",
-    "27.5 sq cm",
-    "13.75 sq cm",
-    "120 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 5 = 27.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01395",
-   "question": "What is the distance between the points (3, 1) and (2, 9)?",
-   "options": [
-    "8.06 units",
-    "16.12 units",
-    "1 units",
-    "9.06 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (8)^2) = 8.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01396",
-   "question": "If 3x + 17 = 23, what is the value of x?",
-   "options": [
-    "1",
-    "2",
-    "4",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "3x = 23 - 17 = 6, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01397",
-   "question": "What is the median of the numbers 3, 4, 13, 14, 19?",
-   "options": [
-    "3",
-    "19",
-    "10.6",
-    "13"
-   ],
-   "answer": 3,
-   "explanation": "The middle value of 3, 4, 13, 14, 19 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01398",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 2 cm and height 9 cm?",
-   "options": [
-    "36 sq cm",
-    "108 sq cm",
-    "45 sq cm",
-    "18 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 8 x 9 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01399",
-   "question": "What is the distance between the points (5, 4) and (4, 9)?",
-   "options": [
-    "6 units",
-    "1 units",
-    "5.1 units",
-    "6.1 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-1)^2 + (5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01400",
-   "question": "If 8x + 0 = 64, what is the value of x?",
-   "options": [
-    "9",
-    "16",
-    "7",
-    "8"
-   ],
-   "answer": 3,
-   "explanation": "8x = 64 - 0 = 64, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01401",
-   "question": "What is the median of the numbers 4, 7, 10, 17, 17?",
+   "question": "If 4x + 15 = 27, what is the value of x?",
    "options": [
-    "11",
+    "2",
     "4",
-    "17",
-    "10"
+    "3",
+    "5"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 4, 7, 10, 17, 17 is 10.",
-   "topic": "Statistics",
+   "answer": 2,
+   "explanation": "4x = 27 - 15 = 12, so x = 3.",
+   "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01402",
-   "question": "What is 5 to the power 4?",
+   "question": "In how many ways can 8 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
-    "1250",
-    "3125",
-    "625",
-    "630"
+    "362883",
+    "362889",
+    "40320",
+    "362880"
    ],
-   "answer": 2,
-   "explanation": "5^4 = 625.",
-   "topic": "Indices",
-   "level": 1,
+   "answer": 3,
+   "explanation": "nPr = 9! / (9 - 8)! = 362880.",
+   "topic": "Permutations",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01403",
-   "question": "What is the area of a trapezium with parallel sides 3 cm and 9 cm and height 8 cm?",
+   "question": "What is the median of the numbers 4, 11, 12, 13, 16?",
    "options": [
-    "96 sq cm",
-    "56 sq cm",
-    "216 sq cm",
-    "48 sq cm"
+    "12",
+    "11.2",
+    "13",
+    "16"
    ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
+   "answer": 0,
+   "explanation": "The middle value of 4, 11, 12, 13, 16 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01404",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 3 cm and height 7 cm?",
+   "options": [
+    "24.5 sq cm",
+    "17.5 sq cm",
+    "35 sq cm",
+    "42 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 5 x 7 = 17.5.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01404",
-   "question": "What is the distance between the points (2, 5) and (1, 0)?",
-   "options": [
-    "10.2 units",
-    "5.1 units",
-    "6.1 units",
-    "6 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "mathematics-01405",
-   "question": "If 9x + 0 = 54, what is the value of x?",
+   "question": "If 3x + 16 = 34, what is the value of x?",
    "options": [
-    "6",
-    "7",
+    "11.33",
     "12",
-    "5"
+    "6",
+    "8"
    ],
-   "answer": 0,
-   "explanation": "9x = 54 - 0 = 54, so x = 6.",
+   "answer": 2,
+   "explanation": "3x = 34 - 16 = 18, so x = 6.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01406",
-   "question": "What is the median of the numbers 6, 14, 18, 19, 20?",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "15.4",
-    "18",
-    "6",
-    "20"
+    "84",
+    "85",
+    "86",
+    "83"
    ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 14, 18, 19, 20 is 18.",
-   "topic": "Statistics",
+   "answer": 3,
+   "explanation": "83 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01407",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 5 cm and height 11 cm?",
+   "question": "In how many ways can 7 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
-    "99 sq cm",
-    "88 sq cm",
-    "605 sq cm",
-    "44 sq cm"
+    "181440",
+    "181443",
+    "181441",
+    "362880"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 11 = 88.",
-   "topic": "Mensuration",
+   "answer": 0,
+   "explanation": "nPr = 9! / (9 - 7)! = 181440.",
+   "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01408",
-   "question": "What is the distance between the points (6, 8) and (6, 4)?",
+   "question": "What is the median of the numbers 2, 5, 6, 10, 14?",
    "options": [
-    "4 units",
-    "8 units",
-    "0 units",
-    "5 units"
+    "7",
+    "7.4",
+    "6",
+    "2"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (-4)^2) = 4.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01409",
-   "question": "What is the median of the numbers 4, 12, 18, 19, 19?",
-   "options": [
-    "18",
-    "14.4",
-    "4",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 12, 18, 19, 19 is 18.",
+   "answer": 2,
+   "explanation": "The middle value of 2, 5, 6, 10, 14 is 6.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01410",
-   "question": "What is the area of a trapezium with parallel sides 5 cm and 5 cm and height 3 cm?",
+   "id": "mathematics-01409",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 6 cm and height 9 cm?",
    "options": [
-    "30 sq cm",
-    "15 sq cm",
-    "75 sq cm",
-    "7.5 sq cm"
+    "63 sq cm",
+    "126 sq cm",
+    "432 sq cm",
+    "72 sq cm"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 9 = 63.",
    "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01410",
+   "question": "What is the distance between the points (6, 0) and (1, 1)?",
+   "options": [
+    "10.2 units",
+    "6.1 units",
+    "5.1 units",
+    "1 units"
+   ],
+   "answer": 2,
+   "explanation": "Distance = sqrt((-5)^2 + (1)^2) = 5.1.",
+   "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01411",
-   "question": "What is the distance between the points (2, 8) and (3, 2)?",
+   "question": "What is the median of the numbers 2, 4, 8, 11, 20?",
    "options": [
-    "7 units",
-    "6.08 units",
-    "6 units",
-    "12.17 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((1)^2 + (-6)^2) = 6.08.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01412",
-   "question": "If 2x + 4 = 22, what is the value of x?",
-   "options": [
-    "18",
-    "10",
-    "11",
-    "9"
+    "9",
+    "2",
+    "20",
+    "8"
    ],
    "answer": 3,
-   "explanation": "2x = 22 - 4 = 18, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01413",
-   "question": "What is the median of the numbers 8, 10, 12, 15, 16?",
-   "options": [
-    "12",
-    "13",
-    "8",
-    "12.2"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 8, 10, 12, 15, 16 is 12.",
+   "explanation": "The middle value of 2, 4, 8, 11, 20 is 8.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01414",
-   "question": "What is 13 to the power 2?",
+   "id": "mathematics-01412",
+   "question": "What is 5 to the power 2?",
    "options": [
-    "169",
-    "182",
-    "2197",
-    "196"
+    "125",
+    "25",
+    "50",
+    "30"
    ],
-   "answer": 0,
-   "explanation": "13^2 = 169.",
+   "answer": 1,
+   "explanation": "5^2 = 25.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01415",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 9 cm and height 2 cm?",
+   "id": "mathematics-01413",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 2 cm and height 4 cm?",
    "options": [
-    "19 sq cm",
-    "9.5 sq cm",
-    "21 sq cm",
-    "38 sq cm"
+    "13 sq cm",
+    "26 sq cm",
+    "30 sq cm",
+    "52 sq cm"
    ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 2 = 19.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 4 = 26.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01416",
-   "question": "If 7x + 10 = 52, what is the value of x?",
+   "id": "mathematics-01414",
+   "question": "What is the distance between the points (4, 0) and (1, 6)?",
    "options": [
-    "6",
-    "5",
-    "8",
-    "12"
+    "7.71 units",
+    "6.71 units",
+    "6 units",
+    "3 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-3)^2 + (6)^2) = 6.71.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01415",
+   "question": "A bag contains 8 red and 8 blue balls. What is the probability of drawing a red ball?",
+   "options": [
+    "0.5",
+    "1",
+    "0.53",
+    "0.75"
    ],
    "answer": 0,
-   "explanation": "7x = 52 - 10 = 42, so x = 6.",
+   "explanation": "Favourable outcomes 8 of 16, so the probability is 1/2.",
+   "topic": "Probability",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01416",
+   "question": "If 9x + 8 = 116, what is the value of x?",
+   "options": [
+    "12.89",
+    "11",
+    "12",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "9x = 116 - 8 = 108, so x = 12.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01417",
+   "question": "What is the square of 5?",
+   "options": [
+    "10",
+    "30",
+    "50",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "5^2 = 25.",
+   "topic": "Squares and Cubes",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01418",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "38",
+    "37",
+    "39",
+    "44"
+   ],
+   "answer": 1,
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01419",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "6",
+    "720",
+    "7",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 6! / (6 - 1)! = 6.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01420",
+   "question": "What is the median of the numbers 3, 6, 15, 16, 18?",
+   "options": [
+    "18",
+    "15",
+    "11.6",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 6, 15, 16, 18 is 15.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01421",
+   "question": "What is 14 to the power 2?",
+   "options": [
+    "210",
+    "196",
+    "225",
+    "392"
+   ],
+   "answer": 1,
+   "explanation": "14^2 = 196.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01422",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 9 cm and height 7 cm?",
+   "options": [
+    "45.5 sq cm",
+    "252 sq cm",
+    "22.75 sq cm",
+    "52.5 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 7 = 45.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01423",
+   "question": "What is the distance between the points (4, 5) and (7, 0)?",
+   "options": [
+    "6.83 units",
+    "5.83 units",
+    "11.66 units",
+    "8 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((3)^2 + (-5)^2) = 5.83.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01424",
+   "question": "If 3x + 18 = 27, what is the value of x?",
+   "options": [
+    "3",
+    "9",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "3x = 27 - 18 = 9, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01425",
    "question": "In how many ways can 2 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
     "362880",
-    "81",
+    "144",
     "36",
     "72"
    ],
@@ -21269,1248 +21389,1128 @@
    "source": "generated"
   },
   {
-   "id": "mathematics-01418",
-   "question": "What is the median of the numbers 3, 3, 4, 11, 16?",
+   "id": "mathematics-01426",
+   "question": "What is the median of the numbers 4, 14, 15, 16, 19?",
    "options": [
-    "5",
-    "16",
-    "4",
-    "3"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 3, 4, 11, 16 is 4.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01419",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 11 cm and height 4 cm?",
-   "options": [
-    "36 sq cm",
-    "72 sq cm",
-    "18 sq cm",
-    "40 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01420",
-   "question": "What is the distance between the points (9, 6) and (8, 1)?",
-   "options": [
-    "5.1 units",
-    "10.2 units",
-    "5 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01421",
-   "question": "If 8x + 1 = 25, what is the value of x?",
-   "options": [
-    "2",
-    "4",
-    "5",
-    "3"
-   ],
-   "answer": 3,
-   "explanation": "8x = 25 - 1 = 24, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01422",
-   "question": "What is the median of the numbers 2, 5, 8, 12, 13?",
-   "options": [
-    "8",
-    "2",
-    "9",
-    "13"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 5, 8, 12, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01423",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 4 cm and height 5 cm?",
-   "options": [
-    "55 sq cm",
-    "27.5 sq cm",
-    "13.75 sq cm",
-    "32.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 11 x 5 = 27.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01424",
-   "question": "What is the distance between the points (7, 5) and (1, 3)?",
-   "options": [
-    "7.32 units",
-    "12.65 units",
-    "6.32 units",
-    "2 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-6)^2 + (-2)^2) = 6.32.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01425",
-   "question": "If 8x + 1 = 33, what is the value of x?",
-   "options": [
-    "4.125",
-    "8",
-    "6",
+    "19",
+    "13.6",
+    "15",
     "4"
    ],
-   "answer": 3,
-   "explanation": "8x = 33 - 1 = 32, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01426",
-   "question": "What is the median of the numbers 3, 8, 11, 17, 20?",
-   "options": [
-    "12",
-    "11",
-    "20",
-    "3"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 3, 8, 11, 17, 20 is 11.",
+   "answer": 2,
+   "explanation": "The middle value of 4, 14, 15, 16, 19 is 15.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01427",
-   "question": "What is 8 to the power 2?",
+   "question": "What is 9 to the power 2?",
    "options": [
-    "72",
-    "64",
-    "8",
-    "128"
+    "81",
+    "162",
+    "100",
+    "90"
    ],
-   "answer": 1,
-   "explanation": "8^2 = 64.",
+   "answer": 0,
+   "explanation": "9^2 = 81.",
    "topic": "Indices",
    "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-01428",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 7 cm and height 9 cm?",
+   "question": "What is the area of a trapezium with parallel sides 8 cm and 10 cm and height 5 cm?",
    "options": [
-    "81 sq cm",
-    "126 sq cm",
-    "40.5 sq cm",
-    "49.5 sq cm"
+    "45 sq cm",
+    "22.5 sq cm",
+    "50 sq cm",
+    "90 sq cm"
    ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 9 = 40.5.",
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 5 = 45.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01429",
-   "question": "What is the distance between the points (6, 4) and (7, 5)?",
+   "question": "What is the distance between the points (0, 4) and (3, 6)?",
    "options": [
-    "1.41 units",
-    "2.41 units",
+    "3 units",
     "2 units",
-    "2.83 units"
+    "3.61 units",
+    "4.61 units"
    ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((1)^2 + (1)^2) = 1.41.",
+   "answer": 2,
+   "explanation": "Distance = sqrt((3)^2 + (2)^2) = 3.61.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01430",
-   "question": "If 8x + 11 = 51, what is the value of x?",
+   "question": "If 2x + 3 = 9, what is the value of x?",
    "options": [
-    "7",
+    "6",
+    "2",
     "4",
-    "6.375",
-    "5"
+    "3"
    ],
    "answer": 3,
-   "explanation": "8x = 51 - 11 = 40, so x = 5.",
+   "explanation": "2x = 9 - 3 = 6, so x = 3.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01431",
-   "question": "What is the median of the numbers 6, 13, 14, 16, 19?",
+   "question": "What is the square of 7?",
    "options": [
-    "19",
-    "14",
-    "13.6",
-    "6"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 6, 13, 14, 16, 19 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01432",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 11 cm and height 9 cm?",
-   "options": [
-    "189 sq cm",
-    "94.5 sq cm",
-    "103.5 sq cm",
-    "990 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 9 = 94.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01433",
-   "question": "What is the distance between the points (8, 2) and (0, 4)?",
-   "options": [
-    "16.49 units",
-    "2 units",
-    "8.25 units",
-    "9.25 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-8)^2 + (2)^2) = 8.25.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01434",
-   "question": "If 3x + 13 = 28, what is the value of x?",
-   "options": [
-    "5",
-    "7",
-    "9.333333333333334",
-    "10"
-   ],
-   "answer": 0,
-   "explanation": "3x = 28 - 13 = 15, so x = 5.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01435",
-   "question": "What is the median of the numbers 2, 5, 13, 14, 17?",
-   "options": [
-    "17",
-    "13",
-    "14",
-    "10.2"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 2, 5, 13, 14, 17 is 13.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01436",
-   "question": "What is 3 to the power 2?",
-   "options": [
-    "12",
-    "3",
-    "9",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "3^2 = 9.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01437",
-   "question": "What is the area of a trapezium with parallel sides 4 cm and 5 cm and height 6 cm?",
-   "options": [
-    "120 sq cm",
-    "33 sq cm",
-    "54 sq cm",
-    "27 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 6 = 27.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01438",
-   "question": "What is the distance between the points (5, 2) and (8, 5)?",
-   "options": [
-    "4.24 units",
-    "6 units",
-    "8.49 units",
-    "5.24 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((3)^2 + (3)^2) = 4.24.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01439",
-   "question": "If 6x + 1 = 49, what is the value of x?",
-   "options": [
-    "10",
-    "8",
-    "8.166666666666666",
-    "7"
-   ],
-   "answer": 1,
-   "explanation": "6x = 49 - 1 = 48, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01440",
-   "question": "What is the square of 6?",
-   "options": [
-    "30",
     "49",
-    "36",
-    "12"
+    "64",
+    "42",
+    "56"
    ],
-   "answer": 2,
-   "explanation": "6^2 = 36.",
+   "answer": 0,
+   "explanation": "7^2 = 49.",
    "topic": "Squares and Cubes",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "mathematics-01441",
-   "question": "What is the median of the numbers 3, 11, 15, 18, 20?",
+   "id": "mathematics-01432",
+   "question": "Which of the following numbers is prime?",
    "options": [
-    "15",
-    "20",
-    "13.4",
-    "3"
+    "23",
+    "25",
+    "24",
+    "26"
    ],
    "answer": 0,
-   "explanation": "The middle value of 3, 11, 15, 18, 20 is 15.",
+   "explanation": "23 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01433",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "2520",
+    "2527",
+    "2521",
+    "2523"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 5)! = 2520.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01434",
+   "question": "What is the median of the numbers 3, 11, 15, 17, 19?",
+   "options": [
+    "16",
+    "15",
+    "19",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 3, 11, 15, 17, 19 is 15.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01442",
-   "question": "What is 10 to the power 2?",
+   "id": "mathematics-01435",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 11 cm and height 2 cm?",
    "options": [
-    "110",
-    "1000",
-    "100",
-    "121"
+    "22 sq cm",
+    "20 sq cm",
+    "40 sq cm",
+    "198 sq cm"
    ],
-   "answer": 2,
-   "explanation": "10^2 = 100.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01443",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 11 cm and height 11 cm?",
-   "options": [
-    "115.5 sq cm",
-    "968 sq cm",
-    "104.5 sq cm",
-    "209 sq cm"
-   ],
-   "answer": 2,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 19 x 11 = 104.5.",
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 20 x 2 = 20.",
    "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01444",
-   "question": "What is the distance between the points (4, 2) and (5, 1)?",
+   "id": "mathematics-01436",
+   "question": "What is the distance between the points (7, 8) and (2, 7)?",
    "options": [
+    "5 units",
     "1 units",
-    "2.83 units",
-    "2 units",
-    "1.41 units"
+    "6.1 units",
+    "5.1 units"
    ],
    "answer": 3,
-   "explanation": "Distance = sqrt((1)^2 + (-1)^2) = 1.41.",
+   "explanation": "Distance = sqrt((-5)^2 + (-1)^2) = 5.1.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01445",
-   "question": "If 8x + 10 = 74, what is the value of x?",
+   "id": "mathematics-01437",
+   "question": "If 9x + 14 = 77, what is the value of x?",
    "options": [
-    "8",
-    "10",
-    "9.25",
-    "9"
+    "9",
+    "7",
+    "8.56",
+    "8"
    ],
-   "answer": 0,
-   "explanation": "8x = 74 - 10 = 64, so x = 8.",
+   "answer": 1,
+   "explanation": "9x = 77 - 14 = 63, so x = 7.",
    "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "mathematics-01446",
-   "question": "What is the median of the numbers 2, 8, 16, 18, 19?",
+   "id": "mathematics-01438",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "38",
+    "37",
+    "42",
+    "39"
+   ],
+   "answer": 1,
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01439",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 9 available items? (nPr)",
+   "options": [
+    "75",
+    "72",
+    "73",
+    "144"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 9! / (9 - 2)! = 72.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01440",
+   "question": "What is the median of the numbers 3, 5, 16, 17, 20?",
    "options": [
     "16",
     "17",
-    "19",
-    "12.6"
+    "20",
+    "3"
    ],
    "answer": 0,
-   "explanation": "The middle value of 2, 8, 16, 18, 19 is 16.",
+   "explanation": "The middle value of 3, 5, 16, 17, 20 is 16.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01441",
+   "question": "What is the area of a trapezium with parallel sides 2 cm and 10 cm and height 8 cm?",
+   "options": [
+    "56 sq cm",
+    "96 sq cm",
+    "48 sq cm",
+    "160 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 8 = 48.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01442",
+   "question": "What is the distance between the points (4, 1) and (0, 8)?",
+   "options": [
+    "9.06 units",
+    "16.12 units",
+    "4 units",
+    "8.06 units"
+   ],
+   "answer": 3,
+   "explanation": "Distance = sqrt((-4)^2 + (7)^2) = 8.06.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01443",
+   "question": "If 6x + 2 = 62, what is the value of x?",
+   "options": [
+    "10.33",
+    "12",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "6x = 62 - 2 = 60, so x = 10.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01444",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "40",
+    "42",
+    "37",
+    "39"
+   ],
+   "answer": 2,
+   "explanation": "37 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01445",
+   "question": "In how many ways can 5 distinct items be arranged in order out of 6 available items? (nPr)",
+   "options": [
+    "120",
+    "726",
+    "720",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 6! / (6 - 5)! = 720.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01446",
+   "question": "What is the median of the numbers 3, 3, 3, 5, 14?",
+   "options": [
+    "5.6",
+    "14",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 3, 3, 3, 5, 14 is 3.",
    "topic": "Statistics",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01447",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 8 cm?",
+   "question": "What is 7 to the power 3?",
    "options": [
-    "56 sq cm",
-    "112 sq cm",
-    "264 sq cm",
-    "28 sq cm"
+    "343",
+    "2401",
+    "49",
+    "686"
    ],
    "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 8 = 56.",
-   "topic": "Mensuration",
-   "level": 3,
+   "explanation": "7^3 = 343.",
+   "topic": "Indices",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-01448",
-   "question": "What is the distance between the points (4, 6) and (1, 5)?",
+   "question": "What is the area of a trapezium with parallel sides 10 cm and 11 cm and height 8 cm?",
    "options": [
-    "4 units",
-    "3.16 units",
-    "3 units",
-    "1 units"
+    "168 sq cm",
+    "880 sq cm",
+    "84 sq cm",
+    "92 sq cm"
    ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-3)^2 + (-1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 21 x 8 = 84.",
+   "topic": "Mensuration",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01449",
-   "question": "If 8x + 12 = 28, what is the value of x?",
+   "question": "What is the distance between the points (2, 7) and (4, 7)?",
    "options": [
-    "3",
-    "4",
-    "3.5",
-    "2"
+    "4 units",
+    "0 units",
+    "3 units",
+    "2 units"
    ],
    "answer": 3,
-   "explanation": "8x = 28 - 12 = 16, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
+   "explanation": "Distance = sqrt((2)^2 + (0)^2) = 2.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01450",
-   "question": "What is the median of the numbers 3, 10, 12, 13, 16?",
+   "question": "If 5x + 4 = 49, what is the value of x?",
    "options": [
-    "12",
-    "13",
-    "16",
-    "3"
+    "9.8",
+    "8",
+    "10",
+    "9"
    ],
-   "answer": 0,
-   "explanation": "The middle value of 3, 10, 12, 13, 16 is 12.",
-   "topic": "Statistics",
+   "answer": 3,
+   "explanation": "5x = 49 - 4 = 45, so x = 9.",
+   "topic": "Simple Equations",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01451",
-   "question": "What is the area of a trapezium with parallel sides 2 cm and 8 cm and height 9 cm?",
+   "question": "In how many ways can 6 distinct items be arranged in order out of 7 available items? (nPr)",
    "options": [
-    "144 sq cm",
-    "45 sq cm",
-    "90 sq cm",
-    "54 sq cm"
+    "5040",
+    "5043",
+    "7",
+    "10080"
    ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 9 = 45.",
-   "topic": "Mensuration",
+   "answer": 0,
+   "explanation": "nPr = 7! / (7 - 6)! = 5040.",
+   "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01452",
-   "question": "What is the distance between the points (6, 7) and (1, 5)?",
+   "question": "What is the median of the numbers 2, 8, 9, 10, 10?",
    "options": [
-    "5 units",
-    "10.77 units",
-    "5.39 units",
-    "7 units"
+    "9",
+    "7.8",
+    "10",
+    "2"
    ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-5)^2 + (-2)^2) = 5.39.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
+   "answer": 0,
+   "explanation": "The middle value of 2, 8, 9, 10, 10 is 9.",
+   "topic": "Statistics",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01453",
-   "question": "If 10x + 11 = 51, what is the value of x?",
+   "question": "What is 4 to the power 4?",
    "options": [
-    "5",
-    "4",
-    "3",
-    "5.1"
+    "625",
+    "256",
+    "64",
+    "260"
    ],
    "answer": 1,
-   "explanation": "10x = 51 - 11 = 40, so x = 4.",
-   "topic": "Simple Equations",
-   "level": 2,
+   "explanation": "4^4 = 256.",
+   "topic": "Indices",
+   "level": 1,
    "source": "generated"
   },
   {
    "id": "mathematics-01454",
-   "question": "What is the median of the numbers 7, 16, 17, 19, 20?",
+   "question": "What is the area of a trapezium with parallel sides 4 cm and 3 cm and height 10 cm?",
    "options": [
-    "20",
-    "18",
-    "7",
-    "17"
+    "35 sq cm",
+    "70 sq cm",
+    "120 sq cm",
+    "17.5 sq cm"
    ],
-   "answer": 3,
-   "explanation": "The middle value of 7, 16, 17, 19, 20 is 17.",
-   "topic": "Statistics",
-   "level": 2,
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 7 x 10 = 35.",
+   "topic": "Mensuration",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "mathematics-01455",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 7 cm?",
+   "question": "What is the distance between the points (3, 8) and (0, 9)?",
    "options": [
-    "31.5 sq cm",
-    "126 sq cm",
-    "15.75 sq cm",
-    "63 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 7 = 31.5.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01456",
-   "question": "What is the distance between the points (0, 6) and (5, 0)?",
-   "options": [
-    "7.81 units",
-    "8.81 units",
-    "11 units",
-    "15.62 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((5)^2 + (-6)^2) = 7.81.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01457",
-   "question": "If 9x + 11 = 29, what is the value of x?",
-   "options": [
-    "1",
-    "2",
-    "4",
-    "3.2222222222222223"
-   ],
-   "answer": 1,
-   "explanation": "9x = 29 - 11 = 18, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01458",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "49",
-    "47",
-    "55",
-    "51"
-   ],
-   "answer": 1,
-   "explanation": "47 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01459",
-   "question": "What is the median of the numbers 2, 2, 2, 8, 9?",
-   "options": [
-    "2",
-    "9",
-    "4.6",
-    "3"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 2, 2, 2, 8, 9 is 2.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01460",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 6 cm and height 9 cm?",
-   "options": [
-    "72 sq cm",
-    "144 sq cm",
-    "36 sq cm",
-    "81 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 9 = 72.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01461",
-   "question": "What is the distance between the points (4, 2) and (4, 9)?",
-   "options": [
-    "7 units",
-    "14 units",
-    "0 units",
-    "8 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((0)^2 + (7)^2) = 7.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01462",
-   "question": "If 7x + 6 = 20, what is the value of x?",
-   "options": [
-    "2",
-    "3",
-    "2.857142857142857",
-    "4"
-   ],
-   "answer": 0,
-   "explanation": "7x = 20 - 6 = 14, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01463",
-   "question": "What is the median of the numbers 5, 7, 7, 13, 16?",
-   "options": [
-    "7",
-    "16",
-    "5",
-    "9.6"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 5, 7, 7, 13, 16 is 7.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01464",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 8 cm and height 11 cm?",
-   "options": [
-    "49.5 sq cm",
-    "880 sq cm",
-    "198 sq cm",
-    "99 sq cm"
-   ],
-   "answer": 3,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 11 = 99.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01465",
-   "question": "What is the distance between the points (0, 7) and (3, 2)?",
-   "options": [
-    "8 units",
-    "11.66 units",
-    "5.83 units",
-    "6.83 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((3)^2 + (-5)^2) = 5.83.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01466",
-   "question": "What is the median of the numbers 4, 15, 18, 19, 19?",
-   "options": [
-    "18",
-    "15",
-    "4",
-    "19"
-   ],
-   "answer": 0,
-   "explanation": "The middle value of 4, 15, 18, 19, 19 is 18.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01467",
-   "question": "What is the area of a trapezium with parallel sides 8 cm and 6 cm and height 9 cm?",
-   "options": [
-    "432 sq cm",
-    "63 sq cm",
-    "72 sq cm",
-    "31.5 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 9 = 63.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01468",
-   "question": "What is the distance between the points (8, 8) and (7, 3)?",
-   "options": [
-    "5.1 units",
-    "6 units",
-    "6.1 units",
-    "1 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (-5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01469",
-   "question": "If 9x + 5 = 23, what is the value of x?",
-   "options": [
-    "1",
-    "2.5555555555555554",
-    "4",
-    "2"
-   ],
-   "answer": 3,
-   "explanation": "9x = 23 - 5 = 18, so x = 2.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01470",
-   "question": "What is the median of the numbers 1, 5, 8, 10, 13?",
-   "options": [
-    "9",
-    "8",
-    "1",
-    "7.4"
-   ],
-   "answer": 1,
-   "explanation": "The middle value of 1, 5, 8, 10, 13 is 8.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01471",
-   "question": "What is 12 to the power 3?",
-   "options": [
-    "20736",
-    "144",
-    "1728",
-    "2197"
-   ],
-   "answer": 2,
-   "explanation": "12^3 = 1728.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01472",
-   "question": "What is the area of a trapezium with parallel sides 6 cm and 3 cm and height 4 cm?",
-   "options": [
-    "72 sq cm",
-    "18 sq cm",
-    "36 sq cm",
-    "22 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 9 x 4 = 18.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01473",
-   "question": "What is the distance between the points (7, 2) and (6, 7)?",
-   "options": [
-    "5.1 units",
-    "6.1 units",
-    "5 units",
-    "6 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-1)^2 + (5)^2) = 5.1.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01474",
-   "question": "If 6x + 18 = 36, what is the value of x?",
-   "options": [
-    "5",
-    "3",
-    "2",
-    "4"
-   ],
-   "answer": 1,
-   "explanation": "6x = 36 - 18 = 18, so x = 3.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01475",
-   "question": "What is the square of 10?",
-   "options": [
-    "100",
-    "200",
-    "90",
-    "110"
-   ],
-   "answer": 0,
-   "explanation": "10^2 = 100.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01476",
-   "question": "Which of the following numbers is prime?",
-   "options": [
-    "103",
-    "105",
-    "109",
-    "111"
-   ],
-   "answer": 0,
-   "explanation": "103 has no factor other than 1 and itself.",
-   "topic": "Number System",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01477",
-   "question": "What is the median of the numbers 10, 13, 15, 17, 18?",
-   "options": [
-    "14.6",
-    "10",
-    "15",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 10, 13, 15, 17, 18 is 15.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01478",
-   "question": "What is 12 to the power 3?",
-   "options": [
-    "3456",
-    "1740",
-    "144",
-    "1728"
-   ],
-   "answer": 3,
-   "explanation": "12^3 = 1728.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01479",
-   "question": "What is the area of a trapezium with parallel sides 10 cm and 5 cm and height 6 cm?",
-   "options": [
-    "90 sq cm",
-    "45 sq cm",
-    "22.5 sq cm",
-    "300 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 15 x 6 = 45.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01480",
-   "question": "What is the distance between the points (5, 0) and (2, 1)?",
-   "options": [
+    "1 units",
     "6.32 units",
-    "4 units",
-    "3.16 units",
-    "3 units"
+    "3 units",
+    "3.16 units"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Distance = sqrt((-3)^2 + (1)^2) = 3.16.",
    "topic": "Coordinate Geometry",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01481",
-   "question": "If 9x + 12 = 84, what is the value of x?",
+   "id": "mathematics-01456",
+   "question": "If 3x + 16 = 49, what is the value of x?",
    "options": [
-    "9.333333333333334",
-    "7",
+    "11",
+    "22",
+    "12",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "3x = 49 - 16 = 33, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01457",
+   "question": "In how many ways can 1 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
     "8",
-    "16"
+    "9",
+    "11",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 8! / (8 - 1)! = 8.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01458",
+   "question": "What is the median of the numbers 1, 6, 6, 15, 18?",
+   "options": [
+    "18",
+    "6",
+    "1",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 1, 6, 6, 15, 18 is 6.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01459",
+   "question": "What is the area of a trapezium with parallel sides 3 cm and 3 cm and height 8 cm?",
+   "options": [
+    "12 sq cm",
+    "48 sq cm",
+    "32 sq cm",
+    "24 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 6 x 8 = 24.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01460",
+   "question": "What is the distance between the points (8, 1) and (2, 5)?",
+   "options": [
+    "7.21 units",
+    "10 units",
+    "8.21 units",
+    "14.42 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-6)^2 + (4)^2) = 7.21.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01461",
+   "question": "If 9x + 15 = 33, what is the value of x?",
+   "options": [
+    "1",
+    "3.67",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "9x = 33 - 15 = 18, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01462",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "21",
+    "42",
+    "49",
+    "84"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01463",
+   "question": "What is the median of the numbers 2, 3, 13, 14, 18?",
+   "options": [
+    "13",
+    "2",
+    "14",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 2, 3, 13, 14, 18 is 13.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01464",
+   "question": "What is 14 to the power 3?",
+   "options": [
+    "2758",
+    "196",
+    "3375",
+    "2744"
+   ],
+   "answer": 3,
+   "explanation": "14^3 = 2744.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01465",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 11 cm and height 4 cm?",
+   "options": [
+    "308 sq cm",
+    "36 sq cm",
+    "40 sq cm",
+    "72 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 4 = 36.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01466",
+   "question": "What is the distance between the points (8, 0) and (2, 6)?",
+   "options": [
+    "8.49 units",
+    "9.49 units",
+    "16.97 units",
+    "12 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-6)^2 + (6)^2) = 8.49.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01467",
+   "question": "If 3x + 5 = 20, what is the value of x?",
+   "options": [
+    "6.67",
+    "6",
+    "5",
+    "7"
    ],
    "answer": 2,
-   "explanation": "9x = 84 - 12 = 72, so x = 8.",
+   "explanation": "3x = 20 - 5 = 15, so x = 5.",
    "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01468",
+   "question": "What is the median of the numbers 1, 9, 14, 15, 19?",
+   "options": [
+    "14",
+    "11.6",
+    "19",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 1, 9, 14, 15, 19 is 14.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01469",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 11 cm and height 10 cm?",
+   "options": [
+    "45 sq cm",
+    "90 sq cm",
+    "770 sq cm",
+    "180 sq cm"
+   ],
+   "answer": 1,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 18 x 10 = 90.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01470",
+   "question": "If 6x + 12 = 30, what is the value of x?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "6x = 30 - 12 = 18, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01471",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "79",
+    "82",
+    "84",
+    "80"
+   ],
+   "answer": 0,
+   "explanation": "79 has no factor other than 1 and itself.",
+   "topic": "Number System",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01472",
+   "question": "In how many ways can 2 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "45",
+    "5040",
+    "42",
+    "43"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 2)! = 42.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01473",
+   "question": "What is the median of the numbers 3, 4, 8, 9, 19?",
+   "options": [
+    "8",
+    "19",
+    "8.6",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "The middle value of 3, 4, 8, 9, 19 is 8.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01474",
+   "question": "If 6x + 7 = 85, what is the value of x?",
+   "options": [
+    "15",
+    "14",
+    "13",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "6x = 85 - 7 = 78, so x = 13.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01475",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "5040",
+    "210",
+    "6",
+    "211"
+   ],
+   "answer": 1,
+   "explanation": "nPr = 7! / (7 - 3)! = 210.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01476",
+   "question": "What is the median of the numbers 9, 10, 12, 13, 19?",
+   "options": [
+    "13",
+    "12.6",
+    "12",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "The middle value of 9, 10, 12, 13, 19 is 12.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01477",
+   "question": "What is 8 to the power 2?",
+   "options": [
+    "64",
+    "8",
+    "72",
+    "81"
+   ],
+   "answer": 0,
+   "explanation": "8^2 = 64.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01478",
+   "question": "What is the area of a trapezium with parallel sides 11 cm and 6 cm and height 2 cm?",
+   "options": [
+    "132 sq cm",
+    "34 sq cm",
+    "17 sq cm",
+    "8.5 sq cm"
+   ],
+   "answer": 2,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 2 = 17.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01479",
+   "question": "What is the distance between the points (5, 9) and (6, 7)?",
+   "options": [
+    "2.24 units",
+    "4.47 units",
+    "2 units",
+    "3.24 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((1)^2 + (-2)^2) = 2.24.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01480",
+   "question": "If 8x + 16 = 56, what is the value of x?",
+   "options": [
+    "10",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "8x = 56 - 16 = 40, so x = 5.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01481",
+   "question": "Which of the following numbers is prime?",
+   "options": [
+    "106",
+    "102",
+    "105",
+    "101"
+   ],
+   "answer": 3,
+   "explanation": "101 has no factor other than 1 and itself.",
+   "topic": "Number System",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "mathematics-01482",
-   "question": "What is the median of the numbers 2, 8, 9, 11, 19?",
-   "options": [
-    "9.8",
-    "2",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 2, 8, 9, 11, 19 is 9.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01483",
-   "question": "What is 13 to the power 4?",
-   "options": [
-    "57122",
-    "28561",
-    "28574",
-    "2197"
-   ],
-   "answer": 1,
-   "explanation": "13^4 = 28561.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01484",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 3 cm and height 3 cm?",
-   "options": [
-    "18 sq cm",
-    "15 sq cm",
-    "7.5 sq cm",
-    "63 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 10 x 3 = 15.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01485",
-   "question": "What is the distance between the points (7, 4) and (4, 3)?",
-   "options": [
-    "4.16 units",
-    "4 units",
-    "3.16 units",
-    "3 units"
-   ],
-   "answer": 2,
-   "explanation": "Distance = sqrt((-3)^2 + (-1)^2) = 3.16.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01486",
-   "question": "If 10x + 1 = 101, what is the value of x?",
-   "options": [
-    "12",
-    "11",
-    "10.1",
-    "10"
-   ],
-   "answer": 3,
-   "explanation": "10x = 101 - 1 = 100, so x = 10.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01487",
-   "question": "What is the square of 4?",
-   "options": [
-    "20",
-    "16",
-    "8",
-    "25"
-   ],
-   "answer": 1,
-   "explanation": "4^2 = 16.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01488",
-   "question": "What is the median of the numbers 3, 3, 11, 11, 20?",
-   "options": [
-    "12",
-    "3",
-    "11",
-    "20"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 3, 3, 11, 11, 20 is 11.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01489",
-   "question": "What is 7 to the power 4?",
-   "options": [
-    "16807",
-    "2401",
-    "4096",
-    "343"
-   ],
-   "answer": 1,
-   "explanation": "7^4 = 2401.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01490",
-   "question": "What is the area of a trapezium with parallel sides 11 cm and 3 cm and height 5 cm?",
-   "options": [
-    "40 sq cm",
-    "35 sq cm",
-    "70 sq cm",
-    "165 sq cm"
-   ],
-   "answer": 1,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 14 x 5 = 35.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01491",
-   "question": "What is the distance between the points (8, 5) and (4, 6)?",
-   "options": [
-    "4.12 units",
-    "8.25 units",
-    "5 units",
-    "4 units"
-   ],
-   "answer": 0,
-   "explanation": "Distance = sqrt((-4)^2 + (1)^2) = 4.12.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01492",
-   "question": "If 3x + 10 = 37, what is the value of x?",
-   "options": [
-    "10",
-    "11",
-    "9",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "3x = 37 - 10 = 27, so x = 9.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01493",
-   "question": "What is the median of the numbers 8, 13, 14, 14, 18?",
-   "options": [
-    "15",
-    "8",
-    "14",
-    "18"
-   ],
-   "answer": 2,
-   "explanation": "The middle value of 8, 13, 14, 14, 18 is 14.",
-   "topic": "Statistics",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01494",
-   "question": "What is 11 to the power 3?",
-   "options": [
-    "1331",
-    "1728",
-    "121",
-    "14641"
-   ],
-   "answer": 0,
-   "explanation": "11^3 = 1331.",
-   "topic": "Indices",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01495",
-   "question": "What is the area of a trapezium with parallel sides 7 cm and 5 cm and height 5 cm?",
-   "options": [
-    "30 sq cm",
-    "35 sq cm",
-    "175 sq cm",
-    "15 sq cm"
-   ],
-   "answer": 0,
-   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 12 x 5 = 30.",
-   "topic": "Mensuration",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01496",
-   "question": "What is the distance between the points (9, 4) and (0, 3)?",
-   "options": [
-    "9 units",
-    "9.06 units",
-    "10 units",
-    "10.06 units"
-   ],
-   "answer": 1,
-   "explanation": "Distance = sqrt((-9)^2 + (-1)^2) = 9.06.",
-   "topic": "Coordinate Geometry",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01497",
-   "question": "If 6x + 15 = 63, what is the value of x?",
-   "options": [
-    "16",
-    "10.5",
-    "8",
-    "10"
-   ],
-   "answer": 2,
-   "explanation": "6x = 63 - 15 = 48, so x = 8.",
-   "topic": "Simple Equations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01498",
-   "question": "What is the square of 9?",
-   "options": [
-    "81",
-    "100",
-    "90",
-    "72"
-   ],
-   "answer": 0,
-   "explanation": "9^2 = 81.",
-   "topic": "Squares and Cubes",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "mathematics-01499",
    "question": "In how many ways can 7 distinct items be arranged in order out of 9 available items? (nPr)",
    "options": [
+    "36",
     "181440",
-    "181449",
-    "90720",
+    "181441",
     "362880"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "nPr = 9! / (9 - 7)! = 181440.",
    "topic": "Permutations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "mathematics-01500",
-   "question": "What is the median of the numbers 2, 2, 8, 11, 11?",
+   "id": "mathematics-01483",
+   "question": "What is the median of the numbers 7, 13, 17, 20, 20?",
    "options": [
-    "9",
-    "8",
-    "11",
-    "2"
+    "15.4",
+    "17",
+    "7",
+    "20"
    ],
    "answer": 1,
-   "explanation": "The middle value of 2, 2, 8, 11, 11 is 8.",
+   "explanation": "The middle value of 7, 13, 17, 20, 20 is 17.",
    "topic": "Statistics",
    "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01484",
+   "question": "What is 12 to the power 3?",
+   "options": [
+    "1728",
+    "1740",
+    "144",
+    "3456"
+   ],
+   "answer": 0,
+   "explanation": "12^3 = 1728.",
+   "topic": "Indices",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01485",
+   "question": "What is the area of a trapezium with parallel sides 7 cm and 6 cm and height 5 cm?",
+   "options": [
+    "65 sq cm",
+    "210 sq cm",
+    "16.25 sq cm",
+    "32.5 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 13 x 5 = 32.5.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01486",
+   "question": "What is the distance between the points (0, 8) and (8, 0)?",
+   "options": [
+    "11.31 units",
+    "16 units",
+    "8 units",
+    "22.63 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((8)^2 + (-8)^2) = 11.31.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01487",
+   "question": "If 8x + 7 = 23, what is the value of x?",
+   "options": [
+    "1",
+    "4",
+    "2.88",
+    "2"
+   ],
+   "answer": 3,
+   "explanation": "8x = 23 - 7 = 16, so x = 2.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01488",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 7 available items? (nPr)",
+   "options": [
+    "24",
+    "35",
+    "840",
+    "5040"
+   ],
+   "answer": 2,
+   "explanation": "nPr = 7! / (7 - 4)! = 840.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01489",
+   "question": "What is the median of the numbers 4, 5, 9, 19, 19?",
+   "options": [
+    "11.2",
+    "9",
+    "10",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "The middle value of 4, 5, 9, 19, 19 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01490",
+   "question": "What is the area of a trapezium with parallel sides 9 cm and 7 cm and height 11 cm?",
+   "options": [
+    "88 sq cm",
+    "176 sq cm",
+    "693 sq cm",
+    "44 sq cm"
+   ],
+   "answer": 0,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 16 x 11 = 88.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01491",
+   "question": "What is the distance between the points (4, 0) and (1, 6)?",
+   "options": [
+    "6.71 units",
+    "9 units",
+    "13.42 units",
+    "7.71 units"
+   ],
+   "answer": 0,
+   "explanation": "Distance = sqrt((-3)^2 + (6)^2) = 6.71.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01492",
+   "question": "If 4x + 7 = 19, what is the value of x?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "4.75"
+   ],
+   "answer": 0,
+   "explanation": "4x = 19 - 7 = 12, so x = 3.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01493",
+   "question": "In how many ways can 3 distinct items be arranged in order out of 8 available items? (nPr)",
+   "options": [
+    "336",
+    "344",
+    "40320",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "nPr = 8! / (8 - 3)! = 336.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01494",
+   "question": "What is the median of the numbers 3, 4, 4, 11, 19?",
+   "options": [
+    "3",
+    "5",
+    "8.2",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 3, 4, 4, 11, 19 is 4.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01495",
+   "question": "What is the area of a trapezium with parallel sides 6 cm and 11 cm and height 6 cm?",
+   "options": [
+    "102 sq cm",
+    "396 sq cm",
+    "25.5 sq cm",
+    "51 sq cm"
+   ],
+   "answer": 3,
+   "explanation": "Area = 1/2 x (sum of parallel sides) x height = 1/2 x 17 x 6 = 51.",
+   "topic": "Mensuration",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01496",
+   "question": "What is the distance between the points (8, 1) and (1, 9)?",
+   "options": [
+    "15 units",
+    "10.63 units",
+    "21.26 units",
+    "7 units"
+   ],
+   "answer": 1,
+   "explanation": "Distance = sqrt((-7)^2 + (8)^2) = 10.63.",
+   "topic": "Coordinate Geometry",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01497",
+   "question": "If 7x + 1 = 78, what is the value of x?",
+   "options": [
+    "11",
+    "12",
+    "22",
+    "11.14"
+   ],
+   "answer": 0,
+   "explanation": "7x = 78 - 1 = 77, so x = 11.",
+   "topic": "Simple Equations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01498",
+   "question": "In how many ways can 4 distinct items be arranged in order out of 5 available items? (nPr)",
+   "options": [
+    "121",
+    "125",
+    "240",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "nPr = 5! / (5 - 4)! = 120.",
+   "topic": "Permutations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01499",
+   "question": "What is the median of the numbers 7, 7, 9, 12, 14?",
+   "options": [
+    "7",
+    "10",
+    "9.8",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "The middle value of 7, 7, 9, 12, 14 is 9.",
+   "topic": "Statistics",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "mathematics-01500",
+   "question": "What is 8 to the power 4?",
+   "options": [
+    "4104",
+    "32768",
+    "4096",
+    "8192"
+   ],
+   "answer": 2,
+   "explanation": "8^4 = 4096.",
+   "topic": "Indices",
+   "level": 1,
    "source": "generated"
   },
   {

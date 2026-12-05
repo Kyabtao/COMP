@@ -86,7 +86,7 @@
       window.dispatchEvent(new Event("qbank-progress"));
     };
     s.onerror = function () {
-      fileState[src] = "error";
+      delete fileState[src];
       var err = new Error("Could not load " + src);
       var list = (fileWaiters[src] || []).slice();
       fileWaiters[src] = [];
@@ -95,6 +95,12 @@
       window.dispatchEvent(new Event("qbank-error"));
     };
     document.head.appendChild(s);
+  }
+
+  function hasMoreParts(slug) {
+    var info = bySlug[slug];
+    if (!info || !info.multiPart) return false;
+    return info.files.some(function (f) { return fileState[f] !== "loaded"; });
   }
 
   /**
@@ -107,15 +113,17 @@
     var opts = options || {};
     var neededFiles = [];
     (slugs || []).forEach(function (slug) {
-      if (!opts.allParts && isSlugLoaded(slug)) return;
       var info = bySlug[slug];
       if (!info || !info.files.length) return;
       if (info.multiPart && !opts.allParts) {
-        // Pick one deterministic or random shard (1,000 questions) so we never block on all parts
-        var pickIdx = Math.floor(Math.random() * info.files.length);
-        var chosen = info.files[pickIdx];
+        if (!opts.loadAnother && isSlugLoaded(slug)) return;
+        var unloaded = info.files.filter(function (f) { return fileState[f] !== "loaded"; });
+        if (!unloaded.length) return;
+        var pickIdx = Math.floor(Math.random() * unloaded.length);
+        var chosen = unloaded[pickIdx];
         if (neededFiles.indexOf(chosen) === -1) neededFiles.push(chosen);
       } else {
+        if (!opts.allParts && isSlugLoaded(slug)) return;
         info.files.forEach(function (f) {
           if (fileState[f] !== "loaded" && neededFiles.indexOf(f) === -1) neededFiles.push(f);
         });
@@ -158,8 +166,7 @@
       if (seen[slug] || isSlugLoaded(slug)) return;
       seen[slug] = true;
       var info = bySlug[slug];
-      if (!info || !info.files.length) return;
-      // Only prefetch the first shard of multi-part categories in the background
+      if (!info || !info.files.length || info.multiPart) return;
       var targetFile = info.files[0];
       if (fileState[targetFile] !== "loaded") queue.push(targetFile);
     }
@@ -237,7 +244,8 @@
     ensure: ensure,
     ensureDailyDate: ensureDailyDate,
     loadFile: loadFile,
-    isSlugLoaded: isSlugLoaded
+    isSlugLoaded: isSlugLoaded,
+    hasMoreParts: hasMoreParts
   };
 
   if (document.readyState === "loading") {

@@ -6,7 +6,7 @@ Practice site for school and competitive exams, built around a generated questio
 
 - **Single target list:** Classes 1 to 12, Graduation, SSC CGL, SSC CHSL, Banking (IBPS / SBI) and Railways (RRB NTPC / Group D) — classes and exams are merged into one list because they share the same paper pattern
 - **Every paper:** you choose the questions, time and marking — the defaults are 40 questions in 40 minutes, +1 per correct answer, 0.25 negative marking
-- **Question bank:** 33,957 questions in 26 categories (see below), growing by 100 fresh questions balanced across all 25 subjects (Science, Math, English, Current Affairs/News, History, Polity, Geography, Reasoning, etc.) per daily update
+- **Question bank:** 34,256 questions in 26 categories (see below), growing by 100 fresh questions balanced across all 25 subjects (Science, Math, English, Current Affairs/News, History, Polity, Geography, Reasoning, etc.) per daily update
 - **Instant load & Old Date Papers:** initial page load reads only the lightweight manifest (`tools/categories/index.js`), loading category files and old date papers (`#/daily/archive`, `#/daily/<date>/paper`) on demand so load times stay constant as the question bank grows
 - **Merge-based version in footer:** the footer displays the application version based on how many git merges have been completed (`Version v<N>.0 (<N> merges done)`), synced at build time (`window.QBANK_META`) and live on GitHub Pages
 - **No build step:** plain HTML, CSS and JavaScript, hosted straight from this repository
@@ -121,7 +121,7 @@ COMP/
 │   └── workflows/
 │       ├── ci.yml                    # CI workflow (tests, validation, browser asset check)
 │       ├── daily-question.yml        # 06:00 IST daily question scheduler
-│       └── news-questions.yml        # 06:00 IST / manual news & competition question updater
+│       └── news-questions.yml        # 06:15 IST / manual news & competition question updater
 ├── assets/
 │   ├── css/
 │   │   └── style.css                 # Light and dark theme styles & responsive layout
@@ -141,12 +141,13 @@ COMP/
     │   ├── qcore.js                  # Deterministic PRNG, option builder & helpers
     │   ├── forms.js                  # Fact-table -> MCQ generator engine
     │   ├── numeric.js                # Numeric aptitude & reasoning stream generators
-    │   └── tables.js                 # Registry mapping fact tables to categories
+    │   ├── tables.js                 # Registry mapping fact tables to categories
+    │   └── daily-utils.js            # Shared daily/news helpers (paths, seeds, question keys, writers)
     ├── authored/
     │   └── *.js                      # 26 hand-authored curated question files
     ├── data/
     │   ├── news-competition.js       # Real-world current affairs & competitive exam question pool
-    │   ├── subject-competition.js    # 6,809 multi-subject competitive exam questions across all 25 categories
+    │   ├── subject-competition.js    # 3,894 verified multi-subject facts across 60 table specs (25 categories)
     │   └── *.js                      # Structured fact tables (science, history, polity, geography, english, etc.)
     ├── daily/
     │   └── YYYY-MM-DD.js             # Stored daily date papers (UMD: Node require + browser on-demand)
@@ -179,19 +180,19 @@ COMP/
 | Category | Questions |
 | --- | ---: |
 | GK Misc (17 part files) | 17,000 |
-| Quantitative Aptitude | 1,510+ |
-| Mathematics | 1,510+ |
-| Reasoning | 1,509+ |
-| English Language | 1,009+ |
-| Current Affairs | 1,007+ |
-| Static GK | 1,006+ |
-| General Science | 1,005+ |
-| General Knowledge | 1,004+ |
-| Geography | 1,004+ |
-| Indian History | 1,004+ |
-| Indian Polity | 728+ |
-| Economics & Banking | 285+ |
-| thirteen smaller categories | 207 to 285 each |
+| Quantitative Aptitude | 1,558+ |
+| Mathematics | 1,558+ |
+| Reasoning | 1,556+ |
+| English Language | 1,057+ |
+| Current Affairs | 1,055+ |
+| Static GK | 1,054+ |
+| General Science | 1,053+ |
+| General Knowledge | 1,052+ |
+| Geography | 1,052+ |
+| Indian History | 1,052+ |
+| Indian Polity | 776+ |
+| Economics & Banking | 333+ |
+| thirteen smaller categories | 255 to 333 each |
 
 Eleven categories carry 1,000 or more questions, and the GK Misc pool ships as 17 part
 files of 1,000 questions each. Categories marked `+` grow with every daily update,
@@ -215,13 +216,11 @@ browse and practise any previous day's 10-question challenge (`#/daily/<date>`) 
 paper (`#/daily/<date>/all`).
 
 Every morning at 6 AM IST the scheduler (`tools/workflows/daily-questions.yml`)
-runs the same build and uploads the result as downloadable **temp files**. Nothing
-is committed automatically; each day is reviewed and moved by hand:
-
-1. Open the day's run in the repo's **Actions** tab and download the
-   `daily-questions-YYYY-MM-DD` artifact.
-2. Copy its contents over the repo (the day file, rebuilt categories, reports).
-3. Run `node tools/validate.js`, then commit and push — Pages redeploys.
+runs the same build, validates the bank, uploads a 30-day artifact (`daily-questions-YYYY-MM-DD`)
+for auditability, and commits and pushes the updated `tools/daily/`, `tools/categories/`,
+and `tools/reports/` files straight to `main` (so GitHub Pages redeploys automatically).
+If a manual run is ever preferred, you can still download the artifact or run `node tools/news.js`
+followed by `node tools/validate.js` locally.
 
 Each day is deterministic — re-running the same date against the same bank produces
 the same set — and every candidate is checked against the published bank, so a daily
@@ -241,7 +240,7 @@ question is always new. Nothing is invented: answers are computed or come from f
 
 ### Where the questions come from
 
-* **Curated (563 questions).** Hand written MCQs in `tools/authored/*.js`, one file per
+* **Curated (554 questions).** Hand written MCQs in `tools/authored/*.js`, one file per
   category (20 or more each), every one with an explanation. These cover the whole
   syllabus and are the quality core of the bank.
 * **Generated from facts.** `tools/core/forms.js` turns the fact tables in `tools/data/*.js`
@@ -298,8 +297,8 @@ node tools/validate.js
 The original spec asked for GK Misc to hold 17,000 questions on its own *and* for the
 subject categories to hold 1,000 each, which together need more unique facts than the
 current fact tables can support. The bank reaches 17,000 in GK Misc by giving it the
-whole remaining fact pool, so the smaller categories sit in the 200 to 350 range and
-Indian Polity is at 724. Add rows to `tools/data/*.js` and rerun the build to raise them.
+whole remaining fact pool, so the smaller categories sit in the 255 to 333 range and
+Indian Polity is at 776. Add rows to `tools/data/*.js` and rerun the build to raise them.
 
 ## Deploying
 
@@ -309,13 +308,16 @@ and the site needs no build step, so **every push to `main` goes live** at
 as committed.
 
 Verification is the one piece that lives outside the browser. `tools/workflows/ci.yml`
-runs the regression suite, validates the bank and checks that the files the browser asks
-for are present — on pushes to `main`, on every pull request and on demand.
+runs the regression suite, validates the bank (and that `tools/reports/qbank-report.json`
+is current), exercises the news CLI, checks that the files the browser asks for are
+present, and warns when `.github/workflows/` has drifted from `tools/workflows/` — on
+pushes to `main`, on every pull request and on demand.
 
 ```bash
 # the same checks locally, before pushing
 npm install && npm test
-node tools/validate.js
+npm run validate:check
+npm run workflows -- --check
 ```
 
 The workflow files are **authored in `tools/workflows/`**, so the Pages deploy — which serves this

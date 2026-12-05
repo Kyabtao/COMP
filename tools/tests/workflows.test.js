@@ -100,3 +100,25 @@ test("every workflow file in .github/workflows and installer registry has a trac
     assert.ok(fs.existsSync(path.join(ROOT, entry.from)), "tracked workflow exists: " + entry.from);
   }
 });
+
+test("tracked workflows check out full history, and any drift in .github/workflows is detected", () => {
+  /* .github/workflows/ is only writable by a token with the `workflows` permission,
+     so an installed copy may legitimately lag behind tools/workflows/. The invariant
+     is that the installer reports the drift instead of hiding it. */
+  const out = install(ROOT, ["--check"]);
+  for (const entry of FILES) {
+    const tracked = fs.readFileSync(path.join(ROOT, entry.from), "utf8");
+    const installed = fs.readFileSync(path.join(ROOT, entry.to), "utf8");
+    assert.match(tracked, /fetch-depth:\s*0/, entry.from + " checks out full history");
+    if (installed !== tracked) {
+      assert.match(out, new RegExp("stale " + entry.to.replace(/[./]/g, "\\$&")), entry.to + " drift is reported");
+    }
+  }
+  for (const wf of ["tools/workflows/daily-questions.yml", "tools/workflows/news-questions.yml"]) {
+    const body = fs.readFileSync(path.join(ROOT, wf), "utf8");
+    assert.match(body, /tools\/reports\/qbank-report\.json/, wf + " uploads tools/reports/qbank-report.json");
+    assert.match(body, /tools\/reports\/build-summary\.json/, wf + " uploads tools/reports/build-summary.json");
+    assert.doesNotMatch(body, /continue-on-error:\s*true/, wf + " does not mask failures");
+  }
+});
+

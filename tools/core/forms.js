@@ -86,6 +86,18 @@ function valueCounts(rows, col) {
   return m;
 }
 
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December"
+];
+const MONTH_RE = new RegExp("\\b(" + MONTHS.join("|") + ")\\b", "i");
+
+function extractMonth(value) {
+  const m = MONTH_RE.exec(txt(value));
+  if (!m) return null;
+  return MONTHS.find((name) => name.toLowerCase() === m[1].toLowerCase()) || null;
+}
+
 /**
  * Build every question a table spec can produce.
  * Forms:
@@ -93,6 +105,7 @@ function valueCounts(rows, col) {
  *   { t, a, d, rev:true} reverse question, only for unique answer values
  *   { st, head, d }      "which statement is correct" question
  *   { yn, a, d }         year based question (decade / century derived answers)
+ *   { month: true, a }   month extraction question (distractors from calendar months)
  *   { qa: true }         table already stores question, answer pairs
  */
 function* tableQuestions(spec, rand) {
@@ -103,9 +116,39 @@ function* tableQuestions(spec, rand) {
     const f = forms[fi];
     let order = rand.shuffle(rows.map((_, i) => i));
     const unique = f.rev || f.unique ? valueCounts(rows, f.a) : null;
+
+    // Precompute all valid answers sharing the same rendered prompt so co-valid rows are excluded from distractors.
+    const validByPrompt = new Map();
+    if (!f.pair) {
+      for (const r of rows) {
+        let pk, pv;
+        if (f.qa) {
+          pk = txt(r[0]);
+          pv = txt(r[1]);
+        } else if (f.st) {
+          pk = fill(f.head, r);
+          pv = fill(f.st, r);
+        } else if (f.month) {
+          pk = fill(f.t, r);
+          pv = extractMonth(r[f.a]);
+        } else if (f.yn) {
+          pk = fill(f.t, r);
+          pv = f.yn === "century" ? century(r[f.a]) : decade(r[f.a]);
+        } else {
+          pk = fill(f.t, r);
+          pv = txt(r[f.a]);
+        }
+        if (!pk || !pv) continue;
+        const pKey = pk.toLowerCase();
+        if (!validByPrompt.has(pKey)) validByPrompt.set(pKey, new Set());
+        validByPrompt.get(pKey).add(pv.toLowerCase());
+      }
+    }
+
     for (const ri of order) {
       const row = rows[ri];
       let answer, qtext, cands;
+      let derivedValue = null;
 
       if (f.pair) {
         // matched pair form: one correct pair and three cross paired wrong pairs
@@ -162,40 +205,64 @@ function* tableQuestions(spec, rand) {
       if (f.qa) {
         answer = txt(row[1]);
         qtext = txt(row[0]);
+        const valids = validByPrompt.get(qtext.toLowerCase()) || new Set();
         // Similarity guard: never let the answer of a near-identical question
-        // be offered as a wrong option.
+        // or a co-valid answer be offered as a wrong option.
         cands = rows
-          .filter((r) => similarity(txt(row[0]), txt(r[0])) < 0.6)
+          .filter((r) => similarity(txt(row[0]), txt(r[0])) < 0.6 && !valids.has(txt(r[1]).toLowerCase()))
           .map((r) => txt(r[1]));
       } else if (f.st) {
         answer = fill(f.st, row);
         qtext = fill(f.head, row);
-        cands = rows.map((r) => fill(f.st, r));
+        const valids = validByPrompt.get(qtext.toLowerCase()) || new Set();
+        cands = rows.map((r) => fill(f.st, r)).filter((c) => c && !valids.has(c.toLowerCase()));
+      } else if (f.month) {
+        const derived = extractMonth(row[f.a]);
+        if (!derived) continue;
+        derivedValue = derived;
+        answer = derived;
+        qtext = fill(f.t, row);
+        const valids = validByPrompt.get(qtext.toLowerCase()) || new Set();
+        cands = MONTHS.filter((m) => !valids.has(m.toLowerCase()));
       } else if (f.yn) {
         const y = row[f.a];
         const derived = f.yn === "century" ? century(y) : decade(y);
         if (!derived) continue;
+        derivedValue = derived;
         answer = derived;
         qtext = fill(f.t, row);
-        cands = rows.map((r) => (f.yn === "century" ? century(r[f.a]) : decade(r[f.a]))).filter(Boolean);
+        const valids = validByPrompt.get(qtext.toLowerCase()) || new Set();
+        cands = rows
+          .map((r) => (f.yn === "century" ? century(r[f.a]) : decade(r[f.a])))
+          .filter((c) => c && !valids.has(c.toLowerCase()));
       } else {
         answer = txt(row[f.a]);
         if (!answer) continue;
         if (unique && unique.get(answer.toLowerCase()) > 1) continue;
         qtext = fill(f.t, row);
-        cands = rows.map((r) => txt(r[f.d]));
+        const valids = validByPrompt.get(qtext.toLowerCase()) || new Set();
+        cands = rows.map((r) => txt(r[f.d])).filter((c) => c && !valids.has(c.toLowerCase()));
       }
 
       if (!answer || !qtext) continue;
       const built = options(rand, answer, cands, 4);
       if (!built) continue;
+      let expTemplate = f.exp || spec.exp || "";
+      let expRow = row;
+      if (derivedValue !== null) {
+        expTemplate = expTemplate.replace(/\{derived\}/g, derivedValue);
+        if (f.yn) {
+          expRow = row.slice();
+          expRow[f.a] = derivedValue;
+        }
+      }
       yield {
         q: qtext,
         opts: built.opts,
         ans: built.ans,
         topic: spec.topic,
         level: f.level || spec.level || 2,
-        e: (f.exp || spec.exp || "").replace(/\{(\d+)\}/g, (_, i) => txt(row[Number(i)]))
+        e: expTemplate.replace(/\{(\d+)\}/g, (_, i) => txt(expRow[Number(i)]))
       };
     }
   }

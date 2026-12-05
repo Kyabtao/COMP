@@ -333,12 +333,12 @@
    "id": "general-english-grammar-00022",
    "question": "Choose the word most similar in meaning to Futile.",
    "options": [
-    "Hopeless",
-    "Decrease",
+    "Sluggish",
     "Useless",
-    "Sluggish"
+    "Learned",
+    "Occasional"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Futile means Useless.",
    "topic": "Synonyms",
    "level": 1,
@@ -348,12 +348,12 @@
    "id": "general-english-grammar-00023",
    "question": "Choose the word most opposite in meaning to Tentative.",
    "options": [
-    "Idealistic",
-    "Counterfeit",
-    "Unscrupulous",
-    "Definite"
+    "Provoke",
+    "Plenty",
+    "Definite",
+    "Reckless"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The opposite of Tentative is Definite.",
    "topic": "Antonyms",
    "level": 1,
@@ -363,12 +363,12 @@
    "id": "general-english-grammar-00024",
    "question": "What is the meaning of the idiom 'Ride roughshod'?",
    "options": [
+    "Criticise",
     "Treat harshly",
-    "Unacceptable",
-    "Miscellaneous items",
-    "Avoid"
+    "Act in defiance of",
+    "To make a fresh start"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "'Ride roughshod' means Treat harshly.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -378,12 +378,12 @@
    "id": "general-english-grammar-00025",
    "question": "Choose the one word substitute for: The murder of one's father",
    "options": [
+    "Library",
     "Patricide",
-    "Regicide",
-    "Polygamy",
-    "Vegan"
+    "Potter",
+    "Regicide"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The murder of one's father — Patricide.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -394,9 +394,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Emperor",
-    "Battalion",
-    "Occurred",
-    "Successful"
+    "Battalian",
+    "Occured",
+    "Succesful"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Emperor.",
@@ -408,12 +408,12 @@
    "id": "general-english-grammar-00027",
    "question": "What is the plural of Child?",
    "options": [
-    "Lookers-on",
-    "Women",
     "Children",
-    "Matrices"
+    "Cities",
+    "Roofs",
+    "Lookers-on"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The plural of Child is Children.",
    "topic": "Plurals",
    "level": 1,
@@ -423,12 +423,12 @@
    "id": "general-english-grammar-00028",
    "question": "What is the feminine form of Steward?",
    "options": [
-    "Godmother",
-    "Bitch",
-    "Leopardess",
-    "Stewardess"
+    "Witch",
+    "Stewardess",
+    "Cow",
+    "Countess"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The feminine of Steward is Stewardess.",
    "topic": "Genders",
    "level": 2,
@@ -438,12 +438,12 @@
    "id": "general-english-grammar-00029",
    "question": "What is the comparative degree of Kind?",
    "options": [
-    "Kinder",
-    "Finer",
-    "Deeper",
-    "Smaller"
+    "Stronger",
+    "Wider",
+    "Smaller",
+    "Kinder"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Kind — Kinder — Kindest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -455,8 +455,8 @@
    "options": [
     "of",
     "on",
-    "to",
-    "with"
+    "with",
+    "to"
    ],
    "answer": 0,
    "explanation": "The correct preposition is 'of'.",
@@ -483,12 +483,12 @@
    "id": "general-english-grammar-00032",
    "question": "Choose the word most similar in meaning to Mitigate.",
    "options": [
-    "Glaring",
     "Relieve",
-    "Peculiarity",
-    "Hardworking"
+    "Deadlock",
+    "Acquit",
+    "Profitable"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Mitigate means Relieve.",
    "topic": "Synonyms",
    "level": 1,
@@ -498,12 +498,12 @@
    "id": "general-english-grammar-00033",
    "question": "Choose the word most opposite in meaning to Inveterate.",
    "options": [
-    "Familiar",
     "Occasional",
-    "Sincerity",
-    "Serious"
+    "Replenish",
+    "Concealed",
+    "Irresolute"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The opposite of Inveterate is Occasional.",
    "topic": "Antonyms",
    "level": 1,
@@ -513,12 +513,12 @@
    "id": "general-english-grammar-00034",
    "question": "What is the meaning of the idiom 'Blow one's own trumpet'?",
    "options": [
+    "A dangerous person pretending to be harmless",
     "Praise oneself",
-    "To ask someone to leave",
-    "To seek popular approval",
-    "Completely"
+    "Confess fully",
+    "Surrender"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "'Blow one's own trumpet' means Praise oneself.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -528,9 +528,9 @@
    "id": "general-english-grammar-00035",
    "question": "Choose the one word substitute for: A place where birds are kept",
    "options": [
-    "Barber",
-    "Bureaucracy",
-    "Epidemic",
+    "Polygamy",
+    "Mortuary",
+    "Anarchy",
     "Aviary"
    ],
    "answer": 3,
@@ -543,10 +543,10 @@
    "id": "general-english-grammar-00036",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Courageous",
+    "Courgaeous",
     "Achievement",
-    "Welcome",
-    "Proceed"
+    "Wellcome",
+    "Procede"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Achievement.",
@@ -558,12 +558,12 @@
    "id": "general-english-grammar-00037",
    "question": "What is the plural of Mouse?",
    "options": [
-    "Species",
-    "Echoes",
-    "Series",
-    "Mice"
+    "Passers-by",
+    "Tomatoes",
+    "Mice",
+    "Babies"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The plural of Mouse is Mice.",
    "topic": "Plurals",
    "level": 1,
@@ -573,10 +573,10 @@
    "id": "general-english-grammar-00038",
    "question": "What is the feminine form of Boy?",
    "options": [
-    "Baroness",
+    "Aunt",
     "Girl",
     "Countess",
-    "Manageress"
+    "Poetess"
    ],
    "answer": 1,
    "explanation": "The feminine of Boy is Girl.",
@@ -589,11 +589,11 @@
    "question": "What is the comparative degree of Cold?",
    "options": [
     "Taller",
+    "Farther",
     "Colder",
-    "Worse",
-    "Happier"
+    "Wider"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Cold — Colder — Coldest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -605,8 +605,8 @@
    "options": [
     "in",
     "on",
-    "of",
-    "since"
+    "since",
+    "of"
    ],
    "answer": 1,
    "explanation": "The correct preposition is 'on'.",
@@ -633,10 +633,10 @@
    "id": "general-english-grammar-00042",
    "question": "Choose the word most similar in meaning to Myriad.",
    "options": [
-    "Harmless",
-    "Predicament",
+    "Opponent",
+    "Unharmed",
     "Countless",
-    "Nurture"
+    "Respect"
    ],
    "answer": 2,
    "explanation": "Myriad means Countless.",
@@ -648,12 +648,12 @@
    "id": "general-english-grammar-00043",
    "question": "Choose the word most opposite in meaning to Audacious.",
    "options": [
+    "Bold",
+    "Birth",
     "Timid",
-    "Significant",
-    "Taciturn",
-    "Drought"
+    "Fragile"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The opposite of Audacious is Timid.",
    "topic": "Antonyms",
    "level": 1,
@@ -663,9 +663,9 @@
    "id": "general-english-grammar-00044",
    "question": "What is the meaning of the idiom 'A chip on the shoulder'?",
    "options": [
-    "A difficult problem",
-    "Face any danger",
-    "Fail or be defeated",
+    "Extremely happy",
+    "Come to the essential point",
+    "In disorder",
     "A feeling of resentment"
    ],
    "answer": 3,
@@ -678,12 +678,12 @@
    "id": "general-english-grammar-00045",
    "question": "Choose the one word substitute for: One who speaks very little",
    "options": [
-    "Biennials",
-    "Taciturn",
-    "Pessimist",
-    "Polyandry"
+    "Illiterate",
+    "Claustrophobic",
+    "Fragile",
+    "Taciturn"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "One who speaks very little — Taciturn.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -694,9 +694,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Questionnaire",
-    "Conscious",
-    "Accidentally",
-    "Tongue"
+    "Concious",
+    "Accidently",
+    "Tounge"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Questionnaire.",
@@ -708,12 +708,12 @@
    "id": "general-english-grammar-00047",
    "question": "What is the plural of Echo?",
    "options": [
-    "Buses",
-    "Boxes",
+    "Proofs",
     "Echoes",
-    "Stories"
+    "Zoos",
+    "Calves"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The plural of Echo is Echoes.",
    "topic": "Plurals",
    "level": 1,
@@ -723,12 +723,12 @@
    "id": "general-english-grammar-00048",
    "question": "What is the feminine form of Bachelor?",
    "options": [
-    "Bride",
     "Spinster",
-    "Aunt",
-    "Mare"
+    "Countess",
+    "Daughter",
+    "Hostess"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The feminine of Bachelor is Spinster.",
    "topic": "Genders",
    "level": 2,
@@ -738,12 +738,12 @@
    "id": "general-english-grammar-00049",
    "question": "What is the comparative degree of Gentle?",
    "options": [
-    "Fatter",
-    "Better",
-    "Taller",
-    "Gentler"
+    "Gentler",
+    "More intelligent",
+    "Smaller",
+    "Heavier"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Gentle — Gentler — Gentlest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -753,12 +753,12 @@
    "id": "general-english-grammar-00050",
    "question": "Fill in the blank with the correct preposition: He is blind ____ one eye.",
    "options": [
-    "with",
-    "on",
-    "of",
-    "in"
+    "since",
+    "in",
+    "for",
+    "of"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'in'.",
    "topic": "Prepositions",
    "level": 2,
@@ -784,9 +784,9 @@
    "question": "Choose the word most similar in meaning to Coerce.",
    "options": [
     "Compel",
-    "Dangerous",
-    "Patience",
-    "Greedy"
+    "Relieve",
+    "Forgive",
+    "Prominent"
    ],
    "answer": 0,
    "explanation": "Coerce means Compel.",
@@ -798,12 +798,12 @@
    "id": "general-english-grammar-00053",
    "question": "Choose the word most opposite in meaning to Munificent.",
    "options": [
-    "Reject",
-    "Convict",
+    "Contradict",
     "Stingy",
-    "Condemn"
+    "Permanent",
+    "Cowardly"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The opposite of Munificent is Stingy.",
    "topic": "Antonyms",
    "level": 1,
@@ -813,12 +813,12 @@
    "id": "general-english-grammar-00054",
    "question": "What is the meaning of the idiom 'Castles in the air'?",
    "options": [
-    "Avoid",
-    "A very difficult task",
     "Daydreams",
-    "Be satisfied with past achievements"
+    "A controversial issue",
+    "Laugh secretly",
+    "Fail or be defeated"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "'Castles in the air' means Daydreams.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -828,10 +828,10 @@
    "id": "general-english-grammar-00055",
    "question": "Choose the one word substitute for: One who studies languages",
    "options": [
-    "Tailor",
-    "Cobbler",
+    "Pharmacy",
+    "Post-mortem",
     "Linguist",
-    "Chauvinism"
+    "Cannibal"
    ],
    "answer": 2,
    "explanation": "One who studies languages — Linguist.",
@@ -844,9 +844,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Grammar",
-    "Woollen",
-    "Aggravate",
-    "Threshold"
+    "Woolen",
+    "Aggrevate",
+    "Threshhold"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Grammar.",
@@ -858,9 +858,9 @@
    "id": "general-english-grammar-00057",
    "question": "What is the plural of Knife?",
    "options": [
-    "Foci",
-    "Buffaloes",
-    "Men",
+    "Courts Martial",
+    "Stimuli",
+    "Sheep",
     "Knives"
    ],
    "answer": 3,
@@ -873,12 +873,12 @@
    "id": "general-english-grammar-00058",
    "question": "What is the feminine form of Baron?",
    "options": [
-    "Authoress",
+    "Spinster",
+    "Nun",
     "Baroness",
-    "Heroine",
-    "Godmother"
+    "Waitress"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The feminine of Baron is Baroness.",
    "topic": "Genders",
    "level": 2,
@@ -888,12 +888,12 @@
    "id": "general-english-grammar-00059",
    "question": "What is the comparative degree of Slow?",
    "options": [
+    "More dangerous",
+    "Older",
     "Slower",
-    "More important",
-    "Hotter",
-    "Colder"
+    "Longer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Slow — Slower — Slowest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -903,12 +903,12 @@
    "id": "general-english-grammar-00060",
    "question": "Fill in the blank with the correct preposition: I am looking forward ____ meeting you.",
    "options": [
-    "to",
-    "from",
     "on",
-    "of"
+    "from",
+    "with",
+    "to"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The correct preposition is 'to'.",
    "topic": "Prepositions",
    "level": 2,
@@ -933,12 +933,12 @@
    "id": "general-english-grammar-00062",
    "question": "Choose the word most similar in meaning to Opulent.",
    "options": [
+    "Confuse",
+    "Strict",
     "Wealthy",
-    "Penniless",
-    "Relieve",
-    "Destroy"
+    "Shrewd"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Opulent means Wealthy.",
    "topic": "Synonyms",
    "level": 1,
@@ -948,12 +948,12 @@
    "id": "general-english-grammar-00063",
    "question": "Choose the word most opposite in meaning to Profuse.",
    "options": [
-    "Unrepentant",
-    "Foolish",
     "Scarce",
-    "Biased"
+    "Reject",
+    "Confusing",
+    "Confidence"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The opposite of Profuse is Scarce.",
    "topic": "Antonyms",
    "level": 1,
@@ -963,9 +963,9 @@
    "id": "general-english-grammar-00064",
    "question": "What is the meaning of the idiom 'Up to the mark'?",
    "options": [
-    "Remain undecided",
-    "A mild punishment",
-    "Occupy a less important position",
+    "A narrow escape",
+    "A very short distance",
+    "To rebuke frankly",
     "Of the required standard"
    ],
    "answer": 3,
@@ -978,12 +978,12 @@
    "id": "general-english-grammar-00065",
    "question": "Choose the one word substitute for: One who is easily deceived",
    "options": [
+    "Amphibians",
     "Gullible",
-    "Monologue",
-    "Soliloquy",
-    "Recluse"
+    "Biography",
+    "Biographer"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "One who is easily deceived — Gullible.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -993,10 +993,10 @@
    "id": "general-english-grammar-00066",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Advantageous",
+    "Advantagous",
     "Appearance",
-    "Emperor",
-    "Courtesy"
+    "Emperior",
+    "Curtesy"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Appearance.",
@@ -1008,10 +1008,10 @@
    "id": "general-english-grammar-00067",
    "question": "What is the plural of Trout?",
    "options": [
-    "Data",
+    "Stimuli",
     "Trout",
-    "Dice",
-    "Criteria"
+    "Crises",
+    "Analyses"
    ],
    "answer": 1,
    "explanation": "The plural of Trout is Trout.",
@@ -1023,12 +1023,12 @@
    "id": "general-english-grammar-00068",
    "question": "What is the feminine form of Father?",
    "options": [
-    "Countess",
-    "Bride",
-    "Lady",
-    "Mother"
+    "Widow",
+    "Wife",
+    "Mother",
+    "Witch"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The feminine of Father is Mother.",
    "topic": "Genders",
    "level": 2,
@@ -1038,12 +1038,12 @@
    "id": "general-english-grammar-00069",
    "question": "What is the comparative degree of Poor?",
    "options": [
+    "Slower",
     "Poorer",
-    "Heavier",
-    "Shorter",
-    "Simpler"
+    "Later",
+    "Worse"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Poor — Poorer — Poorest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -1054,9 +1054,9 @@
    "question": "Fill in the blank with the correct preposition: She has been waiting ____ two hours.",
    "options": [
     "for",
-    "to",
+    "with",
     "of",
-    "over"
+    "from"
    ],
    "answer": 0,
    "explanation": "The correct preposition is 'for'.",
@@ -1083,12 +1083,12 @@
    "id": "general-english-grammar-00072",
    "question": "Choose the word most similar in meaning to Genial.",
    "options": [
-    "Uniform",
-    "Hidden",
     "Pleasant",
-    "Prudent"
+    "Embodiment",
+    "Prudent",
+    "Make poor"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Genial means Pleasant.",
    "topic": "Synonyms",
    "level": 1,
@@ -1098,12 +1098,12 @@
    "id": "general-english-grammar-00073",
    "question": "Choose the word most opposite in meaning to Irascible.",
    "options": [
-    "Independent",
-    "Fruitful",
-    "Alert",
-    "Even-tempered"
+    "Intermittent",
+    "Peaceable",
+    "Even-tempered",
+    "Clean"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The opposite of Irascible is Even-tempered.",
    "topic": "Antonyms",
    "level": 1,
@@ -1113,12 +1113,12 @@
    "id": "general-english-grammar-00074",
    "question": "What is the meaning of the idiom 'Every inch'?",
    "options": [
-    "Uncomfortable",
-    "Under suspicion",
+    "To act unfairly",
     "Completely",
-    "A difficult problem"
+    "A difficult problem",
+    "In close partnership"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'Every inch' means Completely.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1128,12 +1128,12 @@
    "id": "general-english-grammar-00075",
    "question": "Choose the one word substitute for: Government by a king or queen",
    "options": [
+    "Cannibal",
     "Monarchy",
-    "Blacksmith",
-    "Obsolete",
-    "Autobiography"
+    "Infallible",
+    "Patricide"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Government by a king or queen — Monarchy.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -1144,9 +1144,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Forty",
-    "Adolescent",
-    "Sophisticated",
-    "Explanation"
+    "Adolescant",
+    "Sophistocated",
+    "Explaination"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Forty.",
@@ -1158,12 +1158,12 @@
    "id": "general-english-grammar-00077",
    "question": "What is the plural of Cactus?",
    "options": [
-    "Oxen",
-    "Indices",
+    "Cacti",
     "Formulae",
-    "Cacti"
+    "Heroes",
+    "Sons-in-law"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The plural of Cactus is Cacti.",
    "topic": "Plurals",
    "level": 1,
@@ -1173,12 +1173,12 @@
    "id": "general-english-grammar-00078",
    "question": "What is the feminine form of Emperor?",
    "options": [
-    "Mare",
-    "Sow",
-    "Princess",
-    "Empress"
+    "Leopardess",
+    "Empress",
+    "Spinster",
+    "Queen"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The feminine of Emperor is Empress.",
    "topic": "Genders",
    "level": 2,
@@ -1188,10 +1188,10 @@
    "id": "general-english-grammar-00079",
    "question": "What is the comparative degree of Easy?",
    "options": [
-    "Hotter",
+    "More difficult",
     "Easier",
-    "Safer",
-    "Smaller"
+    "Slower",
+    "Wider"
    ],
    "answer": 1,
    "explanation": "Easy — Easier — Easiest.",
@@ -1203,12 +1203,12 @@
    "id": "general-english-grammar-00080",
    "question": "Fill in the blank with the correct preposition: The teacher was angry ____ the students.",
    "options": [
-    "into",
-    "with",
     "of",
-    "from"
+    "over",
+    "for",
+    "with"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The correct preposition is 'with'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1233,12 +1233,12 @@
    "id": "general-english-grammar-00082",
    "question": "Choose the word most similar in meaning to Quiescent.",
    "options": [
-    "Courage",
-    "Diligent",
     "Inactive",
-    "Omnipresent"
+    "Doubtful",
+    "Plentiful",
+    "Useless"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Quiescent means Inactive.",
    "topic": "Synonyms",
    "level": 1,
@@ -1248,12 +1248,12 @@
    "id": "general-english-grammar-00083",
    "question": "Choose the word most opposite in meaning to Levity.",
    "options": [
+    "Begin",
     "Seriousness",
-    "Agitation",
-    "Frugal",
-    "Unscrupulous"
+    "Sincerity",
+    "Convict"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Levity is Seriousness.",
    "topic": "Antonyms",
    "level": 1,
@@ -1263,12 +1263,12 @@
    "id": "general-english-grammar-00084",
    "question": "What is the meaning of the idiom 'Ins and outs'?",
    "options": [
+    "Extremely happy",
+    "Do a pointless thing",
     "Full details",
-    "To seek popular approval",
-    "Rare",
-    "Fail to have the intended effect"
+    "Speak plainly"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "'Ins and outs' means Full details.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1278,12 +1278,12 @@
    "id": "general-english-grammar-00085",
    "question": "Choose the one word substitute for: A person whose life story is written by another",
    "options": [
-    "Drunkard",
-    "Biographer",
-    "Soliloquy",
-    "Zoologist"
+    "Gullible",
+    "Pessimist",
+    "Mint",
+    "Biographer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A person whose life story is written by another — Biographer.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -1294,9 +1294,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Occurrence",
-    "Beautiful",
-    "Committee",
-    "Idiosyncrasy"
+    "Beutiful",
+    "Commitee",
+    "Idiosyncracy"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Occurrence.",
@@ -1308,12 +1308,12 @@
    "id": "general-english-grammar-00087",
    "question": "What is the plural of Loaf?",
    "options": [
+    "Cities",
+    "Radios",
     "Loaves",
-    "Commanders-in-Chief",
-    "Buses",
-    "Knives"
+    "Roofs"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The plural of Loaf is Loaves.",
    "topic": "Plurals",
    "level": 1,
@@ -1323,12 +1323,12 @@
    "id": "general-english-grammar-00088",
    "question": "What is the feminine form of Stallion?",
    "options": [
-    "Countess",
-    "Lady",
-    "Lioness",
-    "Mare"
+    "Aunt",
+    "Spinster",
+    "Mare",
+    "Widow"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The feminine of Stallion is Mare.",
    "topic": "Genders",
    "level": 2,
@@ -1338,12 +1338,12 @@
    "id": "general-english-grammar-00089",
    "question": "What is the comparative degree of Thin?",
    "options": [
-    "More important",
-    "More courageous",
-    "Thinner",
-    "Colder"
+    "Taller",
+    "Weaker",
+    "Happier",
+    "Thinner"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Thin — Thinner — Thinnest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -1353,12 +1353,12 @@
    "id": "general-english-grammar-00090",
    "question": "Fill in the blank with the correct preposition: She takes pride ____ her work.",
    "options": [
-    "from",
-    "to",
     "in",
-    "on"
+    "on",
+    "with",
+    "of"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The correct preposition is 'in'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1384,9 +1384,9 @@
    "question": "Choose the word most similar in meaning to Stringent.",
    "options": [
     "Strict",
-    "Recall",
-    "Insignificant",
-    "Wandering"
+    "Bold",
+    "Exhaust",
+    "Relieve"
    ],
    "answer": 0,
    "explanation": "Stringent means Strict.",
@@ -1398,12 +1398,12 @@
    "id": "general-english-grammar-00093",
    "question": "Choose the word most opposite in meaning to Pertinent.",
    "options": [
-    "Steady",
-    "Contradict",
-    "Irrelevant",
-    "Divided"
+    "Plentiful",
+    "Confirm",
+    "Facilitate",
+    "Irrelevant"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The opposite of Pertinent is Irrelevant.",
    "topic": "Antonyms",
    "level": 1,
@@ -1413,12 +1413,12 @@
    "id": "general-english-grammar-00094",
    "question": "What is the meaning of the idiom 'A wild goose chase'?",
    "options": [
-    "Agree completely",
-    "Remain undecided",
-    "A futile search",
-    "Relatives"
+    "Between two equal dangers",
+    "Do something remarkable",
+    "Speak plainly",
+    "A futile search"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "'A wild goose chase' means A futile search.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1428,12 +1428,12 @@
    "id": "general-english-grammar-00095",
    "question": "Choose the one word substitute for: The practice of having many husbands",
    "options": [
+    "Pandemic",
+    "Aviary",
     "Polyandry",
-    "Perennials",
-    "Psychologist",
-    "Edible"
+    "Perennials"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The practice of having many husbands — Polyandry.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -1443,9 +1443,9 @@
    "id": "general-english-grammar-00096",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Perseverance",
-    "Idiosyncrasy",
-    "Intelligence",
+    "Perseverence",
+    "Idiosyncracy",
+    "Inteligence",
     "Environment"
    ],
    "answer": 3,
@@ -1458,12 +1458,12 @@
    "id": "general-english-grammar-00097",
    "question": "What is the plural of Commander-in-Chief?",
    "options": [
-    "Criteria",
-    "Salmon",
-    "Step-daughters",
-    "Commanders-in-Chief"
+    "Tomatoes",
+    "Commanders-in-Chief",
+    "Stimuli",
+    "Sons-in-law"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The plural of Commander-in-Chief is Commanders-in-Chief.",
    "topic": "Plurals",
    "level": 1,
@@ -1473,12 +1473,12 @@
    "id": "general-english-grammar-00098",
    "question": "What is the feminine form of Bridegroom?",
    "options": [
-    "Bride",
-    "Madam",
-    "Poetess",
-    "Tigress"
+    "Stewardess",
+    "Stepmother",
+    "Tigress",
+    "Bride"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The feminine of Bridegroom is Bride.",
    "topic": "Genders",
    "level": 2,
@@ -1488,12 +1488,12 @@
    "id": "general-english-grammar-00099",
    "question": "What is the comparative degree of Happy?",
    "options": [
-    "Wiser",
-    "Shallower",
-    "Brighter",
-    "Happier"
+    "Thinner",
+    "Happier",
+    "Darker",
+    "Wiser"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Happy — Happier — Happiest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -1503,12 +1503,12 @@
    "id": "general-english-grammar-00100",
    "question": "Fill in the blank with the correct preposition: He is well versed ____ Sanskrit.",
    "options": [
+    "of",
+    "in",
     "to",
-    "with",
-    "for",
-    "in"
+    "since"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'in'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1533,10 +1533,10 @@
    "id": "general-english-grammar-00102",
    "question": "Choose the word most similar in meaning to Laconic.",
    "options": [
-    "Overjoyed",
-    "Short-lived",
+    "Distinguished",
+    "Nurture",
     "Brief",
-    "Scanty"
+    "Kind"
    ],
    "answer": 2,
    "explanation": "Laconic means Brief.",
@@ -1548,10 +1548,10 @@
    "id": "general-english-grammar-00103",
    "question": "Choose the word most opposite in meaning to Succinct.",
    "options": [
-    "Respect",
+    "Familiar",
     "Lengthy",
-    "Assist",
-    "Meagre"
+    "Unrepentant",
+    "Cowardly"
    ],
    "answer": 1,
    "explanation": "The opposite of Succinct is Lengthy.",
@@ -1563,12 +1563,12 @@
    "id": "general-english-grammar-00104",
    "question": "What is the meaning of the idiom 'Burn the midnight oil'?",
    "options": [
-    "Most important",
-    "Cowardly",
     "Study or work late into the night",
-    "Reprimand"
+    "A constant source of trouble",
+    "To be secretly amused",
+    "To hope for success"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "'Burn the midnight oil' means Study or work late into the night.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1578,12 +1578,12 @@
    "id": "general-english-grammar-00105",
    "question": "Choose the one word substitute for: A person who is an expert in a field",
    "options": [
-    "Psychologist",
     "Connoisseur",
-    "Pandemic",
-    "Herbivores"
+    "Xenophobic",
+    "Mint",
+    "Carnivores"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "A person who is an expert in a field — Connoisseur.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -1594,9 +1594,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Hereditary",
-    "Conceited",
-    "Changeable",
-    "Superintendent"
+    "Concieted",
+    "Changable",
+    "Superintendant"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Hereditary.",
@@ -1608,12 +1608,12 @@
    "id": "general-english-grammar-00107",
    "question": "What is the plural of Roof?",
    "options": [
-    "Series",
-    "Men",
     "Roofs",
-    "Cities"
+    "Formulae",
+    "Hypotheses",
+    "Crises"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The plural of Roof is Roofs.",
    "topic": "Plurals",
    "level": 1,
@@ -1623,12 +1623,12 @@
    "id": "general-english-grammar-00108",
    "question": "What is the feminine form of Stepfather?",
    "options": [
-    "Woman",
-    "Lioness",
-    "Cow",
-    "Stepmother"
+    "Tigress",
+    "Niece",
+    "Stepmother",
+    "Sow"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The feminine of Stepfather is Stepmother.",
    "topic": "Genders",
    "level": 2,
@@ -1638,12 +1638,12 @@
    "id": "general-english-grammar-00109",
    "question": "What is the comparative degree of High?",
    "options": [
-    "More important",
-    "Gentler",
-    "Later",
-    "Higher"
+    "Higher",
+    "Deeper",
+    "Faster",
+    "Thinner"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "High — Higher — Highest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -1653,12 +1653,12 @@
    "id": "general-english-grammar-00110",
    "question": "Fill in the blank with the correct preposition: He was charged ____ murder.",
    "options": [
-    "from",
+    "with",
     "in",
-    "of",
-    "with"
+    "to",
+    "at"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The correct preposition is 'with'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1683,12 +1683,12 @@
    "id": "general-english-grammar-00112",
    "question": "Choose the word most similar in meaning to Reminisce.",
    "options": [
-    "Support",
+    "Shrewd",
+    "Aware",
     "Recall",
-    "Complaining",
-    "Reserved"
+    "Misfortune"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Reminisce means Recall.",
    "topic": "Synonyms",
    "level": 1,
@@ -1698,12 +1698,12 @@
    "id": "general-english-grammar-00113",
    "question": "Choose the word most opposite in meaning to Fortitude.",
    "options": [
-    "Frequent",
-    "Harmful",
     "Cowardice",
-    "Significant"
+    "Calm",
+    "Immune",
+    "Neglect"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The opposite of Fortitude is Cowardice.",
    "topic": "Antonyms",
    "level": 1,
@@ -1713,12 +1713,12 @@
    "id": "general-english-grammar-00114",
    "question": "What is the meaning of the idiom 'Feather one's nest'?",
    "options": [
+    "Miscellaneous items",
+    "Gain an advantage secretly",
     "Make money selfishly",
-    "Much excitement over a trivial matter",
-    "Send a short letter",
-    "Apologise humbly"
+    "A mild punishment"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "'Feather one's nest' means Make money selfishly.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1729,9 +1729,9 @@
    "question": "Choose the one word substitute for: One who does not care about food or comfort",
    "options": [
     "Ascetic",
-    "Pharmacy",
-    "Hermit",
-    "Theocracy"
+    "Beginner",
+    "Omniscient",
+    "Antidote"
    ],
    "answer": 0,
    "explanation": "One who does not care about food or comfort — Ascetic.",
@@ -1744,9 +1744,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Acquiesce",
-    "Tendency",
-    "February",
-    "Convenient"
+    "Tendancy",
+    "Febuary",
+    "Convinient"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Acquiesce.",
@@ -1758,12 +1758,12 @@
    "id": "general-english-grammar-00117",
    "question": "What is the plural of Hero?",
    "options": [
-    "Heroes",
-    "Appendices",
-    "Step-daughters",
-    "Women"
+    "Sheep",
+    "Photos",
+    "Criteria",
+    "Heroes"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The plural of Hero is Heroes.",
    "topic": "Plurals",
    "level": 1,
@@ -1773,10 +1773,10 @@
    "id": "general-english-grammar-00118",
    "question": "What is the feminine form of Horse?",
    "options": [
-    "Godmother",
+    "Authoress",
     "Mare",
-    "Waitress",
-    "Countess"
+    "Tigress",
+    "Wife"
    ],
    "answer": 1,
    "explanation": "The feminine of Horse is Mare.",
@@ -1788,12 +1788,12 @@
    "id": "general-english-grammar-00119",
    "question": "What is the comparative degree of Deep?",
    "options": [
-    "Smaller",
-    "Wiser",
-    "Slower",
-    "Deeper"
+    "More important",
+    "Cleverer",
+    "Deeper",
+    "Faster"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Deep — Deeper — Deepest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -1803,12 +1803,12 @@
    "id": "general-english-grammar-00120",
    "question": "Fill in the blank with the correct preposition: He is known ____ everybody here.",
    "options": [
-    "on",
-    "of",
-    "for",
-    "to"
+    "over",
+    "to",
+    "with",
+    "on"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'to'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1833,9 +1833,9 @@
    "id": "general-english-grammar-00122",
    "question": "Choose the word most similar in meaning to Bizarre.",
    "options": [
-    "Deceitful",
-    "Original",
-    "Shy",
+    "Learned",
+    "Greedy",
+    "Hasty",
     "Strange"
    ],
    "answer": 3,
@@ -1848,12 +1848,12 @@
    "id": "general-english-grammar-00123",
    "question": "Choose the word most opposite in meaning to Timid.",
    "options": [
+    "Prosperity",
     "Bold",
-    "Wasteful",
-    "Reticent",
-    "Reputable"
+    "Descend",
+    "Delay"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Timid is Bold.",
    "topic": "Antonyms",
    "level": 1,
@@ -1863,12 +1863,12 @@
    "id": "general-english-grammar-00124",
    "question": "What is the meaning of the idiom 'By hook or by crook'?",
    "options": [
-    "Lose one's temper suddenly",
-    "A constant source of trouble",
-    "Act in defiance of",
-    "By fair or unfair means"
+    "By fair or unfair means",
+    "Unable to speak plainly",
+    "An important day",
+    "Hope for a good result"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "'By hook or by crook' means By fair or unfair means.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -1878,12 +1878,12 @@
    "id": "general-english-grammar-00125",
    "question": "Choose the one word substitute for: Words with opposite meanings",
    "options": [
+    "Xenophobia",
     "Antonyms",
-    "Autocracy",
-    "Baker",
-    "Sexagenarian"
+    "Biographer",
+    "Infallible"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Words with opposite meanings — Antonyms.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -1893,10 +1893,10 @@
    "id": "general-english-grammar-00126",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Abundance",
+    "Abundence",
     "Aggressive",
-    "Withhold",
-    "Explanation"
+    "Withold",
+    "Explaination"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Aggressive.",
@@ -1908,12 +1908,12 @@
    "id": "general-english-grammar-00127",
    "question": "What is the plural of Shelf?",
    "options": [
-    "Deer",
-    "Children",
-    "Shelves",
-    "Media"
+    "Buses",
+    "Babies",
+    "Stimuli",
+    "Shelves"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The plural of Shelf is Shelves.",
    "topic": "Plurals",
    "level": 1,
@@ -1923,12 +1923,12 @@
    "id": "general-english-grammar-00128",
    "question": "What is the feminine form of Author?",
    "options": [
-    "Authoress",
-    "Poetess",
-    "Cow",
-    "Sister"
+    "Queen",
+    "Hostess",
+    "Stewardess",
+    "Authoress"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The feminine of Author is Authoress.",
    "topic": "Genders",
    "level": 2,
@@ -1938,10 +1938,10 @@
    "id": "general-english-grammar-00129",
    "question": "What is the comparative degree of Small?",
    "options": [
-    "Heavier",
+    "Brighter",
     "Smaller",
-    "Worse",
-    "More"
+    "Wiser",
+    "Finer"
    ],
    "answer": 1,
    "explanation": "Small — Smaller — Smallest.",
@@ -1953,12 +1953,12 @@
    "id": "general-english-grammar-00130",
    "question": "Fill in the blank with the correct preposition: She is afraid ____ dogs.",
    "options": [
+    "on",
     "from",
     "of",
-    "to",
-    "for"
+    "to"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -1983,12 +1983,12 @@
    "id": "general-english-grammar-00132",
    "question": "Choose the word most similar in meaning to Apathy.",
    "options": [
-    "Fluent",
-    "Calm",
-    "Bold",
-    "Indifference"
+    "Meticulous",
+    "Essential",
+    "Indifference",
+    "Thin"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Apathy means Indifference.",
    "topic": "Synonyms",
    "level": 1,
@@ -1998,12 +1998,12 @@
    "id": "general-english-grammar-00133",
    "question": "Choose the word most opposite in meaning to Exonerate.",
    "options": [
+    "Genuine",
     "Blame",
-    "Expert",
-    "Certain",
-    "Unfriendly"
+    "Obscure",
+    "Praise"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Exonerate is Blame.",
    "topic": "Antonyms",
    "level": 1,
@@ -2013,12 +2013,12 @@
    "id": "general-english-grammar-00134",
    "question": "What is the meaning of the idiom 'A man of straw'?",
    "options": [
+    "To be in conflict",
     "A person of no substance",
-    "Be ruined",
-    "A selfish motive",
-    "Study or work late into the night"
+    "Spoil a plan",
+    "Rain heavily"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "'A man of straw' means A person of no substance.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2028,12 +2028,12 @@
    "id": "general-english-grammar-00135",
    "question": "Choose the one word substitute for: A conversation between two people",
    "options": [
-    "Plutocracy",
-    "Psychologist",
-    "Omnivores",
-    "Dialogue"
+    "Author",
+    "Dialogue",
+    "Mint",
+    "Monarchy"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A conversation between two people — Dialogue.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2043,10 +2043,10 @@
    "id": "general-english-grammar-00136",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Immediate",
+    "Immediat",
     "Idiosyncrasy",
-    "Fulfil",
-    "Laboratory"
+    "Fulfill",
+    "Labratory"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Idiosyncrasy.",
@@ -2058,10 +2058,10 @@
    "id": "general-english-grammar-00137",
    "question": "What is the plural of Nucleus?",
    "options": [
-    "Men",
-    "Data",
+    "Theses",
+    "Tomatoes",
     "Nuclei",
-    "Foci"
+    "Phenomena"
    ],
    "answer": 2,
    "explanation": "The plural of Nucleus is Nuclei.",
@@ -2073,12 +2073,12 @@
    "id": "general-english-grammar-00138",
    "question": "What is the feminine form of Uncle?",
    "options": [
-    "Mare",
-    "Aunt",
-    "Grandmother",
-    "Madam"
+    "Stewardess",
+    "Princess",
+    "Foster-mother",
+    "Aunt"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The feminine of Uncle is Aunt.",
    "topic": "Genders",
    "level": 2,
@@ -2088,12 +2088,12 @@
    "id": "general-english-grammar-00139",
    "question": "What is the comparative degree of Short?",
    "options": [
-    "Longer",
-    "Busier",
-    "Shorter",
-    "More important"
+    "Happier",
+    "Stronger",
+    "Deeper",
+    "Shorter"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Short — Shorter — Shortest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -2103,12 +2103,12 @@
    "id": "general-english-grammar-00140",
    "question": "Fill in the blank with the correct preposition: He was accused ____ theft.",
    "options": [
-    "with",
-    "to",
     "of",
-    "from"
+    "on",
+    "with",
+    "in"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -2133,12 +2133,12 @@
    "id": "general-english-grammar-00142",
    "question": "Choose the word most similar in meaning to Stupendous.",
    "options": [
-    "Boring",
-    "Strict",
-    "Diligent",
-    "Astonishing"
+    "Astonishing",
+    "Mysterious",
+    "Harmful",
+    "Lacking"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Stupendous means Astonishing.",
    "topic": "Synonyms",
    "level": 1,
@@ -2148,12 +2148,12 @@
    "id": "general-english-grammar-00143",
    "question": "Choose the word most opposite in meaning to Sanguine.",
    "options": [
+    "Disloyal",
+    "Confidence",
     "Pessimistic",
-    "Alert",
-    "Scarce",
-    "Peaceable"
+    "Flowing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The opposite of Sanguine is Pessimistic.",
    "topic": "Antonyms",
    "level": 1,
@@ -2163,12 +2163,12 @@
    "id": "general-english-grammar-00144",
    "question": "What is the meaning of the idiom 'To have a finger in every pie'?",
    "options": [
-    "Live a miserable life",
-    "Use every possible effort",
-    "Remain undecided",
-    "To be involved in everything"
+    "A person used by another",
+    "Stranded",
+    "To be involved in everything",
+    "Deliberate indifference"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "'To have a finger in every pie' means To be involved in everything.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2178,12 +2178,12 @@
    "id": "general-english-grammar-00145",
    "question": "Choose the one word substitute for: One who has an unreasonable fear of water",
    "options": [
-    "Philanthropist",
-    "Linguist",
-    "Gullible",
-    "Hydrophobic"
+    "Librarian",
+    "Panacea",
+    "Hydrophobic",
+    "Inedible"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "One who has an unreasonable fear of water — Hydrophobic.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2193,10 +2193,10 @@
    "id": "general-english-grammar-00146",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Maintenance",
-    "Guidance",
+    "Maintainance",
+    "Guidence",
     "Parallel",
-    "Miniature"
+    "Minature"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Parallel.",
@@ -2208,12 +2208,12 @@
    "id": "general-english-grammar-00147",
    "question": "What is the plural of Ox?",
    "options": [
+    "Bases",
     "Oxen",
-    "Matrices",
-    "Alumni",
-    "Wives"
+    "Women",
+    "Heroes"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The plural of Ox is Oxen.",
    "topic": "Plurals",
    "level": 1,
@@ -2223,12 +2223,12 @@
    "id": "general-english-grammar-00148",
    "question": "What is the feminine form of Drake?",
    "options": [
-    "Leopardess",
-    "Manageress",
-    "Queen",
-    "Duck"
+    "Duck",
+    "Goose",
+    "Princess",
+    "Ewe"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The feminine of Drake is Duck.",
    "topic": "Genders",
    "level": 2,
@@ -2240,8 +2240,8 @@
    "options": [
     "Bigger",
     "Longer",
-    "Brighter",
-    "More"
+    "Busier",
+    "Easier"
    ],
    "answer": 0,
    "explanation": "Big — Bigger — Biggest.",
@@ -2253,12 +2253,12 @@
    "id": "general-english-grammar-00150",
    "question": "Fill in the blank with the correct preposition: He is good ____ mathematics.",
    "options": [
-    "at",
-    "to",
     "for",
-    "on"
+    "with",
+    "at",
+    "of"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The correct preposition is 'at'.",
    "topic": "Prepositions",
    "level": 2,
@@ -2283,12 +2283,12 @@
    "id": "general-english-grammar-00152",
    "question": "Choose the word most similar in meaning to Castigate.",
    "options": [
-    "Justify",
-    "Wicked",
-    "Scorn",
-    "Punish"
+    "Sleepy",
+    "Punish",
+    "Overjoyed",
+    "Propriety"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Castigate means Punish.",
    "topic": "Synonyms",
    "level": 1,
@@ -2298,12 +2298,12 @@
    "id": "general-english-grammar-00153",
    "question": "Choose the word most opposite in meaning to Pragmatic.",
    "options": [
-    "Frugal",
-    "Idealistic",
-    "Fine",
-    "Genuine"
+    "Accept",
+    "Disloyal",
+    "Careless",
+    "Idealistic"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The opposite of Pragmatic is Idealistic.",
    "topic": "Antonyms",
    "level": 1,
@@ -2313,9 +2313,9 @@
    "id": "general-english-grammar-00154",
    "question": "What is the meaning of the idiom 'Pull one's socks up'?",
    "options": [
-    "Treat harshly",
-    "Facing the same difficulty",
-    "To suspect foul play",
+    "Think before acting",
+    "To reverse the proper order",
+    "In close partnership",
     "Make an effort to improve"
    ],
    "answer": 3,
@@ -2328,12 +2328,12 @@
    "id": "general-english-grammar-00155",
    "question": "Choose the one word substitute for: One who studies rocks",
    "options": [
-    "Mint",
-    "Dystopia",
     "Geologist",
-    "Epidemic"
+    "Endemic",
+    "Mint",
+    "Chauvinism"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "One who studies rocks — Geologist.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2343,10 +2343,10 @@
    "id": "general-english-grammar-00156",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Millennium",
-    "Until",
+    "Millenium",
+    "Untill",
     "Acquaintance",
-    "Perseverance"
+    "Perseverence"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Acquaintance.",
@@ -2359,9 +2359,9 @@
    "question": "What is the plural of Bus?",
    "options": [
     "Buses",
-    "Axes",
-    "Swine",
-    "Potatoes"
+    "Cacti",
+    "Oxen",
+    "Sheep"
    ],
    "answer": 0,
    "explanation": "The plural of Bus is Buses.",
@@ -2373,12 +2373,12 @@
    "id": "general-english-grammar-00158",
    "question": "What is the feminine form of Foster-father?",
    "options": [
-    "Ewe",
-    "Aunt",
-    "Lady",
-    "Foster-mother"
+    "Foster-mother",
+    "Witch",
+    "Stepmother",
+    "Hen"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The feminine of Foster-father is Foster-mother.",
    "topic": "Genders",
    "level": 2,
@@ -2388,12 +2388,12 @@
    "id": "general-english-grammar-00159",
    "question": "What is the comparative degree of Far?",
    "options": [
-    "Colder",
-    "Fatter",
-    "Longer",
-    "Farther"
+    "Farther",
+    "Lower",
+    "Hotter",
+    "Taller"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Far — Farther — Farthest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -2404,11 +2404,11 @@
    "question": "Fill in the blank with the correct preposition: We shall meet ____ Monday.",
    "options": [
     "of",
-    "with",
-    "to",
-    "on"
+    "on",
+    "from",
+    "for"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'on'.",
    "topic": "Prepositions",
    "level": 2,
@@ -2433,12 +2433,12 @@
    "id": "general-english-grammar-00162",
    "question": "Choose the word most similar in meaning to Paramount.",
    "options": [
-    "Remorseful",
-    "Insignificant",
-    "Profitable",
-    "Supreme"
+    "Supreme",
+    "Relentless",
+    "Irritable",
+    "Disagreement"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Paramount means Supreme.",
    "topic": "Synonyms",
    "level": 1,
@@ -2448,12 +2448,12 @@
    "id": "general-english-grammar-00163",
    "question": "Choose the word most opposite in meaning to Stagnant.",
    "options": [
-    "Expert",
     "Flowing",
-    "Contradict",
-    "Manifest"
+    "Conventional",
+    "Provoke",
+    "Apathetic"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The opposite of Stagnant is Flowing.",
    "topic": "Antonyms",
    "level": 1,
@@ -2463,12 +2463,12 @@
    "id": "general-english-grammar-00164",
    "question": "What is the meaning of the idiom 'Sailing in the same boat'?",
    "options": [
-    "Listening attentively",
     "Facing the same difficulty",
-    "Unable to speak plainly",
-    "Pay too much"
+    "To be in conflict",
+    "To become very angry",
+    "Occupy a less important position"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Sailing in the same boat' means Facing the same difficulty.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2478,9 +2478,9 @@
    "id": "general-english-grammar-00165",
    "question": "Choose the one word substitute for: A disease that spreads over a large area",
    "options": [
-    "Somniloquist",
-    "Librarian",
-    "Ambidextrous",
+    "Plutocracy",
+    "Contagious",
+    "Biographer",
     "Epidemic"
    ],
    "answer": 3,
@@ -2493,10 +2493,10 @@
    "id": "general-english-grammar-00166",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Heroes",
-    "Literature",
+    "Heros",
+    "Litereture",
     "Enrolment",
-    "Phenomenon"
+    "Phenomenan"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Enrolment.",
@@ -2508,12 +2508,12 @@
    "id": "general-english-grammar-00167",
    "question": "What is the plural of Son-in-law?",
    "options": [
-    "Photos",
+    "Radii",
+    "Volcanoes",
     "Vertices",
-    "Sons-in-law",
-    "Armies"
+    "Sons-in-law"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The plural of Son-in-law is Sons-in-law.",
    "topic": "Plurals",
    "level": 1,
@@ -2523,12 +2523,12 @@
    "id": "general-english-grammar-00168",
    "question": "What is the feminine form of Peacock?",
    "options": [
-    "Bitch",
-    "Peahen",
-    "Lady",
-    "Mare"
+    "Godmother",
+    "Actress",
+    "Lioness",
+    "Peahen"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The feminine of Peacock is Peahen.",
    "topic": "Genders",
    "level": 2,
@@ -2538,12 +2538,12 @@
    "id": "general-english-grammar-00169",
    "question": "What is the comparative degree of Long?",
    "options": [
-    "Happier",
-    "Longer",
-    "More important",
-    "Lower"
+    "Darker",
+    "Heavier",
+    "Higher",
+    "Longer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Long — Longer — Longest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -2553,12 +2553,12 @@
    "id": "general-english-grammar-00170",
    "question": "Fill in the blank with the correct preposition: I prefer coffee ____ tea.",
    "options": [
-    "in",
+    "on",
+    "with",
     "to",
-    "from",
-    "since"
+    "from"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The correct preposition is 'to'.",
    "topic": "Prepositions",
    "level": 2,
@@ -2583,12 +2583,12 @@
    "id": "general-english-grammar-00172",
    "question": "Choose the word most similar in meaning to Augment.",
    "options": [
-    "Frivolity",
-    "Sociable",
+    "Astonishing",
     "Increase",
-    "Talkative"
+    "Weak",
+    "Deadlock"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Augment means Increase.",
    "topic": "Synonyms",
    "level": 1,
@@ -2598,12 +2598,12 @@
    "id": "general-english-grammar-00173",
    "question": "Choose the word most opposite in meaning to Contempt.",
    "options": [
-    "Secure",
-    "Stingy",
-    "Essential",
-    "Respect"
+    "Respect",
+    "Talkative",
+    "Bold",
+    "Essential"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The opposite of Contempt is Respect.",
    "topic": "Antonyms",
    "level": 1,
@@ -2613,12 +2613,12 @@
    "id": "general-english-grammar-00174",
    "question": "What is the meaning of the idiom 'To show the door'?",
    "options": [
-    "Suspect something wrong",
-    "Hope for a good result",
     "To ask someone to leave",
-    "With all one's belongings"
+    "Be satisfied with past achievements",
+    "A law no longer observed",
+    "To make a fresh start"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "'To show the door' means To ask someone to leave.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2628,12 +2628,12 @@
    "id": "general-english-grammar-00175",
    "question": "Choose the one word substitute for: Animals that live in groups",
    "options": [
-    "Antonyms",
     "Gregarious",
-    "Octogenarian",
-    "Monarchy"
+    "Oligarchy",
+    "Acrophobic",
+    "Novice"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Animals that live in groups — Gregarious.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2643,9 +2643,9 @@
    "id": "general-english-grammar-00176",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Apparent",
-    "Pursue",
-    "Accessible",
+    "Apparant",
+    "Persue",
+    "Accesible",
     "Recommend"
    ],
    "answer": 3,
@@ -2658,12 +2658,12 @@
    "id": "general-english-grammar-00177",
    "question": "What is the plural of Life?",
    "options": [
-    "Teeth",
-    "Commanders-in-Chief",
     "Lives",
-    "Deer"
+    "Radios",
+    "Boxes",
+    "Studios"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The plural of Life is Lives.",
    "topic": "Plurals",
    "level": 1,
@@ -2673,9 +2673,9 @@
    "id": "general-english-grammar-00178",
    "question": "What is the feminine form of King?",
    "options": [
-    "Mother",
-    "Nun",
-    "Priestess",
+    "Bride",
+    "Countess",
+    "Vixen",
     "Queen"
    ],
    "answer": 3,
@@ -2688,12 +2688,12 @@
    "id": "general-english-grammar-00179",
    "question": "What is the comparative degree of Courageous?",
    "options": [
-    "More",
-    "Later",
     "More courageous",
-    "Happier"
+    "Kinder",
+    "Easier",
+    "Busier"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Courageous — More courageous — Most courageous.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -2703,10 +2703,10 @@
    "id": "general-english-grammar-00180",
    "question": "Fill in the blank with the correct preposition: He is accustomed ____ hard work.",
    "options": [
+    "on",
     "for",
-    "of",
     "to",
-    "in"
+    "with"
    ],
    "answer": 2,
    "explanation": "The correct preposition is 'to'.",
@@ -2733,10 +2733,10 @@
    "id": "general-english-grammar-00182",
    "question": "Choose the word most similar in meaning to Ecstasy.",
    "options": [
-    "Belittle",
-    "Pretence",
+    "Similarity",
+    "Thrifty",
     "Joy",
-    "Deep respect"
+    "Loyal"
    ],
    "answer": 2,
    "explanation": "Ecstasy means Joy.",
@@ -2748,12 +2748,12 @@
    "id": "general-english-grammar-00183",
    "question": "Choose the word most opposite in meaning to Fickle.",
    "options": [
-    "Blameworthy",
-    "Concealed",
-    "Liking",
-    "Constant"
+    "Verbose",
+    "Constant",
+    "Confirm",
+    "Flowing"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The opposite of Fickle is Constant.",
    "topic": "Antonyms",
    "level": 1,
@@ -2764,9 +2764,9 @@
    "question": "What is the meaning of the idiom 'Bear the brunt'?",
    "options": [
     "Face the main impact",
-    "Unacceptable",
-    "To hope for success",
-    "Act in defiance of"
+    "To win a victory",
+    "Act in defiance of",
+    "Criticise"
    ],
    "answer": 0,
    "explanation": "'Bear the brunt' means Face the main impact.",
@@ -2778,12 +2778,12 @@
    "id": "general-english-grammar-00185",
    "question": "Choose the one word substitute for: Government by the nobility",
    "options": [
-    "Acronym",
-    "Taciturn",
     "Aristocracy",
-    "Autobiographer"
+    "Recluse",
+    "Hangar",
+    "Omnivores"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Government by the nobility — Aristocracy.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2794,9 +2794,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Receive",
-    "Mischievous",
-    "Calendar",
-    "Remembrance"
+    "Mischievious",
+    "Calender",
+    "Rememberance"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Receive.",
@@ -2809,11 +2809,11 @@
    "question": "What is the plural of Church?",
    "options": [
     "Heroes",
+    "Benches",
     "Churches",
-    "Knives",
-    "Mosquitoes"
+    "Women"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The plural of Church is Churches.",
    "topic": "Plurals",
    "level": 1,
@@ -2823,12 +2823,12 @@
    "id": "general-english-grammar-00188",
    "question": "What is the feminine form of Host?",
    "options": [
-    "Wife",
-    "Madam",
+    "Poetess",
     "Hostess",
-    "Authoress"
+    "Vixen",
+    "Grandmother"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The feminine of Host is Hostess.",
    "topic": "Genders",
    "level": 2,
@@ -2838,9 +2838,9 @@
    "id": "general-english-grammar-00189",
    "question": "What is the comparative degree of Busy?",
    "options": [
-    "Kinder",
-    "Braver",
-    "More difficult",
+    "Darker",
+    "Farther",
+    "Longer",
     "Busier"
    ],
    "answer": 3,
@@ -2854,11 +2854,11 @@
    "question": "Fill in the blank with the correct preposition: He is proud ____ his success.",
    "options": [
     "with",
-    "from",
-    "for",
-    "of"
+    "of",
+    "on",
+    "for"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -2883,12 +2883,12 @@
    "id": "general-english-grammar-00192",
    "question": "Choose the word most similar in meaning to Dissent.",
    "options": [
-    "Hasten",
-    "Beginning",
-    "Astonishing",
-    "Disagreement"
+    "Sociable",
+    "Disagreement",
+    "Gap",
+    "Elation"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Dissent means Disagreement.",
    "topic": "Synonyms",
    "level": 1,
@@ -2898,12 +2898,12 @@
    "id": "general-english-grammar-00193",
    "question": "Choose the word most opposite in meaning to Servile.",
    "options": [
-    "Lengthy",
+    "Rigid",
+    "Lenient",
     "Independent",
-    "Dull",
-    "Stingy"
+    "Secondary"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The opposite of Servile is Independent.",
    "topic": "Antonyms",
    "level": 1,
@@ -2913,12 +2913,12 @@
    "id": "general-english-grammar-00194",
    "question": "What is the meaning of the idiom 'To take the bull by the horns'?",
    "options": [
-    "To make every possible effort",
-    "To break a promise",
+    "Study or work late into the night",
     "To face danger boldly",
-    "Hope for a good result"
+    "Keep away from",
+    "Be dismissed from a job"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'To take the bull by the horns' means To face danger boldly.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2928,12 +2928,12 @@
    "id": "general-english-grammar-00195",
    "question": "Choose the one word substitute for: A life story written by oneself",
    "options": [
-    "Antidote",
-    "Gregarious",
-    "Monarchy",
-    "Autobiography"
+    "Philanthropist",
+    "Autobiography",
+    "Claustrophobic",
+    "Extempore"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A life story written by oneself — Autobiography.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2943,9 +2943,9 @@
    "id": "general-english-grammar-00196",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Secretary",
-    "Expedition",
-    "Argument",
+    "Secratary",
+    "Expedetion",
+    "Arguement",
     "Restaurant"
    ],
    "answer": 3,
@@ -2958,12 +2958,12 @@
    "id": "general-english-grammar-00197",
    "question": "What is the plural of Thief?",
    "options": [
+    "Lookers-on",
+    "Species",
     "Thieves",
-    "Armies",
-    "Buffaloes",
-    "Benches"
+    "Shelves"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The plural of Thief is Thieves.",
    "topic": "Plurals",
    "level": 1,
@@ -2973,12 +2973,12 @@
    "id": "general-english-grammar-00198",
    "question": "What is the feminine form of Manager?",
    "options": [
-    "Lady",
     "Manageress",
-    "Leopardess",
-    "Stewardess"
+    "Niece",
+    "Bride",
+    "Vixen"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The feminine of Manager is Manageress.",
    "topic": "Genders",
    "level": 2,
@@ -2988,12 +2988,12 @@
    "id": "general-english-grammar-00199",
    "question": "What is the comparative degree of Safe?",
    "options": [
-    "Safer",
-    "Later",
-    "More courageous",
-    "More"
+    "Slower",
+    "Fatter",
+    "Worse",
+    "Safer"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Safe — Safer — Safest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -3003,12 +3003,12 @@
    "id": "general-english-grammar-00200",
    "question": "Fill in the blank with the correct preposition: He complied ____ my request.",
    "options": [
-    "with",
-    "of",
+    "for",
     "to",
-    "on"
+    "on",
+    "with"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The correct preposition is 'with'.",
    "topic": "Prepositions",
    "level": 2,
@@ -3033,12 +3033,12 @@
    "id": "general-english-grammar-00202",
    "question": "Choose the word most similar in meaning to Somnolent.",
    "options": [
-    "Thrifty",
-    "Stormy",
     "Sleepy",
-    "Support"
+    "Forgive",
+    "Insignificant",
+    "Praise"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Somnolent means Sleepy.",
    "topic": "Synonyms",
    "level": 1,
@@ -3048,12 +3048,12 @@
    "id": "general-english-grammar-00203",
    "question": "Choose the word most opposite in meaning to Fallacy.",
    "options": [
+    "Ignorant",
     "Truth",
-    "Diminish",
-    "Secondary",
-    "Improve"
+    "Immune",
+    "Taciturn"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Fallacy is Truth.",
    "topic": "Antonyms",
    "level": 1,
@@ -3063,12 +3063,12 @@
    "id": "general-english-grammar-00204",
    "question": "What is the meaning of the idiom 'To move heaven and earth'?",
    "options": [
-    "Excessive official formality",
-    "Absence without permission",
+    "Listening attentively",
     "To make every possible effort",
-    "Become known"
+    "Facing the same difficulty",
+    "Catch in the act of doing wrong"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'To move heaven and earth' means To make every possible effort.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3078,12 +3078,12 @@
    "id": "general-english-grammar-00205",
    "question": "Choose the one word substitute for: A place where fishes are kept",
    "options": [
+    "Novice",
     "Aquarium",
-    "Extempore",
-    "Incorrigible",
-    "Antibiotic"
+    "Homicide",
+    "Chauvinism"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A place where fishes are kept — Aquarium.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3093,10 +3093,10 @@
    "id": "general-english-grammar-00206",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Humorous",
+    "Humerous",
     "Tomorrow",
-    "Sincerely",
-    "Quantity"
+    "Sincerly",
+    "Quanity"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Tomorrow.",
@@ -3108,12 +3108,12 @@
    "id": "general-english-grammar-00207",
    "question": "What is the plural of Step-daughter?",
    "options": [
-    "Teeth",
+    "Wives",
+    "Foci",
     "Step-daughters",
-    "Calves",
-    "Crises"
+    "Stimuli"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The plural of Step-daughter is Step-daughters.",
    "topic": "Plurals",
    "level": 1,
@@ -3123,12 +3123,12 @@
    "id": "general-english-grammar-00208",
    "question": "What is the feminine form of Lion?",
    "options": [
-    "Queen",
-    "Manageress",
-    "Stepmother",
-    "Lioness"
+    "Cow",
+    "Stewardess",
+    "Lioness",
+    "Hen"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The feminine of Lion is Lioness.",
    "topic": "Genders",
    "level": 2,
@@ -3138,10 +3138,10 @@
    "id": "general-english-grammar-00209",
    "question": "What is the comparative degree of Noble?",
    "options": [
-    "Faster",
+    "More difficult",
     "Nobler",
-    "Hotter",
-    "Bigger"
+    "Kinder",
+    "Finer"
    ],
    "answer": 1,
    "explanation": "Noble — Nobler — Noblest.",
@@ -3153,12 +3153,12 @@
    "id": "general-english-grammar-00210",
    "question": "Fill in the blank with the correct preposition: She was deprived ____ her rights.",
    "options": [
-    "into",
-    "of",
     "from",
-    "at"
+    "to",
+    "of",
+    "in"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -3183,12 +3183,12 @@
    "id": "general-english-grammar-00212",
    "question": "Choose the word most similar in meaning to Enigma.",
    "options": [
-    "Irritable",
-    "Tendency",
-    "Starvation",
-    "Mystery"
+    "Daunting",
+    "Remorseful",
+    "Mystery",
+    "Unnecessary"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Enigma means Mystery.",
    "topic": "Synonyms",
    "level": 1,
@@ -3198,12 +3198,12 @@
    "id": "general-english-grammar-00213",
    "question": "Choose the word most opposite in meaning to Avarice.",
    "options": [
+    "Garrulous",
+    "Yielding",
     "Generosity",
-    "Incompetent",
-    "Scanty",
-    "Reject"
+    "Insufficient"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The opposite of Avarice is Generosity.",
    "topic": "Antonyms",
    "level": 1,
@@ -3213,12 +3213,12 @@
    "id": "general-english-grammar-00214",
    "question": "What is the meaning of the idiom 'Rain cats and dogs'?",
    "options": [
-    "A day of festivity",
     "Rain heavily",
-    "Deceive",
-    "To make every possible effort"
+    "Reveal a secret",
+    "A disreputable member of a family",
+    "Immediately"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Rain cats and dogs' means Rain heavily.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3228,12 +3228,12 @@
    "id": "general-english-grammar-00215",
    "question": "Choose the one word substitute for: One who hates mankind",
    "options": [
-    "Bibliophile",
-    "Antidote",
-    "Misanthrope",
-    "Etymologist"
+    "Psychologist",
+    "Carpenter",
+    "Perennials",
+    "Misanthrope"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "One who hates mankind — Misanthrope.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3244,9 +3244,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Approximate",
-    "Truly",
-    "Particularly",
-    "Village"
+    "Truely",
+    "Particulary",
+    "Villiage"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Approximate.",
@@ -3258,12 +3258,12 @@
    "id": "general-english-grammar-00217",
    "question": "What is the plural of Bacterium?",
    "options": [
-    "Radios",
-    "Zoos",
     "Bacteria",
-    "Lookers-on"
+    "Buffaloes",
+    "Vertices",
+    "Trout"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The plural of Bacterium is Bacteria.",
    "topic": "Plurals",
    "level": 1,
@@ -3273,10 +3273,10 @@
    "id": "general-english-grammar-00218",
    "question": "What is the feminine form of Actor?",
    "options": [
-    "Mare",
-    "Duck",
+    "Witch",
+    "Heroine",
     "Actress",
-    "Empress"
+    "Duck"
    ],
    "answer": 2,
    "explanation": "The feminine of Actor is Actress.",
@@ -3288,10 +3288,10 @@
    "id": "general-english-grammar-00219",
    "question": "What is the comparative degree of Heavy?",
    "options": [
-    "Happier",
-    "More",
+    "Shorter",
+    "Weaker",
     "Heavier",
-    "Nobler"
+    "Cleverer"
    ],
    "answer": 2,
    "explanation": "Heavy — Heavier — Heaviest.",
@@ -3303,8 +3303,8 @@
    "id": "general-english-grammar-00220",
    "question": "Fill in the blank with the correct preposition: She is married ____ a doctor.",
    "options": [
-    "in",
     "for",
+    "with",
     "to",
     "of"
    ],
@@ -3333,12 +3333,12 @@
    "id": "general-english-grammar-00222",
    "question": "Choose the word most similar in meaning to Avarice.",
    "options": [
-    "Strict",
     "Greed",
-    "Optimistic",
-    "Beginning"
+    "Brief",
+    "Effectiveness",
+    "Vary"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Avarice means Greed.",
    "topic": "Synonyms",
    "level": 1,
@@ -3348,12 +3348,12 @@
    "id": "general-english-grammar-00223",
    "question": "Choose the word most opposite in meaning to Genuine.",
    "options": [
+    "Confirm",
+    "Secondary",
     "Counterfeit",
-    "Humble",
-    "Intensify",
-    "Diminish"
+    "Sincerity"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The opposite of Genuine is Counterfeit.",
    "topic": "Antonyms",
    "level": 1,
@@ -3363,9 +3363,9 @@
    "id": "general-english-grammar-00224",
    "question": "What is the meaning of the idiom 'The die is cast'?",
    "options": [
-    "To get into trouble",
-    "Deceive",
-    "Speak plainly",
+    "Face the main impact",
+    "Be the dominant person",
+    "Surrender",
     "A decision cannot be changed"
    ],
    "answer": 3,
@@ -3378,12 +3378,12 @@
    "id": "general-english-grammar-00225",
    "question": "Choose the one word substitute for: Something that cannot be eaten",
    "options": [
-    "Infallible",
-    "Mint",
-    "Autobiographer",
-    "Inedible"
+    "Taciturn",
+    "Mortuary",
+    "Inedible",
+    "Hangar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Something that cannot be eaten — Inedible.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3394,9 +3394,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Occurred",
-    "February",
-    "Transferring",
-    "Tomorrow"
+    "Febuary",
+    "Transfering",
+    "Tommorow"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Occurred.",
@@ -3409,9 +3409,9 @@
    "question": "What is the plural of Court Martial?",
    "options": [
     "Courts Martial",
-    "Children",
-    "Media",
-    "Lookers-on"
+    "Lookers-on",
+    "Chiefs",
+    "Phenomena"
    ],
    "answer": 0,
    "explanation": "The plural of Court Martial is Courts Martial.",
@@ -3423,12 +3423,12 @@
    "id": "general-english-grammar-00228",
    "question": "What is the feminine form of Monk?",
    "options": [
-    "Countess",
-    "Madam",
-    "Vixen",
-    "Nun"
+    "Queen",
+    "Priestess",
+    "Nun",
+    "Peahen"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The feminine of Monk is Nun.",
    "topic": "Genders",
    "level": 2,
@@ -3439,9 +3439,9 @@
    "question": "What is the comparative degree of Weak?",
    "options": [
     "Weaker",
-    "Gentler",
-    "Simpler",
-    "Busier"
+    "More intelligent",
+    "Poorer",
+    "Brighter"
    ],
    "answer": 0,
    "explanation": "Weak — Weaker — Weakest.",
@@ -3453,12 +3453,12 @@
    "id": "general-english-grammar-00230",
    "question": "Fill in the blank with the correct preposition: She is aware ____ the problem.",
    "options": [
-    "of",
-    "in",
-    "over",
-    "from"
+    "for",
+    "with",
+    "on",
+    "of"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -3483,12 +3483,12 @@
    "id": "general-english-grammar-00232",
    "question": "Choose the word most similar in meaning to Resilient.",
    "options": [
-    "Disprove",
-    "Flexible",
-    "Anger",
-    "Secret"
+    "Belittle",
+    "Disparage",
+    "Kind",
+    "Flexible"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Resilient means Flexible.",
    "topic": "Synonyms",
    "level": 1,
@@ -3498,12 +3498,12 @@
    "id": "general-english-grammar-00233",
    "question": "Choose the word most opposite in meaning to Formidable.",
    "options": [
+    "Obscure",
     "Weak",
-    "Sufficient",
-    "Permanent",
-    "Rigid"
+    "Hopeful",
+    "Confirm"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Formidable is Weak.",
    "topic": "Antonyms",
    "level": 1,
@@ -3513,12 +3513,12 @@
    "id": "general-english-grammar-00234",
    "question": "What is the meaning of the idiom 'Put the cart before the horse'?",
    "options": [
-    "Lose one's temper suddenly",
-    "To hope for success",
-    "Do things in the wrong order",
-    "Convey a great deal"
+    "Daydreams",
+    "To rebuke frankly",
+    "With all one's belongings",
+    "Do things in the wrong order"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "'Put the cart before the horse' means Do things in the wrong order.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3528,12 +3528,12 @@
    "id": "general-english-grammar-00235",
    "question": "Choose the one word substitute for: A speech made to oneself when alone",
    "options": [
-    "Edible",
+    "Autobiography",
+    "Theocracy",
     "Soliloquy",
-    "Vegan",
-    "Inevitable"
+    "Goldsmith"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A speech made to oneself when alone — Soliloquy.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3543,10 +3543,10 @@
    "id": "general-english-grammar-00236",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Medieval",
-    "Explanation",
+    "Medival",
+    "Explaination",
     "Personnel",
-    "Calendar"
+    "Calender"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Personnel.",
@@ -3558,12 +3558,12 @@
    "id": "general-english-grammar-00237",
    "question": "What is the plural of Axis?",
    "options": [
-    "Series",
+    "Photos",
+    "Lice",
     "Axes",
-    "Teeth",
-    "Formulae"
+    "Criteria"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The plural of Axis is Axes.",
    "topic": "Plurals",
    "level": 1,
@@ -3573,12 +3573,12 @@
    "id": "general-english-grammar-00238",
    "question": "What is the feminine form of Ram?",
    "options": [
+    "Authoress",
     "Ewe",
-    "Witch",
-    "Duck",
-    "Goose"
+    "Actress",
+    "Stepmother"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The feminine of Ram is Ewe.",
    "topic": "Genders",
    "level": 2,
@@ -3588,10 +3588,10 @@
    "id": "general-english-grammar-00239",
    "question": "What is the comparative degree of Late?",
    "options": [
-    "Slower",
-    "Darker",
+    "Hotter",
+    "Easier",
     "Later",
-    "Smaller"
+    "Narrower"
    ],
    "answer": 2,
    "explanation": "Late — Later — Latest.",
@@ -3603,12 +3603,12 @@
    "id": "general-english-grammar-00240",
    "question": "Fill in the blank with the correct preposition: I am confident ____ success.",
    "options": [
-    "for",
-    "to",
-    "of",
-    "on"
+    "from",
+    "since",
+    "with",
+    "of"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,
@@ -3634,9 +3634,9 @@
    "question": "Choose the word most similar in meaning to Deluge.",
    "options": [
     "Flood",
-    "Unintentional",
-    "Hesitate",
-    "Hasty"
+    "Greedy",
+    "Beginner",
+    "Poverty"
    ],
    "answer": 0,
    "explanation": "Deluge means Flood.",
@@ -3648,12 +3648,12 @@
    "id": "general-english-grammar-00243",
    "question": "Choose the word most opposite in meaning to Explicit.",
    "options": [
-    "Confirm",
-    "Bold",
+    "Safety",
     "Implicit",
-    "Conventional"
+    "Careless",
+    "Independent"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The opposite of Explicit is Implicit.",
    "topic": "Antonyms",
    "level": 1,
@@ -3663,12 +3663,12 @@
    "id": "general-english-grammar-00244",
    "question": "What is the meaning of the idiom 'To laugh up one's sleeve'?",
    "options": [
-    "Invalid",
-    "A dangerous person pretending to be harmless",
-    "Remain undecided",
-    "To be secretly amused"
+    "Between two equal dangers",
+    "To win a victory",
+    "To be secretly amused",
+    "A scholar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "'To laugh up one's sleeve' means To be secretly amused.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3678,12 +3678,12 @@
    "id": "general-english-grammar-00245",
    "question": "Choose the one word substitute for: A place where animals are kept",
    "options": [
-    "Omnipresent",
     "Zoo",
-    "Biography",
-    "Meteorologist"
+    "Drunkard",
+    "Synonyms",
+    "Edible"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "A place where animals are kept — Zoo.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3693,10 +3693,10 @@
    "id": "general-english-grammar-00246",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Pursue",
+    "Persue",
     "Proceed",
-    "Sophisticated",
-    "Immediate"
+    "Sophistocated",
+    "Immediat"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Proceed.",
@@ -3708,12 +3708,12 @@
    "id": "general-english-grammar-00247",
    "question": "What is the plural of Box?",
    "options": [
-    "Crises",
-    "Vertices",
+    "Ladies",
     "Boxes",
-    "Courts Martial"
+    "Curricula",
+    "Salmon"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The plural of Box is Boxes.",
    "topic": "Plurals",
    "level": 1,
@@ -3723,12 +3723,12 @@
    "id": "general-english-grammar-00248",
    "question": "What is the feminine form of Fox?",
    "options": [
-    "Woman",
-    "Madam",
-    "Vixen",
-    "Wife"
+    "Daughter",
+    "Wife",
+    "Manageress",
+    "Vixen"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The feminine of Fox is Vixen.",
    "topic": "Genders",
    "level": 2,
@@ -3738,10 +3738,10 @@
    "id": "general-english-grammar-00249",
    "question": "What is the comparative degree of Wise?",
    "options": [
-    "Wider",
+    "Stronger",
     "Wiser",
-    "Deeper",
-    "Smaller"
+    "More beautiful",
+    "Older"
    ],
    "answer": 1,
    "explanation": "Wise — Wiser — Wisest.",
@@ -3753,10 +3753,10 @@
    "id": "general-english-grammar-00250",
    "question": "Fill in the blank with the correct preposition: He is addicted ____ gambling.",
    "options": [
-    "from",
+    "at",
     "to",
-    "with",
-    "of"
+    "of",
+    "for"
    ],
    "answer": 1,
    "explanation": "The correct preposition is 'to'.",
@@ -3783,12 +3783,12 @@
    "id": "general-english-grammar-00252",
    "question": "Choose the word most similar in meaning to Complacent.",
    "options": [
-    "Sleepy",
-    "Unstable",
-    "Self-satisfied",
-    "Absurd"
+    "Excessive",
+    "Disgrace",
+    "Dilemma",
+    "Self-satisfied"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Complacent means Self-satisfied.",
    "topic": "Synonyms",
    "level": 1,
@@ -3798,12 +3798,12 @@
    "id": "general-english-grammar-00253",
    "question": "Choose the word most opposite in meaning to Exorbitant.",
    "options": [
-    "Reasonable",
-    "Ignorant",
-    "Distant",
-    "Improve"
+    "Pessimistic",
+    "Order",
+    "Wealthy",
+    "Reasonable"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The opposite of Exorbitant is Reasonable.",
    "topic": "Antonyms",
    "level": 1,
@@ -3813,12 +3813,12 @@
    "id": "general-english-grammar-00254",
    "question": "What is the meaning of the idiom 'Look before you leap'?",
    "options": [
-    "Do or say the right thing",
     "Think before acting",
-    "A controversial issue",
-    "To break a promise"
+    "Daydreams",
+    "Live a miserable life",
+    "Gain an advantage secretly"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "'Look before you leap' means Think before acting.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3828,12 +3828,12 @@
    "id": "general-english-grammar-00255",
    "question": "Choose the one word substitute for: One who cannot be defeated",
    "options": [
-    "Bibliophile",
-    "Synonyms",
-    "Regicide",
-    "Invincible"
+    "Invincible",
+    "Omnipotent",
+    "Biographer",
+    "Mint"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "One who cannot be defeated — Invincible.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3844,9 +3844,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Marriage",
-    "February",
-    "Secretary",
-    "Approximate"
+    "Febuary",
+    "Secratary",
+    "Approxmate"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Marriage.",
@@ -3858,12 +3858,12 @@
    "id": "general-english-grammar-00257",
    "question": "What is the plural of Foot?",
    "options": [
-    "Fungi",
-    "Step-daughters",
-    "Lookers-on",
-    "Feet"
+    "Feet",
+    "Women",
+    "Halves",
+    "Tomatoes"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The plural of Foot is Feet.",
    "topic": "Plurals",
    "level": 1,
@@ -3873,12 +3873,12 @@
    "id": "general-english-grammar-00258",
    "question": "What is the feminine form of Wizard?",
    "options": [
-    "Lady",
-    "Grandmother",
+    "Girl",
     "Witch",
-    "Priestess"
+    "Stepmother",
+    "Madam"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The feminine of Wizard is Witch.",
    "topic": "Genders",
    "level": 2,
@@ -3889,9 +3889,9 @@
    "question": "What is the comparative degree of Bright?",
    "options": [
     "Brighter",
-    "Later",
-    "Longer",
-    "Easier"
+    "Braver",
+    "Happier",
+    "Gentler"
    ],
    "answer": 0,
    "explanation": "Bright — Brighter — Brightest.",
@@ -3905,8 +3905,8 @@
    "options": [
     "for",
     "of",
-    "to",
-    "with"
+    "from",
+    "to"
    ],
    "answer": 0,
    "explanation": "The correct preposition is 'for'.",
@@ -3933,12 +3933,12 @@
    "id": "general-english-grammar-00262",
    "question": "Choose the word most similar in meaning to Empathy.",
    "options": [
+    "Possible",
     "Compassion",
-    "Thrifty",
-    "Everlasting",
-    "Daunting"
+    "Talkative",
+    "Joy"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Empathy means Compassion.",
    "topic": "Synonyms",
    "level": 1,
@@ -3948,12 +3948,12 @@
    "id": "general-english-grammar-00263",
    "question": "Choose the word most opposite in meaning to Complacent.",
    "options": [
+    "Petty",
     "Dissatisfied",
-    "Obscure",
-    "Alert",
-    "Independent"
+    "Secure",
+    "Confirm"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The opposite of Complacent is Dissatisfied.",
    "topic": "Antonyms",
    "level": 1,
@@ -3963,10 +3963,10 @@
    "id": "general-english-grammar-00264",
    "question": "What is the meaning of the idiom 'Man of straw'?",
    "options": [
-    "Suspect something wrong",
-    "Barely manage to survive",
+    "In disorder",
+    "Show one's feelings openly",
     "A person without influence",
-    "Be dismissed from a job"
+    "To act unfairly"
    ],
    "answer": 2,
    "explanation": "'Man of straw' means A person without influence.",
@@ -3978,12 +3978,12 @@
    "id": "general-english-grammar-00265",
    "question": "Choose the one word substitute for: One who has an unreasonable fear of heights",
    "options": [
-    "Connoisseur",
-    "Zoologist",
+    "Ambidextrous",
     "Acrophobic",
-    "Drunkard"
+    "Contagious",
+    "Optimist"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "One who has an unreasonable fear of heights — Acrophobic.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3993,10 +3993,10 @@
    "id": "general-english-grammar-00266",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Correspondence",
-    "Village",
+    "Correspondance",
+    "Villiage",
     "Mischievous",
-    "Professor"
+    "Proffesor"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Mischievous.",
@@ -4008,12 +4008,12 @@
    "id": "general-english-grammar-00267",
    "question": "What is the plural of Matrix?",
    "options": [
-    "Alumni",
-    "Buffaloes",
-    "Mice",
-    "Matrices"
+    "Matrices",
+    "Thieves",
+    "Vertices",
+    "Feet"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The plural of Matrix is Matrices.",
    "topic": "Plurals",
    "level": 1,
@@ -4023,10 +4023,10 @@
    "id": "general-english-grammar-00268",
    "question": "What is the feminine form of Dog?",
    "options": [
-    "Mother",
-    "Cow",
+    "Hen",
+    "Wife",
     "Bitch",
-    "Hen"
+    "Madam"
    ],
    "answer": 2,
    "explanation": "The feminine of Dog is Bitch.",
@@ -4038,12 +4038,12 @@
    "id": "general-english-grammar-00269",
    "question": "What is the comparative degree of Good?",
    "options": [
-    "Weaker",
-    "Lower",
-    "Nobler",
-    "Better"
+    "Brighter",
+    "Thinner",
+    "Better",
+    "Lower"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Good — Better — Best.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -4054,11 +4054,11 @@
    "question": "Fill in the blank with the correct preposition: The train is ____ time today.",
    "options": [
     "with",
-    "from",
-    "of",
-    "on"
+    "on",
+    "since",
+    "of"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The correct preposition is 'on'.",
    "topic": "Prepositions",
    "level": 2,
@@ -4083,12 +4083,12 @@
    "id": "general-english-grammar-00272",
    "question": "Choose the word most similar in meaning to Relinquish.",
    "options": [
-    "Skilled",
-    "Mysterious",
-    "Defiant",
-    "Abandon"
+    "Wicked",
+    "Clear",
+    "Abandon",
+    "Superfluous"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Relinquish means Abandon.",
    "topic": "Synonyms",
    "level": 1,
@@ -4098,12 +4098,12 @@
    "id": "general-english-grammar-00273",
    "question": "Choose the word most opposite in meaning to Esoteric.",
    "options": [
-    "Obscure",
-    "Petty",
-    "Permanent",
-    "Familiar"
+    "Significant",
+    "Familiar",
+    "Reckless",
+    "Intensify"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The opposite of Esoteric is Familiar.",
    "topic": "Antonyms",
    "level": 1,
@@ -4113,12 +4113,12 @@
    "id": "general-english-grammar-00274",
    "question": "What is the meaning of the idiom 'Nip in the bud'?",
    "options": [
-    "A person in an uncomfortable situation",
-    "Deliberately and without emotion",
-    "In a great hurry",
-    "Destroy at an early stage"
+    "Noble birth",
+    "Destroy at an early stage",
+    "In a straight line",
+    "Apologise humbly"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "'Nip in the bud' means Destroy at an early stage.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -4128,12 +4128,12 @@
    "id": "general-english-grammar-00275",
    "question": "Choose the one word substitute for: A disease that occurs regularly in a region",
    "options": [
+    "Infallible",
+    "Annuals",
     "Endemic",
-    "Gullible",
-    "Soliloquy",
-    "Acronym"
+    "Philatelist"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A disease that occurs regularly in a region — Endemic.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -4144,9 +4144,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Mathematics",
-    "Noticeable",
-    "Lightning",
-    "Government"
+    "Noticable",
+    "Lightening",
+    "Goverment"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Mathematics.",
@@ -4158,12 +4158,12 @@
    "id": "general-english-grammar-00277",
    "question": "What is the plural of Vertex?",
    "options": [
-    "Lives",
+    "Media",
+    "Courts Martial",
     "Vertices",
-    "Data",
-    "Species"
+    "Leaves"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The plural of Vertex is Vertices.",
    "topic": "Plurals",
    "level": 1,
@@ -4173,12 +4173,12 @@
    "id": "general-english-grammar-00278",
    "question": "What is the feminine form of Widower?",
    "options": [
-    "Vixen",
-    "Stepmother",
     "Widow",
-    "Daughter"
+    "Princess",
+    "Hostess",
+    "Priestess"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The feminine of Widower is Widow.",
    "topic": "Genders",
    "level": 2,
@@ -4188,12 +4188,12 @@
    "id": "general-english-grammar-00279",
    "question": "What is the comparative degree of Brave?",
    "options": [
-    "Thinner",
-    "Finer",
-    "More intelligent",
-    "Braver"
+    "Braver",
+    "Kinder",
+    "Wiser",
+    "Gentler"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Brave — Braver — Bravest.",
    "topic": "Degrees of Comparison",
    "level": 1,
@@ -4203,12 +4203,12 @@
    "id": "general-english-grammar-00280",
    "question": "Fill in the blank with the correct preposition: The old man is hard ____ hearing.",
    "options": [
-    "in",
-    "with",
     "for",
-    "of"
+    "on",
+    "of",
+    "since"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The correct preposition is 'of'.",
    "topic": "Prepositions",
    "level": 2,

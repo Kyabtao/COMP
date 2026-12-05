@@ -61,21 +61,6 @@
   },
   {
    "id": "general-knowledge-00004",
-   "question": "How many players are there in a football team on the field?",
-   "options": [
-    "9",
-    "10",
-    "11",
-    "12"
-   ],
-   "answer": 2,
-   "explanation": "Each football team fields eleven players.",
-   "topic": "Curated",
-   "level": 1,
-   "source": "curated"
-  },
-  {
-   "id": "general-knowledge-00005",
    "question": "Which festival is known as the 'festival of colours'?",
    "options": [
     "Diwali",
@@ -90,7 +75,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00006",
+   "id": "general-knowledge-00005",
    "question": "Which is the fastest land animal?",
    "options": [
     "Lion",
@@ -105,7 +90,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00007",
+   "id": "general-knowledge-00006",
    "question": "What is the currency of the United Kingdom?",
    "options": [
     "Euro",
@@ -120,7 +105,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00008",
+   "id": "general-knowledge-00007",
    "question": "Which is the largest mammal in the world?",
    "options": [
     "Elephant",
@@ -135,7 +120,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00009",
+   "id": "general-knowledge-00008",
    "question": "How many days are there in a leap year?",
    "options": [
     "364",
@@ -150,7 +135,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00010",
+   "id": "general-knowledge-00009",
    "question": "Which is the tallest building in the world?",
    "options": [
     "Shanghai Tower",
@@ -165,7 +150,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00011",
+   "id": "general-knowledge-00010",
    "question": "What is the national sport of Japan?",
    "options": [
     "Judo",
@@ -180,7 +165,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00012",
+   "id": "general-knowledge-00011",
    "question": "Which is the largest flower in the world?",
    "options": [
     "Lotus",
@@ -195,7 +180,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00013",
+   "id": "general-knowledge-00012",
    "question": "Which gas do humans breathe in to survive?",
    "options": [
     "Carbon dioxide",
@@ -210,7 +195,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00014",
+   "id": "general-knowledge-00013",
    "question": "How many minutes are there in a full day?",
    "options": [
     "1200",
@@ -225,7 +210,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00015",
+   "id": "general-knowledge-00014",
    "question": "Which is the largest island in the world?",
    "options": [
     "Borneo",
@@ -240,37 +225,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00016",
-   "question": "Who invented the telephone?",
-   "options": [
-    "Thomas Edison",
-    "Alexander Graham Bell",
-    "Nikola Tesla",
-    "Guglielmo Marconi"
-   ],
-   "answer": 1,
-   "explanation": "Alexander Graham Bell is credited with inventing the telephone.",
-   "topic": "Curated",
-   "level": 2,
-   "source": "curated"
-  },
-  {
-   "id": "general-knowledge-00017",
-   "question": "Which is the national flower of India?",
-   "options": [
-    "Rose",
-    "Lotus",
-    "Sunflower",
-    "Marigold"
-   ],
-   "answer": 1,
-   "explanation": "Lotus is the national flower of India.",
-   "topic": "Curated",
-   "level": 1,
-   "source": "curated"
-  },
-  {
-   "id": "general-knowledge-00018",
+   "id": "general-knowledge-00015",
    "question": "In which sport is the term 'hat-trick' used for three wickets in three balls?",
    "options": [
     "Hockey",
@@ -285,7 +240,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00019",
+   "id": "general-knowledge-00016",
    "question": "Which is the coldest place on Earth?",
    "options": [
     "Siberia",
@@ -300,7 +255,7 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00020",
+   "id": "general-knowledge-00017",
    "question": "How many bones does a newborn baby have approximately?",
    "options": [
     "206",
@@ -315,112 +270,127 @@
    "source": "curated"
   },
   {
-   "id": "general-knowledge-00021",
+   "id": "general-knowledge-00018",
    "question": "What is the capital of Ethiopia?",
    "options": [
-    "Damascus",
-    "Muscat",
-    "Addis Ababa",
-    "Abu Dhabi"
+    "Antananarivo",
+    "Budapest",
+    "Madrid",
+    "Addis Ababa"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Ethiopia is Addis Ababa.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00022",
+   "id": "general-knowledge-00019",
    "question": "On which date is World First Aid Day observed?",
    "options": [
-    "23 March",
+    "19 August",
+    "12 September",
     "second Saturday of September",
-    "10 February",
-    "17 May"
+    "13 November"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World First Aid Day is observed on second Saturday of September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00023",
+   "id": "general-knowledge-00020",
    "question": "Where is the headquarters of World Intellectual Property Organization?",
    "options": [
-    "Brussels",
-    "Kathmandu",
-    "Geneva",
-    "Washington, D.C."
+    "Lyon",
+    "Berlin",
+    "Bengaluru",
+    "Geneva"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Intellectual Property Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00024",
+   "id": "general-knowledge-00021",
    "question": "How many players are there in a Basketball team?",
    "options": [
+    "9",
     "7",
     "1",
-    "5",
-    "9"
+    "5"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A Basketball team has 5 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00025",
-   "question": "Academy Award (Oscar) is associated with which of the following?",
+   "id": "general-knowledge-00022",
+   "question": "FIFA World Cup is associated with which sport?",
    "options": [
-    "Second highest military decoration of India",
-    "Highest military decoration of India",
-    "American award for films",
-    "British award for fiction"
+    "Badminton",
+    "Cricket",
+    "Football",
+    "Tennis"
    ],
    "answer": 2,
+   "explanation": "FIFA World Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00023",
+   "question": "Academy Award (Oscar) is associated with which of the following?",
+   "options": [
+    "Award for progress in spiritual matters",
+    "Indian literary award",
+    "Alternative Nobel Prize",
+    "American award for films"
+   ],
+   "answer": 3,
    "explanation": "Academy Award (Oscar) — American award for films.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00026",
+   "id": "general-knowledge-00024",
    "question": "Who is the author of On the Origin of Species?",
    "options": [
-    "Jawaharlal Nehru",
+    "Charles Dickens",
+    "Salman Rushdie",
     "Charles Darwin",
-    "Vishnu Sharma",
-    "Plato"
+    "Adolf Hitler"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "On the Origin of Species is written by Charles Darwin.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00027",
+   "id": "general-knowledge-00025",
    "question": "First woman to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Junko Tabei",
-    "Karnam Malleswari",
-    "Joshua Slocum",
-    "Chamonix"
+    "Edmund Hillary",
+    "Athens",
+    "Amelia Earhart",
+    "Junko Tabei"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First woman to climb Mount Everest — Junko Tabei.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00028",
+   "id": "general-knowledge-00026",
    "question": "Which is the largest lake in the world?",
    "options": [
     "Jamshedpur",
@@ -435,13 +405,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00029",
-   "question": "Which is the lowest capital city in the world?",
+   "id": "general-knowledge-00027",
+   "question": "Which Indian state is called the Rice Bowl of India?",
    "options": [
-    "Guru Shikhar",
-    "United States of America",
-    "Kibithu",
-    "Baku"
+    "China",
+    "Dhupgarh",
+    "Indira Col",
+    "Andhra Pradesh"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -450,7 +420,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00030",
+   "id": "general-knowledge-00028",
    "question": "In which year was the Bombay Stock Exchange established?",
    "options": [
     "Manila",
@@ -465,28 +435,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00031",
+   "id": "general-knowledge-00029",
    "question": "Which Indian became the youngest world chess champion?",
    "options": [
-    "Sachin Tendulkar",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Varuna Exercise",
     "D. Gukesh",
-    "Chandrayaan-3"
+    "Chandrayaan-1",
+    "2016"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00032",
+   "id": "general-knowledge-00030",
    "question": "What is the capital of Romania?",
    "options": [
-    "Addis Ababa",
-    "Damascus",
+    "Manama",
+    "Male",
     "Bucharest",
-    "Bamako"
+    "Dodoma"
    ],
    "answer": 2,
    "explanation": "The capital of Romania is Bucharest.",
@@ -495,43 +465,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00033",
+   "id": "general-knowledge-00031",
    "question": "On which date is World Refugee Day observed?",
    "options": [
-    "4 October",
-    "20 June",
-    "7 April",
-    "15 October"
+    "8 September",
+    "11 November",
+    "15 September",
+    "20 June"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Refugee Day is observed on 20 June.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00034",
+   "id": "general-knowledge-00032",
    "question": "Where is the headquarters of International Labour Organization?",
    "options": [
+    "Manila",
+    "Bengaluru",
     "Geneva",
-    "New York",
-    "Mumbai",
-    "Shanghai"
+    "Washington, D.C."
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "International Labour Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00035",
+   "id": "general-knowledge-00033",
    "question": "How many players are there in a Handball team?",
    "options": [
     "9",
     "7",
     "6",
-    "4"
+    "2"
    ],
    "answer": 1,
    "explanation": "A Handball team has 7 players.",
@@ -540,58 +510,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00036",
+   "id": "general-knowledge-00034",
    "question": "Indian Premier League is associated with which sport?",
    "options": [
-    "Cricket",
-    "Hockey",
-    "Multi-sport",
-    "Football"
+    "Badminton",
+    "Football",
+    "Table Tennis",
+    "Cricket"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Indian Premier League is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00037",
+   "id": "general-knowledge-00035",
    "question": "Ashoka Chakra is associated with which of the following?",
    "options": [
-    "Indian award in science and technology",
-    "Outstanding performance in Indian sports",
+    "Third highest peacetime gallantry award of India",
+    "Highest peacetime gallantry award of India",
     "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Highest peacetime gallantry award of India"
+    "Award for progress in spiritual matters"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Ashoka Chakra — Highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00038",
+   "id": "general-knowledge-00036",
    "question": "Who is the author of The Interpretation of Dreams?",
    "options": [
+    "Salman Rushdie",
     "Sigmund Freud",
-    "Arundhati Roy",
-    "Rabindranath Tagore",
-    "Maulana Abul Kalam Azad"
+    "Karl Marx",
+    "Jane Austen"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Interpretation of Dreams is written by Sigmund Freud.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00039",
+   "id": "general-knowledge-00037",
    "question": "First country to send a human into space is associated with which of the following?",
    "options": [
+    "Wally Herbert",
     "Neil Armstrong",
-    "Chamonix",
     "Soviet Union",
-    "New Zealand"
+    "Junko Tabei"
    ],
    "answer": 2,
    "explanation": "First country to send a human into space — Soviet Union.",
@@ -600,7 +570,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00040",
+   "id": "general-knowledge-00038",
    "question": "Which Indian city is called the Steel City?",
    "options": [
     "Jamshedpur",
@@ -615,22 +585,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00041",
-   "question": "Which river originates from the Gangotri Glacier?",
+   "id": "general-knowledge-00039",
+   "question": "Which hill station is called the Queen of Hills?",
    "options": [
-    "Brazil",
-    "United States of America",
-    "Kolkata",
-    "Ganga"
+    "Bihar",
+    "Baku",
+    "Mussoorie",
+    "Guru Shikhar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00042",
+   "id": "general-knowledge-00040",
    "question": "How many major banks were nationalised in India in 1969?",
    "options": [
     "Narasimham Committee",
@@ -645,28 +615,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00043",
+   "id": "general-knowledge-00041",
    "question": "In which year was the Swachh Bharat Mission launched?",
    "options": [
-    "2014",
-    "Gaganyaan",
-    "D. Gukesh",
-    "National Dairy Development Programme"
+    "2023",
+    "Manu Bhaker",
+    "Jal Jeevan Mission",
+    "2014"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00044",
+   "id": "general-knowledge-00042",
    "question": "What is the capital of Lesotho?",
    "options": [
     "Maseru",
-    "Jakarta",
-    "Bucharest",
-    "Georgetown"
+    "Baku",
+    "San Marino",
+    "Ouagadougou"
    ],
    "answer": 0,
    "explanation": "The capital of Lesotho is Maseru.",
@@ -675,13 +645,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00045",
+   "id": "general-knowledge-00043",
    "question": "On which date is Doctors' Day (India) observed?",
    "options": [
     "1 July",
-    "31 October",
-    "8 May",
-    "21 May"
+    "30 June",
+    "20 May",
+    "4 February"
    ],
    "answer": 0,
    "explanation": "Doctors' Day (India) is observed on 1 July.",
@@ -690,127 +660,127 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00046",
+   "id": "general-knowledge-00044",
    "question": "Where is the headquarters of International Hockey Federation?",
    "options": [
-    "Cologny",
+    "Brussels",
+    "Bern",
     "Lausanne",
-    "Beijing",
-    "Manila"
+    "Beijing"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "International Hockey Federation is headquartered at Lausanne.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00047",
+   "id": "general-knowledge-00045",
    "question": "How many players are there in a Hockey team?",
    "options": [
-    "7",
+    "2",
+    "1",
     "11",
-    "9",
-    "6"
+    "7"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A Hockey team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00048",
+   "id": "general-knowledge-00046",
    "question": "Merdeka Cup is associated with which sport?",
    "options": [
-    "Cricket",
     "Football",
     "Badminton",
-    "Tennis"
+    "Tennis",
+    "Cricket"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Merdeka Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00049",
+   "id": "general-knowledge-00047",
    "question": "Gandhi Peace Prize is associated with which of the following?",
    "options": [
-    "Lifetime achievement in Indian sports",
-    "Coaching excellence in Indian sports",
-    "Indian award for social work and peace",
-    "Second highest military decoration of India"
+    "Highest literary award of India",
+    "Highest peacetime gallantry award of India",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Indian award for social work and peace"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Gandhi Peace Prize — Indian award for social work and peace.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00050",
+   "id": "general-knowledge-00048",
    "question": "Who is the author of Maila Anchal?",
    "options": [
-    "Phanishwar Nath Renu",
-    "Charles Dickens",
-    "Mahatma Gandhi",
-    "Adolf Hitler"
+    "Jawaharlal Nehru",
+    "Karl Marx",
+    "Sarojini Naidu",
+    "Phanishwar Nath Renu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Maila Anchal is written by Phanishwar Nath Renu.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00051",
+   "id": "general-knowledge-00049",
    "question": "First person to walk on the Moon is associated with which of the following?",
    "options": [
-    "England",
-    "Abhinav Bindra",
-    "Trygve Lie",
-    "Neil Armstrong"
+    "Karnam Malleswari",
+    "Neil Armstrong",
+    "Athens",
+    "New Zealand"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First person to walk on the Moon — Neil Armstrong.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00052",
+   "id": "general-knowledge-00050",
    "question": "Which is the longest mountain range in the world?",
    "options": [
-    "Andes",
     "Amazon",
-    "Punjab",
-    "Volga"
+    "Japan",
+    "Andes",
+    "Arctic Ocean"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00053",
-   "question": "Which is the least populous state of India?",
+   "id": "general-knowledge-00051",
+   "question": "Which is the lowest capital city in the world?",
    "options": [
-    "Udaipur",
-    "Asia",
-    "Sikkim",
-    "Bhutan"
+    "Panama Canal",
+    "Baku",
+    "Strait of Malacca",
+    "India"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00054",
+   "id": "general-knowledge-00052",
    "question": "What is the minimum percentage of deposits banks must keep in liquid assets?",
    "options": [
     "Lorenz curve",
@@ -825,73 +795,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00055",
+   "id": "general-knowledge-00053",
    "question": "What is the Indian Regional Navigation Satellite System called?",
    "options": [
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Kerala",
+    "INS Arihant",
     "NavIC",
-    "Jal Jeevan Mission"
+    "Chandrayaan-3",
+    "Ujjwala Plus"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00056",
+   "id": "general-knowledge-00054",
    "question": "What is the capital of Uruguay?",
    "options": [
-    "Pyongyang",
-    "Djibouti",
+    "Kathmandu",
     "Montevideo",
-    "Maseru"
+    "Manila",
+    "Nicosia"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Uruguay is Montevideo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00057",
+   "id": "general-knowledge-00055",
    "question": "On which date is International Asteroid Day observed?",
    "options": [
-    "24 January",
     "30 June",
-    "8 March",
-    "25 January"
+    "first Monday of October",
+    "10 October",
+    "10 January"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "International Asteroid Day is observed on 30 June.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00058",
+   "id": "general-knowledge-00056",
    "question": "Where is the headquarters of European Space Agency?",
    "options": [
+    "Beijing",
     "Paris",
-    "Lausanne",
-    "Berlin",
-    "Vienna"
+    "Rome",
+    "Geneva"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "European Space Agency is headquartered at Paris.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00059",
+   "id": "general-knowledge-00057",
    "question": "How many players are there in a Ice hockey team?",
    "options": [
     "6",
-    "11",
-    "8",
-    "7"
+    "9",
+    "7",
+    "8"
    ],
    "answer": 0,
    "explanation": "A Ice hockey team has 6 players.",
@@ -900,43 +870,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00060",
+   "id": "general-knowledge-00058",
    "question": "Aga Khan Cup is associated with which sport?",
    "options": [
-    "Cricket",
-    "Hockey",
+    "Tennis",
+    "Badminton",
     "Football",
-    "Badminton"
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Aga Khan Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00061",
+   "id": "general-knowledge-00059",
    "question": "Indira Gandhi Prize is associated with which of the following?",
    "options": [
-    "Alternative Nobel Prize",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Indian literary award",
-    "Indian award for peace, disarmament and development"
+    "Indian award for peace, disarmament and development",
+    "Outstanding performance in Indian sports",
+    "Indian award in science and technology",
+    "American award for music"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Indira Gandhi Prize — Indian award for peace, disarmament and development.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00062",
+   "id": "general-knowledge-00060",
    "question": "Who is the author of Oliver Twist?",
    "options": [
-    "Adam Smith",
+    "Maulana Abul Kalam Azad",
     "Charles Dickens",
-    "Homer",
-    "Rabindranath Tagore"
+    "A. P. J. Abdul Kalam",
+    "Jawaharlal Nehru"
    ],
    "answer": 1,
    "explanation": "Oliver Twist is written by Charles Dickens.",
@@ -945,52 +915,52 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00063",
+   "id": "general-knowledge-00061",
    "question": "First woman Prime Minister in the world is associated with which of the following?",
    "options": [
-    "Soviet Union",
+    "New Zealand",
+    "Rabindranath Tagore",
     "Sirimavo Bandaranaike",
-    "Trygve Lie",
-    "United States of America"
+    "Karnam Malleswari"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First woman Prime Minister in the world — Sirimavo Bandaranaike.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00064",
+   "id": "general-knowledge-00062",
    "question": "Which is the longest river in the world?",
    "options": [
-    "Nile",
-    "South China Sea",
-    "Majuli",
-    "Arunachal Pradesh"
+    "Rajasthan",
+    "Suez Canal",
+    "Lake Baikal",
+    "Nile"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00065",
-   "question": "Which line divides the Earth into the Northern and Southern Hemispheres?",
+   "id": "general-knowledge-00063",
+   "question": "Which lake is known as the Skeleton Lake?",
    "options": [
-    "Uttar Pradesh",
-    "Equator",
-    "Strait of Malacca",
-    "Vatican City"
+    "Cholamu Lake",
+    "Madurai",
+    "Roopkund Lake",
+    "Kerala"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00066",
+   "id": "general-knowledge-00064",
    "question": "Which is the central bank of the United States?",
    "options": [
     "Federal Reserve",
@@ -1005,148 +975,148 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00067",
+   "id": "general-knowledge-00065",
    "question": "Which mission will carry Indian astronauts to space?",
    "options": [
-    "Manushi Chhillar",
-    "Aditya-L1",
+    "Sikkim",
     "Gaganyaan",
-    "World Happiness Report"
+    "Mirabai Chanu",
+    "United States of America"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00068",
+   "id": "general-knowledge-00066",
    "question": "What is the capital of Malta?",
    "options": [
-    "Valletta",
-    "Sucre",
-    "Yaounde",
-    "Copenhagen"
+    "New Delhi",
+    "N'Djamena",
+    "Bishkek",
+    "Valletta"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Malta is Valletta.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00069",
+   "id": "general-knowledge-00067",
    "question": "On which date is World Computer Security Day observed?",
    "options": [
+    "30 April",
     "30 November",
-    "24 October",
-    "2 October",
+    "11 October",
     "8 September"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World Computer Security Day is observed on 30 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00070",
+   "id": "general-knowledge-00068",
    "question": "Where is the headquarters of Comprehensive Nuclear-Test-Ban Treaty Organization?",
    "options": [
+    "Bengaluru",
     "Vienna",
-    "Gland",
-    "Geneva",
-    "Beijing"
+    "Washington, D.C.",
+    "Dubai"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Comprehensive Nuclear-Test-Ban Treaty Organization is headquartered at Vienna.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00071",
+   "id": "general-knowledge-00069",
    "question": "How many players are there in a Kabaddi team?",
    "options": [
+    "2",
+    "11",
     "7",
-    "6",
-    "8",
-    "1"
+    "4"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A Kabaddi team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00072",
+   "id": "general-knowledge-00070",
    "question": "Beighton Cup is associated with which sport?",
    "options": [
-    "Football",
-    "Table Tennis",
     "Hockey",
-    "Tennis"
+    "Tennis",
+    "Cricket",
+    "Football"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Beighton Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00073",
+   "id": "general-knowledge-00071",
    "question": "Borlaug Award is associated with which of the following?",
    "options": [
-    "Outstanding performance in Indian sports",
+    "Indian literary award",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
     "Indian award in agricultural science",
-    "Second highest military decoration of India",
-    "Alternative Nobel Prize"
+    "Performing arts award of India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Borlaug Award — Indian award in agricultural science.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00074",
+   "id": "general-knowledge-00072",
    "question": "Who is the author of The Communist Manifesto?",
    "options": [
-    "Mary Kom",
-    "Nelson Mandela",
-    "Phanishwar Nath Renu",
-    "Karl Marx and Friedrich Engels"
+    "Karl Marx and Friedrich Engels",
+    "Maxim Gorky",
+    "Homer",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Communist Manifesto is written by Karl Marx and Friedrich Engels.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00075",
+   "id": "general-knowledge-00073",
    "question": "First person to run a mile in under four minutes is associated with which of the following?",
    "options": [
-    "Neil Armstrong",
-    "Sirimavo Bandaranaike",
+    "Greece",
     "Roger Bannister",
-    "Rabindranath Tagore"
+    "Junko Tabei",
+    "Marie Curie"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First person to run a mile in under four minutes — Roger Bannister.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00076",
+   "id": "general-knowledge-00074",
    "question": "Which is the highest mountain peak in Africa?",
    "options": [
     "Mount Kilimanjaro",
-    "Bhutan",
-    "Russia",
-    "Indonesia"
+    "Chilika Lake",
+    "Lake Superior",
+    "Andhra Pradesh"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -1155,13 +1125,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00077",
-   "question": "Which Indian state shares borders with the maximum number of states?",
+   "id": "general-knowledge-00075",
+   "question": "Which river flows through the largest rainforest of the world?",
    "options": [
-    "Asia",
-    "Uttar Pradesh",
-    "Kalahari Desert",
-    "Mississippi"
+    "India",
+    "Amazon",
+    "Kerala",
+    "Thanjavur"
    ],
    "answer": 1,
    "explanation": "Geography fact.",
@@ -1170,7 +1140,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00078",
+   "id": "general-knowledge-00076",
    "question": "What is a tax that takes a larger share of income from the poor called?",
    "options": [
     "Pradhan Mantri Jan Dhan Yojana",
@@ -1185,73 +1155,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00079",
+   "id": "general-knowledge-00077",
    "question": "Which campaign was launched to make India self-reliant during COVID-19?",
    "options": [
-    "Unified Lending Interface",
-    "Vande Bharat Express",
     "Atmanirbhar Bharat Abhiyan",
-    "2021"
+    "2021",
+    "Marathi",
+    "Sukanya Samriddhi Yojana"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00080",
+   "id": "general-knowledge-00078",
    "question": "What is the capital of Germany?",
    "options": [
-    "Monaco",
     "Berlin",
-    "Antananarivo",
-    "Kuala Lumpur"
+    "Reykjavik",
+    "Tokyo",
+    "Tunis"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Germany is Berlin.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00081",
+   "id": "general-knowledge-00079",
    "question": "On which date is International Migrants Day observed?",
    "options": [
-    "20 October",
-    "10 February",
     "18 December",
-    "21 June"
+    "1 December",
+    "24 October",
+    "26 July"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "International Migrants Day is observed on 18 December.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00082",
+   "id": "general-knowledge-00080",
    "question": "Where is the headquarters of Transparency International?",
    "options": [
-    "New York",
+    "Paris",
+    "Brussels",
     "Berlin",
-    "Rome",
-    "Washington, D.C."
+    "Geneva"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Transparency International is headquartered at Berlin.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00083",
+   "id": "general-knowledge-00081",
    "question": "How many players are there in a Rugby union team?",
    "options": [
     "15",
-    "6",
-    "4",
-    "7"
+    "7",
+    "9",
+    "4"
    ],
    "answer": 0,
    "explanation": "A Rugby union team has 15 players.",
@@ -1260,28 +1230,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00084",
+   "id": "general-knowledge-00082",
    "question": "Davis Cup is associated with which sport?",
    "options": [
-    "Badminton",
-    "Golf",
     "Tennis",
+    "Football",
+    "Table Tennis",
     "Cricket"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Davis Cup is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00085",
+   "id": "general-knowledge-00083",
    "question": "National Bravery Award is associated with which of the following?",
    "options": [
-    "Indian award in agricultural science",
+    "Indian award in science and technology",
     "Award for brave children in India",
-    "Highest peacetime gallantry award of India",
-    "British award for fiction"
+    "American award for music",
+    "Outstanding performance in Indian sports"
    ],
    "answer": 1,
    "explanation": "National Bravery Award — Award for brave children in India.",
@@ -1290,27 +1260,27 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00086",
+   "id": "general-knowledge-00084",
    "question": "Who is the author of Gitanjali: Rabindranath Tagore's Nobel work?",
    "options": [
-    "Plato",
-    "Shrilal Shukla",
-    "Paramahansa Yogananda",
-    "Rabindranath Tagore"
+    "Rabindranath Tagore",
+    "Kalidasa",
+    "Mahatma Gandhi",
+    "Vishnu Sharma"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Gitanjali: Rabindranath Tagore's Nobel work is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00087",
+   "id": "general-knowledge-00085",
    "question": "First woman to fly solo across the Atlantic is associated with which of the following?",
    "options": [
-    "Abhinav Bindra",
+    "Greece",
     "Marie Curie",
-    "Karnam Malleswari",
+    "Rabindranath Tagore",
     "Amelia Earhart"
    ],
    "answer": 3,
@@ -1320,28 +1290,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00088",
+   "id": "general-knowledge-00086",
    "question": "Which is the highest mountain peak in the world?",
    "options": [
     "Pacific Ocean",
-    "Kerala",
     "Mount Everest",
-    "Sundarbans Delta"
+    "Switzerland",
+    "Bangladesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00089",
-   "question": "Which lake is the largest freshwater lake in India?",
+   "id": "general-knowledge-00087",
+   "question": "What is the angular distance of a place east or west of the Prime Meridian called?",
    "options": [
-    "Seven",
-    "Wular Lake",
-    "Kalahari Desert",
-    "Nagpur"
+    "Sadbhawna Shikhar",
+    "Longitude",
+    "China",
+    "Russia"
    ],
    "answer": 1,
    "explanation": "Geography fact.",
@@ -1350,7 +1320,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00090",
+   "id": "general-knowledge-00088",
    "question": "What is the fiscal deficit minus interest payments called?",
    "options": [
     "Per capita income",
@@ -1365,58 +1335,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00091",
+   "id": "general-knowledge-00089",
    "question": "Which is the fastest train in India?",
    "options": [
-    "Ayushman Bharat",
-    "Manu Bhaker",
-    "Major economies of the world",
-    "Vande Bharat Express"
+    "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+    "Vande Bharat Express",
+    "World Bank",
+    "Major economies of the world"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00092",
+   "id": "general-knowledge-00090",
    "question": "What is the capital of Benin?",
    "options": [
-    "Ulaanbaatar",
-    "Male",
-    "Ljubljana",
-    "Porto-Novo"
+    "Porto-Novo",
+    "Banjul",
+    "Brussels",
+    "Thimphu"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Benin is Porto-Novo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00093",
+   "id": "general-knowledge-00091",
    "question": "On which date is International Day of Peace observed?",
    "options": [
-    "11 December",
-    "21 September",
-    "5 September",
-    "1 May"
+    "16 October",
+    "22 April",
+    "9 August",
+    "21 September"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "International Day of Peace is observed on 21 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00094",
+   "id": "general-knowledge-00092",
    "question": "Where is the headquarters of International Maritime Organization?",
    "options": [
-    "Geneva",
+    "Lyon",
     "London",
-    "Montreal",
-    "Manila"
+    "Vienna",
+    "Jakarta"
    ],
    "answer": 1,
    "explanation": "International Maritime Organization is headquartered at London.",
@@ -1425,87 +1395,87 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00095",
+   "id": "general-knowledge-00093",
    "question": "How many players are there in a Baseball team?",
    "options": [
-    "15",
-    "7",
     "9",
-    "1"
+    "6",
+    "4",
+    "7"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A Baseball team has 9 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00096",
+   "id": "general-knowledge-00094",
    "question": "Ryder Cup is associated with which sport?",
    "options": [
+    "Hockey",
+    "Cricket",
     "Golf",
-    "Table Tennis",
-    "Football",
-    "Hockey"
+    "Football"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ryder Cup is associated with Golf.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00097",
+   "id": "general-knowledge-00095",
    "question": "Dada Saheb Phalke Award is associated with which of the following?",
    "options": [
+    "Third highest civilian award of India",
     "Highest award in Indian cinema",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "American award for music",
-    "Indian literary award"
+    "Award for brave children in India",
+    "Highest sporting honour of India"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dada Saheb Phalke Award — Highest award in Indian cinema.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00098",
+   "id": "general-knowledge-00096",
    "question": "Who is the author of Mein Kampf?",
    "options": [
-    "Jawaharlal Nehru",
-    "Sachin Tendulkar",
-    "Homer",
-    "Adolf Hitler"
+    "Salman Rushdie",
+    "Mahatma Gandhi",
+    "Adolf Hitler",
+    "William Shakespeare"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Mein Kampf is written by Adolf Hitler.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00099",
+   "id": "general-knowledge-00097",
    "question": "First woman to win an Olympic gold in wrestling for India is associated with which of the following?",
    "options": [
-    "United States of America",
-    "Joshua Slocum",
+    "Rabindranath Tagore",
     "Junko Tabei",
-    "Karnam Malleswari"
+    "Karnam Malleswari",
+    "Neil Armstrong"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First woman to win an Olympic gold in wrestling for India — Karnam Malleswari.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00100",
+   "id": "general-knowledge-00098",
    "question": "Which is the longest river in Africa?",
    "options": [
-    "Vatican City",
-    "Mauna Loa",
-    "Tibet",
+    "Lake Baikal",
+    "Gulf of Mexico",
+    "Antarctic Desert",
     "Nile"
    ],
    "answer": 3,
@@ -1515,22 +1485,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00101",
-   "question": "Which is the deepest port in India?",
+   "id": "general-knowledge-00099",
+   "question": "Which canal is in Egypt?",
    "options": [
-    "Sambhar Lake",
-    "China",
-    "Visakhapatnam Port",
-    "Nepal"
+    "Suez Canal",
+    "Bhopal",
+    "United States of America",
+    "Mumbai Port"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00102",
+   "id": "general-knowledge-00100",
    "question": "Which index represents the Bombay Stock Exchange?",
    "options": [
     "An area with special economic regulations to promote exports",
@@ -1545,172 +1515,172 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00103",
+   "id": "general-knowledge-00101",
    "question": "Which scheme is a small savings scheme for the girl child?",
    "options": [
-    "Indra Exercise",
     "Sukanya Samriddhi Yojana",
-    "Bharat Ratna",
-    "India Meteorological Department"
+    "Pradhan Mantri Matru Vandana Yojana",
+    "Bhavishya",
+    "Vulture Conservation Action Plan"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00104",
+   "id": "general-knowledge-00102",
    "question": "What is the capital of Mali?",
    "options": [
-    "Kuwait City",
+    "Oslo",
+    "Podgorica",
     "Bamako",
-    "Yamoussoukro",
-    "Tehran"
+    "Kyiv"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Mali is Bamako.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00105",
+   "id": "general-knowledge-00103",
    "question": "On which date is World Population Day observed?",
    "options": [
-    "14 December",
-    "5 September",
-    "third Thursday of November",
-    "11 July"
+    "1 June",
+    "26 November",
+    "11 July",
+    "1 December"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Population Day is observed on 11 July.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00106",
+   "id": "general-knowledge-00104",
    "question": "Where is the headquarters of Asian Development Bank?",
    "options": [
-    "Geneva",
-    "Paris",
-    "Nairobi",
-    "Manila"
+    "Manila",
+    "The Hague",
+    "Beijing",
+    "Rome"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Asian Development Bank is headquartered at Manila.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00107",
+   "id": "general-knowledge-00105",
    "question": "How many players are there in a Rugby sevens team?",
    "options": [
-    "1",
-    "15",
     "8",
-    "7"
+    "7",
+    "11",
+    "6"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A Rugby sevens team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00108",
+   "id": "general-knowledge-00106",
    "question": "UEFA Champions League is associated with which sport?",
    "options": [
-    "Badminton",
     "Cricket",
+    "Football",
     "Hockey",
-    "Football"
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "UEFA Champions League is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00109",
+   "id": "general-knowledge-00107",
    "question": "Templeton Prize is associated with which of the following?",
    "options": [
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Second highest civilian award of India",
     "Award for progress in spiritual matters",
-    "Second highest peacetime gallantry award of India",
-    "Indian award for research",
-    "Highest peacetime gallantry award of India"
+    "Third highest peacetime gallantry award of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Templeton Prize — Award for progress in spiritual matters.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00110",
+   "id": "general-knowledge-00108",
    "question": "Who is the author of Long Walk to Freedom?",
    "options": [
-    "Sigmund Freud",
-    "Adolf Hitler",
+    "Nelson Mandela",
     "Rabindranath Tagore",
-    "Nelson Mandela"
+    "Jawaharlal Nehru",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Long Walk to Freedom is written by Nelson Mandela.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00111",
+   "id": "general-knowledge-00109",
    "question": "First country to launch a satellite is associated with which of the following?",
    "options": [
-    "New Zealand",
+    "Junko Tabei",
     "Roger Bannister",
-    "Soviet Union",
-    "Trygve Lie"
+    "Abhinav Bindra",
+    "Soviet Union"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First country to launch a satellite — Soviet Union.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00112",
+   "id": "general-knowledge-00110",
    "question": "Which is the largest sea in the world?",
    "options": [
-    "Maharashtra",
+    "West Bengal",
+    "Bering Strait",
     "South China Sea",
-    "Ethiopia",
-    "Equator"
+    "Bangladesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00113",
-   "question": "Which waterfall is on the Sharavati river?",
+   "id": "general-knowledge-00111",
+   "question": "Which continent is known as the Frozen Continent?",
    "options": [
-    "Canada",
-    "Jog Falls",
-    "Madurai",
-    "Tropic of Capricorn"
+    "Antarctica",
+    "Madhya Pradesh",
+    "Brazil",
+    "United States of America"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00114",
+   "id": "general-knowledge-00112",
    "question": "Which tax is levied on the import of goods?",
    "options": [
     "28 per cent",
@@ -1725,28 +1695,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00115",
+   "id": "general-knowledge-00113",
    "question": "Which Indian state has the largest number of tiger reserves?",
    "options": [
-    "D. Gukesh",
-    "2000",
-    "Madhya Pradesh",
-    "National Dairy Development Programme"
+    "Jal Jeevan Mission",
+    "Mumbai",
+    "China",
+    "Madhya Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00116",
+   "id": "general-knowledge-00114",
    "question": "What is the capital of Iran?",
    "options": [
     "Tehran",
-    "Moscow",
-    "Nicosia",
-    "Amman"
+    "Paris",
+    "Honiara",
+    "Panama City"
    ],
    "answer": 0,
    "explanation": "The capital of Iran is Tehran.",
@@ -1755,12 +1725,12 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00117",
+   "id": "general-knowledge-00115",
    "question": "On which date is National Energy Conservation Day (India) observed?",
    "options": [
-    "30 June",
-    "11 November",
-    "4 October",
+    "third Thursday of November",
+    "18 April",
+    "23 March",
     "14 December"
    ],
    "answer": 3,
@@ -1770,13 +1740,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00118",
+   "id": "general-knowledge-00116",
    "question": "Where is the headquarters of World Meteorological Organization?",
    "options": [
     "The Hague",
-    "Shanghai",
+    "Manila",
     "Geneva",
-    "Berlin"
+    "Brussels"
    ],
    "answer": 2,
    "explanation": "World Meteorological Organization is headquartered at Geneva.",
@@ -1785,58 +1755,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00119",
+   "id": "general-knowledge-00117",
    "question": "How many players are there in a Volleyball team?",
    "options": [
-    "4",
-    "6",
-    "7",
-    "8"
+    "8",
+    "11",
+    "1",
+    "6"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A Volleyball team has 6 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00120",
+   "id": "general-knowledge-00118",
    "question": "Durand Cup is associated with which sport?",
    "options": [
     "Cricket",
-    "Tennis",
-    "Badminton",
-    "Football"
+    "Hockey",
+    "Football",
+    "Badminton"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Durand Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00121",
+   "id": "general-knowledge-00119",
    "question": "Sahitya Akademi Award is associated with which of the following?",
    "options": [
+    "Indian award in agricultural science",
+    "American award for films",
     "Literary award for Indian languages",
-    "Award for brave children in India",
-    "Alternative Nobel Prize",
-    "UNESCO award for popularisation of science"
+    "Indian literary award"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sahitya Akademi Award — Literary award for Indian languages.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00122",
+   "id": "general-knowledge-00120",
    "question": "Who is the author of Gitanjali (Song Offerings)?",
    "options": [
     "Rabindranath Tagore",
-    "Salman Rushdie",
-    "John Milton",
-    "A. P. J. Abdul Kalam"
+    "Charles Dickens",
+    "Sigmund Freud",
+    "Jonathan Swift"
    ],
    "answer": 0,
    "explanation": "Gitanjali (Song Offerings) is written by Rabindranath Tagore.",
@@ -1845,13 +1815,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00123",
+   "id": "general-knowledge-00121",
    "question": "First Indian woman to win an Olympic medal is associated with which of the following?",
    "options": [
     "Karnam Malleswari",
-    "England",
-    "Yuri Gagarin",
-    "Roger Bannister"
+    "Joshua Slocum",
+    "Soviet Union",
+    "United States of America"
    ],
    "answer": 0,
    "explanation": "First Indian woman to win an Olympic medal — Karnam Malleswari.",
@@ -1860,37 +1830,37 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00124",
+   "id": "general-knowledge-00122",
    "question": "Which is the longest river in India?",
    "options": [
-    "Sundarbans",
+    "Ganga",
     "Indonesia",
-    "Netherlands",
-    "Ganga"
+    "Antarctic Desert",
+    "Amazon"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00125",
-   "question": "Which country is made up of more than 17,000 islands?",
+   "id": "general-knowledge-00123",
+   "question": "Which is the busiest port in India?",
    "options": [
-    "Indonesia",
-    "Brazil",
     "Russia",
-    "Ganga"
+    "Jawaharlal Nehru Port",
+    "Antarctic Desert",
+    "Maharashtra"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00126",
+   "id": "general-knowledge-00124",
    "question": "Which sector contributes the largest share to India's GDP?",
    "options": [
     "Prime lending rate",
@@ -1905,58 +1875,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00127",
+   "id": "general-knowledge-00125",
    "question": "Which country hosted the FIFA World Cup 2022?",
    "options": [
-    "2021",
-    "Corruption Perceptions Index",
-    "International Solar Alliance",
-    "Qatar"
+    "Qatar",
+    "CoWIN",
+    "G20 Summit",
+    "INS Vikrant"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00128",
+   "id": "general-knowledge-00126",
    "question": "What is the capital of Somalia?",
    "options": [
+    "Gaborone",
     "Mogadishu",
-    "Kampala",
-    "Skopje",
-    "Bucharest"
+    "Cairo",
+    "Moscow"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Somalia is Mogadishu.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00129",
+   "id": "general-knowledge-00127",
    "question": "On which date is World Diabetes Day observed?",
    "options": [
-    "11 December",
-    "14 December",
-    "9 October",
-    "14 November"
+    "14 November",
+    "30 June",
+    "8 March",
+    "11 November"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Diabetes Day is observed on 14 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00130",
+   "id": "general-knowledge-00128",
    "question": "Where is the headquarters of International Court of Justice?",
    "options": [
     "The Hague",
-    "Washington, D.C.",
-    "London",
-    "Geneva"
+    "Jakarta",
+    "Geneva",
+    "Paris"
    ],
    "answer": 0,
    "explanation": "International Court of Justice is headquartered at The Hague.",
@@ -1965,88 +1935,88 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00131",
+   "id": "general-knowledge-00129",
    "question": "How many players are there in a Cricket team?",
    "options": [
+    "4",
     "11",
-    "6",
     "5",
-    "9"
+    "8"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A Cricket team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00132",
+   "id": "general-knowledge-00130",
    "question": "Duleep Trophy is associated with which sport?",
    "options": [
-    "Tennis",
-    "Football",
-    "Hockey",
-    "Cricket"
+    "Table Tennis",
+    "Badminton",
+    "Cricket",
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Duleep Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00133",
+   "id": "general-knowledge-00131",
    "question": "Shaurya Chakra is associated with which of the following?",
    "options": [
-    "Indian award for peace, disarmament and development",
+    "Third highest military decoration of India",
+    "Award for progress in spiritual matters",
     "Third highest peacetime gallantry award of India",
-    "Award for brave children in India",
-    "Outstanding performance in Indian sports"
+    "Indian award for research"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Shaurya Chakra — Third highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00134",
+   "id": "general-knowledge-00132",
    "question": "Who is the author of War and Peace?",
    "options": [
-    "Helen Keller",
-    "Ved Vyasa",
     "Leo Tolstoy",
-    "Homer"
+    "Jane Austen",
+    "Rabindranath Tagore",
+    "Valmiki"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "War and Peace is written by Leo Tolstoy.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00135",
+   "id": "general-knowledge-00133",
    "question": "First woman to win a Nobel Prize is associated with which of the following?",
    "options": [
-    "Roald Amundsen",
+    "Karnam Malleswari",
+    "Yuri Gagarin",
     "Marie Curie",
-    "Amelia Earhart",
-    "Junko Tabei"
+    "Edmund Hillary"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First woman to win a Nobel Prize — Marie Curie.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00136",
+   "id": "general-knowledge-00134",
    "question": "Which country is called the Roof of the World?",
    "options": [
-    "Majuli",
     "Tibetan Plateau",
+    "Russia",
     "Tibet",
-    "Jaipur"
+    "Greenland"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -2055,22 +2025,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00137",
-   "question": "Which is the largest lake in Africa?",
+   "id": "general-knowledge-00135",
+   "question": "Which country is known as the Land of the Midnight Sun?",
    "options": [
-    "Marina Beach",
-    "Kanyakumari",
-    "Brazil",
-    "Lake Victoria"
+    "Norway",
+    "Antarctic Desert",
+    "Longitude",
+    "Chile"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00138",
+   "id": "general-knowledge-00136",
    "question": "In which year was the Asian Development Bank established?",
    "options": [
     "Microeconomics",
@@ -2085,43 +2055,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00139",
+   "id": "general-knowledge-00137",
    "question": "Which Indian state has the largest number of Ramsar wetlands?",
    "options": [
-    "2016",
-    "Tamil Nadu",
-    "Pradhan Mantri Awas Yojana",
-    "The Elephant Whisperers"
+    "Vande Bharat Express",
+    "Sukanya Samriddhi Yojana",
+    "Hand-in-Hand Exercise",
+    "Tamil Nadu"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00140",
+   "id": "general-knowledge-00138",
    "question": "What is the capital of Cuba?",
    "options": [
-    "Kyiv",
+    "Beijing",
+    "Abu Dhabi",
     "Havana",
-    "Ouagadougou",
-    "Kinshasa"
+    "Stockholm"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Cuba is Havana.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00141",
+   "id": "general-knowledge-00139",
    "question": "On which date is World Nature Conservation Day observed?",
    "options": [
-    "8 June",
+    "7 April",
     "28 July",
-    "17 November",
-    "3 March"
+    "22 December",
+    "first Monday of October"
    ],
    "answer": 1,
    "explanation": "World Nature Conservation Day is observed on 28 July.",
@@ -2130,13 +2100,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00142",
+   "id": "general-knowledge-00140",
    "question": "Where is the headquarters of UNICEF?",
    "options": [
-    "Zurich",
-    "Bern",
+    "Brussels",
+    "Kathmandu",
     "New York",
-    "London"
+    "Vienna"
    ],
    "answer": 2,
    "explanation": "UNICEF is headquartered at New York.",
@@ -2145,112 +2115,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00143",
+   "id": "general-knowledge-00141",
    "question": "How many players are there in a Polo team?",
    "options": [
-    "4",
-    "5",
     "9",
-    "11"
+    "1",
+    "2",
+    "4"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A Polo team has 4 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00144",
+   "id": "general-knowledge-00142",
    "question": "Australian Open is associated with which sport?",
    "options": [
-    "Football",
     "Tennis",
+    "Football",
     "Badminton",
-    "Cricket"
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Australian Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00145",
+   "id": "general-knowledge-00143",
    "question": "Sangeet Natak Akademi Award is associated with which of the following?",
    "options": [
-    "Indian award for research",
+    "Award for progress in spiritual matters",
+    "Third highest military decoration of India",
     "Performing arts award of India",
-    "Alternative Nobel Prize",
-    "Indian literary award"
+    "UNESCO award for popularisation of science"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sangeet Natak Akademi Award — Performing arts award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00146",
+   "id": "general-knowledge-00144",
    "question": "Who is the author of Raag Darbari?",
    "options": [
+    "Charles Darwin",
+    "Sarojini Naidu",
     "Shrilal Shukla",
-    "Maulana Abul Kalam Azad",
-    "William Shakespeare",
-    "Dante Alighieri"
+    "Munshi Premchand"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Raag Darbari is written by Shrilal Shukla.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00147",
+   "id": "general-knowledge-00145",
    "question": "First Cricket World Cup was held in is associated with which of the following?",
    "options": [
-    "England",
-    "Neil Armstrong",
-    "Roald Amundsen",
-    "Trygve Lie"
+    "Karnam Malleswari",
+    "Roger Bannister",
+    "Rabindranath Tagore",
+    "England"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Cricket World Cup was held in — England.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00148",
+   "id": "general-knowledge-00146",
    "question": "Which is the busiest ocean strait in the world?",
    "options": [
-    "Asia",
-    "Strait of Malacca",
-    "Varanasi",
-    "Rajasthan"
+    "Jodhpur",
+    "La Paz",
+    "Panama Canal",
+    "Strait of Malacca"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00149",
-   "question": "Which is the largest freshwater lake in the world by area?",
+   "id": "general-knowledge-00147",
+   "question": "Which country is the largest consumer of crude oil?",
    "options": [
-    "Russia",
-    "Jamshedpur",
-    "Belgium",
-    "Lake Superior"
+    "Jordan",
+    "Venezuela",
+    "United States of America",
+    "Russia"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00150",
+   "id": "general-knowledge-00148",
    "question": "What is the minimum number of persons required to start a cooperative bank?",
    "options": [
     "Ten",
@@ -2265,88 +2235,88 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00151",
+   "id": "general-knowledge-00149",
    "question": "Which is the largest airport in India by area?",
    "options": [
-    "Namami Gange",
-    "Quad Leaders' Summit",
-    "Digital India",
-    "Indira Gandhi International Airport"
+    "Indira Gandhi International Airport",
+    "Yudh Abhyas",
+    "Indra Exercise",
+    "2016"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00152",
+   "id": "general-knowledge-00150",
    "question": "What is the capital of Ghana?",
    "options": [
-    "Brazzaville",
-    "Dhaka",
-    "Accra",
-    "Kampala"
+    "Luanda",
+    "Havana",
+    "Bishkek",
+    "Accra"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Ghana is Accra.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00153",
+   "id": "general-knowledge-00151",
    "question": "On which date is National Technology Day (India) observed?",
    "options": [
-    "7 April",
+    "15 September",
+    "18 December",
     "11 May",
-    "31 October",
-    "21 June"
+    "fourth Sunday of September"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "National Technology Day (India) is observed on 11 May.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00154",
+   "id": "general-knowledge-00152",
    "question": "Where is the headquarters of International Committee of the Red Cross?",
    "options": [
-    "Geneva",
-    "Gland",
-    "Lausanne",
-    "Beijing"
+    "Beijing",
+    "Montreal",
+    "Berlin",
+    "Geneva"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "International Committee of the Red Cross is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00155",
+   "id": "general-knowledge-00153",
    "question": "How many players are there in a Throwball team?",
    "options": [
-    "7",
-    "2",
-    "8",
-    "15"
+    "11",
+    "6",
+    "15",
+    "7"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A Throwball team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00156",
+   "id": "general-knowledge-00154",
    "question": "Champions Trophy (Cricket) is associated with which sport?",
    "options": [
     "Cricket",
-    "Football",
-    "Table Tennis",
-    "Tennis"
+    "Hockey",
+    "Tennis",
+    "Multi-sport"
    ],
    "answer": 0,
    "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
@@ -2355,13 +2325,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00157",
+   "id": "general-knowledge-00155",
    "question": "Bharat Ratna is associated with which of the following?",
    "options": [
     "Highest civilian award of India",
-    "Indian award in agricultural science",
-    "Coaching excellence in Indian sports",
-    "Highest sporting honour of India"
+    "Highest military decoration of India",
+    "Award for progress in spiritual matters",
+    "Indian award in agricultural science"
    ],
    "answer": 0,
    "explanation": "Bharat Ratna — Highest civilian award of India.",
@@ -2370,67 +2340,67 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00158",
+   "id": "general-knowledge-00156",
    "question": "Who is the author of The Wealth of Nations?",
    "options": [
-    "Kalidasa",
     "Adam Smith",
-    "Milkha Singh",
-    "Rudyard Kipling"
+    "Adolf Hitler",
+    "Kalidasa",
+    "Rabindranath Tagore"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Wealth of Nations is written by Adam Smith.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00159",
+   "id": "general-knowledge-00157",
    "question": "First woman in space is associated with which of the following?",
    "options": [
-    "Greece",
-    "Abhinav Bindra",
+    "Roger Bannister",
     "Valentina Tereshkova",
-    "Joshua Slocum"
+    "Rabindranath Tagore",
+    "Uruguay"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First woman in space — Valentina Tereshkova.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00160",
+   "id": "general-knowledge-00158",
    "question": "Which Indian city is called the Electronic City of India?",
    "options": [
-    "Finland",
-    "Angel Falls",
     "Bengaluru",
-    "Jamshedpur"
+    "Tibetan Plateau",
+    "Bhutan",
+    "Lake Titicaca"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00161",
-   "question": "Which lake is the largest saltwater lake in India?",
+   "id": "general-knowledge-00159",
+   "question": "Which strait separates Australia from Papua New Guinea?",
    "options": [
-    "Prime Meridian",
-    "Chilika Lake",
-    "Arctic Ocean",
-    "Rajasthan"
+    "Hyderabad",
+    "Guhar Moti",
+    "Torres Strait",
+    "Madhya Pradesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00162",
+   "id": "general-knowledge-00160",
    "question": "What is the lowest GST slab rate in India?",
    "options": [
     "5 per cent",
@@ -2445,13 +2415,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00163",
+   "id": "general-knowledge-00161",
    "question": "Which scheme provides free food grains to migrants?",
    "options": [
-    "Project Tiger",
+    "IndiaAI Mission",
     "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Cyclone Amphan",
-    "Pradhan Mantri Fasal Bima Yojana"
+    "Mary Kom",
+    "Indore"
    ],
    "answer": 1,
    "explanation": "Recent events and schemes.",
@@ -2460,13 +2430,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00164",
+   "id": "general-knowledge-00162",
    "question": "What is the capital of Malaysia?",
    "options": [
-    "Port Louis",
+    "Madrid",
     "Kuala Lumpur",
-    "Male",
-    "Port-au-Prince"
+    "Bandar Seri Begawan",
+    "Bogota"
    ],
    "answer": 1,
    "explanation": "The capital of Malaysia is Kuala Lumpur.",
@@ -2475,103 +2445,103 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00165",
+   "id": "general-knowledge-00163",
    "question": "On which date is World Television Day observed?",
    "options": [
-    "5 June",
-    "25 January",
-    "4 February",
-    "21 November"
+    "14 December",
+    "21 November",
+    "22 March",
+    "14 November"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Television Day is observed on 21 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00166",
+   "id": "general-knowledge-00164",
    "question": "Where is the headquarters of International Olympic Committee?",
    "options": [
-    "Lausanne",
-    "New York",
     "Lyon",
-    "Zurich"
+    "Bengaluru",
+    "Lausanne",
+    "Vienna"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "International Olympic Committee is headquartered at Lausanne.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00167",
+   "id": "general-knowledge-00165",
    "question": "How many players are there in a Korfball team?",
    "options": [
-    "1",
-    "7",
-    "9",
-    "8"
+    "11",
+    "8",
+    "6",
+    "1"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A Korfball team has 8 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00168",
+   "id": "general-knowledge-00166",
    "question": "World Cup (Cricket) is associated with which sport?",
    "options": [
-    "Badminton",
-    "Cricket",
-    "Table Tennis",
-    "Hockey"
+    "Tennis",
+    "Hockey",
+    "Football",
+    "Cricket"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Cup (Cricket) is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00169",
+   "id": "general-knowledge-00167",
    "question": "Vir Chakra is associated with which of the following?",
    "options": [
-    "Asian award for public service",
-    "Indian award in agricultural science",
     "Awards for Indian cinema",
-    "Third highest military decoration of India"
+    "Literary award for Indian languages",
+    "Third highest military decoration of India",
+    "Award for brave children in India"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Vir Chakra — Third highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00170",
+   "id": "general-knowledge-00168",
    "question": "Who is the author of Gitanjali?",
    "options": [
-    "Homer",
     "Rabindranath Tagore",
-    "Charles Dickens",
-    "Arundhati Roy"
+    "Valmiki",
+    "A. P. J. Abdul Kalam",
+    "Munshi Premchand"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Gitanjali is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00171",
+   "id": "general-knowledge-00169",
    "question": "First person to reach the North Pole by surface is associated with which of the following?",
    "options": [
-    "Soviet Union",
+    "Roald Amundsen",
     "Wally Herbert",
-    "Edmund Hillary",
-    "England"
+    "Trygve Lie",
+    "Joshua Slocum"
    ],
    "answer": 1,
    "explanation": "First person to reach the North Pole by surface — Wally Herbert.",
@@ -2580,37 +2550,37 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00172",
+   "id": "general-knowledge-00170",
    "question": "Which is the largest saltwater lake in India?",
    "options": [
-    "Cuba",
-    "Ireland",
-    "Antarctic Desert",
-    "Chilika Lake"
+    "Tibetan Plateau",
+    "Chilika Lake",
+    "Dead Sea",
+    "South China Sea"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00173",
-   "question": "Which lake is the highest lake in India?",
+   "id": "general-knowledge-00171",
+   "question": "Which waterfall is on the Sharavati river?",
    "options": [
-    "Atacama Desert",
-    "China",
-    "Cholamu Lake",
-    "Bihar"
+    "Paris",
+    "Tamil Nadu",
+    "Arabian Sea",
+    "Jog Falls"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00174",
+   "id": "general-knowledge-00172",
    "question": "What is the currency symbol of India?",
    "options": [
     "Per capita income",
@@ -2625,87 +2595,102 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00175",
+   "id": "general-knowledge-00173",
    "question": "Which military exercise is conducted by India and France?",
    "options": [
-    "Panchamrit Commitments",
     "Varuna Exercise",
-    "Mumbai",
-    "Gujarat"
+    "New Delhi",
+    "Sachin Tendulkar",
+    "LVM3"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00176",
+   "id": "general-knowledge-00174",
    "question": "What is the capital of Serbia?",
    "options": [
-    "Belgrade",
-    "Jerusalem",
-    "Beijing",
-    "Baghdad"
+    "Baghdad",
+    "Ashgabat",
+    "Seoul",
+    "Belgrade"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Serbia is Belgrade.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00177",
+   "id": "general-knowledge-00175",
    "question": "On which date is National Voters' Day (India) observed?",
    "options": [
-    "19 August",
-    "25 January",
-    "1 July",
-    "18 April"
+    "11 October",
+    "8 March",
+    "2 December",
+    "25 January"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "National Voters' Day (India) is observed on 25 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00178",
+   "id": "general-knowledge-00176",
    "question": "Where is the headquarters of Amnesty International?",
    "options": [
-    "Washington, D.C.",
-    "London",
-    "Montreal",
-    "Berlin"
+    "Paris",
+    "Shanghai",
+    "Zurich",
+    "London"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Amnesty International is headquartered at London.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00179",
+   "id": "general-knowledge-00177",
    "question": "How many players are there in a Netball team?",
    "options": [
-    "5",
-    "15",
     "7",
-    "11"
+    "6",
+    "15",
+    "8"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A Netball team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00180",
+   "id": "general-knowledge-00178",
+   "question": "Azlan Shah Trophy is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Hockey",
+    "Football",
+    "Cricket"
+   ],
+   "answer": 1,
+   "explanation": "Azlan Shah Trophy is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00179",
    "question": "Major Dhyan Chand Khel Ratna Award is associated with which of the following?",
    "options": [
-    "Second highest peacetime gallantry award of India",
-    "Indian award for social work and peace",
-    "Third highest peacetime gallantry award of India",
+    "Award for progress in spiritual matters",
+    "Indian award for peace, disarmament and development",
+    "Indian award for research",
     "Highest sporting honour of India"
    ],
    "answer": 3,
@@ -2715,13 +2700,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00181",
+   "id": "general-knowledge-00180",
    "question": "Who is the author of A Brief History of Time?",
    "options": [
-    "Charles Darwin",
+    "A. P. J. Abdul Kalam",
     "Stephen Hawking",
     "Kalidasa",
-    "Shrilal Shukla"
+    "Adolf Hitler"
    ],
    "answer": 1,
    "explanation": "A Brief History of Time is written by Stephen Hawking.",
@@ -2730,27 +2715,27 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00182",
+   "id": "general-knowledge-00181",
    "question": "First Indian to win a Nobel Prize is associated with which of the following?",
    "options": [
+    "Athens",
+    "Marie Curie",
     "Rabindranath Tagore",
-    "Uruguay",
-    "Wally Herbert",
-    "Soviet Union"
+    "Sirimavo Bandaranaike"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "First Indian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00183",
+   "id": "general-knowledge-00182",
    "question": "Which is the largest river by volume of water?",
    "options": [
-    "Tamil Nadu",
-    "Andes",
-    "Tibetan Plateau",
+    "Sundarbans",
+    "Nathu La",
+    "Nile",
     "Amazon"
    ],
    "answer": 3,
@@ -2760,22 +2745,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00184",
-   "question": "Which river flows through the city of Ahmedabad?",
+   "id": "general-knowledge-00183",
+   "question": "Which desert covers much of northern Africa?",
    "options": [
-    "West Bengal",
-    "Sabarmati",
-    "Nepal",
-    "Jaipur"
+    "Agra",
+    "Panama",
+    "Sahara Desert",
+    "Bihar"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00185",
+   "id": "general-knowledge-00184",
    "question": "What is a tax whose rate rises with income called?",
    "options": [
     "Income inequality",
@@ -2790,43 +2775,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00186",
+   "id": "general-knowledge-00185",
    "question": "Which Indian site was declared a Ramsar site recently?",
    "options": [
-    "Namami Gange",
-    "Indra Exercise",
-    "Chilika Lake",
-    "P. V. Sindhu"
+    "Make in India",
+    "Ministry of Health and Family Welfare",
+    "Naatu Naatu from RRR",
+    "Chilika Lake"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00187",
+   "id": "general-knowledge-00186",
    "question": "What is the capital of Singapore?",
    "options": [
-    "Santiago",
-    "Kigali",
     "Singapore",
-    "Ulaanbaatar"
+    "Malabo",
+    "Bangkok",
+    "Paris"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Singapore is Singapore.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00188",
+   "id": "general-knowledge-00187",
    "question": "On which date is International Literacy Day observed?",
    "options": [
-    "13 February",
+    "first Monday of October",
     "8 September",
-    "14 November",
-    "4 October"
+    "15 October",
+    "31 October"
    ],
    "answer": 1,
    "explanation": "International Literacy Day is observed on 8 September.",
@@ -2835,73 +2820,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00189",
+   "id": "general-knowledge-00188",
    "question": "Where is the headquarters of International Monetary Fund?",
    "options": [
+    "Brussels",
     "Washington, D.C.",
-    "Montreal",
-    "London",
-    "Lausanne"
+    "Rome",
+    "Dubai"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "International Monetary Fund is headquartered at Washington, D.C..",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00190",
+   "id": "general-knowledge-00189",
    "question": "How many players are there in a Badminton (doubles) team?",
    "options": [
-    "4",
     "6",
-    "7",
-    "2"
+    "15",
+    "2",
+    "11"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "A Badminton (doubles) team has 2 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00191",
+   "id": "general-knowledge-00190",
    "question": "Rovers Cup is associated with which sport?",
    "options": [
+    "Badminton",
     "Football",
-    "Cricket",
-    "Tennis",
-    "Golf"
+    "Hockey",
+    "Cricket"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rovers Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00192",
+   "id": "general-knowledge-00191",
    "question": "Grammy Award is associated with which of the following?",
    "options": [
-    "Award for progress in spiritual matters",
-    "Third highest military decoration of India",
-    "Second highest military decoration of India",
-    "American award for music"
+    "American award for music",
+    "Indian award for peace, disarmament and development",
+    "Awards for Indian cinema",
+    "Second highest military decoration of India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Grammy Award — American award for music.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00193",
+   "id": "general-knowledge-00192",
    "question": "Who is the author of Broken Wings?",
    "options": [
-    "Charles Dickens",
-    "William Shakespeare",
+    "Arundhati Roy",
+    "Vishnu Sharma",
     "Sarojini Naidu",
-    "Milkha Singh"
+    "Rabindranath Tagore"
    ],
    "answer": 2,
    "explanation": "Broken Wings is written by Sarojini Naidu.",
@@ -2910,43 +2895,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00194",
+   "id": "general-knowledge-00193",
    "question": "First Secretary-General of the United Nations is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
-    "George Washington",
     "Trygve Lie",
-    "Abhinav Bindra"
+    "Abhinav Bindra",
+    "Junko Tabei",
+    "Roald Amundsen"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First Secretary-General of the United Nations — Trygve Lie.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00195",
+   "id": "general-knowledge-00194",
    "question": "Which country is called the Land of the Rising Sun?",
    "options": [
-    "Surat",
-    "Paris",
-    "Wular Lake",
-    "Japan"
+    "Lake Titicaca",
+    "Arunachal Pradesh",
+    "Japan",
+    "Bengaluru"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00196",
-   "question": "Which city is known as the City of Seven Hills?",
+   "id": "general-knowledge-00195",
+   "question": "Where is the Petra monument located?",
    "options": [
-    "Rome",
-    "Andes",
-    "Japan",
-    "China"
+    "Jordan",
+    "Lake Superior",
+    "Antarctica",
+    "Visakhapatnam Port"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -2955,7 +2940,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00197",
+   "id": "general-knowledge-00196",
    "question": "Which of these is a quantitative tool of monetary policy?",
    "options": [
     "Open market operations",
@@ -2970,43 +2955,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00198",
+   "id": "general-knowledge-00197",
    "question": "Which is India's first indigenous space shuttle programme?",
    "options": [
+    "Paris",
+    "Sukanya Samriddhi Yojana",
     "Reusable Launch Vehicle",
-    "BrahMos",
-    "Namami Gange",
-    "Udhampur-Srinagar-Baramulla Rail Link"
+    "Production Linked Incentive Scheme"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00199",
+   "id": "general-knowledge-00198",
    "question": "What is the capital of Kyrgyzstan?",
    "options": [
-    "Doha",
-    "Luanda",
-    "Buenos Aires",
-    "Bishkek"
+    "Abuja",
+    "Vientiane",
+    "Bishkek",
+    "Dushanbe"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Kyrgyzstan is Bishkek.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00200",
+   "id": "general-knowledge-00199",
    "question": "On which date is World Animal Day observed?",
    "options": [
-    "second Saturday of September",
+    "first Monday of October",
     "4 October",
-    "26 January",
-    "16 October"
+    "28 February",
+    "1 November"
    ],
    "answer": 1,
    "explanation": "World Animal Day is observed on 4 October.",
@@ -3015,12 +3000,12 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00201",
+   "id": "general-knowledge-00200",
    "question": "Where is the headquarters of International Civil Aviation Organization?",
    "options": [
-    "Beijing",
-    "Brussels",
-    "Geneva",
+    "Vienna",
+    "London",
+    "Washington, D.C.",
     "Montreal"
    ],
    "answer": 3,
@@ -3030,112 +3015,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00202",
+   "id": "general-knowledge-00201",
    "question": "How many players are there in a Table tennis (singles) team?",
    "options": [
-    "7",
-    "1",
-    "15",
-    "11"
+    "11",
+    "2",
+    "4",
+    "1"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A Table tennis (singles) team has 1 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00203",
+   "id": "general-knowledge-00202",
    "question": "FIH Hockey World Cup is associated with which sport?",
    "options": [
     "Football",
-    "Hockey",
     "Cricket",
-    "Table Tennis"
+    "Badminton",
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "FIH Hockey World Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00204",
+   "id": "general-knowledge-00203",
    "question": "Ramon Magsaysay Award is associated with which of the following?",
    "options": [
-    "Performing arts award of India",
-    "Outstanding performance in Indian sports",
-    "Indian award for social work and peace",
-    "Asian award for public service"
+    "Asian award for public service",
+    "Award for brave children in India",
+    "Highest peacetime gallantry award of India",
+    "Indian literary award"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Ramon Magsaysay Award — Asian award for public service.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00205",
+   "id": "general-knowledge-00204",
    "question": "Who is the author of Meghaduta?",
    "options": [
-    "Shrilal Shukla",
+    "Jane Austen",
+    "Sachin Tendulkar",
     "Kalidasa",
-    "Stephen Hawking",
-    "Homer"
+    "Ved Vyasa"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Meghaduta is written by Kalidasa.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00206",
+   "id": "general-knowledge-00205",
    "question": "First Asian to win a Nobel Prize is associated with which of the following?",
    "options": [
-    "Uruguay",
-    "Abhinav Bindra",
-    "Sirimavo Bandaranaike",
-    "Rabindranath Tagore"
+    "Rabindranath Tagore",
+    "Karnam Malleswari",
+    "Marie Curie",
+    "Trygve Lie"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "First Asian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00207",
+   "id": "general-knowledge-00206",
    "question": "Which Indian city is called the Blue City?",
    "options": [
+    "Bangladesh",
     "Jodhpur",
-    "Uttar Pradesh",
-    "Kanpur",
-    "West Bengal"
+    "India",
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00208",
-   "question": "Where is the Charminar located?",
+   "id": "general-knowledge-00207",
+   "question": "Which country is called the Land of Thunderbolts?",
    "options": [
-    "Ganga",
-    "Venezuela",
-    "Hyderabad",
-    "Amazon"
+    "Paris",
+    "Bhutan",
+    "Colorado",
+    "Chhattisgarh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00209",
+   "id": "general-knowledge-00208",
    "question": "In which year was The Wealth of Nations published?",
    "options": [
     "Reverse repo",
@@ -3150,58 +3135,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00210",
+   "id": "general-knowledge-00209",
    "question": "Which Indian city was the first to become a smart city in India?",
    "options": [
-    "National Tobacco Control Programme",
-    "Bhubaneswar",
-    "Ravi Dahiya",
-    "Pradhan Mantri Ujjwala Yojana"
+    "Mirabai Chanu",
+    "ISRO",
+    "All India Tiger Estimation",
+    "Bhubaneswar"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00211",
+   "id": "general-knowledge-00210",
    "question": "What is the capital of Spain?",
    "options": [
+    "Algiers",
     "Madrid",
-    "Tirana",
-    "Managua",
-    "Bangkok"
+    "Baghdad",
+    "Belgrade"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Spain is Madrid.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00212",
+   "id": "general-knowledge-00211",
    "question": "On which date is World Radiography Day observed?",
    "options": [
-    "11 July",
-    "16 October",
     "8 November",
-    "third Thursday of November"
+    "11 December",
+    "3 May",
+    "4 January"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World Radiography Day is observed on 8 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00213",
+   "id": "general-knowledge-00212",
    "question": "Where is the headquarters of National Aeronautics and Space Administration?",
    "options": [
     "Washington, D.C.",
-    "Lausanne",
-    "Vienna",
-    "Brussels"
+    "The Hague",
+    "Dubai",
+    "Vienna"
    ],
    "answer": 0,
    "explanation": "National Aeronautics and Space Administration is headquartered at Washington, D.C..",
@@ -3210,112 +3195,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00214",
+   "id": "general-knowledge-00213",
    "question": "How many players are there in a Water polo team?",
    "options": [
-    "4",
-    "8",
     "7",
-    "1"
+    "9",
+    "8",
+    "6"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A Water polo team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00215",
+   "id": "general-knowledge-00214",
    "question": "Bordoloi Trophy is associated with which sport?",
    "options": [
-    "Cricket",
-    "Table Tennis",
-    "Hockey",
-    "Football"
+    "Football",
+    "Tennis",
+    "Golf",
+    "Cricket"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Bordoloi Trophy is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00216",
+   "id": "general-knowledge-00215",
    "question": "Param Vir Chakra is associated with which of the following?",
    "options": [
-    "Outstanding performance in Indian sports",
-    "Highest military decoration of India",
-    "Highest peacetime gallantry award of India",
-    "American award for music"
+    "Indian award in agricultural science",
+    "Award for progress in spiritual matters",
+    "Third highest military decoration of India",
+    "Highest military decoration of India"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Param Vir Chakra — Highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00217",
+   "id": "general-knowledge-00216",
    "question": "Who is the author of Playing It My Way?",
    "options": [
-    "Sachin Tendulkar",
-    "Homer",
-    "Ved Vyasa",
-    "Kautilya"
+    "Charles Darwin",
+    "Mahatma Gandhi",
+    "A. P. J. Abdul Kalam",
+    "Sachin Tendulkar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Playing It My Way is written by Sachin Tendulkar.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00218",
+   "id": "general-knowledge-00217",
    "question": "First Indian to win an individual Olympic gold is associated with which of the following?",
    "options": [
-    "Abhinav Bindra",
-    "United States of America",
-    "Rabindranath Tagore",
-    "Wally Herbert"
+    "Marie Curie",
+    "Joshua Slocum",
+    "Chamonix",
+    "Abhinav Bindra"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Indian to win an individual Olympic gold — Abhinav Bindra.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00219",
+   "id": "general-knowledge-00218",
    "question": "Which city is known as the Big Apple?",
    "options": [
+    "West Bengal",
     "Majuli",
     "New York",
-    "Gulf of Mexico",
-    "Bengaluru"
+    "Jaipur"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00220",
-   "question": "Which country is the largest producer of rubber?",
+   "id": "general-knowledge-00219",
+   "question": "Which river is called the Dakshin Ganga?",
    "options": [
-    "Thanjavur",
-    "Thailand",
-    "Chilika Lake",
-    "Brazil"
+    "Godavari",
+    "Gobind Ballabh Pant Sagar",
+    "United States of America",
+    "Kochi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00221",
+   "id": "general-knowledge-00220",
    "question": "In which year was the State Bank of India established?",
    "options": [
     "1955",
@@ -3330,58 +3315,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00222",
+   "id": "general-knowledge-00221",
    "question": "Which missile is India's intercontinental ballistic missile?",
    "options": [
+    "Bharat Ratna",
     "Agni-V",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Ayushman Bharat",
-    "International Year of Millets 2023"
+    "Madhya Pradesh",
+    "Sukanya Samriddhi Yojana"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00223",
+   "id": "general-knowledge-00222",
    "question": "What is the capital of Lithuania?",
    "options": [
-    "Vilnius",
-    "Asmara",
-    "Apia",
-    "Yerevan"
+    "Dushanbe",
+    "Kathmandu",
+    "Asuncion",
+    "Vilnius"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Lithuania is Vilnius.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00224",
+   "id": "general-knowledge-00223",
    "question": "On which date is World Ozone Day observed?",
    "options": [
-    "12 January",
-    "16 September",
-    "30 June",
-    "10 October"
+    "21 February",
+    "19 November",
+    "28 February",
+    "16 September"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Ozone Day is observed on 16 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00225",
+   "id": "general-knowledge-00224",
    "question": "Where is the headquarters of South Asian University?",
    "options": [
     "Geneva",
     "Montreal",
     "New Delhi",
-    "Basel"
+    "London"
    ],
    "answer": 2,
    "explanation": "South Asian University is headquartered at New Delhi.",
@@ -3390,28 +3375,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00226",
+   "id": "general-knowledge-00225",
    "question": "How many players are there in a Football team?",
    "options": [
     "7",
-    "8",
-    "15",
-    "11"
+    "11",
+    "5",
+    "15"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A Football team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00227",
+   "id": "general-knowledge-00226",
    "question": "All England Open is associated with which sport?",
    "options": [
     "Badminton",
     "Cricket",
     "Football",
-    "Tennis"
+    "Hockey"
    ],
    "answer": 0,
    "explanation": "All England Open is associated with Badminton.",
@@ -3420,28 +3405,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00228",
+   "id": "general-knowledge-00227",
    "question": "Infosys Prize is associated with which of the following?",
    "options": [
-    "Fourth highest civilian award of India",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Highest civilian award of India",
-    "Indian award for research"
+    "Second highest civilian award of India",
+    "Asian award for public service",
+    "Indian award for research",
+    "Alternative Nobel Prize"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Infosys Prize — Indian award for research.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00229",
+   "id": "general-knowledge-00228",
    "question": "Who is the author of India 2020?",
    "options": [
-    "Rabindranath Tagore",
+    "Plato",
     "A. P. J. Abdul Kalam",
-    "Charles Darwin",
-    "Nelson Mandela"
+    "Mahatma Gandhi",
+    "Charles Dickens"
    ],
    "answer": 1,
    "explanation": "India 2020 is written by A. P. J. Abdul Kalam.",
@@ -3450,52 +3435,52 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00230",
+   "id": "general-knowledge-00229",
    "question": "First country to land a man on the Moon is associated with which of the following?",
    "options": [
-    "Karnam Malleswari",
-    "New Zealand",
+    "Wally Herbert",
     "United States of America",
-    "Wally Herbert"
+    "England",
+    "Chamonix"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First country to land a man on the Moon — United States of America.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00231",
+   "id": "general-knowledge-00230",
    "question": "Which is the largest rainforest in the world?",
    "options": [
-    "Amazon Rainforest",
-    "Belgium",
-    "Vatican City",
-    "Sikkim"
+    "Yangtze",
+    "Japan",
+    "Rome",
+    "Amazon Rainforest"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00232",
-   "question": "In which country is the Atacama Desert located?",
+   "id": "general-knowledge-00231",
+   "question": "Which country is the largest producer of bananas?",
    "options": [
-    "Delhi",
-    "Chile",
-    "Chilika Lake",
-    "Beijing"
+    "Belgium",
+    "Asia",
+    "India",
+    "Tunga"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00233",
+   "id": "general-knowledge-00232",
    "question": "Who wrote Das Kapital?",
    "options": [
     "Bank of Hindustan",
@@ -3510,12 +3495,12 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00234",
+   "id": "general-knowledge-00233",
    "question": "Which Indian initiative promotes clean energy partnerships globally?",
    "options": [
-    "Concern Worldwide and Welthungerhilfe",
-    "Rajasthan",
-    "Dhruv",
+    "Beti Bachao Beti Padhao",
+    "Mudra Yojana",
+    "Ministry of Health and Family Welfare",
     "International Solar Alliance"
    ],
    "answer": 3,
@@ -3525,58 +3510,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00235",
+   "id": "general-knowledge-00234",
    "question": "What is the capital of Greece?",
    "options": [
+    "Tirana",
+    "Monaco",
     "Athens",
-    "Djibouti",
-    "Kathmandu",
-    "Naypyidaw"
+    "Kabul"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Greece is Athens.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00236",
+   "id": "general-knowledge-00235",
    "question": "On which date is National Youth Day (India) observed?",
    "options": [
-    "11 May",
-    "20 March",
-    "2 February",
-    "12 January"
+    "9 August",
+    "second Saturday of September",
+    "12 January",
+    "3 March"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Youth Day (India) is observed on 12 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00237",
+   "id": "general-knowledge-00236",
    "question": "Where is the headquarters of NATO?",
    "options": [
     "Nairobi",
-    "London",
-    "Vienna",
-    "Brussels"
+    "Beijing",
+    "Brussels",
+    "Geneva"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "NATO is headquartered at Brussels.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00238",
+   "id": "general-knowledge-00237",
    "question": "How many players are there in a Kho Kho team?",
    "options": [
-    "1",
+    "6",
     "9",
-    "5",
-    "6"
+    "7",
+    "11"
    ],
    "answer": 1,
    "explanation": "A Kho Kho team has 9 players.",
@@ -3585,97 +3570,82 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00239",
-   "question": "Copa America is associated with which sport?",
-   "options": [
-    "Football",
-    "Cricket",
-    "Table Tennis",
-    "Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Copa America is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00240",
+   "id": "general-knowledge-00238",
    "question": "Dhyan Chand Award is associated with which of the following?",
    "options": [
-    "Lifetime achievement in Indian sports",
-    "Highest civilian award of India",
-    "American award for journalism and letters",
-    "UNESCO award for popularisation of science"
+    "Second highest civilian award of India",
+    "Indian award for research",
+    "Indian award for social work and peace",
+    "Lifetime achievement in Indian sports"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Dhyan Chand Award — Lifetime achievement in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00241",
+   "id": "general-knowledge-00239",
    "question": "Who is the author of Arthashastra?",
    "options": [
+    "A. P. J. Abdul Kalam",
+    "Sarojini Naidu",
     "Kautilya",
-    "Rabindranath Tagore",
-    "Maxim Gorky",
-    "Phanishwar Nath Renu"
+    "Adam Smith"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Arthashastra is written by Kautilya.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00242",
+   "id": "general-knowledge-00240",
    "question": "First President of the United States is associated with which of the following?",
    "options": [
     "Amelia Earhart",
-    "Soviet Union",
-    "Junko Tabei",
-    "George Washington"
+    "George Washington",
+    "Abhinav Bindra",
+    "Roald Amundsen"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First President of the United States — George Washington.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00243",
+   "id": "general-knowledge-00241",
    "question": "Which is the southernmost state of India",
    "options": [
-    "Prime Meridian",
-    "Bengaluru",
     "Tamil Nadu",
-    "Varanasi"
+    "Surat",
+    "Bay of Bengal",
+    "Gujarat"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00244",
-   "question": "Which is the deepest point in the ocean?",
+   "id": "general-knowledge-00242",
+   "question": "Which is the lowest point on the Earth's land surface?",
    "options": [
-    "Gulf of Mannar",
-    "Guhar Moti",
-    "Challenger Deep",
-    "Gobi Desert"
+    "Andhra Pradesh",
+    "Dead Sea",
+    "Indonesia",
+    "Nepal"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00245",
+   "id": "general-knowledge-00243",
    "question": "Which organ of the World Bank lends to the private sector?",
    "options": [
     "2000 rupees",
@@ -3690,28 +3660,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00246",
+   "id": "general-knowledge-00244",
    "question": "Which scheme provides collateral-free loans to small businesses?",
    "options": [
-    "Transparency International",
-    "Bhavishya",
-    "D. Gukesh",
-    "Mudra Yojana"
+    "Pradhan Mantri Mudra Yojana",
+    "Rohit Sharma",
+    "Mudra Yojana",
+    "NavIC"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00247",
+   "id": "general-knowledge-00245",
    "question": "What is the capital of Netherlands?",
    "options": [
-    "Nuku'alofa",
+    "Harare",
     "Amsterdam",
-    "Moscow",
-    "Gitega"
+    "Port Vila",
+    "Maseru"
    ],
    "answer": 1,
    "explanation": "The capital of Netherlands is Amsterdam.",
@@ -3720,58 +3690,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00248",
+   "id": "general-knowledge-00246",
    "question": "On which date is World Osteoporosis Day observed?",
    "options": [
-    "14 December",
-    "14 October",
-    "11 December",
-    "20 October"
+    "19 November",
+    "30 November",
+    "20 October",
+    "23 April"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Osteoporosis Day is observed on 20 October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00249",
+   "id": "general-knowledge-00247",
    "question": "Where is the headquarters of New Development Bank?",
    "options": [
-    "Rome",
-    "Paris",
-    "Vienna",
-    "Shanghai"
+    "Berlin",
+    "Shanghai",
+    "Manila",
+    "Geneva"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "New Development Bank is headquartered at Shanghai.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00250",
-   "question": "Which sport uses teams of 11 players?",
+   "id": "general-knowledge-00248",
+   "question": "Which sport uses teams of 4 players?",
    "options": [
-    "Korfball",
-    "Kho Kho",
+    "Cricket",
     "Netball",
-    "Hockey"
+    "Hockey",
+    "Polo"
    ],
    "answer": 3,
-   "explanation": "Teams of 11 players play Hockey.",
+   "explanation": "Teams of 4 players play Polo.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00251",
+   "id": "general-knowledge-00249",
    "question": "Sudirman Cup is associated with which sport?",
    "options": [
-    "Football",
     "Cricket",
+    "Football",
     "Badminton",
-    "Hockey"
+    "Tennis"
    ],
    "answer": 2,
    "explanation": "Sudirman Cup is associated with Badminton.",
@@ -3780,82 +3750,82 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00252",
+   "id": "general-knowledge-00250",
    "question": "Maha Vir Chakra is associated with which of the following?",
    "options": [
-    "Third highest peacetime gallantry award of India",
-    "Indian award for research",
-    "Third highest military decoration of India",
-    "Second highest military decoration of India"
+    "Asian award for public service",
+    "Third highest civilian award of India",
+    "Second highest military decoration of India",
+    "Indian award in agricultural science"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Maha Vir Chakra — Second highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00253",
+   "id": "general-knowledge-00251",
    "question": "Who is the author of The Republic?",
    "options": [
-    "Kautilya",
     "Plato",
-    "Rabindranath Tagore",
-    "Kalidasa"
+    "Homer",
+    "John Milton",
+    "Leo Tolstoy"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Republic is written by Plato.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00254",
+   "id": "general-knowledge-00252",
    "question": "First human in space is associated with which of the following?",
    "options": [
-    "Joshua Slocum",
-    "Marie Curie",
     "Yuri Gagarin",
-    "Roald Amundsen"
+    "Karnam Malleswari",
+    "Roger Bannister",
+    "Athens"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First human in space — Yuri Gagarin.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00255",
+   "id": "general-knowledge-00253",
    "question": "Which city is called the City of Canals?",
    "options": [
-    "Ganga",
-    "Greenland",
-    "Kanchenjunga",
-    "Venice"
+    "Uttar Pradesh",
+    "Sundarbans Delta",
+    "Venice",
+    "Nile"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00256",
-   "question": "What is the imaginary line at 23.5 degrees south called?",
+   "id": "general-knowledge-00254",
+   "question": "Where is the Bodh Gaya temple located?",
    "options": [
-    "Tropic of Capricorn",
-    "Antarctic Desert",
-    "China",
-    "Suez Canal"
+    "Gobi Desert",
+    "Indian Ocean",
+    "India",
+    "Bihar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00257",
+   "id": "general-knowledge-00255",
    "question": "Where is the headquarters of the World Trade Organization?",
    "options": [
     "Article 112",
@@ -3870,43 +3840,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00258",
+   "id": "general-knowledge-00256",
    "question": "Which metro rail network is the largest in India?",
    "options": [
-    "The Elephant Whisperers",
-    "Shanghai Cooperation Organisation",
+    "Satwiksairaj Rankireddy and Chirag Shetty",
     "Delhi Metro",
-    "Atmanirbhar Bharat Abhiyan"
+    "Ayushman Bharat",
+    "Gujarat"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00259",
+   "id": "general-knowledge-00257",
    "question": "What is the capital of Iraq?",
    "options": [
-    "Nouakchott",
-    "Andorra la Vella",
-    "Baghdad",
-    "Mexico City"
+    "Athens",
+    "Conakry",
+    "Djibouti",
+    "Baghdad"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Iraq is Baghdad.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00260",
+   "id": "general-knowledge-00258",
    "question": "On which date is International Mountain Day observed?",
    "options": [
-    "20 June",
+    "8 May",
     "11 December",
-    "25 January",
-    "5 June"
+    "9 December",
+    "10 December"
    ],
    "answer": 1,
    "explanation": "International Mountain Day is observed on 11 December.",
@@ -3915,58 +3885,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00261",
+   "id": "general-knowledge-00259",
    "question": "Where is the headquarters of Greenpeace?",
    "options": [
-    "Cologny",
     "Geneva",
-    "London",
-    "Amsterdam"
+    "New York",
+    "Amsterdam",
+    "The Hague"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Greenpeace is headquartered at Amsterdam.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00262",
-   "question": "Which sport uses teams of 11 players?",
+   "id": "general-knowledge-00260",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Football",
-    "Throwball",
-    "Rugby sevens",
-    "Ice hockey"
+    "Kho Kho",
+    "Handball",
+    "Hockey",
+    "Rugby union"
    ],
-   "answer": 0,
-   "explanation": "Teams of 11 players play Football.",
+   "answer": 1,
+   "explanation": "Teams of 7 players play Handball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00263",
+   "id": "general-knowledge-00261",
+   "question": "Thomas Cup is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Badminton",
+    "Hockey",
+    "Cricket"
+   ],
+   "answer": 1,
+   "explanation": "Thomas Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00262",
    "question": "Padma Vibhushan is associated with which of the following?",
    "options": [
-    "Second highest civilian award of India",
-    "Award for progress in spiritual matters",
-    "Coaching excellence in Indian sports",
-    "Second highest peacetime gallantry award of India"
+    "Highest literary award of India",
+    "Fourth highest civilian award of India",
+    "Indian literary award",
+    "Second highest civilian award of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Padma Vibhushan — Second highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00264",
+   "id": "general-knowledge-00263",
    "question": "Who is the author of Gulliver's Travels?",
    "options": [
-    "Adolf Hitler",
-    "Dante Alighieri",
+    "Adam Smith",
+    "Sachin Tendulkar",
     "Jonathan Swift",
-    "Leo Tolstoy"
+    "Karl Marx and Friedrich Engels"
    ],
    "answer": 2,
    "explanation": "Gulliver's Travels is written by Jonathan Swift.",
@@ -3975,52 +3960,52 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00265",
+   "id": "general-knowledge-00264",
    "question": "First FIFA World Cup was held in is associated with which of the following?",
    "options": [
-    "George Washington",
-    "Marie Curie",
-    "Wally Herbert",
-    "Uruguay"
+    "Amelia Earhart",
+    "Uruguay",
+    "Greece",
+    "Valentina Tereshkova"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First FIFA World Cup was held in — Uruguay.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00266",
+   "id": "general-knowledge-00265",
    "question": "Which is the largest continent by area?",
    "options": [
+    "Beijing",
     "Asia",
-    "Panama Canal",
-    "Indonesia",
-    "Majuli"
+    "Tibet",
+    "Mariana Trench"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00267",
-   "question": "Which is the northernmost point of India?",
+   "id": "general-knowledge-00266",
+   "question": "In which country is Angel Falls located?",
    "options": [
-    "Thanjavur",
-    "Indira Col",
-    "Caspian Sea",
-    "China"
+    "Thailand",
+    "Sri Lanka",
+    "Venezuela",
+    "Kanchenjunga"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00268",
+   "id": "general-knowledge-00267",
    "question": "What is a sustained fall in the general price level called?",
    "options": [
     "NITI Aayog",
@@ -4035,13 +4020,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00269",
+   "id": "general-knowledge-00268",
    "question": "What was the theme of India's G20 presidency?",
    "options": [
-    "Chenab Bridge",
-    "2015",
+    "LISA Pathfinder",
+    "Cyclone Amphan",
     "One Earth, One Family, One Future",
-    "Chandrayaan-3"
+    "Vasudhaiva Kutumbakam"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -4050,73 +4035,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00270",
+   "id": "general-knowledge-00269",
    "question": "What is the capital of El Salvador?",
    "options": [
-    "Mogadishu",
     "Chisinau",
     "San Salvador",
-    "Algiers"
+    "Antananarivo",
+    "Sofia"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of El Salvador is San Salvador.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00271",
+   "id": "general-knowledge-00270",
    "question": "On which date is World Radio Day observed?",
    "options": [
-    "22 April",
-    "16 October",
-    "13 February",
-    "12 May"
+    "18 April",
+    "23 April",
+    "4 July",
+    "13 February"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Radio Day is observed on 13 February.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00272",
+   "id": "general-knowledge-00271",
    "question": "Where is the headquarters of Asian Infrastructure Investment Bank?",
    "options": [
+    "Vienna",
+    "The Hague",
     "Beijing",
-    "London",
-    "Geneva",
-    "Paris"
+    "Rome"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Asian Infrastructure Investment Bank is headquartered at Beijing.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00273",
-   "question": "Which sport uses teams of 1 players?",
+   "id": "general-knowledge-00272",
+   "question": "Which sport uses teams of 11 players?",
    "options": [
-    "Table tennis (singles)",
+    "Rugby union",
     "Ice hockey",
-    "Kabaddi",
-    "Kho Kho"
+    "Throwball",
+    "Hockey"
    ],
-   "answer": 0,
-   "explanation": "Teams of 1 players play Table tennis (singles).",
+   "answer": 3,
+   "explanation": "Teams of 11 players play Hockey.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00274",
+   "id": "general-knowledge-00273",
    "question": "Vijay Hazare Trophy is associated with which sport?",
    "options": [
-    "Football",
+    "Badminton",
     "Cricket",
-    "Hockey",
-    "Tennis"
+    "Tennis",
+    "Table Tennis"
    ],
    "answer": 1,
    "explanation": "Vijay Hazare Trophy is associated with Cricket.",
@@ -4125,13 +4110,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00275",
+   "id": "general-knowledge-00274",
    "question": "Padma Bhushan is associated with which of the following?",
    "options": [
-    "Performing arts award of India",
+    "Third highest military decoration of India",
     "Third highest civilian award of India",
-    "Outstanding performance in Indian sports",
-    "American award for films"
+    "Highest sporting honour of India",
+    "Outstanding performance in Indian sports"
    ],
    "answer": 1,
    "explanation": "Padma Bhushan — Third highest civilian award of India.",
@@ -4140,67 +4125,67 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00276",
+   "id": "general-knowledge-00275",
    "question": "Who is the author of Panchatantra?",
    "options": [
-    "Homer",
-    "Kalidasa",
     "Vishnu Sharma",
-    "Sachin Tendulkar"
+    "Helen Keller",
+    "Adam Smith",
+    "Ved Vyasa"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Panchatantra is written by Vishnu Sharma.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00277",
+   "id": "general-knowledge-00276",
    "question": "First modern Olympic Games were held in is associated with which of the following?",
    "options": [
-    "Marie Curie",
-    "Soviet Union",
-    "Roger Bannister",
-    "Athens"
+    "Athens",
+    "Chamonix",
+    "Amelia Earhart",
+    "Neil Armstrong"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "First modern Olympic Games were held in — Athens.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00278",
+   "id": "general-knowledge-00277",
    "question": "Which is the smallest ocean?",
    "options": [
-    "Russia",
-    "Greenland",
-    "Belgium",
-    "Arctic Ocean"
+    "Arctic Ocean",
+    "Netherlands",
+    "Tibetan Plateau",
+    "Mumbai"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00279",
-   "question": "Which is the longest river in the world?",
+   "id": "general-knowledge-00278",
+   "question": "Which country is the largest producer of solar energy?",
    "options": [
-    "Nile",
-    "Godavari",
-    "Brazil",
-    "Rome"
+    "Dead Sea",
+    "China",
+    "Maharashtra",
+    "Indira Col"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00280",
+   "id": "general-knowledge-00279",
    "question": "Which index represents the National Stock Exchange?",
    "options": [
     "Euro",
@@ -4215,13 +4200,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00281",
+   "id": "general-knowledge-00280",
    "question": "Which Indian language was declared a classical language in 2024?",
    "options": [
-    "Digital India",
-    "Aditya-L1",
+    "Sachin Tendulkar",
+    "Karpoori Thakur",
     "Marathi",
-    "Jal Jeevan Mission"
+    "Aditya-L1"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -4230,148 +4215,133 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00282",
+   "id": "general-knowledge-00281",
    "question": "What is the capital of Liberia?",
    "options": [
-    "Asmara",
     "Monrovia",
-    "Hanoi",
-    "Rome"
+    "San Jose",
+    "Juba",
+    "Bratislava"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Liberia is Monrovia.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00283",
+   "id": "general-knowledge-00282",
    "question": "On which date is United Nations Day for South-South Cooperation observed?",
    "options": [
+    "21 May",
+    "29 August",
     "12 September",
-    "7 April",
-    "8 June",
-    "1 December"
+    "17 November"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "United Nations Day for South-South Cooperation is observed on 12 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00284",
+   "id": "general-knowledge-00283",
    "question": "Where is the headquarters of International Telecommunication Union?",
    "options": [
+    "London",
+    "Rome",
     "Geneva",
-    "Vienna",
-    "The Hague",
-    "Jakarta"
+    "Gland"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "International Telecommunication Union is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00285",
-   "question": "Which sport uses teams of 8 players?",
+   "id": "general-knowledge-00284",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Korfball",
-    "Rugby sevens",
     "Cricket",
+    "Football",
+    "Kho Kho",
     "Throwball"
    ],
-   "answer": 0,
-   "explanation": "Teams of 8 players play Korfball.",
+   "answer": 3,
+   "explanation": "Teams of 7 players play Throwball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00286",
-   "question": "US Open is associated with which sport?",
-   "options": [
-    "Football",
-    "Tennis",
-    "Cricket",
-    "Hockey"
-   ],
-   "answer": 1,
-   "explanation": "US Open is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00287",
+   "id": "general-knowledge-00285",
    "question": "Kalinga Prize is associated with which of the following?",
    "options": [
-    "Outstanding performance in Indian sports",
-    "UNESCO award for popularisation of science",
-    "Third highest peacetime gallantry award of India",
-    "Highest award in Indian cinema"
+    "American award for music",
+    "Indian award for social work and peace",
+    "Second highest civilian award of India",
+    "UNESCO award for popularisation of science"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Kalinga Prize — UNESCO award for popularisation of science.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00288",
+   "id": "general-knowledge-00286",
    "question": "Who is the author of David Copperfield?",
    "options": [
-    "Milkha Singh",
-    "Sarojini Naidu",
+    "Ved Vyasa",
     "Charles Dickens",
-    "Munshi Premchand"
+    "Rabindranath Tagore",
+    "Homer"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "David Copperfield is written by Charles Dickens.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00289",
+   "id": "general-knowledge-00287",
    "question": "First person to win two Nobel Prizes is associated with which of the following?",
    "options": [
-    "Amelia Earhart",
-    "Marie Curie",
-    "Edmund Hillary",
-    "Karnam Malleswari"
+    "New Zealand",
+    "Rabindranath Tagore",
+    "Athens",
+    "Marie Curie"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First person to win two Nobel Prizes — Marie Curie.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00290",
+   "id": "general-knowledge-00288",
    "question": "Which is the largest archipelago in the world?",
    "options": [
-    "Gujarat",
+    "Suez Canal",
+    "Chilika Lake",
     "Indonesia",
-    "Lake Titicaca",
-    "Bhutan"
+    "Indira Point"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00291",
-   "question": "Which Indian state is called the Heart of India?",
+   "id": "general-knowledge-00289",
+   "question": "Which mountain range runs along the western coast of South America?",
    "options": [
-    "Arabian Sea",
-    "Volga",
-    "Madhya Pradesh",
-    "Bangladesh"
+    "Tamil Nadu",
+    "Indonesia",
+    "Andes",
+    "India"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -4380,7 +4350,7 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00292",
+   "id": "general-knowledge-00290",
    "question": "What is the study of individual economic units called?",
    "options": [
     "Microeconomics",
@@ -4395,13 +4365,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00293",
+   "id": "general-knowledge-00291",
    "question": "Which Indian mission focuses on artificial intelligence for all?",
    "options": [
-    "United Nations Sustainable Development Solutions Network",
-    "D. Gukesh",
+    "LISA Pathfinder",
+    "Namami Gange",
     "IndiaAI Mission",
-    "National Food Security Mission"
+    "Udhampur-Srinagar-Baramulla Rail Link"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -4410,132 +4380,132 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00294",
+   "id": "general-knowledge-00292",
    "question": "What is the capital of Cyprus?",
    "options": [
+    "Nuku'alofa",
+    "Lilongwe",
     "Nicosia",
-    "Buenos Aires",
-    "Banjul",
-    "Muscat"
+    "Beijing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Cyprus is Nicosia.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00295",
+   "id": "general-knowledge-00293",
    "question": "On which date is Republic Day (India) observed?",
    "options": [
-    "13 February",
-    "23 April",
-    "15 September",
-    "26 January"
+    "26 January",
+    "21 June",
+    "1 July",
+    "2 October"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Republic Day (India) is observed on 26 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00296",
+   "id": "general-knowledge-00294",
    "question": "Where is the headquarters of World Health Organization?",
    "options": [
+    "Lausanne",
+    "Dubai",
     "Montreal",
-    "Amsterdam",
-    "Geneva",
-    "Brussels"
+    "Geneva"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Health Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00297",
-   "question": "Which sport uses teams of 2 players?",
+   "id": "general-knowledge-00295",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Badminton (doubles)",
-    "Kabaddi",
-    "Polo",
-    "Ice hockey"
+    "Netball",
+    "Kho Kho",
+    "Baseball",
+    "Basketball"
    ],
    "answer": 0,
-   "explanation": "Teams of 2 players play Badminton (doubles).",
+   "explanation": "Teams of 7 players play Netball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00298",
+   "id": "general-knowledge-00296",
    "question": "Swaythling Cup is associated with which sport?",
    "options": [
-    "Football",
     "Table Tennis",
-    "Hockey",
+    "Football",
+    "Tennis",
     "Cricket"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Swaythling Cup is associated with Table Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00299",
+   "id": "general-knowledge-00297",
    "question": "Jnanpith Award is associated with which of the following?",
    "options": [
+    "American award for music",
     "Highest literary award of India",
-    "Alternative Nobel Prize",
-    "Performing arts award of India",
-    "Second highest military decoration of India"
+    "Award for brave children in India",
+    "Award for progress in spiritual matters"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Jnanpith Award — Highest literary award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00300",
+   "id": "general-knowledge-00298",
    "question": "Who is the author of Mother?",
    "options": [
+    "Jane Austen",
+    "Karl Marx",
     "Maxim Gorky",
-    "Rabindranath Tagore",
-    "A. P. J. Abdul Kalam",
-    "Charles Darwin"
+    "Paramahansa Yogananda"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Mother is written by Maxim Gorky.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00301",
+   "id": "general-knowledge-00299",
    "question": "First person to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Edmund Hillary",
-    "Rabindranath Tagore",
-    "Roger Bannister",
-    "George Washington"
+    "Amelia Earhart",
+    "Roald Amundsen",
+    "Joshua Slocum",
+    "Edmund Hillary"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First person to climb Mount Everest — Edmund Hillary.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00302",
+   "id": "general-knowledge-00300",
    "question": "Which country is called the Land of the Midnight Sun?",
    "options": [
-    "Asia",
-    "Majuli",
-    "Antarctic Desert",
+    "Nathu La",
+    "Varanasi",
+    "Gujarat",
     "Norway"
    ],
    "answer": 3,
@@ -4545,22 +4515,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00303",
-   "question": "Which ocean lies to the south of India?",
+   "id": "general-knowledge-00301",
+   "question": "In which ocean is the Mariana Trench located?",
    "options": [
-    "Indian Ocean",
-    "Tropic of Capricorn",
-    "Netherlands",
-    "Karnataka"
+    "Russia",
+    "India",
+    "West Bengal",
+    "Pacific Ocean"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00304",
+   "id": "general-knowledge-00302",
    "question": "Which body decides monetary policy in India?",
    "options": [
     "Excise duty",
@@ -4575,56 +4545,56 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00305",
+   "id": "general-knowledge-00303",
    "question": "Which is the longest train route in India?",
    "options": [
-    "Vivek Express",
-    "Malabar Exercise",
-    "Production Linked Incentive Scheme",
-    "2023"
+    "D. Gukesh",
+    "Udhampur-Srinagar-Baramulla Rail Link",
+    "DigiLocker",
+    "Vivek Express"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00306",
+   "id": "general-knowledge-00304",
    "question": "What is the capital of China?",
    "options": [
-    "Apia",
-    "Beijing",
-    "Brussels",
-    "Madrid"
+    "Ulaanbaatar",
+    "Ashgabat",
+    "Kuwait City",
+    "Beijing"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of China is Beijing.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00307",
+   "id": "general-knowledge-00305",
    "question": "On which date is World Milk Day observed?",
    "options": [
-    "1 May",
-    "23 April",
+    "18 December",
     "1 June",
-    "16 September"
+    "1 November",
+    "5 June"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World Milk Day is observed on 1 June.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00308",
+   "id": "general-knowledge-00306",
    "question": "Where is the headquarters of Interpol?",
    "options": [
-    "Geneva",
-    "Shanghai",
+    "Vienna",
+    "Amsterdam",
     "Washington, D.C.",
     "Lyon"
    ],
@@ -4635,28 +4605,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00309",
-   "question": "Which sport uses teams of 9 players?",
+   "id": "general-knowledge-00307",
+   "question": "Which sport uses teams of 6 players?",
    "options": [
     "Throwball",
-    "Kho Kho",
+    "Table tennis (singles)",
     "Ice hockey",
-    "Kabaddi"
+    "Rugby union"
    ],
-   "answer": 1,
-   "explanation": "Teams of 9 players play Kho Kho.",
+   "answer": 2,
+   "explanation": "Teams of 6 players play Ice hockey.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00310",
+   "id": "general-knowledge-00308",
    "question": "Khelo India Games is associated with which sport?",
    "options": [
-    "Hockey",
+    "Table Tennis",
     "Multi-sport",
-    "Tennis",
-    "Cricket"
+    "Hockey",
+    "Tennis"
    ],
    "answer": 1,
    "explanation": "Khelo India Games is associated with Multi-sport.",
@@ -4665,82 +4635,82 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00311",
+   "id": "general-knowledge-00309",
    "question": "Shanti Swarup Bhatnagar Prize is associated with which of the following?",
    "options": [
-    "Third highest civilian award of India",
-    "Asian award for public service",
-    "Fourth highest civilian award of India",
-    "Indian award in science and technology"
+    "Performing arts award of India",
+    "Indian award in science and technology",
+    "Awards for Indian cinema",
+    "Second highest civilian award of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Shanti Swarup Bhatnagar Prize — Indian award in science and technology.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00312",
+   "id": "general-knowledge-00310",
    "question": "Who is the author of The Divine Comedy?",
    "options": [
-    "Jonathan Swift",
-    "Charles Dickens",
     "Dante Alighieri",
-    "Stephen Hawking"
+    "Rabindranath Tagore",
+    "A. P. J. Abdul Kalam",
+    "Homer"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The Divine Comedy is written by Dante Alighieri.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00313",
+   "id": "general-knowledge-00311",
    "question": "First person to sail solo around the world is associated with which of the following?",
    "options": [
-    "Rabindranath Tagore",
-    "Junko Tabei",
-    "George Washington",
-    "Joshua Slocum"
+    "Wally Herbert",
+    "Yuri Gagarin",
+    "Joshua Slocum",
+    "Sirimavo Bandaranaike"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First person to sail solo around the world — Joshua Slocum.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00314",
+   "id": "general-knowledge-00312",
    "question": "Which is the largest gulf in the world?",
    "options": [
-    "Rajasthan",
-    "Caspian Sea",
-    "Gulf of Mexico",
-    "Chilika Lake"
+    "South China Sea",
+    "Antarctica",
+    "Bhutan",
+    "Gulf of Mexico"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00315",
-   "question": "Which Indian city is called the Deccan Queen?",
+   "id": "general-knowledge-00313",
+   "question": "Which is the deepest port in India?",
    "options": [
-    "Sahara Desert",
-    "Pune",
-    "Cholamu Lake",
-    "Canada"
+    "Jhelum",
+    "Equator",
+    "Cuba",
+    "Visakhapatnam Port"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00316",
+   "id": "general-knowledge-00314",
    "question": "Which agreement preceded the World Trade Organization?",
    "options": [
     "1995",
@@ -4755,58 +4725,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00317",
+   "id": "general-knowledge-00315",
    "question": "Which scheme provides free gas connections along with the Ujjwala scheme?",
    "options": [
-    "Ujjwala Plus",
-    "M. S. Swaminathan",
-    "M. S. Dhoni",
-    "Major economies of the world"
+    "Tejas",
+    "2022",
+    "All India Tiger Estimation",
+    "Ujjwala Plus"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00318",
+   "id": "general-knowledge-00316",
    "question": "What is the capital of Brunei?",
    "options": [
-    "Reykjavik",
     "Bandar Seri Begawan",
-    "Apia",
-    "Stockholm"
+    "Astana",
+    "Bamako",
+    "Sucre"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Brunei is Bandar Seri Begawan.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00319",
+   "id": "general-knowledge-00317",
    "question": "On which date is World Energy Conservation Day observed?",
    "options": [
-    "13 November",
-    "1 June",
-    "18 December",
-    "14 December"
+    "30 April",
+    "14 December",
+    "1 July",
+    "15 October"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Energy Conservation Day is observed on 14 December.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00320",
+   "id": "general-knowledge-00318",
    "question": "Where is the headquarters of SAARC?",
    "options": [
     "Kathmandu",
-    "Manila",
-    "Vienna",
-    "Basel"
+    "Rome",
+    "Shanghai",
+    "Geneva"
    ],
    "answer": 0,
    "explanation": "SAARC is headquartered at Kathmandu.",
@@ -4815,28 +4785,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00321",
-   "question": "Which sport uses teams of 7 players?",
-   "options": [
-    "Badminton (doubles)",
-    "Throwball",
-    "Kabaddi",
-    "Water polo"
-   ],
-   "answer": 1,
-   "explanation": "Teams of 7 players play Throwball.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00322",
+   "id": "general-knowledge-00319",
    "question": "Ranji Trophy is associated with which sport?",
    "options": [
     "Tennis",
-    "Golf",
+    "Football",
     "Cricket",
-    "Football"
+    "Badminton"
    ],
    "answer": 2,
    "explanation": "Ranji Trophy is associated with Cricket.",
@@ -4845,13 +4800,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00323",
+   "id": "general-knowledge-00320",
    "question": "Booker Prize is associated with which of the following?",
    "options": [
-    "Second highest military decoration of India",
+    "Second highest peacetime gallantry award of India",
     "British award for fiction",
-    "Coaching excellence in Indian sports",
-    "Third highest military decoration of India"
+    "Highest award in Indian cinema",
+    "Indian award in agricultural science"
    ],
    "answer": 1,
    "explanation": "Booker Prize — British award for fiction.",
@@ -4860,28 +4815,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00324",
+   "id": "general-knowledge-00321",
    "question": "Who is the author of Hamlet?",
    "options": [
-    "Arundhati Roy",
-    "Maxim Gorky",
+    "Mary Kom",
     "William Shakespeare",
-    "Sachin Tendulkar"
+    "Kalidasa",
+    "Jawaharlal Nehru"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Hamlet is written by William Shakespeare.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00325",
+   "id": "general-knowledge-00322",
    "question": "First country to host the modern Olympic Games is associated with which of the following?",
    "options": [
-    "Chamonix",
+    "Sirimavo Bandaranaike",
     "Greece",
-    "Joshua Slocum",
-    "Rabindranath Tagore"
+    "Uruguay",
+    "Wally Herbert"
    ],
    "answer": 1,
    "explanation": "First country to host the modern Olympic Games — Greece.",
@@ -4890,13 +4845,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00326",
+   "id": "general-knowledge-00323",
    "question": "Which is the largest desert in the world?",
    "options": [
-    "Andes",
-    "Australia",
+    "Switzerland",
+    "Arctic Ocean",
     "Antarctic Desert",
-    "Norway"
+    "Tibetan Plateau"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -4905,22 +4860,22 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00327",
-   "question": "Where is the Petra monument located?",
+   "id": "general-knowledge-00324",
+   "question": "Which continent is called the Dark Continent?",
    "options": [
-    "Jordan",
-    "Mumbai",
-    "Nile",
-    "Netherlands and Belgium"
+    "Mussoorie",
+    "Sahara Desert",
+    "Africa",
+    "Asia"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00328",
+   "id": "general-knowledge-00325",
    "question": "What is GNP minus depreciation called?",
    "options": [
     "General Agreement on Tariffs and Trade",
@@ -4935,58 +4890,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00329",
+   "id": "general-knowledge-00326",
    "question": "Which Indian city was the first to get a metro rail?",
    "options": [
-    "2022",
-    "Kolkata",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Udhampur-Srinagar-Baramulla Rail Link"
+    "Shanghai Cooperation Organisation",
+    "XPoSat",
+    "Satwiksairaj Rankireddy and Chirag Shetty",
+    "Kolkata"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00330",
+   "id": "general-knowledge-00327",
    "question": "What is the capital of Colombia?",
    "options": [
-    "Bucharest",
+    "Washington, D.C.",
+    "Niamey",
     "Bogota",
-    "Ljubljana",
-    "Djibouti"
+    "Baghdad"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Colombia is Bogota.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00331",
+   "id": "general-knowledge-00328",
    "question": "On which date is Earth Day observed?",
    "options": [
+    "14 November",
     "22 April",
-    "19 November",
-    "20 October",
-    "20 March"
+    "26 July",
+    "1 July"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Earth Day is observed on 22 April.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00332",
+   "id": "general-knowledge-00329",
    "question": "Where is the headquarters of World Bank?",
    "options": [
     "Washington, D.C.",
-    "Vienna",
-    "Manila",
-    "Lausanne"
+    "Kathmandu",
+    "Bern",
+    "Rome"
    ],
    "answer": 0,
    "explanation": "World Bank is headquartered at Washington, D.C..",
@@ -4995,112 +4950,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00333",
-   "question": "Which sport uses teams of 15 players?",
+   "id": "general-knowledge-00330",
+   "question": "Which sport uses teams of 9 players?",
    "options": [
-    "Rugby sevens",
-    "Ice hockey",
-    "Korfball",
-    "Rugby union"
+    "Cricket",
+    "Water polo",
+    "Football",
+    "Baseball"
    ],
    "answer": 3,
-   "explanation": "Teams of 15 players play Rugby union.",
+   "explanation": "Teams of 9 players play Baseball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00334",
+   "id": "general-knowledge-00331",
    "question": "Subroto Cup is associated with which sport?",
    "options": [
-    "Hockey",
+    "Football",
     "Cricket",
-    "Multi-sport",
-    "Football"
+    "Hockey",
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Subroto Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00335",
+   "id": "general-knowledge-00332",
    "question": "Nobel Prize is associated with which of the following?",
    "options": [
-    "Third highest peacetime gallantry award of India",
-    "British award for fiction",
-    "American award for music",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
+    "Highest literary award of India",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Performing arts award of India",
+    "Second highest peacetime gallantry award of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nobel Prize — International award for Physics, Chemistry, Medicine, Literature, Peace and Economics.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00336",
+   "id": "general-knowledge-00333",
    "question": "Who is the author of The Jungle Book?",
    "options": [
-    "Adolf Hitler",
     "Rudyard Kipling",
+    "Sigmund Freud",
     "Maulana Abul Kalam Azad",
-    "Charles Dickens"
+    "Charles Darwin"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Jungle Book is written by Rudyard Kipling.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00337",
+   "id": "general-knowledge-00334",
    "question": "First Winter Olympic Games were held in is associated with which of the following?",
    "options": [
-    "Neil Armstrong",
-    "Roald Amundsen",
-    "Rabindranath Tagore",
-    "Chamonix"
+    "Sirimavo Bandaranaike",
+    "Greece",
+    "Chamonix",
+    "Roger Bannister"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First Winter Olympic Games were held in — Chamonix.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00338",
+   "id": "general-knowledge-00335",
    "question": "Which is the most populous country in the world?",
    "options": [
-    "Indonesia",
-    "Andes",
-    "Angel Falls",
-    "India"
+    "India",
+    "Arunachal Pradesh",
+    "Switzerland",
+    "Lake Baikal"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00339",
-   "question": "Which is the highest mountain peak in the world?",
+   "id": "general-knowledge-00336",
+   "question": "Where is Machu Picchu located?",
    "options": [
-    "Mount Everest",
-    "Belgium",
-    "Cholamu Lake",
-    "Kazakhstan"
+    "Switzerland",
+    "Paris",
+    "Peru",
+    "Ganga"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00340",
+   "id": "general-knowledge-00337",
    "question": "Which is a direct tax in India?",
    "options": [
     "People's Bank of China",
@@ -5115,43 +5070,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00341",
+   "id": "general-knowledge-00338",
    "question": "Which Indian institution is the nodal agency for the Aspirational Districts Programme?",
    "options": [
-    "India Semiconductor Mission",
+    "H. S. Prannoy",
+    "Gujarat",
     "NITI Aayog",
-    "Kerala",
-    "Chilika Lake"
+    "2015"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00342",
+   "id": "general-knowledge-00339",
    "question": "What is the capital of Tunisia?",
    "options": [
+    "Port-au-Prince",
     "Tunis",
-    "Bratislava",
-    "Bangkok",
-    "Ljubljana"
+    "Managua",
+    "Tallinn"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Tunisia is Tunis.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00343",
+   "id": "general-knowledge-00340",
    "question": "On which date is World No Tobacco Day observed?",
    "options": [
-    "first Monday of October",
+    "10 December",
     "31 May",
-    "12 January",
-    "30 June"
+    "30 June",
+    "11 December"
    ],
    "answer": 1,
    "explanation": "World No Tobacco Day is observed on 31 May.",
@@ -5160,12 +5115,12 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00344",
+   "id": "general-knowledge-00341",
    "question": "Where is the headquarters of World Economic Forum?",
    "options": [
-    "London",
-    "Montreal",
-    "Berlin",
+    "The Hague",
+    "Geneva",
+    "Lausanne",
     "Cologny"
    ],
    "answer": 3,
@@ -5175,112 +5130,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00345",
+   "id": "general-knowledge-00342",
    "question": "Which sport uses teams of 11 players?",
    "options": [
+    "Baseball",
+    "Throwball",
     "Cricket",
-    "Kho Kho",
-    "Kabaddi",
-    "Basketball"
+    "Kho Kho"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Teams of 11 players play Cricket.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00346",
+   "id": "general-knowledge-00343",
    "question": "Syed Mushtaq Ali Trophy is associated with which sport?",
    "options": [
-    "Badminton",
-    "Cricket",
+    "Golf",
     "Football",
+    "Cricket",
     "Tennis"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Syed Mushtaq Ali Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00347",
+   "id": "general-knowledge-00344",
    "question": "Padma Shri is associated with which of the following?",
    "options": [
-    "Fourth highest civilian award of India",
-    "Lifetime achievement in Indian sports",
-    "American award for films",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
+    "Highest award in Indian cinema",
+    "Highest sporting honour of India",
+    "Indian literary award",
+    "Fourth highest civilian award of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Padma Shri — Fourth highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00348",
+   "id": "general-knowledge-00345",
    "question": "Who is the author of The Iliad?",
    "options": [
-    "Karl Marx and Friedrich Engels",
-    "Jawaharlal Nehru",
     "Homer",
-    "Helen Keller"
+    "Karl Marx",
+    "Kalidasa",
+    "Sarojini Naidu"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The Iliad is written by Homer.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00349",
+   "id": "general-knowledge-00346",
    "question": "First country to give women the vote is associated with which of the following?",
    "options": [
-    "United States of America",
-    "Valentina Tereshkova",
     "New Zealand",
-    "Soviet Union"
+    "England",
+    "Edmund Hillary",
+    "Abhinav Bindra"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First country to give women the vote — New Zealand.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00350",
+   "id": "general-knowledge-00347",
    "question": "Which state of India is called the Granary of India?",
    "options": [
-    "Surat",
-    "Ganga",
     "Punjab",
-    "Japan"
+    "Angel Falls",
+    "Lake Superior",
+    "Bengaluru"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00351",
-   "question": "Which country is the largest producer of bananas?",
+   "id": "general-knowledge-00348",
+   "question": "Which Indian port is a natural harbour on the west coast?",
    "options": [
-    "India",
-    "Ganga",
-    "New York",
-    "Guhar Moti"
+    "Longitude",
+    "Mumbai Port",
+    "Agra",
+    "Bhopal"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00352",
+   "id": "general-knowledge-00349",
    "question": "Which currency is used by most countries of the European Union?",
    "options": [
     "Euro",
@@ -5295,13 +5250,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00353",
+   "id": "general-knowledge-00350",
    "question": "Which international conference did India attend to announce climate targets?",
    "options": [
-    "Maharashtra",
-    "Atmanirbhar Bharat",
+    "Major economies of the world",
+    "Yudh Abhyas",
     "COP26",
-    "North East Special Infrastructure Development Scheme"
+    "2016"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -5310,157 +5265,157 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00354",
+   "id": "general-knowledge-00351",
    "question": "What is the capital of Paraguay?",
    "options": [
-    "Asmara",
-    "Vatican City",
-    "Asuncion",
-    "N'Djamena"
+    "Montevideo",
+    "Kuwait City",
+    "Santiago",
+    "Asuncion"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Paraguay is Asuncion.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00355",
+   "id": "general-knowledge-00352",
    "question": "On which date is World Habitat Day observed?",
    "options": [
-    "12 May",
-    "5 June",
-    "26 November",
-    "first Monday of October"
+    "first Monday of October",
+    "3 March",
+    "10 February",
+    "12 May"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Habitat Day is observed on first Monday of October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00356",
+   "id": "general-knowledge-00353",
    "question": "Where is the headquarters of Commonwealth of Nations?",
    "options": [
-    "Vienna",
+    "Lyon",
+    "Shanghai",
     "London",
-    "Geneva",
     "Washington, D.C."
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Commonwealth of Nations is headquartered at London.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00357",
+   "id": "general-knowledge-00354",
    "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Water polo",
+    "Hockey",
     "Polo",
-    "Basketball",
-    "Football"
+    "Football",
+    "Rugby sevens"
    ],
-   "answer": 0,
-   "explanation": "Teams of 7 players play Water polo.",
+   "answer": 3,
+   "explanation": "Teams of 7 players play Rugby sevens.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00358",
+   "id": "general-knowledge-00355",
    "question": "Grand Slam (Tennis) is associated with which sport?",
    "options": [
-    "Football",
     "Tennis",
+    "Hockey",
     "Badminton",
-    "Hockey"
+    "Table Tennis"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Grand Slam (Tennis) is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00359",
+   "id": "general-knowledge-00356",
    "question": "Right Livelihood Award is associated with which of the following?",
    "options": [
-    "Third highest military decoration of India",
+    "Award for brave children in India",
+    "Second highest peacetime gallantry award of India",
     "Alternative Nobel Prize",
-    "UNESCO award for popularisation of science",
-    "Coaching excellence in Indian sports"
+    "Indian literary award"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Right Livelihood Award — Alternative Nobel Prize.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00360",
+   "id": "general-knowledge-00357",
    "question": "Who is the author of The God of Small Things?",
    "options": [
-    "A. P. J. Abdul Kalam",
+    "Charles Darwin",
+    "Rudyard Kipling",
     "Arundhati Roy",
-    "Jawaharlal Nehru",
-    "Plato"
+    "William Shakespeare"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The God of Small Things is written by Arundhati Roy.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00361",
+   "id": "general-knowledge-00358",
    "question": "First person to reach the South Pole is associated with which of the following?",
    "options": [
-    "Sirimavo Bandaranaike",
     "Roald Amundsen",
-    "England",
-    "Roger Bannister"
+    "Abhinav Bindra",
+    "Edmund Hillary",
+    "Yuri Gagarin"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First person to reach the South Pole — Roald Amundsen.",
    "topic": "First in the World",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00362",
+   "id": "general-knowledge-00359",
    "question": "Which is the highest navigable lake in the world?",
    "options": [
-    "Ganga",
-    "Sundarbans Delta",
     "Lake Titicaca",
-    "Vatican City"
+    "Mariana Trench",
+    "Bengaluru",
+    "Norway"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00363",
-   "question": "In which ocean is the Mariana Trench located?",
+   "id": "general-knowledge-00360",
+   "question": "Where is the Qutub Minar located?",
    "options": [
-    "Kochi",
-    "Kerala",
-    "Pacific Ocean",
-    "Ellora"
+    "Delhi",
+    "Russia",
+    "Bihar",
+    "Arma Konda"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00364",
+   "id": "general-knowledge-00361",
    "question": "What does the Gini coefficient measure?",
    "options": [
     "Non-performing asset",
@@ -5475,88 +5430,88 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00365",
+   "id": "general-knowledge-00362",
    "question": "Which Indian is the fastest to score 50 ODI centuries?",
    "options": [
-    "Pradhan Mantri Gram Sadak Yojana",
     "Virat Kohli",
-    "England",
-    "Atmanirbhar Bharat"
+    "Major economies of the world",
+    "Pradhan Mantri Mudra Yojana",
+    "BRICS Summit"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00366",
+   "id": "general-knowledge-00363",
    "question": "What is the capital of Liechtenstein?",
    "options": [
-    "Mbabane",
-    "Porto-Novo",
-    "Bangkok",
-    "Vaduz"
+    "Kathmandu",
+    "Athens",
+    "Vaduz",
+    "Asuncion"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Liechtenstein is Vaduz.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00367",
+   "id": "general-knowledge-00364",
    "question": "On which date is Children's Day (India) observed?",
    "options": [
-    "15 October",
-    "30 April",
     "14 November",
-    "7 April"
+    "21 June",
+    "28 February",
+    "21 November"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Children's Day (India) is observed on 14 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00368",
+   "id": "general-knowledge-00365",
    "question": "Where is the headquarters of Shanghai Cooperation Organisation?",
    "options": [
-    "Beijing",
-    "Gland",
-    "London",
-    "Vienna"
+    "Paris",
+    "Geneva",
+    "Shanghai",
+    "Beijing"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Shanghai Cooperation Organisation is headquartered at Beijing.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00369",
-   "question": "Which sport uses teams of 7 players?",
+   "id": "general-knowledge-00366",
+   "question": "Which sport uses teams of 9 players?",
    "options": [
-    "Volleyball",
+    "Polo",
+    "Kho Kho",
     "Rugby sevens",
-    "Rugby union",
-    "Football"
+    "Netball"
    ],
    "answer": 1,
-   "explanation": "Teams of 7 players play Rugby sevens.",
+   "explanation": "Teams of 9 players play Kho Kho.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00370",
+   "id": "general-knowledge-00367",
    "question": "Asia Cup is associated with which sport?",
    "options": [
     "Football",
     "Cricket",
-    "Hockey",
-    "Tennis"
+    "Tennis",
+    "Badminton"
    ],
    "answer": 1,
    "explanation": "Asia Cup is associated with Cricket.",
@@ -5565,82 +5520,82 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00371",
+   "id": "general-knowledge-00368",
    "question": "Vyas Samman is associated with which of the following?",
    "options": [
-    "UNESCO award for popularisation of science",
-    "Indian literary award",
+    "Highest sporting honour of India",
+    "Second highest peacetime gallantry award of India",
     "Highest civilian award of India",
-    "Indian award in science and technology"
+    "Indian literary award"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Vyas Samman — Indian literary award.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00372",
+   "id": "general-knowledge-00369",
    "question": "Who is the author of Mahabharata?",
    "options": [
-    "Karl Marx and Friedrich Engels",
-    "Adolf Hitler",
     "Ved Vyasa",
-    "Vishnu Sharma"
+    "Salman Rushdie",
+    "Stephen Hawking",
+    "Maxim Gorky"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Mahabharata is written by Ved Vyasa.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00373",
-   "question": "Which of the following achievements belongs to Marie Curie?",
+   "id": "general-knowledge-00370",
+   "question": "Which of the following achievements belongs to Roger Bannister?",
    "options": [
-    "First Asian to win a Nobel Prize",
-    "First person to reach the North Pole by surface",
-    "First person to win two Nobel Prizes",
-    "First woman to win a Nobel Prize"
+    "First Indian woman to win an Olympic medal",
+    "First woman to win an Olympic gold in wrestling for India",
+    "First person to run a mile in under four minutes",
+    "First President of the United States"
    ],
    "answer": 2,
-   "explanation": "First person to win two Nobel Prizes belongs to Marie Curie.",
+   "explanation": "First person to run a mile in under four minutes belongs to Roger Bannister.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00374",
+   "id": "general-knowledge-00371",
    "question": "Which country has the largest population of any landlocked country?",
    "options": [
-    "Seven",
-    "Asia",
-    "Vatican City",
-    "Ethiopia"
+    "Tibet",
+    "Ganga",
+    "Ethiopia",
+    "Sundarbans"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00375",
-   "question": "Where is the Victoria Memorial located?",
+   "id": "general-knowledge-00372",
+   "question": "Which hill station is called the Queen of the Nilgiris?",
    "options": [
-    "United States of America",
-    "Kolkata",
-    "Angel Falls",
-    "Madhya Pradesh"
+    "Ooty",
+    "Russia",
+    "Mumbai Port",
+    "Visakhapatnam Port"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00376",
+   "id": "general-knowledge-00373",
    "question": "Which is the currency of Japan?",
    "options": [
     "Yen",
@@ -5655,58 +5610,58 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00377",
+   "id": "general-knowledge-00374",
    "question": "Which scheme promotes solar power in India?",
    "options": [
-    "Beti Bachao Beti Padhao",
-    "2014",
-    "PM Surya Ghar Muft Bijli Yojana",
-    "Lakshadweep"
+    "National Wetlands Conservation Programme",
+    "Vasudhaiva Kutumbakam",
+    "Sachin Tendulkar",
+    "PM Surya Ghar Muft Bijli Yojana"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00378",
+   "id": "general-knowledge-00375",
    "question": "What is the capital of Armenia?",
    "options": [
-    "Budapest",
-    "Ottawa",
-    "Yerevan",
-    "Sofia"
+    "Manila",
+    "Oslo",
+    "Rome",
+    "Yerevan"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Armenia is Yerevan.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00379",
+   "id": "general-knowledge-00376",
    "question": "On which date is International Mother Language Day observed?",
    "options": [
-    "22 December",
-    "21 February",
-    "15 August",
-    "5 June"
+    "15 September",
+    "20 May",
+    "28 July",
+    "21 February"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "International Mother Language Day is observed on 21 February.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00380",
+   "id": "general-knowledge-00377",
    "question": "Where is the headquarters of United Nations?",
    "options": [
     "New York",
-    "Geneva",
-    "Mumbai",
-    "Cologny"
+    "Cologny",
+    "The Hague",
+    "Geneva"
    ],
    "answer": 0,
    "explanation": "United Nations is headquartered at New York.",
@@ -5715,112 +5670,112 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00381",
+   "id": "general-knowledge-00378",
    "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Rugby sevens",
-    "Handball",
-    "Netball",
-    "Kho Kho"
+    "Volleyball",
+    "Kabaddi",
+    "Basketball",
+    "Table tennis (singles)"
    ],
-   "answer": 2,
-   "explanation": "Teams of 7 players play Netball.",
+   "answer": 1,
+   "explanation": "Teams of 7 players play Kabaddi.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00382",
+   "id": "general-knowledge-00379",
    "question": "Santosh Trophy is associated with which sport?",
    "options": [
+    "Football",
     "Cricket",
-    "Tennis",
     "Hockey",
-    "Football"
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Santosh Trophy is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00383",
+   "id": "general-knowledge-00380",
    "question": "Dronacharya Award is associated with which of the following?",
    "options": [
-    "Literary award for Indian languages",
-    "Indian literary award",
-    "Fourth highest civilian award of India",
-    "Coaching excellence in Indian sports"
+    "Award for brave children in India",
+    "Coaching excellence in Indian sports",
+    "Indian award in science and technology",
+    "Second highest civilian award of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Dronacharya Award — Coaching excellence in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00384",
+   "id": "general-knowledge-00381",
    "question": "Who is the author of Gitanjali and Other Songs?",
    "options": [
-    "Rabindranath Tagore",
-    "Adam Smith",
-    "Homer",
-    "Stephen Hawking"
+    "Plato",
+    "Sarojini Naidu",
+    "Maulana Abul Kalam Azad",
+    "Rabindranath Tagore"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Gitanjali and Other Songs is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00385",
-   "question": "Which of the following achievements belongs to Joshua Slocum?",
+   "id": "general-knowledge-00382",
+   "question": "Which of the following achievements belongs to England?",
    "options": [
-    "First person to sail solo around the world",
-    "First country to launch a satellite",
-    "First country to host the modern Olympic Games",
-    "First modern Olympic Games were held in"
+    "First person to reach the North Pole by surface",
+    "First woman Prime Minister in the world",
+    "First Secretary-General of the United Nations",
+    "First Cricket World Cup was held in"
    ],
-   "answer": 0,
-   "explanation": "First person to sail solo around the world belongs to Joshua Slocum.",
+   "answer": 3,
+   "explanation": "First Cricket World Cup was held in belongs to England.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00386",
+   "id": "general-knowledge-00383",
    "question": "Which city is called the City of Lights?",
    "options": [
-    "Bangladesh",
-    "Arabian Peninsula",
     "Paris",
-    "Amazon Rainforest"
+    "Greenland",
+    "Ireland",
+    "Angel Falls"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00387",
-   "question": "Which is the longest beach in India?",
+   "id": "general-knowledge-00384",
+   "question": "Which country is known as the Cockpit of Europe?",
    "options": [
-    "Ooty",
-    "Marina Beach",
-    "Yangtze",
-    "Five"
+    "Dead Sea",
+    "Doddabetta",
+    "Kibithu",
+    "Belgium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00388",
+   "id": "general-knowledge-00385",
    "question": "What is the investment in the equity of a company abroad called?",
    "options": [
     "Pradhan Mantri Jan Dhan Yojana",
@@ -5835,12 +5790,12 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00389",
+   "id": "general-knowledge-00386",
    "question": "Which Indian city was declared a UNESCO World Heritage City in 2017?",
    "options": [
-    "Manushi Chhillar",
-    "AstroSat",
-    "Marathi",
+    "Economic Survey",
+    "NITI Aayog",
+    "2021",
     "Ahmedabad"
    ],
    "answer": 3,
@@ -5850,73 +5805,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00390",
+   "id": "general-knowledge-00387",
    "question": "What is the capital of Vietnam?",
    "options": [
-    "Vatican City",
     "Hanoi",
+    "Zagreb",
     "Montevideo",
-    "Niamey"
+    "Tegucigalpa"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Vietnam is Hanoi.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00391",
+   "id": "general-knowledge-00388",
    "question": "On which date is World Meteorological Day observed?",
    "options": [
-    "8 September",
     "23 March",
-    "15 September",
-    "8 June"
+    "24 January",
+    "20 June",
+    "15 September"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World Meteorological Day is observed on 23 March.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00392",
+   "id": "general-knowledge-00389",
    "question": "Where is the headquarters of CERN?",
    "options": [
-    "Washington, D.C.",
-    "Paris",
-    "Gland",
-    "Geneva"
+    "Cologny",
+    "Geneva",
+    "New Delhi",
+    "Brussels"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "CERN is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00393",
-   "question": "Which sport uses teams of 5 players?",
+   "id": "general-knowledge-00390",
+   "question": "Which sport uses teams of 1 players?",
    "options": [
+    "Baseball",
     "Basketball",
-    "Football",
-    "Handball",
-    "Polo"
+    "Table tennis (singles)",
+    "Cricket"
    ],
-   "answer": 0,
-   "explanation": "Teams of 5 players play Basketball.",
+   "answer": 2,
+   "explanation": "Teams of 1 players play Table tennis (singles).",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00394",
+   "id": "general-knowledge-00391",
    "question": "National Film Award is associated with which of the following?",
    "options": [
-    "Indian literary award",
+    "British award for fiction",
     "Awards for Indian cinema",
-    "Asian award for public service",
-    "Highest peacetime gallantry award of India"
+    "Highest sporting honour of India",
+    "Third highest military decoration of India"
    ],
    "answer": 1,
    "explanation": "National Film Award — Awards for Indian cinema.",
@@ -5925,13 +5880,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00395",
+   "id": "general-knowledge-00392",
    "question": "Who is the author of The Story of My Life?",
    "options": [
-    "Adam Smith",
+    "Jawaharlal Nehru",
     "Helen Keller",
-    "Milkha Singh",
-    "William Shakespeare"
+    "Adolf Hitler",
+    "Kalidasa"
    ],
    "answer": 1,
    "explanation": "The Story of My Life is written by Helen Keller.",
@@ -5940,27 +5895,27 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00396",
-   "question": "Which of the following achievements belongs to Chamonix?",
+   "id": "general-knowledge-00393",
+   "question": "Which of the following achievements belongs to Valentina Tereshkova?",
    "options": [
-    "First President of the United States",
-    "First Winter Olympic Games were held in",
-    "First Cricket World Cup was held in",
-    "First Secretary-General of the United Nations"
+    "First country to send a human into space",
+    "First Indian woman to win an Olympic medal",
+    "First woman to win a Nobel Prize",
+    "First woman in space"
    ],
-   "answer": 1,
-   "explanation": "First Winter Olympic Games were held in belongs to Chamonix.",
+   "answer": 3,
+   "explanation": "First woman in space belongs to Valentina Tereshkova.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00397",
+   "id": "general-knowledge-00394",
    "question": "Which Indian city is called the Silicon Valley of India?",
    "options": [
-    "Surat",
-    "Amazon Rainforest",
-    "Sundarbans",
+    "Beijing",
+    "Bering Strait",
+    "Jodhpur",
     "Bengaluru"
    ],
    "answer": 3,
@@ -5970,222 +5925,222 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00398",
-   "question": "Which country has the largest natural gas reserves?",
+   "id": "general-knowledge-00395",
+   "question": "Which city is known as the City of Canals?",
    "options": [
-    "Tropic of Cancer",
     "Russia",
-    "Mount Everest",
-    "Angel Falls"
+    "Cuba",
+    "Venice",
+    "China"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00399",
+   "id": "general-knowledge-00396",
    "question": "Which bank was created from the Imperial Bank of India?",
    "options": [
-    "Cash Reserve Ratio",
+    "Microeconomics",
+    "Inflation",
     "State Bank of India",
-    "Yellow Revolution",
-    "IRDAI"
+    "Silver Fibre Revolution"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00400",
+   "id": "general-knowledge-00397",
    "question": "Which Indian river cleaning mission was extended to other rivers?",
    "options": [
-    "Kerala",
-    "Namami Gange",
-    "Maharashtra",
-    "Satish Dhawan Space Centre"
+    "Mudra Yojana",
+    "Chenab Bridge",
+    "Aryabhatta Research Institute of Observational Sciences telescope",
+    "Namami Gange"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00401",
+   "id": "general-knowledge-00398",
    "question": "What is the capital of Hungary?",
    "options": [
-    "Kigali",
-    "Addis Ababa",
-    "Budapest",
-    "Lima"
+    "Gaborone",
+    "Guatemala City",
+    "Sarajevo",
+    "Budapest"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Hungary is Budapest.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00402",
+   "id": "general-knowledge-00399",
    "question": "On which date is Independence Day (India) observed?",
    "options": [
-    "28 February",
-    "4 February",
-    "15 August",
-    "21 November"
+    "10 October",
+    "9 October",
+    "15 September",
+    "15 August"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Independence Day (India) is observed on 15 August.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00403",
+   "id": "general-knowledge-00400",
    "question": "Where is the headquarters of International Fund for Agricultural Development?",
    "options": [
-    "Shanghai",
-    "Vienna",
-    "Paris",
-    "Rome"
+    "Basel",
+    "Lausanne",
+    "Rome",
+    "Geneva"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "International Fund for Agricultural Development is headquartered at Rome.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00404",
-   "question": "Which sport uses teams of 7 players?",
+   "id": "general-knowledge-00401",
+   "question": "Which sport uses teams of 8 players?",
    "options": [
-    "Korfball",
-    "Table tennis (singles)",
-    "Badminton (doubles)",
-    "Handball"
+    "Baseball",
+    "Volleyball",
+    "Netball",
+    "Korfball"
    ],
    "answer": 3,
-   "explanation": "Teams of 7 players play Handball.",
+   "explanation": "Teams of 8 players play Korfball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00405",
+   "id": "general-knowledge-00402",
    "question": "Nehru Cup is associated with which sport?",
    "options": [
-    "Hockey",
-    "Badminton",
+    "Golf",
     "Cricket",
-    "Football"
+    "Football",
+    "Table Tennis"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Nehru Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00406",
+   "id": "general-knowledge-00403",
    "question": "Kirti Chakra is associated with which of the following?",
    "options": [
-    "American award for music",
+    "Highest award in Indian cinema",
+    "Lifetime achievement in Indian sports",
     "Second highest peacetime gallantry award of India",
-    "Indian literary award",
-    "British award for fiction"
+    "Outstanding performance in Indian sports"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kirti Chakra — Second highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00407",
+   "id": "general-knowledge-00404",
    "question": "Who is the author of Abhijnanashakuntalam?",
    "options": [
-    "Stephen Hawking",
-    "Charles Dickens",
+    "Charles Darwin",
     "Kalidasa",
-    "Maulana Abul Kalam Azad"
+    "A. P. J. Abdul Kalam",
+    "John Milton"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Abhijnanashakuntalam is written by Kalidasa.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00408",
-   "question": "Which of the following achievements belongs to Roger Bannister?",
+   "id": "general-knowledge-00405",
+   "question": "Which of the following achievements belongs to Athens?",
    "options": [
-    "First country to send a human into space",
-    "First person to run a mile in under four minutes",
-    "First Indian woman to win an Olympic medal",
-    "First modern Olympic Games were held in"
+    "First country to land a man on the Moon",
+    "First person to climb Mount Everest",
+    "First modern Olympic Games were held in",
+    "First person to run a mile in under four minutes"
    ],
-   "answer": 1,
-   "explanation": "First person to run a mile in under four minutes belongs to Roger Bannister.",
+   "answer": 2,
+   "explanation": "First modern Olympic Games were held in belongs to Athens.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00409",
+   "id": "general-knowledge-00406",
    "question": "Which is the smallest state of India by area?",
    "options": [
-    "West Bengal",
+    "Lucknow",
+    "Palk Strait",
     "Goa",
-    "Tibet",
-    "Lake Titicaca"
+    "Maharashtra"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00410",
-   "question": "Which is the largest continent by population density?",
+   "id": "general-knowledge-00407",
+   "question": "Which is the largest man-made lake in India?",
    "options": [
-    "New York",
-    "Kerala",
-    "Indonesia",
-    "Asia"
+    "Gobind Ballabh Pant Sagar",
+    "Bihar",
+    "Arabian Sea",
+    "Anamudi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00411",
+   "id": "general-knowledge-00408",
    "question": "What is the cost of the next best alternative forgone called?",
    "options": [
-    "Dumping",
-    "Opportunity cost",
-    "Reverse repo",
-    "Karl Marx"
+    "Nifty",
+    "Deflation",
+    "Inflation",
+    "Opportunity cost"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00412",
+   "id": "general-knowledge-00409",
    "question": "Which Indian space mission studied the lunar south pole region?",
    "options": [
-    "H. S. Prannoy",
-    "Pradhan Mantri Jan Dhan Yojana",
-    "Ayushman Bharat",
+    "New Delhi",
+    "Satish Dhawan Space Centre",
+    "India",
     "Chandrayaan-3"
    ],
    "answer": 3,
@@ -6195,73 +6150,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00413",
+   "id": "general-knowledge-00410",
    "question": "What is the capital of Barbados?",
    "options": [
-    "Port of Spain",
-    "Mogadishu",
-    "Lome",
-    "Bridgetown"
+    "Bridgetown",
+    "Havana",
+    "Moscow",
+    "Santiago"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Barbados is Bridgetown.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00414",
+   "id": "general-knowledge-00411",
    "question": "On which date is World Press Freedom Day observed?",
    "options": [
-    "30 June",
-    "1 May",
+    "28 July",
     "3 May",
-    "third Thursday of November"
+    "24 October",
+    "1 June"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World Press Freedom Day is observed on 3 May.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00415",
+   "id": "general-knowledge-00412",
    "question": "Where is the headquarters of Bank for International Settlements?",
    "options": [
-    "Kathmandu",
-    "Amsterdam",
-    "Basel",
-    "Gland"
+    "Lyon",
+    "Zurich",
+    "New York",
+    "Basel"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Bank for International Settlements is headquartered at Basel.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00416",
-   "question": "Which sport uses teams of 9 players?",
+   "id": "general-knowledge-00413",
+   "question": "Which sport uses teams of 2 players?",
    "options": [
-    "Water polo",
-    "Baseball",
-    "Basketball",
-    "Rugby union"
+    "Kabaddi",
+    "Table tennis (singles)",
+    "Hockey",
+    "Badminton (doubles)"
    ],
-   "answer": 1,
-   "explanation": "Teams of 9 players play Baseball.",
+   "answer": 3,
+   "explanation": "Teams of 2 players play Badminton (doubles).",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00417",
+   "id": "general-knowledge-00414",
    "question": "The Ashes is associated with which sport?",
    "options": [
     "Cricket",
-    "Tennis",
+    "Table Tennis",
     "Football",
-    "Multi-sport"
+    "Hockey"
    ],
    "answer": 0,
    "explanation": "The Ashes is associated with Cricket.",
@@ -6270,13 +6225,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00418",
+   "id": "general-knowledge-00415",
    "question": "Saraswati Samman is associated with which of the following?",
    "options": [
-    "Indian award for peace, disarmament and development",
+    "American award for films",
     "Indian literary award",
-    "Highest sporting honour of India",
-    "Highest peacetime gallantry award of India"
+    "Indian award in agricultural science",
+    "Literary award for Indian languages"
    ],
    "answer": 1,
    "explanation": "Saraswati Samman — Indian literary award.",
@@ -6285,73 +6240,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00419",
+   "id": "general-knowledge-00416",
    "question": "Who is the author of Ramayana?",
    "options": [
+    "Shrilal Shukla",
+    "Adam Smith",
     "Valmiki",
-    "Jonathan Swift",
-    "Ved Vyasa",
-    "Mahatma Gandhi"
+    "Rabindranath Tagore"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Ramayana is written by Valmiki.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00420",
-   "question": "Which of the following achievements belongs to England?",
+   "id": "general-knowledge-00417",
+   "question": "Which of the following achievements belongs to Junko Tabei?",
    "options": [
-    "First country to host the modern Olympic Games",
-    "First Cricket World Cup was held in",
-    "First Secretary-General of the United Nations",
-    "First person to reach the South Pole"
+    "First person to walk on the Moon",
+    "First woman to climb Mount Everest",
+    "First woman Prime Minister in the world",
+    "First country to launch a satellite"
    ],
    "answer": 1,
-   "explanation": "First Cricket World Cup was held in belongs to England.",
+   "explanation": "First woman to climb Mount Everest belongs to Junko Tabei.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00421",
+   "id": "general-knowledge-00418",
    "question": "Which is the easternmost state of India?",
    "options": [
-    "Strait of Gibraltar",
     "Arunachal Pradesh",
-    "Mount Everest",
-    "India"
+    "Surat",
+    "New York",
+    "Indonesia"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00422",
-   "question": "Which plateau is known as the Roof of the World?",
+   "id": "general-knowledge-00419",
+   "question": "Which is the largest cold desert in the world?",
    "options": [
-    "Kerala",
-    "Indira Col",
-    "Gobind Ballabh Pant Sagar",
-    "Pamir Plateau"
+    "India",
+    "Antarctic Desert",
+    "Tapti",
+    "Jhelum"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00423",
+   "id": "general-knowledge-00420",
    "question": "Which scheme provides subsidised food grains to the poor?",
    "options": [
-    "Yellow Revolution",
+    "International Development Association",
     "Gross National Product",
     "Public Distribution System",
-    "Dumping"
+    "Deposit insurance"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -6360,103 +6315,103 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00424",
+   "id": "general-knowledge-00421",
    "question": "Which index measures corruption perception across countries?",
    "options": [
-    "2024",
-    "Corruption Perceptions Index",
-    "Unified Lending Interface",
-    "Chennai"
+    "2016",
+    "International Year of Millets 2023",
+    "2023",
+    "Corruption Perceptions Index"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00425",
+   "id": "general-knowledge-00422",
    "question": "What is the capital of Angola?",
    "options": [
+    "Tunis",
     "Luanda",
-    "Ljubljana",
-    "Rome",
-    "Quito"
+    "Monaco",
+    "Wellington"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Angola is Luanda.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00426",
+   "id": "general-knowledge-00423",
    "question": "On which date is World Cancer Day observed?",
    "options": [
+    "10 January",
+    "11 October",
     "4 February",
-    "21 September",
-    "10 October",
-    "31 May"
+    "19 August"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Cancer Day is observed on 4 February.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00427",
+   "id": "general-knowledge-00424",
    "question": "Where is the headquarters of United Nations Industrial Development Organization?",
    "options": [
-    "Geneva",
-    "Vienna",
-    "Beijing",
-    "New York"
+    "London",
+    "New York",
+    "Bern",
+    "Vienna"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "United Nations Industrial Development Organization is headquartered at Vienna.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00428",
-   "question": "Which sport uses teams of 7 players?",
+   "id": "general-knowledge-00425",
+   "question": "Which sport uses teams of 5 players?",
    "options": [
-    "Netball",
-    "Badminton (doubles)",
-    "Kabaddi",
-    "Handball"
+    "Basketball",
+    "Throwball",
+    "Baseball",
+    "Rugby sevens"
    ],
-   "answer": 2,
-   "explanation": "Teams of 7 players play Kabaddi.",
+   "answer": 0,
+   "explanation": "Teams of 5 players play Basketball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00429",
+   "id": "general-knowledge-00426",
    "question": "World Test Championship is associated with which sport?",
    "options": [
-    "Cricket",
     "Tennis",
-    "Table Tennis",
-    "Hockey"
+    "Football",
+    "Cricket",
+    "Golf"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Test Championship is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00430",
+   "id": "general-knowledge-00427",
    "question": "Pulitzer Prize is associated with which of the following?",
    "options": [
-    "Highest peacetime gallantry award of India",
-    "Indian award for research",
+    "Indian literary award",
+    "Third highest peacetime gallantry award of India",
     "American award for journalism and letters",
-    "Coaching excellence in Indian sports"
+    "Second highest military decoration of India"
    ],
    "answer": 2,
    "explanation": "Pulitzer Prize — American award for journalism and letters.",
@@ -6465,73 +6420,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00431",
+   "id": "general-knowledge-00428",
    "question": "Who is the author of Das Kapital?",
    "options": [
-    "William Shakespeare",
-    "Nelson Mandela",
-    "Adolf Hitler",
-    "Karl Marx"
+    "Karl Marx",
+    "Leo Tolstoy",
+    "A. P. J. Abdul Kalam",
+    "Adam Smith"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Das Kapital is written by Karl Marx.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00432",
-   "question": "Which of the following achievements belongs to Rabindranath Tagore?",
+   "id": "general-knowledge-00429",
+   "question": "Which of the following achievements belongs to Chamonix?",
    "options": [
+    "First country to launch a satellite",
     "First woman in space",
-    "First person to reach the South Pole",
-    "First Indian to win a Nobel Prize",
-    "First President of the United States"
+    "First Winter Olympic Games were held in",
+    "First Cricket World Cup was held in"
    ],
    "answer": 2,
-   "explanation": "First Indian to win a Nobel Prize belongs to Rabindranath Tagore.",
+   "explanation": "First Winter Olympic Games were held in belongs to Chamonix.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00433",
+   "id": "general-knowledge-00430",
    "question": "Which is the northernmost state of India?",
    "options": [
-    "Arma Konda",
-    "Arctic Ocean",
-    "Ganga",
-    "Jammu and Kashmir"
+    "Panama Canal",
+    "Jammu and Kashmir",
+    "Gujarat",
+    "Beijing"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00434",
-   "question": "Which is the highest peak of the Nilgiri hills?",
+   "id": "general-knowledge-00431",
+   "question": "Which is the longest mountain range on land?",
    "options": [
-    "Doddabetta",
-    "Jordan",
-    "Latitude",
-    "Baku"
+    "Ireland",
+    "Russia",
+    "Punjab",
+    "Andes"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00435",
+   "id": "general-knowledge-00432",
    "question": "Which article provides for the Finance Commission?",
    "options": [
-    "DICGC",
-    "Central Board of Direct Taxes",
+    "NABARD",
+    "White Revolution",
     "Article 280",
-    "1991"
+    "1935"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -6540,57 +6495,57 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00436",
+   "id": "general-knowledge-00433",
    "question": "Which report measures the state of the environment in India?",
    "options": [
-    "Uttar Pradesh",
     "State of the Environment Report",
-    "International Year of Millets",
-    "DigiLocker"
+    "Kerala",
+    "Arunachal Pradesh",
+    "Tejas"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00437",
+   "id": "general-knowledge-00434",
    "question": "What is the capital of Mozambique?",
    "options": [
-    "Freetown",
+    "Monrovia",
+    "Pretoria",
     "Maputo",
-    "Valletta",
-    "Djibouti"
+    "Mbabane"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Mozambique is Maputo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00438",
+   "id": "general-knowledge-00435",
    "question": "On which date is International Day of the World's Indigenous Peoples observed?",
    "options": [
-    "24 January",
-    "1 December",
-    "1 June",
-    "9 August"
+    "23 April",
+    "9 August",
+    "11 May",
+    "22 March"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "International Day of the World's Indigenous Peoples is observed on 9 August.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00439",
+   "id": "general-knowledge-00436",
    "question": "Where is the headquarters of UN High Commissioner for Refugees?",
    "options": [
-    "Jakarta",
-    "London",
-    "Washington, D.C.",
+    "Vienna",
+    "Cologny",
+    "Rome",
     "Geneva"
    ],
    "answer": 3,
@@ -6600,148 +6555,148 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00440",
+   "id": "general-knowledge-00437",
    "question": "Which sport uses teams of 6 players?",
    "options": [
-    "Rugby sevens",
-    "Ice hockey",
-    "Polo",
-    "Korfball"
+    "Football",
+    "Volleyball",
+    "Cricket",
+    "Kho Kho"
    ],
    "answer": 1,
-   "explanation": "Teams of 6 players play Ice hockey.",
+   "explanation": "Teams of 6 players play Volleyball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00441",
+   "id": "general-knowledge-00438",
    "question": "Irani Cup is associated with which sport?",
    "options": [
-    "Football",
-    "Hockey",
     "Cricket",
-    "Tennis"
+    "Hockey",
+    "Badminton",
+    "Football"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Irani Cup is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00442",
+   "id": "general-knowledge-00439",
    "question": "Arjuna Award is associated with which of the following?",
    "options": [
-    "Performing arts award of India",
-    "Coaching excellence in Indian sports",
-    "Second highest peacetime gallantry award of India",
-    "Outstanding performance in Indian sports"
+    "Highest peacetime gallantry award of India",
+    "Indian literary award",
+    "Outstanding performance in Indian sports",
+    "Coaching excellence in Indian sports"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Arjuna Award — Outstanding performance in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00443",
+   "id": "general-knowledge-00440",
    "question": "Who is the author of India Wins Freedom?",
    "options": [
-    "Jonathan Swift",
     "Maulana Abul Kalam Azad",
-    "Helen Keller",
-    "William Shakespeare"
+    "Mary Kom",
+    "A. P. J. Abdul Kalam",
+    "Homer"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "India Wins Freedom is written by Maulana Abul Kalam Azad.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00444",
-   "question": "Which of the following achievements belongs to Junko Tabei?",
+   "id": "general-knowledge-00441",
+   "question": "Which of the following achievements belongs to Yuri Gagarin?",
    "options": [
-    "First person to reach the South Pole",
-    "First woman to climb Mount Everest",
-    "First FIFA World Cup was held in",
-    "First person to win two Nobel Prizes"
+    "First human in space",
+    "First woman to fly solo across the Atlantic",
+    "First country to send a human into space",
+    "First person to reach the North Pole by surface"
    ],
-   "answer": 1,
-   "explanation": "First woman to climb Mount Everest belongs to Junko Tabei.",
+   "answer": 0,
+   "explanation": "First human in space belongs to Yuri Gagarin.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00445",
+   "id": "general-knowledge-00442",
    "question": "Which is the largest state of India by area?",
    "options": [
-    "Mumbai",
-    "Canada",
-    "Amazon",
-    "Rajasthan"
+    "Gujarat",
+    "Rajasthan",
+    "Udaipur",
+    "Palk Strait"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00446",
-   "question": "Which city is called the Windy City?",
+   "id": "general-knowledge-00443",
+   "question": "Which city is known as the City of Lights?",
    "options": [
-    "Hyderabad",
-    "Chicago",
-    "Lake Victoria",
-    "Jawaharlal Nehru Port"
+    "Paris",
+    "West Bengal",
+    "Ganga",
+    "United States of America"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00447",
+   "id": "general-knowledge-00444",
    "question": "Which institution prints currency notes in India?",
    "options": [
+    "Cash Reserve Ratio",
+    "Amartya Sen",
     "Reserve Bank of India",
-    "Reverse repo",
-    "Beijing",
-    "Bank of India"
+    "RBI Act, 1934"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00448",
+   "id": "general-knowledge-00445",
    "question": "Which country hosted the 2023 Asian Games?",
    "options": [
+    "Reserve Bank of India",
+    "Kerala",
     "China",
-    "Vivek Express",
-    "Mary Kom",
-    "Sikkim"
+    "Swachh Bharat Abhiyan"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00449",
+   "id": "general-knowledge-00446",
    "question": "What is the capital of Bolivia?",
    "options": [
-    "Ankara",
-    "Zagreb",
+    "Yamoussoukro",
+    "Maputo",
     "Sucre",
-    "Conakry"
+    "Dublin"
    ],
    "answer": 2,
    "explanation": "The capital of Bolivia is Sucre.",
@@ -6750,283 +6705,118 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00450",
+   "id": "general-knowledge-00447",
    "question": "On which date is World Vegan Day observed?",
    "options": [
-    "26 January",
-    "27 September",
-    "22 April",
-    "1 November"
+    "10 February",
+    "5 June",
+    "1 November",
+    "20 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Vegan Day is observed on 1 November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00451",
+   "id": "general-knowledge-00448",
    "question": "Where is the headquarters of World Wide Fund for Nature?",
    "options": [
-    "Vienna",
-    "London",
+    "Washington, D.C.",
     "Gland",
-    "Montreal"
+    "Beijing",
+    "Vienna"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World Wide Fund for Nature is headquartered at Gland.",
    "topic": "Organisations and Headquarters",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00452",
-   "question": "Which sport uses teams of 4 players?",
+   "id": "general-knowledge-00449",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Volleyball",
     "Cricket",
-    "Korfball",
-    "Polo"
+    "Kho Kho",
+    "Water polo",
+    "Hockey"
    ],
-   "answer": 3,
-   "explanation": "Teams of 4 players play Polo.",
+   "answer": 2,
+   "explanation": "Teams of 7 players play Water polo.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00453",
-   "question": "Which award is described as: Indian literary award?",
+   "id": "general-knowledge-00450",
+   "question": "Corbillon Cup is associated with which sport?",
    "options": [
-    "Dhyan Chand Award",
-    "Sangeet Natak Akademi Award",
-    "Saraswati Samman",
-    "Param Vir Chakra"
-   ],
-   "answer": 2,
-   "explanation": "Indian literary award describes Saraswati Samman.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00454",
-   "question": "Who is the author of Midnight's Children?",
-   "options": [
-    "Sigmund Freud",
-    "Munshi Premchand",
-    "Salman Rushdie",
-    "Charles Darwin"
-   ],
-   "answer": 2,
-   "explanation": "Midnight's Children is written by Salman Rushdie.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00455",
-   "question": "Which of the following achievements belongs to United States of America?",
-   "options": [
-    "First person to run a mile in under four minutes",
-    "First woman Prime Minister in the world",
-    "First person to sail solo around the world",
-    "First country to land a man on the Moon"
-   ],
-   "answer": 3,
-   "explanation": "First country to land a man on the Moon belongs to United States of America.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00456",
-   "question": "Which is the most populous state of India?",
-   "options": [
-    "Dead Sea",
-    "Asia",
-    "Chilika Lake",
-    "Uttar Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00457",
-   "question": "Where are the Ellora Caves located?",
-   "options": [
-    "OPEC",
-    "Godavari",
-    "Maharashtra",
-    "Asia"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00458",
-   "question": "Which sector is known as the tertiary sector of the economy?",
-   "options": [
-    "Income tax",
-    "SARFAESI Act, 2002",
-    "Payment bank",
-    "Services"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00459",
-   "question": "Which Indian Air Force officer is set to fly on the Gaganyaan mission?",
-   "options": [
-    "BRICS Summit",
-    "Group Captain Prasanth Balakrishnan Nair",
-    "Satwiksairaj Rankireddy and Chirag Shetty",
-    "2000"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00460",
-   "question": "What is the capital of Gambia?",
-   "options": [
-    "Monrovia",
-    "Banjul",
-    "Buenos Aires",
-    "Guatemala City"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Gambia is Banjul.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00461",
-   "question": "On which date is Human Rights Day observed?",
-   "options": [
-    "10 December",
-    "23 March",
-    "26 January",
-    "21 September"
-   ],
-   "answer": 0,
-   "explanation": "Human Rights Day is observed on 10 December.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00462",
-   "question": "Where is the headquarters of FIFA?",
-   "options": [
-    "Rome",
-    "Geneva",
-    "Zurich",
-    "Gland"
-   ],
-   "answer": 2,
-   "explanation": "FIFA is headquartered at Zurich.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00463",
-   "question": "Which sport uses teams of 6 players?",
-   "options": [
-    "Volleyball",
-    "Handball",
+    "Table Tennis",
+    "Football",
     "Hockey",
-    "Table tennis (singles)"
+    "Cricket"
    ],
    "answer": 0,
-   "explanation": "Teams of 6 players play Volleyball.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00464",
-   "question": "Deodhar Trophy is associated with which sport?",
-   "options": [
-    "Tennis",
-    "Cricket",
-    "Badminton",
-    "Football"
-   ],
-   "answer": 1,
-   "explanation": "Deodhar Trophy is associated with Cricket.",
+   "explanation": "Corbillon Cup is associated with Table Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00465",
+   "id": "general-knowledge-00451",
    "question": "Which award is described as: Coaching excellence in Indian sports?",
    "options": [
-    "Sahitya Akademi Award",
+    "Arjuna Award",
+    "Nobel Prize",
     "Dronacharya Award",
-    "Shanti Swarup Bhatnagar Prize",
-    "Saraswati Samman"
+    "Sangeet Natak Akademi Award"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Coaching excellence in Indian sports describes Dronacharya Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00466",
-   "question": "Who is the author of The Origin of Species by Means of Natural Selection?",
+   "id": "general-knowledge-00452",
+   "question": "Who is the author of Midnight's Children?",
    "options": [
+    "Jawaharlal Nehru",
     "Munshi Premchand",
-    "Jane Austen",
-    "Charles Darwin",
-    "Kalidasa"
+    "Plato",
+    "Salman Rushdie"
    ],
-   "answer": 2,
-   "explanation": "The Origin of Species by Means of Natural Selection is written by Charles Darwin.",
+   "answer": 3,
+   "explanation": "Midnight's Children is written by Salman Rushdie.",
    "topic": "Books and Authors",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00467",
-   "question": "Which of the following achievements belongs to Athens?",
+   "id": "general-knowledge-00453",
+   "question": "Which of the following achievements belongs to George Washington?",
    "options": [
-    "First Secretary-General of the United Nations",
-    "First modern Olympic Games were held in",
-    "First country to host the modern Olympic Games",
-    "First woman Prime Minister in the world"
+    "First President of the United States",
+    "First person to win two Nobel Prizes",
+    "First woman to win a Nobel Prize",
+    "First woman to fly solo across the Atlantic"
    ],
-   "answer": 1,
-   "explanation": "First modern Olympic Games were held in belongs to Athens.",
+   "answer": 0,
+   "explanation": "First President of the United States belongs to George Washington.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00468",
-   "question": "Which is the southernmost point of India?",
+   "id": "general-knowledge-00454",
+   "question": "Which is the most populous state of India?",
    "options": [
-    "South China Sea",
-    "Bengaluru",
-    "Indira Point",
-    "India"
+    "Maharashtra",
+    "Tibetan Plateau",
+    "Uttar Pradesh",
+    "Antarctica"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -7035,13 +6825,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00469",
-   "question": "Where is the Kailasa Temple located?",
+   "id": "general-knowledge-00455",
+   "question": "Which strait separates Malaysia from Indonesia?",
    "options": [
-    "India",
-    "Apennines",
-    "Ellora",
-    "Madhya Pradesh"
+    "Vatican City",
+    "Russia",
+    "Strait of Malacca",
+    "China"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -7050,28 +6840,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00470",
-   "question": "Which organ of the World Bank provides loans to the poorest countries?",
+   "id": "general-knowledge-00456",
+   "question": "Which sector is known as the tertiary sector of the economy?",
    "options": [
-    "Progressive tax",
-    "US Dollar",
-    "International Development Association",
-    "Four"
+    "Services",
+    "Pound Sterling",
+    "Customs duty",
+    "Union Finance Minister"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00471",
-   "question": "Which high-speed rail project is being built in India with Japanese assistance?",
+   "id": "general-knowledge-00457",
+   "question": "Which Indian Air Force officer is set to fly on the Gaganyaan mission?",
    "options": [
-    "Mangalyaan",
-    "India Semiconductor Mission",
-    "Cyclone Phailin",
-    "Mumbai-Ahmedabad High Speed Rail"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Manushi Chhillar",
+    "Transparency International",
+    "Group Captain Prasanth Balakrishnan Nair"
    ],
    "answer": 3,
    "explanation": "Recent events and schemes.",
@@ -7080,43 +6870,223 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00472",
-   "question": "What is the capital of Suriname?",
+   "id": "general-knowledge-00458",
+   "question": "What is the capital of Gambia?",
    "options": [
-    "Paramaribo",
-    "Tripoli",
-    "Reykjavik",
-    "Sofia"
+    "Banjul",
+    "San Salvador",
+    "Thimphu",
+    "Ulaanbaatar"
    ],
    "answer": 0,
+   "explanation": "The capital of Gambia is Banjul.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00459",
+   "question": "On which date is Human Rights Day observed?",
+   "options": [
+    "20 October",
+    "10 December",
+    "4 January",
+    "21 November"
+   ],
+   "answer": 1,
+   "explanation": "Human Rights Day is observed on 10 December.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00460",
+   "question": "Where is the headquarters of FIFA?",
+   "options": [
+    "Geneva",
+    "Zurich",
+    "Amsterdam",
+    "Bern"
+   ],
+   "answer": 1,
+   "explanation": "FIFA is headquartered at Zurich.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00461",
+   "question": "Which sport uses teams of 15 players?",
+   "options": [
+    "Rugby union",
+    "Throwball",
+    "Ice hockey",
+    "Polo"
+   ],
+   "answer": 0,
+   "explanation": "Teams of 15 players play Rugby union.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00462",
+   "question": "Deodhar Trophy is associated with which sport?",
+   "options": [
+    "Badminton",
+    "Football",
+    "Tennis",
+    "Cricket"
+   ],
+   "answer": 3,
+   "explanation": "Deodhar Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00463",
+   "question": "Which award is described as: Second highest peacetime gallantry award of India?",
+   "options": [
+    "Major Dhyan Chand Khel Ratna Award",
+    "Kirti Chakra",
+    "Gandhi Peace Prize",
+    "Saraswati Samman"
+   ],
+   "answer": 1,
+   "explanation": "Second highest peacetime gallantry award of India describes Kirti Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00464",
+   "question": "Who is the author of The Origin of Species by Means of Natural Selection?",
+   "options": [
+    "Charles Darwin",
+    "Arundhati Roy",
+    "Sarojini Naidu",
+    "Helen Keller"
+   ],
+   "answer": 0,
+   "explanation": "The Origin of Species by Means of Natural Selection is written by Charles Darwin.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00465",
+   "question": "Which of the following achievements belongs to Joshua Slocum?",
+   "options": [
+    "First Cricket World Cup was held in",
+    "First person to sail solo around the world",
+    "First woman to climb Mount Everest",
+    "First FIFA World Cup was held in"
+   ],
+   "answer": 1,
+   "explanation": "First person to sail solo around the world belongs to Joshua Slocum.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00466",
+   "question": "Which is the southernmost point of India?",
+   "options": [
+    "Indira Point",
+    "Andhra Pradesh",
+    "Mount Everest",
+    "Ahmedabad"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00467",
+   "question": "Which river flows through the Grand Canyon?",
+   "options": [
+    "Prime Meridian",
+    "Colorado",
+    "United States of America",
+    "Kerala"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00468",
+   "question": "Which organ of the World Bank provides loans to the poorest countries?",
+   "options": [
+    "Gross National Product",
+    "International Development Association",
+    "Four",
+    "Central Board of Direct Taxes"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00469",
+   "question": "Which high-speed rail project is being built in India with Japanese assistance?",
+   "options": [
+    "Karpoori Thakur",
+    "Mumbai-Ahmedabad High Speed Rail",
+    "Howrah Junction",
+    "Tiger"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00470",
+   "question": "What is the capital of Suriname?",
+   "options": [
+    "Port Moresby",
+    "Dublin",
+    "Skopje",
+    "Paramaribo"
+   ],
+   "answer": 3,
    "explanation": "The capital of Suriname is Paramaribo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00473",
+   "id": "general-knowledge-00471",
    "question": "On which date is World Braille Day observed?",
    "options": [
-    "15 October",
-    "3 May",
-    "16 October",
-    "4 January"
+    "8 September",
+    "4 January",
+    "29 August",
+    "30 November"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Braille Day is observed on 4 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00474",
+   "id": "general-knowledge-00472",
    "question": "Where is the headquarters of OPEC?",
    "options": [
     "Vienna",
-    "The Hague",
-    "Brussels",
-    "New Delhi"
+    "Mumbai",
+    "Nairobi",
+    "Amsterdam"
    ],
    "answer": 0,
    "explanation": "OPEC is headquartered at Vienna.",
@@ -7125,58 +7095,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00475",
+   "id": "general-knowledge-00473",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Badminton (doubles) - 7",
-    "Badminton (doubles) - 2",
-    "Badminton (doubles) - 5",
-    "Badminton (doubles) - 11"
+    "Korfball - 2",
+    "Korfball - 8",
+    "Korfball - 15",
+    "Korfball - 7"
    ],
    "answer": 1,
-   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
+   "explanation": "Only Korfball - 8 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00476",
-   "question": "Wimbledon is associated with which sport?",
+   "id": "general-knowledge-00474",
+   "question": "Which award is described as: Performing arts award of India?",
    "options": [
-    "Football",
-    "Tennis",
-    "Badminton",
-    "Multi-sport"
-   ],
-   "answer": 1,
-   "explanation": "Wimbledon is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00477",
-   "question": "Which award is described as: Highest military decoration of India?",
-   "options": [
-    "Param Vir Chakra",
-    "Infosys Prize",
     "Sangeet Natak Akademi Award",
-    "Ashoka Chakra"
+    "Kirti Chakra",
+    "Dada Saheb Phalke Award",
+    "Padma Vibhushan"
    ],
    "answer": 0,
-   "explanation": "Highest military decoration of India describes Param Vir Chakra.",
+   "explanation": "Performing arts award of India describes Sangeet Natak Akademi Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00478",
+   "id": "general-knowledge-00475",
    "question": "Who is the author of Discovery of India?",
    "options": [
-    "A. P. J. Abdul Kalam",
+    "Rabindranath Tagore",
     "Jawaharlal Nehru",
-    "Arundhati Roy",
-    "Paramahansa Yogananda"
+    "Phanishwar Nath Renu",
+    "William Shakespeare"
    ],
    "answer": 1,
    "explanation": "Discovery of India is written by Jawaharlal Nehru.",
@@ -7185,4137 +7140,42 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00479",
+   "id": "general-knowledge-00476",
    "question": "Which of the following achievements belongs to Karnam Malleswari?",
    "options": [
-    "First Indian woman to win an Olympic medal",
-    "First person to reach the North Pole by surface",
-    "First country to send a human into space",
-    "First President of the United States"
-   ],
-   "answer": 0,
-   "explanation": "First Indian woman to win an Olympic medal belongs to Karnam Malleswari.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00480",
-   "question": "Which is the largest peninsula in the world?",
-   "options": [
-    "Australia",
-    "Seven",
-    "Arabian Peninsula",
-    "Strait of Malacca"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00481",
-   "question": "Where is the Somnath Temple located?",
-   "options": [
-    "Mumbai",
-    "Madurai",
-    "Gujarat",
-    "Lake Victoria"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00482",
-   "question": "Who is known as the father of the Green Revolution in India?",
-   "options": [
-    "Insolvency and Bankruptcy Code, 2016",
-    "M. S. Swaminathan",
-    "C. D. Deshmukh",
-    "1951"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00483",
-   "question": "Which country has the largest tiger population?",
-   "options": [
-    "India",
-    "Gaganyaan",
-    "2014",
-    "China"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00484",
-   "question": "What is the capital of Tanzania?",
-   "options": [
-    "Dodoma",
-    "Freetown",
-    "Sarajevo",
-    "Pretoria"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Tanzania is Dodoma.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00485",
-   "question": "On which date is World Philosophy Day observed?",
-   "options": [
-    "10 October",
-    "third Thursday of November",
-    "11 October",
-    "15 October"
-   ],
-   "answer": 1,
-   "explanation": "World Philosophy Day is observed on third Thursday of November.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00486",
-   "question": "Where is the headquarters of International Cricket Council?",
-   "options": [
-    "London",
-    "Dubai",
-    "Rome",
-    "Geneva"
-   ],
-   "answer": 1,
-   "explanation": "International Cricket Council is headquartered at Dubai.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00487",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Badminton (doubles) - 9",
-    "Badminton (doubles) - 2",
-    "Badminton (doubles) - 11",
-    "Badminton (doubles) - 7"
-   ],
-   "answer": 1,
-   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00488",
-   "question": "Uber Cup is associated with which sport?",
-   "options": [
-    "Cricket",
-    "Football",
-    "Badminton",
-    "Hockey"
-   ],
-   "answer": 2,
-   "explanation": "Uber Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00489",
-   "question": "Which award is described as: Second highest civilian award of India?",
-   "options": [
-    "Maha Vir Chakra",
-    "Kalinga Prize",
-    "Padma Vibhushan",
-    "Vir Chakra"
-   ],
-   "answer": 2,
-   "explanation": "Second highest civilian award of India describes Padma Vibhushan.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00490",
-   "question": "Who is the author of Ignited Minds?",
-   "options": [
-    "Shrilal Shukla",
-    "Plato",
-    "Nelson Mandela",
-    "A. P. J. Abdul Kalam"
-   ],
-   "answer": 3,
-   "explanation": "Ignited Minds is written by A. P. J. Abdul Kalam.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00491",
-   "question": "Which of the following achievements belongs to Karnam Malleswari?",
-   "options": [
+    "First person to win two Nobel Prizes",
     "First woman to win an Olympic gold in wrestling for India",
-    "First woman to fly solo across the Atlantic",
-    "First country to launch a satellite",
-    "First country to host the modern Olympic Games"
+    "First Cricket World Cup was held in",
+    "First country to send a human into space"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "First woman to win an Olympic gold in wrestling for India belongs to Karnam Malleswari.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00492",
-   "question": "Which is the largest country by area?",
-   "options": [
-    "Kanchenjunga",
-    "Russia",
-    "Strait of Gibraltar",
-    "Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00493",
-   "question": "Which canal connects the Mediterranean Sea with the Red Sea?",
-   "options": [
-    "Strait of Gibraltar",
-    "Suez Canal",
-    "Rome",
-    "Madurai"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00494",
-   "question": "Which body recommends the distribution of taxes between the Centre and States?",
-   "options": [
-    "1975",
-    "Finance Commission",
-    "Kandla",
-    "DICGC"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00495",
-   "question": "Which Indian state is the largest producer of millets?",
+   "id": "general-knowledge-00477",
+   "question": "Which is the largest peninsula in the world?",
    "options": [
     "Kerala",
-    "Rajasthan",
-    "National Wetlands Conservation Programme",
-    "Paris"
+    "Arabian Peninsula",
+    "Chilika Lake",
+    "Antarctic Desert"
    ],
    "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00496",
-   "question": "What is the capital of Italy?",
-   "options": [
-    "Vatican City",
-    "Rome",
-    "Dakar",
-    "Stockholm"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Italy is Rome.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00497",
-   "question": "On which date is International Yoga Day observed?",
-   "options": [
-    "21 June",
-    "16 October",
-    "11 May",
-    "4 July"
-   ],
-   "answer": 0,
-   "explanation": "International Yoga Day is observed on 21 June.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00498",
-   "question": "Where is the headquarters of ASEAN?",
-   "options": [
-    "Geneva",
-    "Jakarta",
-    "Washington, D.C.",
-    "Mumbai"
-   ],
-   "answer": 1,
-   "explanation": "ASEAN is headquartered at Jakarta.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00499",
-   "question": "Sultan Azlan Shah Cup is associated with which sport?",
-   "options": [
-    "Cricket",
-    "Badminton",
-    "Hockey",
-    "Football"
-   ],
-   "answer": 2,
-   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00500",
-   "question": "Which award is described as: Highest award in Indian cinema?",
-   "options": [
-    "Bharat Ratna",
-    "Dronacharya Award",
-    "Dada Saheb Phalke Award",
-    "Booker Prize"
-   ],
-   "answer": 2,
-   "explanation": "Highest award in Indian cinema describes Dada Saheb Phalke Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00501",
-   "question": "Who is the author of Autobiography of a Yogi?",
-   "options": [
-    "William Shakespeare",
-    "Paramahansa Yogananda",
-    "A. P. J. Abdul Kalam",
-    "Homer"
-   ],
-   "answer": 1,
-   "explanation": "Autobiography of a Yogi is written by Paramahansa Yogananda.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00502",
-   "question": "Which of the following achievements belongs to Soviet Union?",
-   "options": [
-    "First person to run a mile in under four minutes",
-    "First woman Prime Minister in the world",
-    "First country to send a human into space",
-    "First Indian to win a Nobel Prize"
-   ],
-   "answer": 2,
-   "explanation": "First country to send a human into space belongs to Soviet Union.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00503",
-   "question": "Which country is called the Land of Thousand Lakes?",
-   "options": [
-    "Finland",
-    "Surat",
-    "Amazon",
-    "Arunachal Pradesh"
-   ],
-   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00504",
-   "question": "Which continent is called the Dark Continent?",
+   "id": "general-knowledge-00478",
+   "question": "Which lake is the largest saltwater lake in India?",
    "options": [
-    "Kerala",
-    "Punjab",
-    "Africa",
-    "Andes"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00505",
-   "question": "Which is the apex bank of India?",
-   "options": [
-    "Agriculture sector",
-    "Reserve Bank of India",
-    "Insolvency and Bankruptcy Code, 2016",
-    "An area with special economic regulations to promote exports"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00506",
-   "question": "Which cyclone hit Odisha in 1999 with severe impact?",
-   "options": [
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Kerala",
-    "Odisha Super Cyclone",
-    "India, United States, Japan and Australia"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00507",
-   "question": "What is the capital of Argentina?",
-   "options": [
-    "Vienna",
-    "Copenhagen",
-    "Buenos Aires",
-    "Sanaa"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Argentina is Buenos Aires.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00508",
-   "question": "On which date is Teachers' Day (India) observed?",
-   "options": [
-    "7 April",
-    "26 January",
-    "5 September",
-    "21 November"
-   ],
-   "answer": 2,
-   "explanation": "Teachers' Day (India) is observed on 5 September.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00509",
-   "question": "Where is the headquarters of Indian Space Research Organisation?",
-   "options": [
-    "Paris",
-    "Bengaluru",
-    "Geneva",
-    "Lausanne"
-   ],
-   "answer": 1,
-   "explanation": "Indian Space Research Organisation is headquartered at Bengaluru.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00510",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Korfball - 6",
-    "Korfball - 11",
-    "Korfball - 15",
-    "Korfball - 8"
-   ],
-   "answer": 3,
-   "explanation": "Only Korfball - 8 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00511",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "All England Open",
-    "Asia Cup",
-    "Rovers Cup",
-    "Beighton Cup"
-   ],
-   "answer": 0,
-   "explanation": "All England Open is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00512",
-   "question": "Which award is described as: Award for progress in spiritual matters?",
-   "options": [
-    "Templeton Prize",
-    "Gandhi Peace Prize",
-    "Padma Vibhushan",
-    "Borlaug Award"
-   ],
-   "answer": 0,
-   "explanation": "Award for progress in spiritual matters describes Templeton Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00513",
-   "question": "Who is the author of The Race of My Life?",
-   "options": [
-    "Charles Darwin",
-    "Leo Tolstoy",
-    "Milkha Singh",
-    "Sigmund Freud"
-   ],
-   "answer": 2,
-   "explanation": "The Race of My Life is written by Milkha Singh.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00514",
-   "question": "Which of the following achievements belongs to Wally Herbert?",
-   "options": [
-    "First country to host the modern Olympic Games",
-    "First Indian to win an individual Olympic gold",
-    "First Winter Olympic Games were held in",
-    "First person to reach the North Pole by surface"
-   ],
-   "answer": 3,
-   "explanation": "First person to reach the North Pole by surface belongs to Wally Herbert.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00515",
-   "question": "Which strait separates Asia from North America?",
-   "options": [
-    "Caspian Sea",
-    "Jaipur",
-    "Bering Strait",
-    "Bangladesh"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00516",
-   "question": "Which continent has the largest population?",
-   "options": [
-    "Madhya Pradesh",
-    "Rome",
-    "Asia",
-    "Norway"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00517",
-   "question": "Which code deals with insolvency resolution in India?",
-   "options": [
-    "Liberalisation, Privatisation and Globalisation",
-    "Insolvency and Bankruptcy Code, 2016",
-    "Kelkar Committee",
-    "Abolition of intermediaries"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00518",
-   "question": "Which Indian state has the highest number of UNESCO World Heritage Sites?",
-   "options": [
-    "Vande Bharat Express",
-    "Gaganyaan",
-    "XPoSat",
-    "Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00519",
-   "question": "What is the capital of Morocco?",
-   "options": [
-    "Luxembourg City",
-    "Rabat",
-    "Kampala",
-    "Guatemala City"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Morocco is Rabat.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00520",
-   "question": "On which date is Kargil Vijay Diwas observed?",
-   "options": [
-    "14 November",
-    "9 August",
-    "26 July",
-    "13 February"
-   ],
-   "answer": 2,
-   "explanation": "Kargil Vijay Diwas is observed on 26 July.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00521",
-   "question": "Where is the headquarters of World Food Programme?",
-   "options": [
-    "Paris",
-    "London",
-    "Beijing",
-    "Rome"
-   ],
-   "answer": 3,
-   "explanation": "World Food Programme is headquartered at Rome.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00522",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Ice hockey - 6",
-    "Ice hockey - 11",
-    "Ice hockey - 7",
-    "Ice hockey - 9"
-   ],
-   "answer": 0,
-   "explanation": "Only Ice hockey - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00523",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Uber Cup",
-    "Deodhar Trophy",
-    "Durand Cup",
-    "Grand Slam (Tennis)"
-   ],
-   "answer": 1,
-   "explanation": "Deodhar Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00524",
-   "question": "Which award is described as: Indian award for research?",
-   "options": [
-    "Padma Shri",
-    "National Bravery Award",
-    "Infosys Prize",
-    "Dhyan Chand Award"
-   ],
-   "answer": 2,
-   "explanation": "Indian award for research describes Infosys Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00525",
-   "question": "Who is the author of Godaan?",
-   "options": [
-    "Munshi Premchand",
-    "Mahatma Gandhi",
-    "Kautilya",
-    "Charles Darwin"
-   ],
-   "answer": 0,
-   "explanation": "Godaan is written by Munshi Premchand.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00526",
-   "question": "Which of the following achievements belongs to Marie Curie?",
-   "options": [
-    "First President of the United States",
-    "First Indian to win a Nobel Prize",
-    "First country to land a man on the Moon",
-    "First woman to win a Nobel Prize"
-   ],
-   "answer": 3,
-   "explanation": "First woman to win a Nobel Prize belongs to Marie Curie.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00527",
-   "question": "Which is the highest mountain peak in India?",
-   "options": [
-    "Kanchenjunga",
-    "Sikkim",
-    "Kanpur",
-    "Andhra Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00528",
-   "question": "Which is the highest plateau in the world?",
-   "options": [
-    "Egypt",
-    "Madhya Pradesh",
-    "Mumbai",
-    "Tibetan Plateau"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00529",
-   "question": "What is the reserve asset of the International Monetary Fund called?",
-   "options": [
-    "Nifty",
-    "Special Drawing Rights",
-    "Services sector",
-    "Make in India"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00530",
-   "question": "Which Indian submarine launched a ballistic missile test in 2024?",
-   "options": [
-    "Sachin Tendulkar",
-    "INS Arighaat",
-    "Tamil Nadu",
-    "Indira Gandhi International Airport"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00531",
-   "question": "What is the capital of Indonesia?",
-   "options": [
-    "Jakarta",
-    "Manama",
-    "Sanaa",
-    "Andorra la Vella"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Indonesia is Jakarta.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00532",
-   "question": "On which date is World Cities Day observed?",
-   "options": [
-    "30 April",
-    "31 October",
-    "11 December",
-    "20 March"
-   ],
-   "answer": 1,
-   "explanation": "World Cities Day is observed on 31 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00533",
-   "question": "Where is the headquarters of Board of Control for Cricket in India?",
-   "options": [
-    "Mumbai",
-    "Geneva",
-    "Kathmandu",
-    "Cologny"
-   ],
-   "answer": 0,
-   "explanation": "Board of Control for Cricket in India is headquartered at Mumbai.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00534",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Ice hockey - 15",
-    "Ice hockey - 6",
-    "Ice hockey - 5",
-    "Ice hockey - 7"
-   ],
-   "answer": 1,
-   "explanation": "Only Ice hockey - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00535",
-   "question": "Which trophy or cup is associated with Golf?",
-   "options": [
-    "Durand Cup",
-    "Ryder Cup",
-    "Ranji Trophy",
-    "Uber Cup"
-   ],
-   "answer": 1,
-   "explanation": "Ryder Cup is associated with Golf.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00536",
-   "question": "Which award is described as: Indian award in science and technology?",
-   "options": [
-    "Ashoka Chakra",
-    "Shanti Swarup Bhatnagar Prize",
-    "Academy Award (Oscar)",
-    "Right Livelihood Award"
-   ],
-   "answer": 1,
-   "explanation": "Indian award in science and technology describes Shanti Swarup Bhatnagar Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00537",
-   "question": "Who is the author of Gaban?",
-   "options": [
-    "Munshi Premchand",
-    "Maxim Gorky",
-    "Adam Smith",
-    "A. P. J. Abdul Kalam"
-   ],
-   "answer": 0,
-   "explanation": "Gaban is written by Munshi Premchand.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00538",
-   "question": "Which of the following achievements belongs to Soviet Union?",
-   "options": [
-    "First President of the United States",
-    "First person to sail solo around the world",
-    "First country to launch a satellite",
-    "First Indian to win an individual Olympic gold"
-   ],
-   "answer": 2,
-   "explanation": "First country to launch a satellite belongs to Soviet Union.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00539",
-   "question": "Which city is known as the Forbidden City?",
-   "options": [
-    "Beijing",
-    "Finland",
-    "Bengaluru",
-    "Bay of Bengal"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00540",
-   "question": "What is the time difference between Indian Standard Time and Greenwich Mean Time?",
-   "options": [
-    "Five and a half hours",
-    "Pacific Ocean",
+    "Chilika Lake",
     "Latitude",
-    "Andes"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00541",
-   "question": "Which scheme provides loans to micro-enterprises in India?",
-   "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Twelfth Five Year Plan",
-    "2016",
-    "Microeconomics"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00542",
-   "question": "Which rocket is ISRO's heaviest launch vehicle?",
-   "options": [
-    "Swachh Bharat Abhiyan",
-    "The Elephant Whisperers",
-    "LVM3",
-    "H. S. Prannoy"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00543",
-   "question": "What is the capital of Japan?",
-   "options": [
-    "Tallinn",
-    "Tokyo",
-    "Mexico City",
-    "Cairo"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Japan is Tokyo.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00544",
-   "question": "On which date is World Wildlife Day observed?",
-   "options": [
-    "3 March",
-    "4 July",
-    "29 September",
-    "20 March"
-   ],
-   "answer": 0,
-   "explanation": "World Wildlife Day is observed on 3 March.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00545",
-   "question": "Where is the headquarters of Food and Agriculture Organization?",
-   "options": [
-    "Geneva",
-    "London",
-    "Rome",
-    "Zurich"
-   ],
-   "answer": 2,
-   "explanation": "Food and Agriculture Organization is headquartered at Rome.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00546",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kabaddi - 6",
-    "Kabaddi - 15",
-    "Kabaddi - 7",
-    "Kabaddi - 1"
-   ],
-   "answer": 2,
-   "explanation": "Only Kabaddi - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00547",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Beighton Cup",
-    "The Ashes",
-    "Merdeka Cup",
-    "FIH Hockey World Cup"
-   ],
-   "answer": 2,
-   "explanation": "Merdeka Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00548",
-   "question": "Which award is described as: Highest civilian award of India?",
-   "options": [
-    "Bharat Ratna",
-    "Ashoka Chakra",
-    "Vir Chakra",
-    "Sahitya Akademi Award"
-   ],
-   "answer": 0,
-   "explanation": "Highest civilian award of India describes Bharat Ratna.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00549",
-   "question": "Who is the author of The Odyssey?",
-   "options": [
-    "Mary Kom",
-    "Homer",
-    "Karl Marx and Friedrich Engels",
-    "Mahatma Gandhi"
-   ],
-   "answer": 1,
-   "explanation": "The Odyssey is written by Homer.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00550",
-   "question": "Which of the following achievements belongs to Edmund Hillary?",
-   "options": [
-    "First person to sail solo around the world",
-    "First woman to fly solo across the Atlantic",
-    "First person to climb Mount Everest",
-    "First country to send a human into space"
-   ],
-   "answer": 2,
-   "explanation": "First person to climb Mount Everest belongs to Edmund Hillary.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00551",
-   "question": "Which is the largest bay in the world?",
-   "options": [
-    "Bay of Bengal",
-    "Jodhpur",
-    "Yangtze",
-    "Norway"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00552",
-   "question": "Which sea lies to the east of India?",
-   "options": [
-    "Torres Strait",
-    "China",
-    "Surat",
-    "Bay of Bengal"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00553",
-   "question": "In which year was NABARD established?",
-   "options": [
-    "SIDBI",
-    "1982",
-    "Euro",
-    "Regressive tax"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00554",
-   "question": "Which Indian chess player challenged for the world title in 2023?",
-   "options": [
-    "Ayushman Bharat",
-    "D. Gukesh",
-    "West Indies",
-    "Hangzhou"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00555",
-   "question": "What is the capital of Poland?",
-   "options": [
-    "Warsaw",
-    "Canberra",
-    "Tokyo",
-    "Gitega"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Poland is Warsaw.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00556",
-   "question": "On which date is International Anti-Corruption Day observed?",
-   "options": [
-    "9 December",
-    "9 August",
-    "25 January",
-    "30 June"
-   ],
-   "answer": 0,
-   "explanation": "International Anti-Corruption Day is observed on 9 December.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00557",
-   "question": "Where is the headquarters of International Labour Organization headquarters city?",
-   "options": [
-    "Gland",
-    "Geneva",
-    "Manila",
-    "Vienna"
-   ],
-   "answer": 1,
-   "explanation": "International Labour Organization headquarters city is headquartered at Geneva.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00558",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kabaddi - 7",
-    "Kabaddi - 1",
-    "Kabaddi - 8",
-    "Kabaddi - 9"
-   ],
-   "answer": 0,
-   "explanation": "Only Kabaddi - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00559",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Irani Cup",
-    "Rovers Cup",
-    "Syed Mushtaq Ali Trophy",
-    "Subroto Cup"
-   ],
-   "answer": 0,
-   "explanation": "Irani Cup is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00560",
-   "question": "Which award is described as: Awards for Indian cinema?",
-   "options": [
-    "Param Vir Chakra",
-    "Padma Shri",
-    "Vyas Samman",
-    "National Film Award"
-   ],
-   "answer": 3,
-   "explanation": "Awards for Indian cinema describes National Film Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00561",
-   "question": "Who is the author of Wings of Fire?",
-   "options": [
-    "Munshi Premchand",
-    "A. P. J. Abdul Kalam",
-    "Maxim Gorky",
-    "Mahatma Gandhi"
-   ],
-   "answer": 1,
-   "explanation": "Wings of Fire is written by A. P. J. Abdul Kalam.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00562",
-   "question": "Which of the following achievements belongs to Neil Armstrong?",
-   "options": [
-    "First FIFA World Cup was held in",
-    "First person to reach the South Pole",
-    "First woman to fly solo across the Atlantic",
-    "First person to walk on the Moon"
-   ],
-   "answer": 3,
-   "explanation": "First person to walk on the Moon belongs to Neil Armstrong.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00563",
-   "question": "Which is the largest freshwater lake in India?",
-   "options": [
-    "Mauna Loa",
-    "Wular Lake",
-    "Belgium",
-    "Kanchenjunga"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00564",
-   "question": "Which is the most populous state of India?",
-   "options": [
-    "China",
-    "Rome",
-    "South China Sea",
-    "Uttar Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00565",
-   "question": "Which Constitutional amendment introduced GST in India?",
-   "options": [
-    "Bank of England",
-    "Liberalisation, Privatisation and Globalisation",
-    "1965",
-    "101st Amendment"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00566",
-   "question": "Which mission of ISRO reached Mars orbit in 2014?",
-   "options": [
-    "BharatNet",
-    "Production Linked Incentive Scheme",
-    "Mars Orbiter Mission",
-    "Mudra Yojana"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00567",
-   "question": "What is the capital of Togo?",
-   "options": [
-    "Berlin",
-    "Manila",
-    "Lome",
-    "San Marino"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Togo is Lome.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00568",
-   "question": "On which date is International Students' Day observed?",
-   "options": [
-    "17 November",
-    "17 May",
-    "8 September",
-    "24 January"
-   ],
-   "answer": 0,
-   "explanation": "International Students' Day is observed on 17 November.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00569",
-   "question": "Where is the headquarters of International Criminal Court?",
-   "options": [
-    "Paris",
-    "The Hague",
-    "Bern",
-    "Brussels"
-   ],
-   "answer": 1,
-   "explanation": "International Criminal Court is headquartered at The Hague.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00570",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "World Cup (Cricket)",
-    "Azlan Shah Trophy",
-    "Grand Slam (Tennis)",
-    "UEFA Champions League"
-   ],
-   "answer": 0,
-   "explanation": "World Cup (Cricket) is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00571",
-   "question": "Which award is described as: Third highest civilian award of India?",
-   "options": [
-    "Kirti Chakra",
-    "Padma Bhushan",
-    "Pulitzer Prize",
-    "Shanti Swarup Bhatnagar Prize"
-   ],
-   "answer": 1,
-   "explanation": "Third highest civilian award of India describes Padma Bhushan.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00572",
-   "question": "Who is the author of Pride and Prejudice?",
-   "options": [
-    "Charles Darwin",
-    "Jane Austen",
-    "Paramahansa Yogananda",
-    "Karl Marx"
-   ],
-   "answer": 1,
-   "explanation": "Pride and Prejudice is written by Jane Austen.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00573",
-   "question": "Which of the following achievements belongs to New Zealand?",
-   "options": [
-    "First Winter Olympic Games were held in",
-    "First country to give women the vote",
-    "First country to host the modern Olympic Games",
-    "First person to climb Mount Everest"
-   ],
-   "answer": 1,
-   "explanation": "First country to give women the vote belongs to New Zealand.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00574",
-   "question": "Which imaginary line passes through India?",
-   "options": [
-    "Belgium",
-    "Mariana Trench",
-    "Tropic of Cancer",
-    "Lake Superior"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00575",
-   "question": "Which country is called the Land of a Thousand Dances?",
-   "options": [
-    "Canada",
-    "China",
-    "Brazil",
-    "Philippines"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00576",
-   "question": "Who is known as the father of modern economics?",
-   "options": [
-    "Green Revolution",
-    "Monetary Policy Committee",
-    "Net National Product",
-    "Adam Smith"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00577",
-   "question": "Which scheme supports the establishment of new MSMEs?",
-   "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Indira Gandhi International Airport",
-    "Manushi Chhillar",
-    "Ayushman Bharat Vay Vandana Card"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00578",
-   "question": "What is the capital of Latvia?",
-   "options": [
-    "Riga",
-    "Bishkek",
-    "Ottawa",
-    "Nouakchott"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Latvia is Riga.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00579",
-   "question": "On which date is World Food Day observed?",
-   "options": [
-    "20 May",
-    "16 October",
-    "14 November",
-    "3 May"
-   ],
-   "answer": 1,
-   "explanation": "World Food Day is observed on 16 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00580",
-   "question": "Where is the headquarters of UNESCO?",
-   "options": [
-    "Lyon",
-    "Manila",
-    "Brussels",
-    "Paris"
-   ],
-   "answer": 3,
-   "explanation": "UNESCO is headquartered at Paris.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00581",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Water polo - 9",
-    "Water polo - 1",
-    "Water polo - 7",
-    "Water polo - 6"
-   ],
-   "answer": 2,
-   "explanation": "Only Water polo - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00582",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "US Open",
-    "Champions Trophy (Cricket)",
-    "Durand Cup",
-    "Sultan Azlan Shah Cup"
-   ],
-   "answer": 2,
-   "explanation": "Durand Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00583",
-   "question": "Which award is described as: American award for films?",
-   "options": [
-    "Major Dhyan Chand Khel Ratna Award",
-    "Academy Award (Oscar)",
-    "Dronacharya Award",
-    "Templeton Prize"
-   ],
-   "answer": 1,
-   "explanation": "American award for films describes Academy Award (Oscar).",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00584",
-   "question": "Who is the author of Romeo and Juliet?",
-   "options": [
-    "John Milton",
-    "Milkha Singh",
-    "Phanishwar Nath Renu",
-    "William Shakespeare"
-   ],
-   "answer": 3,
-   "explanation": "Romeo and Juliet is written by William Shakespeare.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00585",
-   "question": "Which of the following achievements belongs to Sirimavo Bandaranaike?",
-   "options": [
-    "First woman Prime Minister in the world",
-    "First Indian to win an individual Olympic gold",
-    "First country to give women the vote",
-    "First country to land a man on the Moon"
-   ],
-   "answer": 0,
-   "explanation": "First woman Prime Minister in the world belongs to Sirimavo Bandaranaike.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00586",
-   "question": "Which is the largest volcano in the world?",
-   "options": [
-    "Rome",
-    "Lake Titicaca",
-    "Udaipur",
-    "Mauna Loa"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00587",
-   "question": "Which is the largest port in India?",
-   "options": [
-    "Jawaharlal Nehru Port",
-    "Netherlands",
-    "Angel Falls",
-    "Latitude"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00588",
-   "question": "Which body regulates the insurance sector in India?",
-   "options": [
-    "IRDAI",
-    "Lending rate",
-    "Liberalisation, Privatisation and Globalisation",
-    "1875"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00589",
-   "question": "Which index measures press freedom worldwide?",
-   "options": [
-    "AstroSat",
-    "Digital Bharat Nidhi",
-    "United Arab Emirates",
-    "World Press Freedom Index"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00590",
-   "question": "What is the capital of Finland?",
-   "options": [
-    "Washington, D.C.",
-    "Kinshasa",
-    "Panama City",
-    "Helsinki"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Finland is Helsinki.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00591",
-   "question": "On which date is World Kindness Day observed?",
-   "options": [
-    "22 December",
-    "14 October",
-    "13 November",
-    "8 June"
-   ],
-   "answer": 2,
-   "explanation": "World Kindness Day is observed on 13 November.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00592",
-   "question": "Where is the headquarters of World Trade Organization?",
-   "options": [
-    "Montreal",
-    "Dubai",
-    "Geneva",
-    "The Hague"
-   ],
-   "answer": 2,
-   "explanation": "World Trade Organization is headquartered at Geneva.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00593",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Cricket - 6",
-    "Cricket - 4",
-    "Cricket - 11",
-    "Cricket - 7"
-   ],
-   "answer": 2,
-   "explanation": "Only Cricket - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00594",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "Sudirman Cup",
-    "FIH Hockey World Cup",
-    "Thomas Cup",
-    "Ranji Trophy"
-   ],
-   "answer": 0,
-   "explanation": "Sudirman Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00595",
-   "question": "Which award is described as: Highest sporting honour of India?",
-   "options": [
-    "Nobel Prize",
-    "Kalinga Prize",
-    "Sangeet Natak Akademi Award",
-    "Major Dhyan Chand Khel Ratna Award"
-   ],
-   "answer": 3,
-   "explanation": "Highest sporting honour of India describes Major Dhyan Chand Khel Ratna Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00596",
-   "question": "Who is the author of My Experiments with Truth?",
-   "options": [
-    "William Shakespeare",
-    "Charles Darwin",
-    "Mahatma Gandhi",
-    "Adam Smith"
-   ],
-   "answer": 2,
-   "explanation": "My Experiments with Truth is written by Mahatma Gandhi.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00597",
-   "question": "Which of the following achievements belongs to George Washington?",
-   "options": [
-    "First Secretary-General of the United Nations",
-    "First modern Olympic Games were held in",
-    "First Cricket World Cup was held in",
-    "First President of the United States"
-   ],
-   "answer": 3,
-   "explanation": "First President of the United States belongs to George Washington.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00598",
-   "question": "Which Indian city is called the City of Lakes?",
-   "options": [
-    "Tamil Nadu",
-    "Udaipur",
-    "Kanpur",
-    "Antarctica"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00599",
-   "question": "Which mountain range separates Europe from Asia?",
-   "options": [
-    "Challenger Deep",
-    "West Bengal",
-    "Ural Mountains",
-    "Bay of Bengal"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00600",
-   "question": "In which year was NITI Aayog constituted?",
-   "options": [
-    "2017",
-    "Insolvency and Bankruptcy Code, 2016",
-    "2015",
-    "Bretton Woods Conference"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00601",
-   "question": "Which scheme aims to double the income of farmers?",
-   "options": [
-    "Mars Orbiter Mission",
-    "Lakshadweep",
-    "Doubling Farmers' Income",
-    "M. S. Dhoni"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00602",
-   "question": "What is the capital of Brazil?",
-   "options": [
-    "Port-au-Prince",
-    "Quito",
-    "Brasilia",
-    "Pretoria"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Brazil is Brasilia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00603",
-   "question": "On which date is Engineers' Day (India) observed?",
-   "options": [
-    "4 February",
-    "31 May",
-    "fourth Sunday of September",
-    "15 September"
-   ],
-   "answer": 3,
-   "explanation": "Engineers' Day (India) is observed on 15 September.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00604",
-   "question": "Where is the headquarters of European Union?",
-   "options": [
-    "Bengaluru",
-    "Lyon",
-    "Brussels",
-    "Vienna"
-   ],
-   "answer": 2,
-   "explanation": "European Union is headquartered at Brussels.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00605",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Cricket - 15",
-    "Cricket - 11",
-    "Cricket - 4",
-    "Cricket - 6"
-   ],
-   "answer": 1,
-   "explanation": "Only Cricket - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00606",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Sultan Azlan Shah Cup",
-    "Wimbledon",
-    "Beighton Cup",
-    "Santosh Trophy"
-   ],
-   "answer": 1,
-   "explanation": "Wimbledon is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00607",
-   "question": "Which award is described as: American award for music?",
-   "options": [
-    "Borlaug Award",
-    "Grammy Award",
-    "National Bravery Award",
-    "Vyas Samman"
-   ],
-   "answer": 1,
-   "explanation": "American award for music describes Grammy Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00608",
-   "question": "Who is the author of Unbreakable?",
-   "options": [
-    "John Milton",
-    "Mary Kom",
-    "Munshi Premchand",
-    "A. P. J. Abdul Kalam"
-   ],
-   "answer": 1,
-   "explanation": "Unbreakable is written by Mary Kom.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00609",
-   "question": "Which of the following achievements belongs to Greece?",
-   "options": [
-    "First woman to climb Mount Everest",
-    "First country to host the modern Olympic Games",
-    "First Secretary-General of the United Nations",
-    "First President of the United States"
-   ],
-   "answer": 1,
-   "explanation": "First country to host the modern Olympic Games belongs to Greece.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00610",
-   "question": "Which is the driest place on Earth?",
-   "options": [
-    "Tibetan Plateau",
-    "Anamudi",
-    "New York",
-    "Atacama Desert"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00611",
-   "question": "Which lake is the highest navigable lake in the world?",
-   "options": [
-    "Lake Titicaca",
-    "Tropic of Cancer",
-    "Majuli",
-    "Bhopal"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00612",
-   "question": "Which body regulates the securities market in India?",
-   "options": [
-    "SEBI",
-    "Reserve Bank of India",
-    "Savings bank rate",
-    "Contingency Fund"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00613",
-   "question": "Which Indian documentary won an Oscar in 2023?",
-   "options": [
-    "Gujarat",
-    "The Elephant Whisperers",
-    "Cyclone Amphan",
-    "World Happiness Report"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00614",
-   "question": "What is the capital of Cambodia?",
-   "options": [
-    "Bangui",
-    "Belgrade",
-    "Phnom Penh",
-    "Tehran"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Cambodia is Phnom Penh.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00615",
-   "question": "On which date is World Polio Day observed?",
-   "options": [
-    "7 April",
-    "24 October",
-    "28 July",
-    "24 January"
-   ],
-   "answer": 1,
-   "explanation": "World Polio Day is observed on 24 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00616",
-   "question": "Where is the headquarters of World Anti-Doping Agency?",
-   "options": [
-    "Kathmandu",
-    "Montreal",
-    "Berlin",
-    "Vienna"
-   ],
-   "answer": 1,
-   "explanation": "World Anti-Doping Agency is headquartered at Montreal.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00617",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Baseball - 15",
-    "Baseball - 2",
-    "Baseball - 7",
-    "Baseball - 9"
-   ],
-   "answer": 3,
-   "explanation": "Only Baseball - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00618",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "UEFA Champions League",
-    "Sudirman Cup",
-    "Australian Open",
-    "Aga Khan Cup"
-   ],
-   "answer": 3,
-   "explanation": "Aga Khan Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00619",
-   "question": "Which award is described as: UNESCO award for popularisation of science?",
-   "options": [
-    "Kalinga Prize",
-    "Param Vir Chakra",
-    "Indira Gandhi Prize",
-    "Sangeet Natak Akademi Award"
-   ],
-   "answer": 0,
-   "explanation": "UNESCO award for popularisation of science describes Kalinga Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00620",
-   "question": "Who is the author of An Autobiography (Toward Freedom)?",
-   "options": [
-    "Jawaharlal Nehru",
-    "Adolf Hitler",
-    "Mary Kom",
-    "A. P. J. Abdul Kalam"
-   ],
-   "answer": 0,
-   "explanation": "An Autobiography (Toward Freedom) is written by Jawaharlal Nehru.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00621",
-   "question": "Which of the following achievements belongs to Rabindranath Tagore?",
-   "options": [
-    "First person to climb Mount Everest",
-    "First Asian to win a Nobel Prize",
-    "First woman to fly solo across the Atlantic",
-    "First Indian to win an individual Olympic gold"
-   ],
-   "answer": 1,
-   "explanation": "First Asian to win a Nobel Prize belongs to Rabindranath Tagore.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00622",
-   "question": "Which Indian city is called the Orange City?",
-   "options": [
-    "Norway",
-    "Bengaluru",
-    "Kerala",
-    "Nagpur"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00623",
-   "question": "Which is the largest gulf in the world?",
-   "options": [
-    "Gulf of Mexico",
-    "Kerala",
-    "Asia",
-    "China"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00624",
-   "question": "Which revolution is associated with fish production?",
-   "options": [
-    "State Bank of India",
-    "Progressive tax",
-    "Privatisation",
-    "Blue Revolution"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00625",
-   "question": "In which year was the Jal Jeevan Mission launched?",
-   "options": [
-    "2019",
-    "United States of America",
-    "Act East Policy",
-    "Pradhan Mantri Garib Kalyan Anna Yojana"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00626",
-   "question": "What is the capital of Kenya?",
-   "options": [
-    "Athens",
-    "Mexico City",
-    "Warsaw",
-    "Nairobi"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Kenya is Nairobi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00627",
-   "question": "On which date is World Wetlands Day observed?",
-   "options": [
-    "3 March",
-    "11 May",
-    "2 February",
-    "30 June"
-   ],
-   "answer": 2,
-   "explanation": "World Wetlands Day is observed on 2 February.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00628",
-   "question": "Where is the headquarters of Universal Postal Union?",
-   "options": [
-    "Bern",
-    "Rome",
-    "Kathmandu",
-    "Amsterdam"
-   ],
-   "answer": 0,
-   "explanation": "Universal Postal Union is headquartered at Bern.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00629",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Baseball - 11",
-    "Baseball - 7",
-    "Baseball - 9",
-    "Baseball - 8"
-   ],
-   "answer": 2,
-   "explanation": "Only Baseball - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00630",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Aga Khan Cup",
-    "Santosh Trophy",
-    "Davis Cup",
-    "UEFA Champions League"
-   ],
-   "answer": 2,
-   "explanation": "Davis Cup is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00631",
-   "question": "Which award is described as: Highest peacetime gallantry award of India?",
-   "options": [
-    "Ashoka Chakra",
-    "Templeton Prize",
-    "Kalinga Prize",
-    "Maha Vir Chakra"
-   ],
-   "answer": 0,
-   "explanation": "Highest peacetime gallantry award of India describes Ashoka Chakra.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00632",
-   "question": "Who is the author of Paradise Lost?",
-   "options": [
-    "Rudyard Kipling",
-    "John Milton",
-    "Jonathan Swift",
-    "Charles Dickens"
-   ],
-   "answer": 1,
-   "explanation": "Paradise Lost is written by John Milton.",
-   "topic": "Books and Authors",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00633",
-   "question": "Which of the following achievements belongs to Roald Amundsen?",
-   "options": [
-    "First Asian to win a Nobel Prize",
-    "First country to launch a satellite",
-    "First person to climb Mount Everest",
-    "First person to reach the South Pole"
-   ],
-   "answer": 3,
-   "explanation": "First person to reach the South Pole belongs to Roald Amundsen.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00634",
-   "question": "Which is the highest waterfall in the world?",
-   "options": [
-    "Angel Falls",
-    "Amazon Rainforest",
-    "Kerala",
-    "Venice"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00635",
-   "question": "Which country is known as the Land of White Elephants?",
-   "options": [
-    "Thailand",
-    "Ganga",
-    "Marina Beach",
-    "Sundarbans"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00636",
-   "question": "Who was the first Governor of the Reserve Bank of India?",
-   "options": [
-    "1975",
-    "US Dollar",
-    "Karl Marx",
-    "Osborne Smith"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00637",
-   "question": "Which Indian won a silver medal in wrestling at the 2021 Olympics?",
-   "options": [
-    "Ravi Dahiya",
-    "United Nations Sustainable Development Solutions Network",
-    "Karpoori Thakur",
-    "Act East Policy"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00638",
-   "question": "What is the capital of North Korea?",
-   "options": [
-    "Pyongyang",
-    "Sofia",
-    "Ottawa",
-    "Tbilisi"
-   ],
-   "answer": 0,
-   "explanation": "The capital of North Korea is Pyongyang.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00639",
-   "question": "On which date is World Oceans Day observed?",
-   "options": [
-    "8 June",
-    "14 October",
-    "24 October",
-    "26 November"
-   ],
-   "answer": 0,
-   "explanation": "World Oceans Day is observed on 8 June.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00640",
-   "question": "Where is the headquarters of OECD?",
-   "options": [
-    "Bengaluru",
-    "Washington, D.C.",
-    "Nairobi",
-    "Paris"
-   ],
-   "answer": 3,
-   "explanation": "OECD is headquartered at Paris.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00641",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Hockey - 11",
-    "Hockey - 7",
-    "Hockey - 4",
-    "Hockey - 6"
-   ],
-   "answer": 0,
-   "explanation": "Only Hockey - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00642",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Ranji Trophy",
-    "French Open",
-    "Durand Cup",
-    "Khelo India Games"
-   ],
-   "answer": 1,
-   "explanation": "French Open is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00643",
-   "question": "Which award is described as: Award for brave children in India?",
-   "options": [
-    "Templeton Prize",
-    "Sahitya Akademi Award",
-    "National Bravery Award",
-    "Bharat Ratna"
-   ],
-   "answer": 2,
-   "explanation": "Award for brave children in India describes National Bravery Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00644",
-   "question": "Which of the following books was written by Vishnu Sharma?",
-   "options": [
-    "My Experiments with Truth",
-    "Panchatantra",
-    "The God of Small Things",
-    "Mein Kampf"
-   ],
-   "answer": 1,
-   "explanation": "Panchatantra was written by Vishnu Sharma.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00645",
-   "question": "Which of the following achievements belongs to Trygve Lie?",
-   "options": [
-    "First Cricket World Cup was held in",
-    "First President of the United States",
-    "First Secretary-General of the United Nations",
-    "First modern Olympic Games were held in"
-   ],
-   "answer": 2,
-   "explanation": "First Secretary-General of the United Nations belongs to Trygve Lie.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00646",
-   "question": "Which is the longest river in Europe?",
-   "options": [
-    "Volga",
-    "Ethiopia",
-    "Goa",
-    "Yangtze"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00647",
-   "question": "Which country shares the longest border with India?",
-   "options": [
-    "Rwanda",
-    "Vatican City",
-    "Bangladesh",
-    "Madhya Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00648",
-   "question": "Which is the highest denomination banknote currently in circulation in India?",
-   "options": [
-    "Manila",
-    "NPCI",
-    "2000 rupees",
-    "1776"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00649",
-   "question": "Which scheme was launched for street vendors during the pandemic?",
-   "options": [
-    "Vulture Conservation Action Plan",
-    "Lakshadweep",
-    "PM SVANidhi",
-    "Bhavishya"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00650",
-   "question": "What is the capital of Nicaragua?",
-   "options": [
-    "Minsk",
-    "Managua",
-    "Nairobi",
-    "N'Djamena"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Nicaragua is Managua.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00651",
-   "question": "On which date is International Jazz Day observed?",
-   "options": [
-    "18 December",
-    "30 April",
-    "14 December",
-    "20 March"
-   ],
-   "answer": 1,
-   "explanation": "International Jazz Day is observed on 30 April.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00652",
-   "question": "Where is the headquarters of International Atomic Energy Agency?",
-   "options": [
-    "Geneva",
-    "Vienna",
-    "Rome",
-    "Mumbai"
-   ],
-   "answer": 1,
-   "explanation": "International Atomic Energy Agency is headquartered at Vienna.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00653",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Hockey - 11",
-    "Hockey - 2",
-    "Hockey - 4",
-    "Hockey - 7"
-   ],
-   "answer": 0,
-   "explanation": "Only Hockey - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00654",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Khelo India Games",
-    "Santosh Trophy",
-    "Australian Open",
-    "Irani Cup"
-   ],
-   "answer": 2,
-   "explanation": "Australian Open is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00655",
-   "question": "Which award is described as: Literary award for Indian languages?",
-   "options": [
-    "Sahitya Akademi Award",
-    "Vir Chakra",
-    "Kirti Chakra",
-    "Booker Prize"
-   ],
-   "answer": 0,
-   "explanation": "Literary award for Indian languages describes Sahitya Akademi Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00656",
-   "question": "Which of the following books was written by Sarojini Naidu?",
-   "options": [
-    "The Divine Comedy",
-    "Arthashastra",
-    "My Experiments with Truth",
-    "Broken Wings"
-   ],
-   "answer": 3,
-   "explanation": "Broken Wings was written by Sarojini Naidu.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00657",
-   "question": "Which of the following achievements belongs to Abhinav Bindra?",
-   "options": [
-    "First Indian to win an individual Olympic gold",
-    "First modern Olympic Games were held in",
-    "First Winter Olympic Games were held in",
-    "First Indian to win a Nobel Prize"
-   ],
-   "answer": 0,
-   "explanation": "First Indian to win an individual Olympic gold belongs to Abhinav Bindra.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00658",
-   "question": "Which is the highest waterfall in India?",
-   "options": [
-    "South China Sea",
-    "Jammu and Kashmir",
-    "Kunchikal Falls",
-    "Lucknow"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00659",
-   "question": "Where is the Sanchi Stupa located?",
-   "options": [
-    "Madhya Pradesh",
-    "Africa",
-    "Brazil",
-    "Uttar Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00660",
-   "question": "What is the gap between government expenditure and revenue called?",
-   "options": [
-    "101st Amendment",
-    "Fiscal deficit",
-    "Union Budget",
-    "ICAR"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00661",
-   "question": "Which scheme provides a subsidy on cooking gas cylinders?",
-   "options": [
-    "North East Special Infrastructure Development Scheme",
-    "National Food Security Mission",
-    "International Solar Alliance",
-    "Pradhan Mantri Ujjwala Yojana"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00662",
-   "question": "What is the capital of Moldova?",
-   "options": [
-    "Astana",
-    "Chisinau",
-    "Mexico City",
-    "Bamako"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Moldova is Chisinau.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00663",
-   "question": "On which date is National Sports Day (India) observed?",
-   "options": [
-    "24 January",
-    "20 October",
-    "18 December",
-    "29 August"
-   ],
-   "answer": 3,
-   "explanation": "National Sports Day (India) is observed on 29 August.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00664",
-   "question": "Where is the headquarters of United Nations Environment Programme?",
-   "options": [
-    "Bern",
-    "Bengaluru",
-    "Nairobi",
-    "Kathmandu"
-   ],
-   "answer": 2,
-   "explanation": "United Nations Environment Programme is headquartered at Nairobi.",
-   "topic": "Organisations and Headquarters",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00665",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Netball - 1",
-    "Netball - 6",
-    "Netball - 2",
-    "Netball - 7"
-   ],
-   "answer": 3,
-   "explanation": "Only Netball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00666",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Merdeka Cup",
-    "Khelo India Games",
-    "French Open",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 3,
-   "explanation": "Azlan Shah Trophy is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00667",
-   "question": "Which award is described as: American award for journalism and letters?",
-   "options": [
-    "Pulitzer Prize",
-    "Dronacharya Award",
-    "Kalinga Prize",
-    "Templeton Prize"
-   ],
-   "answer": 0,
-   "explanation": "American award for journalism and letters describes Pulitzer Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00668",
-   "question": "Which of the following books was written by Paramahansa Yogananda?",
-   "options": [
-    "Gitanjali and Other Songs",
-    "Autobiography of a Yogi",
-    "Paradise Lost",
-    "Gitanjali"
-   ],
-   "answer": 1,
-   "explanation": "Autobiography of a Yogi was written by Paramahansa Yogananda.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00669",
-   "question": "Which of the following achievements belongs to Valentina Tereshkova?",
-   "options": [
-    "First woman to win a Nobel Prize",
-    "First woman in space",
-    "First country to host the modern Olympic Games",
-    "First Cricket World Cup was held in"
-   ],
-   "answer": 1,
-   "explanation": "First woman in space belongs to Valentina Tereshkova.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00670",
-   "question": "Which Indian state shares the longest border with China?",
-   "options": [
-    "Majuli",
-    "Jamshedpur",
-    "Yangtze",
-    "Arunachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00671",
-   "question": "Which is the deepest lake in the world?",
-   "options": [
-    "Switzerland",
-    "Indonesia",
-    "Lake Baikal",
-    "Brazil"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00672",
-   "question": "Which body administers indirect taxes in India?",
-   "options": [
-    "Central Board of Indirect Taxes and Customs",
-    "Stagflation",
-    "Bank of Japan",
-    "1875"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00673",
-   "question": "In which year did D. Gukesh become world chess champion?",
-   "options": [
-    "Udhampur-Srinagar-Baramulla Rail Link",
-    "Indira Gandhi International Airport",
-    "National Dairy Development Programme",
-    "2024"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00674",
-   "question": "What is the capital of Georgia?",
-   "options": [
-    "Washington, D.C.",
-    "Bangkok",
-    "Sucre",
-    "Tbilisi"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Georgia is Tbilisi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00675",
-   "question": "On which date is World Statistics Day observed?",
-   "options": [
-    "28 July",
-    "18 December",
-    "12 September",
-    "20 October"
-   ],
-   "answer": 3,
-   "explanation": "World Statistics Day is observed on 20 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00676",
-   "question": "Which of the following organisations has its headquarters at Bengaluru?",
-   "options": [
-    "SAARC",
-    "New Development Bank",
-    "European Space Agency",
-    "Indian Space Research Organisation"
-   ],
-   "answer": 3,
-   "explanation": "Indian Space Research Organisation is headquartered at Bengaluru.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00677",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Netball - 7",
-    "Netball - 5",
-    "Netball - 11",
-    "Netball - 15"
-   ],
-   "answer": 0,
-   "explanation": "Only Netball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00678",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Syed Mushtaq Ali Trophy",
-    "Thomas Cup",
-    "Grand Slam (Tennis)",
-    "Corbillon Cup"
-   ],
-   "answer": 2,
-   "explanation": "Grand Slam (Tennis) is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00679",
-   "question": "Which award is described as: Indian award for peace, disarmament and development?",
-   "options": [
-    "Infosys Prize",
-    "Saraswati Samman",
-    "Vir Chakra",
-    "Indira Gandhi Prize"
-   ],
-   "answer": 3,
-   "explanation": "Indian award for peace, disarmament and development describes Indira Gandhi Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00680",
-   "question": "Which of the following books was written by Karl Marx and Friedrich Engels?",
-   "options": [
-    "The Communist Manifesto",
-    "Pride and Prejudice",
-    "War and Peace",
-    "Gulliver's Travels"
-   ],
-   "answer": 0,
-   "explanation": "The Communist Manifesto was written by Karl Marx and Friedrich Engels.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00681",
-   "question": "Which of the following achievements belongs to Yuri Gagarin?",
-   "options": [
-    "First Winter Olympic Games were held in",
-    "First person to run a mile in under four minutes",
-    "First President of the United States",
-    "First human in space"
-   ],
-   "answer": 3,
-   "explanation": "First human in space belongs to Yuri Gagarin.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00682",
-   "question": "Which is the largest delta in the world?",
-   "options": [
-    "Australia",
-    "Sundarbans Delta",
-    "Volga",
-    "Strait of Malacca"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00683",
-   "question": "Which is the largest sea in the world?",
-   "options": [
-    "Dead Sea",
-    "Kolkata",
-    "Kerala",
-    "South China Sea"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00684",
-   "question": "Which curve depicts income distribution?",
-   "options": [
-    "Disinvestment",
-    "Abolition of intermediaries",
-    "Lorenz curve",
-    "Cash Reserve Ratio"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00685",
-   "question": "Which Indian state performs best on the Multidimensional Poverty Index?",
-   "options": [
-    "Kerala",
-    "NavIC",
-    "Namami Gange",
-    "International Solar Alliance"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00686",
-   "question": "What is the capital of Qatar?",
-   "options": [
-    "Djibouti",
-    "Doha",
-    "San Jose",
-    "Dushanbe"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Qatar is Doha.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00687",
-   "question": "On which date is International Day of the Girl Child observed?",
-   "options": [
-    "2 February",
-    "15 September",
-    "11 October",
-    "23 April"
-   ],
-   "answer": 2,
-   "explanation": "International Day of the Girl Child is observed on 11 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00688",
-   "question": "Which of the following organisations has its headquarters at Geneva?",
-   "options": [
-    "Universal Postal Union",
-    "International Labour Organization headquarters city",
-    "World Economic Forum",
-    "Board of Control for Cricket in India"
-   ],
-   "answer": 1,
-   "explanation": "International Labour Organization headquarters city is headquartered at Geneva.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00689",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Throwball - 6",
-    "Throwball - 1",
-    "Throwball - 7",
-    "Throwball - 8"
-   ],
-   "answer": 2,
-   "explanation": "Only Throwball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00690",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Subroto Cup",
-    "US Open",
-    "Rovers Cup",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 2,
-   "explanation": "Rovers Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00691",
-   "question": "Which award is described as: Asian award for public service?",
-   "options": [
-    "Dronacharya Award",
-    "Ramon Magsaysay Award",
-    "Maha Vir Chakra",
-    "National Film Award"
-   ],
-   "answer": 1,
-   "explanation": "Asian award for public service describes Ramon Magsaysay Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00692",
-   "question": "Which of the following books was written by Jonathan Swift?",
-   "options": [
-    "Gitanjali (Song Offerings)",
-    "Romeo and Juliet",
-    "India Wins Freedom",
-    "Gulliver's Travels"
-   ],
-   "answer": 3,
-   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00693",
-   "question": "Which of the following achievements belongs to Uruguay?",
-   "options": [
-    "First country to land a man on the Moon",
-    "First FIFA World Cup was held in",
-    "First country to send a human into space",
-    "First woman Prime Minister in the world"
-   ],
-   "answer": 1,
-   "explanation": "First FIFA World Cup was held in belongs to Uruguay.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00694",
-   "question": "Which country is called the Playground of Europe?",
-   "options": [
-    "Arunachal Pradesh",
-    "Paris",
-    "Switzerland",
-    "Sundarbans"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00695",
-   "question": "What is the imaginary line at 23.5 degrees north called?",
-   "options": [
-    "Dead Sea",
-    "Ooty",
-    "Tropic of Cancer",
-    "Paris"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00696",
-   "question": "Where is the headquarters of the World Bank?",
-   "options": [
-    "Fiscal federalism",
-    "Karl Marx",
-    "Euro",
-    "Washington, D.C."
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00697",
-   "question": "Which Indian observatory detected the first X-ray polarisation from a black hole?",
-   "options": [
-    "2014",
-    "XPoSat",
-    "Sikkim",
-    "INS Vikrant"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00698",
-   "question": "What is the capital of Turkey?",
-   "options": [
-    "Kingston",
-    "Havana",
-    "Ankara",
-    "Vientiane"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Turkey is Ankara.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00699",
-   "question": "On which date is World Hindi Day observed?",
-   "options": [
-    "10 January",
-    "23 March",
-    "30 November",
-    "17 November"
-   ],
-   "answer": 0,
-   "explanation": "World Hindi Day is observed on 10 January.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00700",
-   "question": "Which of the following organisations has its headquarters at Basel?",
-   "options": [
-    "Shanghai Cooperation Organisation",
-    "Bank for International Settlements",
-    "SAARC",
-    "UN High Commissioner for Refugees"
-   ],
-   "answer": 1,
-   "explanation": "Bank for International Settlements is headquartered at Basel.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00701",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Throwball - 11",
-    "Throwball - 5",
-    "Throwball - 4",
-    "Throwball - 7"
-   ],
-   "answer": 3,
-   "explanation": "Only Throwball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00702",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "World Test Championship",
-    "FIH Hockey World Cup",
-    "Indian Premier League",
-    "Vijay Hazare Trophy"
-   ],
-   "answer": 1,
-   "explanation": "FIH Hockey World Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00703",
-   "question": "Which award is described as: Alternative Nobel Prize?",
-   "options": [
-    "Shanti Swarup Bhatnagar Prize",
-    "Vir Chakra",
-    "Right Livelihood Award",
-    "Jnanpith Award"
-   ],
-   "answer": 2,
-   "explanation": "Alternative Nobel Prize describes Right Livelihood Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00704",
-   "question": "Which of the following books was written by William Shakespeare?",
-   "options": [
-    "Romeo and Juliet",
-    "The Odyssey",
-    "The Origin of Species by Means of Natural Selection",
-    "A Brief History of Time"
-   ],
-   "answer": 0,
-   "explanation": "Romeo and Juliet was written by William Shakespeare.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00705",
-   "question": "Which of the following achievements belongs to Amelia Earhart?",
-   "options": [
-    "First woman to win an Olympic gold in wrestling for India",
-    "First country to give women the vote",
-    "First woman to fly solo across the Atlantic",
-    "First woman Prime Minister in the world"
-   ],
-   "answer": 2,
-   "explanation": "First woman to fly solo across the Atlantic belongs to Amelia Earhart.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00706",
-   "question": "Which is the smallest continent by area?",
-   "options": [
-    "Surat",
-    "Kanchenjunga",
-    "Bengaluru",
-    "Australia"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00707",
-   "question": "Which country has the largest number of volcanoes?",
-   "options": [
-    "Mussoorie",
-    "Indonesia",
-    "India",
-    "Bhopal"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00708",
-   "question": "What is money taken from the Consolidated Fund of India for unforeseen expenditure called?",
-   "options": [
-    "Fiscal deficit",
-    "RBI Act, 1934",
-    "Reverse repo",
-    "Contingency Fund"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00709",
-   "question": "Which scheme provides cash transfer support to pregnant women?",
-   "options": [
-    "United Nations Sustainable Development Solutions Network",
-    "2016",
-    "Pradhan Mantri Matru Vandana Yojana",
-    "Kerala"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00710",
-   "question": "What is the capital of South Africa?",
-   "options": [
-    "Vientiane",
-    "Apia",
-    "Pretoria",
-    "Malabo"
-   ],
-   "answer": 2,
-   "explanation": "The capital of South Africa is Pretoria.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00711",
-   "question": "On which date is World Water Day observed?",
-   "options": [
-    "11 October",
-    "26 November",
-    "22 March",
-    "17 May"
-   ],
-   "answer": 2,
-   "explanation": "World Water Day is observed on 22 March.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00712",
-   "question": "Which of the following organisations has its headquarters at Amsterdam?",
-   "options": [
-    "International Labour Organization",
-    "European Union",
-    "FIFA",
-    "Greenpeace"
-   ],
-   "answer": 3,
-   "explanation": "Greenpeace is headquartered at Amsterdam.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00713",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kho Kho - 7",
-    "Kho Kho - 9",
-    "Kho Kho - 6",
-    "Kho Kho - 11"
-   ],
-   "answer": 1,
-   "explanation": "Only Kho Kho - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00714",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Aga Khan Cup",
-    "Subroto Cup",
-    "Davis Cup",
-    "Champions Trophy (Cricket)"
-   ],
-   "answer": 3,
-   "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00715",
-   "question": "Which award is described as: Outstanding performance in Indian sports?",
-   "options": [
-    "Booker Prize",
-    "Arjuna Award",
-    "Sangeet Natak Akademi Award",
-    "Nobel Prize"
-   ],
-   "answer": 1,
-   "explanation": "Outstanding performance in Indian sports describes Arjuna Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00716",
-   "question": "Which of the following books was written by Plato?",
-   "options": [
-    "The Origin of Species by Means of Natural Selection",
-    "The Republic",
-    "The Jungle Book",
-    "Abhijnanashakuntalam"
-   ],
-   "answer": 1,
-   "explanation": "The Republic was written by Plato.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00717",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to climb Mount Everest - Roger Bannister",
-    "First woman to climb Mount Everest - Junko Tabei",
-    "First woman to climb Mount Everest - Soviet Union",
-    "First woman to climb Mount Everest - Neil Armstrong"
-   ],
-   "answer": 1,
-   "explanation": "Only First woman to climb Mount Everest - Junko Tabei is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00718",
-   "question": "Which is the largest island in the world?",
-   "options": [
-    "Greenland",
-    "Yangtze",
-    "Udaipur",
-    "Gulf of Mexico"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00719",
-   "question": "Which country is known as the country of a thousand hills?",
-   "options": [
-    "Saudi Arabia",
-    "United States of America",
-    "Rwanda",
-    "Kanpur"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00720",
-   "question": "Who was the first Indian Governor of the Reserve Bank of India?",
-   "options": [
-    "Goods and Services Tax",
-    "Green Revolution",
-    "International Finance Corporation",
-    "C. D. Deshmukh"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00721",
-   "question": "Which scheme aims to provide credit to street vendors?",
-   "options": [
-    "Mirabai Chanu",
-    "PM SVANidhi",
-    "Chenab Bridge",
-    "Paramparagat Krishi Vikas Yojana"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00722",
-   "question": "What is the capital of Mexico?",
-   "options": [
-    "Ottawa",
-    "Dushanbe",
-    "Reykjavik",
-    "Mexico City"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Mexico is Mexico City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00723",
-   "question": "On which date is World Health Day observed?",
-   "options": [
-    "11 May",
-    "16 September",
-    "7 April",
-    "10 February"
-   ],
-   "answer": 2,
-   "explanation": "World Health Day is observed on 7 April.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00724",
-   "question": "Which of the following organisations has its headquarters at Rome?",
-   "options": [
-    "World Food Programme",
-    "International Fund for Agricultural Development",
-    "UNESCO",
-    "International Criminal Court"
-   ],
-   "answer": 1,
-   "explanation": "International Fund for Agricultural Development is headquartered at Rome.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00725",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kho Kho - 9",
-    "Kho Kho - 7",
-    "Kho Kho - 5",
-    "Kho Kho - 6"
-   ],
-   "answer": 0,
-   "explanation": "Only Kho Kho - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00726",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Asia Cup",
-    "Merdeka Cup",
-    "FIH Hockey World Cup",
-    "Sultan Azlan Shah Cup"
-   ],
-   "answer": 0,
-   "explanation": "Asia Cup is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00727",
-   "question": "Which award is described as: British award for fiction?",
-   "options": [
-    "Booker Prize",
-    "Academy Award (Oscar)",
-    "Padma Vibhushan",
-    "Saraswati Samman"
-   ],
-   "answer": 0,
-   "explanation": "British award for fiction describes Booker Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00728",
-   "question": "Which of the following books was written by Munshi Premchand?",
-   "options": [
-    "Gaban",
-    "Playing It My Way",
-    "Unbreakable",
-    "Discovery of India"
-   ],
-   "answer": 0,
-   "explanation": "Gaban was written by Munshi Premchand.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00729",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to climb Mount Everest - Soviet Union",
-    "First woman to climb Mount Everest - Joshua Slocum",
-    "First woman to climb Mount Everest - Junko Tabei",
-    "First woman to climb Mount Everest - Chamonix"
-   ],
-   "answer": 2,
-   "explanation": "Only First woman to climb Mount Everest - Junko Tabei is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00730",
-   "question": "Which Indian city is called the Manchester of India?",
-   "options": [
-    "Ahmedabad",
-    "Antarctica",
-    "Uttar Pradesh",
-    "Andhra Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00731",
-   "question": "Which Indian city is called the Pink City?",
-   "options": [
-    "Mongolia",
-    "Kibithu",
-    "Beijing",
-    "Jaipur"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00732",
-   "question": "What is the minimum percentage of deposits banks must keep with the RBI?",
-   "options": [
-    "Bank of England",
-    "Kandla",
-    "Deposit insurance",
-    "Cash Reserve Ratio"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00733",
-   "question": "In which year was the Pradhan Mantri Ujjwala Yojana launched?",
-   "options": [
-    "COP26",
-    "2016",
-    "Atmanirbhar Bharat Package",
-    "Chilika Lake"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00734",
-   "question": "What is the capital of Russia?",
-   "options": [
-    "Minsk",
-    "Kabul",
-    "Moscow",
-    "Port Louis"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Russia is Moscow.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00735",
-   "question": "On which date is International Women's Day observed?",
-   "options": [
-    "second Saturday of September",
-    "1 June",
-    "8 March",
-    "3 May"
-   ],
-   "answer": 2,
-   "explanation": "International Women's Day is observed on 8 March.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00736",
-   "question": "Which of the following organisations has its headquarters at Montreal?",
-   "options": [
-    "Greenpeace",
-    "International Criminal Court",
-    "International Civil Aviation Organization",
-    "International Hockey Federation"
-   ],
-   "answer": 2,
-   "explanation": "International Civil Aviation Organization is headquartered at Montreal.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00737",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "UEFA Champions League",
-    "The Ashes",
-    "Irani Cup",
-    "Nehru Cup"
-   ],
-   "answer": 0,
-   "explanation": "UEFA Champions League is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00738",
-   "question": "Which award is described as: International award for Physics, Chemistry, Medicine, Literature, Peace and Economics?",
-   "options": [
-    "Pulitzer Prize",
-    "Jnanpith Award",
-    "Nobel Prize",
-    "Academy Award (Oscar)"
-   ],
-   "answer": 2,
-   "explanation": "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics describes Nobel Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00739",
-   "question": "Which of the following books was written by Jawaharlal Nehru?",
-   "options": [
-    "Godaan",
-    "Maila Anchal",
-    "An Autobiography (Toward Freedom)",
-    "The Wealth of Nations"
-   ],
-   "answer": 2,
-   "explanation": "An Autobiography (Toward Freedom) was written by Jawaharlal Nehru.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00740",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First country to launch a satellite - Soviet Union",
-    "First country to launch a satellite - Athens",
-    "First country to launch a satellite - George Washington",
-    "First country to launch a satellite - Rabindranath Tagore"
-   ],
-   "answer": 0,
-   "explanation": "Only First country to launch a satellite - Soviet Union is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00741",
-   "question": "Which strait separates India from Sri Lanka?",
-   "options": [
-    "Lucknow",
-    "Japan",
-    "Palk Strait",
-    "Andhra Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00742",
-   "question": "Which lake in India is famous for its floating islands?",
-   "options": [
-    "Loktak Lake",
-    "Madhya Pradesh",
-    "Caspian Sea",
-    "Bhutan"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00743",
-   "question": "Which is the currency of the United States of America?",
-   "options": [
-    "US Dollar",
-    "Monopoly",
-    "Cash Reserve Ratio",
-    "Small finance bank"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00744",
-   "question": "Which programme aims to link rivers in India?",
-   "options": [
-    "National River Linking Project",
-    "Odisha Super Cyclone",
-    "Doubling Farmers' Income",
-    "LVM3"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00745",
-   "question": "What is the capital of Namibia?",
-   "options": [
-    "Windhoek",
-    "Sucre",
-    "Tirana",
-    "Brasilia"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Namibia is Windhoek.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00746",
-   "question": "On which date is International Nurses Day observed?",
-   "options": [
-    "14 November",
-    "11 July",
-    "12 May",
-    "20 June"
-   ],
-   "answer": 2,
-   "explanation": "International Nurses Day is observed on 12 May.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00747",
-   "question": "Which of the following organisations has its headquarters at Dubai?",
-   "options": [
-    "Commonwealth of Nations",
-    "International Criminal Court",
-    "World Trade Organization",
-    "International Cricket Council"
-   ],
-   "answer": 3,
-   "explanation": "International Cricket Council is headquartered at Dubai.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00748",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Basketball - 5",
-    "Basketball - 1",
-    "Basketball - 6",
-    "Basketball - 7"
-   ],
-   "answer": 0,
-   "explanation": "Only Basketball - 5 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00749",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Durand Cup",
-    "Wimbledon",
-    "The Ashes",
-    "All England Open"
-   ],
-   "answer": 2,
-   "explanation": "The Ashes is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00750",
-   "question": "Which award is described as: Fourth highest civilian award of India?",
-   "options": [
-    "Kirti Chakra",
-    "Padma Shri",
-    "Ramon Magsaysay Award",
-    "Borlaug Award"
-   ],
-   "answer": 1,
-   "explanation": "Fourth highest civilian award of India describes Padma Shri.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00751",
-   "question": "Which of the following books was written by Charles Dickens?",
-   "options": [
-    "David Copperfield",
-    "The Odyssey",
-    "Mahabharata",
-    "A Brief History of Time"
-   ],
-   "answer": 0,
-   "explanation": "David Copperfield was written by Charles Dickens.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00752",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First country to launch a satellite - Chamonix",
-    "First country to launch a satellite - Roald Amundsen",
-    "First country to launch a satellite - Greece",
-    "First country to launch a satellite - Soviet Union"
-   ],
-   "answer": 3,
-   "explanation": "Only First country to launch a satellite - Soviet Union is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00753",
-   "question": "Which is the longest river in Asia?",
-   "options": [
-    "La Paz",
-    "West Bengal",
-    "India",
-    "Yangtze"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00754",
-   "question": "Which country is the largest producer of coffee?",
-   "options": [
-    "Brazil",
-    "Jordan",
-    "Arabian Sea",
+    "Indian Ocean",
     "Amazon"
    ],
    "answer": 0,
@@ -11325,28 +7185,28 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00755",
-   "question": "Which revolution is associated with egg and poultry production?",
+   "id": "general-knowledge-00479",
+   "question": "Who is known as the father of the Green Revolution in India?",
    "options": [
-    "Mumbai",
-    "1949",
-    "Silver Revolution",
-    "EXIM Bank"
+    "M. S. Swaminathan",
+    "Savings bank rate",
+    "PFRDA",
+    "RBI Act, 1934"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00756",
-   "question": "Which portal was used for COVID-19 vaccination registration in India?",
+   "id": "general-knowledge-00480",
+   "question": "Which country has the largest tiger population?",
    "options": [
-    "Beti Bachao Beti Padhao",
-    "Los Angeles",
-    "CoWIN",
-    "Digital India"
+    "Kolkata",
+    "Chandrayaan-3",
+    "India",
+    "Concern Worldwide and Welthungerhilfe"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -11355,148 +7215,328 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00757",
-   "question": "What is the capital of Djibouti?",
+   "id": "general-knowledge-00481",
+   "question": "What is the capital of Tanzania?",
    "options": [
-    "Sarajevo",
-    "Djibouti",
-    "Canberra",
-    "Phnom Penh"
+    "Dodoma",
+    "Santiago",
+    "Bandar Seri Begawan",
+    "Valletta"
    ],
-   "answer": 1,
-   "explanation": "The capital of Djibouti is Djibouti.",
+   "answer": 0,
+   "explanation": "The capital of Tanzania is Dodoma.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00758",
-   "question": "On which date is International Labour Day observed?",
+   "id": "general-knowledge-00482",
+   "question": "On which date is World Philosophy Day observed?",
    "options": [
-    "1 May",
-    "22 December",
-    "12 May",
-    "11 October"
+    "22 April",
+    "15 September",
+    "third Thursday of November",
+    "3 May"
    ],
-   "answer": 0,
-   "explanation": "International Labour Day is observed on 1 May.",
+   "answer": 2,
+   "explanation": "World Philosophy Day is observed on third Thursday of November.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00759",
-   "question": "Which of the following organisations has its headquarters at Manila?",
+   "id": "general-knowledge-00483",
+   "question": "Where is the headquarters of International Cricket Council?",
    "options": [
-    "UN High Commissioner for Refugees",
-    "World Anti-Doping Agency",
-    "International Fund for Agricultural Development",
-    "Asian Development Bank"
+    "Dubai",
+    "Cologny",
+    "Rome",
+    "London"
    ],
-   "answer": 3,
-   "explanation": "Asian Development Bank is headquartered at Manila.",
+   "answer": 0,
+   "explanation": "International Cricket Council is headquartered at Dubai.",
    "topic": "Organisations and Headquarters",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00760",
+   "id": "general-knowledge-00484",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Handball - 6",
-    "Handball - 7",
-    "Handball - 5",
-    "Handball - 2"
+    "Korfball - 4",
+    "Korfball - 6",
+    "Korfball - 8",
+    "Korfball - 15"
    ],
-   "answer": 1,
-   "explanation": "Only Handball - 7 is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Korfball - 8 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00761",
-   "question": "Which trophy or cup is associated with Table Tennis?",
+   "id": "general-knowledge-00485",
+   "question": "Uber Cup is associated with which sport?",
    "options": [
-    "FIH Hockey World Cup",
-    "All England Open",
-    "Swaythling Cup",
-    "Duleep Trophy"
+    "Football",
+    "Badminton",
+    "Cricket",
+    "Table Tennis"
    ],
-   "answer": 2,
-   "explanation": "Swaythling Cup is associated with Table Tennis.",
+   "answer": 1,
+   "explanation": "Uber Cup is associated with Badminton.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00762",
-   "question": "Which award is described as: Second highest peacetime gallantry award of India?",
+   "id": "general-knowledge-00486",
+   "question": "Which award is described as: Highest peacetime gallantry award of India?",
    "options": [
-    "National Film Award",
+    "Padma Shri",
     "Ashoka Chakra",
-    "Sahitya Akademi Award",
-    "Kirti Chakra"
+    "Param Vir Chakra",
+    "Major Dhyan Chand Khel Ratna Award"
    ],
-   "answer": 3,
-   "explanation": "Second highest peacetime gallantry award of India describes Kirti Chakra.",
+   "answer": 1,
+   "explanation": "Highest peacetime gallantry award of India describes Ashoka Chakra.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00763",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "id": "general-knowledge-00487",
+   "question": "Who is the author of Ignited Minds?",
    "options": [
-    "Mother",
-    "The Divine Comedy",
-    "Ramayana",
-    "Gitanjali: Rabindranath Tagore's Nobel work"
+    "Sarojini Naidu",
+    "Kalidasa",
+    "Charles Darwin",
+    "A. P. J. Abdul Kalam"
    ],
    "answer": 3,
-   "explanation": "Gitanjali: Rabindranath Tagore's Nobel work was written by Rabindranath Tagore.",
+   "explanation": "Ignited Minds is written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00764",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00488",
+   "question": "Which of the following achievements belongs to Sirimavo Bandaranaike?",
    "options": [
-    "First FIFA World Cup was held in - Karnam Malleswari",
-    "First FIFA World Cup was held in - Valentina Tereshkova",
-    "First FIFA World Cup was held in - Soviet Union",
-    "First FIFA World Cup was held in - Uruguay"
+    "First woman Prime Minister in the world",
+    "First person to reach the North Pole by surface",
+    "First Winter Olympic Games were held in",
+    "First modern Olympic Games were held in"
    ],
-   "answer": 3,
-   "explanation": "Only First FIFA World Cup was held in - Uruguay is correctly matched.",
+   "answer": 0,
+   "explanation": "First woman Prime Minister in the world belongs to Sirimavo Bandaranaike.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00765",
-   "question": "Which is the largest ocean?",
+   "id": "general-knowledge-00489",
+   "question": "Which is the largest country by area?",
    "options": [
-    "Australia",
-    "Pacific Ocean",
-    "Rajasthan",
-    "Sikkim"
+    "Bering Strait",
+    "Jammu and Kashmir",
+    "Russia",
+    "Mariana Trench"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00766",
-   "question": "Which canal is in Egypt?",
+   "id": "general-knowledge-00490",
+   "question": "Where is the Eiffel Tower located?",
    "options": [
-    "Five",
-    "Challenger Deep",
-    "Jaipur",
-    "Suez Canal"
+    "Mexico",
+    "Suez Canal",
+    "Paris",
+    "Haryana"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00491",
+   "question": "Which body recommends the distribution of taxes between the Centre and States?",
+   "options": [
+    "Foreign Direct Investment",
+    "1776",
+    "Finance Commission",
+    "Inflation"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00492",
+   "question": "Which Indian state is the largest producer of millets?",
+   "options": [
+    "Rajasthan",
+    "Make in India",
+    "India",
+    "BharatNet"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00493",
+   "question": "What is the capital of Italy?",
+   "options": [
+    "Vilnius",
+    "Ottawa",
+    "Rome",
+    "Chisinau"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Italy is Rome.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00494",
+   "question": "On which date is International Yoga Day observed?",
+   "options": [
+    "21 June",
+    "third Thursday of November",
+    "14 October",
+    "4 October"
+   ],
+   "answer": 0,
+   "explanation": "International Yoga Day is observed on 21 June.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00495",
+   "question": "Where is the headquarters of ASEAN?",
+   "options": [
+    "Jakarta",
+    "London",
+    "Lausanne",
+    "Geneva"
+   ],
+   "answer": 0,
+   "explanation": "ASEAN is headquartered at Jakarta.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00496",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Hockey - 6",
+    "Hockey - 15",
+    "Hockey - 11",
+    "Hockey - 5"
+   ],
+   "answer": 2,
+   "explanation": "Only Hockey - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00497",
+   "question": "Sultan Azlan Shah Cup is associated with which sport?",
+   "options": [
+    "Cricket",
+    "Football",
+    "Table Tennis",
+    "Hockey"
+   ],
+   "answer": 3,
+   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00498",
+   "question": "Which award is described as: American award for films?",
+   "options": [
+    "Academy Award (Oscar)",
+    "Vyas Samman",
+    "Dhyan Chand Award",
+    "Nobel Prize"
+   ],
+   "answer": 0,
+   "explanation": "American award for films describes Academy Award (Oscar).",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00499",
+   "question": "Who is the author of Autobiography of a Yogi?",
+   "options": [
+    "Stephen Hawking",
+    "Salman Rushdie",
+    "Paramahansa Yogananda",
+    "Maxim Gorky"
+   ],
+   "answer": 2,
+   "explanation": "Autobiography of a Yogi is written by Paramahansa Yogananda.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00500",
+   "question": "Which of the following achievements belongs to Edmund Hillary?",
+   "options": [
+    "First country to land a man on the Moon",
+    "First person to run a mile in under four minutes",
+    "First person to climb Mount Everest",
+    "First person to reach the South Pole"
+   ],
+   "answer": 2,
+   "explanation": "First person to climb Mount Everest belongs to Edmund Hillary.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00501",
+   "question": "Which country is called the Land of Thousand Lakes?",
+   "options": [
+    "Lake Titicaca",
+    "Suez Canal",
+    "Finland",
+    "Majuli"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00502",
+   "question": "Which country is known as the Land of Maple Trees?",
+   "options": [
+    "New York",
+    "Arunachal Pradesh",
+    "Madhya Pradesh",
+    "Canada"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -11505,163 +7545,148 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00767",
-   "question": "Which sector is known as the secondary sector of the economy?",
+   "id": "general-knowledge-00503",
+   "question": "Which is the apex bank of India?",
    "options": [
-    "Consumer Price Index",
-    "Osborne Smith",
-    "Mumbai",
-    "Manufacturing"
+    "Federal Reserve",
+    "Reserve Bank of India",
+    "Monopoly",
+    "CACP"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00768",
-   "question": "Which group of nations does the G20 represent?",
+   "id": "general-knowledge-00504",
+   "question": "Which cyclone hit Odisha in 1999 with severe impact?",
    "options": [
-    "Major economies of the world",
-    "Namami Gange",
-    "M. S. Dhoni",
-    "International Year of Millets 2023"
+    "India",
+    "National Dairy Development Programme",
+    "Odisha Super Cyclone",
+    "India Meteorological Department"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00769",
-   "question": "What is the capital of Iceland?",
+   "id": "general-knowledge-00505",
+   "question": "What is the capital of Argentina?",
    "options": [
-    "Reykjavik",
-    "Brasilia",
-    "Luanda",
-    "Lisbon"
+    "Buenos Aires",
+    "Kinshasa",
+    "Sri Jayawardenepura Kotte",
+    "Havana"
    ],
    "answer": 0,
-   "explanation": "The capital of Iceland is Reykjavik.",
+   "explanation": "The capital of Argentina is Buenos Aires.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00770",
-   "question": "On which date is World Tourism Day observed?",
+   "id": "general-knowledge-00506",
+   "question": "On which date is Teachers' Day (India) observed?",
    "options": [
+    "20 June",
     "3 March",
-    "30 June",
-    "27 September",
-    "23 April"
+    "21 September",
+    "5 September"
    ],
-   "answer": 2,
-   "explanation": "World Tourism Day is observed on 27 September.",
+   "answer": 3,
+   "explanation": "Teachers' Day (India) is observed on 5 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00771",
-   "question": "Which of the following organisations has its headquarters at Cologny?",
+   "id": "general-knowledge-00507",
+   "question": "Where is the headquarters of Indian Space Research Organisation?",
    "options": [
-    "FIFA",
-    "World Economic Forum",
-    "Indian Space Research Organisation",
-    "Comprehensive Nuclear-Test-Ban Treaty Organization"
+    "Bengaluru",
+    "The Hague",
+    "Kathmandu",
+    "Lausanne"
    ],
-   "answer": 1,
-   "explanation": "World Economic Forum is headquartered at Cologny.",
+   "answer": 0,
+   "explanation": "Indian Space Research Organisation is headquartered at Bengaluru.",
    "topic": "Organisations and Headquarters",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00772",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "id": "general-knowledge-00508",
+   "question": "Which trophy or cup is associated with Tennis?",
    "options": [
-    "Handball - 15",
-    "Handball - 7",
-    "Handball - 9",
-    "Handball - 5"
-   ],
-   "answer": 1,
-   "explanation": "Only Handball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00773",
-   "question": "Which trophy or cup is associated with Table Tennis?",
-   "options": [
-    "Santosh Trophy",
     "Grand Slam (Tennis)",
     "Corbillon Cup",
-    "UEFA Champions League"
+    "Ryder Cup",
+    "Subroto Cup"
    ],
-   "answer": 2,
-   "explanation": "Corbillon Cup is associated with Table Tennis.",
+   "answer": 0,
+   "explanation": "Grand Slam (Tennis) is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00774",
-   "question": "Which award is described as: Second highest military decoration of India?",
+   "id": "general-knowledge-00509",
+   "question": "Which award is described as: Indian award for social work and peace?",
    "options": [
-    "Indira Gandhi Prize",
-    "Saraswati Samman",
-    "Maha Vir Chakra",
-    "Shanti Swarup Bhatnagar Prize"
+    "Shanti Swarup Bhatnagar Prize",
+    "Jnanpith Award",
+    "Gandhi Peace Prize",
+    "National Bravery Award"
    ],
    "answer": 2,
-   "explanation": "Second highest military decoration of India describes Maha Vir Chakra.",
+   "explanation": "Indian award for social work and peace describes Gandhi Peace Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00775",
-   "question": "Which of the following books was written by Dante Alighieri?",
+   "id": "general-knowledge-00510",
+   "question": "Who is the author of The Race of My Life?",
    "options": [
-    "My Experiments with Truth",
-    "The Divine Comedy",
-    "The Jungle Book",
-    "Arthashastra"
+    "Homer",
+    "Adolf Hitler",
+    "A. P. J. Abdul Kalam",
+    "Milkha Singh"
    ],
-   "answer": 1,
-   "explanation": "The Divine Comedy was written by Dante Alighieri.",
+   "answer": 3,
+   "explanation": "The Race of My Life is written by Milkha Singh.",
    "topic": "Books and Authors",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00776",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00511",
+   "question": "Which of the following achievements belongs to Rabindranath Tagore?",
    "options": [
-    "First FIFA World Cup was held in - England",
-    "First FIFA World Cup was held in - Sirimavo Bandaranaike",
-    "First FIFA World Cup was held in - United States of America",
-    "First FIFA World Cup was held in - Uruguay"
+    "First person to walk on the Moon",
+    "First woman to win an Olympic gold in wrestling for India",
+    "First Indian to win a Nobel Prize",
+    "First FIFA World Cup was held in"
    ],
-   "answer": 3,
-   "explanation": "Only First FIFA World Cup was held in - Uruguay is correctly matched.",
+   "answer": 2,
+   "explanation": "First Indian to win a Nobel Prize belongs to Rabindranath Tagore.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00777",
-   "question": "Which is the highest plateau in the world?",
+   "id": "general-knowledge-00512",
+   "question": "Which strait separates Asia from North America?",
    "options": [
-    "Mount Kilimanjaro",
-    "Tibetan Plateau",
-    "Wular Lake",
-    "Anamudi"
+    "Equator",
+    "Bering Strait",
+    "Vatican City",
+    "Bengaluru"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -11670,44 +7695,224 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00778",
-   "question": "Which is the highest peak of the Western Ghats?",
+   "id": "general-knowledge-00513",
+   "question": "Which is the smallest continent?",
    "options": [
-    "Uttar Pradesh",
-    "India",
-    "Colorado",
-    "Anamudi"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00779",
-   "question": "Which scheme provides a pension to unorganised sector workers in India?",
-   "options": [
-    "Oligopoly",
-    "Bank of India",
-    "Atal Pension Yojana",
-    "Bretton Woods Conference"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00780",
-   "question": "Who was awarded the Bharat Ratna posthumously in 2024 along with others?",
-   "options": [
-    "Karpoori Thakur",
-    "Swachh Bharat Abhiyan",
-    "ISRO",
+    "Rajasthan",
+    "Kerala",
+    "Australia",
     "China"
    ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00514",
+   "question": "Which code deals with insolvency resolution in India?",
+   "options": [
+    "Nifty",
+    "Customs duty",
+    "Insolvency and Bankruptcy Code, 2016",
+    "Blue Revolution"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00515",
+   "question": "Which Indian state has the highest number of UNESCO World Heritage Sites?",
+   "options": [
+    "Ministry of Health and Family Welfare",
+    "India Stack",
+    "Maharashtra",
+    "UPI"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00516",
+   "question": "What is the capital of Morocco?",
+   "options": [
+    "Rabat",
+    "Belgrade",
+    "Port of Spain",
+    "Astana"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Morocco is Rabat.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00517",
+   "question": "On which date is Kargil Vijay Diwas observed?",
+   "options": [
+    "19 November",
+    "26 July",
+    "8 March",
+    "14 December"
+   ],
+   "answer": 1,
+   "explanation": "Kargil Vijay Diwas is observed on 26 July.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00518",
+   "question": "Where is the headquarters of World Food Programme?",
+   "options": [
+    "New York",
+    "Rome",
+    "Shanghai",
+    "Geneva"
+   ],
+   "answer": 1,
+   "explanation": "World Food Programme is headquartered at Rome.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00519",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kabaddi - 4",
+    "Kabaddi - 5",
+    "Kabaddi - 7",
+    "Kabaddi - 11"
+   ],
+   "answer": 2,
+   "explanation": "Only Kabaddi - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00520",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Asia Cup",
+    "Beighton Cup",
+    "Sudirman Cup",
+    "Thomas Cup"
+   ],
+   "answer": 1,
+   "explanation": "Beighton Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00521",
+   "question": "Which award is described as: Highest civilian award of India?",
+   "options": [
+    "Bharat Ratna",
+    "Pulitzer Prize",
+    "Vyas Samman",
+    "Gandhi Peace Prize"
+   ],
+   "answer": 0,
+   "explanation": "Highest civilian award of India describes Bharat Ratna.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00522",
+   "question": "Who is the author of Godaan?",
+   "options": [
+    "Charles Darwin",
+    "Rabindranath Tagore",
+    "John Milton",
+    "Munshi Premchand"
+   ],
+   "answer": 3,
+   "explanation": "Godaan is written by Munshi Premchand.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00523",
+   "question": "Which of the following achievements belongs to Soviet Union?",
+   "options": [
+    "First person to climb Mount Everest",
+    "First person to walk on the Moon",
+    "First country to send a human into space",
+    "First woman to win a Nobel Prize"
+   ],
+   "answer": 2,
+   "explanation": "First country to send a human into space belongs to Soviet Union.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00524",
+   "question": "Which is the highest mountain peak in India?",
+   "options": [
+    "Kerala",
+    "Kunchikal Falls",
+    "Anamudi",
+    "Kanchenjunga"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00525",
+   "question": "Which country is surrounded by India on three sides?",
+   "options": [
+    "Chilika Lake",
+    "Agra",
+    "Arma Konda",
+    "Nepal"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00526",
+   "question": "What is the reserve asset of the International Monetary Fund called?",
+   "options": [
+    "Special Drawing Rights",
+    "1966",
+    "Make in India",
+    "Karl Marx"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00527",
+   "question": "Which Indian submarine launched a ballistic missile test in 2024?",
+   "options": [
+    "INS Arighaat",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "International Year of Millets 2023",
+    "Indira Gandhi International Airport"
+   ],
    "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
@@ -11715,133 +7920,133 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00781",
-   "question": "What is the capital of Bhutan?",
+   "id": "general-knowledge-00528",
+   "question": "What is the capital of Indonesia?",
    "options": [
-    "Thimphu",
-    "Abu Dhabi",
-    "Suva",
-    "Bern"
+    "Manama",
+    "Jakarta",
+    "Caracas",
+    "Wellington"
    ],
-   "answer": 0,
-   "explanation": "The capital of Bhutan is Thimphu.",
+   "answer": 1,
+   "explanation": "The capital of Indonesia is Jakarta.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00782",
-   "question": "On which date is International Day of Democracy observed?",
+   "id": "general-knowledge-00529",
+   "question": "On which date is World Cities Day observed?",
    "options": [
-    "28 July",
-    "15 September",
-    "28 February",
-    "21 February"
+    "4 October",
+    "20 May",
+    "24 October",
+    "31 October"
    ],
-   "answer": 1,
-   "explanation": "International Day of Democracy is observed on 15 September.",
+   "answer": 3,
+   "explanation": "World Cities Day is observed on 31 October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00783",
-   "question": "Which of the following organisations has its headquarters at London?",
+   "id": "general-knowledge-00530",
+   "question": "Where is the headquarters of Board of Control for Cricket in India?",
    "options": [
-    "Commonwealth of Nations",
-    "World Wide Fund for Nature",
-    "International Maritime Organization",
-    "International Labour Organization headquarters city"
+    "Mumbai",
+    "The Hague",
+    "Nairobi",
+    "Bengaluru"
    ],
-   "answer": 2,
-   "explanation": "International Maritime Organization is headquartered at London.",
+   "answer": 0,
+   "explanation": "Board of Control for Cricket in India is headquartered at Mumbai.",
    "topic": "Organisations and Headquarters",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00784",
+   "id": "general-knowledge-00531",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Polo - 9",
-    "Polo - 7",
-    "Polo - 4",
-    "Polo - 11"
+    "Kabaddi - 7",
+    "Kabaddi - 2",
+    "Kabaddi - 9",
+    "Kabaddi - 6"
    ],
-   "answer": 2,
-   "explanation": "Only Polo - 4 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Kabaddi - 7 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00785",
-   "question": "Which trophy or cup is associated with Cricket?",
+   "id": "general-knowledge-00532",
+   "question": "Which trophy or cup is associated with Football?",
    "options": [
-    "Australian Open",
-    "FIFA World Cup",
-    "Ranji Trophy",
-    "Azlan Shah Trophy"
+    "Sudirman Cup",
+    "Thomas Cup",
+    "UEFA Champions League",
+    "The Ashes"
    ],
    "answer": 2,
-   "explanation": "Ranji Trophy is associated with Cricket.",
+   "explanation": "UEFA Champions League is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00786",
-   "question": "Which award is described as: Lifetime achievement in Indian sports?",
+   "id": "general-knowledge-00533",
+   "question": "Which award is described as: Awards for Indian cinema?",
    "options": [
-    "Dhyan Chand Award",
-    "Ramon Magsaysay Award",
-    "Padma Vibhushan",
-    "Dronacharya Award"
+    "Grammy Award",
+    "Shanti Swarup Bhatnagar Prize",
+    "Gandhi Peace Prize",
+    "National Film Award"
    ],
-   "answer": 0,
-   "explanation": "Lifetime achievement in Indian sports describes Dhyan Chand Award.",
+   "answer": 3,
+   "explanation": "Awards for Indian cinema describes National Film Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00787",
-   "question": "Which of the following books was written by Phanishwar Nath Renu?",
+   "id": "general-knowledge-00534",
+   "question": "Who is the author of Gaban?",
    "options": [
-    "An Autobiography (Toward Freedom)",
-    "Maila Anchal",
-    "The Jungle Book",
-    "The Iliad"
+    "Munshi Premchand",
+    "Jawaharlal Nehru",
+    "Plato",
+    "Nelson Mandela"
    ],
-   "answer": 1,
-   "explanation": "Maila Anchal was written by Phanishwar Nath Renu.",
+   "answer": 0,
+   "explanation": "Gaban is written by Munshi Premchand.",
    "topic": "Books and Authors",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00788",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00535",
+   "question": "Which of the following achievements belongs to Trygve Lie?",
    "options": [
-    "First person to reach the South Pole - Karnam Malleswari",
-    "First person to reach the South Pole - Roald Amundsen",
-    "First person to reach the South Pole - Greece",
-    "First person to reach the South Pole - Sirimavo Bandaranaike"
+    "First country to send a human into space",
+    "First Secretary-General of the United Nations",
+    "First person to reach the North Pole by surface",
+    "First FIFA World Cup was held in"
    ],
    "answer": 1,
-   "explanation": "Only First person to reach the South Pole - Roald Amundsen is correctly matched.",
+   "explanation": "First Secretary-General of the United Nations belongs to Trygve Lie.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00789",
-   "question": "Which country is called the Sugar Bowl of the World?",
+   "id": "general-knowledge-00536",
+   "question": "Which city is known as the Forbidden City?",
    "options": [
-    "Cuba",
-    "Tibet",
-    "South China Sea",
-    "Kanchenjunga"
+    "Beijing",
+    "India",
+    "Rajasthan",
+    "Yangtze"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -11850,192 +8055,1437 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00790",
-   "question": "Where is the Qutub Minar located?",
+   "id": "general-knowledge-00537",
+   "question": "How many continents are there on Earth?",
    "options": [
-    "Amazon",
-    "Sri Lanka",
-    "Delhi",
-    "Kochi"
+    "Indira Col",
+    "Dhuandhar Falls",
+    "Mississippi",
+    "Seven"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00791",
-   "question": "How many main tax slabs are there in the Indian GST structure?",
+   "id": "general-knowledge-00538",
+   "question": "Which scheme provides loans to micro-enterprises in India?",
    "options": [
-    "Mumbai",
-    "1944",
-    "Insolvency and Bankruptcy Code, 2016",
-    "Four"
+    "Public Distribution System",
+    "The Wealth of Nations",
+    "Pradhan Mantri Mudra Yojana",
+    "Gross Domestic Product"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00792",
-   "question": "Which Indian city hosted the 2023 G20 finance track meetings?",
+   "id": "general-knowledge-00539",
+   "question": "Which rocket is ISRO's heaviest launch vehicle?",
    "options": [
-    "Sukanya Samriddhi Yojana",
-    "INS Vikrant",
-    "New Delhi",
-    "Gaganyaan"
+    "LVM3",
+    "Quad Leaders' Summit",
+    "Sriharikota",
+    "National Green Hydrogen Mission"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00793",
-   "question": "What is the capital of Rwanda?",
+   "id": "general-knowledge-00540",
+   "question": "What is the capital of Japan?",
    "options": [
-    "Wellington",
-    "Kigali",
-    "Doha",
-    "Athens"
+    "Nairobi",
+    "Tokyo",
+    "Brussels",
+    "Port-au-Prince"
    ],
    "answer": 1,
-   "explanation": "The capital of Rwanda is Kigali.",
+   "explanation": "The capital of Japan is Tokyo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00794",
-   "question": "On which date is World Computer Literacy Day observed?",
+   "id": "general-knowledge-00541",
+   "question": "On which date is World Wildlife Day observed?",
    "options": [
-    "9 October",
-    "27 September",
-    "29 August",
-    "2 December"
+    "21 February",
+    "3 March",
+    "8 May",
+    "4 January"
    ],
-   "answer": 3,
-   "explanation": "World Computer Literacy Day is observed on 2 December.",
+   "answer": 1,
+   "explanation": "World Wildlife Day is observed on 3 March.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00795",
-   "question": "Which of the following organisations has its headquarters at Rome?",
+   "id": "general-knowledge-00542",
+   "question": "Where is the headquarters of Food and Agriculture Organization?",
    "options": [
-    "Indian Space Research Organisation",
-    "World Anti-Doping Agency",
-    "UN High Commissioner for Refugees",
-    "World Food Programme"
+    "Geneva",
+    "New Delhi",
+    "Bern",
+    "Rome"
    ],
    "answer": 3,
-   "explanation": "World Food Programme is headquartered at Rome.",
+   "explanation": "Food and Agriculture Organization is headquartered at Rome.",
    "topic": "Organisations and Headquarters",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00796",
+   "id": "general-knowledge-00543",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Polo - 4",
+    "Polo - 2",
     "Polo - 7",
-    "Polo - 1",
-    "Polo - 2"
+    "Polo - 4",
+    "Polo - 6"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Only Polo - 4 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00797",
+   "id": "general-knowledge-00544",
    "question": "Which trophy or cup is associated with Cricket?",
    "options": [
     "Duleep Trophy",
     "Beighton Cup",
-    "World Test Championship",
-    "Sultan Azlan Shah Cup"
+    "Australian Open",
+    "Davis Cup"
    ],
-   "answer": 2,
-   "explanation": "World Test Championship is associated with Cricket.",
+   "answer": 0,
+   "explanation": "Duleep Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00798",
-   "question": "Which award is described as: Third highest peacetime gallantry award of India?",
+   "id": "general-knowledge-00545",
+   "question": "Which award is described as: Indian award for research?",
    "options": [
-    "Shaurya Chakra",
-    "Sangeet Natak Akademi Award",
-    "Arjuna Award",
-    "Templeton Prize"
+    "National Bravery Award",
+    "Padma Bhushan",
+    "Shanti Swarup Bhatnagar Prize",
+    "Infosys Prize"
    ],
-   "answer": 0,
-   "explanation": "Third highest peacetime gallantry award of India describes Shaurya Chakra.",
+   "answer": 3,
+   "explanation": "Indian award for research describes Infosys Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00799",
-   "question": "Which of the following books was written by Sachin Tendulkar?",
+   "id": "general-knowledge-00546",
+   "question": "Who is the author of The Odyssey?",
    "options": [
-    "Mein Kampf",
-    "Gitanjali (Song Offerings)",
-    "Playing It My Way",
-    "The Story of My Life"
+    "Homer",
+    "Rabindranath Tagore",
+    "Jane Austen",
+    "Vishnu Sharma"
    ],
-   "answer": 2,
-   "explanation": "Playing It My Way was written by Sachin Tendulkar.",
+   "answer": 0,
+   "explanation": "The Odyssey is written by Homer.",
    "topic": "Books and Authors",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00800",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00547",
+   "question": "Which of the following achievements belongs to Greece?",
    "options": [
-    "First person to reach the South Pole - Roald Amundsen",
-    "First person to reach the South Pole - Amelia Earhart",
-    "First person to reach the South Pole - Soviet Union",
-    "First person to reach the South Pole - Uruguay"
+    "First Indian to win a Nobel Prize",
+    "First country to land a man on the Moon",
+    "First country to host the modern Olympic Games",
+    "First woman to win an Olympic gold in wrestling for India"
    ],
-   "answer": 0,
-   "explanation": "Only First person to reach the South Pole - Roald Amundsen is correctly matched.",
+   "answer": 2,
+   "explanation": "First country to host the modern Olympic Games belongs to Greece.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00801",
-   "question": "Which is the westernmost state of India?",
+   "id": "general-knowledge-00548",
+   "question": "Which is the largest bay in the world?",
    "options": [
-    "Kanpur",
-    "Amazon",
-    "Gujarat",
-    "Sundarbans"
+    "Yangtze",
+    "Varanasi",
+    "Strait of Malacca",
+    "Bay of Bengal"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00802",
-   "question": "Which port is known as the Queen of the Arabian Sea?",
+   "id": "general-knowledge-00549",
+   "question": "Which country has the largest number of volcanoes?",
    "options": [
-    "Tibetan Plateau",
-    "Guru Shikhar",
-    "Kochi",
+    "Indonesia",
+    "Asia",
+    "India",
+    "Vatican City"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00550",
+   "question": "In which year was NABARD established?",
+   "options": [
+    "Non-performing asset",
+    "Pradhan Mantri Mudra Yojana",
+    "Gross Domestic Product",
+    "1982"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00551",
+   "question": "Which Indian chess player challenged for the world title in 2023?",
+   "options": [
+    "D. Gukesh",
+    "Atmanirbhar Bharat",
+    "Vande Bharat Express",
+    "Saubhagya Yojana"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00552",
+   "question": "What is the capital of Poland?",
+   "options": [
+    "Vienna",
+    "San Marino",
+    "Havana",
+    "Warsaw"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Poland is Warsaw.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00553",
+   "question": "On which date is International Anti-Corruption Day observed?",
+   "options": [
+    "9 December",
+    "10 February",
+    "10 January",
+    "16 September"
+   ],
+   "answer": 0,
+   "explanation": "International Anti-Corruption Day is observed on 9 December.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00554",
+   "question": "Where is the headquarters of International Labour Organization headquarters city?",
+   "options": [
+    "Geneva",
+    "Rome",
+    "Beijing",
+    "London"
+   ],
+   "answer": 0,
+   "explanation": "International Labour Organization headquarters city is headquartered at Geneva.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00555",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Polo - 8",
+    "Polo - 2",
+    "Polo - 4",
+    "Polo - 15"
+   ],
+   "answer": 2,
+   "explanation": "Only Polo - 4 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00556",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "World Test Championship",
+    "French Open",
+    "Santosh Trophy",
+    "Ranji Trophy"
+   ],
+   "answer": 2,
+   "explanation": "Santosh Trophy is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00557",
+   "question": "Which award is described as: Indian literary award?",
+   "options": [
+    "Nobel Prize",
+    "Saraswati Samman",
+    "Vir Chakra",
+    "Kalinga Prize"
+   ],
+   "answer": 1,
+   "explanation": "Indian literary award describes Saraswati Samman.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00558",
+   "question": "Who is the author of Wings of Fire?",
+   "options": [
+    "A. P. J. Abdul Kalam",
+    "Sarojini Naidu",
+    "Arundhati Roy",
+    "Stephen Hawking"
+   ],
+   "answer": 0,
+   "explanation": "Wings of Fire is written by A. P. J. Abdul Kalam.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00559",
+   "question": "Which of the following achievements belongs to Wally Herbert?",
+   "options": [
+    "First country to land a man on the Moon",
+    "First person to reach the South Pole",
+    "First person to reach the North Pole by surface",
+    "First person to walk on the Moon"
+   ],
+   "answer": 2,
+   "explanation": "First person to reach the North Pole by surface belongs to Wally Herbert.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00560",
+   "question": "Which is the largest freshwater lake in India?",
+   "options": [
+    "Wular Lake",
+    "Gulf of Mexico",
+    "Nagpur",
+    "Australia"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00561",
+   "question": "Which ocean surrounds the North Pole?",
+   "options": [
+    "Madurai",
+    "Paris",
+    "Arctic Ocean",
+    "Dhupgarh"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00562",
+   "question": "Which Constitutional amendment introduced GST in India?",
+   "options": [
+    "Primary deficit",
+    "2017",
+    "101st Amendment",
+    "Cash Reserve Ratio"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00563",
+   "question": "Which mission of ISRO reached Mars orbit in 2014?",
+   "options": [
+    "Pradhan Mantri Awas Yojana",
+    "Project Tiger",
+    "Mars Orbiter Mission",
+    "INS Arihant"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00564",
+   "question": "What is the capital of Togo?",
+   "options": [
+    "Bangui",
+    "Lome",
+    "Porto-Novo",
+    "Baku"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Togo is Lome.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00565",
+   "question": "On which date is International Students' Day observed?",
+   "options": [
+    "12 September",
+    "17 November",
+    "22 April",
+    "21 September"
+   ],
+   "answer": 1,
+   "explanation": "International Students' Day is observed on 17 November.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00566",
+   "question": "Where is the headquarters of International Criminal Court?",
+   "options": [
+    "Lyon",
+    "The Hague",
+    "Cologny",
+    "Geneva"
+   ],
+   "answer": 1,
+   "explanation": "International Criminal Court is headquartered at The Hague.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00567",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kho Kho - 7",
+    "Kho Kho - 9",
+    "Kho Kho - 5",
+    "Kho Kho - 11"
+   ],
+   "answer": 1,
+   "explanation": "Only Kho Kho - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00568",
+   "question": "Which trophy or cup is associated with Golf?",
+   "options": [
+    "Nehru Cup",
+    "The Ashes",
+    "Subroto Cup",
+    "Ryder Cup"
+   ],
+   "answer": 3,
+   "explanation": "Ryder Cup is associated with Golf.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00569",
+   "question": "Which award is described as: Indian award in agricultural science?",
+   "options": [
+    "Bharat Ratna",
+    "Pulitzer Prize",
+    "Kirti Chakra",
+    "Borlaug Award"
+   ],
+   "answer": 3,
+   "explanation": "Indian award in agricultural science describes Borlaug Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00570",
+   "question": "Who is the author of Pride and Prejudice?",
+   "options": [
+    "Charles Darwin",
+    "Dante Alighieri",
+    "Rabindranath Tagore",
+    "Jane Austen"
+   ],
+   "answer": 3,
+   "explanation": "Pride and Prejudice is written by Jane Austen.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00571",
+   "question": "Which of the following achievements belongs to United States of America?",
+   "options": [
+    "First woman to win a Nobel Prize",
+    "First person to reach the North Pole by surface",
+    "First country to land a man on the Moon",
+    "First person to run a mile in under four minutes"
+   ],
+   "answer": 2,
+   "explanation": "First country to land a man on the Moon belongs to United States of America.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00572",
+   "question": "Which imaginary line passes through India?",
+   "options": [
+    "Gujarat",
+    "Russia",
+    "Paris",
+    "Tropic of Cancer"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00573",
+   "question": "Which country is known as the Land of a Thousand Lakes?",
+   "options": [
+    "Tunga",
+    "Finland",
+    "China",
+    "Mongolia"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00574",
+   "question": "Who is known as the father of modern economics?",
+   "options": [
+    "NITI Aayog",
+    "Adam Smith",
+    "Fourteen",
+    "Insolvency and Bankruptcy Code, 2016"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00575",
+   "question": "Which scheme supports the establishment of new MSMEs?",
+   "options": [
+    "Guwahati railway station",
+    "Digital Rupee",
+    "Pradhan Mantri Mudra Yojana",
+    "Doubling Farmers' Income"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00576",
+   "question": "What is the capital of Latvia?",
+   "options": [
+    "Zagreb",
+    "Riga",
+    "Baku",
+    "Bogota"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Latvia is Riga.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00577",
+   "question": "On which date is World Food Day observed?",
+   "options": [
+    "30 June",
+    "28 February",
+    "12 May",
+    "16 October"
+   ],
+   "answer": 3,
+   "explanation": "World Food Day is observed on 16 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00578",
+   "question": "Where is the headquarters of UNESCO?",
+   "options": [
+    "Mumbai",
+    "Brussels",
+    "Beijing",
+    "Paris"
+   ],
+   "answer": 3,
+   "explanation": "UNESCO is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00579",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "UEFA Champions League",
+    "Champions Trophy (Cricket)",
+    "World Test Championship",
+    "Uber Cup"
+   ],
+   "answer": 3,
+   "explanation": "Uber Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00580",
+   "question": "Which award is described as: Fourth highest civilian award of India?",
+   "options": [
+    "Padma Shri",
+    "Param Vir Chakra",
+    "Infosys Prize",
+    "Dhyan Chand Award"
+   ],
+   "answer": 0,
+   "explanation": "Fourth highest civilian award of India describes Padma Shri.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00581",
+   "question": "Who is the author of Romeo and Juliet?",
+   "options": [
+    "Munshi Premchand",
+    "William Shakespeare",
+    "Kalidasa",
+    "Mahatma Gandhi"
+   ],
+   "answer": 1,
+   "explanation": "Romeo and Juliet is written by William Shakespeare.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00582",
+   "question": "Which of the following achievements belongs to New Zealand?",
+   "options": [
+    "First person to climb Mount Everest",
+    "First country to give women the vote",
+    "First Winter Olympic Games were held in",
+    "First person to run a mile in under four minutes"
+   ],
+   "answer": 1,
+   "explanation": "First country to give women the vote belongs to New Zealand.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00583",
+   "question": "Which is the largest volcano in the world?",
+   "options": [
+    "Kanchenjunga",
+    "Ireland",
+    "Caspian Sea",
+    "Mauna Loa"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00584",
+   "question": "Which is the highest peak in India?",
+   "options": [
+    "Tamil Nadu",
+    "Dhupgarh",
+    "Antarctica",
+    "Kanchenjunga"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00585",
+   "question": "Which body regulates the insurance sector in India?",
+   "options": [
+    "Silver Revolution",
+    "D. Udaya Kumar",
+    "IRDAI",
+    "2015"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00586",
+   "question": "Which index measures press freedom worldwide?",
+   "options": [
+    "INS Arighaat",
+    "Tiger",
+    "Jal Jeevan Mission",
+    "World Press Freedom Index"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00587",
+   "question": "What is the capital of Finland?",
+   "options": [
+    "Male",
+    "Helsinki",
+    "Panama City",
+    "Copenhagen"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Finland is Helsinki.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00588",
+   "question": "On which date is World Kindness Day observed?",
+   "options": [
+    "27 September",
+    "first Monday of October",
+    "13 November",
+    "4 January"
+   ],
+   "answer": 2,
+   "explanation": "World Kindness Day is observed on 13 November.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00589",
+   "question": "Where is the headquarters of World Trade Organization?",
+   "options": [
+    "Vienna",
+    "Zurich",
+    "London",
+    "Geneva"
+   ],
+   "answer": 3,
+   "explanation": "World Trade Organization is headquartered at Geneva.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00590",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Cricket - 1",
+    "Cricket - 11",
+    "Cricket - 2",
+    "Cricket - 6"
+   ],
+   "answer": 1,
+   "explanation": "Only Cricket - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00591",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "Rovers Cup",
+    "Vijay Hazare Trophy",
+    "The Ashes",
+    "All England Open"
+   ],
+   "answer": 3,
+   "explanation": "All England Open is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00592",
+   "question": "Which award is described as: American award for journalism and letters?",
+   "options": [
+    "Dronacharya Award",
+    "Major Dhyan Chand Khel Ratna Award",
+    "Pulitzer Prize",
+    "Kirti Chakra"
+   ],
+   "answer": 2,
+   "explanation": "American award for journalism and letters describes Pulitzer Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00593",
+   "question": "Who is the author of My Experiments with Truth?",
+   "options": [
+    "Mahatma Gandhi",
+    "Salman Rushdie",
+    "Adolf Hitler",
+    "Kautilya"
+   ],
+   "answer": 0,
+   "explanation": "My Experiments with Truth is written by Mahatma Gandhi.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00594",
+   "question": "Which of the following achievements belongs to Uruguay?",
+   "options": [
+    "First person to climb Mount Everest",
+    "First FIFA World Cup was held in",
+    "First modern Olympic Games were held in",
+    "First Winter Olympic Games were held in"
+   ],
+   "answer": 1,
+   "explanation": "First FIFA World Cup was held in belongs to Uruguay.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00595",
+   "question": "Which Indian city is called the City of Lakes?",
+   "options": [
+    "Udaipur",
+    "Volga",
+    "Bengaluru",
+    "Japan"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00596",
+   "question": "Which mountain range is called the Roof of the World?",
+   "options": [
+    "Five",
+    "Dhuandhar Falls",
+    "Ganga",
+    "Himalayas"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00597",
+   "question": "In which year was NITI Aayog constituted?",
+   "options": [
+    "NITI Aayog",
+    "Deflation",
+    "2015",
+    "Bank rate"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00598",
+   "question": "Which scheme aims to double the income of farmers?",
+   "options": [
+    "Doubling Farmers' Income",
+    "Economic Survey",
+    "Bhavishya",
+    "Sriharikota"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00599",
+   "question": "What is the capital of Brazil?",
+   "options": [
+    "Brasilia",
+    "Banjul",
+    "Vilnius",
+    "Naypyidaw"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Brazil is Brasilia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00600",
+   "question": "On which date is Engineers' Day (India) observed?",
+   "options": [
+    "13 November",
+    "10 December",
+    "1 May",
+    "15 September"
+   ],
+   "answer": 3,
+   "explanation": "Engineers' Day (India) is observed on 15 September.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00601",
+   "question": "Where is the headquarters of European Union?",
+   "options": [
+    "Brussels",
+    "Amsterdam",
+    "Washington, D.C.",
+    "Shanghai"
+   ],
+   "answer": 0,
+   "explanation": "European Union is headquartered at Brussels.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00602",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Cricket - 7",
+    "Cricket - 4",
+    "Cricket - 2",
+    "Cricket - 11"
+   ],
+   "answer": 3,
+   "explanation": "Only Cricket - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00603",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "The Ashes",
+    "Rovers Cup",
+    "Thomas Cup",
+    "Asia Cup"
+   ],
+   "answer": 1,
+   "explanation": "Rovers Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00604",
+   "question": "Which award is described as: Award for progress in spiritual matters?",
+   "options": [
+    "Templeton Prize",
+    "Kirti Chakra",
+    "Dhyan Chand Award",
+    "Saraswati Samman"
+   ],
+   "answer": 0,
+   "explanation": "Award for progress in spiritual matters describes Templeton Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00605",
+   "question": "Who is the author of Unbreakable?",
+   "options": [
+    "Mary Kom",
+    "Kalidasa",
+    "Adam Smith",
+    "William Shakespeare"
+   ],
+   "answer": 0,
+   "explanation": "Unbreakable is written by Mary Kom.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00606",
+   "question": "Which of the following achievements belongs to Amelia Earhart?",
+   "options": [
+    "First country to launch a satellite",
+    "First woman Prime Minister in the world",
+    "First country to land a man on the Moon",
+    "First woman to fly solo across the Atlantic"
+   ],
+   "answer": 3,
+   "explanation": "First woman to fly solo across the Atlantic belongs to Amelia Earhart.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00607",
+   "question": "Which is the driest place on Earth?",
+   "options": [
+    "Punjab",
+    "Rome",
+    "Vatican City",
+    "Atacama Desert"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00608",
+   "question": "Which gulf lies to the west of India?",
+   "options": [
+    "82 degrees 30 minutes East",
+    "Antarctica",
+    "China",
+    "Gulf of Kutch"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00609",
+   "question": "Which body regulates the securities market in India?",
+   "options": [
+    "SEBI",
+    "Oligopoly",
+    "Abolition of intermediaries",
+    "Services"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00610",
+   "question": "Which Indian documentary won an Oscar in 2023?",
+   "options": [
+    "Sachin Tendulkar",
+    "The Elephant Whisperers",
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "Hangzhou"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00611",
+   "question": "What is the capital of Cambodia?",
+   "options": [
+    "Beijing",
+    "Ouagadougou",
+    "Santo Domingo",
+    "Phnom Penh"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Cambodia is Phnom Penh.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00612",
+   "question": "On which date is World Polio Day observed?",
+   "options": [
+    "20 October",
+    "14 November",
+    "10 December",
+    "24 October"
+   ],
+   "answer": 3,
+   "explanation": "World Polio Day is observed on 24 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00613",
+   "question": "Where is the headquarters of World Anti-Doping Agency?",
+   "options": [
+    "Gland",
+    "Vienna",
+    "The Hague",
+    "Montreal"
+   ],
+   "answer": 3,
+   "explanation": "World Anti-Doping Agency is headquartered at Montreal.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00614",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Badminton (doubles) - 2",
+    "Badminton (doubles) - 6",
+    "Badminton (doubles) - 8",
+    "Badminton (doubles) - 1"
+   ],
+   "answer": 0,
+   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00615",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "All England Open",
+    "Australian Open",
+    "World Cup (Cricket)",
+    "Beighton Cup"
+   ],
+   "answer": 2,
+   "explanation": "World Cup (Cricket) is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00616",
+   "question": "Which award is described as: Indian award for peace, disarmament and development?",
+   "options": [
+    "Param Vir Chakra",
+    "Indira Gandhi Prize",
+    "Sangeet Natak Akademi Award",
+    "Arjuna Award"
+   ],
+   "answer": 1,
+   "explanation": "Indian award for peace, disarmament and development describes Indira Gandhi Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00617",
+   "question": "Who is the author of An Autobiography (Toward Freedom)?",
+   "options": [
+    "Jonathan Swift",
+    "A. P. J. Abdul Kalam",
+    "Jawaharlal Nehru",
+    "Karl Marx and Friedrich Engels"
+   ],
+   "answer": 2,
+   "explanation": "An Autobiography (Toward Freedom) is written by Jawaharlal Nehru.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00618",
+   "question": "Which of the following achievements belongs to Marie Curie?",
+   "options": [
+    "First woman to win a Nobel Prize",
+    "First Winter Olympic Games were held in",
+    "First country to give women the vote",
+    "First woman to win an Olympic gold in wrestling for India"
+   ],
+   "answer": 0,
+   "explanation": "First woman to win a Nobel Prize belongs to Marie Curie.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00619",
+   "question": "Which Indian city is called the Orange City?",
+   "options": [
+    "Nagpur",
+    "Tamil Nadu",
+    "India",
+    "Canada"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00620",
+   "question": "Which mountain range is known as the backbone of Italy?",
+   "options": [
+    "Apennines",
+    "Iran",
+    "Norway",
+    "Jhelum"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00621",
+   "question": "Which revolution is associated with fish production?",
+   "options": [
+    "1875",
+    "IRDAI",
+    "1991",
+    "Blue Revolution"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00622",
+   "question": "In which year was the Jal Jeevan Mission launched?",
+   "options": [
+    "PAHAL",
+    "All India Tiger Estimation",
+    "Swachh Bharat Mission",
+    "2019"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00623",
+   "question": "What is the capital of Kenya?",
+   "options": [
+    "Wellington",
+    "Niamey",
+    "Nairobi",
+    "Tbilisi"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Kenya is Nairobi.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00624",
+   "question": "On which date is World Wetlands Day observed?",
+   "options": [
+    "24 October",
+    "15 September",
+    "30 April",
+    "2 February"
+   ],
+   "answer": 3,
+   "explanation": "World Wetlands Day is observed on 2 February.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00625",
+   "question": "Where is the headquarters of Universal Postal Union?",
+   "options": [
+    "Amsterdam",
+    "Bern",
+    "Washington, D.C.",
+    "Shanghai"
+   ],
+   "answer": 1,
+   "explanation": "Universal Postal Union is headquartered at Bern.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00626",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Badminton (doubles) - 9",
+    "Badminton (doubles) - 7",
+    "Badminton (doubles) - 2",
+    "Badminton (doubles) - 8"
+   ],
+   "answer": 2,
+   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00627",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "US Open",
+    "Corbillon Cup",
+    "Indian Premier League",
+    "Rovers Cup"
+   ],
+   "answer": 2,
+   "explanation": "Indian Premier League is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00628",
+   "question": "Which award is described as: Third highest military decoration of India?",
+   "options": [
+    "Infosys Prize",
+    "Booker Prize",
+    "National Film Award",
+    "Vir Chakra"
+   ],
+   "answer": 3,
+   "explanation": "Third highest military decoration of India describes Vir Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00629",
+   "question": "Who is the author of Paradise Lost?",
+   "options": [
+    "Nelson Mandela",
+    "John Milton",
+    "Karl Marx and Friedrich Engels",
+    "Kalidasa"
+   ],
+   "answer": 1,
+   "explanation": "Paradise Lost is written by John Milton.",
+   "topic": "Books and Authors",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00630",
+   "question": "Which of the following achievements belongs to Abhinav Bindra?",
+   "options": [
+    "First Indian to win an individual Olympic gold",
+    "First person to run a mile in under four minutes",
+    "First woman Prime Minister in the world",
+    "First woman to climb Mount Everest"
+   ],
+   "answer": 0,
+   "explanation": "First Indian to win an individual Olympic gold belongs to Abhinav Bindra.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00631",
+   "question": "Which is the highest waterfall in the world?",
+   "options": [
+    "Nile",
+    "Angel Falls",
+    "Bhutan",
+    "Anamudi"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00632",
+   "question": "What is the time difference between Indian Standard Time and Greenwich Mean Time?",
+   "options": [
+    "India",
+    "Bengaluru",
+    "Five and a half hours",
     "Madhya Pradesh"
    ],
    "answer": 2,
@@ -12045,13 +9495,193 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00803",
-   "question": "Which is the currency of the United Kingdom?",
+   "id": "general-knowledge-00633",
+   "question": "Who was the first Governor of the Reserve Bank of India?",
    "options": [
-    "RBI Act, 1934",
-    "Atal Pension Yojana",
-    "Pound Sterling",
-    "Call money rate"
+    "Osborne Smith",
+    "Microeconomics",
+    "Public Distribution System",
+    "Oligopoly"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00634",
+   "question": "Which Indian won a silver medal in wrestling at the 2021 Olympics?",
+   "options": [
+    "Ravi Dahiya",
+    "Qatar",
+    "Shiv Shakti Point",
+    "Mars Orbiter Mission"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00635",
+   "question": "What is the capital of North Korea?",
+   "options": [
+    "Kabul",
+    "Pyongyang",
+    "Ljubljana",
+    "Moscow"
+   ],
+   "answer": 1,
+   "explanation": "The capital of North Korea is Pyongyang.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00636",
+   "question": "On which date is World Oceans Day observed?",
+   "options": [
+    "8 June",
+    "12 January",
+    "10 October",
+    "1 December"
+   ],
+   "answer": 0,
+   "explanation": "World Oceans Day is observed on 8 June.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00637",
+   "question": "Where is the headquarters of OECD?",
+   "options": [
+    "Lyon",
+    "Lausanne",
+    "Paris",
+    "Geneva"
+   ],
+   "answer": 2,
+   "explanation": "OECD is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00638",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby sevens - 9",
+    "Rugby sevens - 11",
+    "Rugby sevens - 15",
+    "Rugby sevens - 7"
+   ],
+   "answer": 3,
+   "explanation": "Only Rugby sevens - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00639",
+   "question": "Which trophy or cup is associated with Table Tennis?",
+   "options": [
+    "Irani Cup",
+    "Asia Cup",
+    "Merdeka Cup",
+    "Swaythling Cup"
+   ],
+   "answer": 3,
+   "explanation": "Swaythling Cup is associated with Table Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00640",
+   "question": "Which award is described as: Highest award in Indian cinema?",
+   "options": [
+    "Pulitzer Prize",
+    "Jnanpith Award",
+    "Dada Saheb Phalke Award",
+    "Sahitya Akademi Award"
+   ],
+   "answer": 2,
+   "explanation": "Highest award in Indian cinema describes Dada Saheb Phalke Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00641",
+   "question": "Which of the following books was written by Helen Keller?",
+   "options": [
+    "Meghaduta",
+    "Hamlet",
+    "An Autobiography (Toward Freedom)",
+    "The Story of My Life"
+   ],
+   "answer": 3,
+   "explanation": "The Story of My Life was written by Helen Keller.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00642",
+   "question": "Which of the following achievements belongs to Roald Amundsen?",
+   "options": [
+    "First Secretary-General of the United Nations",
+    "First person to walk on the Moon",
+    "First country to host the modern Olympic Games",
+    "First person to reach the South Pole"
+   ],
+   "answer": 3,
+   "explanation": "First person to reach the South Pole belongs to Roald Amundsen.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00643",
+   "question": "Which is the longest river in Europe?",
+   "options": [
+    "Panama Canal",
+    "Lucknow",
+    "Mount Everest",
+    "Volga"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00644",
+   "question": "Which sea lies to the west of India?",
+   "options": [
+    "China",
+    "Arabian Sea",
+    "Dead Sea",
+    "Godavari"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00645",
+   "question": "Which is the highest denomination banknote currently in circulation in India?",
+   "options": [
+    "Wholesale Price Index",
+    "M. S. Swaminathan",
+    "2000 rupees",
+    "ICAR"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -12060,13 +9690,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00804",
-   "question": "Which is the highest civilian award given recently to sports personalities?",
+   "id": "general-knowledge-00646",
+   "question": "Which scheme was launched for street vendors during the pandemic?",
    "options": [
-    "Mumbai",
-    "Bharat Ratna",
-    "England",
-    "National Green Hydrogen Mission"
+    "Beti Bachao Beti Padhao",
+    "PM SVANidhi",
+    "DigiLocker",
+    "Human Development Index"
    ],
    "answer": 1,
    "explanation": "Recent events and schemes.",
@@ -12075,72 +9705,252 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00805",
-   "question": "What is the capital of Chad?",
+   "id": "general-knowledge-00647",
+   "question": "What is the capital of Nicaragua?",
    "options": [
-    "Rabat",
-    "Jerusalem",
-    "Copenhagen",
-    "N'Djamena"
+    "Damascus",
+    "Kyiv",
+    "Belgrade",
+    "Managua"
    ],
    "answer": 3,
-   "explanation": "The capital of Chad is N'Djamena.",
+   "explanation": "The capital of Nicaragua is Managua.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00806",
-   "question": "On which date is World AIDS Day observed?",
+   "id": "general-knowledge-00648",
+   "question": "On which date is International Jazz Day observed?",
    "options": [
-    "1 December",
-    "22 December",
-    "8 November",
-    "second Saturday of September"
+    "8 March",
+    "30 April",
+    "30 June",
+    "9 August"
    ],
-   "answer": 0,
-   "explanation": "World AIDS Day is observed on 1 December.",
+   "answer": 1,
+   "explanation": "International Jazz Day is observed on 30 April.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00807",
-   "question": "Which of the following organisations has its headquarters at Washington, D.C.?",
+   "id": "general-knowledge-00649",
+   "question": "Where is the headquarters of International Atomic Energy Agency?",
    "options": [
-    "World Intellectual Property Organization",
-    "SAARC",
-    "Transparency International",
-    "World Bank"
+    "Vienna",
+    "London",
+    "Geneva",
+    "Paris"
    ],
-   "answer": 3,
-   "explanation": "World Bank is headquartered at Washington, D.C..",
+   "answer": 0,
+   "explanation": "International Atomic Energy Agency is headquartered at Vienna.",
    "topic": "Organisations and Headquarters",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00808",
+   "id": "general-knowledge-00650",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Volleyball - 11",
-    "Volleyball - 2",
-    "Volleyball - 6",
-    "Volleyball - 7"
+    "Rugby sevens - 9",
+    "Rugby sevens - 4",
+    "Rugby sevens - 11",
+    "Rugby sevens - 7"
    ],
-   "answer": 2,
-   "explanation": "Only Volleyball - 6 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Rugby sevens - 7 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00809",
+   "id": "general-knowledge-00651",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Ranji Trophy",
+    "Nehru Cup",
+    "French Open",
+    "Aga Khan Cup"
+   ],
+   "answer": 3,
+   "explanation": "Aga Khan Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00652",
+   "question": "Which award is described as: Lifetime achievement in Indian sports?",
+   "options": [
+    "Pulitzer Prize",
+    "Dhyan Chand Award",
+    "Ramon Magsaysay Award",
+    "Padma Bhushan"
+   ],
+   "answer": 1,
+   "explanation": "Lifetime achievement in Indian sports describes Dhyan Chand Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00653",
+   "question": "Which of the following books was written by William Shakespeare?",
+   "options": [
+    "War and Peace",
+    "Romeo and Juliet",
+    "Broken Wings",
+    "The Jungle Book"
+   ],
+   "answer": 1,
+   "explanation": "Romeo and Juliet was written by William Shakespeare.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00654",
+   "question": "Which of the following achievements belongs to Karnam Malleswari?",
+   "options": [
+    "First Indian woman to win an Olympic medal",
+    "First woman to fly solo across the Atlantic",
+    "First person to climb Mount Everest",
+    "First person to run a mile in under four minutes"
+   ],
+   "answer": 0,
+   "explanation": "First Indian woman to win an Olympic medal belongs to Karnam Malleswari.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00655",
+   "question": "Which is the highest waterfall in India?",
+   "options": [
+    "Kunchikal Falls",
+    "Amazon Rainforest",
+    "Norway",
+    "Indira Point"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00656",
+   "question": "Which country is the largest exporter of crude oil?",
+   "options": [
+    "Saudi Arabia",
+    "Arctic Ocean",
+    "Kolkata Port",
+    "Madurai"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00657",
+   "question": "What is the gap between government expenditure and revenue called?",
+   "options": [
+    "NITI Aayog",
+    "Oligopoly",
+    "Rupee symbol",
+    "Fiscal deficit"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00658",
+   "question": "Which scheme provides a subsidy on cooking gas cylinders?",
+   "options": [
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "Pradhan Mantri Ujjwala Yojana",
+    "D. Gukesh",
+    "India"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00659",
+   "question": "What is the capital of Moldova?",
+   "options": [
+    "Kathmandu",
+    "Chisinau",
+    "Kabul",
+    "Dhaka"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Moldova is Chisinau.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00660",
+   "question": "On which date is National Sports Day (India) observed?",
+   "options": [
+    "31 October",
+    "2 December",
+    "15 September",
+    "29 August"
+   ],
+   "answer": 3,
+   "explanation": "National Sports Day (India) is observed on 29 August.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00661",
+   "question": "Where is the headquarters of United Nations Environment Programme?",
+   "options": [
+    "Geneva",
+    "Nairobi",
+    "London",
+    "Vienna"
+   ],
+   "answer": 1,
+   "explanation": "United Nations Environment Programme is headquartered at Nairobi.",
+   "topic": "Organisations and Headquarters",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00662",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Ice hockey - 6",
+    "Ice hockey - 11",
+    "Ice hockey - 7",
+    "Ice hockey - 1"
+   ],
+   "answer": 0,
+   "explanation": "Only Ice hockey - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00663",
    "question": "Which trophy or cup is associated with Tennis?",
    "options": [
-    "Nehru Cup",
-    "Khelo India Games",
-    "Uber Cup",
+    "Durand Cup",
+    "Ranji Trophy",
+    "Rovers Cup",
     "US Open"
    ],
    "answer": 3,
@@ -12150,73 +9960,73 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00810",
-   "question": "Which award is described as: Indian literary award?",
+   "id": "general-knowledge-00664",
+   "question": "Which award is described as: Highest sporting honour of India?",
    "options": [
-    "Jnanpith Award",
-    "Vyas Samman",
-    "Academy Award (Oscar)",
-    "Gandhi Peace Prize"
+    "Vir Chakra",
+    "Booker Prize",
+    "Padma Vibhushan",
+    "Major Dhyan Chand Khel Ratna Award"
    ],
-   "answer": 1,
-   "explanation": "Indian literary award describes Vyas Samman.",
+   "answer": 3,
+   "explanation": "Highest sporting honour of India describes Major Dhyan Chand Khel Ratna Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00811",
-   "question": "Which of the following books was written by Ved Vyasa?",
+   "id": "general-knowledge-00665",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
    "options": [
-    "Unbreakable",
-    "Playing It My Way",
-    "Mahabharata",
-    "The Communist Manifesto"
+    "Gitanjali (Song Offerings)",
+    "Midnight's Children",
+    "Wings of Fire",
+    "The Race of My Life"
    ],
-   "answer": 2,
-   "explanation": "Mahabharata was written by Ved Vyasa.",
+   "answer": 0,
+   "explanation": "Gitanjali (Song Offerings) was written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00812",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00666",
+   "question": "Which of the following achievements belongs to Soviet Union?",
    "options": [
-    "First Indian to win a Nobel Prize - Rabindranath Tagore",
-    "First Indian to win a Nobel Prize - Joshua Slocum",
-    "First Indian to win a Nobel Prize - George Washington",
-    "First Indian to win a Nobel Prize - Trygve Lie"
+    "First person to reach the North Pole by surface",
+    "First woman to win an Olympic gold in wrestling for India",
+    "First country to launch a satellite",
+    "First Cricket World Cup was held in"
    ],
-   "answer": 0,
-   "explanation": "Only First Indian to win a Nobel Prize - Rabindranath Tagore is correctly matched.",
+   "answer": 2,
+   "explanation": "First country to launch a satellite belongs to Soviet Union.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00813",
-   "question": "Which pass connects India with Tibet near Sikkim?",
+   "id": "general-knowledge-00667",
+   "question": "Which Indian state shares the longest border with China?",
    "options": [
-    "Andes",
-    "Belgium",
-    "Nathu La",
-    "Asia"
+    "Atacama Desert",
+    "Kolkata",
+    "Kerala",
+    "Arunachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00814",
-   "question": "Which country is the largest producer of pulses?",
+   "id": "general-knowledge-00668",
+   "question": "Where is the Colosseum located?",
    "options": [
-    "India",
-    "Russia",
-    "Kosi",
-    "Cholamu Lake"
+    "Rome",
+    "Venezuela",
+    "Indonesia",
+    "Nile"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -12225,13 +10035,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00815",
-   "question": "Which committee recommended the monetary policy framework in India?",
+   "id": "general-knowledge-00669",
+   "question": "Which body administers indirect taxes in India?",
    "options": [
-    "Green Revolution",
-    "PFRDA",
-    "Minimum reserve system",
-    "Urjit Patel Committee"
+    "State Bank of India",
+    "Manila",
+    "Reverse repo",
+    "Central Board of Indirect Taxes and Customs"
    ],
    "answer": 3,
    "explanation": "Economics and banking fact.",
@@ -12240,343 +10050,178 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00816",
-   "question": "Which launch vehicle was used for Chandrayaan-3?",
+   "id": "general-knowledge-00670",
+   "question": "In which year did D. Gukesh become world chess champion?",
    "options": [
-    "LVM3",
-    "Yudh Abhyas",
-    "Sachin Tendulkar",
-    "INS Arighaat"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00817",
-   "question": "What is the capital of Luxembourg?",
-   "options": [
-    "Dublin",
-    "Naypyidaw",
-    "Luxembourg City",
-    "Riga"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Luxembourg is Luxembourg City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00818",
-   "question": "On which date is International Day of Education observed?",
-   "options": [
-    "24 January",
-    "20 March",
-    "31 October",
-    "12 September"
-   ],
-   "answer": 0,
-   "explanation": "International Day of Education is observed on 24 January.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00819",
-   "question": "Which of the following organisations has its headquarters at Montreal?",
-   "options": [
-    "International Civil Aviation Organization",
-    "United Nations Industrial Development Organization",
-    "International Court of Justice",
-    "World Anti-Doping Agency"
-   ],
-   "answer": 3,
-   "explanation": "World Anti-Doping Agency is headquartered at Montreal.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00820",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Santosh Trophy",
-    "FIH Hockey World Cup",
-    "Merdeka Cup",
-    "Indian Premier League"
-   ],
-   "answer": 0,
-   "explanation": "Santosh Trophy is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00821",
-   "question": "Which award is described as: Indian award in agricultural science?",
-   "options": [
-    "Borlaug Award",
-    "Dronacharya Award",
-    "Ashoka Chakra",
-    "Dhyan Chand Award"
-   ],
-   "answer": 0,
-   "explanation": "Indian award in agricultural science describes Borlaug Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00822",
-   "question": "Which of the following books was written by Homer?",
-   "options": [
-    "Paradise Lost",
-    "The Odyssey",
-    "Panchatantra",
-    "Hamlet"
-   ],
-   "answer": 1,
-   "explanation": "The Odyssey was written by Homer.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00823",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First Indian to win a Nobel Prize - Uruguay",
-    "First Indian to win a Nobel Prize - Amelia Earhart",
-    "First Indian to win a Nobel Prize - Chamonix",
-    "First Indian to win a Nobel Prize - Rabindranath Tagore"
-   ],
-   "answer": 3,
-   "explanation": "Only First Indian to win a Nobel Prize - Rabindranath Tagore is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00824",
-   "question": "Which Indian city is called the City of Temples?",
-   "options": [
-    "Sundarbans",
-    "Panama Canal",
-    "Varanasi",
-    "Sahara Desert"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00825",
-   "question": "Which is the longest river in Europe?",
-   "options": [
-    "Italy",
-    "Ganga",
-    "Volga",
-    "Sundarbans"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00826",
-   "question": "Which revolution is associated with oilseeds production?",
-   "options": [
-    "Yellow Revolution",
-    "Gross Domestic Product",
-    "2017",
-    "Manmohan Singh"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00827",
-   "question": "Which Indian city was included in the UNESCO Creative Cities Network?",
-   "options": [
-    "INS Arihant",
-    "Chennai",
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "Smart Cities Mission",
     "2024",
-    "Mumbai"
+    "Bharat Ratna"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00828",
-   "question": "What is the capital of Central African Republic?",
+   "id": "general-knowledge-00671",
+   "question": "What is the capital of Georgia?",
    "options": [
+    "Madrid",
     "Tbilisi",
-    "Abu Dhabi",
-    "Bangui",
-    "Mexico City"
+    "Santiago",
+    "Skopje"
    ],
-   "answer": 2,
-   "explanation": "The capital of Central African Republic is Bangui.",
+   "answer": 1,
+   "explanation": "The capital of Georgia is Tbilisi.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00829",
-   "question": "On which date is World Post Day observed?",
+   "id": "general-knowledge-00672",
+   "question": "On which date is World Statistics Day observed?",
    "options": [
-    "15 September",
-    "9 October",
-    "21 February",
-    "22 April"
+    "first Monday of October",
+    "20 October",
+    "30 November",
+    "12 May"
    ],
    "answer": 1,
-   "explanation": "World Post Day is observed on 9 October.",
+   "explanation": "World Statistics Day is observed on 20 October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00830",
-   "question": "Which of the following organisations has its headquarters at Kathmandu?",
+   "id": "general-knowledge-00673",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "International Labour Organization",
-    "SAARC",
-    "OPEC",
-    "European Union"
+    "European Union",
+    "World Meteorological Organization",
+    "Interpol",
+    "United Nations"
    ],
    "answer": 1,
-   "explanation": "SAARC is headquartered at Kathmandu.",
+   "explanation": "World Meteorological Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00831",
+   "id": "general-knowledge-00674",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Football - 8",
-    "Football - 1",
-    "Football - 7",
-    "Football - 11"
+    "Ice hockey - 9",
+    "Ice hockey - 5",
+    "Ice hockey - 7",
+    "Ice hockey - 6"
    ],
    "answer": 3,
-   "explanation": "Only Football - 11 is correctly matched.",
+   "explanation": "Only Ice hockey - 6 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00832",
+   "id": "general-knowledge-00675",
    "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "The Ashes",
-    "Duleep Trophy",
-    "Grand Slam (Tennis)",
-    "Bordoloi Trophy"
+    "US Open",
+    "FIH Hockey World Cup",
+    "Champions Trophy (Cricket)",
+    "Sultan Azlan Shah Cup"
    ],
-   "answer": 1,
-   "explanation": "Duleep Trophy is associated with Cricket.",
+   "answer": 2,
+   "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00833",
-   "question": "Which award is described as: Highest literary award of India?",
+   "id": "general-knowledge-00676",
+   "question": "Which award is described as: American award for music?",
    "options": [
-    "National Bravery Award",
-    "Jnanpith Award",
-    "Padma Shri",
-    "Kirti Chakra"
+    "Booker Prize",
+    "Param Vir Chakra",
+    "Kalinga Prize",
+    "Grammy Award"
    ],
-   "answer": 1,
-   "explanation": "Highest literary award of India describes Jnanpith Award.",
+   "answer": 3,
+   "explanation": "American award for music describes Grammy Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00834",
-   "question": "Which of the following books was written by Maulana Abul Kalam Azad?",
+   "id": "general-knowledge-00677",
+   "question": "Which of the following books was written by Nelson Mandela?",
    "options": [
-    "The Story of My Life",
-    "India Wins Freedom",
-    "Romeo and Juliet",
-    "On the Origin of Species"
+    "Long Walk to Freedom",
+    "My Experiments with Truth",
+    "On the Origin of Species",
+    "Paradise Lost"
    ],
-   "answer": 1,
-   "explanation": "India Wins Freedom was written by Maulana Abul Kalam Azad.",
+   "answer": 0,
+   "explanation": "Long Walk to Freedom was written by Nelson Mandela.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00835",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "id": "general-knowledge-00678",
+   "question": "Which of the following achievements belongs to Marie Curie?",
    "options": [
-    "First human in space - Yuri Gagarin",
-    "First human in space - Rabindranath Tagore",
-    "First human in space - George Washington",
-    "First human in space - Roger Bannister"
+    "First person to win two Nobel Prizes",
+    "First Winter Olympic Games were held in",
+    "First woman to fly solo across the Atlantic",
+    "First country to give women the vote"
    ],
    "answer": 0,
-   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
+   "explanation": "First person to win two Nobel Prizes belongs to Marie Curie.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00836",
-   "question": "Which strait separates Africa from Europe?",
+   "id": "general-knowledge-00679",
+   "question": "Which is the largest delta in the world?",
    "options": [
-    "Strait of Gibraltar",
-    "Sahara Desert",
-    "Greenland",
-    "Seven"
+    "Belgium",
+    "Punjab",
+    "Sundarbans Delta",
+    "Kolkata"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00837",
-   "question": "Which strait separates Asia from North America?",
+   "id": "general-knowledge-00680",
+   "question": "Where is the Nalanda university ruins located?",
    "options": [
-    "Bering Strait",
-    "Arabian Sea",
-    "Haryana",
-    "Sambhar Lake"
+    "Nepal",
+    "Longitude",
+    "Guhar Moti",
+    "Bihar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00838",
-   "question": "Which act governs fiscal discipline in India?",
+   "id": "general-knowledge-00681",
+   "question": "Which curve depicts income distribution?",
    "options": [
-    "2011-12",
-    "1992",
-    "FRBM Act, 2003",
-    "Adam Smith"
+    "NABARD",
+    "Contingency Fund",
+    "Lorenz curve",
+    "Six"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -12585,71 +10230,71 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00839",
-   "question": "Which G20 theme song was released by India?",
+   "id": "general-knowledge-00682",
+   "question": "Which Indian state performs best on the Multidimensional Poverty Index?",
    "options": [
-    "Vasudhaiva Kutumbakam",
-    "XPoSat",
-    "2023",
-    "West Indies"
+    "Sukanya Samriddhi Yojana",
+    "World Happiness Report",
+    "Kerala",
+    "P. V. Sindhu"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00840",
-   "question": "What is the capital of Cameroon?",
+   "id": "general-knowledge-00683",
+   "question": "What is the capital of Qatar?",
    "options": [
-    "Chisinau",
-    "Vilnius",
-    "Yaounde",
-    "Bucharest"
+    "Buenos Aires",
+    "Havana",
+    "Doha",
+    "Kigali"
    ],
    "answer": 2,
-   "explanation": "The capital of Cameroon is Yaounde.",
+   "explanation": "The capital of Qatar is Doha.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00841",
-   "question": "On which date is International Mother Earth Day observed?",
+   "id": "general-knowledge-00684",
+   "question": "On which date is International Day of the Girl Child observed?",
    "options": [
-    "20 May",
-    "9 October",
-    "28 July",
-    "22 April"
+    "22 March",
+    "20 October",
+    "30 June",
+    "11 October"
    ],
    "answer": 3,
-   "explanation": "International Mother Earth Day is observed on 22 April.",
+   "explanation": "International Day of the Girl Child is observed on 11 October.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00842",
-   "question": "Which of the following organisations has its headquarters at Paris?",
+   "id": "general-knowledge-00685",
+   "question": "Which of the following organisations has its headquarters at Rome?",
    "options": [
-    "National Aeronautics and Space Administration",
-    "European Space Agency",
-    "Shanghai Cooperation Organisation",
-    "Indian Space Research Organisation"
+    "International Monetary Fund",
+    "OECD",
+    "Board of Control for Cricket in India",
+    "International Fund for Agricultural Development"
    ],
-   "answer": 1,
-   "explanation": "European Space Agency is headquartered at Paris.",
+   "answer": 3,
+   "explanation": "International Fund for Agricultural Development is headquartered at Rome.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00843",
+   "id": "general-knowledge-00686",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
+    "Football - 5",
     "Football - 9",
-    "Football - 2",
     "Football - 11",
     "Football - 7"
    ],
@@ -12660,913 +10305,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00844",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "Durand Cup",
-    "The Ashes",
-    "Aga Khan Cup",
-    "Thomas Cup"
-   ],
-   "answer": 3,
-   "explanation": "Thomas Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00845",
-   "question": "Which award is described as: Indian award for social work and peace?",
-   "options": [
-    "Dhyan Chand Award",
-    "Jnanpith Award",
-    "Gandhi Peace Prize",
-    "Indira Gandhi Prize"
-   ],
-   "answer": 2,
-   "explanation": "Indian award for social work and peace describes Gandhi Peace Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00846",
-   "question": "Which of the following books was written by Adam Smith?",
-   "options": [
-    "Maila Anchal",
-    "Autobiography of a Yogi",
-    "My Experiments with Truth",
-    "The Wealth of Nations"
-   ],
-   "answer": 3,
-   "explanation": "The Wealth of Nations was written by Adam Smith.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00847",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First human in space - Rabindranath Tagore",
-    "First human in space - Soviet Union",
-    "First human in space - Yuri Gagarin",
-    "First human in space - Roald Amundsen"
-   ],
-   "answer": 2,
-   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00848",
-   "question": "Which country is known as the Land of Thunder Dragon?",
-   "options": [
-    "Wular Lake",
-    "Nagpur",
-    "Venice",
-    "Bhutan"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00849",
-   "question": "Where is the Eiffel Tower located?",
-   "options": [
-    "Maharashtra",
-    "Paris",
-    "Mumbai",
-    "Sadbhawna Shikhar"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00850",
-   "question": "In which year was the rupee symbol adopted?",
-   "options": [
-    "Bank of England",
-    "2010",
-    "Narasimham Committee",
-    "Disinvestment"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00851",
-   "question": "Which tiger census is conducted every four years in India?",
-   "options": [
-    "IndiaAI Mission",
-    "Kerala",
-    "Pradhan Mantri Ujjwala Yojana",
-    "All India Tiger Estimation"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00852",
-   "question": "What is the capital of Austria?",
-   "options": [
-    "Canberra",
-    "Yamoussoukro",
-    "Vienna",
-    "Honiara"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Austria is Vienna.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00853",
-   "question": "On which date is United Nations Day observed?",
-   "options": [
-    "9 December",
-    "2 October",
-    "26 January",
-    "24 October"
-   ],
-   "answer": 3,
-   "explanation": "United Nations Day is observed on 24 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00854",
-   "question": "Which of the following organisations has its headquarters at Zurich?",
-   "options": [
-    "ASEAN",
-    "Board of Control for Cricket in India",
-    "Interpol",
-    "FIFA"
-   ],
-   "answer": 3,
-   "explanation": "FIFA is headquartered at Zurich.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00855",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Rugby union - 11",
-    "Rugby union - 7",
-    "Rugby union - 5",
-    "Rugby union - 15"
-   ],
-   "answer": 3,
-   "explanation": "Only Rugby union - 15 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00856",
-   "question": "Which trophy or cup is associated with Multi-sport?",
-   "options": [
-    "Aga Khan Cup",
-    "Davis Cup",
-    "Deodhar Trophy",
-    "Khelo India Games"
-   ],
-   "answer": 3,
-   "explanation": "Khelo India Games is associated with Multi-sport.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00857",
-   "question": "Which award is described as: Performing arts award of India?",
-   "options": [
-    "Ashoka Chakra",
-    "Kirti Chakra",
-    "Gandhi Peace Prize",
-    "Sangeet Natak Akademi Award"
-   ],
-   "answer": 3,
-   "explanation": "Performing arts award of India describes Sangeet Natak Akademi Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00858",
-   "question": "Which of the following books was written by Leo Tolstoy?",
-   "options": [
-    "Unbreakable",
-    "The Story of My Life",
-    "An Autobiography (Toward Freedom)",
-    "War and Peace"
-   ],
-   "answer": 3,
-   "explanation": "War and Peace was written by Leo Tolstoy.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00859",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman in space - Edmund Hillary",
-    "First woman in space - Sirimavo Bandaranaike",
-    "First woman in space - Amelia Earhart",
-    "First woman in space - Valentina Tereshkova"
-   ],
-   "answer": 3,
-   "explanation": "Only First woman in space - Valentina Tereshkova is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00860",
-   "question": "Which is the deepest ocean trench?",
-   "options": [
-    "Maharashtra",
-    "South China Sea",
-    "Mariana Trench",
-    "Majuli"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00861",
-   "question": "Which is the largest island in the world?",
-   "options": [
-    "Sambhar Lake",
-    "Vatican City",
-    "Ahmedabad",
-    "Greenland"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00862",
-   "question": "What is Net National Product divided by population called?",
-   "options": [
-    "Fiscal federalism",
-    "Atal Pension Yojana",
-    "Life Insurance Corporation of India",
-    "Per capita income"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00863",
-   "question": "Which country won the Cricket World Cup 2019?",
-   "options": [
-    "Madhya Pradesh",
-    "England",
-    "Kerala",
-    "All India Tiger Estimation"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00864",
-   "question": "What is the capital of Belize?",
-   "options": [
-    "Budapest",
-    "Dublin",
-    "Guatemala City",
-    "Belmopan"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Belize is Belmopan.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00865",
-   "question": "On which date is International Tea Day observed?",
-   "options": [
-    "21 May",
-    "14 December",
-    "4 January",
-    "11 November"
-   ],
-   "answer": 0,
-   "explanation": "International Tea Day is observed on 21 May.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00866",
-   "question": "Which of the following organisations has its headquarters at Geneva?",
-   "options": [
-    "Asian Infrastructure Investment Bank",
-    "CERN",
-    "Transparency International",
-    "International Labour Organization"
-   ],
-   "answer": 1,
-   "explanation": "CERN is headquartered at Geneva.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00867",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Rugby union - 6",
-    "Rugby union - 7",
-    "Rugby union - 11",
-    "Rugby union - 15"
-   ],
-   "answer": 3,
-   "explanation": "Only Rugby union - 15 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00868",
+   "id": "general-knowledge-00687",
    "question": "Which trophy or cup is associated with Football?",
    "options": [
-    "World Cup (Cricket)",
-    "Nehru Cup",
-    "Wimbledon",
-    "Vijay Hazare Trophy"
-   ],
-   "answer": 1,
-   "explanation": "Nehru Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00869",
-   "question": "Which award is described as: Third highest military decoration of India?",
-   "options": [
-    "Saraswati Samman",
-    "Vir Chakra",
-    "Sangeet Natak Akademi Award",
-    "Dronacharya Award"
-   ],
-   "answer": 1,
-   "explanation": "Third highest military decoration of India describes Vir Chakra.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00870",
-   "question": "Which of the following books was written by Helen Keller?",
-   "options": [
-    "Unbreakable",
-    "Mein Kampf",
-    "Maila Anchal",
-    "The Story of My Life"
-   ],
-   "answer": 3,
-   "explanation": "The Story of My Life was written by Helen Keller.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00871",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman in space - Junko Tabei",
-    "First woman in space - England",
-    "First woman in space - Valentina Tereshkova",
-    "First woman in space - Roald Amundsen"
-   ],
-   "answer": 2,
-   "explanation": "Only First woman in space - Valentina Tereshkova is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00872",
-   "question": "Which Indian city is called the Gateway of India?",
-   "options": [
-    "Varanasi",
-    "Mumbai",
-    "Canada",
-    "Anamudi"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00873",
-   "question": "Which Indian state has the lowest sex ratio?",
-   "options": [
-    "Amazon",
-    "Asia",
-    "Brazil",
-    "Haryana"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00874",
-   "question": "Which act deals with the recovery of debts by banks in India?",
-   "options": [
-    "Shanghai",
-    "SARFAESI Act, 2002",
-    "Manufacturing",
-    "Manila"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00875",
-   "question": "Which programme aims to build 100 smart cities in India?",
-   "options": [
-    "Smart Cities Mission",
-    "Agni-V",
-    "Make in India",
-    "Cyclone Biparjoy"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00876",
-   "question": "What is the capital of Malawi?",
-   "options": [
-    "Valletta",
-    "Beijing",
-    "Paris",
-    "Lilongwe"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Malawi is Lilongwe.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00877",
-   "question": "On which date is World Standards Day observed?",
-   "options": [
-    "14 October",
-    "4 February",
-    "20 October",
-    "24 October"
-   ],
-   "answer": 0,
-   "explanation": "World Standards Day is observed on 14 October.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00878",
-   "question": "Which of the following organisations has its headquarters at Mumbai?",
-   "options": [
-    "International Telecommunication Union",
-    "Asian Infrastructure Investment Bank",
-    "Board of Control for Cricket in India",
-    "World Bank"
-   ],
-   "answer": 2,
-   "explanation": "Board of Control for Cricket in India is headquartered at Mumbai.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00879",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Table tennis (singles) - 1",
-    "Table tennis (singles) - 6",
-    "Table tennis (singles) - 11",
-    "Table tennis (singles) - 7"
-   ],
-   "answer": 0,
-   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00880",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "French Open",
-    "Champions Trophy (Cricket)",
-    "Beighton Cup",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 2,
-   "explanation": "Beighton Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00881",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Vibhushan - Second highest civilian award of India",
-    "Padma Vibhushan - Second highest peacetime gallantry award of India",
-    "Padma Vibhushan - Alternative Nobel Prize",
-    "Padma Vibhushan - American award for journalism and letters"
-   ],
-   "answer": 0,
-   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00882",
-   "question": "Which of the following books was written by Rudyard Kipling?",
-   "options": [
-    "The Jungle Book",
-    "The Origin of Species by Means of Natural Selection",
-    "Abhijnanashakuntalam",
-    "Oliver Twist"
-   ],
-   "answer": 0,
-   "explanation": "The Jungle Book was written by Rudyard Kipling.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00883",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to win a Nobel Prize - Joshua Slocum",
-    "First woman to win a Nobel Prize - Soviet Union",
-    "First woman to win a Nobel Prize - Marie Curie",
-    "First woman to win a Nobel Prize - New Zealand"
-   ],
-   "answer": 2,
-   "explanation": "Only First woman to win a Nobel Prize - Marie Curie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00884",
-   "question": "Which is the largest river island in the world?",
-   "options": [
-    "Amazon",
-    "Caspian Sea",
-    "Tamil Nadu",
-    "Majuli"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00885",
-   "question": "Which lake is known as the Skeleton Lake?",
-   "options": [
-    "Egypt",
-    "Tapti",
-    "Australia",
-    "Roopkund Lake"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00886",
-   "question": "Which institution issues coins in India?",
-   "options": [
-    "Deposit insurance",
-    "Services sector",
-    "Government of India",
-    "Statutory Liquidity Ratio"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00887",
-   "question": "Which city will host the 2028 Summer Olympics?",
-   "options": [
-    "Los Angeles",
-    "Agni-V",
-    "Chenab Bridge",
-    "India"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00888",
-   "question": "What is the capital of Trinidad and Tobago?",
-   "options": [
-    "Dhaka",
-    "Amsterdam",
-    "Tbilisi",
-    "Port of Spain"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Trinidad and Tobago is Port of Spain.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00889",
-   "question": "On which date is World Rivers Day observed?",
-   "options": [
-    "fourth Sunday of September",
-    "31 October",
-    "28 July",
-    "3 May"
-   ],
-   "answer": 0,
-   "explanation": "World Rivers Day is observed on fourth Sunday of September.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00890",
-   "question": "Which of the following organisations has its headquarters at Vienna?",
-   "options": [
-    "International Labour Organization",
-    "International Telecommunication Union",
-    "United Nations Industrial Development Organization",
-    "Board of Control for Cricket in India"
-   ],
-   "answer": 2,
-   "explanation": "United Nations Industrial Development Organization is headquartered at Vienna.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00891",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Table tennis (singles) - 7",
-    "Table tennis (singles) - 6",
-    "Table tennis (singles) - 9",
-    "Table tennis (singles) - 1"
-   ],
-   "answer": 3,
-   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00892",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Subroto Cup",
-    "French Open",
-    "Bordoloi Trophy",
-    "Ranji Trophy"
-   ],
-   "answer": 0,
-   "explanation": "Subroto Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00893",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Vibhushan - Second highest civilian award of India",
-    "Padma Vibhushan - Award for brave children in India",
-    "Padma Vibhushan - Indian literary award",
-    "Padma Vibhushan - Award for progress in spiritual matters"
-   ],
-   "answer": 0,
-   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00894",
-   "question": "Which of the following books was written by Maxim Gorky?",
-   "options": [
-    "Mother",
-    "India Wins Freedom",
-    "Godaan",
-    "Abhijnanashakuntalam"
-   ],
-   "answer": 0,
-   "explanation": "Mother was written by Maxim Gorky.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00895",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to win a Nobel Prize - Trygve Lie",
-    "First woman to win a Nobel Prize - Marie Curie",
-    "First woman to win a Nobel Prize - Roger Bannister",
-    "First woman to win a Nobel Prize - New Zealand"
-   ],
-   "answer": 1,
-   "explanation": "Only First woman to win a Nobel Prize - Marie Curie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00896",
-   "question": "Which state of India is called the Spice Garden of India?",
-   "options": [
-    "Sahara Desert",
-    "Arunachal Pradesh",
-    "Kerala",
-    "Mauna Loa"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00897",
-   "question": "Which is the largest archipelago in the world?",
-   "options": [
-    "Marina Beach",
-    "Ganga",
-    "Sahara Desert",
-    "Indonesia"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00898",
-   "question": "What is the rate that banks charge each other for short-term funds called?",
-   "options": [
-    "Silver Revolution",
-    "Call money rate",
-    "Foreign Direct Investment",
-    "Fiscal federalism"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00899",
-   "question": "Which scheme is associated with the Ministry of Rural Development for rural roads?",
-   "options": [
-    "Uttar Pradesh",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Ravi Dahiya",
-    "United Nations Sustainable Development Solutions Network"
-   ],
-   "answer": 1,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00900",
-   "question": "What is the capital of Panama?",
-   "options": [
-    "Panama City",
-    "Riyadh",
-    "Doha",
-    "Tashkent"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Panama is Panama City.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00901",
-   "question": "On which date is World Photography Day observed?",
-   "options": [
-    "19 August",
-    "24 October",
-    "23 March",
-    "9 December"
-   ],
-   "answer": 0,
-   "explanation": "World Photography Day is observed on 19 August.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00902",
-   "question": "Which of the following organisations has its headquarters at Vienna?",
-   "options": [
-    "OPEC",
-    "World Trade Organization",
-    "International Labour Organization headquarters city",
-    "European Union"
-   ],
-   "answer": 0,
-   "explanation": "OPEC is headquartered at Vienna.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00903",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Rugby sevens - 7",
-    "Rugby sevens - 2",
-    "Rugby sevens - 6",
-    "Rugby sevens - 4"
-   ],
-   "answer": 0,
-   "explanation": "Only Rugby sevens - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "general-knowledge-00904",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Ranji Trophy",
+    "Syed Mushtaq Ali Trophy",
     "FIFA World Cup",
-    "Irani Cup",
-    "Copa America"
+    "Champions Trophy (Cricket)",
+    "Asia Cup"
    ],
    "answer": 1,
    "explanation": "FIFA World Cup is associated with Football.",
@@ -13575,27 +10320,747 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00905",
-   "question": "Which of the following pairs of award and field is correctly matched?",
+   "id": "general-knowledge-00688",
+   "question": "Which award is described as: British award for fiction?",
    "options": [
-    "Sahitya Akademi Award - American award for music",
-    "Sahitya Akademi Award - Third highest peacetime gallantry award of India",
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Sahitya Akademi Award - Highest award in Indian cinema"
+    "Pulitzer Prize",
+    "Booker Prize",
+    "Arjuna Award",
+    "Right Livelihood Award"
    ],
-   "answer": 2,
-   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
+   "answer": 1,
+   "explanation": "British award for fiction describes Booker Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00906",
+   "id": "general-knowledge-00689",
+   "question": "Which of the following books was written by Stephen Hawking?",
+   "options": [
+    "Autobiography of a Yogi",
+    "A Brief History of Time",
+    "Gitanjali: Rabindranath Tagore's Nobel work",
+    "Romeo and Juliet"
+   ],
+   "answer": 1,
+   "explanation": "A Brief History of Time was written by Stephen Hawking.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00690",
+   "question": "Which of the following achievements belongs to Rabindranath Tagore?",
+   "options": [
+    "First woman to fly solo across the Atlantic",
+    "First Asian to win a Nobel Prize",
+    "First modern Olympic Games were held in",
+    "First person to climb Mount Everest"
+   ],
+   "answer": 1,
+   "explanation": "First Asian to win a Nobel Prize belongs to Rabindranath Tagore.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00691",
+   "question": "Which country is called the Playground of Europe?",
+   "options": [
+    "Switzerland",
+    "Amazon",
+    "Kerala",
+    "South China Sea"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00692",
+   "question": "Where are the Elephanta Caves located?",
+   "options": [
+    "Asia",
+    "Chilika Lake",
+    "Gujarat",
+    "Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00693",
+   "question": "Where is the headquarters of the World Bank?",
+   "options": [
+    "Income tax",
+    "Green Revolution",
+    "Washington, D.C.",
+    "Open market operations"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00694",
+   "question": "Which Indian observatory detected the first X-ray polarisation from a black hole?",
+   "options": [
+    "Mumbai",
+    "Sachin Tendulkar",
+    "XPoSat",
+    "Ravichandran Ashwin"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00695",
+   "question": "What is the capital of Turkey?",
+   "options": [
+    "Helsinki",
+    "Abuja",
+    "Ankara",
+    "Luxembourg City"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Turkey is Ankara.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00696",
+   "question": "On which date is World Hindi Day observed?",
+   "options": [
+    "10 January",
+    "4 February",
+    "24 January",
+    "21 November"
+   ],
+   "answer": 0,
+   "explanation": "World Hindi Day is observed on 10 January.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00697",
+   "question": "Which of the following organisations has its headquarters at The Hague?",
+   "options": [
+    "Indian Space Research Organisation",
+    "International Court of Justice",
+    "Asian Infrastructure Investment Bank",
+    "Greenpeace"
+   ],
+   "answer": 1,
+   "explanation": "International Court of Justice is headquartered at The Hague.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00698",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Football - 9",
+    "Football - 1",
+    "Football - 6",
+    "Football - 11"
+   ],
+   "answer": 3,
+   "explanation": "Only Football - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00699",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Thomas Cup",
+    "Irani Cup",
+    "Sudirman Cup",
+    "Uber Cup"
+   ],
+   "answer": 1,
+   "explanation": "Irani Cup is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00700",
+   "question": "Which award is described as: Award for brave children in India?",
+   "options": [
+    "National Bravery Award",
+    "Padma Bhushan",
+    "Shaurya Chakra",
+    "Dada Saheb Phalke Award"
+   ],
+   "answer": 0,
+   "explanation": "Award for brave children in India describes National Bravery Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00701",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "Das Kapital",
+    "Meghaduta",
+    "Gitanjali and Other Songs",
+    "A Brief History of Time"
+   ],
+   "answer": 2,
+   "explanation": "Gitanjali and Other Songs was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00702",
+   "question": "Which of the following achievements belongs to Neil Armstrong?",
+   "options": [
+    "First person to walk on the Moon",
+    "First woman in space",
+    "First Cricket World Cup was held in",
+    "First Secretary-General of the United Nations"
+   ],
+   "answer": 0,
+   "explanation": "First person to walk on the Moon belongs to Neil Armstrong.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00703",
+   "question": "Which is the smallest continent by area?",
+   "options": [
+    "Indira Point",
+    "Suez Canal",
+    "Australia",
+    "Nathu La"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00704",
+   "question": "Where is the Charminar located?",
+   "options": [
+    "China",
+    "Delhi",
+    "Hyderabad",
+    "Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00705",
+   "question": "What is money taken from the Consolidated Fund of India for unforeseen expenditure called?",
+   "options": [
+    "Contingency Fund",
+    "Services",
+    "C. D. Deshmukh",
+    "Bombay Stock Exchange"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00706",
+   "question": "Which scheme provides cash transfer support to pregnant women?",
+   "options": [
+    "Sachin Tendulkar",
+    "India Semiconductor Mission",
+    "Pradhan Mantri Matru Vandana Yojana",
+    "Mirabai Chanu"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00707",
+   "question": "What is the capital of South Africa?",
+   "options": [
+    "Addis Ababa",
+    "Asuncion",
+    "Bern",
+    "Pretoria"
+   ],
+   "answer": 3,
+   "explanation": "The capital of South Africa is Pretoria.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00708",
+   "question": "On which date is World Water Day observed?",
+   "options": [
+    "31 May",
+    "20 May",
+    "22 March",
+    "22 April"
+   ],
+   "answer": 2,
+   "explanation": "World Water Day is observed on 22 March.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00709",
+   "question": "Which of the following organisations has its headquarters at Washington, D.C.?",
+   "options": [
+    "NATO",
+    "International Monetary Fund",
+    "OECD",
+    "Food and Agriculture Organization"
+   ],
+   "answer": 1,
+   "explanation": "International Monetary Fund is headquartered at Washington, D.C..",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00710",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Netball - 4",
+    "Netball - 7",
+    "Netball - 11",
+    "Netball - 6"
+   ],
+   "answer": 1,
+   "explanation": "Only Netball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00711",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Azlan Shah Trophy",
+    "Sudirman Cup",
+    "Bordoloi Trophy",
+    "Uber Cup"
+   ],
+   "answer": 2,
+   "explanation": "Bordoloi Trophy is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00712",
+   "question": "Which award is described as: UNESCO award for popularisation of science?",
+   "options": [
+    "Nobel Prize",
+    "Shanti Swarup Bhatnagar Prize",
+    "Indira Gandhi Prize",
+    "Kalinga Prize"
+   ],
+   "answer": 3,
+   "explanation": "UNESCO award for popularisation of science describes Kalinga Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00713",
+   "question": "Which of the following books was written by Phanishwar Nath Renu?",
+   "options": [
+    "The God of Small Things",
+    "Long Walk to Freedom",
+    "Maila Anchal",
+    "Ignited Minds"
+   ],
+   "answer": 2,
+   "explanation": "Maila Anchal was written by Phanishwar Nath Renu.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00714",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to sail solo around the world - Uruguay",
+    "First person to sail solo around the world - Joshua Slocum",
+    "First person to sail solo around the world - Roger Bannister",
+    "First person to sail solo around the world - New Zealand"
+   ],
+   "answer": 1,
+   "explanation": "Only First person to sail solo around the world - Joshua Slocum is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00715",
+   "question": "Which is the largest island in the world?",
+   "options": [
+    "Switzerland",
+    "Arabian Peninsula",
+    "Greenland",
+    "Mumbai"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00716",
+   "question": "Where is the Gateway of India located?",
+   "options": [
+    "Mumbai",
+    "Mizoram",
+    "Panama Canal",
+    "Finland"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00717",
+   "question": "Who was the first Indian Governor of the Reserve Bank of India?",
+   "options": [
+    "28 per cent",
+    "Agriculture and allied activities",
+    "Reserve Bank of India",
+    "C. D. Deshmukh"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00718",
+   "question": "Which scheme aims to provide credit to street vendors?",
+   "options": [
+    "PM SVANidhi",
+    "Group Captain Prasanth Balakrishnan Nair",
+    "United States of America",
+    "Russia"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00719",
+   "question": "What is the capital of Mexico?",
+   "options": [
+    "Conakry",
+    "Ashgabat",
+    "Port-au-Prince",
+    "Mexico City"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Mexico is Mexico City.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00720",
+   "question": "On which date is World Health Day observed?",
+   "options": [
+    "21 February",
+    "8 March",
+    "26 January",
+    "7 April"
+   ],
+   "answer": 3,
+   "explanation": "World Health Day is observed on 7 April.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00721",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "OECD",
+    "International Olympic Committee",
+    "International Monetary Fund",
+    "Greenpeace"
+   ],
+   "answer": 0,
+   "explanation": "OECD is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00722",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Netball - 7",
+    "Netball - 1",
+    "Netball - 4",
+    "Netball - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only Netball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00723",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Sultan Azlan Shah Cup",
+    "Wimbledon",
+    "Azlan Shah Trophy",
+    "Sudirman Cup"
+   ],
+   "answer": 1,
+   "explanation": "Wimbledon is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00724",
+   "question": "Which award is described as: Third highest peacetime gallantry award of India?",
+   "options": [
+    "Kalinga Prize",
+    "Padma Shri",
+    "Academy Award (Oscar)",
+    "Shaurya Chakra"
+   ],
+   "answer": 3,
+   "explanation": "Third highest peacetime gallantry award of India describes Shaurya Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00725",
+   "question": "Which of the following books was written by Jonathan Swift?",
+   "options": [
+    "Discovery of India",
+    "Gulliver's Travels",
+    "Hamlet",
+    "The Republic"
+   ],
+   "answer": 1,
+   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00726",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to sail solo around the world - Greece",
+    "First person to sail solo around the world - Joshua Slocum",
+    "First person to sail solo around the world - Soviet Union",
+    "First person to sail solo around the world - Rabindranath Tagore"
+   ],
+   "answer": 1,
+   "explanation": "Only First person to sail solo around the world - Joshua Slocum is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00727",
+   "question": "Which Indian city is called the Manchester of India?",
+   "options": [
+    "Gujarat",
+    "Udaipur",
+    "Ahmedabad",
+    "Sahara Desert"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00728",
+   "question": "Which plateau is known as the Roof of the World?",
+   "options": [
+    "Strait of Gibraltar",
+    "Brazil",
+    "Pamir Plateau",
+    "Andes"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00729",
+   "question": "What is the minimum percentage of deposits banks must keep with the RBI?",
+   "options": [
+    "Prime lending rate",
+    "Cash Reserve Ratio",
+    "State Bank of India",
+    "Pound Sterling"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00730",
+   "question": "In which year was the Pradhan Mantri Ujjwala Yojana launched?",
+   "options": [
+    "Indradhanush Exercise",
+    "2016",
+    "PM SVANidhi",
+    "Cyclone Amphan"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00731",
+   "question": "What is the capital of Russia?",
+   "options": [
+    "Port of Spain",
+    "Athens",
+    "Moscow",
+    "Santo Domingo"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Russia is Moscow.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00732",
+   "question": "On which date is International Women's Day observed?",
+   "options": [
+    "4 July",
+    "17 May",
+    "8 March",
+    "22 April"
+   ],
+   "answer": 2,
+   "explanation": "International Women's Day is observed on 8 March.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00733",
+   "question": "Which of the following organisations has its headquarters at Rome?",
+   "options": [
+    "World Food Programme",
+    "ASEAN",
+    "Amnesty International",
+    "Comprehensive Nuclear-Test-Ban Treaty Organization"
+   ],
+   "answer": 0,
+   "explanation": "World Food Programme is headquartered at Rome.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00734",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Baseball - 15",
+    "Baseball - 1",
+    "Baseball - 5",
+    "Baseball - 9"
+   ],
+   "answer": 3,
+   "explanation": "Only Baseball - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00735",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "Syed Mushtaq Ali Trophy",
+    "Thomas Cup",
+    "Ryder Cup",
+    "US Open"
+   ],
+   "answer": 1,
+   "explanation": "Thomas Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00736",
+   "question": "Which award is described as: Alternative Nobel Prize?",
+   "options": [
+    "Maha Vir Chakra",
+    "Right Livelihood Award",
+    "Booker Prize",
+    "Borlaug Award"
+   ],
+   "answer": 1,
+   "explanation": "Alternative Nobel Prize describes Right Livelihood Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00737",
    "question": "Which of the following books was written by Mahatma Gandhi?",
    "options": [
-    "Wings of Fire",
+    "Autobiography of a Yogi",
     "Pride and Prejudice",
-    "Hamlet",
+    "Long Walk to Freedom",
     "My Experiments with Truth"
    ],
    "answer": 3,
@@ -13605,43 +11070,43 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00907",
+   "id": "general-knowledge-00738",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to give women the vote - Sirimavo Bandaranaike",
-    "First country to give women the vote - Marie Curie",
-    "First country to give women the vote - Amelia Earhart",
-    "First country to give women the vote - New Zealand"
+    "First Indian to win an individual Olympic gold - United States of America",
+    "First Indian to win an individual Olympic gold - Soviet Union",
+    "First Indian to win an individual Olympic gold - Uruguay",
+    "First Indian to win an individual Olympic gold - Abhinav Bindra"
    ],
    "answer": 3,
-   "explanation": "Only First country to give women the vote - New Zealand is correctly matched.",
+   "explanation": "Only First Indian to win an individual Olympic gold - Abhinav Bindra is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00908",
-   "question": "Which is the highest peak in the Eastern Ghats?",
+   "id": "general-knowledge-00739",
+   "question": "Which strait separates India from Sri Lanka?",
    "options": [
-    "Tamil Nadu",
-    "Lucknow",
-    "Belgium",
-    "Arma Konda"
+    "Kolkata",
+    "Palk Strait",
+    "Lake Superior",
+    "Bengaluru"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00909",
-   "question": "Which country is the largest producer of milk?",
+   "id": "general-knowledge-00740",
+   "question": "Which river flows westwards into the Arabian Sea?",
    "options": [
-    "Ireland",
-    "India",
-    "Asia",
-    "Challenger Deep"
+    "Kazakhstan",
+    "Narmada",
+    "Cuba",
+    "India"
    ],
    "answer": 1,
    "explanation": "Geography fact.",
@@ -13650,13 +11115,13 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00910",
-   "question": "Where is the headquarters of the Life Insurance Corporation of India?",
+   "id": "general-knowledge-00741",
+   "question": "Which is the currency of the United States of America?",
    "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Mumbai",
-    "Repo rate",
-    "Article 112"
+    "Services",
+    "US Dollar",
+    "NITI Aayog",
+    "Customs duty"
    ],
    "answer": 1,
    "explanation": "Economics and banking fact.",
@@ -13665,133 +11130,148 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00911",
-   "question": "Which Indian state has the largest number of dams?",
+   "id": "general-knowledge-00742",
+   "question": "Which programme aims to link rivers in India?",
    "options": [
-    "Jawaharlal Nehru Port",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Reserve Bank of India",
-    "Maharashtra"
+    "India",
+    "National River Linking Project",
+    "Bhubaneswar",
+    "Corruption Perceptions Index"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00912",
-   "question": "What is the capital of Afghanistan?",
+   "id": "general-knowledge-00743",
+   "question": "What is the capital of Namibia?",
    "options": [
-    "Kabul",
-    "Tripoli",
-    "Ottawa",
-    "Pyongyang"
+    "Chisinau",
+    "Windhoek",
+    "Bishkek",
+    "Reykjavik"
    ],
-   "answer": 0,
-   "explanation": "The capital of Afghanistan is Kabul.",
+   "answer": 1,
+   "explanation": "The capital of Namibia is Windhoek.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00913",
-   "question": "On which date is World Toilet Day observed?",
+   "id": "general-knowledge-00744",
+   "question": "On which date is International Nurses Day observed?",
    "options": [
-    "25 January",
-    "19 November",
-    "20 March",
-    "24 October"
+    "20 June",
+    "17 November",
+    "1 December",
+    "12 May"
    ],
-   "answer": 1,
-   "explanation": "World Toilet Day is observed on 19 November.",
+   "answer": 3,
+   "explanation": "International Nurses Day is observed on 12 May.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00914",
-   "question": "Which of the following organisations has its headquarters at Bern?",
+   "id": "general-knowledge-00745",
+   "question": "Which of the following organisations has its headquarters at Shanghai?",
    "options": [
+    "New Development Bank",
+    "UN High Commissioner for Refugees",
     "Universal Postal Union",
-    "South Asian University",
-    "International Court of Justice",
-    "UNICEF"
+    "World Anti-Doping Agency"
    ],
    "answer": 0,
-   "explanation": "Universal Postal Union is headquartered at Bern.",
+   "explanation": "New Development Bank is headquartered at Shanghai.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00915",
+   "id": "general-knowledge-00746",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Baseball - 11",
+    "Baseball - 9",
+    "Baseball - 6",
+    "Baseball - 8"
+   ],
+   "answer": 1,
+   "explanation": "Only Baseball - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00747",
    "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "US Open",
-    "Irani Cup",
-    "FIH Hockey World Cup",
-    "Indian Premier League"
+    "Beighton Cup",
+    "French Open",
+    "Corbillon Cup",
+    "Deodhar Trophy"
    ],
    "answer": 3,
-   "explanation": "Indian Premier League is associated with Cricket.",
+   "explanation": "Deodhar Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00916",
-   "question": "Which of the following pairs of award and field is correctly matched?",
+   "id": "general-knowledge-00748",
+   "question": "Which award is described as: Second highest civilian award of India?",
    "options": [
-    "Sahitya Akademi Award - Lifetime achievement in Indian sports",
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Sahitya Akademi Award - Outstanding performance in Indian sports",
-    "Sahitya Akademi Award - Third highest peacetime gallantry award of India"
+    "Nobel Prize",
+    "Padma Vibhushan",
+    "Infosys Prize",
+    "Ramon Magsaysay Award"
    ],
    "answer": 1,
-   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
+   "explanation": "Second highest civilian award of India describes Padma Vibhushan.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00917",
-   "question": "Which of the following books was written by Charles Darwin?",
+   "id": "general-knowledge-00749",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
    "options": [
-    "An Autobiography (Toward Freedom)",
-    "Gaban",
-    "On the Origin of Species",
-    "Autobiography of a Yogi"
+    "Ignited Minds",
+    "The Race of My Life",
+    "Mein Kampf",
+    "The Jungle Book"
    ],
-   "answer": 2,
-   "explanation": "On the Origin of Species was written by Charles Darwin.",
+   "answer": 0,
+   "explanation": "Ignited Minds was written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00918",
+   "id": "general-knowledge-00750",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to give women the vote - Chamonix",
-    "First country to give women the vote - Wally Herbert",
-    "First country to give women the vote - Edmund Hillary",
-    "First country to give women the vote - New Zealand"
+    "First Indian to win an individual Olympic gold - Abhinav Bindra",
+    "First Indian to win an individual Olympic gold - Marie Curie",
+    "First Indian to win an individual Olympic gold - Trygve Lie",
+    "First Indian to win an individual Olympic gold - Roald Amundsen"
    ],
-   "answer": 3,
-   "explanation": "Only First country to give women the vote - New Zealand is correctly matched.",
+   "answer": 0,
+   "explanation": "Only First Indian to win an individual Olympic gold - Abhinav Bindra is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00919",
-   "question": "Which is the longest river in South America?",
+   "id": "general-knowledge-00751",
+   "question": "Which is the longest river in Asia?",
    "options": [
-    "Amazon",
-    "Mount Everest",
-    "Bengaluru",
-    "Bangladesh"
+    "Yangtze",
+    "Wular Lake",
+    "Sundarbans Delta",
+    "Amazon Rainforest"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -13800,15 +11280,2535 @@
    "source": "generated"
   },
   {
-   "id": "general-knowledge-00920",
-   "question": "Which river is called the Ganga of the South?",
+   "id": "general-knowledge-00752",
+   "question": "Where is the Hampi ruins site located?",
    "options": [
-    "Antarctic Desert",
-    "Prime Meridian",
-    "Godavari",
+    "Karnataka",
+    "Gobi Desert",
+    "China",
+    "Indian Ocean"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00753",
+   "question": "Which revolution is associated with egg and poultry production?",
+   "options": [
+    "1875",
+    "Balance of payments",
+    "Silver Revolution",
+    "Food Corporation of India"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00754",
+   "question": "Which portal was used for COVID-19 vaccination registration in India?",
+   "options": [
+    "Swachh Bharat Mission",
+    "Sikkim",
+    "International Solar Alliance",
+    "CoWIN"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00755",
+   "question": "What is the capital of Djibouti?",
+   "options": [
+    "Kingston",
+    "Nairobi",
+    "Djibouti",
+    "London"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Djibouti is Djibouti.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00756",
+   "question": "On which date is International Labour Day observed?",
+   "options": [
+    "10 January",
+    "8 May",
+    "1 December",
+    "1 May"
+   ],
+   "answer": 3,
+   "explanation": "International Labour Day is observed on 1 May.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00757",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
+   "options": [
+    "World Bank",
+    "World Food Programme",
+    "South Asian University",
+    "World Trade Organization"
+   ],
+   "answer": 3,
+   "explanation": "World Trade Organization is headquartered at Geneva.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00758",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Handball - 6",
+    "Handball - 11",
+    "Handball - 7",
+    "Handball - 9"
+   ],
+   "answer": 2,
+   "explanation": "Only Handball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00759",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "Khelo India Games",
+    "Davis Cup",
+    "Sudirman Cup",
+    "Australian Open"
+   ],
+   "answer": 2,
+   "explanation": "Sudirman Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00760",
+   "question": "Which award is described as: Indian literary award?",
+   "options": [
+    "Vyas Samman",
+    "Templeton Prize",
+    "Gandhi Peace Prize",
+    "Shaurya Chakra"
+   ],
+   "answer": 0,
+   "explanation": "Indian literary award describes Vyas Samman.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00761",
+   "question": "Which of the following books was written by Plato?",
+   "options": [
+    "The Republic",
+    "David Copperfield",
+    "Godaan",
+    "Arthashastra"
+   ],
+   "answer": 0,
+   "explanation": "The Republic was written by Plato.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00762",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to climb Mount Everest - Edmund Hillary",
+    "First person to climb Mount Everest - Karnam Malleswari",
+    "First person to climb Mount Everest - Yuri Gagarin",
+    "First person to climb Mount Everest - George Washington"
+   ],
+   "answer": 0,
+   "explanation": "Only First person to climb Mount Everest - Edmund Hillary is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00763",
+   "question": "Which is the largest ocean?",
+   "options": [
+    "Gujarat",
+    "Pacific Ocean",
+    "Chilika Lake",
+    "Russia"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00764",
+   "question": "Which river is known as the Yarlung Tsangpo in China?",
+   "options": [
+    "Brahmaputra",
+    "Dhebar Lake",
+    "China",
+    "Andes"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00765",
+   "question": "Which sector is known as the secondary sector of the economy?",
+   "options": [
+    "The Wealth of Nations",
+    "Manufacturing",
+    "Manila",
+    "Progressive tax"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00766",
+   "question": "Which group of nations does the G20 represent?",
+   "options": [
+    "World Happiness Report",
+    "Sachin Tendulkar",
+    "BharatNet",
+    "Major economies of the world"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00767",
+   "question": "What is the capital of Iceland?",
+   "options": [
+    "Bucharest",
+    "Reykjavik",
+    "Dhaka",
+    "Bishkek"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Iceland is Reykjavik.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00768",
+   "question": "On which date is World Tourism Day observed?",
+   "options": [
+    "14 October",
+    "14 November",
+    "27 September",
+    "28 February"
+   ],
+   "answer": 2,
+   "explanation": "World Tourism Day is observed on 27 September.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00769",
+   "question": "Which of the following organisations has its headquarters at Vienna?",
+   "options": [
+    "OPEC",
+    "New Development Bank",
+    "International Labour Organization",
+    "FIFA"
+   ],
+   "answer": 0,
+   "explanation": "OPEC is headquartered at Vienna.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00770",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Handball - 7",
+    "Handball - 11",
+    "Handball - 8",
+    "Handball - 6"
+   ],
+   "answer": 0,
+   "explanation": "Only Handball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00771",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Azlan Shah Trophy",
+    "Ranji Trophy",
+    "Sultan Azlan Shah Cup",
+    "Khelo India Games"
+   ],
+   "answer": 1,
+   "explanation": "Ranji Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00772",
+   "question": "Which award is described as: Highest military decoration of India?",
+   "options": [
+    "Dada Saheb Phalke Award",
+    "Dhyan Chand Award",
+    "Param Vir Chakra",
+    "Vyas Samman"
+   ],
+   "answer": 2,
+   "explanation": "Highest military decoration of India describes Param Vir Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00773",
+   "question": "Which of the following books was written by Munshi Premchand?",
+   "options": [
+    "Godaan",
+    "Long Walk to Freedom",
+    "Wings of Fire",
+    "Ramayana"
+   ],
+   "answer": 0,
+   "explanation": "Godaan was written by Munshi Premchand.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00774",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to climb Mount Everest - Marie Curie",
+    "First person to climb Mount Everest - Chamonix",
+    "First person to climb Mount Everest - Edmund Hillary",
+    "First person to climb Mount Everest - Amelia Earhart"
+   ],
+   "answer": 2,
+   "explanation": "Only First person to climb Mount Everest - Edmund Hillary is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00775",
+   "question": "Which is the highest plateau in the world?",
+   "options": [
+    "Bengaluru",
+    "Sahara Desert",
+    "Punjab",
+    "Tibetan Plateau"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00776",
+   "question": "Where is the Konark Sun Temple located?",
+   "options": [
+    "Kochi",
+    "Odisha",
+    "Indian Ocean",
+    "Saudi Arabia"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00777",
+   "question": "Which scheme provides a pension to unorganised sector workers in India?",
+   "options": [
+    "Agriculture sector",
+    "Atal Pension Yojana",
+    "Finance Commission",
+    "Savings bank rate"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00778",
+   "question": "Who was awarded the Bharat Ratna posthumously in 2024 along with others?",
+   "options": [
+    "Concern Worldwide and Welthungerhilfe",
+    "Karpoori Thakur",
+    "Saubhagya Yojana",
+    "North East Special Infrastructure Development Scheme"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00779",
+   "question": "What is the capital of Bhutan?",
+   "options": [
+    "Thimphu",
+    "Astana",
+    "Maseru",
+    "Helsinki"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Bhutan is Thimphu.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00780",
+   "question": "On which date is International Day of Democracy observed?",
+   "options": [
+    "21 February",
+    "17 May",
+    "9 December",
+    "15 September"
+   ],
+   "answer": 3,
+   "explanation": "International Day of Democracy is observed on 15 September.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00781",
+   "question": "Which of the following organisations has its headquarters at Montreal?",
+   "options": [
+    "International Civil Aviation Organization",
+    "Comprehensive Nuclear-Test-Ban Treaty Organization",
+    "Indian Space Research Organisation",
+    "International Monetary Fund"
+   ],
+   "answer": 0,
+   "explanation": "International Civil Aviation Organization is headquartered at Montreal.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00782",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Throwball - 11",
+    "Throwball - 9",
+    "Throwball - 7",
+    "Throwball - 2"
+   ],
+   "answer": 2,
+   "explanation": "Only Throwball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00783",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Irani Cup",
+    "Ranji Trophy",
+    "FIFA World Cup",
+    "Australian Open"
+   ],
+   "answer": 3,
+   "explanation": "Australian Open is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00784",
+   "question": "Which award is described as: International award for Physics, Chemistry, Medicine, Literature, Peace and Economics?",
+   "options": [
+    "Nobel Prize",
+    "Major Dhyan Chand Khel Ratna Award",
+    "Infosys Prize",
+    "Bharat Ratna"
+   ],
+   "answer": 0,
+   "explanation": "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics describes Nobel Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00785",
+   "question": "Which of the following books was written by Charles Dickens?",
+   "options": [
+    "Godaan",
+    "Ramayana",
+    "The Communist Manifesto",
+    "David Copperfield"
+   ],
+   "answer": 3,
+   "explanation": "David Copperfield was written by Charles Dickens.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00786",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First human in space - Yuri Gagarin",
+    "First human in space - Soviet Union",
+    "First human in space - Karnam Malleswari",
+    "First human in space - Neil Armstrong"
+   ],
+   "answer": 0,
+   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00787",
+   "question": "Which country is called the Sugar Bowl of the World?",
+   "options": [
+    "Venice",
+    "Wular Lake",
+    "Cuba",
+    "Andes"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00788",
+   "question": "Where are the Pyramids of Giza located?",
+   "options": [
+    "Egypt",
+    "Nepal",
+    "Rajasthan",
+    "Ganga"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00789",
+   "question": "How many main tax slabs are there in the Indian GST structure?",
+   "options": [
+    "Four",
+    "Green Revolution",
+    "Blue Revolution",
+    "1965"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00790",
+   "question": "Which Indian city hosted the 2023 G20 finance track meetings?",
+   "options": [
+    "The Elephant Whisperers",
+    "New Delhi",
+    "Mary Kom",
+    "Pradhan Mantri Mudra Yojana"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00791",
+   "question": "What is the capital of Rwanda?",
+   "options": [
+    "Kigali",
+    "Banjul",
+    "Helsinki",
+    "Belmopan"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Rwanda is Kigali.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00792",
+   "question": "On which date is World Computer Literacy Day observed?",
+   "options": [
+    "3 May",
+    "29 August",
+    "2 February",
+    "2 December"
+   ],
+   "answer": 3,
+   "explanation": "World Computer Literacy Day is observed on 2 December.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00793",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "European Space Agency",
+    "International Maritime Organization",
+    "International Monetary Fund",
+    "Universal Postal Union"
+   ],
+   "answer": 0,
+   "explanation": "European Space Agency is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00794",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Throwball - 7",
+    "Throwball - 8",
+    "Throwball - 9",
+    "Throwball - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only Throwball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00795",
+   "question": "Which trophy or cup is associated with Table Tennis?",
+   "options": [
+    "Champions Trophy (Cricket)",
+    "Santosh Trophy",
+    "Corbillon Cup",
+    "Irani Cup"
+   ],
+   "answer": 2,
+   "explanation": "Corbillon Cup is associated with Table Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00796",
+   "question": "Which award is described as: Indian award in science and technology?",
+   "options": [
+    "Kirti Chakra",
+    "Padma Shri",
+    "Right Livelihood Award",
+    "Shanti Swarup Bhatnagar Prize"
+   ],
+   "answer": 3,
+   "explanation": "Indian award in science and technology describes Shanti Swarup Bhatnagar Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00797",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "The Interpretation of Dreams",
+    "Arthashastra",
+    "Playing It My Way",
+    "Gitanjali: Rabindranath Tagore's Nobel work"
+   ],
+   "answer": 3,
+   "explanation": "Gitanjali: Rabindranath Tagore's Nobel work was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00798",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First human in space - Yuri Gagarin",
+    "First human in space - Greece",
+    "First human in space - Karnam Malleswari",
+    "First human in space - Joshua Slocum"
+   ],
+   "answer": 0,
+   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00799",
+   "question": "Which is the westernmost state of India?",
+   "options": [
+    "Angel Falls",
+    "La Paz",
+    "Gujarat",
+    "Pacific Ocean"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00800",
+   "question": "Which continent has no permanent human population?",
+   "options": [
+    "Guhar Moti",
+    "Antarctica",
+    "Thanjavur",
+    "Strait of Gibraltar"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00801",
+   "question": "Which is the currency of the United Kingdom?",
+   "options": [
+    "28 per cent",
+    "Geneva",
+    "Pound Sterling",
+    "EXIM Bank"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00802",
+   "question": "Which is the highest civilian award given recently to sports personalities?",
+   "options": [
+    "Chilika Lake",
+    "Bharat Ratna",
+    "Pradhan Mantri Jan Dhan Yojana",
+    "Vivek Express"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00803",
+   "question": "What is the capital of Chad?",
+   "options": [
+    "Kathmandu",
+    "N'Djamena",
+    "Havana",
+    "Rabat"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Chad is N'Djamena.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00804",
+   "question": "On which date is World AIDS Day observed?",
+   "options": [
+    "2 October",
+    "19 November",
+    "1 December",
+    "13 February"
+   ],
+   "answer": 2,
+   "explanation": "World AIDS Day is observed on 1 December.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00805",
+   "question": "Which of the following organisations has its headquarters at Manila?",
+   "options": [
+    "United Nations",
+    "UN High Commissioner for Refugees",
+    "Asian Development Bank",
+    "Comprehensive Nuclear-Test-Ban Treaty Organization"
+   ],
+   "answer": 2,
+   "explanation": "Asian Development Bank is headquartered at Manila.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00806",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby union - 7",
+    "Rugby union - 1",
+    "Rugby union - 15",
+    "Rugby union - 11"
+   ],
+   "answer": 2,
+   "explanation": "Only Rugby union - 15 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00807",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Sudirman Cup",
+    "French Open",
+    "Rovers Cup",
+    "FIH Hockey World Cup"
+   ],
+   "answer": 1,
+   "explanation": "French Open is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00808",
+   "question": "Which award is described as: Literary award for Indian languages?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize",
+    "Kalinga Prize",
+    "Sahitya Akademi Award",
+    "Borlaug Award"
+   ],
+   "answer": 2,
+   "explanation": "Literary award for Indian languages describes Sahitya Akademi Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00809",
+   "question": "Which of the following books was written by Karl Marx and Friedrich Engels?",
+   "options": [
+    "Das Kapital",
+    "The Communist Manifesto",
+    "Abhijnanashakuntalam",
+    "The Iliad"
+   ],
+   "answer": 1,
+   "explanation": "The Communist Manifesto was written by Karl Marx and Friedrich Engels.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00810",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First woman in space - England",
+    "First woman in space - Valentina Tereshkova",
+    "First woman in space - Amelia Earhart",
+    "First woman in space - George Washington"
+   ],
+   "answer": 1,
+   "explanation": "Only First woman in space - Valentina Tereshkova is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00811",
+   "question": "Which pass connects India with Tibet near Sikkim?",
+   "options": [
+    "Arma Konda",
+    "Greenland",
+    "Arabian Peninsula",
+    "Nathu La"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00812",
+   "question": "Which country is the largest producer of tea?",
+   "options": [
+    "China",
+    "Murray",
+    "Ganga",
+    "Canada"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00813",
+   "question": "Which committee recommended the monetary policy framework in India?",
+   "options": [
+    "1944",
+    "Urjit Patel Committee",
+    "Silver Revolution",
+    "Reserve Bank of India"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00814",
+   "question": "Which launch vehicle was used for Chandrayaan-3?",
+   "options": [
+    "LVM3",
+    "Howrah Junction",
+    "National Center for Seismology",
+    "National Tobacco Control Programme"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00815",
+   "question": "What is the capital of Luxembourg?",
+   "options": [
+    "Port Vila",
+    "Lilongwe",
+    "Windhoek",
+    "Luxembourg City"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Luxembourg is Luxembourg City.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00816",
+   "question": "On which date is International Day of Education observed?",
+   "options": [
+    "28 February",
+    "8 May",
+    "19 August",
+    "24 January"
+   ],
+   "answer": 3,
+   "explanation": "International Day of Education is observed on 24 January.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00817",
+   "question": "Which of the following organisations has its headquarters at Nairobi?",
+   "options": [
+    "UN High Commissioner for Refugees",
+    "Board of Control for Cricket in India",
+    "United Nations Environment Programme",
+    "International Hockey Federation"
+   ],
+   "answer": 2,
+   "explanation": "United Nations Environment Programme is headquartered at Nairobi.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00818",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby union - 15",
+    "Rugby union - 7",
+    "Rugby union - 4",
+    "Rugby union - 9"
+   ],
+   "answer": 0,
+   "explanation": "Only Rugby union - 15 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00819",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Nehru Cup",
+    "World Test Championship",
+    "UEFA Champions League",
+    "Rovers Cup"
+   ],
+   "answer": 1,
+   "explanation": "World Test Championship is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00820",
+   "question": "Which award is described as: Outstanding performance in Indian sports?",
+   "options": [
+    "Jnanpith Award",
+    "Arjuna Award",
+    "Grammy Award",
+    "Infosys Prize"
+   ],
+   "answer": 1,
+   "explanation": "Outstanding performance in Indian sports describes Arjuna Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00821",
+   "question": "Which of the following books was written by Karl Marx?",
+   "options": [
+    "Das Kapital",
+    "Ignited Minds",
+    "Wings of Fire",
+    "Playing It My Way"
+   ],
+   "answer": 0,
+   "explanation": "Das Kapital was written by Karl Marx.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00822",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First woman in space - Valentina Tereshkova",
+    "First woman in space - Uruguay",
+    "First woman in space - Abhinav Bindra",
+    "First woman in space - United States of America"
+   ],
+   "answer": 0,
+   "explanation": "Only First woman in space - Valentina Tereshkova is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00823",
+   "question": "Which Indian city is called the City of Temples?",
+   "options": [
+    "Japan",
+    "India",
+    "Varanasi",
     "Bengaluru"
    ],
    "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00824",
+   "question": "Where is the Brihadeeswarar Temple located?",
+   "options": [
+    "Chile",
+    "Dhebar Lake",
+    "Bihar",
+    "Thanjavur"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00825",
+   "question": "Which revolution is associated with oilseeds production?",
+   "options": [
+    "Yellow Revolution",
+    "5 per cent",
+    "Karl Marx",
+    "Oligopoly"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00826",
+   "question": "Which Indian city was included in the UNESCO Creative Cities Network?",
+   "options": [
+    "Namami Gange",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "Chennai",
+    "Udhampur-Srinagar-Baramulla Rail Link"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00827",
+   "question": "What is the capital of Central African Republic?",
+   "options": [
+    "Podgorica",
+    "Tirana",
+    "Dhaka",
+    "Bangui"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Central African Republic is Bangui.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00828",
+   "question": "On which date is World Post Day observed?",
+   "options": [
+    "9 October",
+    "14 November",
+    "11 December",
+    "23 April"
+   ],
+   "answer": 0,
+   "explanation": "World Post Day is observed on 9 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00829",
+   "question": "Which of the following organisations has its headquarters at Berlin?",
+   "options": [
+    "International Monetary Fund",
+    "CERN",
+    "Transparency International",
+    "World Food Programme"
+   ],
+   "answer": 2,
+   "explanation": "Transparency International is headquartered at Berlin.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00830",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Volleyball - 8",
+    "Volleyball - 7",
+    "Volleyball - 9",
+    "Volleyball - 6"
+   ],
+   "answer": 3,
+   "explanation": "Only Volleyball - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00831",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Vijay Hazare Trophy",
+    "Sudirman Cup",
+    "Ranji Trophy",
+    "Durand Cup"
+   ],
+   "answer": 3,
+   "explanation": "Durand Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00832",
+   "question": "Which award is described as: Second highest military decoration of India?",
+   "options": [
+    "Padma Vibhushan",
+    "Maha Vir Chakra",
+    "National Film Award",
+    "Vir Chakra"
+   ],
+   "answer": 1,
+   "explanation": "Second highest military decoration of India describes Maha Vir Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00833",
+   "question": "Which of the following books was written by William Shakespeare?",
+   "options": [
+    "Hamlet",
+    "Paradise Lost",
+    "Gitanjali: Rabindranath Tagore's Nobel work",
+    "The Story of My Life"
+   ],
+   "answer": 0,
+   "explanation": "Hamlet was written by William Shakespeare.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00834",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to run a mile in under four minutes - England",
+    "First person to run a mile in under four minutes - Roger Bannister",
+    "First person to run a mile in under four minutes - Marie Curie",
+    "First person to run a mile in under four minutes - Chamonix"
+   ],
+   "answer": 1,
+   "explanation": "Only First person to run a mile in under four minutes - Roger Bannister is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00835",
+   "question": "Which strait separates Africa from Europe?",
+   "options": [
+    "Antarctica",
+    "Maharashtra",
+    "Strait of Gibraltar",
+    "Bhutan"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00836",
+   "question": "Which river flows through the city of Ahmedabad?",
+   "options": [
+    "Visakhapatnam Port",
+    "Sabarmati",
+    "Guhar Moti",
+    "Mussoorie"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00837",
+   "question": "Which act governs fiscal discipline in India?",
+   "options": [
+    "Monetary Policy Committee",
+    "Balance of payments",
+    "28 per cent",
+    "FRBM Act, 2003"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00838",
+   "question": "Which G20 theme song was released by India?",
+   "options": [
+    "Corruption Perceptions Index",
+    "Los Angeles",
+    "Make in India",
+    "Vasudhaiva Kutumbakam"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00839",
+   "question": "What is the capital of Cameroon?",
+   "options": [
+    "Kuwait City",
+    "Mogadishu",
+    "Yaounde",
+    "Bandar Seri Begawan"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Cameroon is Yaounde.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00840",
+   "question": "On which date is International Mother Earth Day observed?",
+   "options": [
+    "9 December",
+    "25 January",
+    "22 April",
+    "4 July"
+   ],
+   "answer": 2,
+   "explanation": "International Mother Earth Day is observed on 22 April.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00841",
+   "question": "Which of the following organisations has its headquarters at Mumbai?",
+   "options": [
+    "Board of Control for Cricket in India",
+    "Asian Infrastructure Investment Bank",
+    "FIFA",
+    "United Nations Industrial Development Organization"
+   ],
+   "answer": 0,
+   "explanation": "Board of Control for Cricket in India is headquartered at Mumbai.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00842",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Volleyball - 8",
+    "Volleyball - 7",
+    "Volleyball - 6",
+    "Volleyball - 4"
+   ],
+   "answer": 2,
+   "explanation": "Only Volleyball - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00843",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Azlan Shah Trophy",
+    "Merdeka Cup",
+    "French Open",
+    "Asia Cup"
+   ],
+   "answer": 0,
+   "explanation": "Azlan Shah Trophy is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00844",
+   "question": "Which award is described as: Highest literary award of India?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize",
+    "Major Dhyan Chand Khel Ratna Award",
+    "Jnanpith Award",
+    "Dhyan Chand Award"
+   ],
+   "answer": 2,
+   "explanation": "Highest literary award of India describes Jnanpith Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00845",
+   "question": "Which of the following books was written by Charles Dickens?",
+   "options": [
+    "Long Walk to Freedom",
+    "Meghaduta",
+    "Oliver Twist",
+    "Godaan"
+   ],
+   "answer": 2,
+   "explanation": "Oliver Twist was written by Charles Dickens.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00846",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to run a mile in under four minutes - Soviet Union",
+    "First person to run a mile in under four minutes - Junko Tabei",
+    "First person to run a mile in under four minutes - Roger Bannister",
+    "First person to run a mile in under four minutes - Uruguay"
+   ],
+   "answer": 2,
+   "explanation": "Only First person to run a mile in under four minutes - Roger Bannister is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00847",
+   "question": "Which country is known as the Land of Thunder Dragon?",
+   "options": [
+    "Bhutan",
+    "La Paz",
+    "Andhra Pradesh",
+    "Ganga"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00848",
+   "question": "Which is the northernmost point of India?",
+   "options": [
+    "Philippines",
+    "Odisha",
+    "Indira Col",
+    "Anamudi"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00849",
+   "question": "In which year was the rupee symbol adopted?",
+   "options": [
+    "2010",
+    "Minimum reserve system",
+    "Open market operations",
+    "Kelkar Committee"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00850",
+   "question": "Which tiger census is conducted every four years in India?",
+   "options": [
+    "P. V. Sindhu",
+    "National Center for Seismology",
+    "All India Tiger Estimation",
+    "Pradhan Mantri Gram Sadak Yojana"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00851",
+   "question": "What is the capital of Austria?",
+   "options": [
+    "Vienna",
+    "Rabat",
+    "Santiago",
+    "Prague"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Austria is Vienna.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00852",
+   "question": "On which date is United Nations Day observed?",
+   "options": [
+    "22 April",
+    "24 October",
+    "1 December",
+    "12 September"
+   ],
+   "answer": 1,
+   "explanation": "United Nations Day is observed on 24 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00853",
+   "question": "Which of the following organisations has its headquarters at Basel?",
+   "options": [
+    "Bank for International Settlements",
+    "European Union",
+    "International Hockey Federation",
+    "CERN"
+   ],
+   "answer": 0,
+   "explanation": "Bank for International Settlements is headquartered at Basel.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00854",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Water polo - 11",
+    "Water polo - 7",
+    "Water polo - 6",
+    "Water polo - 9"
+   ],
+   "answer": 1,
+   "explanation": "Only Water polo - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00855",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Aga Khan Cup",
+    "Durand Cup",
+    "Davis Cup",
+    "Vijay Hazare Trophy"
+   ],
+   "answer": 3,
+   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00856",
+   "question": "Which award is described as: Asian award for public service?",
+   "options": [
+    "Param Vir Chakra",
+    "National Bravery Award",
+    "Ramon Magsaysay Award",
+    "Padma Shri"
+   ],
+   "answer": 2,
+   "explanation": "Asian award for public service describes Ramon Magsaysay Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00857",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "Gitanjali",
+    "Autobiography of a Yogi",
+    "The Divine Comedy",
+    "The Jungle Book"
+   ],
+   "answer": 0,
+   "explanation": "Gitanjali was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00858",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First Winter Olympic Games were held in - Uruguay",
+    "First Winter Olympic Games were held in - Chamonix",
+    "First Winter Olympic Games were held in - Marie Curie",
+    "First Winter Olympic Games were held in - Neil Armstrong"
+   ],
+   "answer": 1,
+   "explanation": "Only First Winter Olympic Games were held in - Chamonix is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00859",
+   "question": "Which is the deepest ocean trench?",
+   "options": [
+    "Greenland",
+    "Udaipur",
+    "Antarctica",
+    "Mariana Trench"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00860",
+   "question": "Which is the highest peak of the Aravalli range?",
+   "options": [
+    "Madhya Pradesh",
+    "Mumbai Port",
+    "Venice",
+    "Guru Shikhar"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00861",
+   "question": "What is Net National Product divided by population called?",
+   "options": [
+    "Adam Smith",
+    "Per capita income",
+    "CACP",
+    "Marginal Standing Facility rate"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00862",
+   "question": "Which country won the Cricket World Cup 2019?",
+   "options": [
+    "Gujarat",
+    "Pradhan Mantri Ujjwala Yojana",
+    "North East Special Infrastructure Development Scheme",
+    "England"
+   ],
+   "answer": 3,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00863",
+   "question": "What is the capital of Belize?",
+   "options": [
+    "Bridgetown",
+    "Hanoi",
+    "Belmopan",
+    "Manila"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Belize is Belmopan.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00864",
+   "question": "On which date is International Tea Day observed?",
+   "options": [
+    "1 December",
+    "3 March",
+    "5 September",
+    "21 May"
+   ],
+   "answer": 3,
+   "explanation": "International Tea Day is observed on 21 May.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00865",
+   "question": "Which of the following organisations has its headquarters at Vienna?",
+   "options": [
+    "Interpol",
+    "Board of Control for Cricket in India",
+    "European Space Agency",
+    "International Atomic Energy Agency"
+   ],
+   "answer": 3,
+   "explanation": "International Atomic Energy Agency is headquartered at Vienna.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00866",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Water polo - 7",
+    "Water polo - 9",
+    "Water polo - 5",
+    "Water polo - 6"
+   ],
+   "answer": 0,
+   "explanation": "Only Water polo - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00867",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Azlan Shah Trophy",
+    "Corbillon Cup",
+    "Copa America",
+    "Sultan Azlan Shah Cup"
+   ],
+   "answer": 2,
+   "explanation": "Copa America is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00868",
+   "question": "Which award is described as: Third highest civilian award of India?",
+   "options": [
+    "Nobel Prize",
+    "Sahitya Akademi Award",
+    "Padma Bhushan",
+    "Templeton Prize"
+   ],
+   "answer": 2,
+   "explanation": "Third highest civilian award of India describes Padma Bhushan.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00869",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "options": [
+    "India 2020",
+    "Maila Anchal",
+    "Panchatantra",
+    "Mother"
+   ],
+   "answer": 0,
+   "explanation": "India 2020 was written by A. P. J. Abdul Kalam.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00870",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First Winter Olympic Games were held in - Trygve Lie",
+    "First Winter Olympic Games were held in - Edmund Hillary",
+    "First Winter Olympic Games were held in - Rabindranath Tagore",
+    "First Winter Olympic Games were held in - Chamonix"
+   ],
+   "answer": 3,
+   "explanation": "Only First Winter Olympic Games were held in - Chamonix is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00871",
+   "question": "Which Indian city is called the Gateway of India?",
+   "options": [
+    "Wular Lake",
+    "Russia",
+    "Bengaluru",
+    "Mumbai"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00872",
+   "question": "Which country is the largest producer of pulses?",
+   "options": [
+    "Sargasso Sea",
+    "Peru",
+    "Andes",
+    "India"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00873",
+   "question": "Which act deals with the recovery of debts by banks in India?",
+   "options": [
+    "Life Insurance Corporation of India",
+    "US Dollar",
+    "SARFAESI Act, 2002",
+    "Net National Product"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00874",
+   "question": "Which programme aims to build 100 smart cities in India?",
+   "options": [
+    "Aryabhatta Research Institute of Observational Sciences telescope",
+    "Indradhanush Exercise",
+    "Smart Cities Mission",
+    "PM SVANidhi"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00875",
+   "question": "What is the capital of Malawi?",
+   "options": [
+    "Lilongwe",
+    "Juba",
+    "Havana",
+    "Quito"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Malawi is Lilongwe.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00876",
+   "question": "On which date is World Standards Day observed?",
+   "options": [
+    "10 December",
+    "1 November",
+    "4 February",
+    "14 October"
+   ],
+   "answer": 3,
+   "explanation": "World Standards Day is observed on 14 October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00877",
+   "question": "Which of the following organisations has its headquarters at London?",
+   "options": [
+    "United Nations Environment Programme",
+    "Amnesty International",
+    "ASEAN",
+    "World Trade Organization"
+   ],
+   "answer": 1,
+   "explanation": "Amnesty International is headquartered at London.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00878",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Basketball - 15",
+    "Basketball - 5",
+    "Basketball - 7",
+    "Basketball - 11"
+   ],
+   "answer": 1,
+   "explanation": "Only Basketball - 5 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00879",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Subroto Cup",
+    "Swaythling Cup",
+    "World Test Championship",
+    "Australian Open"
+   ],
+   "answer": 0,
+   "explanation": "Subroto Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00880",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Ashoka Chakra - British award for fiction",
+    "Ashoka Chakra - Performing arts award of India",
+    "Ashoka Chakra - Indian award for peace, disarmament and development",
+    "Ashoka Chakra - Highest peacetime gallantry award of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00881",
+   "question": "Which of the following books was written by Charles Darwin?",
+   "options": [
+    "Gitanjali (Song Offerings)",
+    "Oliver Twist",
+    "The Origin of Species by Means of Natural Selection",
+    "Midnight's Children"
+   ],
+   "answer": 2,
+   "explanation": "The Origin of Species by Means of Natural Selection was written by Charles Darwin.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00882",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First Cricket World Cup was held in - England",
+    "First Cricket World Cup was held in - Trygve Lie",
+    "First Cricket World Cup was held in - Junko Tabei",
+    "First Cricket World Cup was held in - Soviet Union"
+   ],
+   "answer": 0,
+   "explanation": "Only First Cricket World Cup was held in - England is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00883",
+   "question": "Which is the largest river island in the world?",
+   "options": [
+    "Antarctica",
+    "Japan",
+    "Varanasi",
+    "Majuli"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00884",
+   "question": "In which country is Mount Everest located?",
+   "options": [
+    "China",
+    "Eleven",
+    "Lake Victoria",
+    "Nepal"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00885",
+   "question": "Which institution issues coins in India?",
+   "options": [
+    "Silver Revolution",
+    "Gross National Product",
+    "1991",
+    "Government of India"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00886",
+   "question": "Which city will host the 2028 Summer Olympics?",
+   "options": [
+    "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "Los Angeles",
+    "Pradhan Mantri Matru Vandana Yojana",
+    "ISRO"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00887",
+   "question": "What is the capital of Trinidad and Tobago?",
+   "options": [
+    "Bratislava",
+    "Kinshasa",
+    "Vaduz",
+    "Port of Spain"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Trinidad and Tobago is Port of Spain.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00888",
+   "question": "On which date is World Rivers Day observed?",
+   "options": [
+    "1 May",
+    "18 December",
+    "20 June",
+    "fourth Sunday of September"
+   ],
+   "answer": 3,
+   "explanation": "World Rivers Day is observed on fourth Sunday of September.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00889",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "UNESCO",
+    "European Union",
+    "National Aeronautics and Space Administration",
+    "Indian Space Research Organisation"
+   ],
+   "answer": 0,
+   "explanation": "UNESCO is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00890",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Basketball - 15",
+    "Basketball - 9",
+    "Basketball - 5",
+    "Basketball - 7"
+   ],
+   "answer": 2,
+   "explanation": "Only Basketball - 5 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00891",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Bordoloi Trophy",
+    "FIH Hockey World Cup",
+    "FIFA World Cup",
+    "Asia Cup"
+   ],
+   "answer": 1,
+   "explanation": "FIH Hockey World Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00892",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Ashoka Chakra - Highest peacetime gallantry award of India",
+    "Ashoka Chakra - Highest sporting honour of India",
+    "Ashoka Chakra - Indian literary award",
+    "Ashoka Chakra - UNESCO award for popularisation of science"
+   ],
+   "answer": 0,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00893",
+   "question": "Which of the following books was written by Rudyard Kipling?",
+   "options": [
+    "The Jungle Book",
+    "The Divine Comedy",
+    "Autobiography of a Yogi",
+    "Romeo and Juliet"
+   ],
+   "answer": 0,
+   "explanation": "The Jungle Book was written by Rudyard Kipling.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00894",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First Cricket World Cup was held in - Soviet Union",
+    "First Cricket World Cup was held in - Joshua Slocum",
+    "First Cricket World Cup was held in - England",
+    "First Cricket World Cup was held in - Trygve Lie"
+   ],
+   "answer": 2,
+   "explanation": "Only First Cricket World Cup was held in - England is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00895",
+   "question": "Which state of India is called the Spice Garden of India?",
+   "options": [
+    "New York",
+    "Angel Falls",
+    "Gulf of Mexico",
+    "Kerala"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00896",
+   "question": "Which country is known as the country of a thousand hills?",
+   "options": [
+    "Kochi",
+    "Pune",
+    "Jordan",
+    "Rwanda"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00897",
+   "question": "What is the rate that banks charge each other for short-term funds called?",
+   "options": [
+    "Dumping",
+    "International Development Association",
+    "Washington, D.C.",
+    "Call money rate"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00898",
+   "question": "Which scheme is associated with the Ministry of Rural Development for rural roads?",
+   "options": [
+    "PM SVANidhi",
+    "2014",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Sikkim"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00899",
+   "question": "What is the capital of Panama?",
+   "options": [
+    "Niamey",
+    "Moscow",
+    "Panama City",
+    "Bogota"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Panama is Panama City.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00900",
+   "question": "On which date is World Photography Day observed?",
+   "options": [
+    "24 October",
+    "23 March",
+    "19 August",
+    "8 May"
+   ],
+   "answer": 2,
+   "explanation": "World Photography Day is observed on 19 August.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00901",
+   "question": "Which of the following organisations has its headquarters at New York?",
+   "options": [
+    "World Food Programme",
+    "United Nations Environment Programme",
+    "United Nations",
+    "World Wide Fund for Nature"
+   ],
+   "answer": 2,
+   "explanation": "United Nations is headquartered at New York.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00902",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Table tennis (singles) - 15",
+    "Table tennis (singles) - 1",
+    "Table tennis (singles) - 6",
+    "Table tennis (singles) - 9"
+   ],
+   "answer": 1,
+   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00903",
+   "question": "Which trophy or cup is associated with Multi-sport?",
+   "options": [
+    "Santosh Trophy",
+    "Durand Cup",
+    "Syed Mushtaq Ali Trophy",
+    "Khelo India Games"
+   ],
+   "answer": 3,
+   "explanation": "Khelo India Games is associated with Multi-sport.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00904",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Gandhi Peace Prize - Lifetime achievement in Indian sports",
+    "Gandhi Peace Prize - American award for films",
+    "Gandhi Peace Prize - Highest civilian award of India",
+    "Gandhi Peace Prize - Indian award for social work and peace"
+   ],
+   "answer": 3,
+   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00905",
+   "question": "Which of the following books was written by Dante Alighieri?",
+   "options": [
+    "Gitanjali: Rabindranath Tagore's Nobel work",
+    "India Wins Freedom",
+    "Unbreakable",
+    "The Divine Comedy"
+   ],
+   "answer": 3,
+   "explanation": "The Divine Comedy was written by Dante Alighieri.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00906",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to reach the North Pole by surface - Valentina Tereshkova",
+    "First person to reach the North Pole by surface - Sirimavo Bandaranaike",
+    "First person to reach the North Pole by surface - Wally Herbert",
+    "First person to reach the North Pole by surface - Abhinav Bindra"
+   ],
+   "answer": 2,
+   "explanation": "Only First person to reach the North Pole by surface - Wally Herbert is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00907",
+   "question": "Which is the highest peak in the Eastern Ghats?",
+   "options": [
+    "Canada",
+    "Arma Konda",
+    "Russia",
+    "Venice"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00908",
+   "question": "Which Indian city is called the Deccan Queen?",
+   "options": [
+    "Brazil",
+    "Pune",
+    "Sargasso Sea",
+    "Caspian Sea"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00909",
+   "question": "Where is the headquarters of the Life Insurance Corporation of India?",
+   "options": [
+    "TRAI",
+    "Narasimham Committee",
+    "Mumbai",
+    "Disinvestment"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00910",
+   "question": "Which Indian state has the largest number of dams?",
+   "options": [
+    "Maharashtra",
+    "Neeraj Chopra",
+    "Rajasthan",
+    "Indore"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00911",
+   "question": "What is the capital of Afghanistan?",
+   "options": [
+    "Reykjavik",
+    "Kabul",
+    "Port Louis",
+    "Vienna"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Afghanistan is Kabul.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00912",
+   "question": "On which date is World Toilet Day observed?",
+   "options": [
+    "2 December",
+    "15 September",
+    "22 December",
+    "19 November"
+   ],
+   "answer": 3,
+   "explanation": "World Toilet Day is observed on 19 November.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00913",
+   "question": "Which of the following organisations has its headquarters at Lausanne?",
+   "options": [
+    "International Olympic Committee",
+    "International Monetary Fund",
+    "UN High Commissioner for Refugees",
+    "International Maritime Organization"
+   ],
+   "answer": 0,
+   "explanation": "International Olympic Committee is headquartered at Lausanne.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00914",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Table tennis (singles) - 7",
+    "Table tennis (singles) - 11",
+    "Table tennis (singles) - 8",
+    "Table tennis (singles) - 1"
+   ],
+   "answer": 3,
+   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00915",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Merdeka Cup",
+    "Azlan Shah Trophy",
+    "Aga Khan Cup",
+    "Uber Cup"
+   ],
+   "answer": 0,
+   "explanation": "Merdeka Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00916",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Gandhi Peace Prize - Second highest peacetime gallantry award of India",
+    "Gandhi Peace Prize - American award for music",
+    "Gandhi Peace Prize - Literary award for Indian languages"
+   ],
+   "answer": 0,
+   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00917",
+   "question": "Which of the following books was written by Homer?",
+   "options": [
+    "The Iliad",
+    "Midnight's Children",
+    "Gitanjali (Song Offerings)",
+    "The Communist Manifesto"
+   ],
+   "answer": 0,
+   "explanation": "The Iliad was written by Homer.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00918",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to reach the North Pole by surface - Sirimavo Bandaranaike",
+    "First person to reach the North Pole by surface - Junko Tabei",
+    "First person to reach the North Pole by surface - Wally Herbert",
+    "First person to reach the North Pole by surface - Joshua Slocum"
+   ],
+   "answer": 2,
+   "explanation": "Only First person to reach the North Pole by surface - Wally Herbert is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00919",
+   "question": "Which is the longest river in South America?",
+   "options": [
+    "Sikkim",
+    "Amazon",
+    "Mount Kilimanjaro",
+    "Dead Sea"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "general-knowledge-00920",
+   "question": "Which mountain range separates Europe from Asia?",
+   "options": [
+    "Ural Mountains",
+    "Jaipur",
+    "Hyderabad",
+    "Marina Beach"
+   ],
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -13819,9 +13819,9 @@
    "question": "What is the record of all economic transactions of a country called?",
    "options": [
     "Balance of payments",
-    "1949",
-    "US Dollar",
-    "NITI Aayog"
+    "Reserve Bank of India",
+    "Manila",
+    "Silver Revolution"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -13833,12 +13833,12 @@
    "id": "general-knowledge-00922",
    "question": "Which Indian institution publishes the Economic Survey?",
    "options": [
-    "Jal Jeevan Mission",
-    "Hangzhou",
+    "Sikkim",
     "Ministry of Finance",
-    "Tamil Nadu"
+    "Varuna Exercise",
+    "Pradhan Mantri Gram Sadak Yojana"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -13848,12 +13848,12 @@
    "id": "general-knowledge-00923",
    "question": "What is the capital of Belarus?",
    "options": [
-    "Bucharest",
+    "Paramaribo",
+    "Helsinki",
     "Minsk",
-    "Bandar Seri Begawan",
-    "Havana"
+    "Sanaa"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Belarus is Minsk.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -13863,12 +13863,12 @@
    "id": "general-knowledge-00924",
    "question": "On which date is World Students' Day observed?",
    "options": [
-    "9 August",
-    "23 March",
-    "15 October",
-    "1 December"
+    "30 April",
+    "29 September",
+    "29 August",
+    "15 October"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Students' Day is observed on 15 October.",
    "topic": "Important Days",
    "level": 1,
@@ -13876,15 +13876,15 @@
   },
   {
    "id": "general-knowledge-00925",
-   "question": "Which of the following organisations has its headquarters at Beijing?",
+   "question": "Which of the following organisations has its headquarters at Bengaluru?",
    "options": [
-    "NATO",
-    "Asian Infrastructure Investment Bank",
+    "Interpol",
+    "Bank for International Settlements",
     "Indian Space Research Organisation",
-    "CERN"
+    "Asian Infrastructure Investment Bank"
    ],
-   "answer": 1,
-   "explanation": "Asian Infrastructure Investment Bank is headquartered at Beijing.",
+   "answer": 2,
+   "explanation": "Indian Space Research Organisation is headquartered at Bengaluru.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -13893,28 +13893,28 @@
    "id": "general-knowledge-00926",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Ice hockey - 5",
-    "Cricket - 11",
+    "Rugby sevens - 7",
+    "Table tennis (singles) - 1",
     "Kabaddi - 7",
-    "Table tennis (singles) - 1"
+    "Rugby union - 11"
    ],
-   "answer": 0,
-   "explanation": "The pair Ice hockey - 5 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Rugby union - 11 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00927",
-   "question": "Which trophy or cup is associated with Badminton?",
+   "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "Rovers Cup",
-    "Sudirman Cup",
-    "Champions Trophy (Cricket)",
-    "Uber Cup"
+    "The Ashes",
+    "Merdeka Cup",
+    "Khelo India Games",
+    "Corbillon Cup"
    ],
-   "answer": 3,
-   "explanation": "Uber Cup is associated with Badminton.",
+   "answer": 0,
+   "explanation": "The Ashes is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -13923,28 +13923,28 @@
    "id": "general-knowledge-00928",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Grammy Award - American award for journalism and letters",
-    "Grammy Award - American award for music",
-    "Grammy Award - Performing arts award of India",
-    "Grammy Award - Third highest peacetime gallantry award of India"
+    "Kirti Chakra - Highest award in Indian cinema",
+    "Kirti Chakra - Second highest peacetime gallantry award of India",
+    "Kirti Chakra - British award for fiction",
+    "Kirti Chakra - Indian literary award"
    ],
    "answer": 1,
-   "explanation": "Only Grammy Award - American award for music is correctly matched.",
+   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00929",
-   "question": "Which of the following books was written by William Shakespeare?",
+   "question": "Which of the following books was written by Maulana Abul Kalam Azad?",
    "options": [
-    "Hamlet",
-    "The Odyssey",
-    "Mahabharata",
-    "David Copperfield"
+    "Maila Anchal",
+    "Autobiography of a Yogi",
+    "The Interpretation of Dreams",
+    "India Wins Freedom"
    ],
-   "answer": 0,
-   "explanation": "Hamlet was written by William Shakespeare.",
+   "answer": 3,
+   "explanation": "India Wins Freedom was written by Maulana Abul Kalam Azad.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -13953,13 +13953,13 @@
    "id": "general-knowledge-00930",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First Winter Olympic Games were held in - Greece",
-    "First Winter Olympic Games were held in - Athens",
-    "First Winter Olympic Games were held in - Amelia Earhart",
-    "First Winter Olympic Games were held in - Chamonix"
+    "First modern Olympic Games were held in - Junko Tabei",
+    "First modern Olympic Games were held in - Athens",
+    "First modern Olympic Games were held in - Abhinav Bindra",
+    "First modern Olympic Games were held in - Roger Bannister"
    ],
-   "answer": 3,
-   "explanation": "Only First Winter Olympic Games were held in - Chamonix is correctly matched.",
+   "answer": 1,
+   "explanation": "Only First modern Olympic Games were held in - Athens is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -13968,12 +13968,12 @@
    "id": "general-knowledge-00931",
    "question": "Which country shares the longest border with India?",
    "options": [
-    "Beijing",
-    "Mumbai",
-    "Greenland",
-    "Bangladesh"
+    "Nile",
+    "Bangladesh",
+    "Punjab",
+    "West Bengal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -13981,12 +13981,12 @@
   },
   {
    "id": "general-knowledge-00932",
-   "question": "Which city is known as the City of Lights?",
+   "question": "Which is the westernmost point of India?",
    "options": [
-    "Loktak Lake",
-    "Russia",
-    "Strait of Hormuz",
-    "Paris"
+    "Kerala",
+    "Lake Superior",
+    "Kolkata",
+    "Guhar Moti"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -13998,12 +13998,12 @@
    "id": "general-knowledge-00933",
    "question": "Which type of bank was introduced in India to serve small businesses?",
    "options": [
-    "Green Revolution",
-    "Small finance bank",
-    "Reverse repo rate",
-    "Fourteen"
+    "State Bank of India",
+    "Washington, D.C.",
+    "2017",
+    "Small finance bank"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -14013,12 +14013,12 @@
    "id": "general-knowledge-00934",
    "question": "Which Indian city is home to the National Stock Exchange?",
    "options": [
-    "Atmanirbhar Bharat Abhiyan",
-    "Arunachal Pradesh",
-    "Mumbai",
-    "Shiv Shakti Point"
+    "H. S. Prannoy",
+    "Aspirational Districts Programme",
+    "France",
+    "Mumbai"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -14028,12 +14028,12 @@
    "id": "general-knowledge-00935",
    "question": "What is the capital of Ivory Coast?",
    "options": [
-    "Baku",
-    "Berlin",
-    "Yamoussoukro",
-    "Sanaa"
+    "Riga",
+    "Bangkok",
+    "Baghdad",
+    "Yamoussoukro"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Ivory Coast is Yamoussoukro.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14043,10 +14043,10 @@
    "id": "general-knowledge-00936",
    "question": "On which date is National Science Day (India) observed?",
    "options": [
-    "1 June",
+    "21 September",
     "28 February",
-    "2 February",
-    "29 September"
+    "26 November",
+    "30 November"
    ],
    "answer": 1,
    "explanation": "National Science Day (India) is observed on 28 February.",
@@ -14056,15 +14056,15 @@
   },
   {
    "id": "general-knowledge-00937",
-   "question": "Which of the following organisations has its headquarters at New York?",
+   "question": "Which of the following organisations has its headquarters at Brussels?",
    "options": [
-    "United Nations",
-    "World Food Programme",
+    "Indian Space Research Organisation",
+    "Greenpeace",
     "European Union",
-    "Universal Postal Union"
+    "World Wide Fund for Nature"
    ],
-   "answer": 0,
-   "explanation": "United Nations is headquartered at New York.",
+   "answer": 2,
+   "explanation": "European Union is headquartered at Brussels.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14073,28 +14073,28 @@
    "id": "general-knowledge-00938",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Badminton (doubles) - 1",
-    "Baseball - 9",
-    "Korfball - 8",
-    "Throwball - 7"
+    "Kho Kho - 9",
+    "Badminton (doubles) - 2",
+    "Baseball - 11",
+    "Kabaddi - 7"
    ],
-   "answer": 0,
-   "explanation": "The pair Badminton (doubles) - 1 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Baseball - 11 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00939",
-   "question": "Which trophy or cup is associated with Football?",
+   "question": "Which trophy or cup is associated with Hockey?",
    "options": [
-    "Copa America",
-    "Champions Trophy (Cricket)",
-    "Santosh Trophy",
-    "All England Open"
+    "Subroto Cup",
+    "Sultan Azlan Shah Cup",
+    "Syed Mushtaq Ali Trophy",
+    "Nehru Cup"
    ],
-   "answer": 0,
-   "explanation": "Copa America is associated with Football.",
+   "answer": 1,
+   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -14103,28 +14103,28 @@
    "id": "general-knowledge-00940",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Grammy Award - Award for brave children in India",
-    "Grammy Award - American award for music",
-    "Grammy Award - Indian award for social work and peace",
-    "Grammy Award - Second highest military decoration of India"
+    "Kirti Chakra - British award for fiction",
+    "Kirti Chakra - UNESCO award for popularisation of science",
+    "Kirti Chakra - Coaching excellence in Indian sports",
+    "Kirti Chakra - Second highest peacetime gallantry award of India"
    ],
-   "answer": 1,
-   "explanation": "Only Grammy Award - American award for music is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00941",
-   "question": "Which of the following books was written by Kautilya?",
+   "question": "Which of the following books was written by Arundhati Roy?",
    "options": [
-    "The Jungle Book",
-    "Long Walk to Freedom",
-    "Arthashastra",
-    "Ramayana"
+    "India Wins Freedom",
+    "Mother",
+    "The God of Small Things",
+    "War and Peace"
    ],
    "answer": 2,
-   "explanation": "Arthashastra was written by Kautilya.",
+   "explanation": "The God of Small Things was written by Arundhati Roy.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -14133,13 +14133,13 @@
    "id": "general-knowledge-00942",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First Winter Olympic Games were held in - Roald Amundsen",
-    "First Winter Olympic Games were held in - Marie Curie",
-    "First Winter Olympic Games were held in - Chamonix",
-    "First Winter Olympic Games were held in - Roger Bannister"
+    "First modern Olympic Games were held in - Karnam Malleswari",
+    "First modern Olympic Games were held in - Soviet Union",
+    "First modern Olympic Games were held in - Rabindranath Tagore",
+    "First modern Olympic Games were held in - Athens"
    ],
-   "answer": 2,
-   "explanation": "Only First Winter Olympic Games were held in - Chamonix is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First modern Olympic Games were held in - Athens is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -14148,10 +14148,10 @@
    "id": "general-knowledge-00943",
    "question": "Which line divides the Earth into Northern and Southern hemispheres?",
    "options": [
-    "Kolkata",
-    "Paris",
+    "Amazon Rainforest",
+    "Caspian Sea",
     "Equator",
-    "Mauna Loa"
+    "Ahmedabad"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -14161,14 +14161,14 @@
   },
   {
    "id": "general-knowledge-00944",
-   "question": "Which latitude passes through the middle of India?",
+   "question": "Which is the largest freshwater lake in the world by area?",
    "options": [
-    "Pacific Ocean",
-    "New York",
-    "Tropic of Cancer",
-    "Kanpur"
+    "Ellora",
+    "China",
+    "Roopkund Lake",
+    "Lake Superior"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14179,9 +14179,9 @@
    "question": "Which tax is levied on the manufacture of goods in India?",
    "options": [
     "Excise duty",
-    "Washington, D.C.",
-    "Prime lending rate",
-    "NITI Aayog"
+    "Third Five Year Plan",
+    "Article 280",
+    "Geneva"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -14193,12 +14193,12 @@
    "id": "general-knowledge-00946",
    "question": "Which organisation publishes the Corruption Perceptions Index?",
    "options": [
-    "Cyclone Amphan",
-    "Namami Gange",
     "Transparency International",
-    "Ministry of Health and Family Welfare"
+    "PM Surya Ghar Muft Bijli Yojana",
+    "Madhya Pradesh",
+    "Act East Policy"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -14208,12 +14208,12 @@
    "id": "general-knowledge-00947",
    "question": "What is the capital of Ireland?",
    "options": [
-    "Reykjavik",
-    "Windhoek",
+    "Baku",
     "Dublin",
-    "Valletta"
+    "Lusaka",
+    "Harare"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Ireland is Dublin.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14223,12 +14223,12 @@
    "id": "general-knowledge-00948",
    "question": "On which date is World Book Day observed?",
    "options": [
+    "31 May",
     "23 April",
-    "23 March",
-    "11 July",
-    "14 October"
+    "24 January",
+    "8 May"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World Book Day is observed on 23 April.",
    "topic": "Important Days",
    "level": 1,
@@ -14236,15 +14236,15 @@
   },
   {
    "id": "general-knowledge-00949",
-   "question": "Which of the following organisations has its headquarters at Geneva?",
+   "question": "Which of the following organisations has its headquarters at Kathmandu?",
    "options": [
-    "International Labour Organization",
-    "UN High Commissioner for Refugees",
-    "SAARC",
-    "UNESCO"
+    "International Telecommunication Union",
+    "Board of Control for Cricket in India",
+    "World Economic Forum",
+    "SAARC"
    ],
-   "answer": 1,
-   "explanation": "UN High Commissioner for Refugees is headquartered at Geneva.",
+   "answer": 3,
+   "explanation": "SAARC is headquartered at Kathmandu.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14253,13 +14253,13 @@
    "id": "general-knowledge-00950",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Netball - 7",
-    "Korfball - 8",
-    "Baseball - 15",
-    "Throwball - 7"
+    "Table tennis (singles) - 5",
+    "Kabaddi - 7",
+    "Volleyball - 6",
+    "Rugby sevens - 7"
    ],
-   "answer": 2,
-   "explanation": "The pair Baseball - 15 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Table tennis (singles) - 5 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -14268,10 +14268,10 @@
    "id": "general-knowledge-00951",
    "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "The Ashes",
-    "Aga Khan Cup",
+    "Wimbledon",
+    "French Open",
     "Syed Mushtaq Ali Trophy",
-    "Nehru Cup"
+    "UEFA Champions League"
    ],
    "answer": 2,
    "explanation": "Syed Mushtaq Ali Trophy is associated with Cricket.",
@@ -14283,28 +14283,28 @@
    "id": "general-knowledge-00952",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Academy Award (Oscar) - Award for brave children in India",
-    "Academy Award (Oscar) - American award for films",
-    "Academy Award (Oscar) - Alternative Nobel Prize",
-    "Academy Award (Oscar) - UNESCO award for popularisation of science"
+    "Saraswati Samman - American award for films",
+    "Saraswati Samman - British award for fiction",
+    "Saraswati Samman - Indian literary award",
+    "Saraswati Samman - American award for music"
    ],
-   "answer": 1,
-   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00953",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "question": "Which of the following books was written by Salman Rushdie?",
    "options": [
-    "Wings of Fire",
-    "Arthashastra",
     "The Interpretation of Dreams",
-    "Panchatantra"
+    "Midnight's Children",
+    "India Wins Freedom",
+    "A Brief History of Time"
    ],
-   "answer": 0,
-   "explanation": "Wings of Fire was written by A. P. J. Abdul Kalam.",
+   "answer": 1,
+   "explanation": "Midnight's Children was written by Salman Rushdie.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -14313,13 +14313,13 @@
    "id": "general-knowledge-00954",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First Indian woman to win an Olympic medal - Neil Armstrong",
-    "First Indian woman to win an Olympic medal - Roald Amundsen",
-    "First Indian woman to win an Olympic medal - Karnam Malleswari",
-    "First Indian woman to win an Olympic medal - Abhinav Bindra"
+    "First President of the United States - England",
+    "First President of the United States - Amelia Earhart",
+    "First President of the United States - George Washington",
+    "First President of the United States - Roger Bannister"
    ],
    "answer": 2,
-   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
+   "explanation": "Only First President of the United States - George Washington is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -14329,9 +14329,9 @@
    "question": "Which line of longitude is at zero degrees?",
    "options": [
     "Prime Meridian",
-    "Volga",
-    "Ahmedabad",
-    "Strait of Gibraltar"
+    "Jamshedpur",
+    "Rajasthan",
+    "Suez Canal"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -14341,14 +14341,14 @@
   },
   {
    "id": "general-knowledge-00956",
-   "question": "Which Indian state is called the Land of Kings?",
+   "question": "Which is the highest peak of the Eastern Ghats?",
    "options": [
-    "Rajasthan",
-    "Sadbhawna Shikhar",
-    "Bangladesh",
-    "Kanchenjunga"
+    "China",
+    "Amazon",
+    "Arma Konda",
+    "Brahmaputra"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14358,10 +14358,10 @@
    "id": "general-knowledge-00957",
    "question": "What is a sustained rise in the general price level called?",
    "options": [
-    "TRAI",
+    "The Wealth of Nations",
     "Inflation",
-    "1991",
-    "Yellow Revolution"
+    "DICGC",
+    "M. S. Swaminathan"
    ],
    "answer": 1,
    "explanation": "Economics and banking fact.",
@@ -14373,12 +14373,12 @@
    "id": "general-knowledge-00958",
    "question": "Which Indian state topped the NITI Aayog SDG India Index in recent years?",
    "options": [
-    "Ayushman Bharat",
-    "Panchamrit Commitments",
-    "Marathi",
-    "Kerala"
+    "Kerala",
+    "Pradhan Mantri Garib Kalyan Anna Yojana",
+    "G20 Summit",
+    "India Semiconductor Mission"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -14389,11 +14389,11 @@
    "question": "What is the capital of United Kingdom?",
    "options": [
     "Nicosia",
-    "London",
-    "Riyadh",
-    "Lima"
+    "Havana",
+    "Yamoussoukro",
+    "London"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of United Kingdom is London.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14403,12 +14403,12 @@
    "id": "general-knowledge-00960",
    "question": "On which date is World Environment Day observed?",
    "options": [
-    "10 February",
-    "5 June",
-    "15 August",
-    "3 March"
+    "20 October",
+    "22 March",
+    "14 November",
+    "5 June"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Environment Day is observed on 5 June.",
    "topic": "Important Days",
    "level": 1,
@@ -14416,15 +14416,15 @@
   },
   {
    "id": "general-knowledge-00961",
-   "question": "Which of the following organisations has its headquarters at Paris?",
+   "question": "Which of the following organisations has its headquarters at Lyon?",
    "options": [
-    "UNESCO",
-    "National Aeronautics and Space Administration",
-    "United Nations Industrial Development Organization",
-    "European Space Agency"
+    "FIFA",
+    "Interpol",
+    "World Anti-Doping Agency",
+    "European Union"
    ],
-   "answer": 0,
-   "explanation": "UNESCO is headquartered at Paris.",
+   "answer": 1,
+   "explanation": "Interpol is headquartered at Lyon.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14433,13 +14433,13 @@
    "id": "general-knowledge-00962",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Basketball - 5",
-    "Handball - 7",
-    "Table tennis (singles) - 1",
-    "Polo - 2"
+    "Water polo - 7",
+    "Polo - 4",
+    "Hockey - 4",
+    "Korfball - 8"
    ],
-   "answer": 3,
-   "explanation": "The pair Polo - 2 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Hockey - 4 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -14448,13 +14448,13 @@
    "id": "general-knowledge-00963",
    "question": "Which trophy or cup is associated with Football?",
    "options": [
-    "Bordoloi Trophy",
-    "Swaythling Cup",
-    "Ryder Cup",
-    "Indian Premier League"
+    "Grand Slam (Tennis)",
+    "Nehru Cup",
+    "Davis Cup",
+    "Beighton Cup"
    ],
-   "answer": 0,
-   "explanation": "Bordoloi Trophy is associated with Football.",
+   "answer": 1,
+   "explanation": "Nehru Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -14463,28 +14463,28 @@
    "id": "general-knowledge-00964",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Academy Award (Oscar) - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Academy Award (Oscar) - Performing arts award of India",
-    "Academy Award (Oscar) - Third highest military decoration of India",
-    "Academy Award (Oscar) - American award for films"
+    "Saraswati Samman - Fourth highest civilian award of India",
+    "Saraswati Samman - Lifetime achievement in Indian sports",
+    "Saraswati Samman - Indian literary award",
+    "Saraswati Samman - British award for fiction"
    ],
-   "answer": 3,
-   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00965",
-   "question": "Which of the following books was written by Jane Austen?",
+   "question": "Which of the following books was written by Kalidasa?",
    "options": [
-    "Ramayana",
-    "India Wins Freedom",
-    "Pride and Prejudice",
-    "Panchatantra"
+    "The Story of My Life",
+    "Abhijnanashakuntalam",
+    "Wings of Fire",
+    "A Brief History of Time"
    ],
-   "answer": 2,
-   "explanation": "Pride and Prejudice was written by Jane Austen.",
+   "answer": 1,
+   "explanation": "Abhijnanashakuntalam was written by Kalidasa.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -14493,13 +14493,13 @@
    "id": "general-knowledge-00966",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First Indian woman to win an Olympic medal - Karnam Malleswari",
-    "First Indian woman to win an Olympic medal - United States of America",
-    "First Indian woman to win an Olympic medal - Abhinav Bindra",
-    "First Indian woman to win an Olympic medal - Rabindranath Tagore"
+    "First President of the United States - Valentina Tereshkova",
+    "First President of the United States - Abhinav Bindra",
+    "First President of the United States - George Washington",
+    "First President of the United States - Edmund Hillary"
    ],
-   "answer": 0,
-   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
+   "answer": 2,
+   "explanation": "Only First President of the United States - George Washington is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -14508,12 +14508,12 @@
    "id": "general-knowledge-00967",
    "question": "Which Indian city is called the Diamond City?",
    "options": [
-    "Finland",
-    "Surat",
-    "Punjab",
-    "Jammu and Kashmir"
+    "South China Sea",
+    "Prime Meridian",
+    "Maharashtra",
+    "Surat"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -14521,14 +14521,14 @@
   },
   {
    "id": "general-knowledge-00968",
-   "question": "Which country is called the Land of Thunderbolts?",
+   "question": "Which Indian city is called the Lake City?",
    "options": [
-    "Bhutan",
-    "Madhya Pradesh",
-    "Mount Everest",
-    "Maharashtra"
+    "India",
+    "Brazil",
+    "Bhopal",
+    "Narmada"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14538,12 +14538,12 @@
    "id": "general-knowledge-00969",
    "question": "Which sector employs the largest share of India's workforce?",
    "options": [
-    "1966",
+    "Bank of India",
+    "New Development Bank",
     "Agriculture sector",
-    "1875",
-    "Yen"
+    "Insolvency and Bankruptcy Code, 2016"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -14554,9 +14554,9 @@
    "question": "Which joint exercise is held between India and China?",
    "options": [
     "Hand-in-Hand Exercise",
-    "Howrah Junction",
-    "Vande Bharat Express",
-    "Pradhan Mantri Gram Sadak Yojana"
+    "Rajasthan",
+    "Shanghai Cooperation Organisation",
+    "PM Surya Ghar Muft Bijli Yojana"
    ],
    "answer": 0,
    "explanation": "Recent events and schemes.",
@@ -14568,12 +14568,12 @@
    "id": "general-knowledge-00971",
    "question": "What is the capital of Estonia?",
    "options": [
-    "Astana",
-    "Ankara",
-    "Zagreb",
-    "Tallinn"
+    "Tallinn",
+    "Apia",
+    "Hanoi",
+    "Vatican City"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Estonia is Tallinn.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14583,10 +14583,10 @@
    "id": "general-knowledge-00972",
    "question": "On which date is Constitution Day (India) observed?",
    "options": [
-    "22 December",
+    "second Saturday of September",
     "26 November",
-    "14 October",
-    "26 January"
+    "23 April",
+    "11 July"
    ],
    "answer": 1,
    "explanation": "Constitution Day (India) is observed on 26 November.",
@@ -14596,15 +14596,15 @@
   },
   {
    "id": "general-knowledge-00973",
-   "question": "Which of the following organisations has its headquarters at New Delhi?",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "NATO",
-    "South Asian University",
-    "OECD",
-    "National Aeronautics and Space Administration"
+    "International Committee of the Red Cross",
+    "Greenpeace",
+    "International Olympic Committee",
+    "New Development Bank"
    ],
-   "answer": 1,
-   "explanation": "South Asian University is headquartered at New Delhi.",
+   "answer": 0,
+   "explanation": "International Committee of the Red Cross is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14613,28 +14613,28 @@
    "id": "general-knowledge-00974",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Rugby sevens - 7",
-    "Rugby union - 15",
-    "Hockey - 7",
-    "Polo - 4"
+    "Rugby sevens - 1",
+    "Handball - 7",
+    "Volleyball - 6",
+    "Ice hockey - 6"
    ],
-   "answer": 2,
-   "explanation": "The pair Hockey - 7 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Rugby sevens - 1 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00975",
-   "question": "Which trophy or cup is associated with Hockey?",
+   "question": "Which trophy or cup is associated with Tennis?",
    "options": [
-    "Swaythling Cup",
-    "Nehru Cup",
-    "Beighton Cup",
-    "Sultan Azlan Shah Cup"
+    "Syed Mushtaq Ali Trophy",
+    "Ryder Cup",
+    "Davis Cup",
+    "Santosh Trophy"
    ],
-   "answer": 3,
-   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
+   "answer": 2,
+   "explanation": "Davis Cup is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -14643,28 +14643,28 @@
    "id": "general-knowledge-00976",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Kalinga Prize - UNESCO award for popularisation of science",
-    "Kalinga Prize - American award for journalism and letters",
-    "Kalinga Prize - Coaching excellence in Indian sports",
-    "Kalinga Prize - Indian literary award"
+    "Pulitzer Prize - Third highest military decoration of India",
+    "Pulitzer Prize - Second highest civilian award of India",
+    "Pulitzer Prize - Award for brave children in India",
+    "Pulitzer Prize - American award for journalism and letters"
    ],
-   "answer": 0,
-   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00977",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "question": "Which of the following books was written by Paramahansa Yogananda?",
    "options": [
-    "Oliver Twist",
-    "The Iliad",
-    "Long Walk to Freedom",
-    "Gitanjali"
+    "Gitanjali and Other Songs",
+    "Mahabharata",
+    "Autobiography of a Yogi",
+    "Raag Darbari"
    ],
-   "answer": 3,
-   "explanation": "Gitanjali was written by Rabindranath Tagore.",
+   "answer": 2,
+   "explanation": "Autobiography of a Yogi was written by Paramahansa Yogananda.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -14673,13 +14673,13 @@
    "id": "general-knowledge-00978",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First person to win two Nobel Prizes - Soviet Union",
-    "First person to win two Nobel Prizes - Marie Curie",
-    "First person to win two Nobel Prizes - Greece",
-    "First person to win two Nobel Prizes - England"
+    "First Asian to win a Nobel Prize - Edmund Hillary",
+    "First Asian to win a Nobel Prize - Marie Curie",
+    "First Asian to win a Nobel Prize - Rabindranath Tagore",
+    "First Asian to win a Nobel Prize - England"
    ],
-   "answer": 1,
-   "explanation": "Only First person to win two Nobel Prizes - Marie Curie is correctly matched.",
+   "answer": 2,
+   "explanation": "Only First Asian to win a Nobel Prize - Rabindranath Tagore is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -14688,12 +14688,12 @@
    "id": "general-knowledge-00979",
    "question": "Which Indian state has the longest land border with another country?",
    "options": [
-    "Jamshedpur",
-    "Andhra Pradesh",
-    "Rajasthan",
-    "West Bengal"
+    "Jaipur",
+    "Tibetan Plateau",
+    "West Bengal",
+    "Sundarbans Delta"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -14701,12 +14701,12 @@
   },
   {
    "id": "general-knowledge-00980",
-   "question": "Where is the Leaning Tower of Pisa located?",
+   "question": "Which waterfall is on the border of Zambia and Zimbabwe?",
    "options": [
-    "Italy",
-    "China",
-    "Punjab",
-    "Brazil"
+    "Victoria Falls",
+    "Ganga",
+    "Five and a half hours",
+    "Peru"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -14718,12 +14718,12 @@
    "id": "general-knowledge-00981",
    "question": "What is the rate at which the RBI lends to commercial banks called?",
    "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Silver Revolution",
+    "Privatisation",
     "Repo rate",
-    "People's Bank of China"
+    "Mahbub ul Haq",
+    "International Development Association"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -14733,10 +14733,10 @@
    "id": "general-knowledge-00982",
    "question": "Which mission aims to provide piped drinking water to every rural household?",
    "options": [
-    "Uttar Pradesh",
-    "Tiger",
+    "Vivek Express",
+    "Tamil Nadu",
     "Jal Jeevan Mission",
-    "2000"
+    "Concern Worldwide and Welthungerhilfe"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -14748,12 +14748,12 @@
    "id": "general-knowledge-00983",
    "question": "What is the capital of Norway?",
    "options": [
-    "Harare",
-    "Madrid",
-    "Hanoi",
-    "Oslo"
+    "Oslo",
+    "Cairo",
+    "Helsinki",
+    "Montevideo"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The capital of Norway is Oslo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14763,12 +14763,12 @@
    "id": "general-knowledge-00984",
    "question": "On which date is Independence Day (USA) observed?",
    "options": [
-    "30 November",
-    "26 November",
     "4 July",
-    "18 April"
+    "9 December",
+    "20 October",
+    "13 November"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Independence Day (USA) is observed on 4 July.",
    "topic": "Important Days",
    "level": 1,
@@ -14776,15 +14776,15 @@
   },
   {
    "id": "general-knowledge-00985",
-   "question": "Which of the following organisations has its headquarters at Lausanne?",
+   "question": "Which of the following organisations has its headquarters at Vienna?",
    "options": [
-    "Amnesty International",
-    "International Olympic Committee",
-    "Food and Agriculture Organization",
-    "Universal Postal Union"
+    "Interpol",
+    "Comprehensive Nuclear-Test-Ban Treaty Organization",
+    "Shanghai Cooperation Organisation",
+    "Indian Space Research Organisation"
    ],
    "answer": 1,
-   "explanation": "International Olympic Committee is headquartered at Lausanne.",
+   "explanation": "Comprehensive Nuclear-Test-Ban Treaty Organization is headquartered at Vienna.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14793,13 +14793,13 @@
    "id": "general-knowledge-00986",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Korfball - 11",
-    "Throwball - 7",
+    "Cricket - 9",
     "Badminton (doubles) - 2",
-    "Rugby union - 15"
+    "Ice hockey - 6",
+    "Polo - 4"
    ],
    "answer": 0,
-   "explanation": "The pair Korfball - 11 is not correctly matched.",
+   "explanation": "The pair Cricket - 9 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -14808,13 +14808,13 @@
    "id": "general-knowledge-00987",
    "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "World Test Championship",
-    "World Cup (Cricket)",
-    "Vijay Hazare Trophy",
-    "FIFA World Cup"
+    "Swaythling Cup",
+    "Asia Cup",
+    "Azlan Shah Trophy",
+    "Thomas Cup"
    ],
-   "answer": 2,
-   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
+   "answer": 1,
+   "explanation": "Asia Cup is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -14823,28 +14823,28 @@
    "id": "general-knowledge-00988",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Kalinga Prize - Literary award for Indian languages",
-    "Kalinga Prize - Highest military decoration of India",
-    "Kalinga Prize - UNESCO award for popularisation of science",
-    "Kalinga Prize - Awards for Indian cinema"
+    "Pulitzer Prize - Award for brave children in India",
+    "Pulitzer Prize - Literary award for Indian languages",
+    "Pulitzer Prize - Highest literary award of India",
+    "Pulitzer Prize - American award for journalism and letters"
    ],
-   "answer": 2,
-   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "general-knowledge-00989",
-   "question": "Which of the following books was written by Valmiki?",
+   "question": "Which of the following books was written by Jane Austen?",
    "options": [
+    "Pride and Prejudice",
     "Ramayana",
-    "The Race of My Life",
-    "Paradise Lost",
-    "India 2020"
+    "Abhijnanashakuntalam",
+    "Raag Darbari"
    ],
    "answer": 0,
-   "explanation": "Ramayana was written by Valmiki.",
+   "explanation": "Pride and Prejudice was written by Jane Austen.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -14853,13 +14853,13 @@
    "id": "general-knowledge-00990",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First person to win two Nobel Prizes - Marie Curie",
-    "First person to win two Nobel Prizes - Karnam Malleswari",
-    "First person to win two Nobel Prizes - United States of America",
-    "First person to win two Nobel Prizes - Soviet Union"
+    "First Asian to win a Nobel Prize - Karnam Malleswari",
+    "First Asian to win a Nobel Prize - Rabindranath Tagore",
+    "First Asian to win a Nobel Prize - Abhinav Bindra",
+    "First Asian to win a Nobel Prize - Greece"
    ],
-   "answer": 0,
-   "explanation": "Only First person to win two Nobel Prizes - Marie Curie is correctly matched.",
+   "answer": 1,
+   "explanation": "Only First Asian to win a Nobel Prize - Rabindranath Tagore is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -14868,12 +14868,12 @@
    "id": "general-knowledge-00991",
    "question": "Which Indian city is called the Garden City?",
    "options": [
-    "Bengaluru",
-    "Varanasi",
-    "Beijing",
-    "Japan"
+    "Anamudi",
+    "Andhra Pradesh",
+    "Seven",
+    "Bengaluru"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -14881,14 +14881,14 @@
   },
   {
    "id": "general-knowledge-00992",
-   "question": "Which Indian city is called the Diamond City?",
+   "question": "Which canal connects the Mediterranean Sea with the Red Sea?",
    "options": [
-    "Surat",
-    "Jordan",
-    "Nepal",
-    "Sahara Desert"
+    "Sargasso Sea",
+    "Suez Canal",
+    "Arunachal Pradesh",
+    "Paris"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14898,12 +14898,12 @@
    "id": "general-knowledge-00993",
    "question": "Which Five Year Plan focused on the Green Revolution?",
    "options": [
+    "Per capita income",
+    "Liberalisation, Privatisation and Globalisation",
     "Fourth Five Year Plan",
-    "Statutory Liquidity Ratio",
-    "Reverse repo rate",
-    "ICAR"
+    "Silver Revolution"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -14913,12 +14913,12 @@
    "id": "general-knowledge-00994",
    "question": "Which is India's first nuclear-powered ballistic missile submarine?",
    "options": [
-    "Swachh Bharat Abhiyan",
-    "England",
-    "INS Arihant",
-    "Rajasthan"
+    "India",
+    "China",
+    "INS Arighaat",
+    "INS Arihant"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -14928,12 +14928,12 @@
    "id": "general-knowledge-00995",
    "question": "What is the capital of Senegal?",
    "options": [
-    "Tirana",
     "Dakar",
-    "Jakarta",
-    "Seoul"
+    "Tehran",
+    "Paramaribo",
+    "Lima"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Senegal is Dakar.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -14943,12 +14943,12 @@
    "id": "general-knowledge-00996",
    "question": "On which date is National Girl Child Day (India) observed?",
    "options": [
-    "fourth Sunday of September",
     "24 January",
-    "15 August",
-    "third Thursday of November"
+    "first Monday of October",
+    "28 July",
+    "23 March"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "National Girl Child Day (India) is observed on 24 January.",
    "topic": "Important Days",
    "level": 1,
@@ -14956,15 +14956,15 @@
   },
   {
    "id": "general-knowledge-00997",
-   "question": "Which of the following organisations has its headquarters at Geneva?",
+   "question": "Which of the following organisations has its headquarters at Bern?",
    "options": [
-    "South Asian University",
-    "International Committee of the Red Cross",
-    "European Space Agency",
-    "World Bank"
+    "Universal Postal Union",
+    "International Maritime Organization",
+    "International Labour Organization headquarters city",
+    "UNESCO"
    ],
-   "answer": 1,
-   "explanation": "International Committee of the Red Cross is headquartered at Geneva.",
+   "answer": 0,
+   "explanation": "Universal Postal Union is headquartered at Bern.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -14973,13 +14973,13 @@
    "id": "general-knowledge-00998",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Ice hockey - 6",
-    "Throwball - 6",
-    "Polo - 4",
-    "Volleyball - 6"
+    "Throwball - 7",
+    "Baseball - 9",
+    "Water polo - 7",
+    "Ice hockey - 8"
    ],
-   "answer": 1,
-   "explanation": "The pair Throwball - 6 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ice hockey - 8 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -14988,13 +14988,13 @@
    "id": "general-knowledge-00999",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Nehru Cup - Cricket",
-    "Nehru Cup - Hockey",
-    "Nehru Cup - Football",
-    "Nehru Cup - Tennis"
+    "Sultan Azlan Shah Cup - Hockey",
+    "Sultan Azlan Shah Cup - Tennis",
+    "Sultan Azlan Shah Cup - Cricket",
+    "Sultan Azlan Shah Cup - Football"
    ],
-   "answer": 2,
-   "explanation": "Only Nehru Cup - Football is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Sultan Azlan Shah Cup - Hockey is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -15003,13 +15003,13 @@
    "id": "general-knowledge-01000",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Borlaug Award - Indian award for social work and peace",
-    "Borlaug Award - Second highest civilian award of India",
-    "Borlaug Award - Alternative Nobel Prize",
-    "Borlaug Award - Indian award in agricultural science"
+    "Right Livelihood Award - Performing arts award of India",
+    "Right Livelihood Award - Asian award for public service",
+    "Right Livelihood Award - Alternative Nobel Prize",
+    "Right Livelihood Award - British award for fiction"
    ],
-   "answer": 3,
-   "explanation": "Only Borlaug Award - Indian award in agricultural science is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Right Livelihood Award - Alternative Nobel Prize is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
