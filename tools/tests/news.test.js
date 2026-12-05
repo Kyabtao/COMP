@@ -239,3 +239,60 @@ test("news CLI imports from a local competition file, tops up with --append, and
     fs.rmSync(days, { recursive: true, force: true });
   }
 });
+
+test("parseFeedContent handles headline leaks, category inference, OpenTDB errors, and boundary-safe MCQs", () => {
+  // Summary that leaks the headline is skipped
+  const leakyRss = `<?xml version="1.0"?><rss><channel>
+    <item>
+      <title>ISRO launches new Polar Satellite Mission for ocean monitoring</title>
+      <description>ISRO launches new Polar Satellite Mission for ocean monitoring from Sriharikota today.</description>
+    </item>
+    <item>
+      <title>India wins historic Thomas Cup badminton championship title</title>
+      <description>The national men's team defeated Indonesia 3-0 in Bangkok to claim the prestigious tournament.</description>
+    </item>
+    <item>
+      <title>Reserve Bank updates Monetary Policy Framework on Inflation Target</title>
+      <description>The central banking authority revised liquidity measures to stabilize consumer prices.</description>
+    </item>
+    <item>
+      <title>CERN scientists observe rare particle decay in Large Hadron Collider</title>
+      <description>High-energy physicists recorded precision wavelength measurements in underground detectors.</description>
+    </item>
+    <item>
+      <title>New UNESCO Biosphere Reserve declared in Western Ghats region</title>
+      <description>Conservation biologists highlighted endemic forest biodiversity across coastal mountain ranges.</description>
+    </item>
+  </channel></rss>`;
+  const items = news.parseFeedContent(leakyRss, { sourceName: "Feed", dateStr: "2026-11-20" });
+  assert.equal(items.length, 4, "headline-leaking article is skipped");
+  assert.ok(items.some((q) => q.category === "sports"), "infers sports category");
+  assert.ok(items.some((q) => q.category === "economics"), "infers economics category");
+
+  // OpenTDB error response_code returns []
+  const errFeed = JSON.stringify({ response_code: 5, results: [{ question: "Q?", correct_answer: "A", incorrect_answers: ["B", "C", "D"] }] });
+  assert.deepEqual(news.parseFeedContent(errFeed, { sourceName: "OpenTDB" }), []);
+
+  // Embedded MCQs without explanations do not steal the next question's Explanation
+  const multiMcq = `
+    Q1. Which gas dominates Earth's atmosphere?
+    (A) Nitrogen
+    (B) Oxygen
+    (C) Argon
+    (D) Carbon dioxide
+    Answer: A
+
+    Q2. What is the chemical symbol for Gold?
+    (A) Au
+    (B) Ag
+    (C) Fe
+    (D) Cu
+    Answer: A
+    Explanation: Gold has symbol Au from Latin aurum.
+  `;
+  const embedded = news.parseFeedContent(multiMcq, { sourceName: "Quiz" });
+  assert.equal(embedded.length, 2);
+  assert.doesNotMatch(embedded[0].explanation, /aurum/i);
+  assert.match(embedded[1].explanation, /aurum/i);
+});
+

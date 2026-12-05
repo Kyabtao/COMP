@@ -15,17 +15,7 @@ const computers = require("../data/computers");
 const abbr = require("../data/abbreviations");
 const environment = require("../data/environment");
 
-/** helper: forms for a simple two column table */
-const pair = (topic, rows, a, b, level, exp) => ({
-  topic, rows, level, exp,
-  forms: [
-    { t: `What is the ${b} of {0}?`, a: 1, d: 1 },
-    { t: `{1} is associated with which of the following?`, a: 0, d: 0, rev: false },
-    { t: `Which of the following is the ${b} of {0}?`, a: 1, d: 1 },
-    { st: `The ${b} of {0} is {1}.`, head: `Which of the following statements about {0} is correct?`, d: 1 }
-  ]
-});
-
+const superlativeStems = new Set(gk.SUPERLATIVES.map((r) => String(r[0]).toLowerCase().trim()));
 const spec = [];
 
 /* ------------------------------------------------------------------ */
@@ -38,7 +28,7 @@ spec.push({
   forms: [
     { t: "What is the capital of {0}?", a: 1, d: 1, level: 1, exp: "The capital of {0} is {1}." },
     { t: "{1} is the capital of which country?", a: 0, d: 0, rev: true, level: 1, exp: "{1} is the capital of {0}." },
-    { t: "Which currency is used in {0}?", a: 2, d: 2, level: 2, exp: "The currency of {0} is {1}." },
+    { t: "Which currency is used in {0}?", a: 2, d: 2, level: 2, exp: "The currency of {0} is {2}." },
     { t: "The currency {2} is used in which country?", a: 0, d: 0, level: 3, exp: "{2} is the currency of {0}." },
     { t: "In which continent is {0} located?", a: 3, d: 3, level: 1, exp: "{0} is located in {3}." },
     { t: "Which of the following countries is located in {3}?", a: 0, d: 0, level: 2, exp: "{0} is a country in {3}." }
@@ -235,6 +225,7 @@ spec.push({
   topic: "Astronomy",
   rows: science.ASTRONOMY,
   categories: ["general-science", "gk-misc", "static-gk"],
+  pairs: false,
   forms: [
     { t: "Which planet or body is described as: {2}?", a: 0, d: 0, rev: true, level: 2, exp: "{0} — {2}." },
     { t: "Which of the following statements about {0} is correct?", a: 2, d: 2, level: 3, exp: "{0}: {2}." }
@@ -256,7 +247,7 @@ spec.push({
 const yearForms = (kind) => [
   { t: "In which year did the following event take place: {0}?", a: 1, d: 1, level: kind === 1 ? 1 : 2, exp: "{0} — {1}." },
   { t: "Which of the following events took place in {1}?", a: 0, d: 0, rev: true, level: 3, exp: "{0} took place in {1}." },
-  { t: "In which decade did the following event take place: {0}?", a: 1, d: 1, yn: "decade", level: 3, exp: "{0} took place in the {1}s." },
+  { t: "In which decade did the following event take place: {0}?", a: 1, d: 1, yn: "decade", level: 3, exp: "{0} took place in the {1}." },
   { t: "To which century does the following event belong: {0}?", a: 1, d: 1, yn: "century", level: 3, exp: "{0} belongs to the {1}." }
 ];
 spec.push({
@@ -334,7 +325,7 @@ spec.push({
   rows: polity.CONSTITUTION_FACTS,
   categories: ["indian-polity", "gk-misc"],
   forms: [
-    { t: "{0}?", a: 1, d: 1, level: 2, exp: "{0} — {1}." }
+    { t: "In Indian polity, which answer matches: {0}?", a: 1, d: 1, level: 2, exp: "{0} — {1}." }
   ]
 });
 spec.push({
@@ -357,7 +348,7 @@ spec.push({
   forms: [
     { t: "On which date is {0} observed?", a: 1, d: 1, level: 1, exp: "{0} is observed on {1}." },
     { t: "Which of the following days is observed on {1}?", a: 0, d: 0, rev: true, level: 3, exp: "{1} is observed as {0}." },
-    { t: "{0} falls in which month?", a: 1, d: 1, level: 3, exp: "{0} is observed on {1}." }
+    { t: "{0} falls in which month?", a: 1, d: 1, month: true, level: 3, exp: "{0} is observed on {1}, which falls in {derived}." }
   ]
 });
 spec.push({
@@ -428,7 +419,7 @@ spec.push({
 /* ------------------------------------------------------------------ */
 spec.push({
   topic: "Geography Questions",
-  rows: geography.GEO_QA,
+  rows: geography.GEO_QA.filter((r) => !superlativeStems.has(String(r[0]).toLowerCase().trim())),
   categories: ["geography", "gk-misc", "general-knowledge"],
   forms: [{ qa: true, level: 2, exp: "Geography fact." }]
 });
@@ -437,7 +428,7 @@ spec.push({
   rows: geography.CLIMATE,
   categories: ["geography", "general-science", "gk-misc"],
   forms: [
-    { t: "{0}?", a: 1, d: 1, level: 2, exp: "{0} — {1}." }
+    { t: "In geography and Earth science, which answer matches: {0}?", a: 1, d: 1, level: 2, exp: "{0} — {1}." }
   ]
 });
 spec.push({
@@ -511,9 +502,10 @@ spec.push({
   topic: "Spellings",
   rows: english.SPELLINGS,
   categories: ["english", "general-english-grammar", "gk-misc"],
+  pairs: false,
   forms: [
-    { t: "Which of the following words is spelt correctly?", a: 0, d: 0, level: 1, exp: "The correct spelling is {0}." },
-    { t: "Which of the following words is spelt incorrectly?", a: 1, d: 1, level: 2, exp: "The incorrect spelling shown is {1}; the correct form is {0}." }
+    { t: "Which of the following words is spelt correctly?", a: 0, d: 1, level: 1, exp: "The correct spelling is {0}." },
+    { t: "Which of the following words is spelt incorrectly?", a: 1, d: 0, level: 2, exp: "The incorrect spelling shown is {1}; the correct form is {0}." }
   ]
 });
 spec.push({

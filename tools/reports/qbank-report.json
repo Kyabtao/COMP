@@ -1,5 +1,5 @@
 {
-  "totalQuestions": 34257,
+  "totalQuestions": 34256,
   "categoriesAt1000Plus": [
     "gk-misc",
     "general-knowledge",
@@ -71,7 +71,7 @@
     {
       "slug": "reasoning",
       "name": "Reasoning",
-      "count": 1557,
+      "count": 1556,
       "target": 1000
     },
     {
@@ -224,7 +224,22 @@
     {
       "name": "question ids are unique",
       "pass": true,
-      "detail": "34257 unique ids for 34257 questions"
+      "detail": "34256 unique ids for 34256 questions"
+    },
+    {
+      "name": "no duplicate question+option sets across the bank",
+      "pass": true,
+      "detail": "34256 unique keys for 34256 questions"
+    },
+    {
+      "name": "no unresolved template tokens or float precision artifacts",
+      "pass": true,
+      "detail": "templates=0, floats=0"
+    },
+    {
+      "name": "daily sets follow schema",
+      "pass": true,
+      "detail": "16 daily files checked"
     },
     {
       "name": "class selection covers 1-12 and Graduation",
@@ -249,7 +264,7 @@
     {
       "name": "[spec] total questions reach 25,000",
       "pass": true,
-      "detail": "34257 questions built"
+      "detail": "34256 questions built"
     },
     {
       "name": "[spec] GK Misc reaches 17,000",

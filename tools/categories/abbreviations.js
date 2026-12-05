@@ -439,12 +439,12 @@
    "id": "abbreviations-00029",
    "question": "What is the full form of FAO?",
    "options": [
-    "World Intellectual Property Organization",
-    "Food and Agriculture Organization",
-    "Central Board of Direct Taxes",
-    "Organisation for Economic Co-operation and Development"
+    "Central Board of Indirect Taxes and Customs",
+    "Micro, Small and Medium Enterprises",
+    "Comptroller and Auditor General",
+    "Food and Agriculture Organization"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "FAO stands for Food and Agriculture Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -454,12 +454,12 @@
    "id": "abbreviations-00030",
    "question": "What is the full form of PMJDY?",
    "options": [
-    "Polar Satellite Launch Vehicle",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Pradhan Mantri Jan Dhan Yojana",
-    "All India Council for Technical Education"
+    "Geosynchronous Satellite Launch Vehicle",
+    "United Nations Children's Fund",
+    "Central Board of Secondary Education",
+    "Pradhan Mantri Jan Dhan Yojana"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "PMJDY stands for Pradhan Mantri Jan Dhan Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -469,10 +469,10 @@
    "id": "abbreviations-00031",
    "question": "What is the full form of FIFA?",
    "options": [
-    "Indian Premier League",
-    "Central Statistics Office",
+    "Bombay Stock Exchange",
+    "Sports Authority of India",
     "Federation Internationale de Football Association",
-    "World Wide Fund for Nature"
+    "Polar Satellite Launch Vehicle"
    ],
    "answer": 2,
    "explanation": "FIFA stands for Federation Internationale de Football Association.",
@@ -484,12 +484,12 @@
    "id": "abbreviations-00032",
    "question": "What is the full form of UPSC?",
    "options": [
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Digital Infrastructure for Knowledge Sharing",
-    "Union Public Service Commission",
-    "National Testing Agency"
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Board of Control for Cricket in India",
+    "National Eligibility cum Entrance Test",
+    "Union Public Service Commission"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "UPSC stands for Union Public Service Commission.",
    "topic": "Abbreviations",
    "level": 2,
@@ -499,12 +499,12 @@
    "id": "abbreviations-00033",
    "question": "What is the full form of G20?",
    "options": [
-    "International Telecommunication Union",
     "Group of Twenty major economies",
-    "Indian Standards Institution",
-    "Indian Financial System Code"
+    "Special Economic Zone",
+    "Foreign Direct Investment",
+    "International Committee of the Red Cross"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "G20 stands for Group of Twenty major economies.",
    "topic": "Abbreviations",
    "level": 2,
@@ -514,12 +514,12 @@
    "id": "abbreviations-00034",
    "question": "What is the full form of PMJAY?",
    "options": [
-    "Border Security Force",
-    "Pradhan Mantri Jan Arogya Yojana",
-    "Subscriber Identity Module",
-    "Indian Institute of Management"
+    "Securities and Exchange Board of India",
+    "Low Earth Orbit",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Pradhan Mantri Jan Arogya Yojana"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "PMJAY stands for Pradhan Mantri Jan Arogya Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -529,10 +529,10 @@
    "id": "abbreviations-00035",
    "question": "What is the full form of IPL?",
    "options": [
-    "Alternating Current",
+    "Pradhan Mantri Gram Sadak Yojana",
     "Global Positioning System",
     "Indian Premier League",
-    "United Nations Development Programme"
+    "National Cadet Corps"
    ],
    "answer": 2,
    "explanation": "IPL stands for Indian Premier League.",
@@ -544,12 +544,12 @@
    "id": "abbreviations-00036",
    "question": "What is the full form of NIA?",
    "options": [
-    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
     "National Investigation Agency",
-    "Food Safety and Standards Authority of India",
-    "Global Positioning System"
+    "Permanent Account Number",
+    "Joint Entrance Examination",
+    "Closed Circuit Television"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "NIA stands for National Investigation Agency.",
    "topic": "Abbreviations",
    "level": 2,
@@ -559,10 +559,10 @@
    "id": "abbreviations-00037",
    "question": "What is the full form of ICMR?",
    "options": [
-    "New Development Bank",
-    "National Company Law Tribunal",
+    "National Aeronautics and Space Administration",
+    "Central Reserve Police Force",
     "Indian Council of Medical Research",
-    "Indian Standards Institution"
+    "Enforcement Directorate"
    ],
    "answer": 2,
    "explanation": "ICMR stands for Indian Council of Medical Research.",
@@ -574,12 +574,12 @@
    "id": "abbreviations-00038",
    "question": "What is the full form of KYC?",
    "options": [
-    "World Health Organization",
+    "Athletics track and field club naming",
+    "Brazil, Russia, India, China and South Africa",
     "Know Your Customer",
-    "Electrocardiogram",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+    "International Civil Aviation Organization"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "KYC stands for Know Your Customer.",
    "topic": "Abbreviations",
    "level": 2,
@@ -589,12 +589,12 @@
    "id": "abbreviations-00039",
    "question": "What is the full form of SAARC?",
    "options": [
-    "Insurance Regulatory and Development Authority of India",
-    "Right to Education",
-    "Research and Analysis Wing",
-    "South Asian Association for Regional Cooperation"
+    "South Asian Association for Regional Cooperation",
+    "Indian Space Research Organisation",
+    "Athletics track and field club naming",
+    "National Testing Agency"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "SAARC stands for South Asian Association for Regional Cooperation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -604,9 +604,9 @@
    "id": "abbreviations-00040",
    "question": "What is the full form of CERN?",
    "options": [
-    "Bombay Stock Exchange",
-    "International Union for Conservation of Nature",
-    "Magnetic Resonance Imaging",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Public Private Partnership",
+    "Geosynchronous Satellite Launch Vehicle",
     "European Organization for Nuclear Research"
    ],
    "answer": 3,
@@ -619,12 +619,12 @@
    "id": "abbreviations-00041",
    "question": "What is the full form of BCCI?",
    "options": [
+    "Digital Infrastructure for Knowledge Sharing",
     "Board of Control for Cricket in India",
     "Food Safety and Standards Authority of India",
-    "Index of Industrial Production",
-    "World Intellectual Property Organization"
+    "Special Economic Zone"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "BCCI stands for Board of Control for Cricket in India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -634,12 +634,12 @@
    "id": "abbreviations-00042",
    "question": "What is the full form of UNESCO?",
    "options": [
-    "Insurance Regulatory and Development Authority of India",
-    "European Space Agency",
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Sashastra Seema Bal"
+    "Public Private Partnership",
+    "Fiscal Responsibility and Budget Management",
+    "Indian Institute of Technology",
+    "United Nations Educational, Scientific and Cultural Organization"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "UNESCO stands for United Nations Educational, Scientific and Cultural Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -649,12 +649,12 @@
    "id": "abbreviations-00043",
    "question": "What is the full form of MSP?",
    "options": [
-    "Indian Financial System Code",
-    "Unmanned Aerial Vehicle",
-    "Bureau of Indian Standards",
-    "Minimum Support Price"
+    "Brazil, Russia, India, China and South Africa",
+    "Minimum Support Price",
+    "Closed Circuit Television",
+    "Food Corporation of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "MSP stands for Minimum Support Price.",
    "topic": "Abbreviations",
    "level": 2,
@@ -664,12 +664,12 @@
    "id": "abbreviations-00044",
    "question": "What is the full form of ICAO?",
    "options": [
-    "International Civil Aviation Organization",
-    "National Company Law Tribunal",
-    "United Nations High Commissioner for Refugees",
-    "Central Board of Secondary Education"
+    "Gross Domestic Product",
+    "Bhabha Atomic Research Centre",
+    "Group of Twenty major economies",
+    "International Civil Aviation Organization"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "ICAO stands for International Civil Aviation Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -679,12 +679,12 @@
    "id": "abbreviations-00045",
    "question": "What is the full form of WWF?",
    "options": [
-    "Ribonucleic Acid",
-    "Micro, Small and Medium Enterprises",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "World Wide Fund for Nature"
+    "Shanghai Cooperation Organisation",
+    "International Court of Justice",
+    "World Wide Fund for Nature",
+    "International Monetary Fund"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "WWF stands for World Wide Fund for Nature.",
    "topic": "Abbreviations",
    "level": 2,
@@ -694,12 +694,12 @@
    "id": "abbreviations-00046",
    "question": "What is the full form of GSLV?",
    "options": [
-    "Non Performing Asset",
+    "Personal Identification Number",
+    "United Nations Educational, Scientific and Cultural Organization",
     "Geosynchronous Satellite Launch Vehicle",
-    "Goods and Services Tax",
-    "International Union for Conservation of Nature"
+    "European Organization for Nuclear Research"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "GSLV stands for Geosynchronous Satellite Launch Vehicle.",
    "topic": "Abbreviations",
    "level": 2,
@@ -709,12 +709,12 @@
    "id": "abbreviations-00047",
    "question": "What is the full form of IUCN?",
    "options": [
-    "World Anti-Doping Agency",
     "International Union for Conservation of Nature",
-    "Permanent Account Number",
-    "Minimum Support Price"
+    "United Nations Educational, Scientific and Cultural Organization",
+    "World Health Organization",
+    "Food Corporation of India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "IUCN stands for International Union for Conservation of Nature.",
    "topic": "Abbreviations",
    "level": 2,
@@ -724,12 +724,12 @@
    "id": "abbreviations-00048",
    "question": "What is the full form of PIN?",
    "options": [
-    "Permanent Account Number",
+    "International Court of Justice",
+    "Joint Entrance Examination",
     "Personal Identification Number",
-    "United Nations Development Programme",
-    "Indian Space Research Organisation"
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "PIN stands for Personal Identification Number.",
    "topic": "Abbreviations",
    "level": 2,
@@ -739,12 +739,12 @@
    "id": "abbreviations-00049",
    "question": "What is the full form of SBI?",
    "options": [
-    "Central Statistics Office",
-    "International Telecommunication Union",
+    "Insolvency and Bankruptcy Code",
     "State Bank of India",
-    "Navigation with Indian Constellation"
+    "World Health Organization",
+    "World Anti-Doping Agency"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "SBI stands for State Bank of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -754,12 +754,12 @@
    "id": "abbreviations-00050",
    "question": "What is the full form of ADB?",
    "options": [
-    "Deoxyribonucleic Acid",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Pradhan Mantri Jan Arogya Yojana",
     "Asian Development Bank",
-    "Association of Mutual Funds in India",
-    "Indian Space Research Organisation"
+    "Special Economic Zone"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "ADB stands for Asian Development Bank.",
    "topic": "Abbreviations",
    "level": 2,
@@ -769,12 +769,12 @@
    "id": "abbreviations-00051",
    "question": "What is the full form of PMUY?",
    "options": [
-    "Association of South East Asian Nations",
+    "Union Public Service Commission",
+    "Intelligence Bureau",
     "Pradhan Mantri Ujjwala Yojana",
-    "Board of Control for Cricket in India",
-    "World Intellectual Property Organization"
+    "Staff Selection Commission"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "PMUY stands for Pradhan Mantri Ujjwala Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -784,12 +784,12 @@
    "id": "abbreviations-00052",
    "question": "What is the full form of NITI?",
    "options": [
-    "Atal Pension Yojana",
+    "Corporate Social Responsibility",
+    "Foreign Portfolio Investment",
     "National Institution for Transforming India",
-    "National Aeronautics and Space Administration",
-    "Computed Tomography"
+    "Study Webs of Active Learning for Young Aspiring Minds"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "NITI stands for National Institution for Transforming India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -799,12 +799,12 @@
    "id": "abbreviations-00053",
    "question": "What is the full form of ITU?",
    "options": [
-    "Krishi Vigyan Kendra",
-    "International Maritime Organization",
-    "International Telecommunication Union",
-    "Indian Institute of Technology"
+    "Organisation for Economic Co-operation and Development",
+    "Navigation with Indian Constellation",
+    "International Committee of the Red Cross",
+    "International Telecommunication Union"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "ITU stands for International Telecommunication Union.",
    "topic": "Abbreviations",
    "level": 2,
@@ -814,12 +814,12 @@
    "id": "abbreviations-00054",
    "question": "What is the full form of UGC?",
    "options": [
+    "Wholesale Price Index",
     "University Grants Commission",
-    "Organisation for Economic Co-operation and Development",
-    "Net National Product",
-    "Brazil, Russia, India, China and South Africa"
+    "Foreign Direct Investment",
+    "National Institute of Technology"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "UGC stands for University Grants Commission.",
    "topic": "Abbreviations",
    "level": 2,
@@ -829,12 +829,12 @@
    "id": "abbreviations-00055",
    "question": "What is the full form of AICTE?",
    "options": [
+    "Non Performing Asset",
+    "Central Board of Indirect Taxes and Customs",
     "All India Council for Technical Education",
-    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "International Labour Organization",
-    "Pradhan Mantri Jan Arogya Yojana"
+    "Electrocardiogram"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "AICTE stands for All India Council for Technical Education.",
    "topic": "Abbreviations",
    "level": 2,
@@ -844,12 +844,12 @@
    "id": "abbreviations-00056",
    "question": "What is the full form of BSE?",
    "options": [
-    "Indian Council of Agricultural Research",
-    "Punjab National Bank",
-    "Bombay Stock Exchange",
-    "Bhabha Atomic Research Centre"
+    "Foreign Portfolio Investment",
+    "Digital Infrastructure for Knowledge Sharing",
+    "Council of Scientific and Industrial Research",
+    "Bombay Stock Exchange"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "BSE stands for Bombay Stock Exchange.",
    "topic": "Abbreviations",
    "level": 2,
@@ -859,12 +859,12 @@
    "id": "abbreviations-00057",
    "question": "What is the full form of NPS?",
    "options": [
-    "Small Industries Development Bank of India",
-    "International Organization for Standardization",
+    "National Council of Educational Research and Training",
     "National Pension System",
-    "Light Emitting Diode"
+    "Brazil, Russia, India, China and South Africa",
+    "Central Vigilance Commission"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "NPS stands for National Pension System.",
    "topic": "Abbreviations",
    "level": 2,
@@ -874,12 +874,12 @@
    "id": "abbreviations-00058",
    "question": "What is the full form of NIT?",
    "options": [
-    "Light Emitting Diode",
     "National Institute of Technology",
-    "Liquid Crystal Display",
-    "Wholesale Price Index"
+    "Jan Dhan, Aadhaar and Mobile",
+    "Common Law Admission Test",
+    "World Meteorological Organization"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "NIT stands for National Institute of Technology.",
    "topic": "Abbreviations",
    "level": 2,
@@ -889,12 +889,12 @@
    "id": "abbreviations-00059",
    "question": "What is the full form of RNA?",
    "options": [
-    "Tuberculosis",
-    "Railway Recruitment Board",
-    "University Grants Commission",
-    "Ribonucleic Acid"
+    "Foreign Direct Investment",
+    "Ribonucleic Acid",
+    "National Institute of Technology",
+    "World Intellectual Property Organization"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "RNA stands for Ribonucleic Acid.",
    "topic": "Abbreviations",
    "level": 2,
@@ -904,12 +904,12 @@
    "id": "abbreviations-00060",
    "question": "What is the full form of NDB?",
    "options": [
-    "Punjab National Bank",
-    "New Development Bank",
-    "Permanent Account Number",
-    "Commission for Agricultural Costs and Prices"
+    "Central Statistics Office",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "North Atlantic Treaty Organization",
+    "New Development Bank"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "NDB stands for New Development Bank.",
    "topic": "Abbreviations",
    "level": 2,
@@ -919,10 +919,10 @@
    "id": "abbreviations-00061",
    "question": "What is the full form of CBI?",
    "options": [
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Geosynchronous Satellite Launch Vehicle",
+    "International Hockey Federation",
+    "Atal Pension Yojana",
     "Central Bureau of Investigation",
-    "World Trade Organization"
+    "Direct Benefit Transfer"
    ],
    "answer": 2,
    "explanation": "CBI stands for Central Bureau of Investigation.",
@@ -934,12 +934,12 @@
    "id": "abbreviations-00062",
    "question": "What is the full form of NSS?",
    "options": [
-    "Reserve Bank of India",
-    "National Service Scheme",
-    "International Monetary Fund",
-    "International Space Station"
+    "Public Distribution System",
+    "Initial Public Offering",
+    "Securities and Exchange Board of India",
+    "National Service Scheme"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "NSS stands for National Service Scheme.",
    "topic": "Abbreviations",
    "level": 2,
@@ -949,12 +949,12 @@
    "id": "abbreviations-00063",
    "question": "What is the full form of ICJ?",
    "options": [
-    "Low Earth Orbit",
-    "Medecins Sans Frontieres",
-    "Central Teacher Eligibility Test",
-    "International Court of Justice"
+    "International Court of Justice",
+    "Reserve Bank of India",
+    "World Intellectual Property Organization",
+    "Net National Product"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "ICJ stands for International Court of Justice.",
    "topic": "Abbreviations",
    "level": 2,
@@ -964,10 +964,10 @@
    "id": "abbreviations-00064",
    "question": "What is the full form of CSIR?",
    "options": [
-    "Liquid Crystal Display",
+    "Indian Premier League",
     "Council of Scientific and Industrial Research",
-    "Gross Domestic Product",
-    "Securities and Exchange Board of India"
+    "World Meteorological Organization",
+    "Net National Product"
    ],
    "answer": 1,
    "explanation": "CSIR stands for Council of Scientific and Industrial Research.",
@@ -979,12 +979,12 @@
    "id": "abbreviations-00065",
    "question": "What is the full form of ICAR?",
    "options": [
-    "Gross Domestic Product",
     "Indian Council of Agricultural Research",
-    "Global Positioning System",
-    "International Labour Organization"
+    "Reserve Bank of India",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Permanent Account Number"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ICAR stands for Indian Council of Agricultural Research.",
    "topic": "Abbreviations",
    "level": 2,
@@ -994,9 +994,9 @@
    "id": "abbreviations-00066",
    "question": "What is the full form of RTGS?",
    "options": [
-    "Jan Dhan, Aadhaar and Mobile",
-    "Magnetic Resonance Imaging",
-    "Atal Pension Yojana",
+    "Non Performing Asset",
+    "Universal Postal Union",
+    "National Institute of Technology",
     "Real Time Gross Settlement"
    ],
    "answer": 3,
@@ -1009,12 +1009,12 @@
    "id": "abbreviations-00067",
    "question": "What is the full form of NPA?",
    "options": [
-    "Fiscal Responsibility and Budget Management",
-    "Unique Identification Authority of India",
-    "Non Performing Asset",
-    "Pradhan Mantri Fasal Bima Yojana"
+    "World Health Organization",
+    "National Institute of Technology",
+    "Adenosine Triphosphate",
+    "Non Performing Asset"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "NPA stands for Non Performing Asset.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1024,10 +1024,10 @@
    "id": "abbreviations-00068",
    "question": "What is the full form of IPO?",
    "options": [
-    "Micro, Small and Medium Enterprises",
+    "International Securities Identification Number",
     "Initial Public Offering",
-    "Central Board of Indirect Taxes and Customs",
-    "World Meteorological Organization"
+    "Gross National Product",
+    "World Trade Organization"
    ],
    "answer": 1,
    "explanation": "IPO stands for Initial Public Offering.",
@@ -1039,10 +1039,10 @@
    "id": "abbreviations-00069",
    "question": "What is the full form of ASEAN?",
    "options": [
-    "National Defence Academy",
-    "Insurance Regulatory and Development Authority of India",
+    "Consumer Price Index",
+    "Sports Authority of India",
     "Association of South East Asian Nations",
-    "International Olympic Committee"
+    "Food Corporation of India"
    ],
    "answer": 2,
    "explanation": "ASEAN stands for Association of South East Asian Nations.",
@@ -1054,12 +1054,12 @@
    "id": "abbreviations-00070",
    "question": "What is the full form of ESI?",
    "options": [
+    "Study Webs of Active Learning for Young Aspiring Minds",
     "Employees' State Insurance",
-    "International Committee of the Red Cross",
-    "Closed Circuit Television",
-    "Central Reserve Police Force"
+    "Net Asset Value",
+    "Immediate Payment Service"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "ESI stands for Employees' State Insurance.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1069,12 +1069,12 @@
    "id": "abbreviations-00071",
    "question": "What is the full form of ED?",
    "options": [
-    "Special Economic Zone",
     "Enforcement Directorate",
-    "National Eligibility Test",
-    "National Stock Exchange"
+    "Indian Council of Medical Research",
+    "Central Reserve Police Force",
+    "National Aeronautics and Space Administration"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ED stands for Enforcement Directorate.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1084,12 +1084,12 @@
    "id": "abbreviations-00072",
    "question": "What is the full form of WTO?",
    "options": [
-    "Association of South East Asian Nations",
-    "Indian Institute of Management",
+    "Unique Identification Authority of India",
     "World Trade Organization",
-    "International Telecommunication Union"
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Central Reserve Police Force"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "WTO stands for World Trade Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1099,12 +1099,12 @@
    "id": "abbreviations-00073",
    "question": "What is the full form of SARFAESI?",
    "options": [
-    "National Education Policy",
-    "Border Security Force",
     "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "Asian Development Bank"
+    "National Aeronautics and Space Administration",
+    "Unmanned Aerial Vehicle",
+    "National Company Law Tribunal"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "SARFAESI stands for Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1114,12 +1114,12 @@
    "id": "abbreviations-00074",
    "question": "What is the full form of SSC?",
    "options": [
+    "International Labour Organization",
+    "Non Performing Asset",
     "Staff Selection Commission",
-    "Union Public Service Commission",
-    "World Wide Fund for Nature",
-    "Electrocardiogram"
+    "Pradhan Mantri Gram Sadak Yojana"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "SSC stands for Staff Selection Commission.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1130,9 +1130,9 @@
    "question": "What is the full form of NPCI?",
    "options": [
     "National Payments Corporation of India",
-    "Out Patient Department",
-    "Indo-Tibetan Border Police",
-    "Athletics track and field club naming"
+    "Food Corporation of India",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "All India Council for Technical Education"
    ],
    "answer": 0,
    "explanation": "NPCI stands for National Payments Corporation of India.",
@@ -1144,12 +1144,12 @@
    "id": "abbreviations-00076",
    "question": "What is the full form of WHO?",
    "options": [
-    "World Health Organization",
-    "Human Immunodeficiency Virus",
-    "Common Law Admission Test",
-    "National Pension System"
+    "Central Board of Indirect Taxes and Customs",
+    "National Institute of Technology",
+    "Medecins Sans Frontieres",
+    "World Health Organization"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "WHO stands for World Health Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1159,12 +1159,12 @@
    "id": "abbreviations-00077",
    "question": "What is the full form of PMFBY?",
    "options": [
-    "National Payments Corporation of India",
-    "Gross Domestic Product",
-    "Pradhan Mantri Fasal Bima Yojana",
-    "Computed Tomography"
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Real Time Gross Settlement",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Pradhan Mantri Fasal Bima Yojana"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "PMFBY stands for Pradhan Mantri Fasal Bima Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1175,9 +1175,9 @@
    "question": "What is the full form of SSB?",
    "options": [
     "Sashastra Seema Bal",
-    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "Know Your Customer",
-    "Adenosine Triphosphate"
+    "Defence Research and Development Organisation",
+    "Central Bureau of Investigation",
+    "Border Security Force"
    ],
    "answer": 0,
    "explanation": "SSB stands for Sashastra Seema Bal.",
@@ -1189,12 +1189,12 @@
    "id": "abbreviations-00079",
    "question": "What is the full form of GPS?",
    "options": [
-    "Central Industrial Security Force",
-    "National Institution for Transforming India",
-    "Small Industries Development Bank of India",
-    "Global Positioning System"
+    "International Hockey Federation",
+    "Global Positioning System",
+    "Research and Analysis Wing",
+    "National Pension System"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "GPS stands for Global Positioning System.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1204,12 +1204,12 @@
    "id": "abbreviations-00080",
    "question": "What is the full form of CTET?",
    "options": [
+    "National Payments Corporation of India",
     "Central Teacher Eligibility Test",
-    "International Maritime Organization",
-    "Acquired Immune Deficiency Syndrome",
-    "Joint Entrance Examination"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Indian Institute of Technology"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "CTET stands for Central Teacher Eligibility Test.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1219,12 +1219,12 @@
    "id": "abbreviations-00081",
    "question": "What is the full form of CRPF?",
    "options": [
-    "National Testing Agency",
-    "United Nations Environment Programme",
+    "Indo-Tibetan Border Police",
     "Central Reserve Police Force",
-    "Foreign Direct Investment"
+    "Brazil, Russia, India, China and South Africa",
+    "South Asian Association for Regional Cooperation"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "CRPF stands for Central Reserve Police Force.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1234,12 +1234,12 @@
    "id": "abbreviations-00082",
    "question": "What is the full form of CSR?",
    "options": [
-    "Systeme International d'Unites",
-    "Corporate Social Responsibility",
-    "Defence Research and Development Organisation",
-    "Non Performing Asset"
+    "National Stock Exchange",
+    "International Labour Organization",
+    "Indian Council of Agricultural Research",
+    "Corporate Social Responsibility"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "CSR stands for Corporate Social Responsibility.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1249,12 +1249,12 @@
    "id": "abbreviations-00083",
    "question": "What is the full form of MSME?",
    "options": [
-    "Food Corporation of India",
-    "Food and Agriculture Organization",
-    "Micro, Small and Medium Enterprises",
-    "Computed Tomography"
+    "Airborne Warning and Control System",
+    "Krishi Vigyan Kendra",
+    "Unified Payments Interface",
+    "Micro, Small and Medium Enterprises"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "MSME stands for Micro, Small and Medium Enterprises.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1264,12 +1264,12 @@
    "id": "abbreviations-00084",
    "question": "What is the full form of IAEA?",
    "options": [
-    "Punjab National Bank",
     "International Atomic Energy Agency",
-    "Study Webs of Active Learning for Young Aspiring Minds",
-    "Airborne Warning and Control System"
+    "Railway Recruitment Board",
+    "Electromotive Force",
+    "National Council of Educational Research and Training"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "IAEA stands for International Atomic Energy Agency.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1279,12 +1279,12 @@
    "id": "abbreviations-00085",
    "question": "What is the full form of UPI?",
    "options": [
-    "Navigation with Indian Constellation",
-    "Foreign Portfolio Investment",
     "Unified Payments Interface",
-    "World Health Organization"
+    "Asian Development Bank",
+    "Securities and Exchange Board of India",
+    "Fiscal Responsibility and Budget Management"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "UPI stands for Unified Payments Interface.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1294,9 +1294,9 @@
    "id": "abbreviations-00086",
    "question": "What is the full form of IOC?",
    "options": [
-    "Direct Benefit Transfer",
-    "Corporate Social Responsibility",
-    "Electromotive Force",
+    "Bhabha Atomic Research Centre",
+    "Federation Internationale de Football Association",
+    "Central Reserve Police Force",
     "International Olympic Committee"
    ],
    "answer": 3,
@@ -1309,12 +1309,12 @@
    "id": "abbreviations-00087",
    "question": "What is the full form of SCO?",
    "options": [
-    "Union Public Service Commission",
-    "Initial Public Offering",
-    "Staff Selection Commission",
-    "Shanghai Cooperation Organisation"
+    "National Eligibility cum Entrance Test",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Shanghai Cooperation Organisation",
+    "Staff Selection Commission"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "SCO stands for Shanghai Cooperation Organisation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1324,12 +1324,12 @@
    "id": "abbreviations-00088",
    "question": "What is the full form of LEO?",
    "options": [
+    "Insurance Regulatory and Development Authority of India",
+    "Central Industrial Security Force",
     "Low Earth Orbit",
-    "State Bank of India",
-    "Food Corporation of India",
-    "Bureau of Indian Standards"
+    "Employees' State Insurance"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "LEO stands for Low Earth Orbit.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1339,12 +1339,12 @@
    "id": "abbreviations-00089",
    "question": "What is the full form of IIP?",
    "options": [
+    "Electrocardiogram",
+    "Gross National Product",
     "Index of Industrial Production",
-    "Employees' State Insurance",
-    "Atal Pension Yojana",
-    "National Institute of Technology"
+    "Asian Infrastructure Investment Bank"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "IIP stands for Index of Industrial Production.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1354,12 +1354,12 @@
    "id": "abbreviations-00090",
    "question": "What is the full form of NAV?",
    "options": [
+    "Athletics track and field club naming",
+    "International Organization for Standardization",
     "Net Asset Value",
-    "National Investigation Agency",
-    "Staff Selection Commission",
-    "Electromotive Force"
+    "Food Safety and Standards Authority of India"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "NAV stands for Net Asset Value.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1369,12 +1369,12 @@
    "id": "abbreviations-00091",
    "question": "What is the full form of DRDO?",
    "options": [
-    "Central Reserve Police Force",
-    "International Securities Identification Number",
-    "Indian Institute of Technology",
-    "Defence Research and Development Organisation"
+    "Central Statistics Office",
+    "Systeme International d'Unites",
+    "Defence Research and Development Organisation",
+    "International Monetary Fund"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "DRDO stands for Defence Research and Development Organisation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1384,10 +1384,10 @@
    "id": "abbreviations-00092",
    "question": "What is the full form of UIDAI?",
    "options": [
-    "United Nations Children's Fund",
-    "Electromotive Force",
+    "National Education Policy",
+    "Unified Payments Interface",
     "Unique Identification Authority of India",
-    "Staff Selection Commission"
+    "Liquid Crystal Display"
    ],
    "answer": 2,
    "explanation": "UIDAI stands for Unique Identification Authority of India.",
@@ -1399,12 +1399,12 @@
    "id": "abbreviations-00093",
    "question": "What is the full form of CBIC?",
    "options": [
-    "Light Emitting Diode",
-    "Oral Rehydration Solution",
-    "All India Council for Technical Education",
-    "Central Board of Indirect Taxes and Customs"
+    "National Security Guard",
+    "Central Board of Indirect Taxes and Customs",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "Sashastra Seema Bal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "CBIC stands for Central Board of Indirect Taxes and Customs.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1414,12 +1414,12 @@
    "id": "abbreviations-00094",
    "question": "What is the full form of OPD?",
    "options": [
-    "World Wide Fund for Nature",
-    "Out Patient Department",
-    "World Health Organization",
-    "Bombay Stock Exchange"
+    "University Grants Commission",
+    "Unified Payments Interface",
+    "Geosynchronous Satellite Launch Vehicle",
+    "Out Patient Department"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "OPD stands for Out Patient Department.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1427,15 +1427,15 @@
   },
   {
    "id": "abbreviations-00095",
-   "question": "What is the full form of RRB?",
+   "question": "What is the full form of RRB (Banking)?",
    "options": [
-    "Union Public Service Commission",
-    "Competition Commission of India",
+    "World Meteorological Organization",
     "Regional Rural Bank",
-    "Organization of the Petroleum Exporting Countries"
+    "Shanghai Cooperation Organisation",
+    "United Nations Environment Programme"
    ],
-   "answer": 2,
-   "explanation": "RRB stands for Regional Rural Bank.",
+   "answer": 1,
+   "explanation": "RRB (Banking) stands for Regional Rural Bank.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
@@ -1444,12 +1444,12 @@
    "id": "abbreviations-00096",
    "question": "What is the full form of LED?",
    "options": [
-    "Railway Recruitment Board",
-    "Universal Postal Union",
-    "National Payments Corporation of India",
-    "Light Emitting Diode"
+    "Light Emitting Diode",
+    "Special Economic Zone",
+    "University Grants Commission",
+    "National Defence Academy"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "LED stands for Light Emitting Diode.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1459,12 +1459,12 @@
    "id": "abbreviations-00097",
    "question": "What is the full form of ISIN?",
    "options": [
-    "Non Performing Asset",
-    "Fiscal Responsibility and Budget Management",
-    "Food Corporation of India",
-    "International Securities Identification Number"
+    "Telecom Regulatory Authority of India",
+    "Automated Teller Machine",
+    "International Securities Identification Number",
+    "Special Economic Zone"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "ISIN stands for International Securities Identification Number.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1474,12 +1474,12 @@
    "id": "abbreviations-00098",
    "question": "What is the full form of FPI?",
    "options": [
+    "National Stock Exchange",
+    "Fiscal Responsibility and Budget Management",
     "Foreign Portfolio Investment",
-    "Immediate Payment Service",
-    "International Union for Conservation of Nature",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme"
+    "Direct Current"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "FPI stands for Foreign Portfolio Investment.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1489,12 +1489,12 @@
    "id": "abbreviations-00099",
    "question": "What is the full form of NavIC?",
    "options": [
-    "Light Emitting Diode",
     "Navigation with Indian Constellation",
-    "Indian Premier League",
-    "National Company Law Tribunal"
+    "National Investigation Agency",
+    "National Human Rights Commission",
+    "International Labour Organization"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "NavIC stands for Navigation with Indian Constellation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1504,9 +1504,9 @@
    "id": "abbreviations-00100",
    "question": "What is the full form of MRI?",
    "options": [
-    "Tuberculosis",
-    "Bombay Stock Exchange",
-    "New Development Bank",
+    "National Human Rights Commission",
+    "Net National Product",
+    "Small Industries Development Bank of India",
     "Magnetic Resonance Imaging"
    ],
    "answer": 3,
@@ -1519,10 +1519,10 @@
    "id": "abbreviations-00101",
    "question": "What is the full form of SWAYAM?",
    "options": [
-    "Pradhan Mantri Jan Arogya Yojana",
-    "Food Safety and Standards Authority of India",
+    "Bhabha Atomic Research Centre",
+    "United Nations Educational, Scientific and Cultural Organization",
     "Study Webs of Active Learning for Young Aspiring Minds",
-    "Alternating Current"
+    "Defence Research and Development Organisation"
    ],
    "answer": 2,
    "explanation": "SWAYAM stands for Study Webs of Active Learning for Young Aspiring Minds.",
@@ -1534,12 +1534,12 @@
    "id": "abbreviations-00102",
    "question": "What is the full form of NET?",
    "options": [
+    "Central Board of Indirect Taxes and Customs",
+    "National Institution for Transforming India",
     "National Eligibility Test",
-    "Atal Pension Yojana",
-    "Study Webs of Active Learning for Young Aspiring Minds",
-    "Magnetic Resonance Imaging"
+    "International Olympic Committee"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "NET stands for National Eligibility Test.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1549,12 +1549,12 @@
    "id": "abbreviations-00103",
    "question": "What is the full form of PPP?",
    "options": [
-    "United Nations Children's Fund",
     "Public Private Partnership",
-    "Pradhan Mantri Jan Arogya Yojana",
-    "International Space Station"
+    "Tax Deducted at Source",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Consumer Price Index"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "PPP stands for Public Private Partnership.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1564,12 +1564,12 @@
    "id": "abbreviations-00104",
    "question": "What is the full form of NEET?",
    "options": [
-    "Direct Current",
-    "National Education Policy",
-    "National Eligibility cum Entrance Test",
-    "Defence Research and Development Organisation"
+    "International Hockey Federation",
+    "Punjab National Bank",
+    "Public Private Partnership",
+    "National Eligibility cum Entrance Test"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "NEET stands for National Eligibility cum Entrance Test.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1580,9 +1580,9 @@
    "question": "What is the full form of CT?",
    "options": [
     "Computed Tomography",
-    "Intensive Care Unit",
-    "Minimum Support Price",
-    "Union Public Service Commission"
+    "International Union for Conservation of Nature",
+    "National Electronic Funds Transfer",
+    "Association of Mutual Funds in India"
    ],
    "answer": 0,
    "explanation": "CT stands for Computed Tomography.",
@@ -1594,12 +1594,12 @@
    "id": "abbreviations-00106",
    "question": "What is the full form of UNDP?",
    "options": [
-    "National Pension System",
-    "Wholesale Price Index",
-    "United Nations Development Programme",
-    "Asian Development Bank"
+    "Goods and Services Tax",
+    "Food Safety and Standards Authority of India",
+    "Pradhan Mantri Ujjwala Yojana",
+    "United Nations Development Programme"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "UNDP stands for United Nations Development Programme.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1610,9 +1610,9 @@
    "question": "What is the full form of NCLT?",
    "options": [
     "National Company Law Tribunal",
+    "National Council of Educational Research and Training",
     "Insurance Regulatory and Development Authority of India",
-    "Fiscal Responsibility and Budget Management",
-    "Pension Fund Regulatory and Development Authority"
+    "Intelligence Bureau"
    ],
    "answer": 0,
    "explanation": "NCLT stands for National Company Law Tribunal.",
@@ -1625,9 +1625,9 @@
    "question": "What is the full form of GST?",
    "options": [
     "Goods and Services Tax",
-    "Consumer Price Index",
-    "Bureau of Indian Standards",
-    "Organisation for Economic Co-operation and Development"
+    "International Court of Justice",
+    "National Eligibility cum Entrance Test",
+    "Association of Mutual Funds in India"
    ],
    "answer": 0,
    "explanation": "GST stands for Goods and Services Tax.",
@@ -1639,10 +1639,10 @@
    "id": "abbreviations-00109",
    "question": "What is the full form of IMA?",
    "options": [
-    "Fiscal Responsibility and Budget Management",
+    "National Security Guard",
     "Indian Military Academy",
-    "Consumer Price Index",
-    "Indian Standards Institution"
+    "Dematerialised account for shares",
+    "National Council of Educational Research and Training"
    ],
    "answer": 1,
    "explanation": "IMA stands for Indian Military Academy.",
@@ -1654,12 +1654,12 @@
    "id": "abbreviations-00110",
    "question": "What is the full form of ISO?",
    "options": [
-    "North Atlantic Treaty Organization",
     "International Organization for Standardization",
-    "Permanent Account Number",
-    "National Testing Agency"
+    "Bhabha Atomic Research Centre",
+    "Dematerialised account for shares",
+    "International Labour Organization"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ISO stands for International Organization for Standardization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1669,12 +1669,12 @@
    "id": "abbreviations-00111",
    "question": "What is the full form of ISI?",
    "options": [
+    "National Service Scheme",
+    "Brahmaputra Moscow missile",
     "Indian Standards Institution",
-    "International Hockey Federation",
-    "Out Patient Department",
-    "Bureau of Indian Standards"
+    "Employee Stock Option Plan"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "ISI stands for Indian Standards Institution.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1684,12 +1684,12 @@
    "id": "abbreviations-00112",
    "question": "What is the full form of BrahMos?",
    "options": [
-    "Digital Infrastructure for Knowledge Sharing",
-    "Brahmaputra Moscow missile",
-    "Sashastra Seema Bal",
-    "Oral Rehydration Solution"
+    "Medecins Sans Frontieres",
+    "Council of Scientific and Industrial Research",
+    "Human Immunodeficiency Virus",
+    "Brahmaputra Moscow missile"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "BrahMos stands for Brahmaputra Moscow missile.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1699,12 +1699,12 @@
    "id": "abbreviations-00113",
    "question": "What is the full form of FRBM?",
    "options": [
-    "Fiscal Responsibility and Budget Management",
-    "National Payments Corporation of India",
-    "National Human Rights Commission",
-    "Joint Entrance Examination"
+    "Food and Agriculture Organization",
+    "University Grants Commission",
+    "Sashastra Seema Bal",
+    "Fiscal Responsibility and Budget Management"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "FRBM stands for Fiscal Responsibility and Budget Management.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1714,12 +1714,12 @@
    "id": "abbreviations-00114",
    "question": "What is the full form of NABARD?",
    "options": [
-    "International Organization for Standardization",
-    "Tuberculosis",
     "National Bank for Agriculture and Rural Development",
-    "Central Board of Secondary Education"
+    "World Trade Organization",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Central Vigilance Commission"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "NABARD stands for National Bank for Agriculture and Rural Development.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1729,12 +1729,12 @@
    "id": "abbreviations-00115",
    "question": "What is the full form of NNP?",
    "options": [
-    "Food Safety and Standards Authority of India",
-    "Automated Teller Machine",
-    "Point of Sale",
-    "Net National Product"
+    "Net National Product",
+    "Federation Internationale de Football Association",
+    "One Time Password",
+    "Punjab National Bank"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "NNP stands for Net National Product.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1744,10 +1744,10 @@
    "id": "abbreviations-00116",
    "question": "What is the full form of PNB?",
    "options": [
-    "National Electronic Funds Transfer",
-    "Public Private Partnership",
+    "Border Security Force",
+    "National Stock Exchange",
     "Punjab National Bank",
-    "Wholesale Price Index"
+    "Unique Identification Authority of India"
    ],
    "answer": 2,
    "explanation": "PNB stands for Punjab National Bank.",
@@ -1759,10 +1759,10 @@
    "id": "abbreviations-00117",
    "question": "What is the full form of IBC?",
    "options": [
-    "World Meteorological Organization",
+    "Pradhan Mantri Gram Sadak Yojana",
     "Insolvency and Bankruptcy Code",
-    "International Monetary Fund",
-    "International Court of Justice"
+    "National Pension System",
+    "International Olympic Committee"
    ],
    "answer": 1,
    "explanation": "IBC stands for Insolvency and Bankruptcy Code.",
@@ -1774,10 +1774,10 @@
    "id": "abbreviations-00118",
    "question": "What is the full form of LVM3?",
    "options": [
-    "North Atlantic Treaty Organization",
+    "Punjab National Bank",
     "Launch Vehicle Mark 3",
-    "United Nations Educational, Scientific and Cultural Organization",
-    "National Stock Exchange"
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "International Union for Conservation of Nature"
    ],
    "answer": 1,
    "explanation": "LVM3 stands for Launch Vehicle Mark 3.",
@@ -1789,12 +1789,12 @@
    "id": "abbreviations-00119",
    "question": "What is the full form of NDA?",
    "options": [
-    "International Cricket Council",
     "National Defence Academy",
-    "Geostationary Earth Orbit",
-    "Acquired Immune Deficiency Syndrome"
+    "Central Statistics Office",
+    "Indian Financial System Code",
+    "Light Emitting Diode"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "NDA stands for National Defence Academy.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1804,12 +1804,12 @@
    "id": "abbreviations-00120",
    "question": "What is the full form of UNEP?",
    "options": [
-    "International Organization for Standardization",
-    "United Nations Environment Programme",
-    "Athletics track and field club naming",
-    "Bureau of Indian Standards"
+    "Central Board of Indirect Taxes and Customs",
+    "World Anti-Doping Agency",
+    "International Labour Organization",
+    "United Nations Environment Programme"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "UNEP stands for United Nations Environment Programme.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1820,11 +1820,11 @@
    "question": "What is the full form of NSE?",
    "options": [
     "International Atomic Energy Agency",
-    "Magnetic Resonance Imaging",
     "National Stock Exchange",
-    "Punjab National Bank"
+    "International Civil Aviation Organization",
+    "Acquired Immune Deficiency Syndrome"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "NSE stands for National Stock Exchange.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1834,9 +1834,9 @@
    "id": "abbreviations-00122",
    "question": "What is the full form of GNP?",
    "options": [
-    "Gross Domestic Product",
-    "Pension Fund Regulatory and Development Authority",
-    "National Pension System",
+    "Central Board of Direct Taxes",
+    "Central Reserve Police Force",
+    "World Anti-Doping Agency",
     "Gross National Product"
    ],
    "answer": 3,
@@ -1849,12 +1849,12 @@
    "id": "abbreviations-00123",
    "question": "What is the full form of ISS?",
    "options": [
-    "Deoxyribonucleic Acid",
+    "Association of Mutual Funds in India",
+    "Net National Product",
     "International Space Station",
-    "Launch Vehicle Mark 3",
-    "Reserve Bank of India"
+    "European Organization for Nuclear Research"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "ISS stands for International Space Station.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1864,12 +1864,12 @@
    "id": "abbreviations-00124",
    "question": "What is the full form of NHRC?",
    "options": [
-    "National Institute of Technology",
-    "National Human Rights Commission",
-    "National Institution for Transforming India",
-    "Computed Tomography"
+    "Research and Analysis Wing",
+    "Ribonucleic Acid",
+    "Commission for Agricultural Costs and Prices",
+    "National Human Rights Commission"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "NHRC stands for National Human Rights Commission.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1879,12 +1879,12 @@
    "id": "abbreviations-00125",
    "question": "What is the full form of CSO?",
    "options": [
-    "United Nations Environment Programme",
-    "Employees' State Insurance",
-    "Central Statistics Office",
-    "Public Private Partnership"
+    "Systeme International d'Unites",
+    "Central Teacher Eligibility Test",
+    "Bhabha Atomic Research Centre",
+    "Central Statistics Office"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "CSO stands for Central Statistics Office.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1894,12 +1894,12 @@
    "id": "abbreviations-00126",
    "question": "What is the full form of FIH?",
    "options": [
-    "Low Earth Orbit",
-    "Council of Scientific and Industrial Research",
-    "United Nations Development Programme",
-    "International Hockey Federation"
+    "International Labour Organization",
+    "International Hockey Federation",
+    "Launch Vehicle Mark 3",
+    "National Company Law Tribunal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "FIH stands for International Hockey Federation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1909,12 +1909,12 @@
    "id": "abbreviations-00127",
    "question": "What is the full form of APY?",
    "options": [
+    "World Health Organization",
     "Atal Pension Yojana",
-    "Systeme International d'Unites",
-    "Employee Stock Option Plan",
-    "Indian Institute of Technology"
+    "Immediate Payment Service",
+    "National Eligibility cum Entrance Test"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "APY stands for Atal Pension Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1924,12 +1924,12 @@
    "id": "abbreviations-00128",
    "question": "What is the full form of EPF?",
    "options": [
-    "World Intellectual Property Organization",
     "Employees' Provident Fund",
-    "Consumer Price Index",
-    "Non Performing Asset"
+    "United Nations Development Programme",
+    "International Committee of the Red Cross",
+    "Dematerialised account for shares"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "EPF stands for Employees' Provident Fund.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1939,12 +1939,12 @@
    "id": "abbreviations-00129",
    "question": "What is the full form of ICRC?",
    "options": [
-    "International Atomic Energy Agency",
-    "Systeme International d'Unites",
-    "International Telecommunication Union",
-    "International Committee of the Red Cross"
+    "Right to Education",
+    "International Committee of the Red Cross",
+    "Institute of Banking Personnel Selection",
+    "International Organization for Standardization"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "ICRC stands for International Committee of the Red Cross.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1954,12 +1954,12 @@
    "id": "abbreviations-00130",
    "question": "What is the full form of BIS?",
    "options": [
-    "Bureau of Indian Standards",
-    "Intensive Care Unit",
-    "World Health Organization",
-    "Magnetic Resonance Imaging"
+    "Krishi Vigyan Kendra",
+    "All India Council for Technical Education",
+    "National Security Guard",
+    "Bureau of Indian Standards"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "BIS stands for Bureau of Indian Standards.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1969,12 +1969,12 @@
    "id": "abbreviations-00131",
    "question": "What is the full form of NCERT?",
    "options": [
-    "World Intellectual Property Organization",
-    "International Securities Identification Number",
-    "Indian Standards Institution",
-    "National Council of Educational Research and Training"
+    "National Council of Educational Research and Training",
+    "International Monetary Fund",
+    "Asian Infrastructure Investment Bank",
+    "Food Corporation of India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "NCERT stands for National Council of Educational Research and Training.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1984,12 +1984,12 @@
    "id": "abbreviations-00132",
    "question": "What is the full form of CCI?",
    "options": [
-    "Deoxyribonucleic Acid",
-    "Central Reserve Police Force",
-    "Competition Commission of India",
-    "National Defence Academy"
+    "International Court of Justice",
+    "Central Board of Indirect Taxes and Customs",
+    "International Maritime Organization",
+    "Competition Commission of India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "CCI stands for Competition Commission of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1999,12 +1999,12 @@
    "id": "abbreviations-00133",
    "question": "What is the full form of AMFI?",
    "options": [
-    "Deoxyribonucleic Acid",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Association of Mutual Funds in India",
-    "Gross National Product"
+    "Know Your Customer",
+    "National Company Law Tribunal",
+    "Automated Teller Machine",
+    "Association of Mutual Funds in India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "AMFI stands for Association of Mutual Funds in India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2014,12 +2014,12 @@
    "id": "abbreviations-00134",
    "question": "What is the full form of ESOP?",
    "options": [
-    "Pradhan Mantri Jan Arogya Yojana",
-    "Digital Infrastructure for Knowledge Sharing",
-    "Study Webs of Active Learning for Young Aspiring Minds",
-    "Employee Stock Option Plan"
+    "Employee Stock Option Plan",
+    "Central Reserve Police Force",
+    "Federation Internationale de Football Association",
+    "Non Performing Asset"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "ESOP stands for Employee Stock Option Plan.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2029,12 +2029,12 @@
    "id": "abbreviations-00135",
    "question": "What is the full form of WPI?",
    "options": [
-    "Initial Public Offering",
     "Wholesale Price Index",
-    "National Institute of Technology",
-    "Common Law Admission Test"
+    "Central Board of Indirect Taxes and Customs",
+    "Index of Industrial Production",
+    "United Nations Educational, Scientific and Cultural Organization"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "WPI stands for Wholesale Price Index.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2044,12 +2044,12 @@
    "id": "abbreviations-00136",
    "question": "What is the full form of ICC cricket?",
    "options": [
-    "World Wide Fund for Nature",
     "International Cricket Council",
-    "Asian Infrastructure Investment Bank",
-    "Electrocardiogram"
+    "Intensive Care Unit",
+    "International Olympic Committee",
+    "Association of South East Asian Nations"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ICC cricket stands for International Cricket Council.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2059,12 +2059,12 @@
    "id": "abbreviations-00137",
    "question": "What is the full form of ILO?",
    "options": [
-    "Comptroller and Auditor General",
-    "Employee Stock Option Plan",
-    "International Labour Organization",
-    "International Olympic Committee"
+    "Airborne Warning and Control System",
+    "Polar Satellite Launch Vehicle",
+    "Asian Infrastructure Investment Bank",
+    "International Labour Organization"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "ILO stands for International Labour Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2074,12 +2074,12 @@
    "id": "abbreviations-00138",
    "question": "What is the full form of IIT?",
    "options": [
+    "Indian Council of Agricultural Research",
     "Indian Institute of Technology",
-    "Asian Development Bank",
-    "International Space Station",
-    "Fiscal Responsibility and Budget Management"
+    "Employees' Provident Fund",
+    "Atal Pension Yojana"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IIT stands for Indian Institute of Technology.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2089,12 +2089,12 @@
    "id": "abbreviations-00139",
    "question": "What is the full form of LCD?",
    "options": [
+    "Adenosine Triphosphate",
     "Liquid Crystal Display",
-    "Unified Payments Interface",
-    "Oral Rehydration Solution",
-    "Research and Analysis Wing"
+    "Indian Space Research Organisation",
+    "Pradhan Mantri Jan Arogya Yojana"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "LCD stands for Liquid Crystal Display.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2104,12 +2104,12 @@
    "id": "abbreviations-00140",
    "question": "What is the full form of MSF?",
    "options": [
+    "International Atomic Energy Agency",
     "Medecins Sans Frontieres",
-    "United Nations Children's Fund",
-    "Employees' State Insurance",
-    "Central Industrial Security Force"
+    "One Time Password",
+    "Deoxyribonucleic Acid"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MSF stands for Medecins Sans Frontieres.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2119,12 +2119,12 @@
    "id": "abbreviations-00141",
    "question": "What is the full form of KVK?",
    "options": [
-    "Comptroller and Auditor General",
-    "Central Teacher Eligibility Test",
     "Krishi Vigyan Kendra",
-    "Intensive Care Unit"
+    "United Nations Environment Programme",
+    "National Institution for Transforming India",
+    "Launch Vehicle Mark 3"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "KVK stands for Krishi Vigyan Kendra.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2134,12 +2134,12 @@
    "id": "abbreviations-00142",
    "question": "What is the full form of ISRO?",
    "options": [
+    "Research and Analysis Wing",
+    "Food Corporation of India",
     "Indian Space Research Organisation",
-    "State Bank of India",
-    "Tax Deducted at Source",
-    "Unified Payments Interface"
+    "Deoxyribonucleic Acid"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "ISRO stands for Indian Space Research Organisation.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2149,12 +2149,12 @@
    "id": "abbreviations-00143",
    "question": "What is the full form of NEP?",
    "options": [
+    "Brahmaputra Moscow missile",
     "National Education Policy",
-    "Non Performing Asset",
-    "National Company Law Tribunal",
-    "United Nations Environment Programme"
+    "Public Distribution System",
+    "Micro, Small and Medium Enterprises"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "NEP stands for National Education Policy.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2164,12 +2164,12 @@
    "id": "abbreviations-00144",
    "question": "What is the full form of CPI?",
    "options": [
+    "Special Economic Zone",
     "Consumer Price Index",
-    "National Aeronautics and Space Administration",
-    "Intensive Care Unit",
-    "Staff Selection Commission"
+    "National Payments Corporation of India",
+    "Net National Product"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "CPI stands for Consumer Price Index.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2179,12 +2179,12 @@
    "id": "abbreviations-00145",
    "question": "What is the full form of CVC?",
    "options": [
-    "International Hockey Federation",
-    "State Bank of India",
-    "National Institute of Technology",
-    "Central Vigilance Commission"
+    "Dematerialised account for shares",
+    "Public Distribution System",
+    "Central Vigilance Commission",
+    "Human Immunodeficiency Virus"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "CVC stands for Central Vigilance Commission.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2194,12 +2194,12 @@
    "id": "abbreviations-00146",
    "question": "What is the full form of PAN?",
    "options": [
-    "Foreign Portfolio Investment",
     "National Company Law Tribunal",
-    "European Space Agency",
-    "Permanent Account Number"
+    "Permanent Account Number",
+    "Foreign Direct Investment",
+    "National Security Guard"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "PAN stands for Permanent Account Number.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2209,12 +2209,12 @@
    "id": "abbreviations-00147",
    "question": "What is the full form of DBT?",
    "options": [
+    "Closed Circuit Television",
+    "National Eligibility cum Entrance Test",
     "Direct Benefit Transfer",
-    "National Council of Educational Research and Training",
-    "Ribonucleic Acid",
-    "Direct Current"
+    "World Intellectual Property Organization"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "DBT stands for Direct Benefit Transfer.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2224,12 +2224,12 @@
    "id": "abbreviations-00148",
    "question": "What is the full form of SEBI?",
    "options": [
-    "National Council of Educational Research and Training",
+    "Organisation for Economic Co-operation and Development",
+    "International Monetary Fund",
     "Securities and Exchange Board of India",
-    "National Investigation Agency",
-    "Central Teacher Eligibility Test"
+    "Board of Control for Cricket in India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "SEBI stands for Securities and Exchange Board of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2239,12 +2239,12 @@
    "id": "abbreviations-00149",
    "question": "What is the full form of ECG?",
    "options": [
+    "Adenosine Triphosphate",
+    "Indian Institute of Technology",
     "Electrocardiogram",
-    "National Defence Academy",
-    "Personal Identification Number",
-    "Point of Sale"
+    "Corporate Social Responsibility"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "ECG stands for Electrocardiogram.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2254,12 +2254,12 @@
    "id": "abbreviations-00150",
    "question": "What is the full form of NATO?",
    "options": [
+    "United Nations Children's Fund",
+    "Common Law Admission Test",
     "North Atlantic Treaty Organization",
-    "International Monetary Fund",
-    "Low Earth Orbit",
-    "Net Asset Value"
+    "Systeme International d'Unites"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "NATO stands for North Atlantic Treaty Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2269,12 +2269,12 @@
    "id": "abbreviations-00151",
    "question": "What is the full form of UNICEF?",
    "options": [
-    "United Nations Children's Fund",
-    "Permanent Account Number",
+    "Magnetic Resonance Imaging",
     "International Civil Aviation Organization",
-    "Federation Internationale de Football Association"
+    "Border Security Force",
+    "United Nations Children's Fund"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "UNICEF stands for United Nations Children's Fund.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2284,12 +2284,12 @@
    "id": "abbreviations-00152",
    "question": "What is the full form of ATM?",
    "options": [
+    "Liquid Crystal Display",
+    "Food Safety and Standards Authority of India",
     "Automated Teller Machine",
-    "Central Board of Secondary Education",
-    "State Bank of India",
-    "Computed Tomography"
+    "Foreign Portfolio Investment"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "ATM stands for Automated Teller Machine.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2299,12 +2299,12 @@
    "id": "abbreviations-00153",
    "question": "What is the full form of CACP?",
    "options": [
-    "Deoxyribonucleic Acid",
+    "Punjab National Bank",
+    "Direct Benefit Transfer",
     "Commission for Agricultural Costs and Prices",
-    "Pension Fund Regulatory and Development Authority",
-    "International Telecommunication Union"
+    "Krishi Vigyan Kendra"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "CACP stands for Commission for Agricultural Costs and Prices.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2314,12 +2314,12 @@
    "id": "abbreviations-00154",
    "question": "What is the full form of JEE?",
    "options": [
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Automated Teller Machine",
+    "Pradhan Mantri Jan Arogya Yojana",
     "Joint Entrance Examination",
-    "Electrocardiogram"
+    "Central Board of Secondary Education",
+    "Foreign Direct Investment"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "JEE stands for Joint Entrance Examination.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2329,12 +2329,12 @@
    "id": "abbreviations-00155",
    "question": "What is the full form of PM-KISAN?",
    "options": [
-    "Subscriber Identity Module",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "National Security Guard",
-    "Magnetic Resonance Imaging"
+    "Oral Rehydration Solution",
+    "Out Patient Department",
+    "Competition Commission of India",
+    "Pradhan Mantri Kisan Samman Nidhi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "PM-KISAN stands for Pradhan Mantri Kisan Samman Nidhi.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2344,9 +2344,9 @@
    "id": "abbreviations-00156",
    "question": "What is the full form of PFRDA?",
    "options": [
-    "International Monetary Fund",
-    "Intelligence Bureau",
-    "International Union for Conservation of Nature",
+    "Central Teacher Eligibility Test",
+    "Central Vigilance Commission",
+    "Indian Institute of Technology",
     "Pension Fund Regulatory and Development Authority"
    ],
    "answer": 3,
@@ -2359,12 +2359,12 @@
    "id": "abbreviations-00157",
    "question": "What is the full form of DIKSHA?",
    "options": [
+    "Indian Institute of Management",
+    "Food Safety and Standards Authority of India",
     "Digital Infrastructure for Knowledge Sharing",
-    "Asian Infrastructure Investment Bank",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Union Public Service Commission"
+    "European Organization for Nuclear Research"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "DIKSHA stands for Digital Infrastructure for Knowledge Sharing.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2374,12 +2374,12 @@
    "id": "abbreviations-00158",
    "question": "What is the full form of CBSE?",
    "options": [
-    "Research and Analysis Wing",
+    "Foreign Direct Investment",
+    "Net National Product",
     "Central Board of Secondary Education",
-    "Deoxyribonucleic Acid",
-    "Association of South East Asian Nations"
+    "Gross National Product"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "CBSE stands for Central Board of Secondary Education.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2389,12 +2389,12 @@
    "id": "abbreviations-00159",
    "question": "What is the full form of PDS?",
    "options": [
-    "National Defence Academy",
-    "European Organization for Nuclear Research",
+    "National Aeronautics and Space Administration",
     "Public Distribution System",
-    "Central Board of Direct Taxes"
+    "Central Reserve Police Force",
+    "National Eligibility cum Entrance Test"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "PDS stands for Public Distribution System.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2404,12 +2404,12 @@
    "id": "abbreviations-00160",
    "question": "What is the full form of CAG?",
    "options": [
-    "Dematerialised account for shares",
+    "Study Webs of Active Learning for Young Aspiring Minds",
+    "World Anti-Doping Agency",
     "Comptroller and Auditor General",
-    "International Olympic Committee",
-    "Indian Council of Agricultural Research"
+    "Micro, Small and Medium Enterprises"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "CAG stands for Comptroller and Auditor General.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2419,12 +2419,12 @@
    "id": "abbreviations-00161",
    "question": "What is the full form of TB?",
    "options": [
+    "Comptroller and Auditor General",
+    "National Defence Academy",
     "Tuberculosis",
-    "Wholesale Price Index",
-    "World Trade Organization",
-    "Intensive Care Unit"
+    "Staff Selection Commission"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "TB stands for Tuberculosis.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2434,10 +2434,10 @@
    "id": "abbreviations-00162",
    "question": "What is the full form of RAW?",
    "options": [
-    "National Service Scheme",
-    "Central Industrial Security Force",
+    "Insurance Regulatory and Development Authority of India",
+    "Pradhan Mantri Jan Dhan Yojana",
     "Research and Analysis Wing",
-    "United Nations High Commissioner for Refugees"
+    "Council of Scientific and Industrial Research"
    ],
    "answer": 2,
    "explanation": "RAW stands for Research and Analysis Wing.",
@@ -2449,12 +2449,12 @@
    "id": "abbreviations-00163",
    "question": "What is the full form of MGNREGS?",
    "options": [
+    "Unmanned Aerial Vehicle",
     "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "European Space Agency",
-    "National Pension System",
-    "Global Positioning System"
+    "Public Distribution System",
+    "Insurance Regulatory and Development Authority of India"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "MGNREGS stands for Mahatma Gandhi National Rural Employment Guarantee Scheme.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2464,12 +2464,12 @@
    "id": "abbreviations-00164",
    "question": "What is the full form of IB?",
    "options": [
-    "Goods and Services Tax",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "Subscriber Identity Module",
-    "Intelligence Bureau"
+    "Magnetic Resonance Imaging",
+    "Intelligence Bureau",
+    "Personal Identification Number",
+    "Corporate Social Responsibility"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "IB stands for Intelligence Bureau.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2479,10 +2479,10 @@
    "id": "abbreviations-00165",
    "question": "What is the full form of AWACS?",
    "options": [
-    "World Wide Fund for Nature",
-    "Closed Circuit Television",
+    "Magnetic Ink Character Recognition",
+    "National Security Guard",
     "Airborne Warning and Control System",
-    "National Testing Agency"
+    "International Hockey Federation"
    ],
    "answer": 2,
    "explanation": "AWACS stands for Airborne Warning and Control System.",
@@ -2494,12 +2494,12 @@
    "id": "abbreviations-00166",
    "question": "What is the full form of UAV?",
    "options": [
-    "Ribonucleic Acid",
-    "National Electronic Funds Transfer",
-    "Geostationary Earth Orbit",
-    "Unmanned Aerial Vehicle"
+    "Unmanned Aerial Vehicle",
+    "National Institution for Transforming India",
+    "International Labour Organization",
+    "National Investigation Agency"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "UAV stands for Unmanned Aerial Vehicle.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2509,12 +2509,12 @@
    "id": "abbreviations-00167",
    "question": "What is the full form of IMPS?",
    "options": [
+    "United Nations Children's Fund",
     "Immediate Payment Service",
-    "Competition Commission of India",
-    "World Health Organization",
-    "Micro, Small and Medium Enterprises"
+    "Magnetic Ink Character Recognition",
+    "Central Reserve Police Force"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IMPS stands for Immediate Payment Service.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2524,12 +2524,12 @@
    "id": "abbreviations-00168",
    "question": "What is the full form of ICU?",
    "options": [
-    "Employees' State Insurance",
     "Intensive Care Unit",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "International Hockey Federation"
+    "Union Public Service Commission",
+    "Foreign Direct Investment",
+    "National Defence Academy"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ICU stands for Intensive Care Unit.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2539,12 +2539,12 @@
    "id": "abbreviations-00169",
    "question": "What is the full form of OTP?",
    "options": [
-    "Athletics track and field club naming",
-    "United Nations Children's Fund",
+    "Common Law Admission Test",
     "One Time Password",
-    "Dematerialised account for shares"
+    "Study Webs of Active Learning for Young Aspiring Minds",
+    "National Institute of Technology"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "OTP stands for One Time Password.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2554,12 +2554,12 @@
    "id": "abbreviations-00170",
    "question": "What is the full form of NTA?",
    "options": [
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Employees' Provident Fund",
+    "National Testing Agency",
     "Asian Development Bank",
-    "Reserve Bank of India",
-    "National Testing Agency"
+    "Unmanned Aerial Vehicle"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "NTA stands for National Testing Agency.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2569,12 +2569,12 @@
    "id": "abbreviations-00171",
    "question": "What is the full form of AC?",
    "options": [
+    "Closed Circuit Television",
+    "National Council of Educational Research and Training",
     "Alternating Current",
-    "Group of Twenty major economies",
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Navigation with Indian Constellation"
+    "Fiscal Responsibility and Budget Management"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "AC stands for Alternating Current.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2584,12 +2584,12 @@
    "id": "abbreviations-00172",
    "question": "What is the full form of WIPO?",
    "options": [
-    "Asian Infrastructure Investment Bank",
-    "Sports Authority of India",
-    "World Intellectual Property Organization",
-    "National Pension System"
+    "Central Industrial Security Force",
+    "International Committee of the Red Cross",
+    "Asian Development Bank",
+    "World Intellectual Property Organization"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "WIPO stands for World Intellectual Property Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2599,12 +2599,12 @@
    "id": "abbreviations-00173",
    "question": "What is the full form of IRDAI?",
    "options": [
-    "Insurance Regulatory and Development Authority of India",
-    "Commission for Agricultural Costs and Prices",
-    "Tuberculosis",
-    "International Union for Conservation of Nature"
+    "National Eligibility Test",
+    "National Human Rights Commission",
+    "Indian Standards Institution",
+    "Insurance Regulatory and Development Authority of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "IRDAI stands for Insurance Regulatory and Development Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2614,10 +2614,10 @@
    "id": "abbreviations-00174",
    "question": "What is the full form of ESA?",
    "options": [
-    "United Nations Children's Fund",
+    "International Atomic Energy Agency",
     "European Space Agency",
-    "Automated Teller Machine",
-    "Union Public Service Commission"
+    "State Bank of India",
+    "Liquid Crystal Display"
    ],
    "answer": 1,
    "explanation": "ESA stands for European Space Agency.",
@@ -2629,12 +2629,12 @@
    "id": "abbreviations-00175",
    "question": "What is the full form of SEZ?",
    "options": [
-    "Food Corporation of India",
-    "Systeme International d'Unites",
-    "World Meteorological Organization",
-    "Special Economic Zone"
+    "Airborne Warning and Control System",
+    "Special Economic Zone",
+    "Electromotive Force",
+    "Jan Dhan, Aadhaar and Mobile"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "SEZ stands for Special Economic Zone.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2644,12 +2644,12 @@
    "id": "abbreviations-00176",
    "question": "What is the full form of FCI?",
    "options": [
+    "Federation Internationale de Football Association",
+    "Out Patient Department",
     "Food Corporation of India",
-    "Central Board of Indirect Taxes and Customs",
-    "National Testing Agency",
-    "Gross National Product"
+    "Systeme International d'Unites"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "FCI stands for Food Corporation of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2659,12 +2659,12 @@
    "id": "abbreviations-00177",
    "question": "What is the full form of PSLV?",
    "options": [
-    "National Security Guard",
-    "Association of Mutual Funds in India",
-    "Polar Satellite Launch Vehicle",
-    "Defence Research and Development Organisation"
+    "National Testing Agency",
+    "Non Performing Asset",
+    "Central Vigilance Commission",
+    "Polar Satellite Launch Vehicle"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "PSLV stands for Polar Satellite Launch Vehicle.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2674,10 +2674,10 @@
    "id": "abbreviations-00178",
    "question": "What is the full form of ORS?",
    "options": [
-    "Public Distribution System",
+    "Bureau of Indian Standards",
     "Oral Rehydration Solution",
-    "World Wide Fund for Nature",
-    "Indian Institute of Technology"
+    "Employees' State Insurance",
+    "Airborne Warning and Control System"
    ],
    "answer": 1,
    "explanation": "ORS stands for Oral Rehydration Solution.",
@@ -2689,12 +2689,12 @@
    "id": "abbreviations-00179",
    "question": "What is the full form of UPU?",
    "options": [
-    "National Cadet Corps",
+    "Electromotive Force",
+    "Public Distribution System",
     "Universal Postal Union",
-    "Central Reserve Police Force",
-    "Intensive Care Unit"
+    "National Council of Educational Research and Training"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "UPU stands for Universal Postal Union.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2704,10 +2704,10 @@
    "id": "abbreviations-00180",
    "question": "What is the full form of MICR?",
    "options": [
-    "Public Distribution System",
+    "Central Board of Indirect Taxes and Customs",
     "Magnetic Ink Character Recognition",
-    "International Committee of the Red Cross",
-    "Employees' Provident Fund"
+    "Direct Benefit Transfer",
+    "Association of Mutual Funds in India"
    ],
    "answer": 1,
    "explanation": "MICR stands for Magnetic Ink Character Recognition.",
@@ -2719,12 +2719,12 @@
    "id": "abbreviations-00181",
    "question": "What is the full form of DNA?",
    "options": [
-    "Deoxyribonucleic Acid",
-    "Study Webs of Active Learning for Young Aspiring Minds",
-    "International Cricket Council",
-    "State Bank of India"
+    "Central Industrial Security Force",
+    "Bombay Stock Exchange",
+    "Research and Analysis Wing",
+    "Deoxyribonucleic Acid"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "DNA stands for Deoxyribonucleic Acid.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2734,12 +2734,12 @@
    "id": "abbreviations-00182",
    "question": "What is the full form of WADA?",
    "options": [
-    "Foreign Direct Investment",
-    "United Nations High Commissioner for Refugees",
     "World Anti-Doping Agency",
-    "Ribonucleic Acid"
+    "Medecins Sans Frontieres",
+    "Airborne Warning and Control System",
+    "Real Time Gross Settlement"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "WADA stands for World Anti-Doping Agency.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2749,10 +2749,10 @@
    "id": "abbreviations-00183",
    "question": "What is the full form of CBDT?",
    "options": [
-    "Fiscal Responsibility and Budget Management",
+    "World Meteorological Organization",
     "Central Board of Direct Taxes",
-    "National Testing Agency",
-    "National Cadet Corps"
+    "National Council of Educational Research and Training",
+    "Brahmaputra Moscow missile"
    ],
    "answer": 1,
    "explanation": "CBDT stands for Central Board of Direct Taxes.",
@@ -2764,10 +2764,10 @@
    "id": "abbreviations-00184",
    "question": "What is the full form of NEFT?",
    "options": [
-    "National Aeronautics and Space Administration",
-    "New Development Bank",
+    "Comptroller and Auditor General",
+    "Indian Institute of Management",
     "National Electronic Funds Transfer",
-    "Indian Military Academy"
+    "Real Time Gross Settlement"
    ],
    "answer": 2,
    "explanation": "NEFT stands for National Electronic Funds Transfer.",
@@ -2779,12 +2779,12 @@
    "id": "abbreviations-00185",
    "question": "What is the full form of RTE?",
    "options": [
-    "New Development Bank",
-    "Airborne Warning and Control System",
-    "World Health Organization",
-    "Right to Education"
+    "Ribonucleic Acid",
+    "Employees' Provident Fund",
+    "Right to Education",
+    "Research and Analysis Wing"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "RTE stands for Right to Education.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2794,12 +2794,12 @@
    "id": "abbreviations-00186",
    "question": "What is the full form of IMF?",
    "options": [
-    "United Nations Children's Fund",
-    "Dematerialised account for shares",
+    "Pradhan Mantri Gram Sadak Yojana",
     "International Monetary Fund",
-    "Border Security Force"
+    "International Maritime Organization",
+    "Organization of the Petroleum Exporting Countries"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "IMF stands for International Monetary Fund.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2809,12 +2809,12 @@
    "id": "abbreviations-00187",
    "question": "What is the full form of UNHCR?",
    "options": [
-    "Organization of the Petroleum Exporting Countries",
+    "National Defence Academy",
+    "International Monetary Fund",
     "United Nations High Commissioner for Refugees",
-    "International Organization for Standardization",
-    "University Grants Commission"
+    "Central Teacher Eligibility Test"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "UNHCR stands for United Nations High Commissioner for Refugees.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2824,10 +2824,10 @@
    "id": "abbreviations-00188",
    "question": "What is the full form of OECD?",
    "options": [
-    "National Defence Academy",
+    "World Health Organization",
     "Organisation for Economic Co-operation and Development",
-    "Pradhan Mantri Jan Dhan Yojana",
-    "International Securities Identification Number"
+    "United Nations Development Programme",
+    "Pradhan Mantri Ujjwala Yojana"
    ],
    "answer": 1,
    "explanation": "OECD stands for Organisation for Economic Co-operation and Development.",
@@ -2839,12 +2839,12 @@
    "id": "abbreviations-00189",
    "question": "What is the full form of AIIB?",
    "options": [
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
     "Asian Infrastructure Investment Bank",
-    "Polar Satellite Launch Vehicle",
-    "Computed Tomography",
-    "Closed Circuit Television"
+    "International Court of Justice",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "AIIB stands for Asian Infrastructure Investment Bank.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2854,12 +2854,12 @@
    "id": "abbreviations-00190",
    "question": "What is the full form of IMO?",
    "options": [
-    "Central Industrial Security Force",
-    "Real Time Gross Settlement",
-    "Public Distribution System",
-    "International Maritime Organization"
+    "International Maritime Organization",
+    "Central Reserve Police Force",
+    "Commission for Agricultural Costs and Prices",
+    "Staff Selection Commission"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "IMO stands for International Maritime Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2870,9 +2870,9 @@
    "question": "What is the full form of NCC?",
    "options": [
     "National Cadet Corps",
-    "Employees' Provident Fund",
-    "Institute of Banking Personnel Selection",
-    "Unique Identification Authority of India"
+    "Insolvency and Bankruptcy Code",
+    "National Pension System",
+    "North Atlantic Treaty Organization"
    ],
    "answer": 0,
    "explanation": "NCC stands for National Cadet Corps.",
@@ -2884,12 +2884,12 @@
    "id": "abbreviations-00192",
    "question": "What is the full form of SIDBI?",
    "options": [
+    "Automated Teller Machine",
+    "Central Industrial Security Force",
     "Small Industries Development Bank of India",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Joint Entrance Examination",
-    "World Wide Fund for Nature"
+    "Jan Dhan, Aadhaar and Mobile"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "SIDBI stands for Small Industries Development Bank of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2899,12 +2899,12 @@
    "id": "abbreviations-00193",
    "question": "What is the full form of IFSC?",
    "options": [
-    "Geostationary Earth Orbit",
     "Indian Financial System Code",
-    "Atal Pension Yojana",
-    "Border Security Force"
+    "Joint Entrance Examination",
+    "Intensive Care Unit",
+    "Food Safety and Standards Authority of India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "IFSC stands for Indian Financial System Code.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2914,12 +2914,12 @@
    "id": "abbreviations-00194",
    "question": "What is the full form of GDP?",
    "options": [
-    "United Nations Children's Fund",
-    "Gross Domestic Product",
-    "Deoxyribonucleic Acid",
-    "Central Vigilance Commission"
+    "National Investigation Agency",
+    "Employees' State Insurance",
+    "International Committee of the Red Cross",
+    "Gross Domestic Product"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "GDP stands for Gross Domestic Product.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2929,12 +2929,12 @@
    "id": "abbreviations-00195",
    "question": "What is the full form of BSF?",
    "options": [
-    "National Institution for Transforming India",
-    "Tax Deducted at Source",
     "Border Security Force",
-    "Indian Council of Agricultural Research"
+    "Joint Entrance Examination",
+    "Right to Education",
+    "National Investigation Agency"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "BSF stands for Border Security Force.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2944,12 +2944,12 @@
    "id": "abbreviations-00196",
    "question": "What is the full form of DC?",
    "options": [
-    "Micro, Small and Medium Enterprises",
-    "Telecom Regulatory Authority of India",
-    "Direct Current",
-    "Unmanned Aerial Vehicle"
+    "Central Board of Indirect Taxes and Customs",
+    "National Education Policy",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Direct Current"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "DC stands for Direct Current.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2959,12 +2959,12 @@
    "id": "abbreviations-00197",
    "question": "What is the full form of OPEC?",
    "options": [
-    "National Pension System",
     "Organization of the Petroleum Exporting Countries",
-    "Ribonucleic Acid",
-    "United Nations Children's Fund"
+    "Central Reserve Police Force",
+    "New Development Bank",
+    "Minimum Support Price"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "OPEC stands for Organization of the Petroleum Exporting Countries.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2974,12 +2974,12 @@
    "id": "abbreviations-00198",
    "question": "What is the full form of ATP?",
    "options": [
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "United Nations Environment Programme",
-    "Defence Research and Development Organisation",
-    "Adenosine Triphosphate"
+    "Adenosine Triphosphate",
+    "International Committee of the Red Cross",
+    "Enforcement Directorate",
+    "National Council of Educational Research and Training"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "ATP stands for Adenosine Triphosphate.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2989,12 +2989,12 @@
    "id": "abbreviations-00199",
    "question": "What is the full form of JAM?",
    "options": [
-    "Know Your Customer",
-    "Union Public Service Commission",
-    "Bombay Stock Exchange",
-    "Jan Dhan, Aadhaar and Mobile"
+    "Low Earth Orbit",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Magnetic Ink Character Recognition",
+    "Adenosine Triphosphate"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "JAM stands for Jan Dhan, Aadhaar and Mobile.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3002,15 +3002,15 @@
   },
   {
    "id": "abbreviations-00200",
-   "question": "What is the full form of RRB?",
+   "question": "What is the full form of RRB (Railways)?",
    "options": [
-    "Foreign Direct Investment",
+    "Sports Authority of India",
     "Railway Recruitment Board",
-    "Commission for Agricultural Costs and Prices",
-    "Securities and Exchange Board of India"
+    "International Atomic Energy Agency",
+    "Research and Analysis Wing"
    ],
    "answer": 1,
-   "explanation": "RRB stands for Railway Recruitment Board.",
+   "explanation": "RRB (Railways) stands for Railway Recruitment Board.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
@@ -3019,12 +3019,12 @@
    "id": "abbreviations-00201",
    "question": "What is the full form of PMGSY?",
    "options": [
-    "National Education Policy",
-    "Central Board of Secondary Education",
     "Pradhan Mantri Gram Sadak Yojana",
-    "Unique Identification Authority of India"
+    "Know Your Customer",
+    "National Security Guard",
+    "Gross National Product"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "PMGSY stands for Pradhan Mantri Gram Sadak Yojana.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3034,12 +3034,12 @@
    "id": "abbreviations-00202",
    "question": "What is the full form of IIM?",
    "options": [
-    "Direct Benefit Transfer",
     "Indian Institute of Management",
-    "Food and Agriculture Organization",
-    "National Security Guard"
+    "National Security Guard",
+    "Direct Current",
+    "Intelligence Bureau"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "IIM stands for Indian Institute of Management.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3049,12 +3049,12 @@
    "id": "abbreviations-00203",
    "question": "What is the full form of AIDS?",
    "options": [
+    "Gross Domestic Product",
+    "Pradhan Mantri Jan Dhan Yojana",
     "Acquired Immune Deficiency Syndrome",
-    "University Grants Commission",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "Indian Standards Institution"
+    "Index of Industrial Production"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "AIDS stands for Acquired Immune Deficiency Syndrome.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3065,9 +3065,9 @@
    "question": "What is the full form of TDS?",
    "options": [
     "Tax Deducted at Source",
-    "Universal Postal Union",
-    "Systeme International d'Unites",
-    "Jan Dhan, Aadhaar and Mobile"
+    "Indian Premier League",
+    "Comptroller and Auditor General",
+    "Asian Infrastructure Investment Bank"
    ],
    "answer": 0,
    "explanation": "TDS stands for Tax Deducted at Source.",
@@ -3079,12 +3079,12 @@
    "id": "abbreviations-00205",
    "question": "What is the full form of GEO?",
    "options": [
-    "Punjab National Bank",
-    "Bureau of Indian Standards",
     "Geostationary Earth Orbit",
-    "Electromotive Force"
+    "Central Industrial Security Force",
+    "International Space Station",
+    "Gross National Product"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "GEO stands for Geostationary Earth Orbit.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3094,12 +3094,12 @@
    "id": "abbreviations-00206",
    "question": "What is the full form of SAI?",
    "options": [
-    "Magnetic Ink Character Recognition",
     "Sports Authority of India",
-    "United Nations Development Programme",
-    "New Development Bank"
+    "Subscriber Identity Module",
+    "Net National Product",
+    "Small Industries Development Bank of India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "SAI stands for Sports Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3109,9 +3109,9 @@
    "id": "abbreviations-00207",
    "question": "What is the full form of NASA?",
    "options": [
-    "Immediate Payment Service",
-    "Pension Fund Regulatory and Development Authority",
-    "International Cricket Council",
+    "Airborne Warning and Control System",
+    "Personal Identification Number",
+    "Indian Space Research Organisation",
     "National Aeronautics and Space Administration"
    ],
    "answer": 3,
@@ -3124,12 +3124,12 @@
    "id": "abbreviations-00208",
    "question": "What is the full form of IBPS?",
    "options": [
-    "Direct Current",
-    "Brazil, Russia, India, China and South Africa",
-    "Employees' Provident Fund",
-    "Institute of Banking Personnel Selection"
+    "National Eligibility cum Entrance Test",
+    "Institute of Banking Personnel Selection",
+    "Special Economic Zone",
+    "National Bank for Agriculture and Rural Development"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "IBPS stands for Institute of Banking Personnel Selection.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3139,12 +3139,12 @@
    "id": "abbreviations-00209",
    "question": "What is the full form of TRAI?",
    "options": [
-    "Food and Agriculture Organization",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
     "Telecom Regulatory Authority of India",
-    "Bureau of Indian Standards"
+    "Bombay Stock Exchange",
+    "Central Board of Direct Taxes",
+    "Initial Public Offering"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "TRAI stands for Telecom Regulatory Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3154,12 +3154,12 @@
    "id": "abbreviations-00210",
    "question": "What is the full form of BRICS?",
    "options": [
+    "Food Corporation of India",
     "Brazil, Russia, India, China and South Africa",
-    "World Anti-Doping Agency",
-    "United Nations Development Programme",
-    "Competition Commission of India"
+    "Indian Institute of Technology",
+    "Sports Authority of India"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "BRICS stands for Brazil, Russia, India, China and South Africa.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3169,12 +3169,12 @@
    "id": "abbreviations-00211",
    "question": "What is the full form of FDI?",
    "options": [
-    "Bureau of Indian Standards",
-    "Ribonucleic Acid",
-    "Intelligence Bureau",
-    "Foreign Direct Investment"
+    "Foreign Direct Investment",
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "United Nations Development Programme",
+    "Employee Stock Option Plan"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "FDI stands for Foreign Direct Investment.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3184,12 +3184,12 @@
    "id": "abbreviations-00212",
    "question": "What is the full form of SIM?",
    "options": [
-    "Right to Education",
-    "Direct Benefit Transfer",
     "Subscriber Identity Module",
-    "Indian Institute of Management"
+    "International Monetary Fund",
+    "Immediate Payment Service",
+    "Foreign Portfolio Investment"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "SIM stands for Subscriber Identity Module.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3199,12 +3199,12 @@
    "id": "abbreviations-00213",
    "question": "What is the full form of CISF?",
    "options": [
-    "Ribonucleic Acid",
-    "Liquid Crystal Display",
-    "Central Industrial Security Force",
-    "Light Emitting Diode"
+    "Punjab National Bank",
+    "World Wide Fund for Nature",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Central Industrial Security Force"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "CISF stands for Central Industrial Security Force.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3215,9 +3215,9 @@
    "question": "What is the full form of CCTV?",
    "options": [
     "Closed Circuit Television",
-    "Initial Public Offering",
-    "United Nations Children's Fund",
-    "Universal Postal Union"
+    "Shanghai Cooperation Organisation",
+    "Asian Infrastructure Investment Bank",
+    "Employees' Provident Fund"
    ],
    "answer": 0,
    "explanation": "CCTV stands for Closed Circuit Television.",
@@ -3229,10 +3229,10 @@
    "id": "abbreviations-00215",
    "question": "What is the full form of ITBP?",
    "options": [
-    "National Pension System",
-    "Geosynchronous Satellite Launch Vehicle",
+    "Tuberculosis",
+    "Institute of Banking Personnel Selection",
     "Indo-Tibetan Border Police",
-    "Food Corporation of India"
+    "Know Your Customer"
    ],
    "answer": 2,
    "explanation": "ITBP stands for Indo-Tibetan Border Police.",
@@ -3244,10 +3244,10 @@
    "id": "abbreviations-00216",
    "question": "What is the full form of SI?",
    "options": [
-    "New Development Bank",
-    "Central Statistics Office",
+    "University Grants Commission",
+    "International Securities Identification Number",
     "Systeme International d'Unites",
-    "International Union for Conservation of Nature"
+    "Launch Vehicle Mark 3"
    ],
    "answer": 2,
    "explanation": "SI stands for Systeme International d'Unites.",
@@ -3260,9 +3260,9 @@
    "question": "What is the full form of EMF?",
    "options": [
     "Electromotive Force",
-    "Indian Institute of Technology",
-    "National Council of Educational Research and Training",
-    "Intelligence Bureau"
+    "Wholesale Price Index",
+    "United Nations Educational, Scientific and Cultural Organization",
+    "Automated Teller Machine"
    ],
    "answer": 0,
    "explanation": "EMF stands for Electromotive Force.",
@@ -3274,12 +3274,12 @@
    "id": "abbreviations-00218",
    "question": "What is the full form of D-mat?",
    "options": [
+    "Employee Stock Option Plan",
     "Dematerialised account for shares",
-    "International Cricket Council",
-    "National Defence Academy",
-    "International Hockey Federation"
+    "Intelligence Bureau",
+    "National Cadet Corps"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "D-mat stands for Dematerialised account for shares.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3289,12 +3289,12 @@
    "id": "abbreviations-00219",
    "question": "What is the full form of BARC?",
    "options": [
-    "National Aeronautics and Space Administration",
-    "International Securities Identification Number",
     "Bhabha Atomic Research Centre",
-    "Indian Institute of Management"
+    "Research and Analysis Wing",
+    "Universal Postal Union",
+    "Brahmaputra Moscow missile"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "BARC stands for Bhabha Atomic Research Centre.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3304,12 +3304,12 @@
    "id": "abbreviations-00220",
    "question": "What is the full form of POS?",
    "options": [
-    "Electrocardiogram",
     "Point of Sale",
-    "International Hockey Federation",
-    "National Institute of Technology"
+    "United Nations Educational, Scientific and Cultural Organization",
+    "North Atlantic Treaty Organization",
+    "Polar Satellite Launch Vehicle"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "POS stands for Point of Sale.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3319,9 +3319,9 @@
    "id": "abbreviations-00221",
    "question": "What is the full form of FSSAI?",
    "options": [
-    "Organization of the Petroleum Exporting Countries",
-    "Central Board of Secondary Education",
-    "Railway Recruitment Board",
+    "Krishi Vigyan Kendra",
+    "Closed Circuit Television",
+    "Central Board of Direct Taxes",
     "Food Safety and Standards Authority of India"
    ],
    "answer": 3,
@@ -3334,12 +3334,12 @@
    "id": "abbreviations-00222",
    "question": "What is the full form of ATK?",
    "options": [
-    "North Atlantic Treaty Organization",
-    "Brazil, Russia, India, China and South Africa",
-    "Bombay Stock Exchange",
-    "Athletics track and field club naming"
+    "Indian Military Academy",
+    "Athletics track and field club naming",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "North Atlantic Treaty Organization"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "ATK stands for Athletics track and field club naming.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3349,12 +3349,12 @@
    "id": "abbreviations-00223",
    "question": "What is the full form of NSG?",
    "options": [
+    "Acquired Immune Deficiency Syndrome",
     "National Security Guard",
-    "Magnetic Ink Character Recognition",
-    "International Hockey Federation",
-    "Low Earth Orbit"
+    "International Cricket Council",
+    "World Wide Fund for Nature"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "NSG stands for National Security Guard.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3364,12 +3364,12 @@
    "id": "abbreviations-00224",
    "question": "What is the full form of CLAT?",
    "options": [
-    "Corporate Social Responsibility",
-    "Indian Council of Agricultural Research",
+    "Central Vigilance Commission",
     "Common Law Admission Test",
-    "Federation Internationale de Football Association"
+    "Defence Research and Development Organisation",
+    "Consumer Price Index"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "CLAT stands for Common Law Admission Test.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3379,12 +3379,12 @@
    "id": "abbreviations-00225",
    "question": "What is the full form of RBI?",
    "options": [
-    "Central Teacher Eligibility Test",
-    "Minimum Support Price",
-    "Competition Commission of India",
-    "Reserve Bank of India"
+    "Acquired Immune Deficiency Syndrome",
+    "Enforcement Directorate",
+    "Reserve Bank of India",
+    "Commission for Agricultural Costs and Prices"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "RBI stands for Reserve Bank of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3394,10 +3394,10 @@
    "id": "abbreviations-00226",
    "question": "What is the full form of WMO?",
    "options": [
-    "Krishi Vigyan Kendra",
+    "International Organization for Standardization",
     "World Meteorological Organization",
-    "Group of Twenty major economies",
-    "National Testing Agency"
+    "Bureau of Indian Standards",
+    "Deoxyribonucleic Acid"
    ],
    "answer": 1,
    "explanation": "WMO stands for World Meteorological Organization.",
@@ -3409,12 +3409,12 @@
    "id": "abbreviations-00227",
    "question": "What is the full form of HIV?",
    "options": [
-    "Light Emitting Diode",
-    "National Investigation Agency",
-    "Public Private Partnership",
-    "Human Immunodeficiency Virus"
+    "Human Immunodeficiency Virus",
+    "Border Security Force",
+    "Magnetic Ink Character Recognition",
+    "Gross National Product"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "HIV stands for Human Immunodeficiency Virus.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3422,747 +3422,222 @@
   },
   {
    "id": "abbreviations-00228",
-   "question": "Which of the following abbreviations stands for Commission for Agricultural Costs and Prices?",
-   "options": [
-    "WPI",
-    "OTP",
-    "RRB",
-    "CACP"
-   ],
-   "answer": 3,
-   "explanation": "Commission for Agricultural Costs and Prices is abbreviated as CACP.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00229",
-   "question": "Which of the following abbreviations stands for Central Reserve Police Force?",
-   "options": [
-    "NABARD",
-    "UAV",
-    "SIDBI",
-    "CRPF"
-   ],
-   "answer": 3,
-   "explanation": "Central Reserve Police Force is abbreviated as CRPF.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00230",
-   "question": "Which of the following abbreviations stands for Bhabha Atomic Research Centre?",
-   "options": [
-    "GNP",
-    "UNEP",
-    "BARC",
-    "FIH"
-   ],
-   "answer": 2,
-   "explanation": "Bhabha Atomic Research Centre is abbreviated as BARC.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00231",
-   "question": "Which of the following abbreviations stands for Computed Tomography?",
-   "options": [
-    "UPSC",
-    "SI",
-    "UPU",
-    "CT"
-   ],
-   "answer": 3,
-   "explanation": "Computed Tomography is abbreviated as CT.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00232",
-   "question": "Which of the following abbreviations stands for Brahmaputra Moscow missile?",
-   "options": [
-    "ICAO",
-    "ASEAN",
-    "BrahMos",
-    "FIH"
-   ],
-   "answer": 2,
-   "explanation": "Brahmaputra Moscow missile is abbreviated as BrahMos.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00233",
-   "question": "Which of the following abbreviations stands for Sports Authority of India?",
-   "options": [
-    "ESOP",
-    "CCI",
-    "SAI",
-    "BCCI"
-   ],
-   "answer": 2,
-   "explanation": "Sports Authority of India is abbreviated as SAI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00234",
-   "question": "Which of the following abbreviations stands for North Atlantic Treaty Organization?",
-   "options": [
-    "BCCI",
-    "JAM",
-    "CRPF",
-    "NATO"
-   ],
-   "answer": 3,
-   "explanation": "North Atlantic Treaty Organization is abbreviated as NATO.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00235",
-   "question": "Which of the following abbreviations stands for National Institute of Technology?",
-   "options": [
-    "ICJ",
-    "RBI",
-    "NIT",
-    "AC"
-   ],
-   "answer": 2,
-   "explanation": "National Institute of Technology is abbreviated as NIT.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00236",
-   "question": "Which of the following abbreviations stands for National Electronic Funds Transfer?",
-   "options": [
-    "NEFT",
-    "NavIC",
-    "SAI",
-    "AC"
-   ],
-   "answer": 0,
-   "explanation": "National Electronic Funds Transfer is abbreviated as NEFT.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00237",
-   "question": "Which of the following abbreviations stands for Pradhan Mantri Fasal Bima Yojana?",
-   "options": [
-    "PMFBY",
-    "CCI",
-    "NAV",
-    "WHO"
-   ],
-   "answer": 0,
-   "explanation": "Pradhan Mantri Fasal Bima Yojana is abbreviated as PMFBY.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00238",
-   "question": "Which of the following abbreviations stands for International Atomic Energy Agency?",
-   "options": [
-    "WADA",
-    "CRPF",
-    "IAEA",
-    "ORS"
-   ],
-   "answer": 2,
-   "explanation": "International Atomic Energy Agency is abbreviated as IAEA.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00239",
-   "question": "Which of the following abbreviations stands for United Nations High Commissioner for Refugees?",
-   "options": [
-    "UNHCR",
-    "NavIC",
-    "GDP",
-    "DNA"
-   ],
-   "answer": 0,
-   "explanation": "United Nations High Commissioner for Refugees is abbreviated as UNHCR.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00240",
-   "question": "Which of the following abbreviations stands for Polar Satellite Launch Vehicle?",
-   "options": [
-    "PSLV",
-    "PMJDY",
-    "TB",
-    "ESA"
-   ],
-   "answer": 0,
-   "explanation": "Polar Satellite Launch Vehicle is abbreviated as PSLV.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00241",
-   "question": "Which of the following abbreviations stands for Pradhan Mantri Jan Arogya Yojana?",
-   "options": [
-    "PMJAY",
-    "FAO",
-    "IUCN",
-    "SEZ"
-   ],
-   "answer": 0,
-   "explanation": "Pradhan Mantri Jan Arogya Yojana is abbreviated as PMJAY.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00242",
-   "question": "Which of the following abbreviations stands for Magnetic Ink Character Recognition?",
-   "options": [
-    "MICR",
-    "MRI",
-    "CPI",
-    "PMUY"
-   ],
-   "answer": 0,
-   "explanation": "Magnetic Ink Character Recognition is abbreviated as MICR.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00243",
-   "question": "Which of the following abbreviations stands for Human Immunodeficiency Virus?",
-   "options": [
-    "AIDS",
-    "HIV",
-    "SCO",
-    "FRBM"
-   ],
-   "answer": 1,
-   "explanation": "Human Immunodeficiency Virus is abbreviated as HIV.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00244",
-   "question": "Which of the following abbreviations stands for European Organization for Nuclear Research?",
-   "options": [
-    "IBC",
-    "SAARC",
-    "NEP",
-    "CERN"
-   ],
-   "answer": 3,
-   "explanation": "European Organization for Nuclear Research is abbreviated as CERN.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00245",
-   "question": "Which of the following abbreviations stands for National Council of Educational Research and Training?",
-   "options": [
-    "NCERT",
-    "CBIC",
-    "ITU",
-    "NPS"
-   ],
-   "answer": 0,
-   "explanation": "National Council of Educational Research and Training is abbreviated as NCERT.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00246",
-   "question": "Which of the following abbreviations stands for South Asian Association for Regional Cooperation?",
-   "options": [
-    "IOC",
-    "SAARC",
-    "LEO",
-    "GNP"
-   ],
-   "answer": 1,
-   "explanation": "South Asian Association for Regional Cooperation is abbreviated as SAARC.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00247",
-   "question": "Which of the following abbreviations stands for Navigation with Indian Constellation?",
-   "options": [
-    "BIS",
-    "FAO",
-    "AIIB",
-    "NavIC"
-   ],
-   "answer": 3,
-   "explanation": "Navigation with Indian Constellation is abbreviated as NavIC.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00248",
-   "question": "Which of the following abbreviations stands for Association of Mutual Funds in India?",
-   "options": [
-    "ASEAN",
-    "AMFI",
-    "SEZ",
-    "ISIN"
-   ],
-   "answer": 1,
-   "explanation": "Association of Mutual Funds in India is abbreviated as AMFI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00249",
-   "question": "Which of the following abbreviations stands for Central Board of Secondary Education?",
-   "options": [
-    "NET",
-    "SEZ",
-    "GDP",
-    "CBSE"
-   ],
-   "answer": 3,
-   "explanation": "Central Board of Secondary Education is abbreviated as CBSE.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00250",
-   "question": "Which of the following abbreviations stands for Common Law Admission Test?",
-   "options": [
-    "KVK",
-    "CLAT",
-    "HIV",
-    "PFRDA"
-   ],
-   "answer": 1,
-   "explanation": "Common Law Admission Test is abbreviated as CLAT.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00251",
-   "question": "Which of the following abbreviations stands for Tax Deducted at Source?",
-   "options": [
-    "NEET",
-    "ADB",
-    "TDS",
-    "SAARC"
-   ],
-   "answer": 2,
-   "explanation": "Tax Deducted at Source is abbreviated as TDS.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00252",
-   "question": "Which of the following abbreviations stands for Deoxyribonucleic Acid?",
-   "options": [
-    "PNB",
-    "IRDAI",
-    "DNA",
-    "LCD"
-   ],
-   "answer": 2,
-   "explanation": "Deoxyribonucleic Acid is abbreviated as DNA.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00253",
-   "question": "Which of the following abbreviations stands for Know Your Customer?",
-   "options": [
-    "KYC",
-    "EMF",
-    "ESA",
-    "IMO"
-   ],
-   "answer": 0,
-   "explanation": "Know Your Customer is abbreviated as KYC.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00254",
-   "question": "Which of the following abbreviations stands for Point of Sale?",
-   "options": [
-    "NCLT",
-    "NEET",
-    "BSF",
-    "POS"
-   ],
-   "answer": 3,
-   "explanation": "Point of Sale is abbreviated as POS.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00255",
-   "question": "Which of the following abbreviations stands for Wholesale Price Index?",
-   "options": [
-    "IMO",
-    "WPI",
-    "NAV",
-    "ADB"
-   ],
-   "answer": 1,
-   "explanation": "Wholesale Price Index is abbreviated as WPI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00256",
-   "question": "Which of the following abbreviations stands for Council of Scientific and Industrial Research?",
-   "options": [
-    "CSIR",
-    "IMA",
-    "IB",
-    "PSLV"
-   ],
-   "answer": 0,
-   "explanation": "Council of Scientific and Industrial Research is abbreviated as CSIR.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00257",
-   "question": "Which of the following abbreviations stands for Pradhan Mantri Jan Dhan Yojana?",
-   "options": [
-    "RNA",
-    "NTA",
-    "ICMR",
-    "PMJDY"
-   ],
-   "answer": 3,
-   "explanation": "Pradhan Mantri Jan Dhan Yojana is abbreviated as PMJDY.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00258",
-   "question": "Which of the following abbreviations stands for National Eligibility Test?",
-   "options": [
-    "G20",
-    "NPA",
-    "LED",
-    "NET"
-   ],
-   "answer": 3,
-   "explanation": "National Eligibility Test is abbreviated as NET.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00259",
-   "question": "Which of the following abbreviations stands for Liquid Crystal Display?",
-   "options": [
-    "ISS",
-    "CBI",
-    "CERN",
-    "LCD"
-   ],
-   "answer": 3,
-   "explanation": "Liquid Crystal Display is abbreviated as LCD.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00260",
-   "question": "Which of the following abbreviations stands for Small Industries Development Bank of India?",
-   "options": [
-    "PM-KISAN",
-    "SIDBI",
-    "GEO",
-    "CACP"
-   ],
-   "answer": 1,
-   "explanation": "Small Industries Development Bank of India is abbreviated as SIDBI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00261",
-   "question": "Which of the following abbreviations stands for World Intellectual Property Organization?",
-   "options": [
-    "UNDP",
-    "ADB",
-    "IOC",
-    "WIPO"
-   ],
-   "answer": 3,
-   "explanation": "World Intellectual Property Organization is abbreviated as WIPO.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00262",
-   "question": "Which of the following abbreviations stands for National Institution for Transforming India?",
-   "options": [
-    "RRB",
-    "NITI",
-    "BSE",
-    "FPI"
-   ],
-   "answer": 1,
-   "explanation": "National Institution for Transforming India is abbreviated as NITI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00263",
-   "question": "Which of the following abbreviations stands for Securities and Exchange Board of India?",
-   "options": [
-    "PPP",
-    "ESA",
-    "JEE",
-    "SEBI"
-   ],
-   "answer": 3,
-   "explanation": "Securities and Exchange Board of India is abbreviated as SEBI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00264",
-   "question": "Which of the following abbreviations stands for Micro, Small and Medium Enterprises?",
-   "options": [
-    "MSME",
-    "ICAO",
-    "SWAYAM",
-    "CSIR"
-   ],
-   "answer": 0,
-   "explanation": "Micro, Small and Medium Enterprises is abbreviated as MSME.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00265",
-   "question": "Which of the following abbreviations stands for State Bank of India?",
-   "options": [
-    "IRDAI",
-    "LED",
-    "IIP",
-    "SBI"
-   ],
-   "answer": 3,
-   "explanation": "State Bank of India is abbreviated as SBI.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00266",
-   "question": "Which of the following abbreviations stands for International Maritime Organization?",
-   "options": [
-    "IMO",
-    "UGC",
-    "UNICEF",
-    "NNP"
-   ],
-   "answer": 0,
-   "explanation": "International Maritime Organization is abbreviated as IMO.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00267",
-   "question": "Which of the following abbreviations stands for World Meteorological Organization?",
-   "options": [
-    "JAM",
-    "PSLV",
-    "RTE",
-    "WMO"
-   ],
-   "answer": 3,
-   "explanation": "World Meteorological Organization is abbreviated as WMO.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00268",
-   "question": "Which of the following abbreviations stands for National Service Scheme?",
-   "options": [
-    "MICR",
-    "NSS",
-    "AIIB",
-    "LED"
-   ],
-   "answer": 1,
-   "explanation": "National Service Scheme is abbreviated as NSS.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00269",
-   "question": "Which of the following abbreviations stands for Indian Council of Medical Research?",
-   "options": [
-    "IMA",
-    "IMO",
-    "ATK",
-    "ICMR"
-   ],
-   "answer": 3,
-   "explanation": "Indian Council of Medical Research is abbreviated as ICMR.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00270",
-   "question": "Which of the following abbreviations stands for Corporate Social Responsibility?",
-   "options": [
-    "CSR",
-    "CVC",
-    "HIV",
-    "GPS"
-   ],
-   "answer": 0,
-   "explanation": "Corporate Social Responsibility is abbreviated as CSR.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00271",
-   "question": "Which of the following abbreviations stands for Subscriber Identity Module?",
-   "options": [
-    "PIN",
-    "AIIB",
-    "SIM",
-    "RRB"
-   ],
-   "answer": 2,
-   "explanation": "Subscriber Identity Module is abbreviated as SIM.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00272",
    "question": "Which of the following abbreviations stands for Enforcement Directorate?",
    "options": [
-    "SCO",
+    "JEE",
+    "UGC",
     "ED",
-    "ITU",
-    "BrahMos"
+    "ICAR"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Enforcement Directorate is abbreviated as ED.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "abbreviations-00273",
-   "question": "Which of the following abbreviations stands for Sashastra Seema Bal?",
+   "id": "abbreviations-00229",
+   "question": "Which of the following abbreviations stands for Indian Financial System Code?",
    "options": [
-    "SSB",
-    "PMJDY",
-    "ESI",
-    "UNHCR"
-   ],
-   "answer": 0,
-   "explanation": "Sashastra Seema Bal is abbreviated as SSB.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00274",
-   "question": "Which of the following abbreviations stands for Asian Infrastructure Investment Bank?",
-   "options": [
-    "AIIB",
-    "DRDO",
-    "FRBM",
-    "ATK"
-   ],
-   "answer": 0,
-   "explanation": "Asian Infrastructure Investment Bank is abbreviated as AIIB.",
-   "topic": "Abbreviations",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "abbreviations-00275",
-   "question": "Which of the following abbreviations stands for Alternating Current?",
-   "options": [
-    "SAI",
-    "AMFI",
-    "WPI",
-    "AC"
+    "IIP",
+    "PIN",
+    "NDA",
+    "IFSC"
    ],
    "answer": 3,
-   "explanation": "Alternating Current is abbreviated as AC.",
+   "explanation": "Indian Financial System Code is abbreviated as IFSC.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "abbreviations-00276",
-   "question": "Which of the following abbreviations stands for Joint Entrance Examination?",
+   "id": "abbreviations-00230",
+   "question": "Which of the following abbreviations stands for National Education Policy?",
    "options": [
-    "DBT",
-    "JEE",
-    "ATP",
-    "NIA"
+    "NEP",
+    "CBIC",
+    "NABARD",
+    "ECG"
+   ],
+   "answer": 0,
+   "explanation": "National Education Policy is abbreviated as NEP.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00231",
+   "question": "Which of the following abbreviations stands for National Human Rights Commission?",
+   "options": [
+    "NHRC",
+    "ESA",
+    "WPI",
+    "ATP"
+   ],
+   "answer": 0,
+   "explanation": "National Human Rights Commission is abbreviated as NHRC.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00232",
+   "question": "Which of the following abbreviations stands for Immediate Payment Service?",
+   "options": [
+    "KVK",
+    "NCC",
+    "UNICEF",
+    "IMPS"
+   ],
+   "answer": 3,
+   "explanation": "Immediate Payment Service is abbreviated as IMPS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00233",
+   "question": "Which of the following abbreviations stands for Minimum Support Price?",
+   "options": [
+    "CBI",
+    "IMF",
+    "LED",
+    "MSP"
+   ],
+   "answer": 3,
+   "explanation": "Minimum Support Price is abbreviated as MSP.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00234",
+   "question": "Which of the following abbreviations stands for Federation Internationale de Football Association?",
+   "options": [
+    "JAM",
+    "FIFA",
+    "UGC",
+    "DRDO"
    ],
    "answer": 1,
-   "explanation": "Joint Entrance Examination is abbreviated as JEE.",
+   "explanation": "Federation Internationale de Football Association is abbreviated as FIFA.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "abbreviations-00277",
+   "id": "abbreviations-00235",
+   "question": "Which of the following abbreviations stands for Permanent Account Number?",
+   "options": [
+    "DIKSHA",
+    "PAN",
+    "UNESCO",
+    "IMF"
+   ],
+   "answer": 1,
+   "explanation": "Permanent Account Number is abbreviated as PAN.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00236",
+   "question": "Which of the following abbreviations stands for Commission for Agricultural Costs and Prices?",
+   "options": [
+    "UGC",
+    "CACP",
+    "PMFBY",
+    "GEO"
+   ],
+   "answer": 1,
+   "explanation": "Commission for Agricultural Costs and Prices is abbreviated as CACP.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00237",
+   "question": "Which of the following abbreviations stands for Indian Institute of Management?",
+   "options": [
+    "SIDBI",
+    "IIM",
+    "OPD",
+    "KYC"
+   ],
+   "answer": 1,
+   "explanation": "Indian Institute of Management is abbreviated as IIM.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00238",
+   "question": "Which of the following abbreviations stands for Universal Postal Union?",
+   "options": [
+    "ISIN",
+    "UPU",
+    "UNESCO",
+    "IRDAI"
+   ],
+   "answer": 1,
+   "explanation": "Universal Postal Union is abbreviated as UPU.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00239",
+   "question": "Which of the following abbreviations stands for North Atlantic Treaty Organization?",
+   "options": [
+    "SAARC",
+    "NATO",
+    "PAN",
+    "AIIB"
+   ],
+   "answer": 1,
+   "explanation": "North Atlantic Treaty Organization is abbreviated as NATO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00240",
+   "question": "Which of the following abbreviations stands for United Nations Environment Programme?",
+   "options": [
+    "GST",
+    "UNEP",
+    "IUCN",
+    "ATK"
+   ],
+   "answer": 1,
+   "explanation": "United Nations Environment Programme is abbreviated as UNEP.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00241",
+   "question": "Which of the following abbreviations stands for International Committee of the Red Cross?",
+   "options": [
+    "SIM",
+    "CBI",
+    "ICC cricket",
+    "ICRC"
+   ],
+   "answer": 3,
+   "explanation": "International Committee of the Red Cross is abbreviated as ICRC.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00242",
    "question": "Which of the following abbreviations stands for Foreign Portfolio Investment?",
    "options": [
     "FPI",
-    "ESI",
-    "CBDT",
-    "ICAO"
+    "CT",
+    "ED",
+    "CPI"
    ],
    "answer": 0,
    "explanation": "Foreign Portfolio Investment is abbreviated as FPI.",
@@ -4171,46 +3646,571 @@
    "source": "generated"
   },
   {
-   "id": "abbreviations-00278",
+   "id": "abbreviations-00243",
    "question": "Which of the following abbreviations stands for Digital Infrastructure for Knowledge Sharing?",
    "options": [
-    "DBT",
+    "IPO",
+    "NPS",
     "DIKSHA",
-    "IPL",
-    "CCTV"
+    "NSS"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Digital Infrastructure for Knowledge Sharing is abbreviated as DIKSHA.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "abbreviations-00279",
-   "question": "Which of the following abbreviations stands for Indian Military Academy?",
+   "id": "abbreviations-00244",
+   "question": "Which of the following abbreviations stands for Brazil, Russia, India, China and South Africa?",
+   "options": [
+    "G20",
+    "KVK",
+    "SARFAESI",
+    "BRICS"
+   ],
+   "answer": 3,
+   "explanation": "Brazil, Russia, India, China and South Africa is abbreviated as BRICS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00245",
+   "question": "Which of the following abbreviations stands for Organisation for Economic Co-operation and Development?",
    "options": [
     "CERN",
-    "NCC",
-    "IMA",
-    "NSG"
+    "IFSC",
+    "CSO",
+    "OECD"
+   ],
+   "answer": 3,
+   "explanation": "Organisation for Economic Co-operation and Development is abbreviated as OECD.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00246",
+   "question": "Which of the following abbreviations stands for Global Positioning System?",
+   "options": [
+    "BCCI",
+    "MSME",
+    "PDS",
+    "GPS"
+   ],
+   "answer": 3,
+   "explanation": "Global Positioning System is abbreviated as GPS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00247",
+   "question": "Which of the following abbreviations stands for Central Teacher Eligibility Test?",
+   "options": [
+    "DBT",
+    "CTET",
+    "PNB",
+    "LED"
+   ],
+   "answer": 1,
+   "explanation": "Central Teacher Eligibility Test is abbreviated as CTET.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00248",
+   "question": "Which of the following abbreviations stands for Border Security Force?",
+   "options": [
+    "RRB (Banking)",
+    "IRDAI",
+    "MGNREGS",
+    "BSF"
+   ],
+   "answer": 3,
+   "explanation": "Border Security Force is abbreviated as BSF.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00249",
+   "question": "Which of the following abbreviations stands for Shanghai Cooperation Organisation?",
+   "options": [
+    "SCO",
+    "IMO",
+    "GST",
+    "MSME"
+   ],
+   "answer": 0,
+   "explanation": "Shanghai Cooperation Organisation is abbreviated as SCO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00250",
+   "question": "Which of the following abbreviations stands for Food Corporation of India?",
+   "options": [
+    "ED",
+    "FCI",
+    "GEO",
+    "PM-KISAN"
+   ],
+   "answer": 1,
+   "explanation": "Food Corporation of India is abbreviated as FCI.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00251",
+   "question": "Which of the following abbreviations stands for International Space Station?",
+   "options": [
+    "CPI",
+    "BSF",
+    "ISS",
+    "IOC"
    ],
    "answer": 2,
+   "explanation": "International Space Station is abbreviated as ISS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00252",
+   "question": "Which of the following abbreviations stands for International Hockey Federation?",
+   "options": [
+    "FIH",
+    "NEET",
+    "GSLV",
+    "SEZ"
+   ],
+   "answer": 0,
+   "explanation": "International Hockey Federation is abbreviated as FIH.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00253",
+   "question": "Which of the following abbreviations stands for South Asian Association for Regional Cooperation?",
+   "options": [
+    "ATP",
+    "PMUY",
+    "SAARC",
+    "CBI"
+   ],
+   "answer": 2,
+   "explanation": "South Asian Association for Regional Cooperation is abbreviated as SAARC.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00254",
+   "question": "Which of the following abbreviations stands for Liquid Crystal Display?",
+   "options": [
+    "APY",
+    "LCD",
+    "ISRO",
+    "EMF"
+   ],
+   "answer": 1,
+   "explanation": "Liquid Crystal Display is abbreviated as LCD.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00255",
+   "question": "Which of the following abbreviations stands for Deoxyribonucleic Acid?",
+   "options": [
+    "FIFA",
+    "LCD",
+    "DNA",
+    "FPI"
+   ],
+   "answer": 2,
+   "explanation": "Deoxyribonucleic Acid is abbreviated as DNA.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00256",
+   "question": "Which of the following abbreviations stands for Magnetic Ink Character Recognition?",
+   "options": [
+    "PPP",
+    "MICR",
+    "RNA",
+    "SCO"
+   ],
+   "answer": 1,
+   "explanation": "Magnetic Ink Character Recognition is abbreviated as MICR.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00257",
+   "question": "Which of the following abbreviations stands for Sashastra Seema Bal?",
+   "options": [
+    "GSLV",
+    "NET",
+    "CERN",
+    "SSB"
+   ],
+   "answer": 3,
+   "explanation": "Sashastra Seema Bal is abbreviated as SSB.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00258",
+   "question": "Which of the following abbreviations stands for National Institution for Transforming India?",
+   "options": [
+    "NITI",
+    "PMUY",
+    "BSE",
+    "NHRC"
+   ],
+   "answer": 0,
+   "explanation": "National Institution for Transforming India is abbreviated as NITI.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00259",
+   "question": "Which of the following abbreviations stands for Airborne Warning and Control System?",
+   "options": [
+    "CTET",
+    "AWACS",
+    "RTE",
+    "SI"
+   ],
+   "answer": 1,
+   "explanation": "Airborne Warning and Control System is abbreviated as AWACS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00260",
+   "question": "Which of the following abbreviations stands for Polar Satellite Launch Vehicle?",
+   "options": [
+    "IMPS",
+    "PSLV",
+    "CPI",
+    "POS"
+   ],
+   "answer": 1,
+   "explanation": "Polar Satellite Launch Vehicle is abbreviated as PSLV.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00261",
+   "question": "Which of the following abbreviations stands for Personal Identification Number?",
+   "options": [
+    "SIM",
+    "PIN",
+    "IAEA",
+    "PMUY"
+   ],
+   "answer": 1,
+   "explanation": "Personal Identification Number is abbreviated as PIN.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00262",
+   "question": "Which of the following abbreviations stands for Launch Vehicle Mark 3?",
+   "options": [
+    "PFRDA",
+    "SEBI",
+    "UPU",
+    "LVM3"
+   ],
+   "answer": 3,
+   "explanation": "Launch Vehicle Mark 3 is abbreviated as LVM3.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00263",
+   "question": "Which of the following abbreviations stands for Pradhan Mantri Gram Sadak Yojana?",
+   "options": [
+    "SEBI",
+    "IBPS",
+    "FIFA",
+    "PMGSY"
+   ],
+   "answer": 3,
+   "explanation": "Pradhan Mantri Gram Sadak Yojana is abbreviated as PMGSY.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00264",
+   "question": "Which of the following abbreviations stands for Central Bureau of Investigation?",
+   "options": [
+    "D-mat",
+    "SEBI",
+    "MGNREGS",
+    "CBI"
+   ],
+   "answer": 3,
+   "explanation": "Central Bureau of Investigation is abbreviated as CBI.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00265",
+   "question": "Which of the following abbreviations stands for International Labour Organization?",
+   "options": [
+    "CVC",
+    "ILO",
+    "EMF",
+    "IFSC"
+   ],
+   "answer": 1,
+   "explanation": "International Labour Organization is abbreviated as ILO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00266",
+   "question": "Which of the following abbreviations stands for United Nations Development Programme?",
+   "options": [
+    "SI",
+    "CVC",
+    "UNDP",
+    "JEE"
+   ],
+   "answer": 2,
+   "explanation": "United Nations Development Programme is abbreviated as UNDP.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00267",
+   "question": "Which of the following abbreviations stands for World Health Organization?",
+   "options": [
+    "IMA",
+    "WHO",
+    "PMJDY",
+    "NABARD"
+   ],
+   "answer": 1,
+   "explanation": "World Health Organization is abbreviated as WHO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00268",
+   "question": "Which of the following abbreviations stands for Union Public Service Commission?",
+   "options": [
+    "IBC",
+    "MRI",
+    "UPSC",
+    "NavIC"
+   ],
+   "answer": 2,
+   "explanation": "Union Public Service Commission is abbreviated as UPSC.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00269",
+   "question": "Which of the following abbreviations stands for Indian Military Academy?",
+   "options": [
+    "IMPS",
+    "PFRDA",
+    "UNEP",
+    "IMA"
+   ],
+   "answer": 3,
    "explanation": "Indian Military Academy is abbreviated as IMA.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "abbreviations-00280",
-   "question": "Which of the following abbreviations stands for Brazil, Russia, India, China and South Africa?",
+   "id": "abbreviations-00270",
+   "question": "Which of the following abbreviations stands for Initial Public Offering?",
    "options": [
-    "BRICS",
-    "UNICEF",
-    "D-mat",
-    "CCTV"
+    "IPO",
+    "PIN",
+    "HIV",
+    "NCERT"
    ],
    "answer": 0,
-   "explanation": "Brazil, Russia, India, China and South Africa is abbreviated as BRICS.",
+   "explanation": "Initial Public Offering is abbreviated as IPO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00271",
+   "question": "Which of the following abbreviations stands for Public Distribution System?",
+   "options": [
+    "ATP",
+    "PDS",
+    "FCI",
+    "NDB"
+   ],
+   "answer": 1,
+   "explanation": "Public Distribution System is abbreviated as PDS.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00272",
+   "question": "Which of the following abbreviations stands for Indian Institute of Technology?",
+   "options": [
+    "HIV",
+    "SSB",
+    "NEFT",
+    "IIT"
+   ],
+   "answer": 3,
+   "explanation": "Indian Institute of Technology is abbreviated as IIT.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00273",
+   "question": "Which of the following abbreviations stands for National Testing Agency?",
+   "options": [
+    "NTA",
+    "ISO",
+    "IPO",
+    "AMFI"
+   ],
+   "answer": 0,
+   "explanation": "National Testing Agency is abbreviated as NTA.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00274",
+   "question": "Which of the following abbreviations stands for Council of Scientific and Industrial Research?",
+   "options": [
+    "WPI",
+    "CVC",
+    "CSIR",
+    "BrahMos"
+   ],
+   "answer": 2,
+   "explanation": "Council of Scientific and Industrial Research is abbreviated as CSIR.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00275",
+   "question": "Which of the following abbreviations stands for Geostationary Earth Orbit?",
+   "options": [
+    "IMA",
+    "GEO",
+    "ATP",
+    "UPI"
+   ],
+   "answer": 1,
+   "explanation": "Geostationary Earth Orbit is abbreviated as GEO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00276",
+   "question": "Which of the following abbreviations stands for Low Earth Orbit?",
+   "options": [
+    "NATO",
+    "LEO",
+    "UNDP",
+    "EMF"
+   ],
+   "answer": 1,
+   "explanation": "Low Earth Orbit is abbreviated as LEO.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00277",
+   "question": "Which of the following abbreviations stands for International Telecommunication Union?",
+   "options": [
+    "IB",
+    "GDP",
+    "PDS",
+    "ITU"
+   ],
+   "answer": 3,
+   "explanation": "International Telecommunication Union is abbreviated as ITU.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00278",
+   "question": "Which of the following abbreviations stands for Indian Council of Agricultural Research?",
+   "options": [
+    "FCI",
+    "CCTV",
+    "ICAR",
+    "WADA"
+   ],
+   "answer": 2,
+   "explanation": "Indian Council of Agricultural Research is abbreviated as ICAR.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00279",
+   "question": "Which of the following abbreviations stands for Direct Benefit Transfer?",
+   "options": [
+    "DBT",
+    "GEO",
+    "CERN",
+    "PPP"
+   ],
+   "answer": 0,
+   "explanation": "Direct Benefit Transfer is abbreviated as DBT.",
+   "topic": "Abbreviations",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "abbreviations-00280",
+   "question": "Which of the following abbreviations stands for Bureau of Indian Standards?",
+   "options": [
+    "WMO",
+    "NavIC",
+    "BIS",
+    "IPL"
+   ],
+   "answer": 2,
+   "explanation": "Bureau of Indian Standards is abbreviated as BIS.",
    "topic": "Abbreviations",
    "level": 3,
    "source": "generated"

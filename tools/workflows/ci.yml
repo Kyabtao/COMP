@@ -1,18 +1,11 @@
 # CI workflow for ExamSathi.
 #
-# Tracked in temp/ because a workflow file cannot be pushed under
-# .github/workflows/ — the automation token that builds these branches does
-# not have GitHub's `workflows` permission ("refusing to allow a GitHub App to
-# create or update workflow ... without workflows permission") — and GitHub
-# only runs workflows from .github/workflows/. GitHub Pages serves this
-# repository straight from main, so the deployed site includes this file.
-# This copy is the source of truth: install it with `npm run workflows`,
-# then commit and push from a machine (or with a token) that has the
-# permission.
+# Tracked in tools/workflows/ and synced to .github/workflows/ via `npm run workflows`.
+# GitHub only runs workflows from .github/workflows/.
 #
 # What it does (see README.md, "Deploying"): runs the regression suite,
-# validates the bank and checks that the files the browser asks for are
-# present — on pushes to main, on every pull request and on demand.
+# validates the bank and report freshness, checks workflow parity, tests the
+# news CLI and verifies that every file the browser asks for is present.
 
 name: CI
 
@@ -31,6 +24,8 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -43,8 +38,17 @@ jobs:
       - name: Run the regression suite
         run: npm test
 
-      - name: Validate the question bank
-        run: node tools/validate.js
+      - name: Validate the question bank and report
+        run: node tools/validate.js --check
+
+      # The .github/workflows/ copies can only be written by a token that has GitHub's
+      # `workflows` permission, so this reports drift (see README, "Verification")
+      # instead of failing the run until a maintainer installs them.
+      - name: Report workflow drift
+        run: |
+          if ! npm run workflows -- --check; then
+            echo "::warning file=.github/workflows ::.github/workflows/ is behind tools/workflows/ — run 'npm run workflows' and commit the result with a token that has the workflows permission."
+          fi
 
       - name: Verify the news & competition question updater CLI
         run: node tools/news.js --dry-run --offline --count 100
@@ -73,6 +77,12 @@ jobs:
             "assets/js/app.js"
           ].forEach(need);
 
+          /* every icon listed in site.webmanifest */
+          const webmanifest = JSON.parse(fs.readFileSync("site.webmanifest", "utf8"));
+          for (const icon of webmanifest.icons || []) {
+            if (icon && icon.src) need(icon.src);
+          }
+
           /* every category file the loader injects, taken from the manifest */
           const manifest = require("./tools/categories/index.js");
           for (const entry of manifest) {
@@ -83,6 +93,15 @@ jobs:
             } else if (entry.file) {
               need("tools/categories/" + entry.file + ".js");
             }
+          }
+
+          /* every daily paper listed in the manifest dailyIndex */
+          const vm = require("vm");
+          const ctx = { window: {}, module: { exports: null } };
+          vm.runInNewContext(fs.readFileSync("tools/categories/index.js", "utf8"), ctx);
+          const dates = (ctx.window.QBANK_DAILY_INDEX && ctx.window.QBANK_DAILY_INDEX.dates) || [];
+          for (const d of dates) {
+            if (d && d.date) need("tools/daily/" + d.date + ".js");
           }
 
           if (missing.length) {

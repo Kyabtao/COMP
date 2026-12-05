@@ -2,8 +2,8 @@
   "version": "v13.0",
   "mergeCount": 13,
   "lastMergeCommit": "a24ce2e22c9a5b3a7bf657917b94b6a7ec092aaa",
-  "generatedAt": "2026-11-04T05:02:14.218Z",
-  "totalQuestions": 34257,
+  "generatedAt": "2026-11-28T14:23:09.468Z",
+  "totalQuestions": 34256,
   "categories": [
     {
       "slug": "abbreviations",
@@ -117,7 +117,7 @@
     },
     {
       "slug": "reasoning",
-      "count": 1557,
+      "count": 1556,
       "target": 1000
     },
     {
@@ -208,7 +208,7 @@
   ],
   "daily": {
     "days": 16,
-    "questions": 1330,
+    "questions": 1329,
     "latest": "2026-11-03",
     "minted": []
   },

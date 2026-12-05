@@ -347,12 +347,12 @@
    "id": "biology-00023",
    "question": "What is the main function of the Neurons in the human body?",
    "options": [
-    "Helps in breathing",
-    "Transmission of nerve impulses",
-    "Sensitive layer of the eye",
-    "Pumping blood"
+    "Controls blood sugar",
+    "Filtration of blood and urine formation",
+    "Pumping blood",
+    "Transmission of nerve impulses"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Neurons is responsible for Transmission of nerve impulses.",
    "topic": "Human Body",
    "level": 2,
@@ -362,10 +362,10 @@
    "id": "biology-00024",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Vitamin E",
-    "Potassium",
+    "Vitamin B7",
+    "Vitamin D",
     "Vitamin B6",
-    "Iron"
+    "Potassium"
    ],
    "answer": 2,
    "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
@@ -377,12 +377,12 @@
    "id": "biology-00025",
    "question": "Which of the following causes Hepatitis B?",
    "options": [
-    "Leishmania donovani",
-    "Hepatitis B virus",
-    "Measles virus",
-    "Plasmodium"
+    "Neisseria meningitidis bacteria",
+    "Salmonella typhi bacteria",
+    "Plasmodium",
+    "Hepatitis B virus"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Hepatitis B is caused by Hepatitis B virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -392,12 +392,12 @@
    "id": "biology-00026",
    "question": "What is the main function of the Skin in the human body?",
    "options": [
-    "Protection and temperature regulation",
-    "Increase surface area for absorption",
-    "Basic filtering units of the kidney",
-    "Helps in breathing"
+    "Oxygen carrying pigment",
+    "Secretion of thyroxine",
+    "Exchange of gases",
+    "Protection and temperature regulation"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Skin is responsible for Protection and temperature regulation.",
    "topic": "Human Body",
    "level": 2,
@@ -407,12 +407,12 @@
    "id": "biology-00027",
    "question": "Deficiency of which nutrient causes Anaemia and bone disorders?",
    "options": [
-    "Vitamin B2",
     "Vitamin A",
-    "Copper",
-    "Vitamin B1"
+    "Phosphorus",
+    "Vitamin B1",
+    "Copper"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -422,12 +422,12 @@
    "id": "biology-00028",
    "question": "Which of the following causes Poliomyelitis?",
    "options": [
-    "Poliovirus",
-    "Sarcoptes scabiei mite",
-    "Hepatitis A virus",
-    "Leishmania donovani"
+    "Rhinovirus",
+    "Yersinia pestis bacteria",
+    "Dengue virus",
+    "Poliovirus"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Poliomyelitis is caused by Poliovirus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -437,9 +437,9 @@
    "id": "biology-00029",
    "question": "What is the main function of the Stomach in the human body?",
    "options": [
-    "Controls body metabolism",
-    "Transport of oxygen",
-    "Master gland of the body",
+    "Control centre of the body",
+    "Production of sperm",
+    "Clotting of blood",
     "Digestion of food"
    ],
    "answer": 3,
@@ -452,12 +452,12 @@
    "id": "biology-00030",
    "question": "Deficiency of which nutrient causes Megaloblastic anaemia?",
    "options": [
-    "Vitamin B1",
-    "Sodium",
     "Vitamin B9",
-    "Vitamin K"
+    "Copper",
+    "Iodine",
+    "Magnesium"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -467,9 +467,9 @@
    "id": "biology-00031",
    "question": "Which of the following causes Tuberculosis?",
    "options": [
-    "Streptococcus pneumoniae bacteria",
-    "Wuchereria bancrofti",
-    "Bacillus anthracis bacteria",
+    "Vibrio cholerae bacteria",
+    "Neisseria gonorrhoeae bacteria",
+    "Entamoeba histolytica",
     "Mycobacterium tuberculosis bacteria"
    ],
    "answer": 3,
@@ -483,9 +483,9 @@
    "question": "What is the main function of the Hemoglobin in the human body?",
    "options": [
     "Oxygen carrying pigment",
-    "Filtration of blood and urine formation",
-    "Basic filtering units of the kidney",
-    "Production of sperm"
+    "Controls body metabolism",
+    "Absorption of water",
+    "Detoxification and bile secretion"
    ],
    "answer": 0,
    "explanation": "The Hemoglobin is responsible for Oxygen carrying pigment.",
@@ -497,12 +497,12 @@
    "id": "biology-00033",
    "question": "Deficiency of which nutrient causes Tetany?",
    "options": [
-    "Vitamin B2",
     "Vitamin B1",
     "Magnesium",
-    "Vitamin B5"
+    "Vitamin D",
+    "Vitamin A"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Deficiency of Magnesium causes Tetany.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -513,9 +513,9 @@
    "question": "Which of the following causes Common cold?",
    "options": [
     "Rhinovirus",
-    "Salmonella typhi bacteria",
-    "Hepatitis A virus",
-    "Neisseria gonorrhoeae bacteria"
+    "Streptococcus pneumoniae bacteria",
+    "Clostridium tetani bacteria",
+    "Chikungunya virus"
    ],
    "answer": 0,
    "explanation": "Common cold is caused by Rhinovirus.",
@@ -527,10 +527,10 @@
    "id": "biology-00035",
    "question": "What is the main function of the Platelets in the human body?",
    "options": [
-    "Production of blood cells",
+    "Refraction of light in the eye",
     "Clotting of blood",
-    "Protection and temperature regulation",
-    "Pumping blood"
+    "Increase surface area for absorption",
+    "Secretion of thyroxine"
    ],
    "answer": 1,
    "explanation": "The Platelets is responsible for Clotting of blood.",
@@ -542,9 +542,9 @@
    "id": "biology-00036",
    "question": "Deficiency of which nutrient causes Growth retardation?",
    "options": [
-    "Vitamin K",
-    "Vitamin B5",
-    "Copper",
+    "Iodine",
+    "Vitamin B1",
+    "Fluorine",
     "Zinc"
    ],
    "answer": 3,
@@ -557,10 +557,10 @@
    "id": "biology-00037",
    "question": "Which of the following causes Amoebic dysentery?",
    "options": [
-    "Influenza virus",
+    "Mumps virus",
     "Entamoeba histolytica",
-    "Poliovirus",
-    "Plasmodium"
+    "Sarcoptes scabiei mite",
+    "Yersinia pestis bacteria"
    ],
    "answer": 1,
    "explanation": "Amoebic dysentery is caused by Entamoeba histolytica.",
@@ -572,12 +572,12 @@
    "id": "biology-00038",
    "question": "What is the main function of the Lungs in the human body?",
    "options": [
-    "Oxygen carrying pigment",
-    "Absorption of water",
-    "Transport of oxygen",
-    "Exchange of gases"
+    "Exchange of gases",
+    "Exchange of oxygen and carbon dioxide",
+    "Detoxification and bile secretion",
+    "Formation of blood cells"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Lungs is responsible for Exchange of gases.",
    "topic": "Human Body",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "biology-00039",
    "question": "Deficiency of which nutrient causes Pernicious anaemia?",
    "options": [
-    "Iodine",
-    "Vitamin A",
     "Vitamin B12",
-    "Vitamin B6"
+    "Vitamin B9",
+    "Potassium",
+    "Vitamin E"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -602,12 +602,12 @@
    "id": "biology-00040",
    "question": "Which of the following causes Dengue?",
    "options": [
-    "Rhinovirus",
-    "Clostridium tetani bacteria",
-    "Wuchereria bancrofti",
-    "Dengue virus"
+    "Dengue virus",
+    "Human Immunodeficiency Virus",
+    "Chikungunya virus",
+    "Bordetella pertussis bacteria"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Dengue is caused by Dengue virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -617,12 +617,12 @@
    "id": "biology-00041",
    "question": "What is the main function of the Pituitary gland in the human body?",
    "options": [
-    "Formation of blood cells",
-    "Hearing in the ear",
+    "Secretion of adrenaline",
     "Master gland of the body",
+    "Refraction of light in the eye",
     "Largest vein"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The Pituitary gland is responsible for Master gland of the body.",
    "topic": "Human Body",
    "level": 2,
@@ -632,12 +632,12 @@
    "id": "biology-00042",
    "question": "Deficiency of which nutrient causes Rickets in children?",
    "options": [
+    "Vitamin A",
     "Phosphorus",
-    "Iodine",
-    "Vitamin B9",
-    "Vitamin B7"
+    "Copper",
+    "Iodine"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Deficiency of Phosphorus causes Rickets in children.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -647,12 +647,12 @@
    "id": "biology-00043",
    "question": "Which of the following causes Anthrax?",
    "options": [
-    "Bordetella pertussis bacteria",
-    "Varicella zoster virus",
+    "Rabies virus",
     "Bacillus anthracis bacteria",
+    "Mumps virus",
     "Yellow fever virus"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Anthrax is caused by Bacillus anthracis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -662,10 +662,10 @@
    "id": "biology-00044",
    "question": "What is the main function of the White blood cells in the human body?",
    "options": [
-    "Production of blood cells",
+    "Clotting of blood",
     "Body immunity",
-    "Secretion of insulin",
-    "Digestion of food"
+    "Production of eggs",
+    "Master gland of the body"
    ],
    "answer": 1,
    "explanation": "The White blood cells is responsible for Body immunity.",
@@ -677,12 +677,12 @@
    "id": "biology-00045",
    "question": "Deficiency of which nutrient causes Pellagra?",
    "options": [
-    "Phosphorus",
     "Vitamin B3",
-    "Potassium",
-    "Zinc"
+    "Vitamin B2",
+    "Zinc",
+    "Vitamin B9"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -692,12 +692,12 @@
    "id": "biology-00046",
    "question": "Which of the following causes Ringworm?",
    "options": [
-    "Influenza virus",
-    "Fungi",
-    "Corynebacterium diphtheriae bacteria",
-    "Mycobacterium tuberculosis bacteria"
+    "Treponema pallidum bacteria",
+    "Entamoeba histolytica",
+    "Hepatitis B virus",
+    "Fungi"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Ringworm is caused by Fungi.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -707,12 +707,12 @@
    "id": "biology-00047",
    "question": "What is the main function of the Diaphragm in the human body?",
    "options": [
-    "Controls blood sugar",
-    "Exchange of gases",
-    "Detoxification and bile secretion",
-    "Helps in breathing"
+    "Production of eggs",
+    "Helps in breathing",
+    "Exchange of oxygen and carbon dioxide",
+    "Largest vein"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The Diaphragm is responsible for Helps in breathing.",
    "topic": "Human Body",
    "level": 2,
@@ -722,12 +722,12 @@
    "id": "biology-00048",
    "question": "Deficiency of which nutrient causes Osteoporosis?",
    "options": [
-    "Vitamin D",
-    "Iron",
     "Calcium",
-    "Vitamin K and Protein"
+    "Vitamin B3",
+    "Vitamin B9",
+    "Magnesium"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Calcium causes Osteoporosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -737,12 +737,12 @@
    "id": "biology-00049",
    "question": "Which of the following causes Kala-azar?",
    "options": [
-    "Neisseria meningitidis bacteria",
-    "Dengue virus",
-    "Chikungunya virus",
-    "Leishmania donovani"
+    "Treponema pallidum bacteria",
+    "Leishmania donovani",
+    "Mycobacterium leprae bacteria",
+    "Influenza virus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Kala-azar is caused by Leishmania donovani.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -752,12 +752,12 @@
    "id": "biology-00050",
    "question": "What is the main function of the Aorta in the human body?",
    "options": [
+    "Filtration of blood and urine formation",
     "Largest artery",
-    "Secretion of insulin",
-    "Taste and speech",
-    "Body immunity"
+    "Exchange of oxygen and carbon dioxide",
+    "Exchange of gases"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Aorta is responsible for Largest artery.",
    "topic": "Human Body",
    "level": 2,
@@ -767,12 +767,12 @@
    "id": "biology-00051",
    "question": "Deficiency of which nutrient causes Dermatitis?",
    "options": [
+    "Vitamin B1",
     "Vitamin B7",
     "Phosphorus",
-    "Vitamin B5",
-    "Vitamin B2"
+    "Vitamin K and Protein"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -782,12 +782,12 @@
    "id": "biology-00052",
    "question": "Which of the following causes Sleeping sickness?",
    "options": [
+    "Bacillus anthracis bacteria",
+    "Dengue virus",
     "Trypanosoma brucei",
-    "Corynebacterium diphtheriae bacteria",
-    "Variola virus",
-    "Fungi"
+    "Influenza virus"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sleeping sickness is caused by Trypanosoma brucei.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -797,9 +797,9 @@
    "id": "biology-00053",
    "question": "What is the main function of the Vena cava in the human body?",
    "options": [
-    "Filtration of blood and urine formation",
-    "Transmission of nerve impulses",
-    "Master gland of the body",
+    "Taste and speech",
+    "Control centre of the body",
+    "Basic filtering units of the kidney",
     "Largest vein"
    ],
    "answer": 3,
@@ -812,12 +812,12 @@
    "id": "biology-00054",
    "question": "Deficiency of which nutrient causes Paresthesia?",
    "options": [
+    "Vitamin A",
     "Vitamin B5",
-    "Vitamin B7",
-    "Vitamin B1",
-    "Vitamin A"
+    "Iron",
+    "Vitamin D"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -827,12 +827,12 @@
    "id": "biology-00055",
    "question": "Which of the following causes Yellow fever?",
    "options": [
-    "Salmonella typhi bacteria",
-    "Hepatitis B virus",
-    "Bacillus anthracis bacteria",
-    "Yellow fever virus"
+    "Rabies virus",
+    "Varicella zoster virus",
+    "Yellow fever virus",
+    "Mycobacterium leprae bacteria"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Yellow fever is caused by Yellow fever virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -842,12 +842,12 @@
    "id": "biology-00056",
    "question": "What is the main function of the Thyroid gland in the human body?",
    "options": [
-    "Production of sperm",
-    "Hearing in the ear",
+    "Clotting of blood",
     "Secretion of thyroxine",
-    "Formation of blood cells"
+    "Digestion of food",
+    "Sensitive layer of the eye"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The Thyroid gland is responsible for Secretion of thyroxine.",
    "topic": "Human Body",
    "level": 2,
@@ -858,9 +858,9 @@
    "question": "Deficiency of which nutrient causes Dehydration?",
    "options": [
     "Sodium",
-    "Vitamin B7",
     "Vitamin D",
-    "Vitamin C"
+    "Vitamin B12",
+    "Fluorine"
    ],
    "answer": 0,
    "explanation": "Deficiency of Sodium causes Dehydration.",
@@ -872,10 +872,10 @@
    "id": "biology-00058",
    "question": "Which of the following causes Plague?",
    "options": [
-    "Neisseria gonorrhoeae bacteria",
-    "Varicella zoster virus",
+    "Leishmania donovani",
+    "Trypanosoma brucei",
     "Yersinia pestis bacteria",
-    "Bordetella pertussis bacteria"
+    "Vibrio cholerae bacteria"
    ],
    "answer": 2,
    "explanation": "Plague is caused by Yersinia pestis bacteria.",
@@ -887,12 +887,12 @@
    "id": "biology-00059",
    "question": "What is the main function of the Bone marrow in the human body?",
    "options": [
-    "Digestion of food",
+    "Control centre of the body",
+    "Largest vein",
     "Production of blood cells",
-    "Production of sperm",
-    "Formation of blood cells"
+    "Refraction of light in the eye"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Bone marrow is responsible for Production of blood cells.",
    "topic": "Human Body",
    "level": 2,
@@ -902,12 +902,12 @@
    "id": "biology-00060",
    "question": "Deficiency of which nutrient causes Excessive bleeding?",
    "options": [
+    "Vitamin B12",
+    "Fluorine",
     "Vitamin K",
-    "Potassium",
-    "Vitamin B5",
-    "Sodium"
+    "Vitamin E"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -917,10 +917,10 @@
    "id": "biology-00061",
    "question": "Which of the following causes Influenza?",
    "options": [
-    "Mycobacterium tuberculosis bacteria",
+    "Trypanosoma brucei",
     "Influenza virus",
-    "Neisseria gonorrhoeae bacteria",
-    "Bordetella pertussis bacteria"
+    "Rabies virus",
+    "Mycobacterium leprae bacteria"
    ],
    "answer": 1,
    "explanation": "Influenza is caused by Influenza virus.",
@@ -932,12 +932,12 @@
    "id": "biology-00062",
    "question": "What is the main function of the Testes in the human body?",
    "options": [
-    "Controls blood sugar",
     "Production of sperm",
-    "Production of blood cells",
-    "Exchange of gases"
+    "Helps in breathing",
+    "Basic filtering units of the kidney",
+    "Secretion of thyroxine"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Testes is responsible for Production of sperm.",
    "topic": "Human Body",
    "level": 2,
@@ -947,12 +947,12 @@
    "id": "biology-00063",
    "question": "Deficiency of which nutrient causes Rickets?",
    "options": [
-    "Vitamin B7",
+    "Phosphorus",
+    "Magnesium",
     "Vitamin D",
-    "Copper",
-    "Vitamin K and Protein"
+    "Vitamin B5"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Deficiency of Vitamin D causes Rickets.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -962,12 +962,12 @@
    "id": "biology-00064",
    "question": "Which of the following causes Gonorrhoea?",
    "options": [
-    "Neisseria meningitidis bacteria",
-    "Neisseria gonorrhoeae bacteria",
-    "Influenza virus",
-    "Dengue virus"
+    "Mycobacterium tuberculosis bacteria",
+    "Varicella zoster virus",
+    "Human Immunodeficiency Virus",
+    "Neisseria gonorrhoeae bacteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Gonorrhoea is caused by Neisseria gonorrhoeae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -977,9 +977,9 @@
    "id": "biology-00065",
    "question": "What is the main function of the Alveoli in the human body?",
    "options": [
+    "Clotting of blood",
+    "Basic filtering units of the kidney",
     "Taste and speech",
-    "Absorption of digested food",
-    "Protection and temperature regulation",
     "Exchange of oxygen and carbon dioxide"
    ],
    "answer": 3,
@@ -992,12 +992,12 @@
    "id": "biology-00066",
    "question": "Deficiency of which nutrient causes Ariboflavinosis?",
    "options": [
-    "Vitamin B3",
-    "Sodium",
-    "Vitamin K and Protein",
-    "Vitamin B2"
+    "Calcium",
+    "Vitamin B2",
+    "Vitamin C",
+    "Phosphorus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1007,9 +1007,9 @@
    "id": "biology-00067",
    "question": "Which of the following causes AIDS?",
    "options": [
-    "Variola virus",
-    "Mycobacterium leprae bacteria",
-    "Poliovirus",
+    "Wuchereria bancrofti",
+    "Leishmania donovani",
+    "Hepatitis A virus",
     "Human Immunodeficiency Virus"
    ],
    "answer": 3,
@@ -1022,12 +1022,12 @@
    "id": "biology-00068",
    "question": "What is the main function of the Large intestine in the human body?",
    "options": [
-    "Digestion of food",
-    "Transmission of nerve impulses",
-    "Exchange of oxygen and carbon dioxide",
-    "Absorption of water"
+    "Master gland of the body",
+    "Increase surface area for absorption",
+    "Absorption of water",
+    "Helps in breathing"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Large intestine is responsible for Absorption of water.",
    "topic": "Human Body",
    "level": 2,
@@ -1037,10 +1037,10 @@
    "id": "biology-00069",
    "question": "Deficiency of which nutrient causes Beri Beri?",
    "options": [
-    "Iodine",
+    "Vitamin D",
     "Vitamin B1",
-    "Magnesium",
-    "Sodium"
+    "Vitamin B6",
+    "Vitamin A"
    ],
    "answer": 1,
    "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
@@ -1052,12 +1052,12 @@
    "id": "biology-00070",
    "question": "Which of the following causes Tetanus?",
    "options": [
+    "Varicella zoster virus",
     "Mycobacterium tuberculosis bacteria",
-    "Hepatitis B virus",
-    "Human Immunodeficiency Virus",
-    "Clostridium tetani bacteria"
+    "Clostridium tetani bacteria",
+    "Bordetella pertussis bacteria"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Tetanus is caused by Clostridium tetani bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1067,12 +1067,12 @@
    "id": "biology-00071",
    "question": "What is the main function of the Villi in the human body?",
    "options": [
+    "Exchange of gases",
     "Increase surface area for absorption",
-    "Basic filtering units of the kidney",
-    "Oxygen carrying pigment",
-    "Refraction of light in the eye"
+    "Digestion of food",
+    "Largest artery"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Villi is responsible for Increase surface area for absorption.",
    "topic": "Human Body",
    "level": 2,
@@ -1082,10 +1082,10 @@
    "id": "biology-00072",
    "question": "Deficiency of which nutrient causes Haemolysis of red blood cells?",
    "options": [
-    "Magnesium",
+    "Vitamin B5",
     "Vitamin E",
-    "Vitamin B9",
-    "Vitamin C"
+    "Zinc",
+    "Fluorine"
    ],
    "answer": 1,
    "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
@@ -1098,9 +1098,9 @@
    "question": "Which of the following causes Scabies?",
    "options": [
     "Sarcoptes scabiei mite",
-    "Hepatitis A virus",
-    "Rhinovirus",
-    "Mumps virus"
+    "Dengue virus",
+    "Fungi",
+    "Plasmodium"
    ],
    "answer": 0,
    "explanation": "Scabies is caused by Sarcoptes scabiei mite.",
@@ -1112,12 +1112,12 @@
    "id": "biology-00074",
    "question": "What is the main function of the Adrenal gland in the human body?",
    "options": [
+    "Master gland of the body",
+    "Largest vein",
     "Secretion of adrenaline",
-    "Pumping blood",
-    "Helps in breathing",
-    "Protection and temperature regulation"
+    "Controls blood sugar"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The Adrenal gland is responsible for Secretion of adrenaline.",
    "topic": "Human Body",
    "level": 2,
@@ -1127,12 +1127,12 @@
    "id": "biology-00075",
    "question": "Deficiency of which nutrient causes Goitre?",
    "options": [
-    "Magnesium",
-    "Potassium",
     "Iodine",
-    "Zinc"
+    "Copper",
+    "Vitamin B1",
+    "Vitamin K"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Deficiency of Iodine causes Goitre.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1142,12 +1142,12 @@
    "id": "biology-00076",
    "question": "Which of the following causes Rabies?",
    "options": [
-    "Rabies virus",
-    "Plasmodium",
+    "Trypanosoma brucei",
+    "Fungi",
     "Leishmania donovani",
-    "Poliovirus"
+    "Rabies virus"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rabies is caused by Rabies virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1157,12 +1157,12 @@
    "id": "biology-00077",
    "question": "What is the main function of the Small intestine in the human body?",
    "options": [
-    "Absorption of digested food",
-    "Controls body metabolism",
-    "Exchange of oxygen and carbon dioxide",
-    "Master gland of the body"
+    "Oxygen carrying pigment",
+    "Taste and speech",
+    "Transport of nutrients",
+    "Absorption of digested food"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Small intestine is responsible for Absorption of digested food.",
    "topic": "Human Body",
    "level": 2,
@@ -1172,12 +1172,12 @@
    "id": "biology-00078",
    "question": "Deficiency of which nutrient causes Anaemia?",
    "options": [
-    "Vitamin B9",
-    "Iodine",
-    "Potassium",
-    "Iron"
+    "Sodium",
+    "Iron",
+    "Vitamin E",
+    "Vitamin K"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Deficiency of Iron causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1187,12 +1187,12 @@
    "id": "biology-00079",
    "question": "Which of the following causes Leprosy?",
    "options": [
-    "Mycobacterium leprae bacteria",
-    "Streptococcus pneumoniae bacteria",
-    "Human Immunodeficiency Virus",
-    "Bacillus anthracis bacteria"
+    "Fungi",
+    "Measles virus",
+    "Salmonella typhi bacteria",
+    "Mycobacterium leprae bacteria"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Leprosy is caused by Mycobacterium leprae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1202,12 +1202,12 @@
    "id": "biology-00080",
    "question": "What is the main function of the Cornea in the human body?",
    "options": [
-    "Absorption of digested food",
-    "Exchange of gases",
-    "Master gland of the body",
-    "Refraction of light in the eye"
+    "Helps in breathing",
+    "Refraction of light in the eye",
+    "Detoxification and bile secretion",
+    "Exchange of gases"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The Cornea is responsible for Refraction of light in the eye.",
    "topic": "Human Body",
    "level": 2,
@@ -1217,12 +1217,12 @@
    "id": "biology-00081",
    "question": "Deficiency of which nutrient causes Tooth decay?",
    "options": [
-    "Sodium",
-    "Vitamin K and Protein",
-    "Magnesium",
-    "Fluorine"
+    "Vitamin D",
+    "Vitamin C",
+    "Fluorine",
+    "Iron"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Deficiency of Fluorine causes Tooth decay.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1232,12 +1232,12 @@
    "id": "biology-00082",
    "question": "Which of the following causes Mumps?",
    "options": [
-    "Mycobacterium leprae bacteria",
+    "Varicella zoster virus",
     "Dengue virus",
-    "Bacillus anthracis bacteria",
-    "Mumps virus"
+    "Mumps virus",
+    "Chikungunya virus"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Mumps is caused by Mumps virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1247,12 +1247,12 @@
    "id": "biology-00083",
    "question": "What is the main function of the Kidneys in the human body?",
    "options": [
+    "Clotting of blood",
     "Filtration of blood and urine formation",
-    "Body immunity",
-    "Oxygen carrying pigment",
-    "Basic filtering units of the kidney"
+    "Refraction of light in the eye",
+    "Detoxification and bile secretion"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Kidneys is responsible for Filtration of blood and urine formation.",
    "topic": "Human Body",
    "level": 2,
@@ -1262,10 +1262,10 @@
    "id": "biology-00084",
    "question": "Deficiency of which nutrient causes Scurvy?",
    "options": [
-    "Copper",
+    "Vitamin B9",
     "Vitamin C",
-    "Vitamin B12",
-    "Iodine"
+    "Vitamin A",
+    "Vitamin E"
    ],
    "answer": 1,
    "explanation": "Deficiency of Vitamin C causes Scurvy.",
@@ -1278,9 +1278,9 @@
    "question": "Which of the following causes Typhoid?",
    "options": [
     "Salmonella typhi bacteria",
-    "Fungi",
-    "Rhinovirus",
-    "Hepatitis A virus"
+    "Hepatitis A virus",
+    "Yersinia pestis bacteria",
+    "Measles virus"
    ],
    "answer": 0,
    "explanation": "Typhoid is caused by Salmonella typhi bacteria.",
@@ -1292,10 +1292,10 @@
    "id": "biology-00086",
    "question": "What is the main function of the Cochlea in the human body?",
    "options": [
-    "Transport of oxygen",
+    "Detoxification and bile secretion",
     "Hearing in the ear",
-    "Secretion of insulin",
-    "Exchange of gases"
+    "Basic filtering units of the kidney",
+    "Oxygen carrying pigment"
    ],
    "answer": 1,
    "explanation": "The Cochlea is responsible for Hearing in the ear.",
@@ -1308,9 +1308,9 @@
    "question": "Deficiency of which nutrient causes Muscle weakness?",
    "options": [
     "Potassium",
-    "Iodine",
-    "Vitamin B5",
-    "Vitamin A"
+    "Vitamin B6",
+    "Iron",
+    "Vitamin B2"
    ],
    "answer": 0,
    "explanation": "Deficiency of Potassium causes Muscle weakness.",
@@ -1322,12 +1322,12 @@
    "id": "biology-00088",
    "question": "Which of the following causes Chickenpox?",
    "options": [
-    "Wuchereria bancrofti",
     "Varicella zoster virus",
-    "Corynebacterium diphtheriae bacteria",
-    "Dengue virus"
+    "Treponema pallidum bacteria",
+    "Chikungunya virus",
+    "Yellow fever virus"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Chickenpox is caused by Varicella zoster virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1337,12 +1337,12 @@
    "id": "biology-00089",
    "question": "What is the main function of the Heart in the human body?",
    "options": [
-    "Formation of blood cells",
-    "Clotting of blood",
-    "Sensitive layer of the eye",
-    "Pumping blood"
+    "Pumping blood",
+    "Production of blood cells",
+    "Secretion of adrenaline",
+    "Master gland of the body"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Heart is responsible for Pumping blood.",
    "topic": "Human Body",
    "level": 2,
@@ -1352,12 +1352,12 @@
    "id": "biology-00090",
    "question": "Deficiency of which nutrient causes Delayed blood clotting?",
    "options": [
-    "Vitamin B5",
-    "Vitamin B2",
-    "Sodium",
-    "Vitamin K and Protein"
+    "Vitamin K and Protein",
+    "Magnesium",
+    "Iron",
+    "Potassium"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
@@ -1367,12 +1367,12 @@
    "id": "biology-00091",
    "question": "Which of the following causes Malaria?",
    "options": [
-    "Bordetella pertussis bacteria",
-    "Entamoeba histolytica",
-    "Measles virus",
-    "Plasmodium"
+    "Variola virus",
+    "Plasmodium",
+    "Yersinia pestis bacteria",
+    "Bacillus anthracis bacteria"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Malaria is caused by Plasmodium.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1382,10 +1382,10 @@
    "id": "biology-00092",
    "question": "What is the main function of the Brain in the human body?",
    "options": [
-    "Taste and speech",
+    "Pumping blood",
     "Control centre of the body",
-    "Clotting of blood",
-    "Filtration of blood and urine formation"
+    "Controls blood sugar",
+    "Largest artery"
    ],
    "answer": 1,
    "explanation": "The Brain is responsible for Control centre of the body.",
@@ -1395,15 +1395,15 @@
   },
   {
    "id": "biology-00093",
-   "question": "Which disease is caused by the deficiency of Vitamin K and Protein?",
+   "question": "Which disease is caused by the deficiency of Vitamin B3?",
    "options": [
-    "Haemolysis of red blood cells",
-    "Growth retardation",
-    "Megaloblastic anaemia",
-    "Delayed blood clotting"
+    "Ariboflavinosis",
+    "Rickets in children",
+    "Osteoporosis",
+    "Pellagra"
    ],
    "answer": 3,
-   "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
+   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1412,12 +1412,12 @@
    "id": "biology-00094",
    "question": "Which of the following causes Cholera?",
    "options": [
-    "Variola virus",
-    "Vibrio cholerae bacteria",
-    "Entamoeba histolytica",
-    "Salmonella typhi bacteria"
+    "Leishmania donovani",
+    "Plasmodium",
+    "Fungi",
+    "Vibrio cholerae bacteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Cholera is caused by Vibrio cholerae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1427,12 +1427,12 @@
    "id": "biology-00095",
    "question": "What is the main function of the Nephrons in the human body?",
    "options": [
-    "Exchange of oxygen and carbon dioxide",
-    "Detoxification and bile secretion",
-    "Digestion of food",
-    "Basic filtering units of the kidney"
+    "Filtration of blood and urine formation",
+    "Secretion of adrenaline",
+    "Basic filtering units of the kidney",
+    "Exchange of oxygen and carbon dioxide"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The Nephrons is responsible for Basic filtering units of the kidney.",
    "topic": "Human Body",
    "level": 2,
@@ -1440,15 +1440,15 @@
   },
   {
    "id": "biology-00096",
-   "question": "Which disease is caused by the deficiency of Fluorine?",
+   "question": "Which disease is caused by the deficiency of Vitamin B6?",
    "options": [
-    "Rickets",
-    "Tooth decay",
-    "Goitre",
-    "Anaemia and bone disorders"
+    "Anaemia",
+    "Growth retardation",
+    "Paresthesia",
+    "Dermatitis"
    ],
-   "answer": 1,
-   "explanation": "Deficiency of Fluorine causes Tooth decay.",
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1457,12 +1457,12 @@
    "id": "biology-00097",
    "question": "Which of the following causes Hepatitis A?",
    "options": [
-    "Human Immunodeficiency Virus",
-    "Chikungunya virus",
-    "Mycobacterium tuberculosis bacteria",
-    "Hepatitis A virus"
+    "Hepatitis A virus",
+    "Treponema pallidum bacteria",
+    "Varicella zoster virus",
+    "Rabies virus"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Hepatitis A is caused by Hepatitis A virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1472,10 +1472,10 @@
    "id": "biology-00098",
    "question": "What is the main function of the Insulin in the human body?",
    "options": [
-    "Digestion of food",
+    "Largest vein",
     "Controls blood sugar",
-    "Protection and temperature regulation",
-    "Control centre of the body"
+    "Secretion of thyroxine",
+    "Transmission of nerve impulses"
    ],
    "answer": 1,
    "explanation": "The Insulin is responsible for Controls blood sugar.",
@@ -1485,15 +1485,15 @@
   },
   {
    "id": "biology-00099",
-   "question": "Which disease is caused by the deficiency of Vitamin B9?",
+   "question": "Which disease is caused by the deficiency of Vitamin E?",
    "options": [
-    "Megaloblastic anaemia",
-    "Growth retardation",
-    "Tetany",
-    "Ariboflavinosis"
+    "Pernicious anaemia",
+    "Haemolysis of red blood cells",
+    "Excessive bleeding",
+    "Megaloblastic anaemia"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1502,10 +1502,10 @@
    "id": "biology-00100",
    "question": "Which of the following causes Meningitis?",
    "options": [
-    "Mycobacterium tuberculosis bacteria",
+    "Fungi",
     "Neisseria meningitidis bacteria",
-    "Poliovirus",
-    "Vibrio cholerae bacteria"
+    "Leishmania donovani",
+    "Streptococcus pneumoniae bacteria"
    ],
    "answer": 1,
    "explanation": "Meningitis is caused by Neisseria meningitidis bacteria.",
@@ -1517,12 +1517,12 @@
    "id": "biology-00101",
    "question": "What is the main function of the Plasma in the human body?",
    "options": [
-    "Oxygen carrying pigment",
-    "Digestion of food",
     "Transport of nutrients",
-    "Control centre of the body"
+    "Secretion of thyroxine",
+    "Controls body metabolism",
+    "Oxygen carrying pigment"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The Plasma is responsible for Transport of nutrients.",
    "topic": "Human Body",
    "level": 2,
@@ -1530,15 +1530,15 @@
   },
   {
    "id": "biology-00102",
-   "question": "Which disease is caused by the deficiency of Vitamin B3?",
+   "question": "Which disease is caused by the deficiency of Vitamin C?",
    "options": [
+    "Beri Beri",
+    "Haemolysis of red blood cells",
     "Tooth decay",
-    "Excessive bleeding",
-    "Pellagra",
-    "Osteoporosis"
+    "Scurvy"
    ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B3 causes Pellagra.",
+   "answer": 3,
+   "explanation": "Deficiency of Vitamin C causes Scurvy.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1547,10 +1547,10 @@
    "id": "biology-00103",
    "question": "Which of the following causes Athlete's foot?",
    "options": [
-    "Rhinovirus",
-    "Mycobacterium tuberculosis bacteria",
+    "Measles virus",
+    "Yersinia pestis bacteria",
     "Fungi",
-    "Vibrio cholerae bacteria"
+    "Clostridium tetani bacteria"
    ],
    "answer": 2,
    "explanation": "Athlete's foot is caused by Fungi.",
@@ -1562,10 +1562,10 @@
    "id": "biology-00104",
    "question": "What is the main function of the Tongue in the human body?",
    "options": [
-    "Controls blood sugar",
-    "Body immunity",
+    "Master gland of the body",
+    "Control centre of the body",
     "Taste and speech",
-    "Control centre of the body"
+    "Clotting of blood"
    ],
    "answer": 2,
    "explanation": "The Tongue is responsible for Taste and speech.",
@@ -1577,10 +1577,10 @@
    "id": "biology-00105",
    "question": "Which disease is caused by the deficiency of Vitamin B2?",
    "options": [
-    "Beri Beri",
-    "Rickets",
+    "Dehydration",
+    "Haemolysis of red blood cells",
     "Ariboflavinosis",
-    "Anaemia"
+    "Tetany"
    ],
    "answer": 2,
    "explanation": "Deficiency of Vitamin B2 causes Ariboflavinosis.",
@@ -1592,12 +1592,12 @@
    "id": "biology-00106",
    "question": "Which of the following causes Smallpox?",
    "options": [
-    "Neisseria meningitidis bacteria",
-    "Fungi",
+    "Mycobacterium leprae bacteria",
     "Variola virus",
-    "Vibrio cholerae bacteria"
+    "Varicella zoster virus",
+    "Mumps virus"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Smallpox is caused by Variola virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1607,9 +1607,9 @@
    "id": "biology-00107",
    "question": "What is the main function of the Ovaries in the human body?",
    "options": [
-    "Protection and temperature regulation",
     "Controls body metabolism",
-    "Increase surface area for absorption",
+    "Clotting of blood",
+    "Master gland of the body",
     "Production of eggs"
    ],
    "answer": 3,
@@ -1620,15 +1620,15 @@
   },
   {
    "id": "biology-00108",
-   "question": "Which disease is caused by the deficiency of Zinc?",
+   "question": "Which disease is caused by the deficiency of Iodine?",
    "options": [
-    "Anaemia and bone disorders",
-    "Rickets",
-    "Osteoporosis",
-    "Growth retardation"
+    "Anaemia",
+    "Beri Beri",
+    "Goitre",
+    "Haemolysis of red blood cells"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Zinc causes Growth retardation.",
+   "answer": 2,
+   "explanation": "Deficiency of Iodine causes Goitre.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1637,12 +1637,12 @@
    "id": "biology-00109",
    "question": "Which of the following causes Syphilis?",
    "options": [
-    "Poliovirus",
-    "Streptococcus pneumoniae bacteria",
-    "Sarcoptes scabiei mite",
-    "Treponema pallidum bacteria"
+    "Chikungunya virus",
+    "Treponema pallidum bacteria",
+    "Hepatitis B virus",
+    "Hepatitis A virus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Syphilis is caused by Treponema pallidum bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1652,10 +1652,10 @@
    "id": "biology-00110",
    "question": "What is the main function of the Spleen in the human body?",
    "options": [
-    "Taste and speech",
-    "Secretion of thyroxine",
+    "Secretion of insulin",
+    "Basic filtering units of the kidney",
     "Formation of blood cells",
-    "Helps in breathing"
+    "Refraction of light in the eye"
    ],
    "answer": 2,
    "explanation": "The Spleen is responsible for Formation of blood cells.",
@@ -1665,15 +1665,15 @@
   },
   {
    "id": "biology-00111",
-   "question": "Which disease is caused by the deficiency of Vitamin B6?",
+   "question": "Which disease is caused by the deficiency of Potassium?",
    "options": [
-    "Megaloblastic anaemia",
-    "Pellagra",
-    "Anaemia",
-    "Dermatitis"
+    "Anaemia and bone disorders",
+    "Delayed blood clotting",
+    "Tetany",
+    "Muscle weakness"
    ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin B6 causes Anaemia.",
+   "answer": 3,
+   "explanation": "Deficiency of Potassium causes Muscle weakness.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1682,12 +1682,12 @@
    "id": "biology-00112",
    "question": "Which of the following causes Whooping cough?",
    "options": [
+    "Leishmania donovani",
+    "Fungi",
     "Variola virus",
-    "Yersinia pestis bacteria",
-    "Bordetella pertussis bacteria",
-    "Leishmania donovani"
+    "Bordetella pertussis bacteria"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Whooping cough is caused by Bordetella pertussis bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1697,12 +1697,12 @@
    "id": "biology-00113",
    "question": "What is the main function of the Red blood cells in the human body?",
    "options": [
-    "Clotting of blood",
-    "Controls body metabolism",
     "Transport of oxygen",
-    "Refraction of light in the eye"
+    "Digestion of food",
+    "Hearing in the ear",
+    "Detoxification and bile secretion"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The Red blood cells is responsible for Transport of oxygen.",
    "topic": "Human Body",
    "level": 2,
@@ -1710,15 +1710,15 @@
   },
   {
    "id": "biology-00114",
-   "question": "Which disease is caused by the deficiency of Iodine?",
+   "question": "Which disease is caused by the deficiency of Zinc?",
    "options": [
-    "Pellagra",
     "Growth retardation",
-    "Anaemia",
-    "Goitre"
+    "Scurvy",
+    "Rickets in children",
+    "Dehydration"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Iodine causes Goitre.",
+   "answer": 0,
+   "explanation": "Deficiency of Zinc causes Growth retardation.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1727,10 +1727,10 @@
    "id": "biology-00115",
    "question": "Which of the following causes Filariasis?",
    "options": [
-    "Entamoeba histolytica",
-    "Streptococcus pneumoniae bacteria",
+    "Bordetella pertussis bacteria",
+    "Measles virus",
     "Wuchereria bancrofti",
-    "Mumps virus"
+    "Clostridium tetani bacteria"
    ],
    "answer": 2,
    "explanation": "Filariasis is caused by Wuchereria bancrofti.",
@@ -1742,12 +1742,12 @@
    "id": "biology-00116",
    "question": "What is the main function of the Liver in the human body?",
    "options": [
-    "Largest vein",
+    "Production of sperm",
+    "Helps in breathing",
     "Detoxification and bile secretion",
-    "Basic filtering units of the kidney",
-    "Transmission of nerve impulses"
+    "Secretion of adrenaline"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Liver is responsible for Detoxification and bile secretion.",
    "topic": "Human Body",
    "level": 2,
@@ -1755,15 +1755,15 @@
   },
   {
    "id": "biology-00117",
-   "question": "Which disease is caused by the deficiency of Phosphorus?",
+   "question": "Which disease is caused by the deficiency of Calcium?",
    "options": [
-    "Rickets in children",
-    "Megaloblastic anaemia",
-    "Xerophthalmia",
-    "Dermatitis"
+    "Tooth decay",
+    "Tetany",
+    "Osteoporosis",
+    "Dehydration"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Phosphorus causes Rickets in children.",
+   "answer": 2,
+   "explanation": "Deficiency of Calcium causes Osteoporosis.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1772,12 +1772,12 @@
    "id": "biology-00118",
    "question": "Which of the following causes Chikungunya?",
    "options": [
-    "Yellow fever virus",
     "Chikungunya virus",
-    "Hepatitis A virus",
-    "Hepatitis B virus"
+    "Neisseria gonorrhoeae bacteria",
+    "Yellow fever virus",
+    "Yersinia pestis bacteria"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Chikungunya is caused by Chikungunya virus.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1787,12 +1787,12 @@
    "id": "biology-00119",
    "question": "What is the main function of the Retina in the human body?",
    "options": [
-    "Sensitive layer of the eye",
     "Secretion of insulin",
-    "Secretion of thyroxine",
-    "Detoxification and bile secretion"
+    "Largest artery",
+    "Increase surface area for absorption",
+    "Sensitive layer of the eye"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The Retina is responsible for Sensitive layer of the eye.",
    "topic": "Human Body",
    "level": 2,
@@ -1800,15 +1800,15 @@
   },
   {
    "id": "biology-00120",
-   "question": "Which disease is caused by the deficiency of Magnesium?",
+   "question": "Which disease is caused by the deficiency of Vitamin K?",
    "options": [
-    "Tetany",
-    "Megaloblastic anaemia",
-    "Rickets in children",
-    "Paresthesia"
+    "Pellagra",
+    "Anaemia",
+    "Excessive bleeding",
+    "Tooth decay"
    ],
-   "answer": 0,
-   "explanation": "Deficiency of Magnesium causes Tetany.",
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1818,9 +1818,9 @@
    "question": "Which of the following causes Measles?",
    "options": [
     "Measles virus",
-    "Corynebacterium diphtheriae bacteria",
-    "Yersinia pestis bacteria",
-    "Chikungunya virus"
+    "Bacillus anthracis bacteria",
+    "Fungi",
+    "Clostridium tetani bacteria"
    ],
    "answer": 0,
    "explanation": "Measles is caused by Measles virus.",
@@ -1832,12 +1832,12 @@
    "id": "biology-00122",
    "question": "What is the main function of the Pancreas in the human body?",
    "options": [
-    "Clotting of blood",
+    "Secretion of adrenaline",
+    "Master gland of the body",
     "Secretion of insulin",
-    "Absorption of digested food",
-    "Pumping blood"
+    "Clotting of blood"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Pancreas is responsible for Secretion of insulin.",
    "topic": "Human Body",
    "level": 2,
@@ -1845,15 +1845,15 @@
   },
   {
    "id": "biology-00123",
-   "question": "Which disease is caused by the deficiency of Iron?",
+   "question": "Which disease is caused by the deficiency of Vitamin B12?",
    "options": [
+    "Rickets",
     "Pernicious anaemia",
-    "Excessive bleeding",
-    "Dermatitis",
-    "Anaemia"
+    "Anaemia and bone disorders",
+    "Ariboflavinosis"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Iron causes Anaemia.",
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1862,12 +1862,12 @@
    "id": "biology-00124",
    "question": "Which of the following causes Diphtheria?",
    "options": [
-    "Entamoeba histolytica",
-    "Corynebacterium diphtheriae bacteria",
+    "Rhinovirus",
     "Mycobacterium leprae bacteria",
-    "Plasmodium"
+    "Corynebacterium diphtheriae bacteria",
+    "Yersinia pestis bacteria"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Diphtheria is caused by Corynebacterium diphtheriae bacteria.",
    "topic": "Diseases and Causative Agents",
    "level": 2,
@@ -1877,12 +1877,12 @@
    "id": "biology-00125",
    "question": "What is the main function of the Thyroxine in the human body?",
    "options": [
-    "Refraction of light in the eye",
     "Controls body metabolism",
-    "Absorption of digested food",
-    "Exchange of oxygen and carbon dioxide"
+    "Controls blood sugar",
+    "Pumping blood",
+    "Sensitive layer of the eye"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The Thyroxine is responsible for Controls body metabolism.",
    "topic": "Human Body",
    "level": 2,
@@ -1890,15 +1890,15 @@
   },
   {
    "id": "biology-00126",
-   "question": "Which disease is caused by the deficiency of Vitamin B1?",
+   "question": "Which disease is caused by the deficiency of Vitamin B5?",
    "options": [
-    "Osteoporosis",
+    "Anaemia and bone disorders",
+    "Haemolysis of red blood cells",
     "Paresthesia",
-    "Beri Beri",
-    "Megaloblastic anaemia"
+    "Xerophthalmia"
    ],
    "answer": 2,
-   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
+   "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
@@ -1907,10 +1907,10 @@
    "id": "biology-00127",
    "question": "Which of the following causes Pneumonia?",
    "options": [
-    "Mumps virus",
+    "Entamoeba histolytica",
     "Streptococcus pneumoniae bacteria",
     "Mycobacterium leprae bacteria",
-    "Human Immunodeficiency Virus"
+    "Plasmodium"
    ],
    "answer": 1,
    "explanation": "Pneumonia is caused by Streptococcus pneumoniae bacteria.",
@@ -1920,372 +1920,57 @@
   },
   {
    "id": "biology-00128",
-   "question": "Which body part performs the function of Taste and speech?",
+   "question": "Which body part performs the function of Largest vein?",
    "options": [
-    "Neurons",
-    "Liver",
+    "Vena cava",
+    "Retina",
     "Tongue",
-    "Testes"
+    "Aorta"
    ],
-   "answer": 2,
-   "explanation": "Taste and speech is performed by the Tongue.",
+   "answer": 0,
+   "explanation": "Largest vein is performed by the Vena cava.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "biology-00129",
-   "question": "Which disease is caused by the deficiency of Vitamin B5?",
-   "options": [
-    "Paresthesia",
-    "Muscle weakness",
-    "Excessive bleeding",
-    "Rickets"
-   ],
-   "answer": 0,
-   "explanation": "Deficiency of Vitamin B5 causes Paresthesia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00130",
-   "question": "Variola virus causes which of the following diseases?",
-   "options": [
-    "Hepatitis B",
-    "Chikungunya",
-    "Smallpox",
-    "Gonorrhoea"
-   ],
-   "answer": 2,
-   "explanation": "Variola virus causes Smallpox.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00131",
-   "question": "Which body part performs the function of Secretion of adrenaline?",
-   "options": [
-    "Nephrons",
-    "Vena cava",
-    "Adrenal gland",
-    "Large intestine"
-   ],
-   "answer": 2,
-   "explanation": "Secretion of adrenaline is performed by the Adrenal gland.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00132",
-   "question": "Which disease is caused by the deficiency of Vitamin B7?",
-   "options": [
-    "Osteoporosis",
-    "Dermatitis",
-    "Delayed blood clotting",
-    "Dehydration"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00133",
-   "question": "Rabies virus causes which of the following diseases?",
-   "options": [
-    "Hepatitis A",
-    "Yellow fever",
-    "Rabies",
-    "Tetanus"
-   ],
-   "answer": 2,
-   "explanation": "Rabies virus causes Rabies.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00134",
-   "question": "Which body part performs the function of Exchange of oxygen and carbon dioxide?",
-   "options": [
-    "Alveoli",
-    "Kidneys",
-    "Hemoglobin",
-    "Platelets"
-   ],
-   "answer": 0,
-   "explanation": "Exchange of oxygen and carbon dioxide is performed by the Alveoli.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00135",
-   "question": "Which disease is caused by the deficiency of Copper?",
-   "options": [
-    "Delayed blood clotting",
-    "Anaemia and bone disorders",
-    "Excessive bleeding",
-    "Tooth decay"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00136",
-   "question": "Human Immunodeficiency Virus causes which of the following diseases?",
-   "options": [
-    "AIDS",
-    "Typhoid",
-    "Common cold",
-    "Amoebic dysentery"
-   ],
-   "answer": 0,
-   "explanation": "Human Immunodeficiency Virus causes AIDS.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00137",
-   "question": "Which body part performs the function of Protection and temperature regulation?",
-   "options": [
-    "Heart",
-    "Nephrons",
-    "Tongue",
-    "Skin"
-   ],
-   "answer": 3,
-   "explanation": "Protection and temperature regulation is performed by the Skin.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00138",
-   "question": "Which disease is caused by the deficiency of Vitamin K?",
-   "options": [
-    "Dehydration",
-    "Delayed blood clotting",
-    "Excessive bleeding",
-    "Haemolysis of red blood cells"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin K causes Excessive bleeding.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00139",
-   "question": "Poliovirus causes which of the following diseases?",
-   "options": [
-    "Malaria",
-    "Hepatitis A",
-    "Smallpox",
-    "Poliomyelitis"
-   ],
-   "answer": 3,
-   "explanation": "Poliovirus causes Poliomyelitis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00140",
-   "question": "Which body part performs the function of Controls body metabolism?",
-   "options": [
-    "Stomach",
-    "Adrenal gland",
-    "Thyroxine",
-    "Pituitary gland"
-   ],
-   "answer": 2,
-   "explanation": "Controls body metabolism is performed by the Thyroxine.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00141",
-   "question": "Which disease is caused by the deficiency of Calcium?",
-   "options": [
-    "Tooth decay",
-    "Megaloblastic anaemia",
-    "Anaemia",
-    "Osteoporosis"
-   ],
-   "answer": 3,
-   "explanation": "Deficiency of Calcium causes Osteoporosis.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00142",
-   "question": "Streptococcus pneumoniae bacteria causes which of the following diseases?",
-   "options": [
-    "Tuberculosis",
-    "Rabies",
-    "Pneumonia",
-    "Anthrax"
-   ],
-   "answer": 2,
-   "explanation": "Streptococcus pneumoniae bacteria causes Pneumonia.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00143",
-   "question": "Which body part performs the function of Digestion of food?",
-   "options": [
-    "Plasma",
-    "Brain",
-    "Pituitary gland",
-    "Stomach"
-   ],
-   "answer": 3,
-   "explanation": "Digestion of food is performed by the Stomach.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00144",
    "question": "Which disease is caused by the deficiency of Vitamin A?",
    "options": [
-    "Paresthesia",
-    "Night blindness",
-    "Tooth decay",
-    "Excessive bleeding"
+    "Ariboflavinosis",
+    "Anaemia and bone disorders",
+    "Pernicious anaemia",
+    "Night blindness"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Deficiency of Vitamin A causes Night blindness.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "biology-00145",
-   "question": "Mycobacterium tuberculosis bacteria causes which of the following diseases?",
+   "id": "biology-00130",
+   "question": "Mycobacterium leprae bacteria causes which of the following diseases?",
    "options": [
-    "Athlete's foot",
     "Cholera",
-    "Anthrax",
-    "Tuberculosis"
-   ],
-   "answer": 3,
-   "explanation": "Mycobacterium tuberculosis bacteria causes Tuberculosis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00146",
-   "question": "Which body part performs the function of Hearing in the ear?",
-   "options": [
-    "Bone marrow",
-    "Pituitary gland",
-    "Heart",
-    "Cochlea"
-   ],
-   "answer": 3,
-   "explanation": "Hearing in the ear is performed by the Cochlea.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00147",
-   "question": "Which disease is caused by the deficiency of Vitamin C?",
-   "options": [
-    "Ariboflavinosis",
-    "Pernicious anaemia",
-    "Scurvy",
-    "Tetany"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin C causes Scurvy.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00148",
-   "question": "Varicella zoster virus causes which of the following diseases?",
-   "options": [
-    "Influenza",
-    "Anthrax",
-    "Malaria",
-    "Chickenpox"
-   ],
-   "answer": 3,
-   "explanation": "Varicella zoster virus causes Chickenpox.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00149",
-   "question": "Which body part performs the function of Body immunity?",
-   "options": [
-    "Red blood cells",
-    "White blood cells",
-    "Ovaries",
-    "Large intestine"
+    "Leprosy",
+    "Amoebic dysentery",
+    "AIDS"
    ],
    "answer": 1,
-   "explanation": "Body immunity is performed by the White blood cells.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00150",
-   "question": "Which disease is caused by the deficiency of Potassium?",
-   "options": [
-    "Megaloblastic anaemia",
-    "Dermatitis",
-    "Muscle weakness",
-    "Dehydration"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Potassium causes Muscle weakness.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00151",
-   "question": "Fungi causes which of the following diseases?",
-   "options": [
-    "Filariasis",
-    "Ringworm",
-    "Syphilis",
-    "Tetanus"
-   ],
-   "answer": 1,
-   "explanation": "Fungi causes Ringworm.",
+   "explanation": "Mycobacterium leprae bacteria causes Leprosy.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00152",
+   "id": "biology-00131",
    "question": "Which body part performs the function of Largest artery?",
    "options": [
-    "Nephrons",
-    "Lungs",
+    "Neurons",
+    "Liver",
     "Aorta",
-    "Stomach"
+    "Ovaries"
    ],
    "answer": 2,
    "explanation": "Largest artery is performed by the Aorta.",
@@ -2294,1032 +1979,87 @@
    "source": "generated"
   },
   {
-   "id": "biology-00153",
-   "question": "Which disease is caused by the deficiency of Vitamin A?",
+   "id": "biology-00132",
+   "question": "Which disease is caused by the deficiency of Iron?",
    "options": [
-    "Anaemia and bone disorders",
-    "Dermatitis",
-    "Xerophthalmia",
-    "Goitre"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin A causes Xerophthalmia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00154",
-   "question": "Trypanosoma brucei causes which of the following diseases?",
-   "options": [
-    "Hepatitis A",
-    "Dengue",
-    "Sleeping sickness",
-    "Tuberculosis"
-   ],
-   "answer": 2,
-   "explanation": "Trypanosoma brucei causes Sleeping sickness.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00155",
-   "question": "Which body part performs the function of Refraction of light in the eye?",
-   "options": [
-    "Adrenal gland",
-    "Thyroxine",
-    "Platelets",
-    "Cornea"
-   ],
-   "answer": 3,
-   "explanation": "Refraction of light in the eye is performed by the Cornea.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00156",
-   "question": "Which disease is caused by the deficiency of Vitamin B12?",
-   "options": [
-    "Rickets",
-    "Pernicious anaemia",
-    "Growth retardation",
-    "Night blindness"
-   ],
-   "answer": 1,
-   "explanation": "Deficiency of Vitamin B12 causes Pernicious anaemia.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00157",
-   "question": "Mumps virus causes which of the following diseases?",
-   "options": [
-    "Rabies",
-    "Pneumonia",
-    "Amoebic dysentery",
-    "Mumps"
-   ],
-   "answer": 3,
-   "explanation": "Mumps virus causes Mumps.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00158",
-   "question": "Which body part performs the function of Increase surface area for absorption?",
-   "options": [
-    "Villi",
-    "Skin",
-    "Alveoli",
-    "Liver"
-   ],
-   "answer": 0,
-   "explanation": "Increase surface area for absorption is performed by the Villi.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00159",
-   "question": "Which disease is caused by the deficiency of Vitamin E?",
-   "options": [
-    "Anaemia and bone disorders",
-    "Dehydration",
+    "Ariboflavinosis",
+    "Tetany",
     "Anaemia",
     "Haemolysis of red blood cells"
    ],
-   "answer": 3,
-   "explanation": "Deficiency of Vitamin E causes Haemolysis of red blood cells.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00160",
-   "question": "Sarcoptes scabiei mite causes which of the following diseases?",
-   "options": [
-    "Scabies",
-    "Poliomyelitis",
-    "AIDS",
-    "Chikungunya"
-   ],
-   "answer": 0,
-   "explanation": "Sarcoptes scabiei mite causes Scabies.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00161",
-   "question": "Which body part performs the function of Sensitive layer of the eye?",
-   "options": [
-    "Stomach",
-    "Retina",
-    "Brain",
-    "White blood cells"
-   ],
-   "answer": 1,
-   "explanation": "Sensitive layer of the eye is performed by the Retina.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00162",
-   "question": "Which disease is caused by the deficiency of Sodium?",
-   "options": [
-    "Beri Beri",
-    "Osteoporosis",
-    "Dehydration",
-    "Excessive bleeding"
-   ],
    "answer": 2,
-   "explanation": "Deficiency of Sodium causes Dehydration.",
+   "explanation": "Deficiency of Iron causes Anaemia.",
    "topic": "Vitamins and Deficiencies",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "biology-00163",
-   "question": "Measles virus causes which of the following diseases?",
+   "id": "biology-00133",
+   "question": "Human Immunodeficiency Virus causes which of the following diseases?",
    "options": [
-    "Tuberculosis",
-    "Measles",
-    "Cholera",
-    "Ringworm"
-   ],
-   "answer": 1,
-   "explanation": "Measles virus causes Measles.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00164",
-   "question": "Which body part performs the function of Clotting of blood?",
-   "options": [
-    "Platelets",
-    "Insulin",
-    "White blood cells",
-    "Aorta"
-   ],
-   "answer": 0,
-   "explanation": "Clotting of blood is performed by the Platelets.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00165",
-   "question": "Which disease is caused by the deficiency of Vitamin D?",
-   "options": [
-    "Delayed blood clotting",
-    "Anaemia and bone disorders",
-    "Rickets",
-    "Megaloblastic anaemia"
-   ],
-   "answer": 2,
-   "explanation": "Deficiency of Vitamin D causes Rickets.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00166",
-   "question": "Entamoeba histolytica causes which of the following diseases?",
-   "options": [
-    "Amoebic dysentery",
-    "Meningitis",
     "Ringworm",
-    "Sleeping sickness"
+    "Chickenpox",
+    "Poliomyelitis",
+    "AIDS"
    ],
-   "answer": 0,
-   "explanation": "Entamoeba histolytica causes Amoebic dysentery.",
+   "answer": 3,
+   "explanation": "Human Immunodeficiency Virus causes AIDS.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00167",
-   "question": "Which body part performs the function of Production of sperm?",
-   "options": [
-    "Diaphragm",
-    "Adrenal gland",
-    "Hemoglobin",
-    "Testes"
-   ],
-   "answer": 3,
-   "explanation": "Production of sperm is performed by the Testes.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00168",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Magnesium - Paresthesia",
-    "Magnesium - Ariboflavinosis",
-    "Magnesium - Tetany",
-    "Magnesium - Growth retardation"
-   ],
-   "answer": 2,
-   "explanation": "Only Magnesium - Tetany is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00169",
-   "question": "Neisseria gonorrhoeae bacteria causes which of the following diseases?",
-   "options": [
-    "Kala-azar",
-    "Rabies",
-    "Common cold",
-    "Gonorrhoea"
-   ],
-   "answer": 3,
-   "explanation": "Neisseria gonorrhoeae bacteria causes Gonorrhoea.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00170",
+   "id": "biology-00134",
    "question": "Which body part performs the function of Absorption of water?",
    "options": [
-    "Thyroxine",
-    "Pituitary gland",
+    "Small intestine",
     "Large intestine",
-    "Liver"
+    "Nephrons",
+    "Thyroxine"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Absorption of water is performed by the Large intestine.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00171",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "id": "biology-00135",
+   "question": "Which disease is caused by the deficiency of Phosphorus?",
    "options": [
-    "Magnesium - Anaemia",
-    "Magnesium - Tetany",
-    "Magnesium - Xerophthalmia",
-    "Magnesium - Delayed blood clotting"
-   ],
-   "answer": 1,
-   "explanation": "Only Magnesium - Tetany is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00172",
-   "question": "Clostridium tetani bacteria causes which of the following diseases?",
-   "options": [
-    "Pneumonia",
-    "Anthrax",
-    "Tetanus",
-    "Chikungunya"
-   ],
-   "answer": 2,
-   "explanation": "Clostridium tetani bacteria causes Tetanus.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00173",
-   "question": "Which body part performs the function of Production of blood cells?",
-   "options": [
-    "Adrenal gland",
-    "Bone marrow",
-    "Pituitary gland",
-    "Spleen"
-   ],
-   "answer": 1,
-   "explanation": "Production of blood cells is performed by the Bone marrow.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00174",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B7 - Dermatitis",
-    "Vitamin B7 - Rickets",
-    "Vitamin B7 - Muscle weakness",
-    "Vitamin B7 - Dehydration"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00175",
-   "question": "Influenza virus causes which of the following diseases?",
-   "options": [
-    "Rabies",
-    "Influenza",
-    "Anthrax",
-    "Whooping cough"
-   ],
-   "answer": 1,
-   "explanation": "Influenza virus causes Influenza.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00176",
-   "question": "Which body part performs the function of Production of eggs?",
-   "options": [
-    "Pituitary gland",
-    "Ovaries",
-    "Testes",
-    "Diaphragm"
-   ],
-   "answer": 1,
-   "explanation": "Production of eggs is performed by the Ovaries.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00177",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B7 - Dermatitis",
-    "Vitamin B7 - Beri Beri",
-    "Vitamin B7 - Night blindness",
-    "Vitamin B7 - Excessive bleeding"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00178",
-   "question": "Treponema pallidum bacteria causes which of the following diseases?",
-   "options": [
-    "Anthrax",
-    "Syphilis",
-    "Gonorrhoea",
-    "Kala-azar"
-   ],
-   "answer": 1,
-   "explanation": "Treponema pallidum bacteria causes Syphilis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00179",
-   "question": "Which body part performs the function of Detoxification and bile secretion?",
-   "options": [
-    "Insulin",
-    "Pituitary gland",
-    "Liver",
-    "Retina"
-   ],
-   "answer": 2,
-   "explanation": "Detoxification and bile secretion is performed by the Liver.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00180",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B6 - Anaemia",
-    "Vitamin B6 - Tetany",
-    "Vitamin B6 - Rickets in children",
-    "Vitamin B6 - Tooth decay"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00181",
-   "question": "Chikungunya virus causes which of the following diseases?",
-   "options": [
-    "Meningitis",
-    "Anthrax",
-    "Chikungunya",
-    "Measles"
-   ],
-   "answer": 2,
-   "explanation": "Chikungunya virus causes Chikungunya.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00182",
-   "question": "Which body part performs the function of Pumping blood?",
-   "options": [
-    "Pancreas",
-    "Neurons",
-    "Heart",
-    "Lungs"
-   ],
-   "answer": 2,
-   "explanation": "Pumping blood is performed by the Heart.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00183",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B6 - Pernicious anaemia",
-    "Vitamin B6 - Osteoporosis",
-    "Vitamin B6 - Anaemia",
-    "Vitamin B6 - Pellagra"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00184",
-   "question": "Plasmodium causes which of the following diseases?",
-   "options": [
-    "Diphtheria",
-    "Hepatitis B",
-    "Malaria",
-    "Dengue"
-   ],
-   "answer": 2,
-   "explanation": "Plasmodium causes Malaria.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00185",
-   "question": "Which body part performs the function of Absorption of digested food?",
-   "options": [
-    "Kidneys",
-    "Villi",
-    "Small intestine",
-    "Plasma"
-   ],
-   "answer": 2,
-   "explanation": "Absorption of digested food is performed by the Small intestine.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00186",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Calcium - Rickets",
-    "Calcium - Osteoporosis",
-    "Calcium - Dehydration",
-    "Calcium - Xerophthalmia"
-   ],
-   "answer": 1,
-   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00187",
-   "question": "Mycobacterium leprae bacteria causes which of the following diseases?",
-   "options": [
-    "Typhoid",
-    "Scabies",
-    "Leprosy",
-    "Athlete's foot"
-   ],
-   "answer": 2,
-   "explanation": "Mycobacterium leprae bacteria causes Leprosy.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00188",
-   "question": "Which body part performs the function of Largest vein?",
-   "options": [
-    "Diaphragm",
-    "Neurons",
-    "Vena cava",
-    "Thyroxine"
-   ],
-   "answer": 2,
-   "explanation": "Largest vein is performed by the Vena cava.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00189",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Calcium - Osteoporosis",
-    "Calcium - Delayed blood clotting",
-    "Calcium - Beri Beri",
-    "Calcium - Growth retardation"
-   ],
-   "answer": 0,
-   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00190",
-   "question": "Yellow fever virus causes which of the following diseases?",
-   "options": [
-    "Kala-azar",
-    "Hepatitis B",
-    "Yellow fever",
-    "Pneumonia"
-   ],
-   "answer": 2,
-   "explanation": "Yellow fever virus causes Yellow fever.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00191",
-   "question": "Which body part performs the function of Oxygen carrying pigment?",
-   "options": [
-    "Hemoglobin",
-    "Vena cava",
-    "Large intestine",
-    "Cornea"
-   ],
-   "answer": 0,
-   "explanation": "Oxygen carrying pigment is performed by the Hemoglobin.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00192",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Fluorine - Night blindness",
-    "Fluorine - Haemolysis of red blood cells",
-    "Fluorine - Tooth decay",
-    "Fluorine - Scurvy"
-   ],
-   "answer": 2,
-   "explanation": "Only Fluorine - Tooth decay is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00193",
-   "question": "Rhinovirus causes which of the following diseases?",
-   "options": [
-    "Common cold",
-    "Yellow fever",
-    "Tetanus",
-    "Mumps"
-   ],
-   "answer": 0,
-   "explanation": "Rhinovirus causes Common cold.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00194",
-   "question": "Which body part performs the function of Transmission of nerve impulses?",
-   "options": [
-    "Nephrons",
-    "Heart",
-    "Neurons",
-    "Hemoglobin"
-   ],
-   "answer": 2,
-   "explanation": "Transmission of nerve impulses is performed by the Neurons.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00195",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Fluorine - Dermatitis",
-    "Fluorine - Tooth decay",
-    "Fluorine - Anaemia",
-    "Fluorine - Rickets"
-   ],
-   "answer": 1,
-   "explanation": "Only Fluorine - Tooth decay is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00196",
-   "question": "Hepatitis B virus causes which of the following diseases?",
-   "options": [
-    "Hepatitis A",
-    "Malaria",
-    "Hepatitis B",
-    "Common cold"
-   ],
-   "answer": 2,
-   "explanation": "Hepatitis B virus causes Hepatitis B.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00197",
-   "question": "Which body part performs the function of Formation of blood cells?",
-   "options": [
-    "Villi",
-    "Spleen",
-    "Ovaries",
-    "Brain"
-   ],
-   "answer": 1,
-   "explanation": "Formation of blood cells is performed by the Spleen.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00198",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B12 - Anaemia",
-    "Vitamin B12 - Rickets",
-    "Vitamin B12 - Pernicious anaemia",
-    "Vitamin B12 - Anaemia and bone disorders"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00199",
-   "question": "Bordetella pertussis bacteria causes which of the following diseases?",
-   "options": [
-    "Scabies",
-    "Whooping cough",
-    "Syphilis",
-    "Cholera"
-   ],
-   "answer": 1,
-   "explanation": "Bordetella pertussis bacteria causes Whooping cough.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00200",
-   "question": "Which body part performs the function of Transport of nutrients?",
-   "options": [
-    "Plasma",
-    "Thyroid gland",
-    "Pancreas",
-    "Skin"
-   ],
-   "answer": 0,
-   "explanation": "Transport of nutrients is performed by the Plasma.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00201",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B12 - Muscle weakness",
-    "Vitamin B12 - Megaloblastic anaemia",
-    "Vitamin B12 - Pellagra",
-    "Vitamin B12 - Pernicious anaemia"
+    "Delayed blood clotting",
+    "Scurvy",
+    "Tooth decay",
+    "Rickets in children"
    ],
    "answer": 3,
-   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
+   "explanation": "Deficiency of Phosphorus causes Rickets in children.",
    "topic": "Vitamins and Deficiencies",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "biology-00202",
-   "question": "Fungi causes which of the following diseases?",
+   "id": "biology-00136",
+   "question": "Mumps virus causes which of the following diseases?",
    "options": [
-    "Athlete's foot",
-    "Plague",
-    "Diphtheria",
+    "Meningitis",
+    "Mumps",
+    "Syphilis",
     "Poliomyelitis"
    ],
-   "answer": 0,
-   "explanation": "Fungi causes Athlete's foot.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00203",
-   "question": "Which body part performs the function of Helps in breathing?",
-   "options": [
-    "Diaphragm",
-    "Aorta",
-    "Vena cava",
-    "Neurons"
-   ],
-   "answer": 0,
-   "explanation": "Helps in breathing is performed by the Diaphragm.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00204",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B9 - Megaloblastic anaemia",
-    "Vitamin B9 - Pernicious anaemia",
-    "Vitamin B9 - Anaemia",
-    "Vitamin B9 - Ariboflavinosis"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin B9 - Megaloblastic anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00205",
-   "question": "Leishmania donovani causes which of the following diseases?",
-   "options": [
-    "Kala-azar",
-    "Sleeping sickness",
-    "Yellow fever",
-    "Hepatitis B"
-   ],
-   "answer": 0,
-   "explanation": "Leishmania donovani causes Kala-azar.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00206",
-   "question": "Which body part performs the function of Basic filtering units of the kidney?",
-   "options": [
-    "Nephrons",
-    "Cornea",
-    "Bone marrow",
-    "Ovaries"
-   ],
-   "answer": 0,
-   "explanation": "Basic filtering units of the kidney is performed by the Nephrons.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00207",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B9 - Tetany",
-    "Vitamin B9 - Beri Beri",
-    "Vitamin B9 - Night blindness",
-    "Vitamin B9 - Megaloblastic anaemia"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin B9 - Megaloblastic anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00208",
-   "question": "Hepatitis A virus causes which of the following diseases?",
-   "options": [
-    "Hepatitis A",
-    "Mumps",
-    "Influenza",
-    "Syphilis"
-   ],
-   "answer": 0,
-   "explanation": "Hepatitis A virus causes Hepatitis A.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00209",
-   "question": "Which body part performs the function of Secretion of thyroxine?",
-   "options": [
-    "Villi",
-    "Liver",
-    "Cornea",
-    "Thyroid gland"
-   ],
-   "answer": 3,
-   "explanation": "Secretion of thyroxine is performed by the Thyroid gland.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00210",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin A - Growth retardation",
-    "Vitamin A - Ariboflavinosis",
-    "Vitamin A - Night blindness",
-    "Vitamin A - Delayed blood clotting"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00211",
-   "question": "Yersinia pestis bacteria causes which of the following diseases?",
-   "options": [
-    "Scabies",
-    "Chikungunya",
-    "Mumps",
-    "Plague"
-   ],
-   "answer": 3,
-   "explanation": "Yersinia pestis bacteria causes Plague.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00212",
-   "question": "Which body part performs the function of Filtration of blood and urine formation?",
-   "options": [
-    "Cochlea",
-    "Hemoglobin",
-    "Thyroid gland",
-    "Kidneys"
-   ],
-   "answer": 3,
-   "explanation": "Filtration of blood and urine formation is performed by the Kidneys.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00213",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin A - Night blindness",
-    "Vitamin A - Megaloblastic anaemia",
-    "Vitamin A - Rickets in children",
-    "Vitamin A - Dehydration"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00214",
-   "question": "Salmonella typhi bacteria causes which of the following diseases?",
-   "options": [
-    "Chickenpox",
-    "Common cold",
-    "Plague",
-    "Typhoid"
-   ],
-   "answer": 3,
-   "explanation": "Salmonella typhi bacteria causes Typhoid.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00215",
-   "question": "Which body part performs the function of Exchange of gases?",
-   "options": [
-    "Skin",
-    "Lungs",
-    "Aorta",
-    "Thyroid gland"
-   ],
    "answer": 1,
-   "explanation": "Exchange of gases is performed by the Lungs.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00216",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Sodium - Xerophthalmia",
-    "Sodium - Paresthesia",
-    "Sodium - Dehydration",
-    "Sodium - Megaloblastic anaemia"
-   ],
-   "answer": 2,
-   "explanation": "Only Sodium - Dehydration is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00217",
-   "question": "Dengue virus causes which of the following diseases?",
-   "options": [
-    "Poliomyelitis",
-    "Dengue",
-    "Sleeping sickness",
-    "Plague"
-   ],
-   "answer": 1,
-   "explanation": "Dengue virus causes Dengue.",
+   "explanation": "Mumps virus causes Mumps.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00218",
-   "question": "Which body part performs the function of Control centre of the body?",
-   "options": [
-    "Brain",
-    "Insulin",
-    "Lungs",
-    "Retina"
-   ],
-   "answer": 0,
-   "explanation": "Control centre of the body is performed by the Brain.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00219",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Sodium - Dehydration",
-    "Sodium - Pellagra",
-    "Sodium - Night blindness",
-    "Sodium - Goitre"
-   ],
-   "answer": 0,
-   "explanation": "Only Sodium - Dehydration is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00220",
-   "question": "Vibrio cholerae bacteria causes which of the following diseases?",
-   "options": [
-    "Cholera",
-    "Meningitis",
-    "Dengue",
-    "Measles"
-   ],
-   "answer": 0,
-   "explanation": "Vibrio cholerae bacteria causes Cholera.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00221",
+   "id": "biology-00137",
    "question": "Which body part performs the function of Transport of oxygen?",
    "options": [
-    "Neurons",
-    "Small intestine",
-    "Plasma",
+    "Nephrons",
+    "Tongue",
+    "White blood cells",
     "Red blood cells"
    ],
    "answer": 3,
@@ -3329,327 +2069,732 @@
    "source": "generated"
   },
   {
-   "id": "biology-00222",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "id": "biology-00138",
+   "question": "Which disease is caused by the deficiency of Vitamin K and Protein?",
    "options": [
-    "Vitamin C - Goitre",
-    "Vitamin C - Scurvy",
-    "Vitamin C - Xerophthalmia",
-    "Vitamin C - Rickets in children"
+    "Delayed blood clotting",
+    "Anaemia",
+    "Scurvy",
+    "Ariboflavinosis"
    ],
-   "answer": 1,
-   "explanation": "Only Vitamin C - Scurvy is correctly matched.",
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin K and Protein causes Delayed blood clotting.",
    "topic": "Vitamins and Deficiencies",
-   "level": 3,
+   "level": 2,
    "source": "generated"
   },
   {
-   "id": "biology-00223",
-   "question": "Wuchereria bancrofti causes which of the following diseases?",
+   "id": "biology-00139",
+   "question": "Chikungunya virus causes which of the following diseases?",
    "options": [
-    "Hepatitis B",
-    "Leprosy",
-    "Athlete's foot",
-    "Filariasis"
+    "Smallpox",
+    "Syphilis",
+    "Chikungunya",
+    "Athlete's foot"
    ],
-   "answer": 3,
-   "explanation": "Wuchereria bancrofti causes Filariasis.",
+   "answer": 2,
+   "explanation": "Chikungunya virus causes Chikungunya.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00224",
-   "question": "Which body part performs the function of Controls blood sugar?",
-   "options": [
-    "Pituitary gland",
-    "Vena cava",
-    "Insulin",
-    "Heart"
-   ],
-   "answer": 2,
-   "explanation": "Controls blood sugar is performed by the Insulin.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00225",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin C - Tetany",
-    "Vitamin C - Anaemia",
-    "Vitamin C - Scurvy",
-    "Vitamin C - Osteoporosis"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin C - Scurvy is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00226",
-   "question": "Neisseria meningitidis bacteria causes which of the following diseases?",
-   "options": [
-    "Anthrax",
-    "Yellow fever",
-    "Meningitis",
-    "Malaria"
-   ],
-   "answer": 2,
-   "explanation": "Neisseria meningitidis bacteria causes Meningitis.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00227",
+   "id": "biology-00140",
    "question": "Which body part performs the function of Master gland of the body?",
    "options": [
-    "Kidneys",
-    "Pituitary gland",
-    "Liver",
-    "Tongue"
+    "Hemoglobin",
+    "Alveoli",
+    "Heart",
+    "Pituitary gland"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Master gland of the body is performed by the Pituitary gland.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00228",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "id": "biology-00141",
+   "question": "Which disease is caused by the deficiency of Vitamin B7?",
    "options": [
-    "Phosphorus - Rickets in children",
-    "Phosphorus - Tetany",
-    "Phosphorus - Paresthesia",
-    "Phosphorus - Night blindness"
+    "Tooth decay",
+    "Night blindness",
+    "Dermatitis",
+    "Goitre"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin B7 causes Dermatitis.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00142",
+   "question": "Vibrio cholerae bacteria causes which of the following diseases?",
+   "options": [
+    "Hepatitis A",
+    "Cholera",
+    "Mumps",
+    "Sleeping sickness"
+   ],
+   "answer": 1,
+   "explanation": "Vibrio cholerae bacteria causes Cholera.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00143",
+   "question": "Which body part performs the function of Transmission of nerve impulses?",
+   "options": [
+    "Thyroid gland",
+    "Neurons",
+    "Villi",
+    "Hemoglobin"
+   ],
+   "answer": 1,
+   "explanation": "Transmission of nerve impulses is performed by the Neurons.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00144",
+   "question": "Which disease is caused by the deficiency of Fluorine?",
+   "options": [
+    "Dehydration",
+    "Pellagra",
+    "Excessive bleeding",
+    "Tooth decay"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Fluorine causes Tooth decay.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00145",
+   "question": "Trypanosoma brucei causes which of the following diseases?",
+   "options": [
+    "Tetanus",
+    "Sleeping sickness",
+    "Whooping cough",
+    "Kala-azar"
+   ],
+   "answer": 1,
+   "explanation": "Trypanosoma brucei causes Sleeping sickness.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00146",
+   "question": "Which body part performs the function of Digestion of food?",
+   "options": [
+    "Stomach",
+    "Villi",
+    "Pancreas",
+    "Pituitary gland"
    ],
    "answer": 0,
-   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
+   "explanation": "Digestion of food is performed by the Stomach.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00147",
+   "question": "Which disease is caused by the deficiency of Vitamin B1?",
+   "options": [
+    "Anaemia",
+    "Beri Beri",
+    "Haemolysis of red blood cells",
+    "Pellagra"
+   ],
+   "answer": 1,
+   "explanation": "Deficiency of Vitamin B1 causes Beri Beri.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00148",
+   "question": "Treponema pallidum bacteria causes which of the following diseases?",
+   "options": [
+    "Malaria",
+    "Tetanus",
+    "Pneumonia",
+    "Syphilis"
+   ],
+   "answer": 3,
+   "explanation": "Treponema pallidum bacteria causes Syphilis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00149",
+   "question": "Which body part performs the function of Helps in breathing?",
+   "options": [
+    "Heart",
+    "Adrenal gland",
+    "Small intestine",
+    "Diaphragm"
+   ],
+   "answer": 3,
+   "explanation": "Helps in breathing is performed by the Diaphragm.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00150",
+   "question": "Which disease is caused by the deficiency of Sodium?",
+   "options": [
+    "Paresthesia",
+    "Night blindness",
+    "Anaemia",
+    "Dehydration"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Sodium causes Dehydration.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00151",
+   "question": "Rabies virus causes which of the following diseases?",
+   "options": [
+    "Chikungunya",
+    "Tuberculosis",
+    "Malaria",
+    "Rabies"
+   ],
+   "answer": 3,
+   "explanation": "Rabies virus causes Rabies.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00152",
+   "question": "Which body part performs the function of Hearing in the ear?",
+   "options": [
+    "Testes",
+    "Cornea",
+    "Cochlea",
+    "Spleen"
+   ],
+   "answer": 2,
+   "explanation": "Hearing in the ear is performed by the Cochlea.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00153",
+   "question": "Which disease is caused by the deficiency of Vitamin A?",
+   "options": [
+    "Paresthesia",
+    "Pernicious anaemia",
+    "Xerophthalmia",
+    "Rickets in children"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin A causes Xerophthalmia.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00154",
+   "question": "Leishmania donovani causes which of the following diseases?",
+   "options": [
+    "Smallpox",
+    "Sleeping sickness",
+    "Kala-azar",
+    "Athlete's foot"
+   ],
+   "answer": 2,
+   "explanation": "Leishmania donovani causes Kala-azar.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00155",
+   "question": "Which body part performs the function of Sensitive layer of the eye?",
+   "options": [
+    "Adrenal gland",
+    "Retina",
+    "Pancreas",
+    "Cornea"
+   ],
+   "answer": 1,
+   "explanation": "Sensitive layer of the eye is performed by the Retina.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00156",
+   "question": "Which disease is caused by the deficiency of Magnesium?",
+   "options": [
+    "Goitre",
+    "Anaemia",
+    "Tetany",
+    "Haemolysis of red blood cells"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Magnesium causes Tetany.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00157",
+   "question": "Clostridium tetani bacteria causes which of the following diseases?",
+   "options": [
+    "Common cold",
+    "Measles",
+    "Pneumonia",
+    "Tetanus"
+   ],
+   "answer": 3,
+   "explanation": "Clostridium tetani bacteria causes Tetanus.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00158",
+   "question": "Which body part performs the function of Protection and temperature regulation?",
+   "options": [
+    "Cochlea",
+    "Adrenal gland",
+    "Retina",
+    "Skin"
+   ],
+   "answer": 3,
+   "explanation": "Protection and temperature regulation is performed by the Skin.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00159",
+   "question": "Which disease is caused by the deficiency of Vitamin B9?",
+   "options": [
+    "Megaloblastic anaemia",
+    "Anaemia",
+    "Anaemia and bone disorders",
+    "Pernicious anaemia"
+   ],
+   "answer": 0,
+   "explanation": "Deficiency of Vitamin B9 causes Megaloblastic anaemia.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00160",
+   "question": "Fungi causes which of the following diseases?",
+   "options": [
+    "Athlete's foot",
+    "Meningitis",
+    "Tuberculosis",
+    "Poliomyelitis"
+   ],
+   "answer": 0,
+   "explanation": "Fungi causes Athlete's foot.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00161",
+   "question": "Which body part performs the function of Production of sperm?",
+   "options": [
+    "Skin",
+    "Ovaries",
+    "Testes",
+    "Plasma"
+   ],
+   "answer": 2,
+   "explanation": "Production of sperm is performed by the Testes.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00162",
+   "question": "Which disease is caused by the deficiency of Vitamin D?",
+   "options": [
+    "Delayed blood clotting",
+    "Ariboflavinosis",
+    "Rickets",
+    "Muscle weakness"
+   ],
+   "answer": 2,
+   "explanation": "Deficiency of Vitamin D causes Rickets.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00163",
+   "question": "Mycobacterium tuberculosis bacteria causes which of the following diseases?",
+   "options": [
+    "Tuberculosis",
+    "Filariasis",
+    "Scabies",
+    "Pneumonia"
+   ],
+   "answer": 0,
+   "explanation": "Mycobacterium tuberculosis bacteria causes Tuberculosis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00164",
+   "question": "Which body part performs the function of Detoxification and bile secretion?",
+   "options": [
+    "Adrenal gland",
+    "Bone marrow",
+    "Liver",
+    "Testes"
+   ],
+   "answer": 2,
+   "explanation": "Detoxification and bile secretion is performed by the Liver.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00165",
+   "question": "Which disease is caused by the deficiency of Copper?",
+   "options": [
+    "Rickets in children",
+    "Dehydration",
+    "Anaemia",
+    "Anaemia and bone disorders"
+   ],
+   "answer": 3,
+   "explanation": "Deficiency of Copper causes Anaemia and bone disorders.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00166",
+   "question": "Poliovirus causes which of the following diseases?",
+   "options": [
+    "Typhoid",
+    "Cholera",
+    "Poliomyelitis",
+    "Yellow fever"
+   ],
+   "answer": 2,
+   "explanation": "Poliovirus causes Poliomyelitis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00167",
+   "question": "Which body part performs the function of Absorption of digested food?",
+   "options": [
+    "Thyroid gland",
+    "Stomach",
+    "Small intestine",
+    "Diaphragm"
+   ],
+   "answer": 2,
+   "explanation": "Absorption of digested food is performed by the Small intestine.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00168",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B1 - Beri Beri",
+    "Vitamin B1 - Xerophthalmia",
+    "Vitamin B1 - Excessive bleeding",
+    "Vitamin B1 - Goitre"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin B1 - Beri Beri is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00229",
-   "question": "Bacillus anthracis bacteria causes which of the following diseases?",
+   "id": "biology-00169",
+   "question": "Entamoeba histolytica causes which of the following diseases?",
    "options": [
-    "Typhoid",
-    "Anthrax",
-    "Chikungunya",
-    "Smallpox"
+    "Meningitis",
+    "Yellow fever",
+    "Syphilis",
+    "Amoebic dysentery"
+   ],
+   "answer": 3,
+   "explanation": "Entamoeba histolytica causes Amoebic dysentery.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00170",
+   "question": "Which body part performs the function of Refraction of light in the eye?",
+   "options": [
+    "Lungs",
+    "Tongue",
+    "Cornea",
+    "Thyroxine"
+   ],
+   "answer": 2,
+   "explanation": "Refraction of light in the eye is performed by the Cornea.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00171",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B1 - Beri Beri",
+    "Vitamin B1 - Rickets in children",
+    "Vitamin B1 - Dermatitis",
+    "Vitamin B1 - Anaemia and bone disorders"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin B1 - Beri Beri is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00172",
+   "question": "Hepatitis B virus causes which of the following diseases?",
+   "options": [
+    "Cholera",
+    "Poliomyelitis",
+    "Common cold",
+    "Hepatitis B"
+   ],
+   "answer": 3,
+   "explanation": "Hepatitis B virus causes Hepatitis B.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00173",
+   "question": "Which body part performs the function of Body immunity?",
+   "options": [
+    "Lungs",
+    "White blood cells",
+    "Neurons",
+    "Insulin"
    ],
    "answer": 1,
+   "explanation": "Body immunity is performed by the White blood cells.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00174",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin K - Excessive bleeding",
+    "Vitamin K - Pellagra",
+    "Vitamin K - Rickets in children",
+    "Vitamin K - Scurvy"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00175",
+   "question": "Bordetella pertussis bacteria causes which of the following diseases?",
+   "options": [
+    "Scabies",
+    "Whooping cough",
+    "Plague",
+    "Malaria"
+   ],
+   "answer": 1,
+   "explanation": "Bordetella pertussis bacteria causes Whooping cough.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00176",
+   "question": "Which body part performs the function of Control centre of the body?",
+   "options": [
+    "Cornea",
+    "Brain",
+    "Testes",
+    "Diaphragm"
+   ],
+   "answer": 1,
+   "explanation": "Control centre of the body is performed by the Brain.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00177",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin K - Excessive bleeding",
+    "Vitamin K - Tetany",
+    "Vitamin K - Dermatitis",
+    "Vitamin K - Paresthesia"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00178",
+   "question": "Sarcoptes scabiei mite causes which of the following diseases?",
+   "options": [
+    "Filariasis",
+    "Influenza",
+    "Scabies",
+    "AIDS"
+   ],
+   "answer": 2,
+   "explanation": "Sarcoptes scabiei mite causes Scabies.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00179",
+   "question": "Which body part performs the function of Oxygen carrying pigment?",
+   "options": [
+    "Hemoglobin",
+    "Heart",
+    "Ovaries",
+    "Small intestine"
+   ],
+   "answer": 0,
+   "explanation": "Oxygen carrying pigment is performed by the Hemoglobin.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00180",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Calcium - Excessive bleeding",
+    "Calcium - Tooth decay",
+    "Calcium - Osteoporosis",
+    "Calcium - Anaemia"
+   ],
+   "answer": 2,
+   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00181",
+   "question": "Dengue virus causes which of the following diseases?",
+   "options": [
+    "Dengue",
+    "Yellow fever",
+    "Hepatitis A",
+    "Malaria"
+   ],
+   "answer": 0,
+   "explanation": "Dengue virus causes Dengue.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00182",
+   "question": "Which body part performs the function of Production of blood cells?",
+   "options": [
+    "Bone marrow",
+    "Brain",
+    "Cornea",
+    "Adrenal gland"
+   ],
+   "answer": 0,
+   "explanation": "Production of blood cells is performed by the Bone marrow.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00183",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Calcium - Anaemia",
+    "Calcium - Pellagra",
+    "Calcium - Pernicious anaemia",
+    "Calcium - Osteoporosis"
+   ],
+   "answer": 3,
+   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00184",
+   "question": "Bacillus anthracis bacteria causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Cholera",
+    "Chickenpox",
+    "Scabies"
+   ],
+   "answer": 0,
    "explanation": "Bacillus anthracis bacteria causes Anthrax.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00230",
-   "question": "Which body part performs the function of Secretion of insulin?",
+   "id": "biology-00185",
+   "question": "Which body part performs the function of Exchange of gases?",
    "options": [
-    "Platelets",
-    "Tongue",
-    "Pancreas",
-    "Kidneys"
-   ],
-   "answer": 2,
-   "explanation": "Secretion of insulin is performed by the Pancreas.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00231",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Phosphorus - Goitre",
-    "Phosphorus - Rickets in children",
-    "Phosphorus - Muscle weakness",
-    "Phosphorus - Excessive bleeding"
-   ],
-   "answer": 1,
-   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00232",
-   "question": "Corynebacterium diphtheriae bacteria causes which of the following diseases?",
-   "options": [
-    "Amoebic dysentery",
-    "Smallpox",
-    "Diphtheria",
-    "Typhoid"
-   ],
-   "answer": 2,
-   "explanation": "Corynebacterium diphtheriae bacteria causes Diphtheria.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00233",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Large intestine - Filtration of blood and urine formation",
-    "Large intestine - Absorption of water",
-    "Large intestine - Exchange of oxygen and carbon dioxide",
-    "Large intestine - Taste and speech"
-   ],
-   "answer": 1,
-   "explanation": "Only Large intestine - Absorption of water is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00234",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin K and Protein - Anaemia",
-    "Vitamin K and Protein - Rickets",
-    "Vitamin K and Protein - Delayed blood clotting",
-    "Vitamin K and Protein - Megaloblastic anaemia"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00235",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Tetanus - Salmonella typhi bacteria",
-    "Tetanus - Clostridium tetani bacteria",
-    "Tetanus - Human Immunodeficiency Virus",
-    "Tetanus - Variola virus"
-   ],
-   "answer": 1,
-   "explanation": "Only Tetanus - Clostridium tetani bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00236",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Large intestine - Formation of blood cells",
-    "Large intestine - Detoxification and bile secretion",
-    "Large intestine - Controls body metabolism",
-    "Large intestine - Absorption of water"
-   ],
-   "answer": 3,
-   "explanation": "Only Large intestine - Absorption of water is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00237",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin K and Protein - Dehydration",
-    "Vitamin K and Protein - Xerophthalmia",
-    "Vitamin K and Protein - Delayed blood clotting",
-    "Vitamin K and Protein - Haemolysis of red blood cells"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00238",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Tetanus - Bordetella pertussis bacteria",
-    "Tetanus - Chikungunya virus",
-    "Tetanus - Streptococcus pneumoniae bacteria",
-    "Tetanus - Clostridium tetani bacteria"
-   ],
-   "answer": 3,
-   "explanation": "Only Tetanus - Clostridium tetani bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00239",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Brain - Protection and temperature regulation",
-    "Brain - Taste and speech",
-    "Brain - Control centre of the body",
-    "Brain - Master gland of the body"
-   ],
-   "answer": 2,
-   "explanation": "Only Brain - Control centre of the body is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00240",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Zinc - Growth retardation",
-    "Zinc - Osteoporosis",
-    "Zinc - Muscle weakness",
-    "Zinc - Rickets"
+    "Lungs",
+    "Heart",
+    "Vena cava",
+    "Retina"
    ],
    "answer": 0,
-   "explanation": "Only Zinc - Growth retardation is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00241",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Cholera - Poliovirus",
-    "Cholera - Variola virus",
-    "Cholera - Vibrio cholerae bacteria",
-    "Cholera - Bacillus anthracis bacteria"
-   ],
-   "answer": 2,
-   "explanation": "Only Cholera - Vibrio cholerae bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00242",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Brain - Refraction of light in the eye",
-    "Brain - Control centre of the body",
-    "Brain - Transport of oxygen",
-    "Brain - Secretion of thyroxine"
-   ],
-   "answer": 1,
-   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "explanation": "Exchange of gases is performed by the Lungs.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00243",
+   "id": "biology-00186",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Zinc - Anaemia",
-    "Zinc - Megaloblastic anaemia",
-    "Zinc - Night blindness",
+    "Zinc - Pernicious anaemia",
+    "Zinc - Scurvy",
+    "Zinc - Pellagra",
     "Zinc - Growth retardation"
    ],
    "answer": 3,
@@ -3659,357 +2804,492 @@
    "source": "generated"
   },
   {
-   "id": "biology-00244",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "id": "biology-00187",
+   "question": "Neisseria meningitidis bacteria causes which of the following diseases?",
    "options": [
-    "Cholera - Mumps virus",
-    "Cholera - Vibrio cholerae bacteria",
-    "Cholera - Wuchereria bancrofti",
-    "Cholera - Yersinia pestis bacteria"
-   ],
-   "answer": 1,
-   "explanation": "Only Cholera - Vibrio cholerae bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00245",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Skin - Transport of oxygen",
-    "Skin - Protection and temperature regulation",
-    "Skin - Exchange of oxygen and carbon dioxide",
-    "Skin - Basic filtering units of the kidney"
-   ],
-   "answer": 1,
-   "explanation": "Only Skin - Protection and temperature regulation is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00246",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin K - Tetany",
-    "Vitamin K - Pernicious anaemia",
-    "Vitamin K - Tooth decay",
-    "Vitamin K - Excessive bleeding"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00247",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Poliomyelitis - Wuchereria bancrofti",
-    "Poliomyelitis - Poliovirus",
-    "Poliomyelitis - Human Immunodeficiency Virus",
-    "Poliomyelitis - Hepatitis A virus"
-   ],
-   "answer": 1,
-   "explanation": "Only Poliomyelitis - Poliovirus is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00248",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Skin - Absorption of water",
-    "Skin - Filtration of blood and urine formation",
-    "Skin - Protection and temperature regulation",
-    "Skin - Increase surface area for absorption"
-   ],
-   "answer": 2,
-   "explanation": "Only Skin - Protection and temperature regulation is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00249",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin K - Paresthesia",
-    "Vitamin K - Scurvy",
-    "Vitamin K - Anaemia",
-    "Vitamin K - Excessive bleeding"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00250",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Poliomyelitis - Clostridium tetani bacteria",
-    "Poliomyelitis - Salmonella typhi bacteria",
-    "Poliomyelitis - Poliovirus",
-    "Poliomyelitis - Sarcoptes scabiei mite"
-   ],
-   "answer": 2,
-   "explanation": "Only Poliomyelitis - Poliovirus is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00251",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Cornea - Refraction of light in the eye",
-    "Cornea - Detoxification and bile secretion",
-    "Cornea - Transport of oxygen",
-    "Cornea - Absorption of digested food"
+    "Meningitis",
+    "Amoebic dysentery",
+    "Tuberculosis",
+    "AIDS"
    ],
    "answer": 0,
-   "explanation": "Only Cornea - Refraction of light in the eye is correctly matched.",
-   "topic": "Human Body",
+   "explanation": "Neisseria meningitidis bacteria causes Meningitis.",
+   "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00252",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "id": "biology-00188",
+   "question": "Which body part performs the function of Secretion of adrenaline?",
    "options": [
-    "Vitamin E - Tooth decay",
-    "Vitamin E - Haemolysis of red blood cells",
-    "Vitamin E - Rickets",
-    "Vitamin E - Anaemia"
+    "Brain",
+    "Adrenal gland",
+    "Pituitary gland",
+    "Insulin"
    ],
    "answer": 1,
-   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
+   "explanation": "Secretion of adrenaline is performed by the Adrenal gland.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00189",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Zinc - Growth retardation",
+    "Zinc - Tooth decay",
+    "Zinc - Excessive bleeding",
+    "Zinc - Pellagra"
+   ],
+   "answer": 0,
+   "explanation": "Only Zinc - Growth retardation is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00253",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "id": "biology-00190",
+   "question": "Yellow fever virus causes which of the following diseases?",
    "options": [
-    "Mumps - Mumps virus",
-    "Mumps - Chikungunya virus",
-    "Mumps - Wuchereria bancrofti",
-    "Mumps - Mycobacterium leprae bacteria"
-   ],
-   "answer": 0,
-   "explanation": "Only Mumps - Mumps virus is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00254",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Cornea - Basic filtering units of the kidney",
-    "Cornea - Refraction of light in the eye",
-    "Cornea - Oxygen carrying pigment",
-    "Cornea - Sensitive layer of the eye"
+    "Chickenpox",
+    "Yellow fever",
+    "Meningitis",
+    "Sleeping sickness"
    ],
    "answer": 1,
-   "explanation": "Only Cornea - Refraction of light in the eye is correctly matched.",
-   "topic": "Human Body",
+   "explanation": "Yellow fever virus causes Yellow fever.",
+   "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00255",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "id": "biology-00191",
+   "question": "Which body part performs the function of Secretion of insulin?",
    "options": [
-    "Vitamin E - Rickets",
-    "Vitamin E - Anaemia",
-    "Vitamin E - Dehydration",
-    "Vitamin E - Haemolysis of red blood cells"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00256",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Mumps - Hepatitis A virus",
-    "Mumps - Mumps virus",
-    "Mumps - Rhinovirus",
-    "Mumps - Measles virus"
+    "Skin",
+    "Pancreas",
+    "Retina",
+    "Ovaries"
    ],
    "answer": 1,
-   "explanation": "Only Mumps - Mumps virus is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "biology-00257",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Red blood cells - Helps in breathing",
-    "Red blood cells - Production of eggs",
-    "Red blood cells - Transport of oxygen",
-    "Red blood cells - Hearing in the ear"
-   ],
-   "answer": 2,
-   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
+   "explanation": "Secretion of insulin is performed by the Pancreas.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00258",
+   "id": "biology-00192",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B5 - Megaloblastic anaemia",
-    "Vitamin B5 - Osteoporosis",
-    "Vitamin B5 - Paresthesia",
-    "Vitamin B5 - Tetany"
+    "Vitamin K and Protein - Night blindness",
+    "Vitamin K and Protein - Delayed blood clotting",
+    "Vitamin K and Protein - Excessive bleeding",
+    "Vitamin K and Protein - Dermatitis"
    ],
-   "answer": 2,
-   "explanation": "Only Vitamin B5 - Paresthesia is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00259",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "id": "biology-00193",
+   "question": "Rhinovirus causes which of the following diseases?",
    "options": [
-    "Filariasis - Leishmania donovani",
-    "Filariasis - Treponema pallidum bacteria",
-    "Filariasis - Wuchereria bancrofti",
-    "Filariasis - Varicella zoster virus"
+    "Yellow fever",
+    "Cholera",
+    "Common cold",
+    "Dengue"
    ],
    "answer": 2,
-   "explanation": "Only Filariasis - Wuchereria bancrofti is correctly matched.",
+   "explanation": "Rhinovirus causes Common cold.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00260",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "id": "biology-00194",
+   "question": "Which body part performs the function of Basic filtering units of the kidney?",
    "options": [
-    "Red blood cells - Absorption of water",
-    "Red blood cells - Secretion of thyroxine",
-    "Red blood cells - Basic filtering units of the kidney",
-    "Red blood cells - Transport of oxygen"
+    "Skin",
+    "Bone marrow",
+    "White blood cells",
+    "Nephrons"
    ],
    "answer": 3,
-   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
+   "explanation": "Basic filtering units of the kidney is performed by the Nephrons.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00261",
+   "id": "biology-00195",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B5 - Paresthesia",
-    "Vitamin B5 - Ariboflavinosis",
-    "Vitamin B5 - Anaemia",
-    "Vitamin B5 - Beri Beri"
+    "Vitamin K and Protein - Pernicious anaemia",
+    "Vitamin K and Protein - Delayed blood clotting",
+    "Vitamin K and Protein - Dermatitis",
+    "Vitamin K and Protein - Growth retardation"
    ],
-   "answer": 0,
-   "explanation": "Only Vitamin B5 - Paresthesia is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00262",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "id": "biology-00196",
+   "question": "Fungi causes which of the following diseases?",
    "options": [
-    "Filariasis - Clostridium tetani bacteria",
-    "Filariasis - Yersinia pestis bacteria",
-    "Filariasis - Hepatitis A virus",
-    "Filariasis - Wuchereria bancrofti"
+    "Hepatitis A",
+    "Ringworm",
+    "Syphilis",
+    "Whooping cough"
    ],
-   "answer": 3,
-   "explanation": "Only Filariasis - Wuchereria bancrofti is correctly matched.",
+   "answer": 1,
+   "explanation": "Fungi causes Ringworm.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00263",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "id": "biology-00197",
+   "question": "Which body part performs the function of Controls body metabolism?",
    "options": [
-    "Heart - Pumping blood",
-    "Heart - Basic filtering units of the kidney",
-    "Heart - Transmission of nerve impulses",
-    "Heart - Production of sperm"
+    "Thyroid gland",
+    "Thyroxine",
+    "Stomach",
+    "Villi"
    ],
-   "answer": 0,
-   "explanation": "Only Heart - Pumping blood is correctly matched.",
+   "answer": 1,
+   "explanation": "Controls body metabolism is performed by the Thyroxine.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00264",
+   "id": "biology-00198",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Copper - Xerophthalmia",
+    "Copper - Megaloblastic anaemia",
+    "Copper - Anaemia and bone disorders",
+    "Copper - Anaemia"
+   ],
+   "answer": 2,
+   "explanation": "Only Copper - Anaemia and bone disorders is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00199",
+   "question": "Salmonella typhi bacteria causes which of the following diseases?",
+   "options": [
+    "Chikungunya",
+    "Tetanus",
+    "Meningitis",
+    "Typhoid"
+   ],
+   "answer": 3,
+   "explanation": "Salmonella typhi bacteria causes Typhoid.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00200",
+   "question": "Which body part performs the function of Increase surface area for absorption?",
+   "options": [
+    "Red blood cells",
+    "Plasma",
+    "Cornea",
+    "Villi"
+   ],
+   "answer": 3,
+   "explanation": "Increase surface area for absorption is performed by the Villi.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00201",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Copper - Pernicious anaemia",
+    "Copper - Dehydration",
+    "Copper - Growth retardation",
+    "Copper - Anaemia and bone disorders"
+   ],
+   "answer": 3,
+   "explanation": "Only Copper - Anaemia and bone disorders is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00202",
+   "question": "Plasmodium causes which of the following diseases?",
+   "options": [
+    "Hepatitis A",
+    "Ringworm",
+    "Malaria",
+    "Pneumonia"
+   ],
+   "answer": 2,
+   "explanation": "Plasmodium causes Malaria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00203",
+   "question": "Which body part performs the function of Filtration of blood and urine formation?",
+   "options": [
+    "Kidneys",
+    "Lungs",
+    "Insulin",
+    "Adrenal gland"
+   ],
+   "answer": 0,
+   "explanation": "Filtration of blood and urine formation is performed by the Kidneys.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00204",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Sodium - Dehydration",
+    "Sodium - Rickets in children",
+    "Sodium - Haemolysis of red blood cells",
+    "Sodium - Beri Beri"
+   ],
+   "answer": 0,
+   "explanation": "Only Sodium - Dehydration is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00205",
+   "question": "Variola virus causes which of the following diseases?",
+   "options": [
+    "Smallpox",
+    "Chickenpox",
+    "Diphtheria",
+    "Whooping cough"
+   ],
+   "answer": 0,
+   "explanation": "Variola virus causes Smallpox.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00206",
+   "question": "Which body part performs the function of Pumping blood?",
+   "options": [
+    "Cornea",
+    "White blood cells",
+    "Heart",
+    "Vena cava"
+   ],
+   "answer": 2,
+   "explanation": "Pumping blood is performed by the Heart.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00207",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Sodium - Excessive bleeding",
+    "Sodium - Osteoporosis",
+    "Sodium - Dehydration",
+    "Sodium - Tetany"
+   ],
+   "answer": 2,
+   "explanation": "Only Sodium - Dehydration is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00208",
+   "question": "Varicella zoster virus causes which of the following diseases?",
+   "options": [
+    "Chickenpox",
+    "Pneumonia",
+    "Common cold",
+    "Smallpox"
+   ],
+   "answer": 0,
+   "explanation": "Varicella zoster virus causes Chickenpox.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00209",
+   "question": "Which body part performs the function of Controls blood sugar?",
+   "options": [
+    "Adrenal gland",
+    "Spleen",
+    "Insulin",
+    "Plasma"
+   ],
+   "answer": 2,
+   "explanation": "Controls blood sugar is performed by the Insulin.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00210",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B12 - Anaemia",
+    "Vitamin B12 - Megaloblastic anaemia",
+    "Vitamin B12 - Beri Beri",
+    "Vitamin B12 - Pernicious anaemia"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00211",
+   "question": "Hepatitis A virus causes which of the following diseases?",
+   "options": [
+    "Measles",
+    "Hepatitis A",
+    "Anthrax",
+    "AIDS"
+   ],
+   "answer": 1,
+   "explanation": "Hepatitis A virus causes Hepatitis A.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00212",
+   "question": "Which body part performs the function of Taste and speech?",
+   "options": [
+    "Pancreas",
+    "Tongue",
+    "Large intestine",
+    "Pituitary gland"
+   ],
+   "answer": 1,
+   "explanation": "Taste and speech is performed by the Tongue.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00213",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B12 - Rickets in children",
+    "Vitamin B12 - Anaemia and bone disorders",
+    "Vitamin B12 - Tetany",
+    "Vitamin B12 - Pernicious anaemia"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00214",
+   "question": "Neisseria gonorrhoeae bacteria causes which of the following diseases?",
+   "options": [
+    "Amoebic dysentery",
+    "Meningitis",
+    "Gonorrhoea",
+    "Measles"
+   ],
+   "answer": 2,
+   "explanation": "Neisseria gonorrhoeae bacteria causes Gonorrhoea.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00215",
+   "question": "Which body part performs the function of Clotting of blood?",
+   "options": [
+    "Lungs",
+    "Platelets",
+    "Stomach",
+    "Neurons"
+   ],
+   "answer": 1,
+   "explanation": "Clotting of blood is performed by the Platelets.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00216",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
     "Vitamin B3 - Anaemia",
+    "Vitamin B3 - Pernicious anaemia",
     "Vitamin B3 - Pellagra",
-    "Vitamin B3 - Ariboflavinosis",
-    "Vitamin B3 - Beri Beri"
+    "Vitamin B3 - Tooth decay"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Only Vitamin B3 - Pellagra is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00265",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "id": "biology-00217",
+   "question": "Influenza virus causes which of the following diseases?",
    "options": [
-    "Malaria - Plasmodium",
-    "Malaria - Hepatitis A virus",
-    "Malaria - Hepatitis B virus",
-    "Malaria - Neisseria gonorrhoeae bacteria"
+    "Typhoid",
+    "Measles",
+    "Influenza",
+    "Leprosy"
    ],
-   "answer": 0,
-   "explanation": "Only Malaria - Plasmodium is correctly matched.",
+   "answer": 2,
+   "explanation": "Influenza virus causes Influenza.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00266",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "id": "biology-00218",
+   "question": "Which body part performs the function of Secretion of thyroxine?",
    "options": [
-    "Heart - Taste and speech",
-    "Heart - Pumping blood",
-    "Heart - Production of blood cells",
-    "Heart - Protection and temperature regulation"
+    "Hemoglobin",
+    "Cochlea",
+    "Villi",
+    "Thyroid gland"
    ],
-   "answer": 1,
-   "explanation": "Only Heart - Pumping blood is correctly matched.",
+   "answer": 3,
+   "explanation": "Secretion of thyroxine is performed by the Thyroid gland.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "biology-00267",
+   "id": "biology-00219",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B3 - Paresthesia",
-    "Vitamin B3 - Dehydration",
-    "Vitamin B3 - Goitre",
+    "Vitamin B3 - Muscle weakness",
+    "Vitamin B3 - Beri Beri",
+    "Vitamin B3 - Megaloblastic anaemia",
     "Vitamin B3 - Pellagra"
    ],
    "answer": 3,
@@ -4019,16 +3299,736 @@
    "source": "generated"
   },
   {
+   "id": "biology-00220",
+   "question": "Wuchereria bancrofti causes which of the following diseases?",
+   "options": [
+    "Filariasis",
+    "Rabies",
+    "Tetanus",
+    "AIDS"
+   ],
+   "answer": 0,
+   "explanation": "Wuchereria bancrofti causes Filariasis.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00221",
+   "question": "Which body part performs the function of Exchange of oxygen and carbon dioxide?",
+   "options": [
+    "Cochlea",
+    "Alveoli",
+    "Ovaries",
+    "Insulin"
+   ],
+   "answer": 1,
+   "explanation": "Exchange of oxygen and carbon dioxide is performed by the Alveoli.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00222",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Goitre",
+    "Vitamin A - Xerophthalmia",
+    "Vitamin A - Pellagra",
+    "Vitamin A - Rickets in children"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00223",
+   "question": "Corynebacterium diphtheriae bacteria causes which of the following diseases?",
+   "options": [
+    "Leprosy",
+    "Diphtheria",
+    "Poliomyelitis",
+    "Malaria"
+   ],
+   "answer": 1,
+   "explanation": "Corynebacterium diphtheriae bacteria causes Diphtheria.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00224",
+   "question": "Which body part performs the function of Transport of nutrients?",
+   "options": [
+    "Vena cava",
+    "Spleen",
+    "Lungs",
+    "Plasma"
+   ],
+   "answer": 3,
+   "explanation": "Transport of nutrients is performed by the Plasma.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00225",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Delayed blood clotting",
+    "Vitamin A - Xerophthalmia",
+    "Vitamin A - Rickets",
+    "Vitamin A - Tooth decay"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00226",
+   "question": "Streptococcus pneumoniae bacteria causes which of the following diseases?",
+   "options": [
+    "Meningitis",
+    "Pneumonia",
+    "Dengue",
+    "Chickenpox"
+   ],
+   "answer": 1,
+   "explanation": "Streptococcus pneumoniae bacteria causes Pneumonia.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00227",
+   "question": "Which body part performs the function of Formation of blood cells?",
+   "options": [
+    "Cornea",
+    "Spleen",
+    "Nephrons",
+    "Vena cava"
+   ],
+   "answer": 1,
+   "explanation": "Formation of blood cells is performed by the Spleen.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00228",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B9 - Osteoporosis",
+    "Vitamin B9 - Pellagra",
+    "Vitamin B9 - Rickets",
+    "Vitamin B9 - Megaloblastic anaemia"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin B9 - Megaloblastic anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00229",
+   "question": "Yersinia pestis bacteria causes which of the following diseases?",
+   "options": [
+    "Plague",
+    "Dengue",
+    "Anthrax",
+    "Leprosy"
+   ],
+   "answer": 0,
+   "explanation": "Yersinia pestis bacteria causes Plague.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00230",
+   "question": "Which body part performs the function of Production of eggs?",
+   "options": [
+    "Thyroxine",
+    "Heart",
+    "Aorta",
+    "Ovaries"
+   ],
+   "answer": 3,
+   "explanation": "Production of eggs is performed by the Ovaries.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00231",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B9 - Delayed blood clotting",
+    "Vitamin B9 - Dehydration",
+    "Vitamin B9 - Muscle weakness",
+    "Vitamin B9 - Megaloblastic anaemia"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin B9 - Megaloblastic anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00232",
+   "question": "Measles virus causes which of the following diseases?",
+   "options": [
+    "Anthrax",
+    "Common cold",
+    "Measles",
+    "Malaria"
+   ],
+   "answer": 2,
+   "explanation": "Measles virus causes Measles.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00233",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Brain - Control centre of the body",
+    "Brain - Oxygen carrying pigment",
+    "Brain - Detoxification and bile secretion",
+    "Brain - Absorption of digested food"
+   ],
+   "answer": 0,
+   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00234",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Magnesium - Anaemia and bone disorders",
+    "Magnesium - Tooth decay",
+    "Magnesium - Megaloblastic anaemia",
+    "Magnesium - Tetany"
+   ],
+   "answer": 3,
+   "explanation": "Only Magnesium - Tetany is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00235",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Chikungunya - Chikungunya virus",
+    "Chikungunya - Salmonella typhi bacteria",
+    "Chikungunya - Bordetella pertussis bacteria",
+    "Chikungunya - Trypanosoma brucei"
+   ],
+   "answer": 0,
+   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00236",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Brain - Digestion of food",
+    "Brain - Control centre of the body",
+    "Brain - Transmission of nerve impulses",
+    "Brain - Filtration of blood and urine formation"
+   ],
+   "answer": 1,
+   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00237",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Magnesium - Paresthesia",
+    "Magnesium - Haemolysis of red blood cells",
+    "Magnesium - Tetany",
+    "Magnesium - Muscle weakness"
+   ],
+   "answer": 2,
+   "explanation": "Only Magnesium - Tetany is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00238",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Chikungunya - Chikungunya virus",
+    "Chikungunya - Salmonella typhi bacteria",
+    "Chikungunya - Yersinia pestis bacteria",
+    "Chikungunya - Rabies virus"
+   ],
+   "answer": 0,
+   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00239",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Red blood cells - Transport of oxygen",
+    "Red blood cells - Control centre of the body",
+    "Red blood cells - Taste and speech",
+    "Red blood cells - Increase surface area for absorption"
+   ],
+   "answer": 0,
+   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00240",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin D - Tetany",
+    "Vitamin D - Xerophthalmia",
+    "Vitamin D - Rickets",
+    "Vitamin D - Muscle weakness"
+   ],
+   "answer": 2,
+   "explanation": "Only Vitamin D - Rickets is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00241",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Smallpox - Vibrio cholerae bacteria",
+    "Smallpox - Variola virus",
+    "Smallpox - Mycobacterium tuberculosis bacteria",
+    "Smallpox - Yellow fever virus"
+   ],
+   "answer": 1,
+   "explanation": "Only Smallpox - Variola virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00242",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Red blood cells - Exchange of gases",
+    "Red blood cells - Transmission of nerve impulses",
+    "Red blood cells - Hearing in the ear",
+    "Red blood cells - Transport of oxygen"
+   ],
+   "answer": 3,
+   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00243",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin D - Osteoporosis",
+    "Vitamin D - Paresthesia",
+    "Vitamin D - Rickets",
+    "Vitamin D - Beri Beri"
+   ],
+   "answer": 2,
+   "explanation": "Only Vitamin D - Rickets is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00244",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Smallpox - Influenza virus",
+    "Smallpox - Entamoeba histolytica",
+    "Smallpox - Variola virus",
+    "Smallpox - Clostridium tetani bacteria"
+   ],
+   "answer": 2,
+   "explanation": "Only Smallpox - Variola virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00245",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Liver - Formation of blood cells",
+    "Liver - Oxygen carrying pigment",
+    "Liver - Controls body metabolism",
+    "Liver - Detoxification and bile secretion"
+   ],
+   "answer": 3,
+   "explanation": "Only Liver - Detoxification and bile secretion is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00246",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Phosphorus - Megaloblastic anaemia",
+    "Phosphorus - Beri Beri",
+    "Phosphorus - Growth retardation",
+    "Phosphorus - Rickets in children"
+   ],
+   "answer": 3,
+   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00247",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Typhoid - Fungi",
+    "Typhoid - Leishmania donovani",
+    "Typhoid - Poliovirus",
+    "Typhoid - Salmonella typhi bacteria"
+   ],
+   "answer": 3,
+   "explanation": "Only Typhoid - Salmonella typhi bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00248",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Liver - Oxygen carrying pigment",
+    "Liver - Detoxification and bile secretion",
+    "Liver - Transport of oxygen",
+    "Liver - Controls body metabolism"
+   ],
+   "answer": 1,
+   "explanation": "Only Liver - Detoxification and bile secretion is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00249",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Phosphorus - Dehydration",
+    "Phosphorus - Xerophthalmia",
+    "Phosphorus - Dermatitis",
+    "Phosphorus - Rickets in children"
+   ],
+   "answer": 3,
+   "explanation": "Only Phosphorus - Rickets in children is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00250",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Typhoid - Hepatitis A virus",
+    "Typhoid - Trypanosoma brucei",
+    "Typhoid - Salmonella typhi bacteria",
+    "Typhoid - Mycobacterium tuberculosis bacteria"
+   ],
+   "answer": 2,
+   "explanation": "Only Typhoid - Salmonella typhi bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00251",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Villi - Largest artery",
+    "Villi - Secretion of adrenaline",
+    "Villi - Increase surface area for absorption",
+    "Villi - Basic filtering units of the kidney"
+   ],
+   "answer": 2,
+   "explanation": "Only Villi - Increase surface area for absorption is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00252",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B7 - Haemolysis of red blood cells",
+    "Vitamin B7 - Dermatitis",
+    "Vitamin B7 - Beri Beri",
+    "Vitamin B7 - Delayed blood clotting"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00253",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Measles - Salmonella typhi bacteria",
+    "Measles - Measles virus",
+    "Measles - Human Immunodeficiency Virus",
+    "Measles - Variola virus"
+   ],
+   "answer": 1,
+   "explanation": "Only Measles - Measles virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00254",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Villi - Increase surface area for absorption",
+    "Villi - Control centre of the body",
+    "Villi - Clotting of blood",
+    "Villi - Controls blood sugar"
+   ],
+   "answer": 0,
+   "explanation": "Only Villi - Increase surface area for absorption is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00255",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B7 - Goitre",
+    "Vitamin B7 - Dermatitis",
+    "Vitamin B7 - Tetany",
+    "Vitamin B7 - Rickets in children"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00256",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Measles - Bordetella pertussis bacteria",
+    "Measles - Chikungunya virus",
+    "Measles - Streptococcus pneumoniae bacteria",
+    "Measles - Measles virus"
+   ],
+   "answer": 3,
+   "explanation": "Only Measles - Measles virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00257",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Bone marrow - Largest artery",
+    "Bone marrow - Controls blood sugar",
+    "Bone marrow - Production of blood cells",
+    "Bone marrow - Master gland of the body"
+   ],
+   "answer": 2,
+   "explanation": "Only Bone marrow - Production of blood cells is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00258",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Iodine - Haemolysis of red blood cells",
+    "Iodine - Goitre",
+    "Iodine - Scurvy",
+    "Iodine - Dehydration"
+   ],
+   "answer": 1,
+   "explanation": "Only Iodine - Goitre is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00259",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "AIDS - Poliovirus",
+    "AIDS - Variola virus",
+    "AIDS - Human Immunodeficiency Virus",
+    "AIDS - Bacillus anthracis bacteria"
+   ],
+   "answer": 2,
+   "explanation": "Only AIDS - Human Immunodeficiency Virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00260",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Bone marrow - Secretion of thyroxine",
+    "Bone marrow - Digestion of food",
+    "Bone marrow - Detoxification and bile secretion",
+    "Bone marrow - Production of blood cells"
+   ],
+   "answer": 3,
+   "explanation": "Only Bone marrow - Production of blood cells is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00261",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Iodine - Anaemia",
+    "Iodine - Goitre",
+    "Iodine - Beri Beri",
+    "Iodine - Tetany"
+   ],
+   "answer": 1,
+   "explanation": "Only Iodine - Goitre is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00262",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "AIDS - Mumps virus",
+    "AIDS - Human Immunodeficiency Virus",
+    "AIDS - Wuchereria bancrofti",
+    "AIDS - Yersinia pestis bacteria"
+   ],
+   "answer": 1,
+   "explanation": "Only AIDS - Human Immunodeficiency Virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00263",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Kidneys - Filtration of blood and urine formation",
+    "Kidneys - Transmission of nerve impulses",
+    "Kidneys - Production of eggs",
+    "Kidneys - Exchange of oxygen and carbon dioxide"
+   ],
+   "answer": 0,
+   "explanation": "Only Kidneys - Filtration of blood and urine formation is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00264",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B6 - Excessive bleeding",
+    "Vitamin B6 - Anaemia",
+    "Vitamin B6 - Goitre",
+    "Vitamin B6 - Osteoporosis"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00265",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Plague - Wuchereria bancrofti",
+    "Plague - Yersinia pestis bacteria",
+    "Plague - Human Immunodeficiency Virus",
+    "Plague - Hepatitis A virus"
+   ],
+   "answer": 1,
+   "explanation": "Only Plague - Yersinia pestis bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00266",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Kidneys - Increase surface area for absorption",
+    "Kidneys - Filtration of blood and urine formation",
+    "Kidneys - Production of eggs",
+    "Kidneys - Oxygen carrying pigment"
+   ],
+   "answer": 1,
+   "explanation": "Only Kidneys - Filtration of blood and urine formation is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "biology-00267",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin B6 - Scurvy",
+    "Vitamin B6 - Anaemia",
+    "Vitamin B6 - Haemolysis of red blood cells",
+    "Vitamin B6 - Xerophthalmia"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "biology-00268",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Malaria - Variola virus",
-    "Malaria - Plasmodium",
-    "Malaria - Influenza virus",
-    "Malaria - Poliovirus"
+    "Plague - Clostridium tetani bacteria",
+    "Plague - Salmonella typhi bacteria",
+    "Plague - Yersinia pestis bacteria",
+    "Plague - Sarcoptes scabiei mite"
    ],
-   "answer": 1,
-   "explanation": "Only Malaria - Plasmodium is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Plague - Yersinia pestis bacteria is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
@@ -4037,13 +4037,13 @@
    "id": "biology-00269",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Pituitary gland - Master gland of the body",
-    "Pituitary gland - Body immunity",
-    "Pituitary gland - Secretion of adrenaline",
-    "Pituitary gland - Increase surface area for absorption"
+    "Adrenal gland - Clotting of blood",
+    "Adrenal gland - Secretion of adrenaline",
+    "Adrenal gland - Detoxification and bile secretion",
+    "Adrenal gland - Absorption of digested food"
    ],
-   "answer": 0,
-   "explanation": "Only Pituitary gland - Master gland of the body is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Adrenal gland - Secretion of adrenaline is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
@@ -4052,13 +4052,13 @@
    "id": "biology-00270",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Potassium - Anaemia",
-    "Potassium - Muscle weakness",
-    "Potassium - Dermatitis",
-    "Potassium - Scurvy"
+    "Vitamin A - Night blindness",
+    "Vitamin A - Ariboflavinosis",
+    "Vitamin A - Rickets",
+    "Vitamin A - Dehydration"
    ],
-   "answer": 1,
-   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
@@ -4067,13 +4067,13 @@
    "id": "biology-00271",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Anthrax - Bacillus anthracis bacteria",
-    "Anthrax - Fungi",
-    "Anthrax - Rabies virus",
-    "Anthrax - Sarcoptes scabiei mite"
+    "Ringworm - Fungi",
+    "Ringworm - Chikungunya virus",
+    "Ringworm - Wuchereria bancrofti",
+    "Ringworm - Mycobacterium leprae bacteria"
    ],
    "answer": 0,
-   "explanation": "Only Anthrax - Bacillus anthracis bacteria is correctly matched.",
+   "explanation": "Only Ringworm - Fungi is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
@@ -4082,13 +4082,13 @@
    "id": "biology-00272",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Pituitary gland - Largest vein",
-    "Pituitary gland - Secretion of insulin",
-    "Pituitary gland - Master gland of the body",
-    "Pituitary gland - Hearing in the ear"
+    "Adrenal gland - Secretion of adrenaline",
+    "Adrenal gland - Basic filtering units of the kidney",
+    "Adrenal gland - Oxygen carrying pigment",
+    "Adrenal gland - Exchange of gases"
    ],
-   "answer": 2,
-   "explanation": "Only Pituitary gland - Master gland of the body is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Adrenal gland - Secretion of adrenaline is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
@@ -4097,13 +4097,13 @@
    "id": "biology-00273",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Potassium - Excessive bleeding",
-    "Potassium - Pernicious anaemia",
-    "Potassium - Beri Beri",
-    "Potassium - Muscle weakness"
+    "Vitamin A - Night blindness",
+    "Vitamin A - Tetany",
+    "Vitamin A - Osteoporosis",
+    "Vitamin A - Goitre"
    ],
-   "answer": 3,
-   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
@@ -4112,13 +4112,13 @@
    "id": "biology-00274",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Anthrax - Yellow fever virus",
-    "Anthrax - Corynebacterium diphtheriae bacteria",
-    "Anthrax - Bacillus anthracis bacteria",
-    "Anthrax - Varicella zoster virus"
+    "Ringworm - Hepatitis A virus",
+    "Ringworm - Fungi",
+    "Ringworm - Rhinovirus",
+    "Ringworm - Measles virus"
    ],
-   "answer": 2,
-   "explanation": "Only Anthrax - Bacillus anthracis bacteria is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ringworm - Fungi is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
@@ -4127,13 +4127,13 @@
    "id": "biology-00275",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Testes - Formation of blood cells",
-    "Testes - Transport of nutrients",
-    "Testes - Refraction of light in the eye",
-    "Testes - Production of sperm"
+    "Thyroid gland - Secretion of thyroxine",
+    "Thyroid gland - Helps in breathing",
+    "Thyroid gland - Clotting of blood",
+    "Thyroid gland - Production of eggs"
    ],
-   "answer": 3,
-   "explanation": "Only Testes - Production of sperm is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Thyroid gland - Secretion of thyroxine is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
@@ -4142,13 +4142,13 @@
    "id": "biology-00276",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Iron - Anaemia and bone disorders",
-    "Iron - Anaemia",
-    "Iron - Muscle weakness",
-    "Iron - Pernicious anaemia"
+    "Fluorine - Ariboflavinosis",
+    "Fluorine - Tooth decay",
+    "Fluorine - Anaemia",
+    "Fluorine - Paresthesia"
    ],
    "answer": 1,
-   "explanation": "Only Iron - Anaemia is correctly matched.",
+   "explanation": "Only Fluorine - Tooth decay is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
@@ -4157,13 +4157,13 @@
    "id": "biology-00277",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Gonorrhoea - Bordetella pertussis bacteria",
-    "Gonorrhoea - Fungi",
-    "Gonorrhoea - Mumps virus",
-    "Gonorrhoea - Neisseria gonorrhoeae bacteria"
+    "Syphilis - Treponema pallidum bacteria",
+    "Syphilis - Leishmania donovani",
+    "Syphilis - Entamoeba histolytica",
+    "Syphilis - Varicella zoster virus"
    ],
-   "answer": 3,
-   "explanation": "Only Gonorrhoea - Neisseria gonorrhoeae bacteria is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Syphilis - Treponema pallidum bacteria is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
@@ -4172,44 +4172,44 @@
    "id": "biology-00278",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Testes - Filtration of blood and urine formation",
-    "Testes - Production of sperm",
-    "Testes - Exchange of gases",
-    "Testes - Clotting of blood"
+    "Thyroid gland - Pumping blood",
+    "Thyroid gland - Basic filtering units of the kidney",
+    "Thyroid gland - Secretion of thyroxine",
+    "Thyroid gland - Largest artery"
    ],
-   "answer": 1,
-   "explanation": "Only Testes - Production of sperm is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Thyroid gland - Secretion of thyroxine is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "biology-00279",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Iron - Anaemia",
-    "Iron - Ariboflavinosis",
-    "Iron - Xerophthalmia",
-    "Iron - Haemolysis of red blood cells"
+    "Syphilis - Hepatitis A virus",
+    "Syphilis - Yersinia pestis bacteria",
+    "Syphilis - Treponema pallidum bacteria",
+    "Syphilis - Trypanosoma brucei"
    ],
-   "answer": 0,
-   "explanation": "Only Iron - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
+   "answer": 2,
+   "explanation": "Only Syphilis - Treponema pallidum bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "biology-00280",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Gonorrhoea - Salmonella typhi bacteria",
-    "Gonorrhoea - Neisseria gonorrhoeae bacteria",
-    "Gonorrhoea - Dengue virus",
-    "Gonorrhoea - Entamoeba histolytica"
+    "Pancreas - Transmission of nerve impulses",
+    "Pancreas - Secretion of insulin",
+    "Pancreas - Taste and speech",
+    "Pancreas - Absorption of digested food"
    ],
    "answer": 1,
-   "explanation": "Only Gonorrhoea - Neisseria gonorrhoeae bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
+   "explanation": "Only Pancreas - Secretion of insulin is correctly matched.",
+   "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },

@@ -20,26 +20,86 @@
  "questions": [
   {
    "id": "gk-misc-p06-0001",
-   "question": "Which mission is described as: Green hydrogen production and export hub?",
+   "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "AMRUT",
-    "International Solar Alliance",
-    "HRIDAY",
-    "National Green Hydrogen Mission"
+    "He has a great talent ____ music. - for",
+    "He has a great talent ____ music. - to",
+    "He has a great talent ____ music. - since",
+    "He has a great talent ____ music. - on"
    ],
-   "answer": 3,
-   "explanation": "Green hydrogen production and export hub describes National Green Hydrogen Mission.",
-   "topic": "Missions and Programmes",
+   "answer": 0,
+   "explanation": "Only He has a great talent ____ music. - for is correctly matched.",
+   "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0002",
+   "question": "What is the abstract noun formed from 'free'?",
+   "options": [
+    "The",
+    "Taught",
+    "Broken",
+    "Freedom"
+   ],
+   "answer": 3,
+   "explanation": "English grammar rule.",
+   "topic": "English Grammar",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0003",
+   "question": "Which scheme aims to provide credit to street vendors?",
+   "options": [
+    "2000",
+    "M. S. Dhoni",
+    "PM SVANidhi",
+    "Indira Gandhi International Airport"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0004",
+   "question": "Which scheme is described as: Self-reliance in edible oil production?",
+   "options": [
+    "Ayushman Bharat Digital Mission",
+    "National Mission on Edible Oils",
+    "e-Rupee",
+    "National Food Security Act"
+   ],
+   "answer": 1,
+   "explanation": "Self-reliance in edible oil production describes National Mission on Edible Oils.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0005",
+   "question": "Which mission is described as: India's first Mars orbiter mission?",
+   "options": [
+    "Mangalyaan",
+    "Reusable Launch Vehicle",
+    "GSAT",
+    "DIKSHA"
+   ],
+   "answer": 0,
+   "explanation": "India's first Mars orbiter mission describes Mangalyaan.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0006",
    "question": "Worm is best described as which of the following?",
    "options": [
-    "Software that secretly collects information",
-    "High level general purpose programming language",
-    "The processing unit that executes instructions",
+    "Device that connects devices inside a network",
+    "Software designed to damage or intrude",
+    "Software that manages databases",
     "Malicious program that spreads on its own"
    ],
    "answer": 3,
@@ -49,133 +109,133 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0003",
+   "id": "gk-misc-p06-0007",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
+    "Shift + Delete - Open Task Manager",
     "PrtScr - Capture the screen",
-    "Ctrl + Backspace - Delete the previous word",
-    "Ctrl + S - Save the current file",
-    "Alt + Tab - Open the security options screen"
+    "Ctrl + Alt + Del - Open the security options screen",
+    "Ctrl + Shift + Esc - Open Task Manager"
    ],
-   "answer": 3,
-   "explanation": "The pair Alt + Tab - Open the security options screen is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Shift + Delete - Open Task Manager is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0004",
+   "id": "gk-misc-p06-0008",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".java - Image file with transparency support",
-    ".java - Microsoft PowerPoint presentation",
-    ".java - Cascading style sheet file",
-    ".java - Java source file"
+    ".mp3 - Audio file",
+    ".mp3 - Microsoft Word document",
+    ".mp3 - Web page file",
+    ".mp3 - Compressed archive file"
    ],
-   "answer": 3,
-   "explanation": "Only .java - Java source file is correctly matched.",
+   "answer": 0,
+   "explanation": "Only .mp3 - Audio file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0005",
+   "id": "gk-misc-p06-0009",
    "question": "What is the full form of AIIB?",
    "options": [
-    "Council of Scientific and Industrial Research",
-    "Indian Financial System Code",
-    "Electrocardiogram",
-    "Asian Infrastructure Investment Bank"
+    "Asian Development Bank",
+    "Asian Infrastructure Investment Bank",
+    "Indian Council of Medical Research",
+    "Organisation for Economic Co-operation and Development"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "AIIB stands for Asian Infrastructure Investment Bank.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0006",
+   "id": "gk-misc-p06-0010",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Paris Agreement - Disaster risk reduction",
-    "Paris Agreement - Control of transboundary movement of hazardous waste",
-    "Paris Agreement - Framework for climate action",
-    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius"
+    "Sendai Framework - Conservation of wild tigers",
+    "Sendai Framework - Seventeen goals for people and planet by 2030",
+    "Sendai Framework - Disaster risk reduction",
+    "Sendai Framework - Framework for climate action"
    ],
-   "answer": 3,
-   "explanation": "Only Paris Agreement - Limiting global temperature rise to well below two degrees Celsius is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Sendai Framework - Disaster risk reduction is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0007",
+   "id": "gk-misc-p06-0011",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Nitrogen oxides - Causes hearing loss",
-    "Nitrogen oxides - Potent greenhouse gas from livestock and paddy fields",
-    "Nitrogen oxides - Causes fluorosis in excess",
-    "Nitrogen oxides - Cause acid rain and smog"
+    "Noise above 85 decibels - Raises water temperature and harms aquatic life",
+    "Noise above 85 decibels - Releases heavy metals when dumped improperly",
+    "Noise above 85 decibels - Causes hearing loss",
+    "Noise above 85 decibels - Causes fluorosis in excess"
    ],
-   "answer": 3,
-   "explanation": "Only Nitrogen oxides - Cause acid rain and smog is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0008",
+   "id": "gk-misc-p06-0012",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Gulf of Mannar Biosphere Reserve - Tamil Nadu",
-    "Gulf of Mannar Biosphere Reserve - Madhya Pradesh",
-    "Gulf of Mannar Biosphere Reserve - Himachal Pradesh",
-    "Gulf of Mannar Biosphere Reserve - Manipur"
+    "Cold Desert Biosphere Reserve - Madhya Pradesh",
+    "Cold Desert Biosphere Reserve - Rajasthan",
+    "Cold Desert Biosphere Reserve - West Bengal",
+    "Cold Desert Biosphere Reserve - Himachal Pradesh"
    ],
-   "answer": 0,
-   "explanation": "Only Gulf of Mannar Biosphere Reserve - Tamil Nadu is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Cold Desert Biosphere Reserve - Himachal Pradesh is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0009",
+   "id": "gk-misc-p06-0013",
    "question": "Which of the following pairs of law and purpose is NOT correctly matched?",
    "options": [
-    "Swachh Bharat Mission - Prevention of water pollution",
-    "National Clean Air Programme - Reduction of air pollution in cities",
-    "Eco Sensitive Zone notification - Protection of ecologically fragile areas",
-    "Project Cheetah - Reintroduction of cheetahs"
+    "Project Cheetah - Reintroduction of cheetahs",
+    "Wildlife Protection Act 1972 - Conservation of tigers",
+    "Namami Gange - Cleaning the Ganga",
+    "Swachh Bharat Mission - Cleanliness and sanitation"
    ],
-   "answer": 0,
-   "explanation": "The pair Swachh Bharat Mission - Prevention of water pollution is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Wildlife Protection Act 1972 - Conservation of tigers is not correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0010",
+   "id": "gk-misc-p06-0014",
    "question": "What is the capital of Eritrea?",
    "options": [
+    "Stockholm",
     "Asmara",
-    "Bangui",
-    "Bern",
-    "Port Vila"
+    "Paris",
+    "Wellington"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The capital of Eritrea is Asmara.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0011",
+   "id": "gk-misc-p06-0015",
    "question": "Which element has the chemical symbol Cd?",
    "options": [
-    "Mendelevium",
+    "Gadolinium",
     "Cadmium",
-    "Chromium",
-    "Thulium"
+    "Scandium",
+    "Lead"
    ],
    "answer": 1,
    "explanation": "Cd is the symbol of Cadmium.",
@@ -184,362 +244,302 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0012",
-   "question": "In which region of India is Uttarakhand located?",
+   "id": "gk-misc-p06-0016",
+   "question": "In which region of India is Assam located?",
    "options": [
-    "South",
-    "East",
+    "West",
+    "Central",
     "North-East",
     "North"
    ],
-   "answer": 3,
-   "explanation": "Uttarakhand lies in the North region.",
+   "answer": 2,
+   "explanation": "Assam lies in the North-East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0013",
+   "id": "gk-misc-p06-0017",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First woman Chief Minister in India - Dr. S. Radhakrishnan",
-    "First woman Chief Minister in India - Mahesh Bhupathi",
-    "First woman Chief Minister in India - Sucheta Kripalani",
-    "First woman Chief Minister in India - Dr. Rajendra Prasad"
+    "First Indian woman to win an Olympic medal - Mother Teresa",
+    "First Indian woman to win an Olympic medal - Sushmita Sen",
+    "First Indian woman to win an Olympic medal - Kalpana Chawla",
+    "First Indian woman to win an Olympic medal - Karnam Malleswari"
    ],
-   "answer": 2,
-   "explanation": "Only First woman Chief Minister in India - Sucheta Kripalani is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0014",
-   "question": "Which of the following dances is associated with Kerala?",
+   "id": "gk-misc-p06-0018",
+   "question": "Which of the following dances is associated with West Bengal?",
    "options": [
-    "Wangala",
-    "Mohiniyattam",
-    "Dumhal",
-    "Nautanki"
+    "Rouf",
+    "Bhangra",
+    "Lavani",
+    "Dhali"
    ],
-   "answer": 1,
-   "explanation": "Mohiniyattam is associated with Kerala.",
+   "answer": 3,
+   "explanation": "Dhali is associated with West Bengal.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0015",
+   "id": "gk-misc-p06-0019",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Pushkar Fair - Odisha",
-    "Pushkar Fair - West Bengal",
-    "Pushkar Fair - Mizoram",
-    "Pushkar Fair - Rajasthan"
+    "Sohrai - Madhya Pradesh",
+    "Sohrai - Mizoram",
+    "Sohrai - Jharkhand",
+    "Sohrai - Assam"
    ],
-   "answer": 3,
-   "explanation": "Only Pushkar Fair - Rajasthan is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Sohrai - Jharkhand is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0016",
+   "id": "gk-misc-p06-0020",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Chambal - Angsi Glacier",
-    "Chambal - Chota Nagpur Plateau",
-    "Chambal - Janapav Hill",
-    "Chambal - Gangotri Glacier"
+    "Son - Rakas Lake",
+    "Son - Amarkantak",
+    "Son - Sivagiri Hills",
+    "Son - Janapav Hill"
    ],
-   "answer": 2,
-   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Son - Amarkantak is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0017",
+   "id": "gk-misc-p06-0021",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Salal Dam - Chenab",
-    "Salal Dam - Ganga",
-    "Salal Dam - Periyar",
-    "Salal Dam - Narmada"
+    "Sardar Sarovar Dam - Ganga",
+    "Sardar Sarovar Dam - Barakar",
+    "Sardar Sarovar Dam - Krishna",
+    "Sardar Sarovar Dam - Narmada"
    ],
-   "answer": 0,
-   "explanation": "Only Salal Dam - Chenab is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0018",
+   "id": "gk-misc-p06-0022",
    "question": "Sanjay Gandhi National Park is located in which state?",
    "options": [
-    "Assam",
+    "Karnataka",
+    "Bihar",
     "Maharashtra",
-    "Chhattisgarh",
-    "Arunachal Pradesh"
+    "Madhya Pradesh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sanjay Gandhi National Park is located in Maharashtra.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0019",
+   "id": "gk-misc-p06-0023",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Banihal Pass - Ladakh",
-    "Banihal Pass - Jammu and Kashmir",
-    "Banihal Pass - Maharashtra",
-    "Banihal Pass - Arunachal Pradesh"
+    "Mana Pass - Rajasthan",
+    "Mana Pass - Sikkim",
+    "Mana Pass - Uttarakhand",
+    "Mana Pass - Ladakh"
    ],
-   "answer": 1,
-   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0020",
+   "id": "gk-misc-p06-0024",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Inductance - Second",
-    "Inductance - Farad",
-    "Inductance - Henry",
-    "Inductance - Metre"
+    "Luminous intensity - Metre",
+    "Luminous intensity - Candela",
+    "Luminous intensity - Hertz",
+    "Luminous intensity - Weber"
    ],
-   "answer": 2,
-   "explanation": "Only Inductance - Henry is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Luminous intensity - Candela is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0021",
-   "question": "Odometer and Speedometer is used for which of the following purposes?",
+   "id": "gk-misc-p06-0025",
+   "question": "Chronometer is used for which of the following purposes?",
    "options": [
-    "Magnified view of tiny objects",
-    "Ionising radiation",
-    "Speed and distance",
-    "Turbidity of liquid"
+    "Time accurately",
+    "Electric current",
+    "Heat change in reactions",
+    "Heartbeats"
    ],
-   "answer": 2,
-   "explanation": "Odometer and Speedometer measures Speed and distance.",
+   "answer": 0,
+   "explanation": "Chronometer measures Time accurately.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0022",
+   "id": "gk-misc-p06-0026",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Aorta - Increase surface area for absorption",
-    "Aorta - Master gland of the body",
-    "Aorta - Largest artery",
-    "Aorta - Sensitive layer of the eye"
+    "Kidneys - Secretion of adrenaline",
+    "Kidneys - Secretion of thyroxine",
+    "Kidneys - Master gland of the body",
+    "Kidneys - Filtration of blood and urine formation"
    ],
-   "answer": 2,
-   "explanation": "Only Aorta - Largest artery is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Kidneys - Filtration of blood and urine formation is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0023",
+   "id": "gk-misc-p06-0027",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B1 - Beri Beri",
-    "Vitamin B1 - Paresthesia",
-    "Vitamin B1 - Pellagra",
-    "Vitamin B1 - Xerophthalmia"
+    "Vitamin A - Excessive bleeding",
+    "Vitamin A - Paresthesia",
+    "Vitamin A - Xerophthalmia",
+    "Vitamin A - Rickets in children"
    ],
-   "answer": 0,
-   "explanation": "Only Vitamin B1 - Beri Beri is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0024",
+   "id": "gk-misc-p06-0028",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Sleeping sickness - Sarcoptes scabiei mite",
-    "Sleeping sickness - Bacillus anthracis bacteria",
-    "Sleeping sickness - Trypanosoma brucei",
-    "Sleeping sickness - Measles virus"
+    "Kala-azar - Corynebacterium diphtheriae bacteria",
+    "Kala-azar - Leishmania donovani",
+    "Kala-azar - Influenza virus",
+    "Kala-azar - Rhinovirus"
    ],
-   "answer": 2,
-   "explanation": "Only Sleeping sickness - Trypanosoma brucei is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Kala-azar - Leishmania donovani is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0025",
-   "question": "William Harvey is associated with which of the following?",
+   "id": "gk-misc-p06-0029",
+   "question": "Johannes Gutenberg is associated with which of the following?",
    "options": [
-    "Circulation of blood",
-    "Jet engine",
-    "Proton",
-    "Bicycle"
+    "Thermometer (mercury)",
+    "Telescope (astronomical use)",
+    "Radium",
+    "Printing press"
    ],
-   "answer": 0,
-   "explanation": "William Harvey is associated with Circulation of blood.",
+   "answer": 3,
+   "explanation": "Johannes Gutenberg is associated with Printing press.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0026",
-   "question": "Silicon dioxide (SiO2) is commonly known as which of the following?",
+   "id": "gk-misc-p06-0030",
+   "question": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as which of the following?",
    "options": [
-    "Bleaching powder",
-    "Magnesia",
-    "Quartz",
-    "Butter of zinc"
+    "Carbolic acid",
+    "Milk of magnesia",
+    "Caustic soda",
+    "Borax"
    ],
-   "answer": 2,
-   "explanation": "Silicon dioxide (SiO2) is commonly known as Quartz.",
+   "answer": 3,
+   "explanation": "Sodium tetraborate (Na2B4O7.10H2O) is commonly known as Borax.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0027",
-   "question": "Oceanography is the study of which of the following?",
+   "id": "gk-misc-p06-0031",
+   "question": "Anatomy is the study of which of the following?",
    "options": [
-    "Oceans",
-    "Garden cultivation",
-    "Ageing",
-    "Bacteria"
+    "Structure of the body",
+    "Chemical processes in living organisms",
+    "Living organisms",
+    "Skin"
    ],
    "answer": 0,
-   "explanation": "Oceanography is the study of Oceans.",
+   "explanation": "Anatomy is the study of Structure of the body.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0028",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p06-0032",
+   "question": "Which scientist is associated with Theory of evolution?",
    "options": [
-    "Black hole - Largest object in the asteroid belt",
-    "Black hole - Rocky body orbiting between Mars and Jupiter",
-    "Black hole - Nearest large galaxy to the Milky Way",
-    "Black hole - Region with gravity so strong light cannot escape"
-   ],
-   "answer": 3,
-   "explanation": "Only Black hole - Region with gravity so strong light cannot escape is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0029",
-   "question": "Which scientist is associated with Periodic table of elements?",
-   "options": [
-    "Dmitri Mendeleev",
-    "Srinivasa Ramanujan",
-    "Karl Landsteiner",
-    "Anders Celsius"
+    "Charles Darwin",
+    "Marie Curie",
+    "Galileo Galilei",
+    "Thomas Edison"
    ],
    "answer": 0,
-   "explanation": "Periodic table of elements is associated with Dmitri Mendeleev.",
+   "explanation": "Theory of evolution is associated with Charles Darwin.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0030",
-   "question": "Which of the following events took place in 1951?",
+   "id": "gk-misc-p06-0033",
+   "question": "Which of the following events took place in 1906?",
    "options": [
-    "First Five Year Plan launched",
-    "Attack on the Indian Parliament",
-    "Bangladesh liberation war involving India",
-    "Mumbai terror attacks"
+    "Formation of the Azad Hind Fauj (INA)",
+    "Liberation of Goa",
+    "India-China border war",
+    "Founding of the All India Muslim League"
    ],
-   "answer": 0,
-   "explanation": "First Five Year Plan launched took place in 1951.",
+   "answer": 3,
+   "explanation": "Founding of the All India Muslim League took place in 1906.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0031",
-   "question": "Which of the following events took place in 1648?",
+   "id": "gk-misc-p06-0034",
+   "question": "Which of the following events took place in 1986?",
    "options": [
-    "Peace of Westphalia",
-    "Formation of the USSR",
-    "Treaty of Versailles signed",
-    "Return of Hong Kong to China"
+    "Wall Street Crash and start of the Great Depression",
+    "Chernobyl disaster",
+    "Paris Climate Agreement adopted",
+    "Beginning of World War I"
    ],
-   "answer": 0,
-   "explanation": "Peace of Westphalia took place in 1648.",
+   "answer": 1,
+   "explanation": "Chernobyl disaster took place in 1986.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0032",
+   "id": "gk-misc-p06-0035",
    "question": "Which of the following pairs of dynasty and founder is correctly matched?",
    "options": [
-    "Chola Dynasty (imperial phase) - Gopala",
-    "Chola Dynasty (imperial phase) - Sukaphaa",
-    "Chola Dynasty (imperial phase) - Kujula Kadphises",
-    "Chola Dynasty (imperial phase) - Rajaraja Chola I"
-   ],
-   "answer": 3,
-   "explanation": "Only Chola Dynasty (imperial phase) - Rajaraja Chola I is correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0033",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sher Shah Suri - Known as the Napoleon of India",
-    "Sher Shah Suri - Father of Tipu Sultan and ruler of Mysore",
-    "Sher Shah Suri - Introduced the Grand Trunk Road and the Rupiya",
-    "Sher Shah Suri - Founded the Maurya Empire with the help of Chanakya"
-   ],
-   "answer": 2,
-   "explanation": "Only Sher Shah Suri - Introduced the Grand Trunk Road and the Rupiya is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0034",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Annie Besant - Author of the national anthem of India",
-    "Annie Besant - Founder of the Home Rule League with Tilak",
-    "Annie Besant - Father of the Nation",
-    "Annie Besant - Leader of the Revolt at Kanpur"
+    "Tughlaq Dynasty - Khizr Khan",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
+    "Tughlaq Dynasty - Simhavarman",
+    "Tughlaq Dynasty - Pushyamitra Sunga"
    ],
    "answer": 1,
-   "explanation": "Only Annie Besant - Founder of the Home Rule League with Tilak is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0035",
-   "question": "Article 74 of the Constitution deals with which of the following?",
-   "options": [
-    "Council of Ministers to aid and advise the President",
-    "Elections",
-    "Prohibition of child labour in factories",
-    "Directive Principles of State Policy"
-   ],
-   "answer": 0,
-   "explanation": "Article 74 deals with Council of Ministers to aid and advise the President.",
-   "topic": "Constitution Articles",
+   "explanation": "Only Tughlaq Dynasty - Ghiyas-ud-din Tughlaq is correctly matched.",
+   "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
@@ -547,219 +547,264 @@
    "id": "gk-misc-p06-0036",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Rights - A Sovereign Socialist Secular Democratic Republic",
-    "Number of Fundamental Rights - 6",
-    "Number of Fundamental Rights - Canada",
-    "Number of Fundamental Rights - 250 members"
+    "Bahadur Shah Zafar - Convened the Fourth Buddhist Council",
+    "Bahadur Shah Zafar - Nominal leader of the Revolt of 1857",
+    "Bahadur Shah Zafar - Tenth Sikh Guru and founder of the Khalsa",
+    "Bahadur Shah Zafar - Introduced the Grand Trunk Road and the Rupiya"
    ],
    "answer": 1,
-   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
-   "topic": "Constitution Facts",
+   "explanation": "Only Bahadur Shah Zafar - Nominal leader of the Revolt of 1857 is correctly matched.",
+   "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0037",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Panchayat - Head of the Union Government",
-    "Panchayat - Constitutional head of a State",
-    "Panchayat - Local self-government at the village level",
-    "Panchayat - Constitutional head of the Republic"
+    "Begum Hazrat Mahal - Nightingale of India",
+    "Begum Hazrat Mahal - Leader of the Revolt in Awadh",
+    "Begum Hazrat Mahal - Author of the national anthem of India",
+    "Begum Hazrat Mahal - Founder of the Home Rule League with Tilak"
    ],
-   "answer": 2,
-   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
-   "topic": "Institutions of India",
+   "answer": 1,
+   "explanation": "Only Begum Hazrat Mahal - Leader of the Revolt in Awadh is correctly matched.",
+   "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0038",
-   "question": "On which date is World Heritage Day observed?",
+   "question": "Articles 19-22 of the Constitution deals with which of the following?",
    "options": [
-    "20 May",
-    "18 April",
-    "22 March",
-    "23 March"
+    "Council of Ministers to aid and advise the President",
+    "Right to Freedom",
+    "Right to Freedom of Religion",
+    "Panchayats"
    ],
    "answer": 1,
+   "explanation": "Articles 19-22 deals with Right to Freedom.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0039",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The Preamble declares India to be - Canada",
+    "The Preamble declares India to be - 6 years",
+    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
+    "The Preamble declares India to be - 22"
+   ],
+   "answer": 2,
+   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0040",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Election Commission of India - Constitutional head of the Republic",
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Election Commission of India - Protects human rights in India",
+    "Election Commission of India - Head of the State Government"
+   ],
+   "answer": 1,
+   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0041",
+   "question": "On which date is World Heritage Day observed?",
+   "options": [
+    "18 April",
+    "12 September",
+    "second Saturday of September",
+    "26 January"
+   ],
+   "answer": 0,
    "explanation": "World Heritage Day is observed on 18 April.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0039",
-   "question": "Which of the following organisations has its headquarters at Brussels?",
+   "id": "gk-misc-p06-0042",
+   "question": "Which of the following organisations has its headquarters at The Hague?",
    "options": [
-    "OECD",
-    "World Trade Organization",
     "European Union",
-    "European Space Agency"
+    "International Criminal Court",
+    "International Labour Organization headquarters city",
+    "World Economic Forum"
    ],
-   "answer": 2,
-   "explanation": "European Union is headquartered at Brussels.",
+   "answer": 1,
+   "explanation": "International Criminal Court is headquartered at The Hague.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0040",
+   "id": "gk-misc-p06-0043",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Badminton (doubles) - 2",
-    "Table tennis (singles) - 7",
-    "Kabaddi - 7",
-    "Netball - 7"
+    "Netball - 2",
+    "Rugby union - 15",
+    "Table tennis (singles) - 1",
+    "Volleyball - 6"
    ],
-   "answer": 1,
-   "explanation": "The pair Table tennis (singles) - 7 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Netball - 2 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0041",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "id": "gk-misc-p06-0044",
+   "question": "Which trophy or cup is associated with Badminton?",
    "options": [
-    "Copa America",
-    "Sultan Azlan Shah Cup",
-    "Wimbledon",
-    "Syed Mushtaq Ali Trophy"
+    "Ryder Cup",
+    "Aga Khan Cup",
+    "All England Open",
+    "Australian Open"
    ],
    "answer": 2,
-   "explanation": "Wimbledon is associated with Tennis.",
+   "explanation": "All England Open is associated with Badminton.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0042",
+   "id": "gk-misc-p06-0045",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Jnanpith Award - Highest literary award of India",
-    "Jnanpith Award - Lifetime achievement in Indian sports",
-    "Jnanpith Award - Highest award in Indian cinema",
-    "Jnanpith Award - Coaching excellence in Indian sports"
+    "Padma Vibhushan - Second highest civilian award of India",
+    "Padma Vibhushan - Outstanding performance in Indian sports",
+    "Padma Vibhushan - American award for music",
+    "Padma Vibhushan - Third highest peacetime gallantry award of India"
    ],
    "answer": 0,
-   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
+   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0043",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "id": "gk-misc-p06-0046",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
    "options": [
-    "The Story of My Life",
-    "The Race of My Life",
     "India 2020",
-    "Raag Darbari"
+    "The Interpretation of Dreams",
+    "Gitanjali: Rabindranath Tagore's Nobel work",
+    "Mein Kampf"
    ],
    "answer": 2,
-   "explanation": "India 2020 was written by A. P. J. Abdul Kalam.",
+   "explanation": "Gitanjali: Rabindranath Tagore's Nobel work was written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0044",
+   "id": "gk-misc-p06-0047",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to host the modern Olympic Games - Greece",
-    "First country to host the modern Olympic Games - New Zealand",
-    "First country to host the modern Olympic Games - Rabindranath Tagore",
-    "First country to host the modern Olympic Games - Karnam Malleswari"
+    "First FIFA World Cup was held in - Junko Tabei",
+    "First FIFA World Cup was held in - Sirimavo Bandaranaike",
+    "First FIFA World Cup was held in - Trygve Lie",
+    "First FIFA World Cup was held in - Uruguay"
    ],
-   "answer": 0,
-   "explanation": "Only First country to host the modern Olympic Games - Greece is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First FIFA World Cup was held in - Uruguay is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0045",
+   "id": "gk-misc-p06-0048",
    "question": "Which is the largest river island in India?",
    "options": [
-    "Strait of Gibraltar",
-    "South China Sea",
-    "Majuli",
-    "Bengaluru"
+    "Volga",
+    "Rome",
+    "Arunachal Pradesh",
+    "Majuli"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0046",
-   "question": "Which river originates from the Gangotri Glacier?",
+   "id": "gk-misc-p06-0049",
+   "question": "Which river is called the Sorrow of Bihar?",
    "options": [
-    "Canada",
+    "Madhya Pradesh",
     "Ganga",
-    "Narmada",
-    "India"
+    "Kosi",
+    "Gobi Desert"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0047",
+   "id": "gk-misc-p06-0050",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the greenhouse gas most responsible for global warming - Carbon dioxide",
-    "What is the greenhouse gas most responsible for global warming - Oxygen",
-    "What is the greenhouse gas most responsible for global warming - Ionosphere",
-    "What is the greenhouse gas most responsible for global warming - Nitrogen"
+    "What is the point on the surface above the earthquake focus called - Mars",
+    "What is the point on the surface above the earthquake focus called - Jupiter",
+    "What is the point on the surface above the earthquake focus called - Epicentre",
+    "What is the point on the surface above the earthquake focus called - October to December"
    ],
-   "answer": 0,
-   "explanation": "Only What is the greenhouse gas most responsible for global warming - Carbon dioxide is correctly matched.",
+   "answer": 2,
+   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0048",
+   "id": "gk-misc-p06-0051",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Barytes - Andhra Pradesh",
-    "Barytes - Jharkhand",
-    "Barytes - Assam",
-    "Barytes - Odisha"
+    "Graphite - Odisha",
+    "Graphite - Karnataka",
+    "Graphite - Rajasthan",
+    "Graphite - Madhya Pradesh"
    ],
    "answer": 0,
-   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
+   "explanation": "Only Graphite - Odisha is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0049",
+   "id": "gk-misc-p06-0052",
    "question": "In which year was the Reserve Bank of India established?",
    "options": [
-    "White Revolution",
-    "1935",
-    "1991",
-    "Nifty"
+    "Call money rate",
+    "Special Drawing Rights",
+    "Disinvestment",
+    "1935"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0050",
+   "id": "gk-misc-p06-0053",
    "question": "Choose the word most similar in meaning to Deficient.",
    "options": [
-    "Clear",
-    "Hinder",
-    "Pliable",
+    "Confuse",
+    "Reprimand",
+    "Revenge",
     "Lacking"
    ],
    "answer": 3,
@@ -769,58 +814,58 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0051",
+   "id": "gk-misc-p06-0054",
    "question": "Choose the word most opposite in meaning to Adversity.",
    "options": [
-    "Prosperity",
-    "Praise",
-    "Satisfied",
-    "Concealed"
+    "Scanty",
+    "Descend",
+    "Fruitful",
+    "Prosperity"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The opposite of Adversity is Prosperity.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0052",
+   "id": "gk-misc-p06-0055",
    "question": "What is the meaning of the idiom 'By hook or by crook'?",
    "options": [
+    "A miser",
+    "Absence without permission",
     "By fair or unfair means",
-    "Understand the hidden meaning",
-    "Send a short letter",
-    "Make a poor impression"
+    "Suspect something wrong"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "'By hook or by crook' means By fair or unfair means.",
    "topic": "Idioms and Phrases",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0053",
+   "id": "gk-misc-p06-0056",
    "question": "Choose the one word substitute for: A place where weapons are stored",
    "options": [
+    "Pandemic",
+    "Astronomer",
     "Armoury",
-    "Oligarchy",
-    "Carnivores",
-    "Claustrophobic"
+    "Endemic"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A place where weapons are stored — Armoury.",
    "topic": "One Word Substitution",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0054",
+   "id": "gk-misc-p06-0057",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Friend",
+    "Freind",
     "Aggravate",
-    "Amateur",
-    "Remembrance"
+    "Amatuer",
+    "Rememberance"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Aggravate.",
@@ -829,67 +874,67 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0055",
+   "id": "gk-misc-p06-0058",
    "question": "What is the plural of Studio?",
    "options": [
-    "Bacteria",
-    "Fish",
-    "Step-daughters",
-    "Studios"
+    "Studios",
+    "Species",
+    "Matrices",
+    "Chiefs"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The plural of Studio is Studios.",
    "topic": "Plurals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0056",
-   "question": "The masculine form of Foster-mother is which of the following?",
+   "id": "gk-misc-p06-0059",
+   "question": "The masculine form of Priestess is which of the following?",
    "options": [
-    "Boar",
-    "Foster-father",
-    "Actor",
-    "Grandfather"
+    "Man",
+    "Baron",
+    "Priest",
+    "Uncle"
    ],
-   "answer": 1,
-   "explanation": "Foster-mother is the feminine of Foster-father.",
+   "answer": 2,
+   "explanation": "Priestess is the feminine of Priest.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0057",
-   "question": "What is the superlative degree of Old?",
+   "id": "gk-misc-p06-0060",
+   "question": "What is the superlative degree of Intelligent?",
    "options": [
-    "Oldest",
-    "Most courageous",
-    "Darkest",
-    "Weakest"
+    "Bravest",
+    "Most intelligent",
+    "Kindest",
+    "Strongest"
    ],
-   "answer": 0,
-   "explanation": "Old — Older — Oldest.",
+   "answer": 1,
+   "explanation": "Intelligent — More intelligent — Most intelligent.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0058",
+   "id": "gk-misc-p06-0061",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "She was disgusted ____ his behaviour. - of",
-    "She was disgusted ____ his behaviour. - with",
-    "She was disgusted ____ his behaviour. - on",
-    "She was disgusted ____ his behaviour. - to"
+    "I prefer coffee ____ tea. - on",
+    "I prefer coffee ____ tea. - in",
+    "I prefer coffee ____ tea. - to",
+    "I prefer coffee ____ tea. - into"
    ],
-   "answer": 1,
-   "explanation": "Only She was disgusted ____ his behaviour. - with is correctly matched.",
+   "answer": 2,
+   "explanation": "Only I prefer coffee ____ tea. - to is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0059",
+   "id": "gk-misc-p06-0062",
    "question": "What is the past tense of 'catch'?",
    "options": [
     "Caught",
@@ -904,718 +949,688 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0060",
+   "id": "gk-misc-p06-0063",
    "question": "Which organisation publishes the Ease of Doing Business report?",
    "options": [
-    "China",
-    "Startup India",
-    "World Bank",
-    "PM SVANidhi"
+    "Chandrayaan-3",
+    "Manu Bhaker",
+    "Mumbai",
+    "World Bank"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0061",
-   "question": "Which scheme is described as: Development of tribal villages?",
+   "id": "gk-misc-p06-0064",
+   "question": "Which scheme is described as: India's central bank digital currency pilot?",
    "options": [
-    "National Creche Scheme",
-    "Pradhan Mantri Mudra Yojana",
-    "Ayushman Bharat Vay Vandana Card",
-    "PM Janjatiya Unnat Gram Abhiyan"
+    "Pradhan Mantri Gram Sadak Yojana",
+    "e-Rupee",
+    "PM CARES Fund",
+    "Pradhan Mantri Awas Yojana"
    ],
-   "answer": 3,
-   "explanation": "Development of tribal villages describes PM Janjatiya Unnat Gram Abhiyan.",
+   "answer": 1,
+   "explanation": "India's central bank digital currency pilot describes e-Rupee.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0062",
-   "question": "Which mission is described as: Skilling and vocational training?",
+   "id": "gk-misc-p06-0065",
+   "question": "Which mission is described as: Technology driven urban development?",
    "options": [
-    "Faster Adoption and Manufacturing of Electric Vehicles",
-    "National Skill Development Mission",
-    "Project Dolphin",
-    "NavIC"
+    "Fit India Movement",
+    "Smart Cities Mission",
+    "Project Lion",
+    "Project Tiger"
    ],
    "answer": 1,
-   "explanation": "Skilling and vocational training describes National Skill Development Mission.",
+   "explanation": "Technology driven urban development describes Smart Cities Mission.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0063",
+   "id": "gk-misc-p06-0066",
    "question": "Reboot is best described as which of the following?",
    "options": [
-    "Wireless local area networking technology",
-    "Field that uniquely identifies a record",
-    "Number system with base sixteen",
-    "Restarting a computer"
+    "Input device that captures sound",
+    "Address of a resource on the internet",
+    "Restarting a computer",
+    "Network covering a city"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Reboot — Restarting a computer.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0064",
+   "id": "gk-misc-p06-0067",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Alt + F4 - Close the active program",
-    "Ctrl + N - Open a new window or document",
-    "Windows + E - Close the active program",
-    "Ctrl + Z - Undo the last action"
+    "Alt + Tab - Switch between open windows",
+    "Shift + Delete - Delete an item permanently",
+    "Ctrl + V - Paste the clipboard content",
+    "Ctrl + C - Capture the screen"
    ],
-   "answer": 2,
-   "explanation": "The pair Windows + E - Close the active program is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ctrl + C - Capture the screen is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0065",
+   "id": "gk-misc-p06-0068",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".html - Plain text file",
-    ".html - Executable program file",
-    ".html - Web page file",
-    ".html - Compressed image file"
+    ".py - Audio file",
+    ".py - Python source file",
+    ".py - Compressed image file",
+    ".py - Extensible markup language file"
    ],
-   "answer": 2,
-   "explanation": "Only .html - Web page file is correctly matched.",
+   "answer": 1,
+   "explanation": "Only .py - Python source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0066",
+   "id": "gk-misc-p06-0069",
    "question": "What is the full form of KVK?",
    "options": [
-    "Krishi Vigyan Kendra",
-    "Low Earth Orbit",
-    "Punjab National Bank",
-    "University Grants Commission"
+    "Light Emitting Diode",
+    "Joint Entrance Examination",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
+    "Krishi Vigyan Kendra"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "KVK stands for Krishi Vigyan Kendra.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0067",
+   "id": "gk-misc-p06-0070",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Sendai Framework - Phase down of hydrofluorocarbons",
-    "Sendai Framework - Seventeen goals for people and planet by 2030",
-    "Sendai Framework - Protection of the ozone layer",
-    "Sendai Framework - Disaster risk reduction"
+    "Basel Convention - Elimination of persistent organic pollutants",
+    "Basel Convention - Control of transboundary movement of hazardous waste",
+    "Basel Convention - Conservation of wild tigers",
+    "Basel Convention - Wetlands facing ecological change"
    ],
-   "answer": 3,
-   "explanation": "Only Sendai Framework - Disaster risk reduction is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Basel Convention - Control of transboundary movement of hazardous waste is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0068",
+   "id": "gk-misc-p06-0071",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Noise above 85 decibels - Damage marine life and coastlines",
-    "Noise above 85 decibels - Releases heavy metals when dumped improperly",
-    "Noise above 85 decibels - Causes eutrophication of water bodies",
-    "Noise above 85 decibels - Causes hearing loss"
+    "Methane - Destroy the ozone layer",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Methane - Raises water temperature and harms aquatic life",
+    "Methane - Cause algal blooms in water"
    ],
-   "answer": 3,
-   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0069",
+   "id": "gk-misc-p06-0072",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Chilika Lake - Tamil Nadu",
-    "Chilika Lake - West Bengal",
-    "Chilika Lake - Kerala and Tamil Nadu",
-    "Chilika Lake - Odisha"
+    "Wular Lake - Kerala and Tamil Nadu",
+    "Wular Lake - Tamil Nadu",
+    "Wular Lake - Himachal Pradesh",
+    "Wular Lake - Jammu and Kashmir"
    ],
    "answer": 3,
-   "explanation": "Only Chilika Lake - Odisha is correctly matched.",
+   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0070",
+   "id": "gk-misc-p06-0073",
    "question": "Which of the following pairs of law and purpose is NOT correctly matched?",
    "options": [
-    "Eco Sensitive Zone notification - Protection of ecologically fragile areas",
-    "Project Elephant - Funds for afforestation in lieu of diverted forest",
-    "Environment Protection Act 1986 - Umbrella law for environmental protection",
-    "Compensatory Afforestation Fund - Funds for afforestation in lieu of diverted forest"
+    "Wildlife Protection Act 1972 - Protection of wild animals and plants",
+    "Forest Conservation Act 1980 - Control of diversion of forest land",
+    "National Action Plan on Climate Change - Adjudication of environmental disputes",
+    "Biological Diversity Act 2002 - Conservation of biological diversity"
    ],
-   "answer": 1,
-   "explanation": "The pair Project Elephant - Funds for afforestation in lieu of diverted forest is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair National Action Plan on Climate Change - Adjudication of environmental disputes is not correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0071",
+   "id": "gk-misc-p06-0074",
    "question": "What is the capital of Estonia?",
    "options": [
-    "Tallinn",
-    "Amsterdam",
-    "Buenos Aires",
-    "Pretoria"
+    "Santo Domingo",
+    "Addis Ababa",
+    "Freetown",
+    "Tallinn"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Estonia is Tallinn.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0072",
+   "id": "gk-misc-p06-0075",
    "question": "Which element has the chemical symbol Fl?",
    "options": [
-    "Antimony",
-    "Flerovium",
-    "Iodine",
-    "Dysprosium"
+    "Livermorium",
+    "Mercury",
+    "Caesium",
+    "Flerovium"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Fl is the symbol of Flerovium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0073",
-   "question": "In which region of India is Odisha located?",
-   "options": [
-    "East",
-    "South",
-    "Central",
-    "North-East"
-   ],
-   "answer": 0,
-   "explanation": "Odisha lies in the East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0074",
+   "id": "gk-misc-p06-0076",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First woman Chief Minister in India - Sucheta Kripalani",
-    "First woman Chief Minister in India - Kalpana Chawla",
-    "First woman Chief Minister in India - Sushmita Sen",
-    "First woman Chief Minister in India - Kharagpur"
+    "First Indian woman to win an Olympic medal - Bachendri Pal",
+    "First Indian woman to win an Olympic medal - Karnam Malleswari",
+    "First Indian woman to win an Olympic medal - Dr. Rajendra Prasad",
+    "First Indian woman to win an Olympic medal - Sucheta Kripalani"
    ],
-   "answer": 0,
-   "explanation": "Only First woman Chief Minister in India - Sucheta Kripalani is correctly matched.",
+   "answer": 1,
+   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0075",
-   "question": "Which of the following dances is associated with Assam?",
+   "id": "gk-misc-p06-0077",
+   "question": "Which of the following dances is associated with Meghalaya?",
    "options": [
-    "Garba",
+    "Wangala",
+    "Bhortal",
     "Gambhira",
-    "Kathak",
-    "Bagurumba"
+    "Bhangra"
    ],
-   "answer": 3,
-   "explanation": "Bagurumba is associated with Assam.",
+   "answer": 0,
+   "explanation": "Wangala is associated with Meghalaya.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0076",
+   "id": "gk-misc-p06-0078",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Pushkar Fair - Rajasthan",
-    "Pushkar Fair - Meghalaya",
-    "Pushkar Fair - Kerala",
-    "Pushkar Fair - Arunachal Pradesh"
+    "Sohrai - Karnataka",
+    "Sohrai - Jharkhand",
+    "Sohrai - Manipur",
+    "Sohrai - Ladakh"
    ],
-   "answer": 0,
-   "explanation": "Only Pushkar Fair - Rajasthan is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Sohrai - Jharkhand is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0077",
+   "id": "gk-misc-p06-0079",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Chambal - Janapav Hill",
-    "Chambal - Multai",
-    "Chambal - Nepal Himalayas",
-    "Chambal - Pilibhit"
+    "Son - Rakas Lake",
+    "Son - Amarkantak",
+    "Son - Chota Nagpur Plateau",
+    "Son - Janapav Hill"
    ],
-   "answer": 0,
-   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Son - Amarkantak is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0078",
+   "id": "gk-misc-p06-0080",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Salal Dam - Kaveri",
-    "Salal Dam - Chenab",
-    "Salal Dam - Narmada",
-    "Salal Dam - Krishna"
+    "Sardar Sarovar Dam - Barakar",
+    "Sardar Sarovar Dam - Narmada",
+    "Sardar Sarovar Dam - Bhagirathi",
+    "Sardar Sarovar Dam - Periyar"
    ],
    "answer": 1,
-   "explanation": "Only Salal Dam - Chenab is correctly matched.",
+   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0079",
+   "id": "gk-misc-p06-0081",
    "question": "Sultanpur National Park is located in which state?",
    "options": [
-    "Madhya Pradesh",
-    "Arunachal Pradesh",
-    "Haryana",
-    "Bihar"
+    "Uttarakhand",
+    "Bihar",
+    "Maharashtra",
+    "Haryana"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Sultanpur National Park is located in Haryana.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0080",
+   "id": "gk-misc-p06-0082",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Banihal Pass - Uttarakhand",
-    "Banihal Pass - Tamil Nadu",
-    "Banihal Pass - Jammu and Kashmir",
-    "Banihal Pass - Himachal Pradesh"
+    "Mana Pass - Uttarakhand",
+    "Mana Pass - Ladakh",
+    "Mana Pass - Rajasthan",
+    "Mana Pass - Arunachal Pradesh"
    ],
-   "answer": 2,
-   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0081",
+   "id": "gk-misc-p06-0083",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Inductance - Henry",
-    "Inductance - Joule",
-    "Inductance - Reciprocal metre",
-    "Inductance - Gray"
+    "Luminous intensity - Candela",
+    "Luminous intensity - Lumen",
+    "Luminous intensity - Joule",
+    "Luminous intensity - Watt"
    ],
    "answer": 0,
-   "explanation": "Only Inductance - Henry is correctly matched.",
+   "explanation": "Only Luminous intensity - Candela is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0082",
-   "question": "Geiger counter is used for which of the following purposes?",
+   "id": "gk-misc-p06-0084",
+   "question": "Barometer is used for which of the following purposes?",
    "options": [
-    "Distance travelled",
-    "Ionising radiation",
-    "Speed of a vehicle",
-    "Altitude"
+    "Atmospheric pressure",
+    "Turbidity of liquid",
+    "Wind speed",
+    "Humidity"
    ],
-   "answer": 1,
-   "explanation": "Geiger counter measures Ionising radiation.",
+   "answer": 0,
+   "explanation": "Barometer measures Atmospheric pressure.",
    "topic": "Scientific Instruments",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0083",
+   "id": "gk-misc-p06-0085",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Aorta - Controls body metabolism",
-    "Aorta - Increase surface area for absorption",
-    "Aorta - Control centre of the body",
-    "Aorta - Largest artery"
+    "Kidneys - Filtration of blood and urine formation",
+    "Kidneys - Exchange of gases",
+    "Kidneys - Increase surface area for absorption",
+    "Kidneys - Transport of oxygen"
    ],
-   "answer": 3,
-   "explanation": "Only Aorta - Largest artery is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Kidneys - Filtration of blood and urine formation is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0084",
+   "id": "gk-misc-p06-0086",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B1 - Ariboflavinosis",
-    "Vitamin B1 - Pernicious anaemia",
-    "Vitamin B1 - Tetany",
-    "Vitamin B1 - Beri Beri"
+    "Vitamin A - Rickets in children",
+    "Vitamin A - Xerophthalmia",
+    "Vitamin A - Scurvy",
+    "Vitamin A - Muscle weakness"
    ],
-   "answer": 3,
-   "explanation": "Only Vitamin B1 - Beri Beri is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0085",
+   "id": "gk-misc-p06-0087",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Sleeping sickness - Streptococcus pneumoniae bacteria",
-    "Sleeping sickness - Sarcoptes scabiei mite",
-    "Sleeping sickness - Vibrio cholerae bacteria",
-    "Sleeping sickness - Trypanosoma brucei"
+    "Kala-azar - Leishmania donovani",
+    "Kala-azar - Fungi",
+    "Kala-azar - Bordetella pertussis bacteria",
+    "Kala-azar - Rhinovirus"
    ],
-   "answer": 3,
-   "explanation": "Only Sleeping sickness - Trypanosoma brucei is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Kala-azar - Leishmania donovani is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0086",
-   "question": "Isaac Newton is associated with which of the following?",
+   "id": "gk-misc-p06-0088",
+   "question": "Alexander Fleming is associated with which of the following?",
    "options": [
-    "Law of heredity",
-    "Nitrogen",
-    "Smallpox vaccine (modern)",
-    "Gravity"
+    "X-ray",
+    "Stethoscope",
+    "Penicillin",
+    "Chloroform as anaesthetic"
    ],
-   "answer": 3,
-   "explanation": "Isaac Newton is associated with Gravity.",
+   "answer": 2,
+   "explanation": "Alexander Fleming is associated with Penicillin.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0087",
-   "question": "Magnesium oxide (MgO) is commonly known as which of the following?",
+   "id": "gk-misc-p06-0089",
+   "question": "Calcium carbonate (CaCO3) is commonly known as which of the following?",
    "options": [
-    "Baking powder",
-    "Magnesia",
-    "Epsom salt",
-    "White vitriol"
+    "Marble",
+    "Caustic potash",
+    "Spirit of salt",
+    "Vinegar"
    ],
-   "answer": 1,
-   "explanation": "Magnesium oxide (MgO) is commonly known as Magnesia.",
+   "answer": 0,
+   "explanation": "Calcium carbonate (CaCO3) is commonly known as Marble.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0088",
-   "question": "Astronomy is the study of which of the following?",
+   "id": "gk-misc-p06-0090",
+   "question": "Physics is the study of which of the following?",
    "options": [
-    "Earthquakes",
-    "Postage stamps",
-    "Electricity and magnetism",
-    "Celestial objects and the universe"
+    "Matter, energy and their interactions",
+    "Organisms and their environment",
+    "Living organisms",
+    "Ageing"
    ],
-   "answer": 3,
-   "explanation": "Astronomy is the study of Celestial objects and the universe.",
+   "answer": 0,
+   "explanation": "Physics is the study of Matter, energy and their interactions.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0089",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p06-0091",
+   "question": "Which scientist is associated with Laws of motion and gravitation?",
    "options": [
-    "Black hole - Icy body with a glowing tail",
-    "Black hole - Region with gravity so strong light cannot escape",
-    "Black hole - Position from the Sun",
-    "Black hole - Earth between Sun and Moon"
+    "Isaac Newton",
+    "Robert Koch",
+    "Galileo Galilei",
+    "Karl Landsteiner"
    ],
-   "answer": 1,
-   "explanation": "Only Black hole - Region with gravity so strong light cannot escape is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0090",
-   "question": "Which scientist is associated with Electromagnetic theory?",
-   "options": [
-    "Antoine Lavoisier",
-    "P. C. Mahalanobis",
-    "Vikram Sarabhai",
-    "James Clerk Maxwell"
-   ],
-   "answer": 3,
-   "explanation": "Electromagnetic theory is associated with James Clerk Maxwell.",
+   "answer": 0,
+   "explanation": "Laws of motion and gravitation is associated with Isaac Newton.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0091",
-   "question": "Which of the following events took place in 2023?",
+   "id": "gk-misc-p06-0092",
+   "question": "Which of the following events took place in 1977?",
    "options": [
-    "Assassination of Mahatma Gandhi",
-    "India signed the civil nuclear deal with the USA",
-    "Chandrayaan-3 soft landing near the lunar south pole",
-    "Founding of the Indian National Congress"
+    "Kargil War",
+    "Janata Party formed the government at the Centre",
+    "Dandi March launched by Mahatma Gandhi",
+    "Assassination of Mahatma Gandhi"
    ],
-   "answer": 2,
-   "explanation": "Chandrayaan-3 soft landing near the lunar south pole took place in 2023.",
+   "answer": 1,
+   "explanation": "Janata Party formed the government at the Centre took place in 1977.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0092",
+   "id": "gk-misc-p06-0093",
    "question": "Which of the following events took place in 1492?",
    "options": [
-    "Beginning of World War II",
-    "Chernobyl disaster",
-    "Columbus reached the Americas",
-    "First powered flight by the Wright brothers"
+    "Founding of the World Health Organization",
+    "Defeat of the Spanish Armada",
+    "Iranian Revolution",
+    "Columbus reached the Americas"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Columbus reached the Americas took place in 1492.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0093",
+   "id": "gk-misc-p06-0094",
    "question": "Which of the following pairs of dynasty and founder is correctly matched?",
    "options": [
-    "Chola Dynasty (imperial phase) - Pushyamitra Sunga",
-    "Chola Dynasty (imperial phase) - Chandragupta Maurya",
-    "Chola Dynasty (imperial phase) - Simuka",
-    "Chola Dynasty (imperial phase) - Rajaraja Chola I"
+    "Tughlaq Dynasty - Sri Gupta",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
+    "Tughlaq Dynasty - Pulakeshin I",
+    "Tughlaq Dynasty - Khizr Khan"
    ],
-   "answer": 3,
-   "explanation": "Only Chola Dynasty (imperial phase) - Rajaraja Chola I is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Tughlaq Dynasty - Ghiyas-ud-din Tughlaq is correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0094",
+   "id": "gk-misc-p06-0095",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Sher Shah Suri - Introduced the Grand Trunk Road and the Rupiya",
-    "Sher Shah Suri - Established Din-i-Ilahi and the Ibadat Khana",
-    "Sher Shah Suri - Founder of Buddhism",
-    "Sher Shah Suri - Shifted the capital from Delhi to Daulatabad"
+    "Bahadur Shah Zafar - Convened the Fourth Buddhist Council",
+    "Bahadur Shah Zafar - Nominal leader of the Revolt of 1857",
+    "Bahadur Shah Zafar - Father of Tipu Sultan and ruler of Mysore",
+    "Bahadur Shah Zafar - Introduced the Grand Trunk Road and the Rupiya"
    ],
-   "answer": 0,
-   "explanation": "Only Sher Shah Suri - Introduced the Grand Trunk Road and the Rupiya is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Bahadur Shah Zafar - Nominal leader of the Revolt of 1857 is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0095",
+   "id": "gk-misc-p06-0096",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Annie Besant - Founder of the Home Rule League with Tilak",
-    "Annie Besant - First Prime Minister of India",
-    "Annie Besant - Chief architect of the Indian Constitution",
-    "Annie Besant - Founder of Banaras Hindu University"
+    "Begum Hazrat Mahal - Nightingale of India",
+    "Begum Hazrat Mahal - Leader of the Revolt in Awadh",
+    "Begum Hazrat Mahal - Leader of the Revolt at Kanpur",
+    "Begum Hazrat Mahal - Founder of the Home Rule League with Tilak"
    ],
-   "answer": 0,
-   "explanation": "Only Annie Besant - Founder of the Home Rule League with Tilak is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Begum Hazrat Mahal - Leader of the Revolt in Awadh is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0096",
-   "question": "Article 360 of the Constitution deals with which of the following?",
+   "id": "gk-misc-p06-0097",
+   "question": "Part IX, Articles 243-243O of the Constitution deals with which of the following?",
    "options": [
-    "Cultural and Educational Rights",
-    "Prevention of human trafficking and forced labour",
-    "Financial emergency",
-    "Appointment of the Prime Minister and Council of Ministers"
+    "Emergency provisions",
+    "Panchayats",
+    "Election Commission of India",
+    "Composition of the Rajya Sabha"
    ],
-   "answer": 2,
-   "explanation": "Article 360 deals with Financial emergency.",
+   "answer": 1,
+   "explanation": "Part IX, Articles 243-243O deals with Panchayats.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0097",
+   "id": "gk-misc-p06-0098",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Number of Fundamental Rights - 12",
-    "Number of Fundamental Rights - Powers of Municipalities",
-    "Number of Fundamental Rights - 6",
-    "Number of Fundamental Rights - 2019"
+    "The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic",
+    "The Preamble declares India to be - Anti-defection provisions",
+    "The Preamble declares India to be - The Governor",
+    "The Preamble declares India to be - Certiorari"
    ],
-   "answer": 2,
-   "explanation": "Only Number of Fundamental Rights - 6 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Preamble declares India to be - A Sovereign Socialist Secular Democratic Republic is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0098",
+   "id": "gk-misc-p06-0099",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Panchayat - Local self-government at the village level",
-    "Panchayat - Recruits civil servants for the Union",
-    "Panchayat - Regulator of telecommunications",
-    "Panchayat - Local body at the district level"
+    "Election Commission of India - Supervises elections to Parliament and State legislatures",
+    "Election Commission of India - Administered by the President through administrators",
+    "Election Commission of India - Recruits civil servants for the Union",
+    "Election Commission of India - Recommends distribution of taxes between the Centre and States"
    ],
    "answer": 0,
-   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
+   "explanation": "Only Election Commission of India - Supervises elections to Parliament and State legislatures is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0099",
+   "id": "gk-misc-p06-0100",
    "question": "On which date is Independence Day (India) observed?",
    "options": [
-    "15 August",
     "28 July",
-    "12 January",
-    "1 May"
+    "15 August",
+    "8 September",
+    "12 May"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Independence Day (India) is observed on 15 August.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0100",
-   "question": "Which of the following organisations has its headquarters at New Delhi?",
+   "id": "gk-misc-p06-0101",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "World Food Programme",
-    "International Monetary Fund",
-    "South Asian University",
-    "Comprehensive Nuclear-Test-Ban Treaty Organization"
+    "Commonwealth of Nations",
+    "Greenpeace",
+    "International Telecommunication Union",
+    "International Civil Aviation Organization"
    ],
    "answer": 2,
-   "explanation": "South Asian University is headquartered at New Delhi.",
+   "explanation": "International Telecommunication Union is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0101",
+   "id": "gk-misc-p06-0102",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Badminton (doubles) - 2",
-    "Table tennis (singles) - 1",
-    "Rugby union - 15",
-    "Polo - 11"
+    "Rugby sevens - 7",
+    "Polo - 7",
+    "Hockey - 11",
+    "Netball - 7"
    ],
-   "answer": 3,
-   "explanation": "The pair Polo - 11 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Polo - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0102",
-   "question": "Which trophy or cup is associated with Football?",
+   "id": "gk-misc-p06-0103",
+   "question": "Which trophy or cup is associated with Hockey?",
    "options": [
-    "Copa America",
-    "Grand Slam (Tennis)",
-    "Bordoloi Trophy",
-    "Davis Cup"
+    "FIH Hockey World Cup",
+    "FIFA World Cup",
+    "Ranji Trophy",
+    "Duleep Trophy"
    ],
-   "answer": 2,
-   "explanation": "Bordoloi Trophy is associated with Football.",
+   "answer": 0,
+   "explanation": "FIH Hockey World Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0103",
+   "id": "gk-misc-p06-0104",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Jnanpith Award - Fourth highest civilian award of India",
-    "Jnanpith Award - Highest literary award of India",
-    "Jnanpith Award - Asian award for public service",
-    "Jnanpith Award - Indian award for social work and peace"
+    "Padma Vibhushan - Second highest civilian award of India",
+    "Padma Vibhushan - Indian award for peace, disarmament and development",
+    "Padma Vibhushan - Indian award for research",
+    "Padma Vibhushan - Literary award for Indian languages"
    ],
-   "answer": 1,
-   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0104",
-   "question": "Which of the following books was written by Salman Rushdie?",
+   "id": "gk-misc-p06-0105",
+   "question": "Which of the following books was written by Shrilal Shukla?",
    "options": [
-    "Broken Wings",
-    "The Odyssey",
-    "Midnight's Children",
-    "Das Kapital"
+    "Ignited Minds",
+    "Raag Darbari",
+    "Wings of Fire",
+    "Mein Kampf"
    ],
-   "answer": 2,
-   "explanation": "Midnight's Children was written by Salman Rushdie.",
+   "answer": 1,
+   "explanation": "Raag Darbari was written by Shrilal Shukla.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0105",
+   "id": "gk-misc-p06-0106",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to host the modern Olympic Games - Chamonix",
-    "First country to host the modern Olympic Games - New Zealand",
-    "First country to host the modern Olympic Games - Soviet Union",
-    "First country to host the modern Olympic Games - Greece"
+    "First FIFA World Cup was held in - Marie Curie",
+    "First FIFA World Cup was held in - Chamonix",
+    "First FIFA World Cup was held in - Karnam Malleswari",
+    "First FIFA World Cup was held in - Uruguay"
    ],
    "answer": 3,
-   "explanation": "Only First country to host the modern Olympic Games - Greece is correctly matched.",
+   "explanation": "Only First FIFA World Cup was held in - Uruguay is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0106",
+   "id": "gk-misc-p06-0107",
    "question": "Which is the driest place on Earth?",
    "options": [
-    "Sundarbans Delta",
-    "Gujarat",
-    "Atacama Desert",
-    "Amazon"
+    "Punjab",
+    "Paris",
+    "Australia",
+    "Atacama Desert"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0107",
-   "question": "Which Indian state has the lowest literacy rate?",
+   "id": "gk-misc-p06-0108",
+   "question": "Which lake is the largest freshwater lake in India?",
    "options": [
-    "Maharashtra",
-    "Nepal and Bhutan",
-    "Madurai",
-    "Bihar"
+    "Finland",
+    "Delhi",
+    "Doddabetta",
+    "Wular Lake"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -1624,87 +1639,87 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0108",
+   "id": "gk-misc-p06-0109",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the greenhouse gas most responsible for global warming - October to December",
-    "What is the greenhouse gas most responsible for global warming - Aluminium",
-    "What is the greenhouse gas most responsible for global warming - Carbon dioxide",
-    "What is the greenhouse gas most responsible for global warming - Nitrogen"
+    "What is the point on the surface above the earthquake focus called - Troposphere",
+    "What is the point on the surface above the earthquake focus called - October to December",
+    "What is the point on the surface above the earthquake focus called - Carbon dioxide",
+    "What is the point on the surface above the earthquake focus called - Epicentre"
    ],
-   "answer": 2,
-   "explanation": "Only What is the greenhouse gas most responsible for global warming - Carbon dioxide is correctly matched.",
+   "answer": 3,
+   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0109",
+   "id": "gk-misc-p06-0110",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Barytes - Andhra Pradesh",
-    "Barytes - Odisha",
-    "Barytes - Jharkhand",
-    "Barytes - Rajasthan"
+    "Graphite - Odisha",
+    "Graphite - Jharkhand",
+    "Graphite - Maharashtra",
+    "Graphite - Andhra Pradesh"
    ],
    "answer": 0,
-   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
+   "explanation": "Only Graphite - Odisha is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0110",
+   "id": "gk-misc-p06-0111",
    "question": "Who developed the Human Development Index?",
    "options": [
-    "2015",
-    "Shanghai",
-    "Mahbub ul Haq",
-    "One lakh rupees"
+    "Article 112",
+    "TRAI",
+    "US Dollar",
+    "Mahbub ul Haq"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0111",
+   "id": "gk-misc-p06-0112",
    "question": "Choose the word most similar in meaning to Paramount.",
    "options": [
-    "Praise",
-    "Supreme",
-    "Burdensome",
-    "Insignificant"
+    "Bold",
+    "Belittle",
+    "Shy",
+    "Supreme"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Paramount means Supreme.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0112",
+   "id": "gk-misc-p06-0113",
    "question": "Choose the word most opposite in meaning to Formidable.",
    "options": [
-    "Strengthen",
     "Weak",
-    "Provoke",
-    "Original"
+    "Constant",
+    "Secondary",
+    "Careless"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The opposite of Formidable is Weak.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0113",
+   "id": "gk-misc-p06-0114",
    "question": "What is the meaning of the idiom 'Burn the midnight oil'?",
    "options": [
-    "Uncomfortable",
-    "Unfair",
-    "Avoid the main point",
+    "Insincere grief",
+    "Send a short letter",
+    "An ineffective person or government",
     "Study or work late into the night"
    ],
    "answer": 3,
@@ -1714,28 +1729,28 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0114",
+   "id": "gk-misc-p06-0115",
    "question": "Choose the one word substitute for: A person who works with gold",
    "options": [
-    "Genocide",
-    "Panacea",
     "Goldsmith",
-    "Acronym"
+    "Omnipresent",
+    "Octogenarian",
+    "Cobbler"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A person who works with gold — Goldsmith.",
    "topic": "One Word Substitution",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0115",
+   "id": "gk-misc-p06-0116",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Particularly",
-    "Maintenance",
+    "Particulary",
+    "Maintainance",
     "Questionnaire",
-    "Interrupt"
+    "Interupt"
    ],
    "answer": 2,
    "explanation": "The correct spelling is Questionnaire.",
@@ -1744,67 +1759,67 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0116",
+   "id": "gk-misc-p06-0117",
    "question": "What is the plural of Die?",
    "options": [
-    "Dice",
-    "Data",
+    "Trout",
+    "Teeth",
     "Heroes",
-    "Theses"
+    "Dice"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The plural of Die is Dice.",
    "topic": "Plurals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0117",
-   "question": "The masculine form of Actress is which of the following?",
+   "id": "gk-misc-p06-0118",
+   "question": "The masculine form of Woman is which of the following?",
    "options": [
-    "Emperor",
-    "Actor",
-    "Godfather",
-    "Lord"
+    "Foster-father",
+    "Man",
+    "Boar",
+    "Manager"
    ],
    "answer": 1,
-   "explanation": "Actress is the feminine of Actor.",
+   "explanation": "Woman is the feminine of Man.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0118",
-   "question": "What is the superlative degree of Little?",
+   "id": "gk-misc-p06-0119",
+   "question": "What is the superlative degree of Late?",
    "options": [
+    "Least",
     "Latest",
-    "Safest",
-    "Thinnest",
-    "Least"
+    "Most beautiful",
+    "Gentlest"
    ],
-   "answer": 3,
-   "explanation": "Little — Less — Least.",
+   "answer": 1,
+   "explanation": "Late — Later — Latest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0119",
+   "id": "gk-misc-p06-0120",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "She was disgusted ____ his behaviour. - from",
-    "She was disgusted ____ his behaviour. - for",
-    "She was disgusted ____ his behaviour. - over",
-    "She was disgusted ____ his behaviour. - with"
+    "I prefer coffee ____ tea. - over",
+    "I prefer coffee ____ tea. - with",
+    "I prefer coffee ____ tea. - of",
+    "I prefer coffee ____ tea. - to"
    ],
    "answer": 3,
-   "explanation": "Only She was disgusted ____ his behaviour. - with is correctly matched.",
+   "explanation": "Only I prefer coffee ____ tea. - to is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0120",
+   "id": "gk-misc-p06-0121",
    "question": "What is the past participle of 'break'?",
    "options": [
     "The base form (infinitive)",
@@ -1819,58 +1834,58 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0121",
+   "id": "gk-misc-p06-0122",
    "question": "Which Indian badminton player won the All England Open in 2023?",
    "options": [
-    "Atmanirbhar Bharat Package",
-    "Kerala",
-    "Vande Bharat Express",
-    "H. S. Prannoy"
+    "H. S. Prannoy",
+    "Chandrayaan-3",
+    "Ravichandran Ashwin",
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0122",
-   "question": "Which scheme is described as: Cash incentive for pregnant and lactating mothers?",
+   "id": "gk-misc-p06-0123",
+   "question": "Which scheme is described as: Working capital loans for street vendors?",
    "options": [
-    "Pradhan Mantri Matru Vandana Yojana",
-    "Golden Revolution",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "Atmanirbhar Bharat Abhiyan"
+    "Smart Cities Mission",
+    "PM SVANidhi",
+    "National Creche Scheme",
+    "White Revolution 2.0"
    ],
-   "answer": 0,
-   "explanation": "Cash incentive for pregnant and lactating mothers describes Pradhan Mantri Matru Vandana Yojana.",
+   "answer": 1,
+   "explanation": "Working capital loans for street vendors describes PM SVANidhi.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0123",
-   "question": "Which mission is described as: Conservation of river and marine dolphins?",
+   "id": "gk-misc-p06-0124",
+   "question": "Which mission is described as: Eight national missions on climate?",
    "options": [
-    "Reusable Launch Vehicle",
-    "Project Dolphin",
-    "Fit India Movement",
-    "Navic-1"
+    "Digital India Programme",
+    "National Action Plan on Climate Change",
+    "GSLV Mk III",
+    "PMAY-Urban"
    ],
    "answer": 1,
-   "explanation": "Conservation of river and marine dolphins describes Project Dolphin.",
+   "explanation": "Eight national missions on climate describes National Action Plan on Climate Change.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0124",
+   "id": "gk-misc-p06-0125",
    "question": "Switch is best described as which of the following?",
    "options": [
-    "Software whose source code is freely available",
-    "Device that connects devices inside a network",
     "Main circuit board of a computer",
-    "When data requested is found in cache memory"
+    "Device that connects devices inside a network",
+    "Storage device with no moving parts",
+    "Input device that captures video"
    ],
    "answer": 1,
    "explanation": "Switch — Device that connects devices inside a network.",
@@ -1879,237 +1894,237 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0125",
+   "id": "gk-misc-p06-0126",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + Shift + Esc - Select all items",
-    "Ctrl + Backspace - Delete the previous word",
-    "Ctrl + Z - Undo the last action",
-    "Windows + L - Lock the computer"
+    "Alt + F4 - Close the active program",
+    "F2 - Rename the selected item",
+    "Ctrl + W - Capture the screen",
+    "Ctrl + V - Paste the clipboard content"
    ],
-   "answer": 0,
-   "explanation": "The pair Ctrl + Shift + Esc - Select all items is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Ctrl + W - Capture the screen is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0126",
+   "id": "gk-misc-p06-0127",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".html - Animated image file",
-    ".html - Web page file",
-    ".html - Microsoft PowerPoint presentation",
-    ".html - JavaScript file"
+    ".py - Cascading style sheet file",
+    ".py - Python source file",
+    ".py - Data interchange file",
+    ".py - Extensible markup language file"
    ],
    "answer": 1,
-   "explanation": "Only .html - Web page file is correctly matched.",
+   "explanation": "Only .py - Python source file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0127",
+   "id": "gk-misc-p06-0128",
    "question": "What is the full form of SAI?",
    "options": [
-    "Asian Development Bank",
+    "Asian Infrastructure Investment Bank",
+    "International Cricket Council",
     "Sports Authority of India",
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Central Statistics Office"
+    "Indian Council of Agricultural Research"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "SAI stands for Sports Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0128",
+   "id": "gk-misc-p06-0129",
    "question": "Which of the following pairs of agreement and purpose is correctly matched?",
    "options": [
-    "Sendai Framework - Wetlands facing ecological change",
-    "Sendai Framework - Phasing out ozone depleting substances",
-    "Sendai Framework - Cooperation on solar energy",
-    "Sendai Framework - Disaster risk reduction"
+    "Basel Convention - Reduction of greenhouse gas emissions by developed countries",
+    "Basel Convention - Control of transboundary movement of hazardous waste",
+    "Basel Convention - Restoring degraded ecosystems",
+    "Basel Convention - Elimination of persistent organic pollutants"
    ],
-   "answer": 3,
-   "explanation": "Only Sendai Framework - Disaster risk reduction is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Basel Convention - Control of transboundary movement of hazardous waste is correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0129",
+   "id": "gk-misc-p06-0130",
    "question": "Which of the following pairs of pollutant and effect is correctly matched?",
    "options": [
-    "Noise above 85 decibels - Cause algal blooms in water",
-    "Noise above 85 decibels - Reduces oxygen carrying capacity of blood",
-    "Noise above 85 decibels - Causes genetic damage and cancer",
-    "Noise above 85 decibels - Causes hearing loss"
+    "Methane - Causes acid rain",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Methane - Air pollution with fine particulate matter",
+    "Methane - Destroy the ozone layer"
    ],
-   "answer": 3,
-   "explanation": "Only Noise above 85 decibels - Causes hearing loss is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Methane - Potent greenhouse gas from livestock and paddy fields is correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0130",
+   "id": "gk-misc-p06-0131",
    "question": "Which of the following pairs of site and state is correctly matched?",
    "options": [
-    "Chilika Lake - Assam",
-    "Chilika Lake - Sikkim",
-    "Chilika Lake - Tamil Nadu",
-    "Chilika Lake - Odisha"
+    "Wular Lake - Tamil Nadu, Kerala and Karnataka",
+    "Wular Lake - Assam",
+    "Wular Lake - Kerala and Tamil Nadu",
+    "Wular Lake - Jammu and Kashmir"
    ],
    "answer": 3,
-   "explanation": "Only Chilika Lake - Odisha is correctly matched.",
+   "explanation": "Only Wular Lake - Jammu and Kashmir is correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0131",
+   "id": "gk-misc-p06-0132",
    "question": "Which of the following pairs of law and purpose is NOT correctly matched?",
    "options": [
-    "Water Act 1974 - Prevention of water pollution",
-    "National Clean Air Programme - Reduction of air pollution in cities",
-    "National Action Plan on Climate Change - Prevention of air pollution",
-    "Air Act 1981 - Prevention of air pollution"
+    "Eco Sensitive Zone notification - Reduction of air pollution in cities",
+    "Biological Diversity Act 2002 - Conservation of biological diversity",
+    "Air Act 1981 - Prevention of air pollution",
+    "Project Tiger - Conservation of tigers"
    ],
-   "answer": 2,
-   "explanation": "The pair National Action Plan on Climate Change - Prevention of air pollution is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Eco Sensitive Zone notification - Reduction of air pollution in cities is not correctly matched.",
    "topic": "Environmental Laws and Schemes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0132",
+   "id": "gk-misc-p06-0133",
    "question": "What is the capital of Equatorial Guinea?",
    "options": [
-    "Prague",
-    "Copenhagen",
-    "Malabo",
-    "Dodoma"
+    "Pyongyang",
+    "Rabat",
+    "Sofia",
+    "Malabo"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Equatorial Guinea is Malabo.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0133",
+   "id": "gk-misc-p06-0134",
    "question": "Which element has the chemical symbol Se?",
    "options": [
     "Cobalt",
     "Ruthenium",
-    "Selenium",
-    "Hassium"
+    "Lithium",
+    "Selenium"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Se is the symbol of Selenium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0134",
-   "question": "In which region of India is Gujarat located?",
+   "id": "gk-misc-p06-0135",
+   "question": "In which region of India is Nagaland located?",
    "options": [
-    "Central",
-    "North-East",
+    "North",
+    "South",
     "East",
-    "West"
+    "North-East"
    ],
    "answer": 3,
-   "explanation": "Gujarat lies in the West region.",
+   "explanation": "Nagaland lies in the North-East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0135",
+   "id": "gk-misc-p06-0136",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Indian woman IPS officer - Kiran Bedi",
-    "First Indian woman IPS officer - Karnam Malleswari",
-    "First Indian woman IPS officer - Mihir Sen",
-    "First Indian woman IPS officer - Abhinav Bindra"
+    "First Indian to swim across the English Channel - Mihir Sen",
+    "First Indian to swim across the English Channel - Dr. Rajendra Prasad",
+    "First Indian to swim across the English Channel - Kalpana Chawla",
+    "First Indian to swim across the English Channel - Pokhran"
    ],
    "answer": 0,
-   "explanation": "Only First Indian woman IPS officer - Kiran Bedi is correctly matched.",
+   "explanation": "Only First Indian to swim across the English Channel - Mihir Sen is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0136",
-   "question": "Which of the following dances is associated with Kerala?",
+   "id": "gk-misc-p06-0137",
+   "question": "Which of the following dances is associated with Sikkim?",
    "options": [
-    "Karagattam",
-    "Giddha",
-    "Padayani Dance",
-    "Cheraw"
+    "Rouf",
+    "Dumhal",
+    "Manipuri",
+    "Singhi Chham"
    ],
-   "answer": 2,
-   "explanation": "Padayani Dance is associated with Kerala.",
+   "answer": 3,
+   "explanation": "Singhi Chham is associated with Sikkim.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0137",
+   "id": "gk-misc-p06-0138",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Pongal - Tamil Nadu",
-    "Pongal - Rajasthan",
-    "Pongal - Kerala",
-    "Pongal - Manipur"
+    "Hemis Festival - Ladakh",
+    "Hemis Festival - Meghalaya",
+    "Hemis Festival - Kerala",
+    "Hemis Festival - Rajasthan"
    ],
    "answer": 0,
-   "explanation": "Only Pongal - Tamil Nadu is correctly matched.",
+   "explanation": "Only Hemis Festival - Ladakh is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0138",
+   "id": "gk-misc-p06-0139",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Penna - Nandi Hills",
-    "Penna - Mapchachungo",
-    "Penna - Bhimashankar",
-    "Penna - Udaipur"
+    "Jhelum - Ambutirtha",
+    "Jhelum - Gangotri Glacier",
+    "Jhelum - Chamba",
+    "Jhelum - Verinag"
    ],
-   "answer": 0,
-   "explanation": "Only Penna - Nandi Hills is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Jhelum - Verinag is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0139",
+   "id": "gk-misc-p06-0140",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Omkareshwar Dam - Narmada",
-    "Bhavani Sagar Dam - Narmada",
-    "Nagarjuna Sagar Dam - Krishna",
-    "Sardar Sarovar Dam - Narmada"
+    "Tehri Dam - Bhagirathi",
+    "Indira Sagar Dam - Bhagirathi",
+    "Maithon Dam - Barakar",
+    "Rihand Dam - Rihand"
    ],
    "answer": 1,
-   "explanation": "The pair Bhavani Sagar Dam - Narmada is not correctly matched.",
+   "explanation": "The pair Indira Sagar Dam - Bhagirathi is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0140",
+   "id": "gk-misc-p06-0141",
    "question": "Rajaji National Park is located in which state?",
    "options": [
     "Uttarakhand",
-    "Jharkhand",
-    "Karnataka",
+    "Assam",
+    "Nagaland",
     "Chhattisgarh"
    ],
    "answer": 0,
@@ -2119,196 +2134,181 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0141",
+   "id": "gk-misc-p06-0142",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Shipki La - Ladakh",
-    "Shipki La - Jammu and Kashmir",
-    "Shipki La - Himachal Pradesh",
-    "Shipki La - Arunachal Pradesh"
+    "Rohtang Pass - Maharashtra",
+    "Rohtang Pass - Tamil Nadu",
+    "Rohtang Pass - Himachal Pradesh",
+    "Rohtang Pass - Jammu and Kashmir"
    ],
    "answer": 2,
-   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
+   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0142",
+   "id": "gk-misc-p06-0143",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Solid angle - Steradian",
-    "Solid angle - Weber",
-    "Solid angle - Pascal second",
-    "Solid angle - Siemens"
+    "Capacitance - Steradian",
+    "Capacitance - Newton",
+    "Capacitance - Lux",
+    "Capacitance - Farad"
    ],
-   "answer": 0,
-   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Capacitance - Farad is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0143",
+   "id": "gk-misc-p06-0144",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Voltmeter - Electric potential difference",
-    "Voltmeter - Time accurately",
-    "Voltmeter - Electric current",
-    "Voltmeter - Blood pressure variations"
+    "Microscope - Magnified view of tiny objects",
+    "Microscope - Rotational speed",
+    "Microscope - Heart activity",
+    "Microscope - Humidity"
    ],
    "answer": 0,
-   "explanation": "Only Voltmeter - Electric potential difference is correctly matched.",
+   "explanation": "Only Microscope - Magnified view of tiny objects is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0144",
+   "id": "gk-misc-p06-0145",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Testes - Largest artery",
-    "Testes - Increase surface area for absorption",
-    "Testes - Production of sperm",
-    "Testes - Secretion of adrenaline"
+    "Red blood cells - Largest vein",
+    "Red blood cells - Transport of oxygen",
+    "Red blood cells - Largest artery",
+    "Red blood cells - Helps in breathing"
    ],
-   "answer": 2,
-   "explanation": "Only Testes - Production of sperm is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0145",
+   "id": "gk-misc-p06-0146",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Potassium - Night blindness",
-    "Potassium - Ariboflavinosis",
-    "Potassium - Haemolysis of red blood cells",
-    "Potassium - Muscle weakness"
+    "Magnesium - Tetany",
+    "Magnesium - Xerophthalmia",
+    "Magnesium - Rickets in children",
+    "Magnesium - Anaemia"
    ],
-   "answer": 3,
-   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Magnesium - Tetany is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0146",
+   "id": "gk-misc-p06-0147",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Gonorrhoea - Trypanosoma brucei",
-    "Gonorrhoea - Sarcoptes scabiei mite",
-    "Gonorrhoea - Neisseria gonorrhoeae bacteria",
-    "Gonorrhoea - Rabies virus"
+    "Chikungunya - Poliovirus",
+    "Chikungunya - Neisseria gonorrhoeae bacteria",
+    "Chikungunya - Chikungunya virus",
+    "Chikungunya - Varicella zoster virus"
    ],
    "answer": 2,
-   "explanation": "Only Gonorrhoea - Neisseria gonorrhoeae bacteria is correctly matched.",
+   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0147",
-   "question": "Henry Cavendish is associated with which of the following?",
+   "id": "gk-misc-p06-0148",
+   "question": "Willis Carrier is associated with which of the following?",
    "options": [
-    "Hydrogen",
-    "Stethoscope",
-    "Telephone",
-    "Oxygen"
+    "Air conditioner",
+    "World Wide Web",
+    "Telescope (astronomical use)",
+    "Antiseptic surgery"
    ],
    "answer": 0,
-   "explanation": "Henry Cavendish is associated with Hydrogen.",
+   "explanation": "Willis Carrier is associated with Air conditioner.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0148",
+   "id": "gk-misc-p06-0149",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Chalk - Deuterium oxide (D2O)",
-    "Chalk - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Chalk - Aqueous formaldehyde (HCHO)"
+    "Caustic soda - Sodium hydroxide (NaOH)",
+    "Caustic soda - Silicon dioxide (SiO2)",
+    "Caustic soda - Sodium chloride (NaCl)",
+    "Caustic soda - Potassium hydroxide (KOH)"
    ],
    "answer": 0,
-   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
+   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0149",
-   "question": "Nuclear physics is the study of which of the following?",
+   "id": "gk-misc-p06-0150",
+   "question": "Radiology is the study of which of the following?",
    "options": [
-    "Atomic nuclei",
-    "Motion and forces",
-    "Composition and properties of substances",
-    "Coins"
+    "Radiant energy in medicine",
+    "Functions of living organisms",
+    "Heredity and variation",
+    "Birds"
    ],
    "answer": 0,
-   "explanation": "Nuclear physics is the study of Atomic nuclei.",
+   "explanation": "Radiology is the study of Radiant energy in medicine.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0150",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sirius - Natural satellite of Earth",
-    "Sirius - Planet with two moons Phobos and Deimos",
-    "Sirius - Lights caused by solar particles near poles",
-    "Sirius - Brightest star in the night sky"
-   ],
-   "answer": 3,
-   "explanation": "Only Sirius - Brightest star in the night sky is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "gk-misc-p06-0151",
-   "question": "Which scientist is associated with Missile and space launch technology?",
+   "question": "Which scientist is associated with Synthesis of nucleic acids?",
    "options": [
-    "A. P. J. Abdul Kalam",
-    "Homi Bhabha",
-    "Albert Einstein",
-    "Jagadish Chandra Bose"
+    "Hargobind Khorana",
+    "Gregor Mendel",
+    "Alexander Fleming",
+    "Amedeo Avogadro"
    ],
    "answer": 0,
-   "explanation": "Missile and space launch technology is associated with A. P. J. Abdul Kalam.",
+   "explanation": "Synthesis of nucleic acids is associated with Hargobind Khorana.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0152",
-   "question": "Which of the following events took place in 1919?",
+   "question": "Which of the following events took place in 1961?",
    "options": [
-    "Royal Indian Navy Mutiny",
-    "Attack on the Indian Parliament",
-    "Jallianwala Bagh massacre",
-    "Assassination of Mahatma Gandhi"
+    "Assassination of Mahatma Gandhi",
+    "Formation of the Azad Hind Fauj (INA)",
+    "India won the Cricket World Cup",
+    "Liberation of Goa"
    ],
-   "answer": 2,
-   "explanation": "Jallianwala Bagh massacre took place in 1919.",
+   "answer": 3,
+   "explanation": "Liberation of Goa took place in 1961.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0153",
-   "question": "Which of the following events took place in 1997?",
+   "question": "Which of the following events took place in 1861?",
    "options": [
-    "Oil crisis",
-    "Signing of the Magna Carta",
-    "Return of Hong Kong to China",
-    "Publication of the Communist Manifesto"
+    "Beginning of the American Civil War",
+    "End of World War I",
+    "COVID-19 declared a pandemic by WHO",
+    "Sinking of the Titanic"
    ],
-   "answer": 2,
-   "explanation": "Return of Hong Kong to China took place in 1997.",
+   "answer": 0,
+   "explanation": "Beginning of the American Civil War took place in 1861.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
@@ -2317,13 +2317,13 @@
    "id": "gk-misc-p06-0154",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Sunga Dynasty - Pushyamitra Sunga",
-    "Sikh Empire - Jalal-ud-din Khalji",
-    "Maratha Empire - Shivaji",
-    "Maurya Empire - Chandragupta Maurya"
+    "Pallava Dynasty - Jalal-ud-din Khalji",
+    "Chalukya Dynasty - Pulakeshin I",
+    "Maurya Empire - Chandragupta Maurya",
+    "Satavahana Dynasty - Simuka"
    ],
-   "answer": 1,
-   "explanation": "The pair Sikh Empire - Jalal-ud-din Khalji is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Pallava Dynasty - Jalal-ud-din Khalji is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
@@ -2332,13 +2332,13 @@
    "id": "gk-misc-p06-0155",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Humayun - Lost and regained the Mughal throne",
-    "Humayun - Rani of Jhansi in the Revolt of 1857",
-    "Humayun - Founder of Sikhism",
-    "Humayun - Tiger of Mysore"
+    "Maharaja Ranjit Singh - Last Sultan of Delhi, defeated at Panipat in 1526",
+    "Maharaja Ranjit Singh - Founded the Maurya Empire with the help of Chanakya",
+    "Maharaja Ranjit Singh - Founded the Maratha empire and was crowned in 1674",
+    "Maharaja Ranjit Singh - Founder of the Sikh Empire"
    ],
-   "answer": 0,
-   "explanation": "Only Humayun - Lost and regained the Mughal throne is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Maharaja Ranjit Singh - Founder of the Sikh Empire is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
@@ -2347,28 +2347,28 @@
    "id": "gk-misc-p06-0156",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Jayaprakash Narayan - Punjab Kesari",
-    "Jayaprakash Narayan - Leader of the 1974-77 movement",
-    "Jayaprakash Narayan - Revolutionary executed with Bhagat Singh",
-    "Jayaprakash Narayan - General of the Revolt of 1857"
+    "Bankim Chandra Chatterjee - Last Governor-General of India",
+    "Bankim Chandra Chatterjee - Father of the Nation",
+    "Bankim Chandra Chatterjee - Revolutionary executed with Bhagat Singh",
+    "Bankim Chandra Chatterjee - Author of Vande Mataram"
    ],
-   "answer": 1,
-   "explanation": "Only Jayaprakash Narayan - Leader of the 1974-77 movement is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Bankim Chandra Chatterjee - Author of Vande Mataram is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0157",
-   "question": "Part II, Articles 5-11 of the Constitution deals with which of the following?",
+   "question": "Article 23 of the Constitution deals with which of the following?",
    "options": [
-    "Citizenship",
-    "Finance Commission",
-    "Composition of the Rajya Sabha",
-    "Speaker and Deputy Speaker of the Lok Sabha"
+    "High Courts",
+    "Prevention of human trafficking and forced labour",
+    "Elections",
+    "Panchayats"
    ],
-   "answer": 0,
-   "explanation": "Part II, Articles 5-11 deals with Citizenship.",
+   "answer": 1,
+   "explanation": "Article 23 deals with Prevention of human trafficking and forced labour.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -2377,13 +2377,13 @@
    "id": "gk-misc-p06-0158",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Drafting Committee - 6",
-    "Chairman of the Drafting Committee - Canada",
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
-    "Chairman of the Drafting Committee - Japan"
+    "Source of the emergency provisions - 6 years",
+    "Source of the emergency provisions - 26 January 1950",
+    "Source of the emergency provisions - Germany",
+    "Source of the emergency provisions - Election Commission of India"
    ],
    "answer": 2,
-   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
+   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -2392,13 +2392,13 @@
    "id": "gk-misc-p06-0159",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
-    "NITI Aayog Vice Chairman - Head of the State Government",
-    "NITI Aayog Vice Chairman - Regulator of the securities market",
-    "NITI Aayog Vice Chairman - Head of the Indian judiciary"
+    "Governor - Deputy to the Prime Minister in the policy think tank",
+    "Governor - Audits government accounts",
+    "Governor - House of the People",
+    "Governor - Constitutional head of a State"
    ],
-   "answer": 0,
-   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -2407,9 +2407,9 @@
    "id": "gk-misc-p06-0160",
    "question": "On which date is International Day of Education observed?",
    "options": [
-    "26 November",
-    "3 May",
-    "9 October",
+    "2 October",
+    "15 September",
+    "8 November",
     "24 January"
    ],
    "answer": 3,
@@ -2420,15 +2420,15 @@
   },
   {
    "id": "gk-misc-p06-0161",
-   "question": "Which of the following organisations has its headquarters at Beijing?",
+   "question": "Which of the following organisations has its headquarters at Washington, D.C.?",
    "options": [
-    "Shanghai Cooperation Organisation",
-    "FIFA",
-    "Food and Agriculture Organization",
-    "Indian Space Research Organisation"
+    "National Aeronautics and Space Administration",
+    "International Telecommunication Union",
+    "European Space Agency",
+    "World Economic Forum"
    ],
    "answer": 0,
-   "explanation": "Shanghai Cooperation Organisation is headquartered at Beijing.",
+   "explanation": "National Aeronautics and Space Administration is headquartered at Washington, D.C..",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -2437,28 +2437,28 @@
    "id": "gk-misc-p06-0162",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
+    "Ice hockey - 7",
     "Polo - 4",
-    "Kabaddi - 7",
-    "Basketball - 4",
-    "Football - 11"
+    "Football - 11",
+    "Volleyball - 6"
    ],
-   "answer": 2,
-   "explanation": "The pair Basketball - 4 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Ice hockey - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0163",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "US Open",
-    "The Ashes",
-    "World Cup (Cricket)",
-    "Thomas Cup"
+    "Uber Cup",
+    "Aga Khan Cup",
+    "Ranji Trophy",
+    "US Open"
    ],
-   "answer": 0,
-   "explanation": "US Open is associated with Tennis.",
+   "answer": 2,
+   "explanation": "Ranji Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -2467,28 +2467,28 @@
    "id": "gk-misc-p06-0164",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Sangeet Natak Akademi Award - Indian award in science and technology",
-    "Sangeet Natak Akademi Award - Second highest military decoration of India",
-    "Sangeet Natak Akademi Award - American award for music"
+    "National Film Award - Lifetime achievement in Indian sports",
+    "National Film Award - Second highest civilian award of India",
+    "National Film Award - Highest civilian award of India",
+    "National Film Award - Awards for Indian cinema"
    ],
-   "answer": 0,
-   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
+   "answer": 3,
+   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0165",
-   "question": "Which of the following books was written by Arundhati Roy?",
+   "question": "Which of the following books was written by Adolf Hitler?",
    "options": [
-    "Paradise Lost",
-    "Gitanjali: Rabindranath Tagore's Nobel work",
-    "The God of Small Things",
-    "Meghaduta"
+    "Mahabharata",
+    "Arthashastra",
+    "Playing It My Way",
+    "Mein Kampf"
    ],
-   "answer": 2,
-   "explanation": "The God of Small Things was written by Arundhati Roy.",
+   "answer": 3,
+   "explanation": "Mein Kampf was written by Adolf Hitler.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2497,13 +2497,13 @@
    "id": "gk-misc-p06-0166",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First person to walk on the Moon - Sirimavo Bandaranaike",
-    "First person to walk on the Moon - Neil Armstrong",
-    "First person to walk on the Moon - Rabindranath Tagore",
-    "First person to walk on the Moon - Marie Curie"
+    "First country to give women the vote - Edmund Hillary",
+    "First country to give women the vote - Roger Bannister",
+    "First country to give women the vote - Roald Amundsen",
+    "First country to give women the vote - New Zealand"
    ],
-   "answer": 1,
-   "explanation": "Only First person to walk on the Moon - Neil Armstrong is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First country to give women the vote - New Zealand is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -2512,10 +2512,10 @@
    "id": "gk-misc-p06-0167",
    "question": "Which is the largest sea in the world?",
    "options": [
-    "Mount Everest",
+    "Gujarat",
     "South China Sea",
-    "Sikkim",
-    "Palk Strait"
+    "Canada",
+    "Kanchenjunga"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -2525,14 +2525,14 @@
   },
   {
    "id": "gk-misc-p06-0168",
-   "question": "Which Indian state is called the Tiger State of India?",
+   "question": "Which is the smallest continent?",
    "options": [
-    "Asia",
-    "China",
-    "Madhya Pradesh",
-    "Challenger Deep"
+    "Australia",
+    "India",
+    "Strait of Hormuz",
+    "Rome"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -2542,13 +2542,13 @@
    "id": "gk-misc-p06-0169",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which is the largest planet in the Solar System - Venus",
-    "Which is the largest planet in the Solar System - Jupiter",
-    "Which is the largest planet in the Solar System - Seismograph",
-    "Which is the largest planet in the Solar System - Saturn"
+    "Which type of rock is formed by heat and pressure - Jaisalmer",
+    "Which type of rock is formed by heat and pressure - Metamorphic rock",
+    "Which type of rock is formed by heat and pressure - Monsoon",
+    "Which type of rock is formed by heat and pressure - October to November"
    ],
    "answer": 1,
-   "explanation": "Only Which is the largest planet in the Solar System - Jupiter is correctly matched.",
+   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -2557,13 +2557,13 @@
    "id": "gk-misc-p06-0170",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Limestone - Andhra Pradesh",
-    "Petroleum - Assam",
-    "Kyanite - Jharkhand",
-    "Uranium - Jharkhand"
+    "Coal - Odisha",
+    "Mica - Andhra Pradesh",
+    "Bauxite - Odisha",
+    "Iron ore - Odisha"
    ],
    "answer": 0,
-   "explanation": "The pair Limestone - Andhra Pradesh is not correctly matched.",
+   "explanation": "The pair Coal - Odisha is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -2572,12 +2572,12 @@
    "id": "gk-misc-p06-0171",
    "question": "What does LPG stand for in the context of economic reforms?",
    "options": [
-    "Reverse repo rate",
-    "Shanghai",
-    "Union Finance Minister",
-    "Liberalisation, Privatisation and Globalisation"
+    "Geneva",
+    "Services",
+    "Liberalisation, Privatisation and Globalisation",
+    "Special Drawing Rights"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -2587,12 +2587,12 @@
    "id": "gk-misc-p06-0172",
    "question": "Choose the word most similar in meaning to Vacillate.",
    "options": [
-    "Mysterious",
-    "Friendly",
-    "Waver",
-    "Understand"
+    "Pliable",
+    "Profitable",
+    "Complaining",
+    "Waver"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Vacillate means Waver.",
    "topic": "Synonyms",
    "level": 1,
@@ -2602,12 +2602,12 @@
    "id": "gk-misc-p06-0173",
    "question": "Choose the word most opposite in meaning to Gregarious.",
    "options": [
-    "Sorrowful",
-    "Friendship",
-    "Counterfeit",
-    "Solitary"
+    "Solitary",
+    "Incompetent",
+    "Garrulous",
+    "Stabilise"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The opposite of Gregarious is Solitary.",
    "topic": "Antonyms",
    "level": 1,
@@ -2617,12 +2617,12 @@
    "id": "gk-misc-p06-0174",
    "question": "What is the meaning of the idiom 'Harp on the same string'?",
    "options": [
-    "Make a poor impression",
-    "Excessive official formality",
+    "Much excitement over a trivial matter",
     "Repeat the same point",
-    "Exaggerated speech"
+    "Lose self-control",
+    "To ask someone to leave"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "'Harp on the same string' means Repeat the same point.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -2632,12 +2632,12 @@
    "id": "gk-misc-p06-0175",
    "question": "Choose the one word substitute for: Something that lasts for a very short time",
    "options": [
-    "Gregarious",
+    "Autobiographer",
+    "Numismatist",
     "Ephemeral",
-    "Taciturn",
-    "Novice"
+    "Anatomy"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Something that lasts for a very short time — Ephemeral.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -2647,10 +2647,10 @@
    "id": "gk-misc-p06-0176",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Secretary",
+    "Secratary",
     "Misspell",
-    "Disappoint",
-    "Ambitious"
+    "Dissapoint",
+    "Ambitous"
    ],
    "answer": 1,
    "explanation": "The correct spelling is Misspell.",
@@ -2662,12 +2662,12 @@
    "id": "gk-misc-p06-0177",
    "question": "What is the plural of Son-in-law?",
    "options": [
-    "Babies",
-    "Bacteria",
-    "Ladies",
-    "Sons-in-law"
+    "Sons-in-law",
+    "Radii",
+    "Deer",
+    "Indices"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The plural of Son-in-law is Sons-in-law.",
    "topic": "Plurals",
    "level": 1,
@@ -2675,30 +2675,30 @@
   },
   {
    "id": "gk-misc-p06-0178",
-   "question": "The masculine form of Aunt is which of the following?",
+   "question": "The masculine form of Vixen is which of the following?",
    "options": [
-    "Boar",
-    "Uncle",
-    "Boy",
-    "Grandfather"
+    "Fox",
+    "Gander",
+    "Bull",
+    "Stallion"
    ],
-   "answer": 1,
-   "explanation": "Aunt is the feminine of Uncle.",
+   "answer": 0,
+   "explanation": "Vixen is the feminine of Fox.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0179",
-   "question": "What is the superlative degree of Fat?",
+   "question": "What is the superlative degree of Slow?",
    "options": [
-    "Fattest",
-    "Widest",
-    "Smallest",
-    "Finest"
+    "Most intelligent",
+    "Lowest",
+    "Slowest",
+    "Fattest"
    ],
-   "answer": 0,
-   "explanation": "Fat — Fatter — Fattest.",
+   "answer": 2,
+   "explanation": "Slow — Slower — Slowest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
@@ -2707,13 +2707,13 @@
    "id": "gk-misc-p06-0180",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "She has been waiting ____ two hours. - of",
-    "She has been waiting ____ two hours. - for",
-    "She has been waiting ____ two hours. - with",
-    "She has been waiting ____ two hours. - to"
+    "He is famous ____ his paintings. - of",
+    "He is famous ____ his paintings. - for",
+    "He is famous ____ his paintings. - on",
+    "He is famous ____ his paintings. - in"
    ],
    "answer": 1,
-   "explanation": "Only She has been waiting ____ two hours. - for is correctly matched.",
+   "explanation": "Only He is famous ____ his paintings. - for is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
@@ -2737,10 +2737,10 @@
    "id": "gk-misc-p06-0182",
    "question": "Which summit of the Quad took place in 2021 virtually?",
    "options": [
-    "New Delhi",
-    "World Press Freedom Index",
+    "Los Angeles",
+    "One Earth, One Family, One Future",
     "Quad Leaders' Summit",
-    "2016"
+    "2022"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -2750,30 +2750,30 @@
   },
   {
    "id": "gk-misc-p06-0183",
-   "question": "Which scheme is described as: Piped drinking water to every rural household?",
+   "question": "Which scheme is described as: Promoting manufacturing and investment in India?",
    "options": [
-    "Jal Jeevan Mission",
-    "Pradhan Mantri Kaushal Vikas Yojana",
-    "Ayushman Bharat Digital Mission",
-    "Namami Gange"
+    "Pradhan Mantri Ujjwala Yojana",
+    "Make in India",
+    "National Creche Scheme",
+    "Ayushman Bharat Digital Mission"
    ],
-   "answer": 0,
-   "explanation": "Piped drinking water to every rural household describes Jal Jeevan Mission.",
+   "answer": 1,
+   "explanation": "Promoting manufacturing and investment in India describes Make in India.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0184",
-   "question": "Which mission is described as: Multi-wavelength space observatory?",
+   "question": "Which mission is described as: Conservation of Asiatic lions?",
    "options": [
-    "Faster Adoption and Manufacturing of Electric Vehicles",
-    "AstroSat",
-    "Chandrayaan-3",
-    "NavIC"
+    "Project Cheetah",
+    "Cartosat",
+    "Mission LiFE",
+    "Project Lion"
    ],
-   "answer": 1,
-   "explanation": "Multi-wavelength space observatory describes AstroSat.",
+   "answer": 3,
+   "explanation": "Conservation of Asiatic lions describes Project Lion.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
@@ -2783,9 +2783,9 @@
    "question": "SMTP is best described as which of the following?",
    "options": [
     "Protocol for sending email",
-    "Network covering a city",
-    "Program that converts assembly language to machine code",
-    "Malicious program disguised as useful software"
+    "Secure version of the web transfer protocol",
+    "Storage device with no moving parts",
+    "Restarting a computer"
    ],
    "answer": 0,
    "explanation": "SMTP — Protocol for sending email.",
@@ -2797,13 +2797,13 @@
    "id": "gk-misc-p06-0186",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + C - Copy the selected item",
-    "Ctrl + X - Undo the last action",
-    "F2 - Rename the selected item",
-    "Alt + Tab - Switch between open windows"
+    "Ctrl + Z - Undo the last action",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + X - Open a new window or document",
+    "Ctrl + W - Close the current window"
    ],
-   "answer": 1,
-   "explanation": "The pair Ctrl + X - Undo the last action is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Ctrl + X - Open a new window or document is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -2812,13 +2812,13 @@
    "id": "gk-misc-p06-0187",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xml - Extensible markup language file",
-    ".xml - Compressed archive file",
-    ".xml - Comma separated values file",
-    ".xml - Compressed image file"
+    ".svg - Scalable vector graphics file",
+    ".svg - JavaScript file",
+    ".svg - Java source file",
+    ".svg - Cascading style sheet file"
    ],
    "answer": 0,
-   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
+   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -2827,10 +2827,10 @@
    "id": "gk-misc-p06-0188",
    "question": "What is the full form of ISI?",
    "options": [
-    "Real Time Gross Settlement",
+    "Intelligence Bureau",
     "Indian Standards Institution",
-    "Atal Pension Yojana",
-    "International Securities Identification Number"
+    "Telecom Regulatory Authority of India",
+    "Real Time Gross Settlement"
    ],
    "answer": 1,
    "explanation": "ISI stands for Indian Standards Institution.",
@@ -2842,13 +2842,13 @@
    "id": "gk-misc-p06-0189",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Ramsar Montreux Record - Wetlands facing ecological change",
-    "UN Framework Convention on Climate Change - Conservation and wise use of wetlands",
-    "CITES - Control of international trade in endangered species",
-    "Montreal Protocol - Phasing out ozone depleting substances"
+    "Global Tiger Initiative - Conservation and wise use of wetlands",
+    "UN Decade on Ecosystem Restoration - Restoring degraded ecosystems",
+    "Montreal Protocol - Phasing out ozone depleting substances",
+    "International Solar Alliance - Cooperation on solar energy"
    ],
-   "answer": 1,
-   "explanation": "The pair UN Framework Convention on Climate Change - Conservation and wise use of wetlands is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Global Tiger Initiative - Conservation and wise use of wetlands is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -2857,13 +2857,13 @@
    "id": "gk-misc-p06-0190",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Phosphate detergents - Cause algal blooms in water",
-    "Fluoride - Traps heat and causes global warming",
-    "Arsenic - Causes skin lesions and cancer in groundwater",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood"
+    "Thermal discharge from power plants - Traps heat and causes global warming",
+    "Fly ash from thermal plants - Air pollution with fine particulate matter",
+    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
+    "Radioactive waste - Causes genetic damage and cancer"
    ],
-   "answer": 1,
-   "explanation": "The pair Fluoride - Traps heat and causes global warming is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Thermal discharge from power plants - Traps heat and causes global warming is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -2872,13 +2872,13 @@
    "id": "gk-misc-p06-0191",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
-    "Kanchenjunga Biosphere Reserve - Sikkim",
-    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
-    "Simlipal Biosphere Reserve - Andhra Pradesh"
+    "Agasthyamalai Biosphere Reserve - Kerala and Tamil Nadu",
+    "Seshachalam Biosphere Reserve - Madhya Pradesh",
+    "Chilika Lake - Odisha",
+    "Sundarbans Biosphere Reserve - West Bengal"
    ],
-   "answer": 3,
-   "explanation": "The pair Simlipal Biosphere Reserve - Andhra Pradesh is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Seshachalam Biosphere Reserve - Madhya Pradesh is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -2887,10 +2887,10 @@
    "id": "gk-misc-p06-0192",
    "question": "What is the capital of Belarus?",
    "options": [
-    "Baku",
-    "Amman",
+    "Yaounde",
+    "Seoul",
     "Minsk",
-    "Kuala Lumpur"
+    "Bishkek"
    ],
    "answer": 2,
    "explanation": "The capital of Belarus is Minsk.",
@@ -2902,9 +2902,9 @@
    "id": "gk-misc-p06-0193",
    "question": "Which element has the chemical symbol Zn?",
    "options": [
-    "Osmium",
-    "Thallium",
-    "Barium",
+    "Lithium",
+    "Samarium",
+    "Helium",
     "Zinc"
    ],
    "answer": 3,
@@ -2915,15 +2915,15 @@
   },
   {
    "id": "gk-misc-p06-0194",
-   "question": "In which region of India is Kerala located?",
+   "question": "In which region of India is Maharashtra located?",
    "options": [
-    "North",
-    "North-East",
-    "East",
-    "South"
+    "Central",
+    "West",
+    "South",
+    "North-East"
    ],
-   "answer": 3,
-   "explanation": "Kerala lies in the South region.",
+   "answer": 1,
+   "explanation": "Maharashtra lies in the West region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -2932,28 +2932,28 @@
    "id": "gk-misc-p06-0195",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Indian woman IPS officer - Kalpana Chawla",
-    "First Indian woman IPS officer - Kiran Bedi",
-    "First Indian woman IPS officer - Dr. S. Radhakrishnan",
-    "First Indian woman IPS officer - Sushmita Sen"
+    "First Indian to swim across the English Channel - Kiran Bedi",
+    "First Indian to swim across the English Channel - Mother Teresa",
+    "First Indian to swim across the English Channel - Tenzing Norgay",
+    "First Indian to swim across the English Channel - Mihir Sen"
    ],
-   "answer": 1,
-   "explanation": "Only First Indian woman IPS officer - Kiran Bedi is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First Indian to swim across the English Channel - Mihir Sen is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0196",
-   "question": "Which of the following dances is associated with Jammu and Kashmir?",
+   "question": "Which of the following dances is associated with Kerala?",
    "options": [
     "Dumhal",
-    "Bhangra",
-    "Bhavai",
-    "Tamasha"
+    "Wangala",
+    "Theyyam",
+    "Sattriya"
    ],
-   "answer": 0,
-   "explanation": "Dumhal is associated with Jammu and Kashmir.",
+   "answer": 2,
+   "explanation": "Theyyam is associated with Kerala.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
@@ -2962,13 +2962,13 @@
    "id": "gk-misc-p06-0197",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Pongal - Punjab",
-    "Pongal - Kerala",
-    "Pongal - Rajasthan",
-    "Pongal - Tamil Nadu"
+    "Hemis Festival - Odisha",
+    "Hemis Festival - Nagaland",
+    "Hemis Festival - Ladakh",
+    "Hemis Festival - Rajasthan"
    ],
-   "answer": 3,
-   "explanation": "Only Pongal - Tamil Nadu is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Hemis Festival - Ladakh is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
@@ -2977,13 +2977,13 @@
    "id": "gk-misc-p06-0198",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Penna - Multai",
-    "Penna - Nandi Hills",
-    "Penna - Angsi Glacier",
-    "Penna - Nepal Himalayas"
+    "Jhelum - Verinag",
+    "Jhelum - Nandi Hills",
+    "Jhelum - Mahabaleshwar",
+    "Jhelum - Beas Kund"
    ],
-   "answer": 1,
-   "explanation": "Only Penna - Nandi Hills is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Jhelum - Verinag is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
@@ -2992,13 +2992,13 @@
    "id": "gk-misc-p06-0199",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Bhakra Nangal Dam - Sutlej",
     "Idukki Dam - Periyar",
-    "Koyna Dam - Mahanadi",
-    "Tehri Dam - Bhagirathi"
+    "Polavaram Dam - Godavari",
+    "Indira Sagar Dam - Narmada",
+    "Farakka Barrage - Damodar"
    ],
-   "answer": 2,
-   "explanation": "The pair Koyna Dam - Mahanadi is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Farakka Barrage - Damodar is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3007,12 +3007,12 @@
    "id": "gk-misc-p06-0200",
    "question": "Hastinapur Wildlife Sanctuary is located in which state?",
    "options": [
-    "Madhya Pradesh",
+    "Jharkhand",
+    "Bihar",
     "Uttar Pradesh",
-    "Uttarakhand",
-    "West Bengal"
+    "Maharashtra"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Hastinapur Wildlife Sanctuary is located in Uttar Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3022,178 +3022,178 @@
    "id": "gk-misc-p06-0201",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Shipki La - Arunachal Pradesh",
-    "Shipki La - Kerala",
-    "Shipki La - Himachal Pradesh",
-    "Shipki La - Sikkim"
+    "Rohtang Pass - Arunachal Pradesh",
+    "Rohtang Pass - Himachal Pradesh",
+    "Rohtang Pass - Uttarakhand",
+    "Rohtang Pass - Maharashtra"
    ],
-   "answer": 2,
-   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0202",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Voltmeter - Blood pressure",
-    "Voltmeter - Electric potential difference",
-    "Voltmeter - Purity of milk",
-    "Voltmeter - Multiple physiological responses"
+    "Capacitance - Mole",
+    "Capacitance - Lux",
+    "Capacitance - Farad",
+    "Capacitance - Ohm"
    ],
-   "answer": 1,
-   "explanation": "Only Voltmeter - Electric potential difference is correctly matched.",
-   "topic": "Scientific Instruments",
+   "answer": 2,
+   "explanation": "Only Capacitance - Farad is correctly matched.",
+   "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0203",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Testes - Production of sperm",
-    "Testes - Clotting of blood",
-    "Testes - Absorption of water",
-    "Testes - Body immunity"
+    "Microscope - Magnified view of tiny objects",
+    "Microscope - Internal body organs",
+    "Microscope - Speed and distance",
+    "Microscope - Electric current"
    ],
    "answer": 0,
-   "explanation": "Only Testes - Production of sperm is correctly matched.",
-   "topic": "Human Body",
+   "explanation": "Only Microscope - Magnified view of tiny objects is correctly matched.",
+   "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0204",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Potassium - Scurvy",
-    "Potassium - Muscle weakness",
-    "Potassium - Excessive bleeding",
-    "Potassium - Ariboflavinosis"
+    "Red blood cells - Absorption of water",
+    "Red blood cells - Largest artery",
+    "Red blood cells - Formation of blood cells",
+    "Red blood cells - Transport of oxygen"
    ],
-   "answer": 1,
-   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
+   "answer": 3,
+   "explanation": "Only Red blood cells - Transport of oxygen is correctly matched.",
+   "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0205",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Gonorrhoea - Neisseria gonorrhoeae bacteria",
-    "Gonorrhoea - Entamoeba histolytica",
-    "Gonorrhoea - Clostridium tetani bacteria",
-    "Gonorrhoea - Fungi"
+    "Magnesium - Rickets in children",
+    "Magnesium - Tetany",
+    "Magnesium - Scurvy",
+    "Magnesium - Xerophthalmia"
    ],
-   "answer": 0,
-   "explanation": "Only Gonorrhoea - Neisseria gonorrhoeae bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
+   "answer": 1,
+   "explanation": "Only Magnesium - Tetany is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0206",
-   "question": "Ernest Rutherford is associated with which of the following?",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Polio vaccine",
-    "Radium",
-    "X-ray",
-    "Proton"
+    "Chikungunya - Human Immunodeficiency Virus",
+    "Chikungunya - Salmonella typhi bacteria",
+    "Chikungunya - Fungi",
+    "Chikungunya - Chikungunya virus"
    ],
    "answer": 3,
-   "explanation": "Ernest Rutherford is associated with Proton.",
-   "topic": "Inventions and Discoveries",
+   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0207",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "question": "Jonas Salk is associated with which of the following?",
    "options": [
-    "Chalk - Calcium oxide (CaO)",
-    "Chalk - Calcium carbonate (CaCO3)",
-    "Chalk - Sodium hydroxide (NaOH)",
-    "Chalk - Hydrated magnesium silicate"
+    "Electric generator",
+    "Neutron",
+    "Theory of relativity",
+    "Polio vaccine"
    ],
-   "answer": 1,
-   "explanation": "Only Chalk - Calcium carbonate (CaCO3) is correctly matched.",
-   "topic": "Chemical Names",
+   "answer": 3,
+   "explanation": "Jonas Salk is associated with Polio vaccine.",
+   "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0208",
-   "question": "Gerontology is the study of which of the following?",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Heredity and variation",
-    "Microorganisms",
-    "Chemical processes in living organisms",
-    "Ageing"
+    "Caustic soda - Hydrochloric acid (HCl)",
+    "Caustic soda - Sodium bicarbonate (NaHCO3)",
+    "Caustic soda - Sodium chloride (NaCl)",
+    "Caustic soda - Sodium hydroxide (NaOH)"
    ],
    "answer": 3,
-   "explanation": "Gerontology is the study of Ageing.",
+   "explanation": "Only Caustic soda - Sodium hydroxide (NaOH) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0209",
+   "question": "Entomology is the study of which of the following?",
+   "options": [
+    "Light",
+    "Insects",
+    "Ageing",
+    "Coins"
+   ],
+   "answer": 1,
+   "explanation": "Entomology is the study of Insects.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0209",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Sirius - Space rock that reaches Earth's surface",
-    "Sirius - Largest moon in the Solar System",
-    "Sirius - Position from the Sun",
-    "Sirius - Brightest star in the night sky"
-   ],
-   "answer": 3,
-   "explanation": "Only Sirius - Brightest star in the night sky is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "gk-misc-p06-0210",
-   "question": "Which scientist is associated with ABO blood group system?",
+   "question": "Which scientist is associated with Atomic theory?",
    "options": [
-    "Alexander Fleming",
-    "Michael Faraday",
-    "Marie Curie",
-    "Karl Landsteiner"
+    "C. V. Raman",
+    "John Dalton",
+    "Karl Landsteiner",
+    "Jagadish Chandra Bose"
    ],
-   "answer": 3,
-   "explanation": "ABO blood group system is associated with Karl Landsteiner.",
+   "answer": 1,
+   "explanation": "Atomic theory is associated with John Dalton.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0211",
-   "question": "Which of the following events took place in 1965?",
+   "question": "Which of the following events took place in 1946?",
    "options": [
-    "Partition of Bengal by Lord Curzon",
-    "India-Pakistan war and Tashkent Agreement",
-    "Government of India Act passed",
-    "Dandi March launched by Mahatma Gandhi"
+    "First Five Year Plan launched",
+    "Liberation of Goa",
+    "Pokhran-I nuclear test (Smiling Buddha)",
+    "First meeting of the Constituent Assembly"
    ],
-   "answer": 1,
-   "explanation": "India-Pakistan war and Tashkent Agreement took place in 1965.",
+   "answer": 3,
+   "explanation": "First meeting of the Constituent Assembly took place in 1946.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0212",
-   "question": "Which of the following events took place in 1901?",
+   "question": "Which of the following events took place in 1918?",
    "options": [
-    "First ascent of Mount Everest",
-    "Issue of the Emancipation Proclamation",
-    "First Nobel Prizes awarded",
-    "Founding of the United Nations"
+    "End of World War I",
+    "Beginning of the Korean War",
+    "Attack on Pearl Harbor",
+    "Assassination of John F. Kennedy"
    ],
-   "answer": 2,
-   "explanation": "First Nobel Prizes awarded took place in 1901.",
+   "answer": 0,
+   "explanation": "End of World War I took place in 1918.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
@@ -3202,13 +3202,13 @@
    "id": "gk-misc-p06-0213",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Kushana Empire - Jalal-ud-din Khalji",
-    "Sunga Dynasty - Pushyamitra Sunga",
-    "Satavahana Dynasty - Simuka",
-    "Pala Dynasty - Gopala"
+    "Gupta Empire - Sri Gupta",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
+    "Maurya Empire - Pulakeshin I",
+    "Mughal Empire - Babur"
    ],
-   "answer": 0,
-   "explanation": "The pair Kushana Empire - Jalal-ud-din Khalji is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Maurya Empire - Pulakeshin I is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
@@ -3217,13 +3217,13 @@
    "id": "gk-misc-p06-0214",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Humayun - Established Din-i-Ilahi and the Ibadat Khana",
-    "Humayun - Lost and regained the Mughal throne",
-    "Humayun - Known as the Napoleon of India",
-    "Humayun - Founder of Buddhism"
+    "Maharaja Ranjit Singh - Founder of the Sikh Empire",
+    "Maharaja Ranjit Singh - Lost and regained the Mughal throne",
+    "Maharaja Ranjit Singh - Built the Brihadeeswarar Temple at Thanjavur",
+    "Maharaja Ranjit Singh - Last Mughal emperor"
    ],
-   "answer": 1,
-   "explanation": "Only Humayun - Lost and regained the Mughal throne is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Maharaja Ranjit Singh - Founder of the Sikh Empire is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
@@ -3232,28 +3232,28 @@
    "id": "gk-misc-p06-0215",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Jayaprakash Narayan - Last Governor-General of India",
-    "Jayaprakash Narayan - Leader of the Revolt in Awadh",
-    "Jayaprakash Narayan - Founder-member of the HSRA",
-    "Jayaprakash Narayan - Leader of the 1974-77 movement"
+    "Bankim Chandra Chatterjee - Author of Vande Mataram",
+    "Bankim Chandra Chatterjee - Leader of the 1974-77 movement",
+    "Bankim Chandra Chatterjee - First Prime Minister of India",
+    "Bankim Chandra Chatterjee - Revolutionary executed with Bhagat Singh"
    ],
-   "answer": 3,
-   "explanation": "Only Jayaprakash Narayan - Leader of the 1974-77 movement is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Bankim Chandra Chatterjee - Author of Vande Mataram is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0216",
-   "question": "Article 356 of the Constitution deals with which of the following?",
+   "question": "Part VI, Articles 152-237 of the Constitution deals with which of the following?",
    "options": [
-    "President's rule in states",
     "Right to Equality",
-    "Financial emergency",
-    "Appointment of the Prime Minister and Council of Ministers"
+    "Appointment of the Chief Justice of India",
+    "The State Government",
+    "Composition of the Lok Sabha"
    ],
-   "answer": 0,
-   "explanation": "Article 356 deals with President's rule in states.",
+   "answer": 2,
+   "explanation": "Part VI, Articles 152-237 deals with The State Government.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
@@ -3262,13 +3262,13 @@
    "id": "gk-misc-p06-0217",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Drafting Committee - The Chief Justice of the concerned High Court",
-    "Chairman of the Drafting Committee - Dr. B. R. Ambedkar",
-    "Chairman of the Drafting Committee - 26 November 1949",
-    "Chairman of the Drafting Committee - Official languages"
+    "Source of the emergency provisions - Germany",
+    "Source of the emergency provisions - Canada",
+    "Source of the emergency provisions - Official languages",
+    "Source of the emergency provisions - South Africa"
    ],
-   "answer": 1,
-   "explanation": "Only Chairman of the Drafting Committee - Dr. B. R. Ambedkar is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Source of the emergency provisions - Germany is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
@@ -3277,13 +3277,13 @@
    "id": "gk-misc-p06-0218",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "NITI Aayog Vice Chairman - Recruits civil servants for the Union",
-    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
-    "NITI Aayog Vice Chairman - Head of the Union Government",
-    "NITI Aayog Vice Chairman - Regulator of telecommunications"
+    "Governor - Apex judicial body of India",
+    "Governor - House of the People",
+    "Governor - Constitutional head of a State",
+    "Governor - Second highest law officer of the Union"
    ],
-   "answer": 1,
-   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Governor - Constitutional head of a State is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
@@ -3292,12 +3292,12 @@
    "id": "gk-misc-p06-0219",
    "question": "On which date is International Nurses Day observed?",
    "options": [
-    "10 February",
-    "12 May",
-    "28 February",
-    "11 May"
+    "30 November",
+    "3 May",
+    "11 October",
+    "12 May"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "International Nurses Day is observed on 12 May.",
    "topic": "Important Days",
    "level": 1,
@@ -3305,15 +3305,15 @@
   },
   {
    "id": "gk-misc-p06-0220",
-   "question": "Which of the following organisations has its headquarters at Washington, D.C.?",
+   "question": "Which of the following organisations has its headquarters at Rome?",
    "options": [
-    "European Space Agency",
-    "International Monetary Fund",
-    "Amnesty International",
-    "International Committee of the Red Cross"
+    "International Labour Organization headquarters city",
+    "International Civil Aviation Organization",
+    "Indian Space Research Organisation",
+    "World Food Programme"
    ],
-   "answer": 1,
-   "explanation": "International Monetary Fund is headquartered at Washington, D.C..",
+   "answer": 3,
+   "explanation": "World Food Programme is headquartered at Rome.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
@@ -3322,28 +3322,28 @@
    "id": "gk-misc-p06-0221",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Cricket - 5",
-    "Rugby union - 15",
-    "Ice hockey - 6",
-    "Rugby sevens - 7"
+    "Basketball - 5",
+    "Table tennis (singles) - 9",
+    "Football - 11",
+    "Rugby union - 15"
    ],
-   "answer": 0,
-   "explanation": "The pair Cricket - 5 is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Table tennis (singles) - 9 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0222",
-   "question": "Which trophy or cup is associated with Football?",
+   "question": "Which trophy or cup is associated with Hockey?",
    "options": [
-    "Wimbledon",
-    "Subroto Cup",
+    "Sultan Azlan Shah Cup",
     "Grand Slam (Tennis)",
-    "Syed Mushtaq Ali Trophy"
+    "Copa America",
+    "Bordoloi Trophy"
    ],
-   "answer": 1,
-   "explanation": "Subroto Cup is associated with Football.",
+   "answer": 0,
+   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
@@ -3352,28 +3352,28 @@
    "id": "gk-misc-p06-0223",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Sangeet Natak Akademi Award - Second highest peacetime gallantry award of India",
-    "Sangeet Natak Akademi Award - Third highest civilian award of India",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Sangeet Natak Akademi Award - American award for journalism and letters"
+    "National Film Award - Alternative Nobel Prize",
+    "National Film Award - Awards for Indian cinema",
+    "National Film Award - Outstanding performance in Indian sports",
+    "National Film Award - Indian award for social work and peace"
    ],
-   "answer": 2,
-   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
+   "answer": 1,
+   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0224",
-   "question": "Which of the following books was written by Valmiki?",
+   "question": "Which of the following books was written by Mahatma Gandhi?",
    "options": [
-    "Das Kapital",
-    "War and Peace",
-    "Unbreakable",
-    "Ramayana"
+    "Ramayana",
+    "A Brief History of Time",
+    "Romeo and Juliet",
+    "My Experiments with Truth"
    ],
    "answer": 3,
-   "explanation": "Ramayana was written by Valmiki.",
+   "explanation": "My Experiments with Truth was written by Mahatma Gandhi.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3382,13 +3382,13 @@
    "id": "gk-misc-p06-0225",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First person to walk on the Moon - Edmund Hillary",
-    "First person to walk on the Moon - Athens",
-    "First person to walk on the Moon - Karnam Malleswari",
-    "First person to walk on the Moon - Neil Armstrong"
+    "First country to give women the vote - Athens",
+    "First country to give women the vote - New Zealand",
+    "First country to give women the vote - Karnam Malleswari",
+    "First country to give women the vote - Marie Curie"
    ],
-   "answer": 3,
-   "explanation": "Only First person to walk on the Moon - Neil Armstrong is correctly matched.",
+   "answer": 1,
+   "explanation": "Only First country to give women the vote - New Zealand is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
@@ -3397,12 +3397,12 @@
    "id": "gk-misc-p06-0226",
    "question": "Which is the smallest country by area?",
    "options": [
-    "Russia",
-    "Surat",
-    "Bering Strait",
-    "Vatican City"
+    "Vatican City",
+    "Kolkata",
+    "Ethiopia",
+    "Australia"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3410,14 +3410,14 @@
   },
   {
    "id": "gk-misc-p06-0227",
-   "question": "Which strait separates Malaysia from Indonesia?",
+   "question": "Which country is called the Land of a Thousand Dances?",
    "options": [
-    "Strait of Malacca",
-    "India",
-    "Bengaluru",
-    "Mount Everest"
+    "Antarctica",
+    "Mississippi",
+    "Philippines",
+    "Kalahari Desert"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -3427,13 +3427,13 @@
    "id": "gk-misc-p06-0228",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which is the largest planet in the Solar System - Venus",
-    "Which is the largest planet in the Solar System - June to September",
-    "Which is the largest planet in the Solar System - Jupiter",
-    "Which is the largest planet in the Solar System - From the land to the sea"
+    "Which type of rock is formed by heat and pressure - Metamorphic rock",
+    "Which type of rock is formed by heat and pressure - From the land to the sea",
+    "Which type of rock is formed by heat and pressure - From the sea to the land",
+    "Which type of rock is formed by heat and pressure - Jupiter"
    ],
-   "answer": 2,
-   "explanation": "Only Which is the largest planet in the Solar System - Jupiter is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -3442,13 +3442,13 @@
    "id": "gk-misc-p06-0229",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Iron ore - Odisha",
-    "Lead and zinc - Rajasthan",
+    "Copper - Rajasthan",
+    "Bauxite - Andhra Pradesh",
     "Petroleum - Assam",
-    "Gold - Rajasthan"
+    "Mica - Andhra Pradesh"
    ],
-   "answer": 3,
-   "explanation": "The pair Gold - Rajasthan is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Bauxite - Andhra Pradesh is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3457,10 +3457,10 @@
    "id": "gk-misc-p06-0230",
    "question": "Where is the headquarters of the World Trade Organization?",
    "options": [
-    "1935",
-    "Monetary Policy Committee",
+    "GST",
+    "DICGC",
     "Geneva",
-    "Savings bank rate"
+    "Pradhan Mantri Mudra Yojana"
    ],
    "answer": 2,
    "explanation": "Economics and banking fact.",
@@ -3472,12 +3472,12 @@
    "id": "gk-misc-p06-0231",
    "question": "Choose the word most similar in meaning to Laconic.",
    "options": [
+    "Incite",
+    "Revenge",
     "Brief",
-    "Hasty",
-    "Secret",
-    "Profitable"
+    "Overjoyed"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Laconic means Brief.",
    "topic": "Synonyms",
    "level": 1,
@@ -3487,10 +3487,10 @@
    "id": "gk-misc-p06-0232",
    "question": "Choose the word most opposite in meaning to Placid.",
    "options": [
-    "Rigid",
-    "Pessimistic",
+    "Fine",
+    "Active",
     "Agitated",
-    "Certain"
+    "Ignorant"
    ],
    "answer": 2,
    "explanation": "The opposite of Placid is Agitated.",
@@ -3502,12 +3502,12 @@
    "id": "gk-misc-p06-0233",
    "question": "What is the meaning of the idiom 'Take to task'?",
    "options": [
-    "Act wildly",
-    "Act so as to make retreat impossible",
-    "Fail or be defeated",
-    "Reprimand"
+    "Reprimand",
+    "A dangerous person pretending to be harmless",
+    "A person without influence",
+    "A decision cannot be changed"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "'Take to task' means Reprimand.",
    "topic": "Idioms and Phrases",
    "level": 2,
@@ -3517,12 +3517,12 @@
    "id": "gk-misc-p06-0234",
    "question": "Choose the one word substitute for: A person who works with wood",
    "options": [
-    "Monologue",
-    "Incorrigible",
-    "Polyandry",
-    "Carpenter"
+    "Dockyard",
+    "Carpenter",
+    "Patricide",
+    "Anarchy"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A person who works with wood — Carpenter.",
    "topic": "One Word Substitution",
    "level": 2,
@@ -3533,9 +3533,9 @@
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Marriage",
-    "Miniature",
-    "Jealous",
-    "Fulfil"
+    "Minature",
+    "Jealos",
+    "Fulfill"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Marriage.",
@@ -3547,12 +3547,12 @@
    "id": "gk-misc-p06-0236",
    "question": "What is the plural of Bench?",
    "options": [
-    "Tomatoes",
-    "Sons-in-law",
-    "Benches",
-    "Lookers-on"
+    "Bases",
+    "Brothers",
+    "Photos",
+    "Benches"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The plural of Bench is Benches.",
    "topic": "Plurals",
    "level": 1,
@@ -3560,30 +3560,30 @@
   },
   {
    "id": "gk-misc-p06-0237",
-   "question": "The masculine form of Sister is which of the following?",
+   "question": "The masculine form of Goose is which of the following?",
    "options": [
-    "Stepfather",
-    "Wizard",
-    "Tiger",
-    "Brother"
+    "Hero",
+    "Widower",
+    "Gander",
+    "Steward"
    ],
-   "answer": 3,
-   "explanation": "Sister is the feminine of Brother.",
+   "answer": 2,
+   "explanation": "Goose is the feminine of Gander.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0238",
-   "question": "What is the superlative degree of Dark?",
+   "question": "What is the superlative degree of Busy?",
    "options": [
-    "Most beautiful",
-    "Worst",
-    "Best",
-    "Darkest"
+    "Gentlest",
+    "Farthest",
+    "Busiest",
+    "Worst"
    ],
-   "answer": 3,
-   "explanation": "Dark — Darker — Darkest.",
+   "answer": 2,
+   "explanation": "Busy — Busier — Busiest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
@@ -3592,13 +3592,13 @@
    "id": "gk-misc-p06-0239",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "She has been waiting ____ two hours. - for",
-    "She has been waiting ____ two hours. - with",
-    "She has been waiting ____ two hours. - in",
-    "She has been waiting ____ two hours. - from"
+    "He is famous ____ his paintings. - of",
+    "He is famous ____ his paintings. - with",
+    "He is famous ____ his paintings. - for",
+    "He is famous ____ his paintings. - on"
    ],
-   "answer": 0,
-   "explanation": "Only She has been waiting ____ two hours. - for is correctly matched.",
+   "answer": 2,
+   "explanation": "Only He is famous ____ his paintings. - for is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
@@ -3622,10 +3622,10 @@
    "id": "gk-misc-p06-0241",
    "question": "Which Indian missile is a supersonic cruise missile?",
    "options": [
-    "India",
+    "ISRO",
     "BrahMos",
-    "United States of America",
-    "2000"
+    "2000",
+    "Tiger"
    ],
    "answer": 1,
    "explanation": "Recent events and schemes.",
@@ -3635,30 +3635,30 @@
   },
   {
    "id": "gk-misc-p06-0242",
-   "question": "Which scheme is described as: Development of fisheries and aquaculture?",
+   "question": "Which scheme is described as: Small savings scheme for the girl child?",
    "options": [
-    "Blue Revolution",
-    "One Nation One Ration Card",
-    "Mission Shakti",
-    "Pradhan Mantri Mudra Yojana"
+    "Kisan Credit Card",
+    "India Semiconductor Mission",
+    "Sukanya Samriddhi Yojana",
+    "National Digital Health Mission"
    ],
-   "answer": 0,
-   "explanation": "Development of fisheries and aquaculture describes Blue Revolution.",
+   "answer": 2,
+   "explanation": "Small savings scheme for the girl child describes Sukanya Samriddhi Yojana.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0243",
-   "question": "Which mission is described as: India's first Mars orbiter mission?",
+   "question": "Which mission is described as: Lunar orbiter studying the Moon?",
    "options": [
-    "Khelo India",
-    "Project Tiger",
-    "Smart Cities Mission",
-    "Mangalyaan"
+    "e-Kranti",
+    "Chandrayaan-2",
+    "Faster Adoption and Manufacturing of Electric Vehicles",
+    "Smart Cities Mission"
    ],
-   "answer": 3,
-   "explanation": "India's first Mars orbiter mission describes Mangalyaan.",
+   "answer": 1,
+   "explanation": "Lunar orbiter studying the Moon describes Chandrayaan-2.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
@@ -3667,12 +3667,12 @@
    "id": "gk-misc-p06-0244",
    "question": "Cloud storage is best described as which of the following?",
    "options": [
-    "Wireless local area networking technology",
-    "Data storage on remote internet servers",
-    "Language used to query databases",
-    "Output device that prints large technical drawings"
+    "Field that uniquely identifies a record",
+    "Magnetic secondary storage device",
+    "Interface that uses icons and windows",
+    "Data storage on remote internet servers"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Cloud storage — Data storage on remote internet servers.",
    "topic": "Computer Fundamentals",
    "level": 2,
@@ -3682,13 +3682,13 @@
    "id": "gk-misc-p06-0245",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + N - Open a new window or document",
-    "F5 - Undo the last action",
-    "Windows + D - Show or hide the desktop",
-    "Ctrl + C - Copy the selected item"
+    "Ctrl + Alt + Del - Open the security options screen",
+    "Delete - Delete the previous word",
+    "Windows + L - Lock the computer",
+    "F5 - Refresh the current window"
    ],
    "answer": 1,
-   "explanation": "The pair F5 - Undo the last action is not correctly matched.",
+   "explanation": "The pair Delete - Delete the previous word is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
@@ -3697,13 +3697,13 @@
    "id": "gk-misc-p06-0246",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".xml - Video file",
-    ".xml - Extensible markup language file",
-    ".xml - Executable program file",
-    ".xml - Compressed archive file"
+    ".svg - Scalable vector graphics file",
+    ".svg - Cascading style sheet file",
+    ".svg - Image file with transparency support",
+    ".svg - Microsoft PowerPoint presentation"
    ],
-   "answer": 1,
-   "explanation": "Only .xml - Extensible markup language file is correctly matched.",
+   "answer": 0,
+   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
@@ -3712,12 +3712,12 @@
    "id": "gk-misc-p06-0247",
    "question": "What is the full form of UIDAI?",
    "options": [
-    "Bureau of Indian Standards",
-    "Indian Institute of Management",
-    "National Eligibility cum Entrance Test",
-    "Unique Identification Authority of India"
+    "Unique Identification Authority of India",
+    "Central Board of Direct Taxes",
+    "Public Distribution System",
+    "Sports Authority of India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "UIDAI stands for Unique Identification Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3727,13 +3727,13 @@
    "id": "gk-misc-p06-0248",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Vienna Convention - Conservation and wise use of wetlands",
-    "Ramsar Montreux Record - Wetlands facing ecological change",
-    "International Solar Alliance - Cooperation on solar energy",
-    "Kigali Amendment - Phase down of hydrofluorocarbons"
+    "Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries",
+    "Basel Convention - Control of transboundary movement of hazardous waste",
+    "Montreal Protocol - Restoring degraded ecosystems",
+    "Convention on Biological Diversity - Conservation of biological diversity"
    ],
-   "answer": 0,
-   "explanation": "The pair Vienna Convention - Conservation and wise use of wetlands is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Montreal Protocol - Restoring degraded ecosystems is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3742,13 +3742,13 @@
    "id": "gk-misc-p06-0249",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Nitrate from fertilisers - Traps heat and causes global warming",
-    "Phosphate detergents - Cause algal blooms in water",
-    "Radioactive waste - Causes genetic damage and cancer",
-    "Oil spills - Damage marine life and coastlines"
+    "Sulphur dioxide - Causes acid rain",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Carbon monoxide - Air pollution with fine particulate matter",
+    "Mercury - Bioaccumulates and damages the brain"
    ],
-   "answer": 0,
-   "explanation": "The pair Nitrate from fertilisers - Traps heat and causes global warming is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Carbon monoxide - Air pollution with fine particulate matter is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
@@ -3757,13 +3757,13 @@
    "id": "gk-misc-p06-0250",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Cold Desert Biosphere Reserve - Rajasthan",
-    "Sundarbans Biosphere Reserve - West Bengal",
-    "Agasthyamalai Biosphere Reserve - Kerala and Tamil Nadu",
-    "Chilika Lake - Odisha"
+    "Simlipal Biosphere Reserve - Odisha",
+    "Deepor Beel - Assam",
+    "Point Calimere - Tamil Nadu",
+    "Chilika Lake - Madhya Pradesh"
    ],
-   "answer": 0,
-   "explanation": "The pair Cold Desert Biosphere Reserve - Rajasthan is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Chilika Lake - Madhya Pradesh is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
@@ -3772,12 +3772,12 @@
    "id": "gk-misc-p06-0251",
    "question": "What is the capital of Lebanon?",
    "options": [
-    "Montevideo",
-    "Naypyidaw",
-    "Beirut",
-    "Amman"
+    "Stockholm",
+    "Gitega",
+    "Zagreb",
+    "Beirut"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Lebanon is Beirut.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
@@ -3787,12 +3787,12 @@
    "id": "gk-misc-p06-0252",
    "question": "Which element has the chemical symbol Ba?",
    "options": [
-    "Barium",
-    "Praseodymium",
-    "Sodium",
-    "Palladium"
+    "Gallium",
+    "Nihonium",
+    "Dysprosium",
+    "Barium"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Ba is the symbol of Barium.",
    "topic": "Periodic Table",
    "level": 1,
@@ -3800,15 +3800,15 @@
   },
   {
    "id": "gk-misc-p06-0253",
-   "question": "In which region of India is Telangana located?",
+   "question": "In which region of India is Meghalaya located?",
    "options": [
-    "North-East",
     "East",
-    "West",
-    "South"
+    "North-East",
+    "North",
+    "Central"
    ],
-   "answer": 3,
-   "explanation": "Telangana lies in the South region.",
+   "answer": 1,
+   "explanation": "Meghalaya lies in the North-East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -3817,28 +3817,28 @@
    "id": "gk-misc-p06-0254",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Indian Railway line started between - Bombay and Thane",
-    "First Indian Railway line started between - Pokhran",
-    "First Indian Railway line started between - Indira Gandhi",
-    "First Indian Railway line started between - Sushmita Sen"
+    "First Indian to win an individual Olympic gold - Tenzing Norgay",
+    "First Indian to win an individual Olympic gold - Rabindranath Tagore",
+    "First Indian to win an individual Olympic gold - G. V. Mavalankar",
+    "First Indian to win an individual Olympic gold - Abhinav Bindra"
    ],
-   "answer": 0,
-   "explanation": "Only First Indian Railway line started between - Bombay and Thane is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First Indian to win an individual Olympic gold - Abhinav Bindra is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0255",
-   "question": "Which of the following dances is associated with Nagaland?",
+   "question": "Which of the following dances is associated with Meghalaya?",
    "options": [
-    "Wangala",
-    "Sattriya",
-    "Chang Lo",
-    "Dhali"
+    "Padayani Dance",
+    "Lavani",
+    "Dumhal",
+    "Nongkrem"
    ],
-   "answer": 2,
-   "explanation": "Chang Lo is associated with Nagaland.",
+   "answer": 3,
+   "explanation": "Nongkrem is associated with Meghalaya.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
@@ -3847,13 +3847,13 @@
    "id": "gk-misc-p06-0256",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Karam - Kerala",
-    "Karam - Jharkhand",
-    "Karam - Bihar",
-    "Karam - Nagaland"
+    "Sangai Festival - Gujarat",
+    "Sangai Festival - Manipur",
+    "Sangai Festival - Arunachal Pradesh",
+    "Sangai Festival - Kerala"
    ],
    "answer": 1,
-   "explanation": "Only Karam - Jharkhand is correctly matched.",
+   "explanation": "Only Sangai Festival - Manipur is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
@@ -3862,13 +3862,13 @@
    "id": "gk-misc-p06-0257",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Betwa - Vindhya Range",
-    "Betwa - Ambutirtha",
-    "Betwa - Bokhar Chu",
-    "Betwa - Nepal Himalayas"
+    "Vaigai - Varusanadu Hills",
+    "Vaigai - Sivagiri Hills",
+    "Vaigai - Sihawa",
+    "Vaigai - Verinag"
    ],
    "answer": 0,
-   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
+   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
@@ -3877,13 +3877,13 @@
    "id": "gk-misc-p06-0258",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Koyna Dam - Koyna",
-    "Bhavani Sagar Dam - Bhavani",
-    "Maithon Dam - Barakar",
-    "Rihand Dam - Chenab"
+    "Hirakud Dam - Mahanadi",
+    "Tehri Dam - Bhagirathi",
+    "Bhavani Sagar Dam - Bhagirathi",
+    "Koyna Dam - Koyna"
    ],
-   "answer": 3,
-   "explanation": "The pair Rihand Dam - Chenab is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Bhavani Sagar Dam - Bhagirathi is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3892,12 +3892,12 @@
    "id": "gk-misc-p06-0259",
    "question": "Simlipal National Park is located in which state?",
    "options": [
-    "Assam",
-    "Karnataka",
-    "Odisha",
-    "Uttarakhand"
+    "Chhattisgarh",
+    "Uttarakhand",
+    "Madhya Pradesh",
+    "Odisha"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Simlipal National Park is located in Odisha.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
@@ -3907,13 +3907,13 @@
    "id": "gk-misc-p06-0260",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Mana Pass - Rajasthan",
-    "Mana Pass - Jammu and Kashmir",
-    "Mana Pass - Ladakh",
-    "Mana Pass - Uttarakhand"
+    "Palakkad Gap - Kerala",
+    "Palakkad Gap - Ladakh",
+    "Palakkad Gap - Sikkim",
+    "Palakkad Gap - Rajasthan"
    ],
-   "answer": 3,
-   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -3922,13 +3922,13 @@
    "id": "gk-misc-p06-0261",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Radioactivity - Becquerel",
-    "Radioactivity - Lux",
-    "Radioactivity - Ampere",
-    "Radioactivity - Reciprocal metre"
+    "Entropy - Lux",
+    "Entropy - Coulomb",
+    "Entropy - Joule per Kelvin",
+    "Entropy - Mole"
    ],
-   "answer": 0,
-   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Entropy - Joule per Kelvin is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
@@ -3937,13 +3937,13 @@
    "id": "gk-misc-p06-0262",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygroscope - Curvature of surfaces",
-    "Hygroscope - Blood pressure",
-    "Hygroscope - Humidity",
-    "Hygroscope - Magnified view of tiny objects"
+    "Nephelometer - Speed and distance",
+    "Nephelometer - Small electric currents",
+    "Nephelometer - Heart activity",
+    "Nephelometer - Turbidity of liquid"
    ],
-   "answer": 2,
-   "explanation": "Only Hygroscope - Humidity is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
@@ -3952,13 +3952,13 @@
    "id": "gk-misc-p06-0263",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Brain - Detoxification and bile secretion",
-    "Brain - Largest artery",
-    "Brain - Taste and speech",
-    "Brain - Control centre of the body"
+    "Lungs - Control centre of the body",
+    "Lungs - Hearing in the ear",
+    "Lungs - Exchange of gases",
+    "Lungs - Helps in breathing"
    ],
-   "answer": 3,
-   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Lungs - Exchange of gases is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
@@ -3967,13 +3967,13 @@
    "id": "gk-misc-p06-0264",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin K - Anaemia and bone disorders",
-    "Vitamin K - Scurvy",
-    "Vitamin K - Excessive bleeding",
-    "Vitamin K - Haemolysis of red blood cells"
+    "Zinc - Osteoporosis",
+    "Zinc - Growth retardation",
+    "Zinc - Haemolysis of red blood cells",
+    "Zinc - Excessive bleeding"
    ],
-   "answer": 2,
-   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Zinc - Growth retardation is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
@@ -3982,28 +3982,28 @@
    "id": "gk-misc-p06-0265",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Cholera - Chikungunya virus",
-    "Cholera - Trypanosoma brucei",
-    "Cholera - Variola virus",
-    "Cholera - Vibrio cholerae bacteria"
+    "Smallpox - Neisseria meningitidis bacteria",
+    "Smallpox - Influenza virus",
+    "Smallpox - Yellow fever virus",
+    "Smallpox - Variola virus"
    ],
    "answer": 3,
-   "explanation": "Only Cholera - Vibrio cholerae bacteria is correctly matched.",
+   "explanation": "Only Smallpox - Variola virus is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0266",
-   "question": "Albert Einstein is associated with which of the following?",
+   "question": "Rudolf Diesel is associated with which of the following?",
    "options": [
-    "Transistor",
-    "Diesel engine",
-    "Theory of relativity",
-    "Evolution by natural selection"
+    "Computer (analytical engine)",
+    "Electric bulb",
+    "Television",
+    "Diesel engine"
    ],
-   "answer": 2,
-   "explanation": "Albert Einstein is associated with Theory of relativity.",
+   "answer": 3,
+   "explanation": "Rudolf Diesel is associated with Diesel engine.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
@@ -4012,294 +4012,279 @@
    "id": "gk-misc-p06-0267",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Vinegar - Ethanol (C2H5OH)",
-    "Vinegar - Calcium oxide (CaO)",
-    "Vinegar - Acetic acid (CH3COOH)",
-    "Vinegar - Calcium oxychloride (CaOCl2)"
+    "Epsom salt - Trinitrotoluene",
+    "Epsom salt - Sodium bicarbonate (NaHCO3)",
+    "Epsom salt - Ethanol (C2H5OH)",
+    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)"
    ],
-   "answer": 2,
-   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0268",
-   "question": "Astrophysics is the study of which of the following?",
+   "question": "Mycology is the study of which of the following?",
    "options": [
-    "Tissues",
-    "Fish farming",
-    "Physics of celestial objects",
-    "Weather and atmosphere"
+    "Composition and properties of substances",
+    "Fungi",
+    "Insects",
+    "Atomic nuclei"
    ],
-   "answer": 2,
-   "explanation": "Astrophysics is the study of Physics of celestial objects.",
+   "answer": 1,
+   "explanation": "Mycology is the study of Fungi.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "gk-misc-p06-0269",
-   "question": "Which of the following pairs is correctly matched?",
+   "question": "Which scientist is associated with Kinetic theory of gases?",
    "options": [
-    "Earth - Comet visible from Earth every ~76 years",
-    "Earth - Lights caused by solar particles near poles",
-    "Earth - Hottest planet",
-    "Earth - Only planet known to support life"
+    "Albert Einstein",
+    "Daniel Bernoulli",
+    "John Dalton",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 3,
-   "explanation": "Only Earth - Only planet known to support life is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0270",
-   "question": "Which scientist is associated with Quantum theory?",
-   "options": [
-    "Alessandro Volta",
-    "Har Gobind Khorana",
-    "Max Planck",
-    "Ernest Rutherford"
-   ],
-   "answer": 2,
-   "explanation": "Quantum theory is associated with Max Planck.",
+   "answer": 1,
+   "explanation": "Kinetic theory of gases is associated with Daniel Bernoulli.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0271",
-   "question": "Which of the following events took place in 1984?",
+   "id": "gk-misc-p06-0270",
+   "question": "Which of the following events took place in 1942?",
    "options": [
-    "Operation Blue Star",
-    "Mars Orbiter Mission entered Mars orbit",
-    "Formation of the Azad Hind Fauj (INA)",
-    "Liberation of Goa"
+    "First Five Year Plan launched",
+    "Assassination of Mahatma Gandhi",
+    "Janata Party formed the government at the Centre",
+    "Quit India Movement launched"
    ],
-   "answer": 0,
-   "explanation": "Operation Blue Star took place in 1984.",
+   "answer": 3,
+   "explanation": "Quit India Movement launched took place in 1942.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0272",
-   "question": "Which of the following events took place in 1949?",
+   "id": "gk-misc-p06-0271",
+   "question": "Which of the following events took place in 1992?",
    "options": [
-    "Assassination of Abraham Lincoln",
-    "Fall of Constantinople",
-    "Founding of the People's Republic of China",
-    "Formation of the USSR"
+    "End of World War I",
+    "Wall Street Crash and start of the Great Depression",
+    "Rio Earth Summit",
+    "Treaty of Versailles signed"
    ],
    "answer": 2,
-   "explanation": "Founding of the People's Republic of China took place in 1949.",
+   "explanation": "Rio Earth Summit took place in 1992.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0273",
+   "id": "gk-misc-p06-0272",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Gupta Empire - Sri Gupta",
-    "Pala Dynasty - Gopala",
+    "Satavahana Dynasty - Babur",
     "Lodi Dynasty - Bahlul Lodi",
-    "Chalukya Dynasty - Chandragupta Maurya"
+    "Khilji Dynasty - Jalal-ud-din Khalji",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq"
    ],
-   "answer": 3,
-   "explanation": "The pair Chalukya Dynasty - Chandragupta Maurya is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Satavahana Dynasty - Babur is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0274",
+   "id": "gk-misc-p06-0273",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Alauddin Khilji - Market control policies and Siri fort",
-    "Alauddin Khilji - Last Sultan of Delhi, defeated at Panipat in 1526",
-    "Alauddin Khilji - Known as Vikramaditya and patron of the Navaratnas",
-    "Alauddin Khilji - Founder of Buddhism"
+    "Babur - Won the First Battle of Panipat in 1526",
+    "Babur - Tenth Sikh Guru and founder of the Khalsa",
+    "Babur - Built the Taj Mahal",
+    "Babur - Founder of the Sikh Empire"
    ],
    "answer": 0,
-   "explanation": "Only Alauddin Khilji - Market control policies and Siri fort is correctly matched.",
+   "explanation": "Only Babur - Won the First Battle of Panipat in 1526 is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0275",
+   "id": "gk-misc-p06-0274",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Gopal Krishna Gokhale - Lokamanya",
-    "Gopal Krishna Gokhale - Father of the Nation",
-    "Gopal Krishna Gokhale - Chief architect of the Indian Constitution",
-    "Gopal Krishna Gokhale - Political mentor of Mahatma Gandhi"
+    "Tatya Tope - General of the Revolt of 1857",
+    "Tatya Tope - Author of the national anthem of India",
+    "Tatya Tope - Revolutionary executed in 1931",
+    "Tatya Tope - Queen who fought at Jhansi in 1857"
    ],
-   "answer": 3,
-   "explanation": "Only Gopal Krishna Gokhale - Political mentor of Mahatma Gandhi is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Tatya Tope - General of the Revolt of 1857 is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0276",
-   "question": "Article 165 of the Constitution deals with which of the following?",
+   "id": "gk-misc-p06-0275",
+   "question": "Part XIV, Articles 308-323 of the Constitution deals with which of the following?",
    "options": [
-    "Council of Ministers to aid and advise the President",
-    "Prohibition of child labour in factories",
-    "Advocate General of a State",
-    "Citizenship"
+    "Appointment of the Chief Justice of India",
+    "Panchayats",
+    "Official language",
+    "Services under the Union and States"
    ],
-   "answer": 2,
-   "explanation": "Article 165 deals with Advocate General of a State.",
+   "answer": 3,
+   "explanation": "Part XIV, Articles 308-323 deals with Services under the Union and States.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0277",
+   "id": "gk-misc-p06-0276",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Date of adoption of the Constitution - Germany",
-    "Date of adoption of the Constitution - 2019",
-    "Date of adoption of the Constitution - Comptroller and Auditor General",
-    "Date of adoption of the Constitution - 26 November 1949"
+    "Term of the President of India - Canada",
+    "Term of the President of India - 5 years",
+    "Term of the President of India - 552 members",
+    "Term of the President of India - 30 years"
    ],
-   "answer": 3,
-   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Term of the President of India - 5 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0278",
+   "id": "gk-misc-p06-0277",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Municipality - Local self-government in urban areas",
-    "Municipality - House of the People",
-    "Municipality - Aids and advises the President",
-    "Municipality - Regulator of telecommunications"
+    "IRDAI - House of the People",
+    "IRDAI - Watches over vigilance in government",
+    "IRDAI - Regulator of the insurance sector",
+    "IRDAI - Apex judicial body of India"
    ],
-   "answer": 0,
-   "explanation": "Only Municipality - Local self-government in urban areas is correctly matched.",
+   "answer": 2,
+   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0279",
+   "id": "gk-misc-p06-0278",
    "question": "On which date is World AIDS Day observed?",
    "options": [
-    "11 May",
-    "31 October",
-    "1 May",
-    "1 December"
+    "11 October",
+    "27 September",
+    "1 December",
+    "1 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World AIDS Day is observed on 1 December.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0280",
-   "question": "Which of the following organisations has its headquarters at Lyon?",
+   "id": "gk-misc-p06-0279",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "Asian Development Bank",
-    "International Hockey Federation",
-    "OPEC",
-    "Interpol"
+    "Indian Space Research Organisation",
+    "World Anti-Doping Agency",
+    "UN High Commissioner for Refugees",
+    "International Criminal Court"
    ],
-   "answer": 3,
-   "explanation": "Interpol is headquartered at Lyon.",
+   "answer": 2,
+   "explanation": "UN High Commissioner for Refugees is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0281",
+   "id": "gk-misc-p06-0280",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Water polo - 9",
-    "Kho Kho - 9",
-    "Rugby sevens - 7",
-    "Basketball - 5"
+    "Korfball - 8",
+    "Table tennis (singles) - 1",
+    "Basketball - 2",
+    "Football - 11"
    ],
-   "answer": 0,
-   "explanation": "The pair Water polo - 9 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Basketball - 2 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0282",
+   "id": "gk-misc-p06-0281",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Santosh Trophy - Badminton",
-    "Santosh Trophy - Cricket",
-    "Santosh Trophy - Table Tennis",
-    "Santosh Trophy - Football"
+    "FIH Hockey World Cup - Table Tennis",
+    "FIH Hockey World Cup - Cricket",
+    "FIH Hockey World Cup - Hockey",
+    "FIH Hockey World Cup - Badminton"
    ],
-   "answer": 3,
-   "explanation": "Only Santosh Trophy - Football is correctly matched.",
+   "answer": 2,
+   "explanation": "Only FIH Hockey World Cup - Hockey is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0283",
+   "id": "gk-misc-p06-0282",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Kirti Chakra - British award for fiction",
-    "Kirti Chakra - Second highest peacetime gallantry award of India",
-    "Kirti Chakra - UNESCO award for popularisation of science",
-    "Kirti Chakra - Indian award in science and technology"
+    "Pulitzer Prize - Indian award for peace, disarmament and development",
+    "Pulitzer Prize - American award for journalism and letters",
+    "Pulitzer Prize - Lifetime achievement in Indian sports",
+    "Pulitzer Prize - Third highest military decoration of India"
    ],
    "answer": 1,
-   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
+   "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0284",
-   "question": "Which of the following books was written by Jonathan Swift?",
+   "id": "gk-misc-p06-0283",
+   "question": "Which of the following books was written by Charles Darwin?",
    "options": [
-    "Midnight's Children",
+    "An Autobiography (Toward Freedom)",
+    "Arthashastra",
     "On the Origin of Species",
-    "Gulliver's Travels",
-    "Panchatantra"
+    "Meghaduta"
    ],
    "answer": 2,
-   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
+   "explanation": "On the Origin of Species was written by Charles Darwin.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0285",
+   "id": "gk-misc-p06-0284",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First Indian woman to win an Olympic medal - Karnam Malleswari",
-    "First Indian woman to win an Olympic medal - Roald Amundsen",
-    "First Indian woman to win an Olympic medal - Soviet Union",
-    "First Indian woman to win an Olympic medal - Wally Herbert"
+    "First woman Prime Minister in the world - Chamonix",
+    "First woman Prime Minister in the world - Marie Curie",
+    "First woman Prime Minister in the world - England",
+    "First woman Prime Minister in the world - Sirimavo Bandaranaike"
    ],
-   "answer": 0,
-   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First woman Prime Minister in the world - Sirimavo Bandaranaike is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0286",
+   "id": "gk-misc-p06-0285",
    "question": "Which city is called the City of Lights?",
    "options": [
-    "Lake Titicaca",
-    "Antarctic Desert",
     "Netherlands",
+    "Kunchikal Falls",
+    "Switzerland",
     "Paris"
    ],
    "answer": 3,
@@ -4309,13 +4294,13 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0287",
-   "question": "In which country is the Panama Canal located?",
+   "id": "gk-misc-p06-0286",
+   "question": "Which Indian state has the lowest literacy rate?",
    "options": [
-    "India",
-    "New York",
-    "Panama",
-    "Odisha"
+    "Kanchenjunga",
+    "Africa",
+    "Bihar",
+    "Venice"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -4324,88 +4309,88 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0288",
+   "id": "gk-misc-p06-0287",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which instrument measures atmospheric pressure - Metamorphic rock",
-    "Which instrument measures atmospheric pressure - Geology",
-    "Which instrument measures atmospheric pressure - Barometer",
-    "Which instrument measures atmospheric pressure - Loo"
+    "What are the pre-monsoon showers in Karnataka called - Cherry blossom showers",
+    "What are the pre-monsoon showers in Karnataka called - Lava",
+    "What are the pre-monsoon showers in Karnataka called - Metamorphic rock",
+    "What are the pre-monsoon showers in Karnataka called - Igneous rock"
    ],
-   "answer": 2,
-   "explanation": "Only Which instrument measures atmospheric pressure - Barometer is correctly matched.",
+   "answer": 0,
+   "explanation": "Only What are the pre-monsoon showers in Karnataka called - Cherry blossom showers is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0289",
+   "id": "gk-misc-p06-0288",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Graphite - Jharkhand",
+    "Kyanite - Jharkhand",
     "Chromite - Odisha",
-    "Petroleum - Assam",
-    "Rock phosphate - Rajasthan"
+    "Lead and zinc - Rajasthan",
+    "Petroleum - Maharashtra"
    ],
-   "answer": 0,
-   "explanation": "The pair Graphite - Jharkhand is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Petroleum - Maharashtra is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0290",
+   "id": "gk-misc-p06-0289",
    "question": "Who founded the Punjab National Bank?",
    "options": [
-    "White Revolution",
-    "RBI Act, 1934",
-    "Silver Revolution",
-    "Lala Lajpat Rai"
+    "Lala Lajpat Rai",
+    "Make in India",
+    "Manmohan Singh",
+    "Federal Reserve"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0291",
+   "id": "gk-misc-p06-0290",
    "question": "Choose the word most similar in meaning to Fortitude.",
    "options": [
-    "Courage",
-    "Approve",
-    "Beginner",
-    "Malicious"
+    "Peculiarity",
+    "Acquit",
+    "Harmful",
+    "Courage"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Fortitude means Courage.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0292",
+   "id": "gk-misc-p06-0291",
    "question": "Choose the word most opposite in meaning to Ample.",
    "options": [
-    "Permanent",
-    "Sincerity",
-    "Lengthy",
-    "Insufficient"
+    "Respected",
+    "Insufficient",
+    "Poor",
+    "Disloyal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The opposite of Ample is Insufficient.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0293",
+   "id": "gk-misc-p06-0292",
    "question": "What is the meaning of the idiom 'A hot potato'?",
    "options": [
-    "Spoil a plan",
-    "An absurd and unlikely story",
+    "Daydreams",
+    "Take advantage of disturbance",
     "A controversial issue",
-    "A dangerous person pretending to be harmless"
+    "Be satisfied with past achievements"
    ],
    "answer": 2,
    "explanation": "'A hot potato' means A controversial issue.",
@@ -4414,13 +4399,13 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0294",
+   "id": "gk-misc-p06-0293",
    "question": "Choose the one word substitute for: Government by a king or queen",
    "options": [
-    "Biography",
+    "Scapegoat",
     "Monarchy",
-    "Florist",
-    "Omnipresent"
+    "Pandemic",
+    "Dialogue"
    ],
    "answer": 1,
    "explanation": "Government by a king or queen — Monarchy.",
@@ -4429,12 +4414,12 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0295",
+   "id": "gk-misc-p06-0294",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Grammar",
-    "Disappoint",
-    "Embarrass",
+    "Grammer",
+    "Dissapoint",
+    "Embarass",
     "Preference"
    ],
    "answer": 3,
@@ -4444,73 +4429,73 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0296",
+   "id": "gk-misc-p06-0295",
    "question": "What is the plural of Aircraft?",
    "options": [
-    "Aircraft",
-    "Loaves",
-    "Analyses",
-    "Cities"
+    "Mosquitoes",
+    "Cacti",
+    "Children",
+    "Aircraft"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The plural of Aircraft is Aircraft.",
    "topic": "Plurals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0297",
-   "question": "The masculine form of Bride is which of the following?",
+   "id": "gk-misc-p06-0296",
+   "question": "The masculine form of Nun is which of the following?",
    "options": [
-    "Bridegroom",
-    "King",
-    "Father",
-    "Duke"
+    "Boar",
+    "Monk",
+    "Lion",
+    "Bull"
    ],
-   "answer": 0,
-   "explanation": "Bride is the feminine of Bridegroom.",
+   "answer": 1,
+   "explanation": "Nun is the feminine of Monk.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0298",
-   "question": "What is the superlative degree of Much?",
+   "id": "gk-misc-p06-0297",
+   "question": "What is the superlative degree of Noble?",
    "options": [
-    "Simplest",
-    "Most important",
-    "Most",
-    "Farthest"
+    "Tallest",
+    "Most intelligent",
+    "Fastest",
+    "Noblest"
    ],
-   "answer": 2,
-   "explanation": "Much — More — Most.",
+   "answer": 3,
+   "explanation": "Noble — Nobler — Noblest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0299",
+   "id": "gk-misc-p06-0298",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "They are looking ____ the matter. - of",
-    "They are looking ____ the matter. - from",
-    "They are looking ____ the matter. - at",
-    "They are looking ____ the matter. - into"
+    "She has been waiting ____ two hours. - of",
+    "She has been waiting ____ two hours. - with",
+    "She has been waiting ____ two hours. - from",
+    "She has been waiting ____ two hours. - for"
    ],
    "answer": 3,
-   "explanation": "Only They are looking ____ the matter. - into is correctly matched.",
+   "explanation": "Only She has been waiting ____ two hours. - for is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0300",
+   "id": "gk-misc-p06-0299",
    "question": "Which Indian city is home to the National Stock Exchange?",
    "options": [
-    "Swachh Bharat Abhiyan",
-    "Pradhan Mantri Mudra Yojana",
+    "2014",
+    "Mudra Yojana",
     "Mumbai",
-    "Cyclone Phailin"
+    "Kerala"
    ],
    "answer": 2,
    "explanation": "Recent events and schemes.",
@@ -4519,88 +4504,88 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0301",
-   "question": "Which scheme is described as: Pension for workers in the unorganised sector?",
+   "id": "gk-misc-p06-0300",
+   "question": "Which scheme is described as: Reform of school and higher education in India?",
    "options": [
-    "Atal Pension Yojana",
-    "PM Gati Shakti",
-    "Stand Up India",
-    "Golden Revolution"
+    "One Nation One Ration Card",
+    "National Education Policy 2020",
+    "Namami Gange",
+    "Ayushman Arogya Mandir"
    ],
-   "answer": 0,
-   "explanation": "Pension for workers in the unorganised sector describes Atal Pension Yojana.",
+   "answer": 1,
+   "explanation": "Reform of school and higher education in India describes National Education Policy 2020.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0302",
-   "question": "Which mission is described as: Cultural integration across states?",
+   "id": "gk-misc-p06-0301",
+   "question": "Which mission is described as: Grassroots sports development?",
    "options": [
-    "Ek Bharat Shreshtha Bharat",
-    "GSLV Mk III",
-    "Chandrayaan-1",
-    "Cartosat"
+    "SWAYAM",
+    "Khelo India",
+    "Project Elephant",
+    "MeghRaj"
    ],
-   "answer": 0,
-   "explanation": "Cultural integration across states describes Ek Bharat Shreshtha Bharat.",
+   "answer": 1,
+   "explanation": "Grassroots sports development describes Khelo India.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0303",
+   "id": "gk-misc-p06-0302",
    "question": "Keyboard is best described as which of the following?",
    "options": [
-    "Object oriented programming language",
-    "Wireless local area networking technology",
-    "Step by step method to solve a problem",
-    "Input device used for typing"
+    "Delivery of computing services over the internet",
+    "When data requested is found in cache memory",
+    "Input device used for typing",
+    "Input device that captures sound"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Keyboard — Input device used for typing.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0304",
+   "id": "gk-misc-p06-0303",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "F5 - Refresh the current window",
-    "Shift + Delete - Delete an item permanently",
-    "Ctrl + Backspace - Close the active program",
-    "Ctrl + Z - Undo the last action"
+    "Ctrl + A - Rename the selected item",
+    "Ctrl + Backspace - Delete the previous word",
+    "Delete - Send the selected item to the Recycle Bin",
+    "Ctrl + X - Cut the selected item"
    ],
-   "answer": 2,
-   "explanation": "The pair Ctrl + Backspace - Close the active program is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Ctrl + A - Rename the selected item is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0305",
+   "id": "gk-misc-p06-0304",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".txt - Microsoft Word document",
-    ".txt - Web page file",
-    ".txt - Plain text file",
-    ".txt - JavaScript file"
+    ".csv - Comma separated values file",
+    ".csv - Plain text file",
+    ".csv - Microsoft Excel workbook",
+    ".csv - Executable program file"
    ],
-   "answer": 2,
-   "explanation": "Only .txt - Plain text file is correctly matched.",
+   "answer": 0,
+   "explanation": "Only .csv - Comma separated values file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0306",
+   "id": "gk-misc-p06-0305",
    "question": "What is the full form of NPS?",
    "options": [
-    "Indo-Tibetan Border Police",
-    "Polar Satellite Launch Vehicle",
+    "Telecom Regulatory Authority of India",
+    "Common Law Admission Test",
     "National Pension System",
-    "World Wide Fund for Nature"
+    "Organisation for Economic Co-operation and Development"
    ],
    "answer": 2,
    "explanation": "NPS stands for National Pension System.",
@@ -4609,72 +4594,72 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0307",
+   "id": "gk-misc-p06-0306",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries",
-    "Kigali Amendment - Phase down of hydrofluorocarbons",
+    "International Solar Alliance - Conservation of biological diversity",
     "Minamata Convention - Control of mercury emissions",
-    "UN Decade on Ecosystem Restoration - Phasing out ozone depleting substances"
+    "Ramsar Convention - Conservation and wise use of wetlands",
+    "Basel Convention - Control of transboundary movement of hazardous waste"
    ],
-   "answer": 3,
-   "explanation": "The pair UN Decade on Ecosystem Restoration - Phasing out ozone depleting substances is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair International Solar Alliance - Conservation of biological diversity is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0308",
+   "id": "gk-misc-p06-0307",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Sulphur dioxide - Causes acid rain",
-    "Oil spills - Damage marine life and coastlines",
+    "Radioactive waste - Bioaccumulates and damages the brain",
     "Lead - Damages the nervous system",
-    "Fly ash from thermal plants - Reduces oxygen carrying capacity of blood"
+    "Carbon dioxide - Traps heat and causes global warming",
+    "Methane - Potent greenhouse gas from livestock and paddy fields"
    ],
-   "answer": 3,
-   "explanation": "The pair Fly ash from thermal plants - Reduces oxygen carrying capacity of blood is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Radioactive waste - Bioaccumulates and damages the brain is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0309",
+   "id": "gk-misc-p06-0308",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Sundarbans Biosphere Reserve - West Bengal",
-    "Chilika Lake - Tamil Nadu",
-    "Sambhar Lake - Rajasthan",
-    "Keoladeo Ghana - Rajasthan"
+    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
+    "Keoladeo Ghana - Rajasthan",
+    "Nilgiri Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
+    "Sambhar Lake - Rajasthan"
    ],
-   "answer": 1,
-   "explanation": "The pair Chilika Lake - Tamil Nadu is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Nilgiri Biosphere Reserve - Madhya Pradesh and Chhattisgarh is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0310",
+   "id": "gk-misc-p06-0309",
    "question": "What is the capital of Tajikistan?",
    "options": [
-    "Santiago",
-    "Dushanbe",
-    "Djibouti",
-    "Stockholm"
+    "Suva",
+    "New Delhi",
+    "Malabo",
+    "Dushanbe"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Tajikistan is Dushanbe.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0311",
+   "id": "gk-misc-p06-0310",
    "question": "Which element has the chemical symbol U?",
    "options": [
-    "Tellurium",
-    "Tungsten",
-    "Europium",
+    "Thorium",
+    "Tennessine",
+    "Antimony",
     "Uranium"
    ],
    "answer": 3,
@@ -4684,4437 +4669,27 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0312",
-   "question": "In which region of India is Karnataka located?",
+   "id": "gk-misc-p06-0311",
+   "question": "In which region of India is Jharkhand located?",
    "options": [
-    "North",
+    "West",
     "North-East",
     "East",
     "South"
    ],
-   "answer": 3,
-   "explanation": "Karnataka lies in the South region.",
+   "answer": 2,
+   "explanation": "Jharkhand lies in the East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0313",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian Railway line started between - C. Rajagopalachari",
-    "First Indian Railway line started between - Tenzing Norgay",
-    "First Indian Railway line started between - Bombay and Thane",
-    "First Indian Railway line started between - Pokhran"
-   ],
-   "answer": 2,
-   "explanation": "Only First Indian Railway line started between - Bombay and Thane is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0314",
-   "question": "Which of the following dances is associated with Karnataka?",
-   "options": [
-    "Bhangra",
-    "Yakshagana",
-    "Bihu",
-    "Kuchipudi"
-   ],
-   "answer": 1,
-   "explanation": "Yakshagana is associated with Karnataka.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0315",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Karam - Tamil Nadu",
-    "Karam - Assam",
-    "Karam - Rajasthan",
-    "Karam - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Karam - Jharkhand is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0316",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Betwa - Chamba",
-    "Betwa - Sihawa",
-    "Betwa - Vindhya Range",
-    "Betwa - Ambutirtha"
-   ],
-   "answer": 2,
-   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0317",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Hirakud Dam - Mahanadi",
-    "Mettur Dam - Kaveri",
-    "Maithon Dam - Barakar",
-    "Panchet Dam - Narmada"
-   ],
-   "answer": 3,
-   "explanation": "The pair Panchet Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0318",
-   "question": "Dudhwa National Park is located in which state?",
-   "options": [
-    "Madhya Pradesh",
-    "Assam",
-    "Meghalaya",
-    "Uttar Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Dudhwa National Park is located in Uttar Pradesh.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0319",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Mana Pass - Jammu and Kashmir",
-    "Mana Pass - Maharashtra",
-    "Mana Pass - Uttarakhand",
-    "Mana Pass - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0320",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Radioactivity - Coulomb",
-    "Radioactivity - Watt",
-    "Radioactivity - Becquerel",
-    "Radioactivity - Lux"
-   ],
-   "answer": 2,
-   "explanation": "Only Radioactivity - Becquerel is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0321",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Hygroscope - Small electric currents",
-    "Hygroscope - Rotational speed",
-    "Hygroscope - Curvature of surfaces",
-    "Hygroscope - Humidity"
-   ],
-   "answer": 3,
-   "explanation": "Only Hygroscope - Humidity is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0322",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Brain - Controls blood sugar",
-    "Brain - Refraction of light in the eye",
-    "Brain - Secretion of insulin",
-    "Brain - Control centre of the body"
-   ],
-   "answer": 3,
-   "explanation": "Only Brain - Control centre of the body is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0323",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin K - Anaemia",
-    "Vitamin K - Xerophthalmia",
-    "Vitamin K - Dermatitis",
-    "Vitamin K - Excessive bleeding"
-   ],
-   "answer": 3,
-   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0324",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Cholera - Neisseria meningitidis bacteria",
-    "Cholera - Mumps virus",
-    "Cholera - Corynebacterium diphtheriae bacteria",
-    "Cholera - Vibrio cholerae bacteria"
-   ],
-   "answer": 3,
-   "explanation": "Only Cholera - Vibrio cholerae bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0325",
-   "question": "Watson and Crick is associated with which of the following?",
-   "options": [
-    "Air conditioner",
-    "DNA double helix structure",
-    "World Wide Web",
-    "Refrigerator"
-   ],
-   "answer": 1,
-   "explanation": "Watson and Crick is associated with DNA double helix structure.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0326",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Vinegar - Calcium carbonate (CaCO3)",
-    "Vinegar - Sodium sulphate (Na2SO4)",
-    "Vinegar - Ethanol (C2H5OH)",
-    "Vinegar - Acetic acid (CH3COOH)"
-   ],
-   "answer": 3,
-   "explanation": "Only Vinegar - Acetic acid (CH3COOH) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0327",
-   "question": "Acoustics is the study of which of the following?",
-   "options": [
-    "Fossils",
-    "Sound",
-    "Heart",
-    "Classification of organisms"
-   ],
-   "answer": 1,
-   "explanation": "Acoustics is the study of Sound.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0328",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Earth - Largest moon of Saturn",
-    "Earth - Natural satellite of Earth",
-    "Earth - Only planet known to support life",
-    "Earth - Comet visible from Earth every ~76 years"
-   ],
-   "answer": 2,
-   "explanation": "Only Earth - Only planet known to support life is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0329",
-   "question": "Which scientist is associated with Bose-Einstein statistics?",
-   "options": [
-    "Georg Ohm",
-    "S. N. Bose",
-    "Guglielmo Marconi",
-    "Lord Kelvin"
-   ],
-   "answer": 1,
-   "explanation": "Bose-Einstein statistics is associated with S. N. Bose.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0330",
-   "question": "Which of the following events took place in 1943?",
-   "options": [
-    "Pokhran-I nuclear test (Smiling Buddha)",
-    "First meeting of the Constituent Assembly",
-    "First War of Indian Independence (Revolt of 1857)",
-    "Formation of the Azad Hind Fauj (INA)"
-   ],
-   "answer": 3,
-   "explanation": "Formation of the Azad Hind Fauj (INA) took place in 1943.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0331",
-   "question": "Which of the following events took place in 2011?",
-   "options": [
-    "Cuban Revolution",
-    "Assassination of Abraham Lincoln",
-    "Beginning of the Arab Spring",
-    "Atomic bombing of Hiroshima and Nagasaki"
-   ],
-   "answer": 2,
-   "explanation": "Beginning of the Arab Spring took place in 2011.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0332",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Ahom Kingdom - Shivaji",
-    "Slave Dynasty of Delhi - Qutb-ud-din Aibak",
-    "Chola Dynasty (imperial phase) - Rajaraja Chola I",
-    "Sayyid Dynasty - Khizr Khan"
-   ],
-   "answer": 0,
-   "explanation": "The pair Ahom Kingdom - Shivaji is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0333",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Alauddin Khilji - Founded the Maratha empire and was crowned in 1674",
-    "Alauddin Khilji - Built the Taj Mahal",
-    "Alauddin Khilji - Market control policies and Siri fort",
-    "Alauddin Khilji - Last Sultan of Delhi, defeated at Panipat in 1526"
-   ],
-   "answer": 2,
-   "explanation": "Only Alauddin Khilji - Market control policies and Siri fort is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0334",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Gopal Krishna Gokhale - Leader of the 1974-77 movement",
-    "Gopal Krishna Gokhale - Political mentor of Mahatma Gandhi",
-    "Gopal Krishna Gokhale - Leader of the Revolt at Kanpur",
-    "Gopal Krishna Gokhale - Revolutionary executed with Bhagat Singh"
-   ],
-   "answer": 1,
-   "explanation": "Only Gopal Krishna Gokhale - Political mentor of Mahatma Gandhi is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0335",
-   "question": "Article 21 of the Constitution deals with which of the following?",
-   "options": [
-    "Protection of life and personal liberty",
-    "Abolition of titles",
-    "The Union and its territory",
-    "Right to Equality"
-   ],
-   "answer": 0,
-   "explanation": "Article 21 deals with Protection of life and personal liberty.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0336",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Date of adoption of the Constitution - Habeas Corpus",
-    "Date of adoption of the Constitution - Quo Warranto",
-    "Date of adoption of the Constitution - 26 November 1949",
-    "Date of adoption of the Constitution - 35 years"
-   ],
-   "answer": 2,
-   "explanation": "Only Date of adoption of the Constitution - 26 November 1949 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0337",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Municipality - Watches over vigilance in government",
-    "Municipality - Recommends distribution of taxes between the Centre and States",
-    "Municipality - Local self-government in urban areas",
-    "Municipality - House of the People"
-   ],
-   "answer": 2,
-   "explanation": "Only Municipality - Local self-government in urban areas is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0338",
-   "question": "On which date is Engineers' Day (India) observed?",
-   "options": [
-    "15 September",
-    "22 April",
-    "8 March",
-    "21 May"
-   ],
-   "answer": 0,
-   "explanation": "Engineers' Day (India) is observed on 15 September.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0339",
-   "question": "Which of the following organisations has its headquarters at Brussels?",
-   "options": [
-    "FIFA",
-    "International Maritime Organization",
-    "NATO",
-    "Interpol"
-   ],
-   "answer": 2,
-   "explanation": "NATO is headquartered at Brussels.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0340",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Netball - 7",
-    "Kho Kho - 9",
-    "Football - 5",
-    "Badminton (doubles) - 2"
-   ],
-   "answer": 2,
-   "explanation": "The pair Football - 5 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0341",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Santosh Trophy - Golf",
-    "Santosh Trophy - Hockey",
-    "Santosh Trophy - Football",
-    "Santosh Trophy - Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Only Santosh Trophy - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0342",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Kirti Chakra - Second highest peacetime gallantry award of India",
-    "Kirti Chakra - Indian literary award",
-    "Kirti Chakra - Second highest military decoration of India",
-    "Kirti Chakra - British award for fiction"
-   ],
-   "answer": 0,
-   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0343",
-   "question": "Which of the following books was written by Kautilya?",
-   "options": [
-    "The Republic",
-    "The Jungle Book",
-    "Arthashastra",
-    "Oliver Twist"
-   ],
-   "answer": 2,
-   "explanation": "Arthashastra was written by Kautilya.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0344",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First Indian woman to win an Olympic medal - Rabindranath Tagore",
-    "First Indian woman to win an Olympic medal - Neil Armstrong",
-    "First Indian woman to win an Olympic medal - Karnam Malleswari",
-    "First Indian woman to win an Olympic medal - Abhinav Bindra"
-   ],
-   "answer": 2,
-   "explanation": "Only First Indian woman to win an Olympic medal - Karnam Malleswari is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0345",
-   "question": "Which country is known as the Land of Windmills?",
-   "options": [
-    "Sundarbans",
-    "Jammu and Kashmir",
-    "Netherlands",
-    "Nagpur"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0346",
-   "question": "Which continent has the largest population?",
-   "options": [
-    "Brazil",
-    "Asia",
-    "Strait of Malacca",
-    "China"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0347",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which instrument measures atmospheric pressure - Mawsynram",
-    "Which instrument measures atmospheric pressure - Troposphere",
-    "Which instrument measures atmospheric pressure - Barometer",
-    "Which instrument measures atmospheric pressure - Eye"
-   ],
-   "answer": 2,
-   "explanation": "Only Which instrument measures atmospheric pressure - Barometer is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0348",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Sillimanite - Maharashtra",
-    "Kyanite - Jharkhand",
-    "Uranium - Odisha",
-    "Bauxite - Odisha"
-   ],
-   "answer": 2,
-   "explanation": "The pair Uranium - Odisha is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0349",
-   "question": "What is a tax whose rate rises with income called?",
-   "options": [
-    "Sensex",
-    "Progressive tax",
-    "Deposit insurance",
-    "Life Insurance Corporation of India"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0350",
-   "question": "Choose the word most similar in meaning to Contempt.",
-   "options": [
-    "Scorn",
-    "Wasteful",
-    "Unavoidable",
-    "Opinionated"
-   ],
-   "answer": 0,
-   "explanation": "Contempt means Scorn.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0351",
-   "question": "Choose the word most opposite in meaning to Recalcitrant.",
-   "options": [
-    "Impossible",
-    "Clear",
-    "Obedient",
-    "Scanty"
-   ],
-   "answer": 2,
-   "explanation": "The opposite of Recalcitrant is Obedient.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0352",
-   "question": "What is the meaning of the idiom 'Catch red-handed'?",
-   "options": [
-    "Thirteen",
-    "To lament what cannot be undone",
-    "Catch in the act of doing wrong",
-    "An unexpected winner"
-   ],
-   "answer": 2,
-   "explanation": "'Catch red-handed' means Catch in the act of doing wrong.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0353",
-   "question": "Choose the one word substitute for: One who studies rocks",
-   "options": [
-    "Democracy",
-    "Disinfectant",
-    "Insolvent",
-    "Geologist"
-   ],
-   "answer": 3,
-   "explanation": "One who studies rocks — Geologist.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0354",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Receive",
-    "Attendance",
-    "Proceed",
-    "Grateful"
-   ],
-   "answer": 0,
-   "explanation": "The correct spelling is Receive.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0355",
-   "question": "What is the plural of Louse?",
-   "options": [
-    "Lice",
-    "Children",
-    "Studios",
-    "Fungi"
-   ],
-   "answer": 0,
-   "explanation": "The plural of Louse is Lice.",
-   "topic": "Plurals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0356",
-   "question": "The masculine form of Sow is which of the following?",
-   "options": [
-    "Boy",
-    "Boar",
-    "Author",
-    "Wizard"
-   ],
-   "answer": 1,
-   "explanation": "Sow is the feminine of Boar.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0357",
-   "question": "What is the superlative degree of Low?",
-   "options": [
-    "Kindest",
-    "Lowest",
-    "Cleverest",
-    "Bravest"
-   ],
-   "answer": 1,
-   "explanation": "Low — Lower — Lowest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0358",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "They are looking ____ the matter. - since",
-    "They are looking ____ the matter. - at",
-    "They are looking ____ the matter. - into",
-    "They are looking ____ the matter. - with"
-   ],
-   "answer": 2,
-   "explanation": "Only They are looking ____ the matter. - into is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0359",
-   "question": "Which Indian port is the largest container port in the country?",
-   "options": [
-    "Production Linked Incentive Scheme",
-    "Naatu Naatu from RRR",
-    "Rohit Sharma",
-    "Jawaharlal Nehru Port"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0360",
-   "question": "Which scheme is described as: Incentives to boost manufacturing across sectors?",
-   "options": [
-    "Smart Cities Mission",
-    "Production Linked Incentive Scheme",
-    "Pradhan Mantri Gram Sadak Yojana",
-    "Golden Revolution"
-   ],
-   "answer": 1,
-   "explanation": "Incentives to boost manufacturing across sectors describes Production Linked Incentive Scheme.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0361",
-   "question": "Which mission is described as: Electric vehicle promotion?",
-   "options": [
-    "Chandrayaan-3",
-    "Faster Adoption and Manufacturing of Electric Vehicles",
-    "BharatNet",
-    "Project Tiger"
-   ],
-   "answer": 1,
-   "explanation": "Electric vehicle promotion describes Faster Adoption and Manufacturing of Electric Vehicles.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0362",
-   "question": "Microphone is best described as which of the following?",
-   "options": [
-    "Universal character encoding standard",
-    "Output device that prints large technical drawings",
-    "Object oriented programming language",
-    "Input device that captures sound"
-   ],
-   "answer": 3,
-   "explanation": "Microphone — Input device that captures sound.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0363",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Ctrl + W - Close the current window",
-    "F5 - Refresh the current window",
-    "Ctrl + V - Paste the clipboard content",
-    "Ctrl + S - Delete the previous word"
-   ],
-   "answer": 3,
-   "explanation": "The pair Ctrl + S - Delete the previous word is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0364",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".txt - Web page file",
-    ".txt - Plain text file",
-    ".txt - Microsoft Word document",
-    ".txt - Microsoft Excel workbook"
-   ],
-   "answer": 1,
-   "explanation": "Only .txt - Plain text file is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0365",
-   "question": "What is the full form of PFRDA?",
-   "options": [
-    "National Institution for Transforming India",
-    "Food Corporation of India",
-    "Pension Fund Regulatory and Development Authority",
-    "Regional Rural Bank"
-   ],
-   "answer": 2,
-   "explanation": "PFRDA stands for Pension Fund Regulatory and Development Authority.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0366",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Sustainable Development Goals - Control of international trade in endangered species",
-    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius",
-    "Sendai Framework - Disaster risk reduction",
-    "Stockholm Convention - Elimination of persistent organic pollutants"
-   ],
-   "answer": 0,
-   "explanation": "The pair Sustainable Development Goals - Control of international trade in endangered species is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0367",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Electronic waste - Causes skin lesions and cancer in groundwater",
-    "Nitrogen oxides - Cause acid rain and smog",
-    "Noise above 85 decibels - Causes hearing loss",
-    "Chlorofluorocarbons - Destroy the ozone layer"
-   ],
-   "answer": 0,
-   "explanation": "The pair Electronic waste - Causes skin lesions and cancer in groundwater is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0368",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Cold Desert Biosphere Reserve - Himachal Pradesh",
-    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
-    "Great Nicobar Biosphere Reserve - Sikkim",
-    "Gulf of Mannar Biosphere Reserve - Tamil Nadu"
-   ],
-   "answer": 2,
-   "explanation": "The pair Great Nicobar Biosphere Reserve - Sikkim is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0369",
-   "question": "What is the capital of Slovenia?",
-   "options": [
-    "Nassau",
-    "Mexico City",
-    "Yerevan",
-    "Ljubljana"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Slovenia is Ljubljana.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0370",
-   "question": "Which element has the chemical symbol Lu?",
-   "options": [
-    "Beryllium",
-    "Lutetium",
-    "Hydrogen",
-    "Titanium"
-   ],
-   "answer": 1,
-   "explanation": "Lu is the symbol of Lutetium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0371",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Gujarat - Gandhinagar",
-    "Gujarat - Bhopal",
-    "Gujarat - Chandigarh",
-    "Gujarat - Aizawl"
-   ],
-   "answer": 0,
-   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0372",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian to travel to space - Rakesh Sharma",
-    "First Indian to travel to space - Bombay and Thane",
-    "First Indian to travel to space - Karnam Malleswari",
-    "First Indian to travel to space - Sucheta Kripalani"
-   ],
-   "answer": 0,
-   "explanation": "Only First Indian to travel to space - Rakesh Sharma is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0373",
-   "question": "Which of the following dances is associated with Maharashtra?",
-   "options": [
-    "Lavani",
-    "Kathakali",
-    "Pulikali",
-    "Tamasha"
-   ],
-   "answer": 3,
-   "explanation": "Tamasha is associated with Maharashtra.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0374",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Dree Festival - Arunachal Pradesh",
-    "Dree Festival - Maharashtra",
-    "Dree Festival - Odisha",
-    "Dree Festival - Kerala"
-   ],
-   "answer": 0,
-   "explanation": "Only Dree Festival - Arunachal Pradesh is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0375",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Narmada - Amarkantak",
-    "Narmada - Vindhya Range",
-    "Narmada - Mapchachungo",
-    "Narmada - Janapav Hill"
-   ],
-   "answer": 0,
-   "explanation": "Only Narmada - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0376",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Omkareshwar Dam - Narmada",
-    "Srisailam Dam - Krishna",
-    "Idukki Dam - Periyar",
-    "Polavaram Dam - Krishna"
-   ],
-   "answer": 3,
-   "explanation": "The pair Polavaram Dam - Krishna is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0377",
-   "question": "Sunderbans Tiger Reserve is located in which state?",
-   "options": [
-    "Maharashtra",
-    "Madhya Pradesh",
-    "Chhattisgarh",
-    "West Bengal"
-   ],
-   "answer": 3,
-   "explanation": "Sunderbans Tiger Reserve is located in West Bengal.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0378",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Araku Valley Pass - Ladakh",
-    "Araku Valley Pass - Himachal Pradesh",
-    "Araku Valley Pass - Andhra Pradesh",
-    "Araku Valley Pass - Arunachal Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0379",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Force - Newton",
-    "Force - Becquerel",
-    "Force - Weber",
-    "Force - Henry"
-   ],
-   "answer": 0,
-   "explanation": "Only Force - Newton is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0380",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Viscometer - Speed of a vehicle",
-    "Viscometer - One form of energy into another",
-    "Viscometer - Plant growth",
-    "Viscometer - Viscosity of liquids"
-   ],
-   "answer": 3,
-   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0381",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Pituitary gland - Body immunity",
-    "Pituitary gland - Master gland of the body",
-    "Pituitary gland - Transport of oxygen",
-    "Pituitary gland - Refraction of light in the eye"
-   ],
-   "answer": 1,
-   "explanation": "Only Pituitary gland - Master gland of the body is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0382",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Calcium - Excessive bleeding",
-    "Calcium - Pellagra",
-    "Calcium - Delayed blood clotting",
-    "Calcium - Osteoporosis"
-   ],
-   "answer": 3,
-   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0383",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Anthrax - Fungi",
-    "Anthrax - Bacillus anthracis bacteria",
-    "Anthrax - Wuchereria bancrofti",
-    "Anthrax - Mumps virus"
-   ],
-   "answer": 1,
-   "explanation": "Only Anthrax - Bacillus anthracis bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0384",
-   "question": "Max Planck is associated with which of the following?",
-   "options": [
-    "Theory of relativity",
-    "Quantum theory",
-    "Electromagnetic induction",
-    "Evolution by natural selection"
-   ],
-   "answer": 1,
-   "explanation": "Max Planck is associated with Quantum theory.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0385",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Oil of vitriol - Magnesium sulphate (MgSO4.7H2O)",
-    "Oil of vitriol - Hydrochloric acid (HCl)",
-    "Oil of vitriol - Sodium tetraborate (Na2B4O7.10H2O)",
-    "Oil of vitriol - Sulphuric acid (H2SO4)"
-   ],
-   "answer": 3,
-   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0386",
-   "question": "Radiology is the study of which of the following?",
-   "options": [
-    "Physics of celestial objects",
-    "Radiant energy in medicine",
-    "Solid Earth and its rocks",
-    "Weather and atmosphere"
-   ],
-   "answer": 1,
-   "explanation": "Radiology is the study of Radiant energy in medicine.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0387",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Titan - Cloud of gas and dust in space",
-    "Titan - Position from the Sun",
-    "Titan - Explosive death of a massive star",
-    "Titan - Largest moon of Saturn"
-   ],
-   "answer": 3,
-   "explanation": "Only Titan - Largest moon of Saturn is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0388",
-   "question": "Which scientist is associated with Synthesis of nucleic acids?",
-   "options": [
-    "Max Planck",
-    "Hargobind Khorana",
-    "Niels Bohr",
-    "Ernest Rutherford"
-   ],
-   "answer": 1,
-   "explanation": "Synthesis of nucleic acids is associated with Hargobind Khorana.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0389",
-   "question": "Which of the following events took place in 1920?",
-   "options": [
-    "National Emergency declared in India",
-    "Indira Gandhi became Prime Minister",
-    "Launch of the Non-Cooperation Movement",
-    "Kargil War"
-   ],
-   "answer": 2,
-   "explanation": "Launch of the Non-Cooperation Movement took place in 1920.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0390",
-   "question": "Which of the following events took place in 1957?",
-   "options": [
-    "Assassination of John F. Kennedy",
-    "Treaty of Rome establishing the EEC",
-    "Signing of the Magna Carta",
-    "Universal Declaration of Human Rights adopted"
-   ],
-   "answer": 1,
-   "explanation": "Treaty of Rome establishing the EEC took place in 1957.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0391",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Satavahana Dynasty - Bahlul Lodi",
-    "Pallava Dynasty - Simhavarman",
-    "Sayyid Dynasty - Khizr Khan",
-    "Lodi Dynasty - Bahlul Lodi"
-   ],
-   "answer": 0,
-   "explanation": "The pair Satavahana Dynasty - Bahlul Lodi is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0392",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada",
-    "Krishnadevaraya - Market control policies and Siri fort",
-    "Krishnadevaraya - Rani of Jhansi in the Revolt of 1857",
-    "Krishnadevaraya - Introduced the Grand Trunk Road and the Rupiya"
-   ],
-   "answer": 0,
-   "explanation": "Only Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0393",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Sardar Vallabhbhai Patel - First Prime Minister of India",
-    "Sardar Vallabhbhai Patel - Iron Man of India",
-    "Sardar Vallabhbhai Patel - Leader of the Revolt at Kanpur",
-    "Sardar Vallabhbhai Patel - Founder of the Home Rule League with Tilak"
-   ],
-   "answer": 1,
-   "explanation": "Only Sardar Vallabhbhai Patel - Iron Man of India is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0394",
-   "question": "Article 18 of the Constitution deals with which of the following?",
-   "options": [
-    "Abolition of titles",
-    "Official language",
-    "Emergency due to war or external aggression",
-    "Panchayats"
-   ],
-   "answer": 0,
-   "explanation": "Article 18 deals with Abolition of titles.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0395",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Maximum strength of the Rajya Sabha - 2019",
-    "Maximum strength of the Rajya Sabha - United States of America",
-    "Maximum strength of the Rajya Sabha - 12",
-    "Maximum strength of the Rajya Sabha - 250 members"
-   ],
-   "answer": 3,
-   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0396",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General - Audits government accounts",
-    "Comptroller and Auditor General - Local self-government in urban areas",
-    "Comptroller and Auditor General - Head of the State Government",
-    "Comptroller and Auditor General - Local self-government at the village level"
-   ],
-   "answer": 0,
-   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0397",
-   "question": "On which date is National Voters' Day (India) observed?",
-   "options": [
-    "19 November",
-    "22 March",
-    "26 July",
-    "25 January"
-   ],
-   "answer": 3,
-   "explanation": "National Voters' Day (India) is observed on 25 January.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0398",
-   "question": "Which of the following organisations has its headquarters at Montreal?",
-   "options": [
-    "South Asian University",
-    "World Anti-Doping Agency",
-    "Shanghai Cooperation Organisation",
-    "Commonwealth of Nations"
-   ],
-   "answer": 1,
-   "explanation": "World Anti-Doping Agency is headquartered at Montreal.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0399",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Football - 11",
-    "Kho Kho - 9",
-    "Hockey - 11",
-    "Kabaddi - 6"
-   ],
-   "answer": 3,
-   "explanation": "The pair Kabaddi - 6 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0400",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Indian Premier League - Badminton",
-    "Indian Premier League - Hockey",
-    "Indian Premier League - Cricket",
-    "Indian Premier League - Football"
-   ],
-   "answer": 2,
-   "explanation": "Only Indian Premier League - Cricket is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0401",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Bharat Ratna - Highest civilian award of India",
-    "Bharat Ratna - Fourth highest civilian award of India",
-    "Bharat Ratna - Third highest peacetime gallantry award of India",
-    "Bharat Ratna - Third highest military decoration of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0402",
-   "question": "Which of the following books was written by Helen Keller?",
-   "options": [
-    "Gitanjali",
-    "Unbreakable",
-    "The Story of My Life",
-    "The Interpretation of Dreams"
-   ],
-   "answer": 2,
-   "explanation": "The Story of My Life was written by Helen Keller.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0403",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to win a Nobel Prize - Marie Curie",
-    "First woman to win a Nobel Prize - Roald Amundsen",
-    "First woman to win a Nobel Prize - Amelia Earhart",
-    "First woman to win a Nobel Prize - Trygve Lie"
-   ],
-   "answer": 0,
-   "explanation": "Only First woman to win a Nobel Prize - Marie Curie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0404",
-   "question": "Which is the lowest point on land?",
-   "options": [
-    "Punjab",
-    "Sundarbans",
-    "Asia",
-    "Dead Sea"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0405",
-   "question": "Which Indian city is called the Gateway of India?",
-   "options": [
-    "Pune",
-    "Mumbai",
-    "La Paz",
-    "Indira Point"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0406",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the local storm of West Bengal in summer called - Coromandel Coast",
-    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)",
-    "What is the local storm of West Bengal in summer called - Barometer",
-    "What is the local storm of West Bengal in summer called - October to November"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0407",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Chromite - Odisha",
-    "Limestone - Madhya Pradesh",
-    "Natural gas - Jharkhand",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 2,
-   "explanation": "The pair Natural gas - Jharkhand is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0408",
-   "question": "What is the fiscal deficit minus interest payments called?",
-   "options": [
-    "Primary deficit",
-    "Central Board of Direct Taxes",
-    "SIDBI",
-    "Pradhan Mantri Jan Dhan Yojana"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0409",
-   "question": "Choose the word most similar in meaning to Extol.",
-   "options": [
-    "Reveal",
-    "Unfriendly",
-    "Praise",
-    "Travelling"
-   ],
-   "answer": 2,
-   "explanation": "Extol means Praise.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0410",
-   "question": "Choose the word most opposite in meaning to Proficient.",
-   "options": [
-    "Hopeful",
-    "Solution",
-    "Neglect",
-    "Incompetent"
-   ],
-   "answer": 3,
-   "explanation": "The opposite of Proficient is Incompetent.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0411",
-   "question": "What is the meaning of the idiom 'A slap on the wrist'?",
-   "options": [
-    "Begin a conversation",
-    "To ignore",
-    "A mild punishment",
-    "To discuss private matters openly"
-   ],
-   "answer": 2,
-   "explanation": "'A slap on the wrist' means A mild punishment.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0412",
-   "question": "Choose the one word substitute for: Something that cannot be eaten",
-   "options": [
-    "Theocracy",
-    "Dystopia",
-    "Inedible",
-    "Mobocracy"
-   ],
-   "answer": 2,
-   "explanation": "Something that cannot be eaten — Inedible.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0413",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Competent",
-    "Advantageous",
-    "Correspondence",
-    "Mathematics"
-   ],
-   "answer": 2,
-   "explanation": "The correct spelling is Correspondence.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0414",
-   "question": "What is the plural of Loaf?",
-   "options": [
-    "Volcanoes",
-    "Thieves",
-    "Media",
-    "Loaves"
-   ],
-   "answer": 3,
-   "explanation": "The plural of Loaf is Loaves.",
-   "topic": "Plurals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0415",
-   "question": "The masculine form of Grandmother is which of the following?",
-   "options": [
-    "Baron",
-    "King",
-    "Manager",
-    "Grandfather"
-   ],
-   "answer": 3,
-   "explanation": "Grandmother is the feminine of Grandfather.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0416",
-   "question": "What is the superlative degree of Short?",
-   "options": [
-    "Best",
-    "Shortest",
-    "Most",
-    "Farthest"
-   ],
-   "answer": 1,
-   "explanation": "Short — Shorter — Shortest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0417",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "I prefer coffee ____ tea. - on",
-    "I prefer coffee ____ tea. - since",
-    "I prefer coffee ____ tea. - to",
-    "I prefer coffee ____ tea. - for"
-   ],
-   "answer": 2,
-   "explanation": "Only I prefer coffee ____ tea. - to is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0418",
-   "question": "Where is the Satish Dhawan Space Centre located?",
-   "options": [
-    "Shiv Shakti Point",
-    "Jawaharlal Nehru Port",
-    "Sriharikota",
-    "Uttar Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0419",
-   "question": "Which scheme is described as: Digital health ecosystem for India?",
-   "options": [
-    "National Digital Health Mission",
-    "Pradhan Mantri Matru Vandana Yojana",
-    "India Semiconductor Mission",
-    "Pradhan Mantri Kisan Samman Nidhi"
-   ],
-   "answer": 0,
-   "explanation": "Digital health ecosystem for India describes National Digital Health Mission.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0420",
-   "question": "Which mission is described as: Regional satellite navigation system?",
-   "options": [
-    "INSAT",
-    "GSLV Mk III",
-    "National Electric Mobility Mission",
-    "NavIC"
-   ],
-   "answer": 3,
-   "explanation": "Regional satellite navigation system describes NavIC.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0421",
-   "question": "FTP is best described as which of the following?",
-   "options": [
-    "Protocol for sending email",
-    "Non-volatile memory that holds firmware",
-    "Protocol for transferring files",
-    "Process of starting a computer"
-   ],
-   "answer": 2,
-   "explanation": "FTP — Protocol for transferring files.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0422",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Ctrl + N - Open a new window or document",
-    "Ctrl + C - Capture the screen",
-    "Ctrl + P - Print the current document",
-    "Ctrl + Backspace - Delete the previous word"
-   ],
-   "answer": 1,
-   "explanation": "The pair Ctrl + C - Capture the screen is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0423",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".svg - Scalable vector graphics file",
-    ".svg - Audio file",
-    ".svg - Plain text file",
-    ".svg - Comma separated values file"
-   ],
-   "answer": 0,
-   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0424",
-   "question": "What is the full form of IB?",
-   "options": [
-    "Pradhan Mantri Jan Arogya Yojana",
-    "Intelligence Bureau",
-    "World Wide Fund for Nature",
-    "Federation Internationale de Football Association"
-   ],
-   "answer": 1,
-   "explanation": "IB stands for Intelligence Bureau.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0425",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "International Solar Alliance - Control of mercury emissions",
-    "Global Tiger Initiative - Conservation of wild tigers",
-    "Stockholm Convention - Elimination of persistent organic pollutants",
-    "Minamata Convention - Control of mercury emissions"
-   ],
-   "answer": 0,
-   "explanation": "The pair International Solar Alliance - Control of mercury emissions is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0426",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Radioactive waste - Damages the nervous system",
-    "Thermal discharge from power plants - Raises water temperature and harms aquatic life",
-    "Chlorofluorocarbons - Destroy the ozone layer",
-    "Lead - Damages the nervous system"
-   ],
-   "answer": 0,
-   "explanation": "The pair Radioactive waste - Damages the nervous system is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0427",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Deepor Beel - Himachal Pradesh",
-    "Keoladeo Ghana - Rajasthan",
-    "Sambhar Lake - Rajasthan",
-    "Pachmarhi Biosphere Reserve - Madhya Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Deepor Beel - Himachal Pradesh is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0428",
-   "question": "What is the capital of Colombia?",
-   "options": [
-    "Bogota",
-    "Andorra la Vella",
-    "Kyiv",
-    "Belgrade"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Colombia is Bogota.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0429",
-   "question": "Which element has the chemical symbol Pm?",
-   "options": [
-    "Promethium",
-    "Bromine",
-    "Dysprosium",
-    "Thorium"
-   ],
-   "answer": 0,
-   "explanation": "Pm is the symbol of Promethium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0430",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Gujarat - Shillong",
-    "Gujarat - Gangtok",
-    "Gujarat - Gandhinagar",
-    "Gujarat - Imphal"
-   ],
-   "answer": 2,
-   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0431",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian to travel to space - Sushmita Sen",
-    "First Indian to travel to space - Pratibha Patil",
-    "First Indian to travel to space - G. V. Mavalankar",
-    "First Indian to travel to space - Rakesh Sharma"
-   ],
-   "answer": 3,
-   "explanation": "Only First Indian to travel to space - Rakesh Sharma is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0432",
-   "question": "Which of the following dances is associated with Gujarat?",
-   "options": [
-    "Chang Lo",
-    "Bhavai",
-    "Bhortal",
-    "Padayani Dance"
-   ],
-   "answer": 1,
-   "explanation": "Bhavai is associated with Gujarat.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0433",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Dree Festival - Manipur",
-    "Dree Festival - Tamil Nadu",
-    "Dree Festival - Arunachal Pradesh",
-    "Dree Festival - Karnataka"
-   ],
-   "answer": 2,
-   "explanation": "Only Dree Festival - Arunachal Pradesh is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0434",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Narmada - Nepal Himalayas",
-    "Narmada - Rakas Lake",
-    "Narmada - Verinag",
-    "Narmada - Amarkantak"
-   ],
-   "answer": 3,
-   "explanation": "Only Narmada - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0435",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Srisailam Dam - Krishna",
-    "Idukki Dam - Bhavani",
-    "Sardar Sarovar Dam - Narmada",
-    "Bhakra Nangal Dam - Sutlej"
-   ],
-   "answer": 1,
-   "explanation": "The pair Idukki Dam - Bhavani is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0436",
-   "question": "Bandhavgarh Tiger Reserve is located in which state?",
-   "options": [
-    "Haryana",
-    "Meghalaya",
-    "Arunachal Pradesh",
-    "Madhya Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Bandhavgarh Tiger Reserve is located in Madhya Pradesh.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0437",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Araku Valley Pass - Kerala",
-    "Araku Valley Pass - Himachal Pradesh",
-    "Araku Valley Pass - Andhra Pradesh",
-    "Araku Valley Pass - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0438",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Force - Reciprocal metre",
-    "Force - Kelvin",
-    "Force - Ohm",
-    "Force - Newton"
-   ],
-   "answer": 3,
-   "explanation": "Only Force - Newton is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0439",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Viscometer - Heat change in reactions",
-    "Viscometer - Viscosity of liquids",
-    "Viscometer - Depth of the sea",
-    "Viscometer - Ionising radiation"
-   ],
-   "answer": 1,
-   "explanation": "Only Viscometer - Viscosity of liquids is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0440",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Pituitary gland - Formation of blood cells",
-    "Pituitary gland - Absorption of water",
-    "Pituitary gland - Transport of oxygen",
-    "Pituitary gland - Master gland of the body"
-   ],
-   "answer": 3,
-   "explanation": "Only Pituitary gland - Master gland of the body is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0441",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Calcium - Ariboflavinosis",
-    "Calcium - Anaemia",
-    "Calcium - Tooth decay",
-    "Calcium - Osteoporosis"
-   ],
-   "answer": 3,
-   "explanation": "Only Calcium - Osteoporosis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0442",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Anthrax - Bordetella pertussis bacteria",
-    "Anthrax - Clostridium tetani bacteria",
-    "Anthrax - Wuchereria bancrofti",
-    "Anthrax - Bacillus anthracis bacteria"
-   ],
-   "answer": 3,
-   "explanation": "Only Anthrax - Bacillus anthracis bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0443",
-   "question": "Edward Jenner is associated with which of the following?",
-   "options": [
-    "Steam engine",
-    "Antiseptic surgery",
-    "Vaccination against smallpox",
-    "Jet engine"
-   ],
-   "answer": 2,
-   "explanation": "Edward Jenner is associated with Vaccination against smallpox.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0444",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Oil of vitriol - Acetylsalicylic acid",
-    "Oil of vitriol - Sulphuric acid (H2SO4)",
-    "Oil of vitriol - Potassium nitrate (KNO3)",
-    "Oil of vitriol - Magnesium oxide (MgO)"
-   ],
-   "answer": 1,
-   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0445",
-   "question": "Ecology is the study of which of the following?",
-   "options": [
-    "Structure of the body",
-    "Heat and energy transfer",
-    "Organisms and their environment",
-    "Garden cultivation"
-   ],
-   "answer": 2,
-   "explanation": "Ecology is the study of Organisms and their environment.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0446",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Titan - Largest moon of Saturn",
-    "Titan - Largest moon in the Solar System",
-    "Titan - Great Red Spot",
-    "Titan - Dwarf planet formerly ninth planet"
-   ],
-   "answer": 0,
-   "explanation": "Only Titan - Largest moon of Saturn is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0447",
-   "question": "Which scientist is associated with Bacteriology and tuberculosis bacillus?",
-   "options": [
-    "Charles Darwin",
-    "Meghnad Saha",
-    "Robert Koch",
-    "Srinivasa Ramanujan"
-   ],
-   "answer": 2,
-   "explanation": "Bacteriology and tuberculosis bacillus is associated with Robert Koch.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0448",
-   "question": "Which of the following events took place in 2023?",
-   "options": [
-    "Launch of the Non-Cooperation Movement",
-    "G20 Summit hosted in New Delhi",
-    "First meeting of the Constituent Assembly",
-    "Pokhran-II nuclear tests"
-   ],
-   "answer": 1,
-   "explanation": "G20 Summit hosted in New Delhi took place in 2023.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0449",
-   "question": "Which of the following events took place in 1863?",
-   "options": [
-    "Fall of the Berlin Wall",
-    "Founding of the League of Nations",
-    "Issue of the Emancipation Proclamation",
-    "End of World War II"
-   ],
-   "answer": 2,
-   "explanation": "Issue of the Emancipation Proclamation took place in 1863.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0450",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Pallava Dynasty - Simhavarman",
-    "Bahmani Kingdom - Simuka",
-    "Maurya Empire - Chandragupta Maurya",
-    "Ahom Kingdom - Sukaphaa"
-   ],
-   "answer": 1,
-   "explanation": "The pair Bahmani Kingdom - Simuka is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0451",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Krishnadevaraya - Founder of Buddhism",
-    "Krishnadevaraya - Convened the Fourth Buddhist Council",
-    "Krishnadevaraya - Founder of the Sikh Empire",
-    "Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada"
-   ],
-   "answer": 3,
-   "explanation": "Only Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0452",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Sardar Vallabhbhai Patel - Founder of the Home Rule League with Tilak",
-    "Sardar Vallabhbhai Patel - Grand Old Man of India",
-    "Sardar Vallabhbhai Patel - Iron Man of India",
-    "Sardar Vallabhbhai Patel - Queen who fought at Jhansi in 1857"
-   ],
-   "answer": 2,
-   "explanation": "Only Sardar Vallabhbhai Patel - Iron Man of India is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0453",
-   "question": "Part IV, Articles 36-51 of the Constitution deals with which of the following?",
-   "options": [
-    "Union of India consisting of States and Union Territories",
-    "Right against Exploitation",
-    "Appointment of the Prime Minister and Council of Ministers",
-    "Directive Principles of State Policy"
-   ],
-   "answer": 3,
-   "explanation": "Part IV, Articles 36-51 deals with Directive Principles of State Policy.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0454",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Maximum strength of the Rajya Sabha - 5 years",
-    "Maximum strength of the Rajya Sabha - 250 members",
-    "Maximum strength of the Rajya Sabha - The Lok Sabha",
-    "Maximum strength of the Rajya Sabha - The Prime Minister"
-   ],
-   "answer": 1,
-   "explanation": "Only Maximum strength of the Rajya Sabha - 250 members is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0455",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Comptroller and Auditor General - Regulator of telecommunications",
-    "Comptroller and Auditor General - Union legislature consisting of the President and two Houses",
-    "Comptroller and Auditor General - Second highest law officer of the Union",
-    "Comptroller and Auditor General - Audits government accounts"
-   ],
-   "answer": 3,
-   "explanation": "Only Comptroller and Auditor General - Audits government accounts is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0456",
-   "question": "On which date is Doctors' Day (India) observed?",
-   "options": [
-    "8 March",
-    "1 July",
-    "14 October",
-    "4 July"
-   ],
-   "answer": 1,
-   "explanation": "Doctors' Day (India) is observed on 1 July.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0457",
-   "question": "Which of the following organisations has its headquarters at Rome?",
-   "options": [
-    "World Intellectual Property Organization",
-    "NATO",
-    "International Fund for Agricultural Development",
-    "United Nations Environment Programme"
-   ],
-   "answer": 2,
-   "explanation": "International Fund for Agricultural Development is headquartered at Rome.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0458",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Badminton (doubles) - 2",
-    "Cricket - 11",
-    "Table tennis (singles) - 1",
-    "Hockey - 2"
-   ],
-   "answer": 3,
-   "explanation": "The pair Hockey - 2 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0459",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Indian Premier League - Cricket",
-    "Indian Premier League - Tennis",
-    "Indian Premier League - Football",
-    "Indian Premier League - Badminton"
-   ],
-   "answer": 0,
-   "explanation": "Only Indian Premier League - Cricket is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0460",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Bharat Ratna - Highest civilian award of India",
-    "Bharat Ratna - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Bharat Ratna - Award for brave children in India",
-    "Bharat Ratna - American award for films"
-   ],
-   "answer": 0,
-   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0461",
-   "question": "Which of the following books was written by Sarojini Naidu?",
-   "options": [
-    "Oliver Twist",
-    "The God of Small Things",
-    "Broken Wings",
-    "Hamlet"
-   ],
-   "answer": 2,
-   "explanation": "Broken Wings was written by Sarojini Naidu.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0462",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First woman to win a Nobel Prize - Uruguay",
-    "First woman to win a Nobel Prize - Athens",
-    "First woman to win a Nobel Prize - Marie Curie",
-    "First woman to win a Nobel Prize - Soviet Union"
-   ],
-   "answer": 2,
-   "explanation": "Only First woman to win a Nobel Prize - Marie Curie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0463",
-   "question": "Which is the largest river by volume of water?",
-   "options": [
-    "Amazon",
-    "Majuli",
-    "Bengaluru",
-    "Finland"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0464",
-   "question": "How many oceans are there on Earth?",
-   "options": [
-    "Narmada",
-    "Five",
-    "Ooty",
-    "Godavari"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0465",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the local storm of West Bengal in summer called - Barometer",
-    "What is the local storm of West Bengal in summer called - Troposphere",
-    "What is the local storm of West Bengal in summer called - Jupiter",
-    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)"
-   ],
-   "answer": 3,
-   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0466",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Mica - Rajasthan",
-    "Uranium - Jharkhand",
-    "Limestone - Madhya Pradesh",
-    "Petroleum - Assam"
-   ],
-   "answer": 0,
-   "explanation": "The pair Mica - Rajasthan is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0467",
-   "question": "In which year was the Reserve Bank of India nationalised?",
-   "options": [
-    "2010",
-    "1949",
-    "State Bank of India",
-    "US Dollar"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0468",
-   "question": "Choose the word most similar in meaning to Servile.",
-   "options": [
-    "Doubtful",
-    "Subservient",
-    "Fear",
-    "Reprimand"
-   ],
-   "answer": 1,
-   "explanation": "Servile means Subservient.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0469",
-   "question": "Choose the word most opposite in meaning to Detrimental.",
-   "options": [
-    "Permanent",
-    "Beneficial",
-    "Definite",
-    "Scarce"
-   ],
-   "answer": 1,
-   "explanation": "The opposite of Detrimental is Beneficial.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0470",
-   "question": "What is the meaning of the idiom 'An open book'?",
-   "options": [
-    "Unacceptable",
-    "A person without influence",
-    "Something easily understood",
-    "To hope for success"
-   ],
-   "answer": 2,
-   "explanation": "'An open book' means Something easily understood.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0471",
-   "question": "Choose the one word substitute for: The practice of having many husbands",
-   "options": [
-    "Agnostic",
-    "Entomologist",
-    "Polyandry",
-    "Guide"
-   ],
-   "answer": 2,
-   "explanation": "The practice of having many husbands — Polyandry.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0472",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Humorous",
-    "Noticeable",
-    "Medieval",
-    "Innocence"
-   ],
-   "answer": 3,
-   "explanation": "The correct spelling is Innocence.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0473",
-   "question": "What is the plural of Chief?",
-   "options": [
-    "Potatoes",
-    "Tomatoes",
-    "Fungi",
-    "Chiefs"
-   ],
-   "answer": 3,
-   "explanation": "The plural of Chief is Chiefs.",
-   "topic": "Plurals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0474",
-   "question": "The masculine form of Mother is which of the following?",
-   "options": [
-    "Horse",
-    "Father",
-    "Man",
-    "Foster-father"
-   ],
-   "answer": 1,
-   "explanation": "Mother is the feminine of Father.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0475",
-   "question": "What is the superlative degree of Busy?",
-   "options": [
-    "Happiest",
-    "Deepest",
-    "Busiest",
-    "Most courageous"
-   ],
-   "answer": 2,
-   "explanation": "Busy — Busier — Busiest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0476",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "I prefer coffee ____ tea. - to",
-    "I prefer coffee ____ tea. - from",
-    "I prefer coffee ____ tea. - on",
-    "I prefer coffee ____ tea. - with"
-   ],
-   "answer": 0,
-   "explanation": "Only I prefer coffee ____ tea. - to is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0477",
-   "question": "What is the Indian Regional Navigation Satellite System called?",
-   "options": [
-    "2014",
-    "Skill India Mission",
-    "NavIC",
-    "North East Special Infrastructure Development Scheme"
-   ],
-   "answer": 2,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0478",
-   "question": "Which scheme is described as: Cooperative development of the dairy sector?",
-   "options": [
-    "White Revolution 2.0",
-    "e-NAM",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "FAME India Scheme"
-   ],
-   "answer": 0,
-   "explanation": "Cooperative development of the dairy sector describes White Revolution 2.0.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0479",
-   "question": "Which mission is described as: Discovery of water molecules on the Moon?",
-   "options": [
-    "PMAY-Urban",
-    "Chandrayaan-1",
-    "Chandrayaan-2",
-    "National Skill Development Mission"
-   ],
-   "answer": 1,
-   "explanation": "Discovery of water molecules on the Moon describes Chandrayaan-1.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0480",
-   "question": "Plug and play is best described as which of the following?",
-   "options": [
-    "Language used to query databases",
-    "Devices that work as soon as they are connected",
-    "Software stored permanently on a hardware chip",
-    "Portable USB flash storage device"
-   ],
-   "answer": 1,
-   "explanation": "Plug and play — Devices that work as soon as they are connected.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0481",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Windows + D - Show or hide the desktop",
-    "Ctrl + S - Save the current file",
-    "Windows + E - Open File Explorer",
-    "Ctrl + Z - Paste the clipboard content"
-   ],
-   "answer": 3,
-   "explanation": "The pair Ctrl + Z - Paste the clipboard content is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0482",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".svg - Python source file",
-    ".svg - Java source file",
-    ".svg - Scalable vector graphics file",
-    ".svg - Image file with transparency support"
-   ],
-   "answer": 2,
-   "explanation": "Only .svg - Scalable vector graphics file is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0483",
-   "question": "What is the full form of CTET?",
-   "options": [
-    "World Health Organization",
-    "Direct Current",
-    "Central Teacher Eligibility Test",
-    "Commission for Agricultural Costs and Prices"
-   ],
-   "answer": 2,
-   "explanation": "CTET stands for Central Teacher Eligibility Test.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0484",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Global Tiger Initiative - Conservation of wild tigers",
-    "Cartagena Protocol - Cooperation on solar energy",
-    "Montreal Protocol - Phasing out ozone depleting substances",
-    "Sustainable Development Goals - Seventeen goals for people and planet by 2030"
-   ],
-   "answer": 1,
-   "explanation": "The pair Cartagena Protocol - Cooperation on solar energy is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0485",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Thermal discharge from power plants - Raises water temperature and harms aquatic life",
-    "Plastic waste - Causes genetic damage and cancer",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
-    "Electronic waste - Releases heavy metals when dumped improperly"
-   ],
-   "answer": 1,
-   "explanation": "The pair Plastic waste - Causes genetic damage and cancer is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0486",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Panna Biosphere Reserve - Madhya Pradesh",
-    "Pachmarhi Biosphere Reserve - Madhya Pradesh",
-    "Agasthyamalai Biosphere Reserve - Rajasthan",
-    "Nilgiri Biosphere Reserve - Tamil Nadu, Kerala and Karnataka"
-   ],
-   "answer": 2,
-   "explanation": "The pair Agasthyamalai Biosphere Reserve - Rajasthan is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0487",
-   "question": "What is the capital of Democratic Republic of the Congo?",
-   "options": [
-    "Bangui",
-    "Kinshasa",
-    "Copenhagen",
-    "Cairo"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Democratic Republic of the Congo is Kinshasa.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0488",
-   "question": "Which element has the chemical symbol I?",
-   "options": [
-    "Manganese",
-    "Sulphur",
-    "Iodine",
-    "Bismuth"
-   ],
-   "answer": 2,
-   "explanation": "I is the symbol of Iodine.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0489",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Goa - Imphal",
-    "Goa - Ranchi",
-    "Goa - Agartala",
-    "Goa - Panaji"
-   ],
-   "answer": 3,
-   "explanation": "Only Goa - Panaji is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0490",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian to win the Miss Universe title - Dr. Rajendra Prasad",
-    "First Indian to win the Miss Universe title - Reita Faria",
-    "First Indian to win the Miss Universe title - C. Rajagopalachari",
-    "First Indian to win the Miss Universe title - Sushmita Sen"
-   ],
-   "answer": 3,
-   "explanation": "Only First Indian to win the Miss Universe title - Sushmita Sen is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0491",
-   "question": "Which of the following dances is associated with Andhra Pradesh?",
-   "options": [
-    "Wangala",
-    "Hojagiri",
-    "Gotipua",
-    "Kolattam"
-   ],
-   "answer": 3,
-   "explanation": "Kolattam is associated with Andhra Pradesh.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0492",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Sohrai - Odisha",
-    "Sohrai - Meghalaya",
-    "Sohrai - Nagaland",
-    "Sohrai - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Sohrai - Jharkhand is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0493",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kosi - Gangotri Glacier",
-    "Kosi - Kudali",
-    "Kosi - Amarkantak",
-    "Kosi - Nepal Himalayas"
-   ],
-   "answer": 3,
-   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0494",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Srisailam Dam - Kaveri",
-    "Bhakra Nangal Dam - Sutlej",
-    "Rihand Dam - Rihand",
-    "Polavaram Dam - Godavari"
-   ],
-   "answer": 0,
-   "explanation": "The pair Srisailam Dam - Kaveri is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0495",
-   "question": "Buxa Tiger Reserve is located in which state?",
-   "options": [
-    "West Bengal",
-    "Himachal Pradesh",
-    "Madhya Pradesh",
-    "Mizoram"
-   ],
-   "answer": 0,
-   "explanation": "Buxa Tiger Reserve is located in West Bengal.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0496",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Baralacha La - Arunachal Pradesh",
-    "Baralacha La - Himachal Pradesh",
-    "Baralacha La - Ladakh",
-    "Baralacha La - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "Only Baralacha La - Himachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0497",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Wave number - Metre",
-    "Wave number - Joule per Kelvin",
-    "Wave number - Tesla",
-    "Wave number - Reciprocal metre"
-   ],
-   "answer": 3,
-   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0498",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Tachometer - Electric current",
-    "Tachometer - Purity of milk",
-    "Tachometer - Rotational speed",
-    "Tachometer - Curvature of surfaces"
-   ],
-   "answer": 2,
-   "explanation": "Only Tachometer - Rotational speed is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0499",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Plasma - Transport of nutrients",
-    "Plasma - Absorption of digested food",
-    "Plasma - Exchange of oxygen and carbon dioxide",
-    "Plasma - Largest vein"
-   ],
-   "answer": 0,
-   "explanation": "Only Plasma - Transport of nutrients is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0500",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B12 - Anaemia",
-    "Vitamin B12 - Osteoporosis",
-    "Vitamin B12 - Pernicious anaemia",
-    "Vitamin B12 - Ariboflavinosis"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0501",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Athlete's foot - Fungi",
-    "Athlete's foot - Mycobacterium leprae bacteria",
-    "Athlete's foot - Human Immunodeficiency Virus",
-    "Athlete's foot - Yellow fever virus"
-   ],
-   "answer": 0,
-   "explanation": "Only Athlete's foot - Fungi is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0502",
-   "question": "John Logie Baird is associated with which of the following?",
-   "options": [
-    "Television",
-    "Law of heredity",
-    "Vaccination against smallpox",
-    "Quantum theory"
-   ],
-   "answer": 0,
-   "explanation": "John Logie Baird is associated with Television.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0503",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Salt cake - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Salt cake - Sodium hydroxide (NaOH)",
-    "Salt cake - Sodium sulphate (Na2SO4)",
-    "Salt cake - Ethanol (C2H5OH)"
-   ],
-   "answer": 2,
-   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0504",
-   "question": "Botany is the study of which of the following?",
-   "options": [
-    "Plants",
-    "Earthquakes",
-    "Organisms and their environment",
-    "Radiant energy in medicine"
-   ],
-   "answer": 0,
-   "explanation": "Botany is the study of Plants.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0505",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Venus - Earth's twin",
-    "Venus - Planet with the largest ring system",
-    "Venus - Largest volcano in the Solar System",
-    "Venus - Dwarf planet formerly ninth planet"
-   ],
-   "answer": 0,
-   "explanation": "Only Venus - Earth's twin is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0506",
-   "question": "Which scientist is associated with Heliocentric model of the Solar System?",
-   "options": [
-    "Nicolaus Copernicus",
-    "Antoine Lavoisier",
-    "Robert Koch",
-    "Hargobind Khorana"
-   ],
-   "answer": 0,
-   "explanation": "Heliocentric model of the Solar System is associated with Nicolaus Copernicus.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0507",
-   "question": "Which of the following events took place in 2019?",
-   "options": [
-    "Government of India Act passed",
-    "India-Pakistan war and Tashkent Agreement",
-    "Article 370 provisions abrogated",
-    "Attack on the Indian Parliament"
-   ],
-   "answer": 2,
-   "explanation": "Article 370 provisions abrogated took place in 2019.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0508",
-   "question": "Which of the following events took place in 1979?",
-   "options": [
-    "Rio Earth Summit",
-    "Iranian Revolution",
-    "Beginning of the Arab Spring",
-    "Fall of Constantinople"
-   ],
-   "answer": 1,
-   "explanation": "Iranian Revolution took place in 1979.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0509",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
-    "Maurya Empire - Simhavarman",
-    "Sikh Empire - Ranjit Singh",
-    "Khilji Dynasty - Jalal-ud-din Khalji"
-   ],
-   "answer": 1,
-   "explanation": "The pair Maurya Empire - Simhavarman is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0510",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Gautama Buddha - Founded the Maurya Empire with the help of Chanakya",
-    "Gautama Buddha - Twenty-fourth Tirthankara of Jainism",
-    "Gautama Buddha - Nominal leader of the Revolt of 1857",
-    "Gautama Buddha - Founder of Buddhism"
-   ],
-   "answer": 3,
-   "explanation": "Only Gautama Buddha - Founder of Buddhism is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0511",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Rash Behari Bose - Founder of the Home Rule League with Tilak",
-    "Rash Behari Bose - Queen who fought at Jhansi in 1857",
-    "Rash Behari Bose - Founder of the Indian Independence League in Japan",
-    "Rash Behari Bose - Leader of the Revolt in Bihar"
-   ],
-   "answer": 2,
-   "explanation": "Only Rash Behari Bose - Founder of the Indian Independence League in Japan is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0512",
-   "question": "Article 81 of the Constitution deals with which of the following?",
-   "options": [
-    "Right to Freedom",
-    "Composition of the Lok Sabha",
-    "Services under the Union and States",
-    "Fundamental Rights"
-   ],
-   "answer": 1,
-   "explanation": "Article 81 deals with Composition of the Lok Sabha.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0513",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenth Schedule deals with - Prohibition",
-    "Tenth Schedule deals with - The Chief Justice of the concerned High Court",
-    "Tenth Schedule deals with - 6 months",
-    "Tenth Schedule deals with - Anti-defection provisions"
-   ],
-   "answer": 3,
-   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0514",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Telecom Regulatory Authority of India - Constitutional head of the Republic",
-    "Telecom Regulatory Authority of India - Regulator of the insurance sector",
-    "Telecom Regulatory Authority of India - Law-making body of a State",
-    "Telecom Regulatory Authority of India - Regulator of telecommunications"
-   ],
-   "answer": 3,
-   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0515",
-   "question": "On which date is World Refugee Day observed?",
-   "options": [
-    "1 July",
-    "26 July",
-    "20 June",
-    "13 November"
-   ],
-   "answer": 2,
-   "explanation": "World Refugee Day is observed on 20 June.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0516",
-   "question": "Which of the following organisations has its headquarters at Geneva?",
-   "options": [
-    "South Asian University",
-    "International Committee of the Red Cross",
-    "International Maritime Organization",
-    "CERN"
-   ],
-   "answer": 3,
-   "explanation": "CERN is headquartered at Geneva.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0517",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Ice hockey - 6",
-    "Basketball - 5",
-    "Rugby union - 7",
-    "Throwball - 7"
-   ],
-   "answer": 2,
-   "explanation": "The pair Rugby union - 7 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0518",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Grand Slam (Tennis) - Table Tennis",
-    "Grand Slam (Tennis) - Tennis",
-    "Grand Slam (Tennis) - Badminton",
-    "Grand Slam (Tennis) - Cricket"
-   ],
-   "answer": 1,
-   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0519",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Grammy Award - Literary award for Indian languages",
-    "Grammy Award - Awards for Indian cinema",
-    "Grammy Award - American award for music",
-    "Grammy Award - American award for films"
-   ],
-   "answer": 2,
-   "explanation": "Only Grammy Award - American award for music is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0520",
-   "question": "Which of the following books was written by Munshi Premchand?",
-   "options": [
-    "Gitanjali (Song Offerings)",
-    "Gaban",
-    "Arthashastra",
-    "Godaan"
-   ],
-   "answer": 3,
-   "explanation": "Godaan was written by Munshi Premchand.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0521",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First Secretary-General of the United Nations - Trygve Lie",
-    "First Secretary-General of the United Nations - Chamonix",
-    "First Secretary-General of the United Nations - Soviet Union",
-    "First Secretary-General of the United Nations - Edmund Hillary"
-   ],
-   "answer": 0,
-   "explanation": "Only First Secretary-General of the United Nations - Trygve Lie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0522",
-   "question": "Which Indian city is called the Electronic City of India?",
-   "options": [
-    "Indira Point",
-    "Bengaluru",
-    "Suez Canal",
-    "Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0523",
-   "question": "Which river is known as the Tsangpo in Tibet?",
-   "options": [
-    "Bengaluru",
-    "France",
-    "Brahmaputra",
-    "Huang He"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0524",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the calm centre of a cyclone called - Diamond",
-    "What is the calm centre of a cyclone called - Eye",
-    "What is the calm centre of a cyclone called - Troposphere",
-    "What is the calm centre of a cyclone called - Eight"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the calm centre of a cyclone called - Eye is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0525",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Manganese - Odisha",
-    "Diamond - Madhya Pradesh",
-    "Mica - Andhra Pradesh",
-    "Petroleum - Odisha"
-   ],
-   "answer": 3,
-   "explanation": "The pair Petroleum - Odisha is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0526",
-   "question": "What is the currency symbol of India?",
-   "options": [
-    "Rupee symbol",
-    "Kelkar Committee",
-    "Consumer Price Index",
-    "Stagflation"
-   ],
-   "answer": 0,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0527",
-   "question": "Choose the word most similar in meaning to Loquacious.",
-   "options": [
-    "Talkative",
-    "Optimistic",
-    "Anger",
-    "Rude"
-   ],
-   "answer": 0,
-   "explanation": "Loquacious means Talkative.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0528",
-   "question": "Choose the word most opposite in meaning to Wary.",
-   "options": [
-    "Solution",
-    "Contradict",
-    "Definite",
-    "Careless"
-   ],
-   "answer": 3,
-   "explanation": "The opposite of Wary is Careless.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0529",
-   "question": "What is the meaning of the idiom 'Black sheep'?",
-   "options": [
-    "Relatives",
-    "Ill feeling",
-    "A person of no substance",
-    "A disreputable member of a family"
-   ],
-   "answer": 3,
-   "explanation": "'Black sheep' means A disreputable member of a family.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0530",
-   "question": "Choose the one word substitute for: One who studies languages",
-   "options": [
-    "Chauvinism",
-    "Linguist",
-    "Genocide",
-    "Demographer"
-   ],
-   "answer": 1,
-   "explanation": "One who studies languages — Linguist.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0531",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Personnel",
-    "Tongue",
-    "Parallel",
-    "Marriage"
-   ],
-   "answer": 1,
-   "explanation": "The correct spelling is Tongue.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0532",
-   "question": "Which of the following is the plural form of Basis?",
-   "options": [
-    "Shelves",
-    "Trout",
-    "Bases",
-    "Thieves"
-   ],
-   "answer": 2,
-   "explanation": "The plural of Basis is Bases.",
-   "topic": "Plurals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0533",
-   "question": "The masculine form of Priestess is which of the following?",
-   "options": [
-    "Priest",
-    "Bachelor",
-    "Uncle",
-    "Boar"
-   ],
-   "answer": 0,
-   "explanation": "Priestess is the feminine of Priest.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0534",
-   "question": "What is the superlative degree of Rich?",
-   "options": [
-    "Richest",
-    "Latest",
-    "Busiest",
-    "Shortest"
-   ],
-   "answer": 0,
-   "explanation": "Rich — Richer — Richest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0535",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "She is busy ____ her homework. - of",
-    "She is busy ____ her homework. - on",
-    "She is busy ____ her homework. - with",
-    "She is busy ____ her homework. - from"
-   ],
-   "answer": 2,
-   "explanation": "Only She is busy ____ her homework. - with is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0536",
-   "question": "Which Indian observatory detected the first X-ray polarisation from a black hole?",
-   "options": [
-    "Maharashtra",
-    "Malabar Exercise",
-    "Tiger",
-    "XPoSat"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0537",
-   "question": "Which scheme is described as: Self-reliant India initiative?",
-   "options": [
-    "PM Gati Shakti",
-    "Startup India",
-    "Ayushman Arogya Mandir",
-    "Atmanirbhar Bharat Abhiyan"
-   ],
-   "answer": 3,
-   "explanation": "Self-reliant India initiative describes Atmanirbhar Bharat Abhiyan.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0538",
-   "question": "Which mission is described as: Reintroduction of cheetahs in India?",
-   "options": [
-    "Project Cheetah",
-    "Mission LiFE",
-    "AstroSat",
-    "Faster Adoption and Manufacturing of Electric Vehicles"
-   ],
-   "answer": 0,
-   "explanation": "Reintroduction of cheetahs in India describes Project Cheetah.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0539",
-   "question": "Interpreter is best described as which of the following?",
-   "options": [
-    "Copy of data kept for recovery",
-    "Program that executes code line by line",
-    "Secure version of the web transfer protocol",
-    "Delivery of computing services over the internet"
-   ],
-   "answer": 1,
-   "explanation": "Interpreter — Program that executes code line by line.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0540",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Windows + D - Show or hide the desktop",
-    "Ctrl + W - Close the current window",
-    "Ctrl + Shift + Esc - Open Task Manager",
-    "Shift + Delete - Print the current document"
-   ],
-   "answer": 3,
-   "explanation": "The pair Shift + Delete - Print the current document is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0541",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".pptx - Microsoft PowerPoint presentation",
-    ".pptx - Cascading style sheet file",
-    ".pptx - Image file with transparency support",
-    ".pptx - Video file"
-   ],
-   "answer": 0,
-   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0542",
-   "question": "What is the full form of NPA?",
-   "options": [
-    "Association of Mutual Funds in India",
-    "Pradhan Mantri Kisan Samman Nidhi",
-    "Food and Agriculture Organization",
-    "Non Performing Asset"
-   ],
-   "answer": 3,
-   "explanation": "NPA stands for Non Performing Asset.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0543",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Basel Convention - Control of transboundary movement of hazardous waste",
-    "Montreal Protocol - Conservation of wild tigers",
-    "UN Framework Convention on Climate Change - Framework for climate action",
-    "Ramsar Convention - Conservation and wise use of wetlands"
-   ],
-   "answer": 1,
-   "explanation": "The pair Montreal Protocol - Conservation of wild tigers is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0544",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Methane - Potent greenhouse gas from livestock and paddy fields",
-    "Carbon monoxide - Raises water temperature and harms aquatic life",
-    "Fluoride - Causes fluorosis in excess",
-    "Carbon dioxide - Traps heat and causes global warming"
-   ],
-   "answer": 1,
-   "explanation": "The pair Carbon monoxide - Raises water temperature and harms aquatic life is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0545",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Kanchenjunga Biosphere Reserve - Sikkim",
-    "Loktak Lake - Rajasthan",
-    "Seshachalam Biosphere Reserve - Andhra Pradesh",
-    "Deepor Beel - Assam"
-   ],
-   "answer": 1,
-   "explanation": "The pair Loktak Lake - Rajasthan is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0546",
-   "question": "What is the capital of Burkina Faso?",
-   "options": [
-    "Ouagadougou",
-    "Kampala",
-    "Georgetown",
-    "Berlin"
-   ],
-   "answer": 0,
-   "explanation": "The capital of Burkina Faso is Ouagadougou.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0547",
-   "question": "Which element has the chemical symbol Os?",
-   "options": [
-    "Phosphorus",
-    "Osmium",
-    "Hafnium",
-    "Nickel"
-   ],
-   "answer": 1,
-   "explanation": "Os is the symbol of Osmium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0548",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Goa - Panaji",
-    "Goa - Patna",
-    "Goa - Thiruvananthapuram",
-    "Goa - Hyderabad"
-   ],
-   "answer": 0,
-   "explanation": "Only Goa - Panaji is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0549",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian to win the Miss Universe title - Dr. Rajendra Prasad",
-    "First Indian to win the Miss Universe title - Sushmita Sen",
-    "First Indian to win the Miss Universe title - Rakesh Sharma",
-    "First Indian to win the Miss Universe title - Tenzing Norgay"
-   ],
-   "answer": 1,
-   "explanation": "Only First Indian to win the Miss Universe title - Sushmita Sen is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0550",
-   "question": "Which of the following dances is associated with Bihar?",
-   "options": [
-    "Manipuri",
-    "Bidesia",
-    "Padayani Dance",
-    "Kalbelia"
-   ],
-   "answer": 1,
-   "explanation": "Bidesia is associated with Bihar.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0551",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Sohrai - Kerala",
-    "Sohrai - Rajasthan",
-    "Sohrai - Jharkhand",
-    "Sohrai - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "Only Sohrai - Jharkhand is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0552",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kosi - Gangotri Glacier",
-    "Kosi - Nepal Himalayas",
-    "Kosi - Amarkantak",
-    "Kosi - Sihawa"
-   ],
-   "answer": 1,
-   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0553",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Krishna",
-    "Maithon Dam - Barakar",
-    "Indira Sagar Dam - Narmada",
-    "Mettur Dam - Kaveri"
-   ],
-   "answer": 0,
-   "explanation": "The pair Sardar Sarovar Dam - Krishna is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0554",
-   "question": "Balphakram National Park is located in which state?",
-   "options": [
-    "Karnataka",
-    "Meghalaya",
-    "Chhattisgarh",
-    "Mizoram"
-   ],
-   "answer": 1,
-   "explanation": "Balphakram National Park is located in Meghalaya.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0555",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Wave number - Metre",
-    "Wave number - Reciprocal metre",
-    "Wave number - Newton",
-    "Wave number - Watt"
-   ],
-   "answer": 1,
-   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0556",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Tachometer - Blood pressure variations",
-    "Tachometer - Atmospheric pressure",
-    "Tachometer - Hearing sensitivity",
-    "Tachometer - Rotational speed"
-   ],
-   "answer": 3,
-   "explanation": "Only Tachometer - Rotational speed is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0557",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Plasma - Pumping blood",
-    "Plasma - Production of sperm",
-    "Plasma - Largest artery",
-    "Plasma - Transport of nutrients"
-   ],
-   "answer": 3,
-   "explanation": "Only Plasma - Transport of nutrients is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0558",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B12 - Xerophthalmia",
-    "Vitamin B12 - Pernicious anaemia",
-    "Vitamin B12 - Anaemia",
-    "Vitamin B12 - Scurvy"
-   ],
-   "answer": 1,
-   "explanation": "Only Vitamin B12 - Pernicious anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0559",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Athlete's foot - Plasmodium",
-    "Athlete's foot - Neisseria gonorrhoeae bacteria",
-    "Athlete's foot - Trypanosoma brucei",
-    "Athlete's foot - Fungi"
-   ],
-   "answer": 3,
-   "explanation": "Only Athlete's foot - Fungi is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0560",
-   "question": "Dmitri Mendeleev is associated with which of the following?",
-   "options": [
-    "Printing press",
-    "Evolution by natural selection",
-    "Thermometer (mercury)",
-    "Periodic table"
-   ],
-   "answer": 3,
-   "explanation": "Dmitri Mendeleev is associated with Periodic table.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0561",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Salt cake - Aqueous formaldehyde (HCHO)",
-    "Salt cake - Sodium chloride (NaCl)",
-    "Salt cake - Magnesium hydroxide (Mg(OH)2)",
-    "Salt cake - Sodium sulphate (Na2SO4)"
-   ],
-   "answer": 3,
-   "explanation": "Only Salt cake - Sodium sulphate (Na2SO4) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0562",
-   "question": "Dermatology is the study of which of the following?",
-   "options": [
-    "Birds",
-    "Weather and atmosphere",
-    "Beekeeping",
-    "Skin"
-   ],
-   "answer": 3,
-   "explanation": "Dermatology is the study of Skin.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0563",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Venus - Natural satellite of Earth",
-    "Venus - Earth's twin",
-    "Venus - Prominent ring system",
-    "Venus - Average Earth-Sun distance"
-   ],
-   "answer": 1,
-   "explanation": "Only Venus - Earth's twin is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0564",
-   "question": "Which scientist is associated with Phonograph and practical electric bulb?",
-   "options": [
-    "Amedeo Avogadro",
-    "Ernest Rutherford",
-    "G. N. Ramachandran",
-    "Thomas Edison"
-   ],
-   "answer": 3,
-   "explanation": "Phonograph and practical electric bulb is associated with Thomas Edison.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0565",
-   "question": "Which of the following events took place in 1906?",
-   "options": [
-    "Founding of the All India Muslim League",
-    "Simon Commission arrived in India",
-    "Janata Party formed the government at the Centre",
-    "Mars Orbiter Mission entered Mars orbit"
-   ],
-   "answer": 0,
-   "explanation": "Founding of the All India Muslim League took place in 1906.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0566",
-   "question": "Which of the following events took place in 1994?",
-   "options": [
-    "Formation of the USSR",
-    "Issue of the Emancipation Proclamation",
-    "Cuban Revolution",
-    "Nelson Mandela became President of South Africa"
-   ],
-   "answer": 3,
-   "explanation": "Nelson Mandela became President of South Africa took place in 1994.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0567",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Maratha Empire - Harihara and Bukka",
-    "Ahom Kingdom - Sukaphaa",
-    "Sikh Empire - Ranjit Singh",
-    "Lodi Dynasty - Bahlul Lodi"
-   ],
-   "answer": 0,
-   "explanation": "The pair Maratha Empire - Harihara and Bukka is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0568",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Gautama Buddha - Founded the Maurya Empire with the help of Chanakya",
-    "Gautama Buddha - Founder of Buddhism",
-    "Gautama Buddha - Famous Vijayanagara ruler and author of Amuktamalyada",
-    "Gautama Buddha - Built the Taj Mahal"
-   ],
-   "answer": 1,
-   "explanation": "Only Gautama Buddha - Founder of Buddhism is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0569",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Rash Behari Bose - Leader of the Revolt in Awadh",
-    "Rash Behari Bose - Netaji, leader of the INA",
-    "Rash Behari Bose - Founder of the Indian Independence League in Japan",
-    "Rash Behari Bose - Leader of the Revolt at Kanpur"
-   ],
-   "answer": 2,
-   "explanation": "Only Rash Behari Bose - Founder of the Indian Independence League in Japan is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0570",
-   "question": "Article 124 of the Constitution deals with which of the following?",
-   "options": [
-    "Citizenship",
-    "Fundamental Duties",
-    "Union of India consisting of States and Union Territories",
-    "Supreme Court of India"
-   ],
-   "answer": 3,
-   "explanation": "Article 124 deals with Supreme Court of India.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0571",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tenth Schedule deals with - Election Commission of India",
-    "Tenth Schedule deals with - Cabinet Mission Plan",
-    "Tenth Schedule deals with - United Kingdom",
-    "Tenth Schedule deals with - Anti-defection provisions"
-   ],
-   "answer": 3,
-   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0572",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Telecom Regulatory Authority of India - Constitutional head of the Republic",
-    "Telecom Regulatory Authority of India - Regulator of telecommunications",
-    "Telecom Regulatory Authority of India - Audits government accounts",
-    "Telecom Regulatory Authority of India - Recommends distribution of taxes between the Centre and States"
-   ],
-   "answer": 1,
-   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0573",
-   "question": "On which date is International Asteroid Day observed?",
-   "options": [
-    "10 February",
-    "1 May",
-    "30 June",
-    "17 May"
-   ],
-   "answer": 2,
-   "explanation": "International Asteroid Day is observed on 30 June.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0574",
-   "question": "Which of the following organisations has its headquarters at Amsterdam?",
-   "options": [
-    "Greenpeace",
-    "United Nations",
-    "International Olympic Committee",
-    "Bank for International Settlements"
-   ],
-   "answer": 0,
-   "explanation": "Greenpeace is headquartered at Amsterdam.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0575",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Throwball - 7",
-    "Baseball - 9",
-    "Ice hockey - 8",
-    "Football - 11"
-   ],
-   "answer": 2,
-   "explanation": "The pair Ice hockey - 8 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0576",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Grand Slam (Tennis) - Badminton",
-    "Grand Slam (Tennis) - Tennis",
-    "Grand Slam (Tennis) - Hockey",
-    "Grand Slam (Tennis) - Cricket"
-   ],
-   "answer": 1,
-   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0577",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Grammy Award - Award for progress in spiritual matters",
-    "Grammy Award - American award for music",
-    "Grammy Award - British award for fiction",
-    "Grammy Award - Indian award in agricultural science"
-   ],
-   "answer": 1,
-   "explanation": "Only Grammy Award - American award for music is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0578",
-   "question": "Which of the following books was written by Charles Dickens?",
-   "options": [
-    "A Brief History of Time",
-    "On the Origin of Species",
-    "Long Walk to Freedom",
-    "David Copperfield"
-   ],
-   "answer": 3,
-   "explanation": "David Copperfield was written by Charles Dickens.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0579",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First Secretary-General of the United Nations - Trygve Lie",
-    "First Secretary-General of the United Nations - Rabindranath Tagore",
-    "First Secretary-General of the United Nations - Yuri Gagarin",
-    "First Secretary-General of the United Nations - Edmund Hillary"
-   ],
-   "answer": 0,
-   "explanation": "Only First Secretary-General of the United Nations - Trygve Lie is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0580",
-   "question": "Which is the largest desert in the world?",
-   "options": [
-    "Goa",
-    "Amazon",
-    "Ireland",
-    "Antarctic Desert"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0581",
-   "question": "Which Indian state is called the Elephant State of India?",
-   "options": [
-    "New York",
-    "United States of America",
-    "Kerala",
-    "China"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0582",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the calm centre of a cyclone called - Cherry blossom showers",
-    "What is the calm centre of a cyclone called - Eye",
-    "What is the calm centre of a cyclone called - Seismograph",
-    "What is the calm centre of a cyclone called - Eight"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the calm centre of a cyclone called - Eye is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0583",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Lead and zinc - Rajasthan",
-    "Sillimanite - Odisha",
-    "Natural gas - Maharashtra",
-    "Diamond - Madhya Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "The pair Sillimanite - Odisha is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0584",
-   "question": "Which committee recommended the Goods and Services Tax in India?",
-   "options": [
-    "Bretton Woods Conference",
-    "Make in India",
-    "Kelkar Committee",
-    "Statutory Liquidity Ratio"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0585",
-   "question": "Choose the word most similar in meaning to Debacle.",
-   "options": [
-    "Failure",
-    "Rebuke",
-    "Forsake",
-    "Sluggish"
-   ],
-   "answer": 0,
-   "explanation": "Debacle means Failure.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0586",
-   "question": "Choose the word most opposite in meaning to Prominent.",
-   "options": [
-    "Confirm",
-    "Pessimistic",
-    "Obscure",
-    "Feeble"
-   ],
-   "answer": 2,
-   "explanation": "The opposite of Prominent is Obscure.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0587",
-   "question": "What is the meaning of the idiom 'In cold blood'?",
-   "options": [
-    "Repeat the same point",
-    "To win a victory",
-    "Deliberately and without emotion",
-    "An unexpected winner"
-   ],
-   "answer": 2,
-   "explanation": "'In cold blood' means Deliberately and without emotion.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0588",
-   "question": "Choose the one word substitute for: One who is always hopeful",
-   "options": [
-    "Biennials",
-    "Soliloquy",
-    "Optimist",
-    "Barber"
-   ],
-   "answer": 2,
-   "explanation": "One who is always hopeful — Optimist.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0589",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Ambitious",
-    "Pursue",
-    "Bicycle",
-    "Colleague"
-   ],
-   "answer": 1,
-   "explanation": "The correct spelling is Pursue.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0590",
-   "question": "Which of the following is the plural form of Fungus?",
-   "options": [
-    "Fungi",
-    "Halves",
-    "Wolves",
-    "Oxen"
-   ],
-   "answer": 0,
-   "explanation": "The plural of Fungus is Fungi.",
-   "topic": "Plurals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0591",
-   "question": "The masculine form of Stepmother is which of the following?",
-   "options": [
-    "Stepfather",
-    "Bridegroom",
-    "Tiger",
-    "Peacock"
-   ],
-   "answer": 0,
-   "explanation": "Stepmother is the feminine of Stepfather.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0592",
-   "question": "What is the superlative degree of Narrow?",
-   "options": [
-    "Coldest",
-    "Farthest",
-    "Most difficult",
-    "Narrowest"
-   ],
-   "answer": 3,
-   "explanation": "Narrow — Narrower — Narrowest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0593",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "She is busy ____ her homework. - in",
-    "She is busy ____ her homework. - at",
-    "She is busy ____ her homework. - with",
-    "She is busy ____ her homework. - to"
-   ],
-   "answer": 2,
-   "explanation": "Only She is busy ____ her homework. - with is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0594",
-   "question": "Which country hosted the 2024 Summer Olympics?",
-   "options": [
-    "Ahmedabad",
-    "Mangalyaan",
-    "India",
-    "France"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0595",
-   "question": "Which scheme is described as: Subsidised food grains to two-thirds of the population?",
-   "options": [
-    "Pradhan Mantri Mudra Yojana",
-    "Aspirational Districts Programme",
-    "e-Rupee",
-    "National Food Security Act"
-   ],
-   "answer": 3,
-   "explanation": "Subsidised food grains to two-thirds of the population describes National Food Security Act.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0596",
-   "question": "Which mission is described as: Grassroots sports development?",
-   "options": [
-    "Khelo India",
-    "Ek Bharat Shreshtha Bharat",
-    "Smart Cities Mission",
-    "Unified Payments Interface"
-   ],
-   "answer": 0,
-   "explanation": "Grassroots sports development describes Khelo India.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0597",
-   "question": "JavaScript is best described as which of the following?",
-   "options": [
-    "Language that adds behaviour to web pages",
-    "Two or more connected computers",
-    "Software stored permanently on a hardware chip",
-    "Human readable name of a website"
-   ],
-   "answer": 0,
-   "explanation": "JavaScript — Language that adds behaviour to web pages.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0598",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Ctrl + Shift + Esc - Open Task Manager",
-    "Ctrl + N - Open a new window or document",
-    "F2 - Rename the selected item",
-    "Windows + L - Copy the selected item"
-   ],
-   "answer": 3,
-   "explanation": "The pair Windows + L - Copy the selected item is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0599",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".pptx - Compressed archive file",
-    ".pptx - Web page file",
-    ".pptx - Scalable vector graphics file",
-    ".pptx - Microsoft PowerPoint presentation"
-   ],
-   "answer": 3,
-   "explanation": "Only .pptx - Microsoft PowerPoint presentation is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0600",
-   "question": "What is the full form of EPF?",
-   "options": [
-    "Asian Development Bank",
-    "Employees' Provident Fund",
-    "North Atlantic Treaty Organization",
-    "Pradhan Mantri Gram Sadak Yojana"
-   ],
-   "answer": 1,
-   "explanation": "EPF stands for Employees' Provident Fund.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0601",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "CITES - Access and benefit sharing of genetic resources",
-    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
-    "UN Framework Convention on Climate Change - Framework for climate action",
-    "Minamata Convention - Control of mercury emissions"
-   ],
-   "answer": 0,
-   "explanation": "The pair CITES - Access and benefit sharing of genetic resources is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0602",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Arsenic - Fine particles that reach deep into the lungs",
-    "Electronic waste - Releases heavy metals when dumped improperly",
-    "Fluoride - Causes fluorosis in excess",
-    "Lead - Damages the nervous system"
-   ],
-   "answer": 0,
-   "explanation": "The pair Arsenic - Fine particles that reach deep into the lungs is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0603",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Agasthyamalai Biosphere Reserve - Kerala and Tamil Nadu",
-    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
-    "Wular Lake - Tamil Nadu",
-    "Deepor Beel - Assam"
-   ],
-   "answer": 2,
-   "explanation": "The pair Wular Lake - Tamil Nadu is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0604",
-   "question": "What is the capital of Venezuela?",
-   "options": [
-    "Sofia",
-    "Caracas",
-    "Rabat",
-    "Lima"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Venezuela is Caracas.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0605",
-   "question": "Which element has the chemical symbol Th?",
-   "options": [
-    "Actinium",
-    "Gallium",
-    "Thorium",
-    "Oganesson"
-   ],
-   "answer": 2,
-   "explanation": "Th is the symbol of Thorium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0606",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Himachal Pradesh - Imphal",
-    "Himachal Pradesh - Shimla",
-    "Himachal Pradesh - Hyderabad",
-    "Himachal Pradesh - Bengaluru"
-   ],
-   "answer": 1,
-   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0607",
+   "id": "gk-misc-p06-0312",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "First Indian to win an individual Olympic gold - Abhinav Bindra",
-    "First Indian to win an individual Olympic gold - Jawaharlal Nehru",
-    "First Indian to win an individual Olympic gold - G. V. Mavalankar",
+    "First Indian to win an individual Olympic gold - Bachendri Pal",
+    "First Indian to win an individual Olympic gold - Reita Faria",
     "First Indian to win an individual Olympic gold - C. Rajagopalachari"
    ],
    "answer": 0,
@@ -9124,313 +4699,298 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0608",
-   "question": "Which of the following dances is associated with Uttar Pradesh?",
+   "id": "gk-misc-p06-0313",
+   "question": "Which of the following dances is associated with Kerala?",
    "options": [
-    "Bhangra",
-    "Nautanki",
-    "Dhali",
-    "Bihu"
+    "Chang Lo",
+    "Mohiniyattam",
+    "Nongkrem",
+    "Dumhal"
    ],
    "answer": 1,
-   "explanation": "Nautanki is associated with Uttar Pradesh.",
+   "explanation": "Mohiniyattam is associated with Kerala.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0609",
+   "id": "gk-misc-p06-0314",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Chhath Puja - Ladakh",
-    "Chhath Puja - Arunachal Pradesh",
-    "Chhath Puja - Jharkhand",
-    "Chhath Puja - Bihar"
+    "Sangai Festival - Maharashtra",
+    "Sangai Festival - Manipur",
+    "Sangai Festival - Jharkhand",
+    "Sangai Festival - Odisha"
    ],
-   "answer": 3,
-   "explanation": "Only Chhath Puja - Bihar is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Sangai Festival - Manipur is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0610",
+   "id": "gk-misc-p06-0315",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Sabarmati - Udaipur",
-    "Sabarmati - Amarkantak",
-    "Sabarmati - Varusanadu Hills",
-    "Sabarmati - Chamba"
+    "Vaigai - Pilibhit",
+    "Vaigai - Talakaveri",
+    "Vaigai - Varusanadu Hills",
+    "Vaigai - Chamba"
    ],
-   "answer": 0,
-   "explanation": "Only Sabarmati - Udaipur is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0611",
+   "id": "gk-misc-p06-0316",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Dul Hasti Dam - Chenab",
-    "Hirakud Dam - Chenab",
-    "Sardar Sarovar Dam - Narmada",
-    "Idukki Dam - Periyar"
+    "Omkareshwar Dam - Koyna",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Mettur Dam - Kaveri",
+    "Tehri Dam - Bhagirathi"
    ],
-   "answer": 1,
-   "explanation": "The pair Hirakud Dam - Chenab is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Omkareshwar Dam - Koyna is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0612",
-   "question": "Valley of Flowers National Park is located in which state?",
+   "id": "gk-misc-p06-0317",
+   "question": "Dudhwa National Park is located in which state?",
    "options": [
-    "Gujarat",
-    "Uttarakhand",
-    "Madhya Pradesh",
-    "Arunachal Pradesh"
+    "Jammu and Kashmir",
+    "Himachal Pradesh",
+    "Uttar Pradesh",
+    "Maharashtra"
    ],
-   "answer": 1,
-   "explanation": "Valley of Flowers National Park is located in Uttarakhand.",
+   "answer": 2,
+   "explanation": "Dudhwa National Park is located in Uttar Pradesh.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0613",
+   "id": "gk-misc-p06-0318",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Khardung La - Himachal Pradesh",
-    "Khardung La - Arunachal Pradesh",
-    "Khardung La - Ladakh",
-    "Khardung La - Jammu and Kashmir"
+    "Palakkad Gap - Arunachal Pradesh",
+    "Palakkad Gap - Jammu and Kashmir",
+    "Palakkad Gap - Sikkim",
+    "Palakkad Gap - Kerala"
    ],
-   "answer": 2,
-   "explanation": "Only Khardung La - Ladakh is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0614",
+   "id": "gk-misc-p06-0319",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electrical conductance - Siemens",
-    "Electrical conductance - Tesla",
-    "Electrical conductance - Radian",
-    "Electrical conductance - Coulomb"
+    "Entropy - Katal",
+    "Entropy - Hertz",
+    "Entropy - Second",
+    "Entropy - Joule per Kelvin"
    ],
-   "answer": 0,
-   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Entropy - Joule per Kelvin is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0615",
+   "id": "gk-misc-p06-0320",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Hygrometer - Hearing sensitivity",
-    "Hygrometer - Humidity",
-    "Hygrometer - Internal body organs",
-    "Hygrometer - Magnified view of tiny objects"
+    "Nephelometer - Turbidity of liquid",
+    "Nephelometer - Blood pressure",
+    "Nephelometer - Temperature",
+    "Nephelometer - Magnified view of tiny objects"
    ],
-   "answer": 1,
-   "explanation": "Only Hygrometer - Humidity is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Nephelometer - Turbidity of liquid is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0616",
+   "id": "gk-misc-p06-0321",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Liver - Formation of blood cells",
-    "Liver - Clotting of blood",
-    "Liver - Detoxification and bile secretion",
-    "Liver - Absorption of water"
+    "Lungs - Control centre of the body",
+    "Lungs - Exchange of gases",
+    "Lungs - Protection and temperature regulation",
+    "Lungs - Formation of blood cells"
    ],
-   "answer": 2,
-   "explanation": "Only Liver - Detoxification and bile secretion is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Lungs - Exchange of gases is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0617",
+   "id": "gk-misc-p06-0322",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin B7 - Paresthesia",
-    "Vitamin B7 - Growth retardation",
-    "Vitamin B7 - Dermatitis",
-    "Vitamin B7 - Night blindness"
+    "Zinc - Pellagra",
+    "Zinc - Growth retardation",
+    "Zinc - Ariboflavinosis",
+    "Zinc - Rickets"
    ],
-   "answer": 2,
-   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Zinc - Growth retardation is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0618",
+   "id": "gk-misc-p06-0323",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Chikungunya - Bordetella pertussis bacteria",
-    "Chikungunya - Entamoeba histolytica",
-    "Chikungunya - Chikungunya virus",
-    "Chikungunya - Clostridium tetani bacteria"
+    "Smallpox - Variola virus",
+    "Smallpox - Streptococcus pneumoniae bacteria",
+    "Smallpox - Bordetella pertussis bacteria",
+    "Smallpox - Fungi"
    ],
-   "answer": 2,
-   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Smallpox - Variola virus is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0619",
-   "question": "Michael Faraday is associated with which of the following?",
+   "id": "gk-misc-p06-0324",
+   "question": "Antonie van Leeuwenhoek is associated with which of the following?",
    "options": [
-    "Stethoscope",
-    "Transistor",
-    "Motor car",
-    "Electric generator"
+    "Printing press",
+    "Microscope",
+    "Law of planetary motion",
+    "Stethoscope"
    ],
-   "answer": 3,
-   "explanation": "Michael Faraday is associated with Electric generator.",
+   "answer": 1,
+   "explanation": "Antonie van Leeuwenhoek is associated with Microscope.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0620",
+   "id": "gk-misc-p06-0325",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Washing soda - Magnesium hydroxide (Mg(OH)2)",
-    "Washing soda - Sodium carbonate (Na2CO3)",
-    "Washing soda - Nitric acid (HNO3)",
-    "Washing soda - Calcium oxychloride (CaOCl2)"
+    "Epsom salt - Trichloromethane (CHCl3)",
+    "Epsom salt - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Epsom salt - Magnesium sulphate (MgSO4.7H2O)",
+    "Epsom salt - Sodium sulphate (Na2SO4)"
    ],
-   "answer": 1,
-   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Epsom salt - Magnesium sulphate (MgSO4.7H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0621",
-   "question": "Sericulture is the study of which of the following?",
+   "id": "gk-misc-p06-0326",
+   "question": "Ecology is the study of which of the following?",
    "options": [
-    "Motion and forces",
+    "Classification of organisms",
+    "Functions of living organisms",
     "Tissues",
-    "Viruses",
-    "Silk production"
+    "Organisms and their environment"
    ],
    "answer": 3,
-   "explanation": "Sericulture is the study of Silk production.",
+   "explanation": "Ecology is the study of Organisms and their environment.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0622",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p06-0327",
+   "question": "Which scientist is associated with Bacteriology and tuberculosis bacillus?",
    "options": [
-    "Olympus Mons - Lights caused by solar particles near poles",
-    "Olympus Mons - Explosive death of a massive star",
-    "Olympus Mons - Largest volcano in the Solar System",
-    "Olympus Mons - Prominent ring system"
-   ],
-   "answer": 2,
-   "explanation": "Only Olympus Mons - Largest volcano in the Solar System is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0623",
-   "question": "Which scientist is associated with Ornithology in India?",
-   "options": [
-    "Homi Bhabha",
+    "Lord Kelvin",
+    "Gregor Mendel",
     "Alessandro Volta",
-    "Daniel Fahrenheit",
-    "Salim Ali"
+    "Robert Koch"
    ],
    "answer": 3,
-   "explanation": "Ornithology in India is associated with Salim Ali.",
+   "explanation": "Bacteriology and tuberculosis bacillus is associated with Robert Koch.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0624",
-   "question": "Which of the following events took place in 1922?",
+   "id": "gk-misc-p06-0328",
+   "question": "Which of the following events took place in 1905?",
    "options": [
-    "Chauri Chaura incident",
-    "Demonetisation of high value currency notes",
-    "Quit India Movement launched",
-    "India attained independence"
+    "Government of India Act passed",
+    "India signed the civil nuclear deal with the USA",
+    "Launch of the Non-Cooperation Movement",
+    "Partition of Bengal by Lord Curzon"
    ],
-   "answer": 0,
-   "explanation": "Chauri Chaura incident took place in 1922.",
+   "answer": 3,
+   "explanation": "Partition of Bengal by Lord Curzon took place in 1905.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0625",
-   "question": "Which of the following events took place in 1959?",
+   "id": "gk-misc-p06-0329",
+   "question": "Which of the following events took place in 1588?",
    "options": [
-    "Cuban Revolution",
-    "Release of Nelson Mandela from prison",
-    "Founding of the People's Republic of China",
-    "Unification of Germany"
+    "Wall Street Crash and start of the Great Depression",
+    "Establishment of the World Trade Organization",
+    "Rio Earth Summit",
+    "Defeat of the Spanish Armada"
    ],
-   "answer": 0,
-   "explanation": "Cuban Revolution took place in 1959.",
+   "answer": 3,
+   "explanation": "Defeat of the Spanish Armada took place in 1588.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0626",
+   "id": "gk-misc-p06-0330",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Ahom Kingdom - Sukaphaa",
     "Satavahana Dynasty - Simuka",
-    "Sayyid Dynasty - Khizr Khan",
-    "Pallava Dynasty - Babur"
+    "Ahom Kingdom - Jalal-ud-din Khalji",
+    "Khilji Dynasty - Jalal-ud-din Khalji",
+    "Lodi Dynasty - Bahlul Lodi"
    ],
-   "answer": 3,
-   "explanation": "The pair Pallava Dynasty - Babur is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Ahom Kingdom - Jalal-ud-din Khalji is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0627",
+   "id": "gk-misc-p06-0331",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Tipu Sultan - Tiger of Mysore",
-    "Tipu Sultan - Nominal leader of the Revolt of 1857",
-    "Tipu Sultan - Won the First Battle of Panipat in 1526",
-    "Tipu Sultan - Founded the Maratha empire and was crowned in 1674"
+    "Babur - Shifted the capital from Delhi to Daulatabad",
+    "Babur - Known as Alamgir and ruled for nearly 50 years",
+    "Babur - Won the First Battle of Panipat in 1526",
+    "Babur - Founded the Maratha empire and was crowned in 1674"
    ],
-   "answer": 0,
-   "explanation": "Only Tipu Sultan - Tiger of Mysore is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Babur - Won the First Battle of Panipat in 1526 is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0628",
+   "id": "gk-misc-p06-0332",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Tatya Tope - Author of the national anthem of India",
-    "Tatya Tope - Leader of the 1974-77 movement",
+    "Tatya Tope - Founder of Banaras Hindu University",
+    "Tatya Tope - Revolutionary who died at Alfred Park",
     "Tatya Tope - General of the Revolt of 1857",
-    "Tatya Tope - Queen who fought at Jhansi in 1857"
+    "Tatya Tope - Revolutionary executed with Bhagat Singh"
    ],
    "answer": 2,
    "explanation": "Only Tatya Tope - General of the Revolt of 1857 is correctly matched.",
@@ -9439,223 +4999,208 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0629",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "gk-misc-p06-0333",
+   "question": "Articles 14-18 of the Constitution deals with which of the following?",
    "options": [
-    "Emergency provisions - Article 1",
-    "Emergency provisions - Articles 25-28",
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Emergency provisions - Article 148"
+    "Citizenship",
+    "Right against Exploitation",
+    "Right to Equality",
+    "Appointment of the Chief Justice of India"
    ],
    "answer": 2,
-   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
+   "explanation": "Articles 14-18 deals with Right to Equality.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0630",
+   "id": "gk-misc-p06-0334",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First meeting of the Constituent Assembly - 552 members",
-    "First meeting of the Constituent Assembly - A Sovereign Socialist Secular Democratic Republic",
-    "First meeting of the Constituent Assembly - 9 December 1946",
-    "First meeting of the Constituent Assembly - Habeas Corpus"
+    "Term of the President of India - The Lok Sabha",
+    "Term of the President of India - 5 years",
+    "Term of the President of India - 12",
+    "Term of the President of India - 6"
    ],
-   "answer": 2,
-   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Term of the President of India - 5 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0631",
+   "id": "gk-misc-p06-0335",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Chief Justice of India - Head of the Indian judiciary",
-    "Chief Justice of India - Law-making body of a State",
-    "Chief Justice of India - Council of States, permanent house",
-    "Chief Justice of India - Watches over vigilance in government"
+    "IRDAI - Central bank and monetary authority",
+    "IRDAI - Protects human rights in India",
+    "IRDAI - Head of the Union Government",
+    "IRDAI - Regulator of the insurance sector"
    ],
-   "answer": 0,
-   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
+   "answer": 3,
+   "explanation": "Only IRDAI - Regulator of the insurance sector is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0632",
-   "question": "On which date is World Habitat Day observed?",
+   "id": "gk-misc-p06-0336",
+   "question": "On which date is Engineers' Day (India) observed?",
    "options": [
-    "10 January",
-    "21 November",
-    "18 December",
-    "first Monday of October"
+    "21 June",
+    "22 December",
+    "15 September",
+    "7 April"
    ],
-   "answer": 3,
-   "explanation": "World Habitat Day is observed on first Monday of October.",
+   "answer": 2,
+   "explanation": "Engineers' Day (India) is observed on 15 September.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0633",
-   "question": "Which of the following organisations has its headquarters at Gland?",
+   "id": "gk-misc-p06-0337",
+   "question": "Which of the following organisations has its headquarters at The Hague?",
    "options": [
-    "ASEAN",
-    "National Aeronautics and Space Administration",
-    "UN High Commissioner for Refugees",
-    "World Wide Fund for Nature"
+    "Amnesty International",
+    "OECD",
+    "International Court of Justice",
+    "International Labour Organization headquarters city"
    ],
-   "answer": 3,
-   "explanation": "World Wide Fund for Nature is headquartered at Gland.",
+   "answer": 2,
+   "explanation": "International Court of Justice is headquartered at The Hague.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0634",
+   "id": "gk-misc-p06-0338",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
     "Kabaddi - 7",
-    "Water polo - 7",
-    "Rugby sevens - 11",
-    "Rugby union - 15"
+    "Baseball - 9",
+    "Rugby sevens - 7",
+    "Throwball - 2"
    ],
-   "answer": 2,
-   "explanation": "The pair Rugby sevens - 11 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Throwball - 2 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0635",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Corbillon Cup - Badminton",
-    "Corbillon Cup - Cricket",
-    "Corbillon Cup - Table Tennis",
-    "Corbillon Cup - Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0636",
+   "id": "gk-misc-p06-0339",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Gandhi Peace Prize - Highest literary award of India",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Gandhi Peace Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Gandhi Peace Prize - Indian award for research"
+    "Pulitzer Prize - Indian award in agricultural science",
+    "Pulitzer Prize - American award for music",
+    "Pulitzer Prize - Literary award for Indian languages",
+    "Pulitzer Prize - American award for journalism and letters"
    ],
-   "answer": 1,
-   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0637",
-   "question": "Which of the following books was written by Kalidasa?",
+   "id": "gk-misc-p06-0340",
+   "question": "Which of the following books was written by Vishnu Sharma?",
    "options": [
-    "Ramayana",
-    "The Odyssey",
-    "Gitanjali: Rabindranath Tagore's Nobel work",
-    "Meghaduta"
+    "The God of Small Things",
+    "Paradise Lost",
+    "Panchatantra",
+    "Gitanjali and Other Songs"
    ],
-   "answer": 3,
-   "explanation": "Meghaduta was written by Kalidasa.",
+   "answer": 2,
+   "explanation": "Panchatantra was written by Vishnu Sharma.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0638",
+   "id": "gk-misc-p06-0341",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First human in space - Yuri Gagarin",
-    "First human in space - Uruguay",
-    "First human in space - Roald Amundsen",
-    "First human in space - Amelia Earhart"
+    "First woman Prime Minister in the world - Sirimavo Bandaranaike",
+    "First woman Prime Minister in the world - Marie Curie",
+    "First woman Prime Minister in the world - Karnam Malleswari",
+    "First woman Prime Minister in the world - Amelia Earhart"
    ],
    "answer": 0,
-   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
+   "explanation": "Only First woman Prime Minister in the world - Sirimavo Bandaranaike is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0639",
-   "question": "Which country shares the longest border with India?",
+   "id": "gk-misc-p06-0342",
+   "question": "Which country is known as the Land of Windmills?",
    "options": [
-    "Bangladesh",
-    "West Bengal",
-    "Kolkata",
-    "Antarctica"
+    "Udaipur",
+    "Suez Canal",
+    "Punjab",
+    "Netherlands"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0640",
-   "question": "Which is the largest country in Africa by area?",
+   "id": "gk-misc-p06-0343",
+   "question": "Which lake is the highest navigable lake in the world?",
    "options": [
+    "Lake Titicaca",
     "China",
-    "Algeria",
-    "Suez Canal",
-    "Kalahari Desert"
+    "Narmada",
+    "Sambhar Lake"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0641",
+   "id": "gk-misc-p06-0344",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which instrument measures rainfall - Rain gauge",
-    "Which instrument measures rainfall - Venus",
-    "Which instrument measures rainfall - Jupiter",
-    "Which instrument measures rainfall - Mawsynram"
+    "What are the pre-monsoon showers in Karnataka called - Lava",
+    "What are the pre-monsoon showers in Karnataka called - Jaisalmer",
+    "What are the pre-monsoon showers in Karnataka called - Talc",
+    "What are the pre-monsoon showers in Karnataka called - Cherry blossom showers"
    ],
-   "answer": 0,
-   "explanation": "Only Which instrument measures rainfall - Rain gauge is correctly matched.",
+   "answer": 3,
+   "explanation": "Only What are the pre-monsoon showers in Karnataka called - Cherry blossom showers is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0642",
+   "id": "gk-misc-p06-0345",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Kyanite - Andhra Pradesh",
-    "Barytes - Andhra Pradesh",
-    "Gold - Karnataka",
-    "Diamond - Madhya Pradesh"
+    "Iron ore - Odisha",
+    "Copper - Rajasthan",
+    "Uranium - Rajasthan",
+    "Limestone - Madhya Pradesh"
    ],
-   "answer": 0,
-   "explanation": "The pair Kyanite - Andhra Pradesh is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Uranium - Rajasthan is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0643",
-   "question": "Which committee recommended the monetary policy framework in India?",
+   "id": "gk-misc-p06-0346",
+   "question": "What is a tax whose rate rises with income called?",
    "options": [
-    "Urjit Patel Committee",
-    "Balance of trade",
-    "Punjab National Bank",
-    "Central Board of Indirect Taxes and Customs"
+    "Progressive tax",
+    "1935",
+    "DICGC",
+    "2010"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -9664,3013 +5209,373 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0644",
-   "question": "Choose the word most similar in meaning to Indict.",
+   "id": "gk-misc-p06-0347",
+   "question": "Choose the word most similar in meaning to Contempt.",
    "options": [
-    "Error",
-    "Weaken",
-    "Charge",
-    "Embodiment"
+    "Scorn",
+    "Lively",
+    "Contempt",
+    "Relevant"
    ],
-   "answer": 2,
-   "explanation": "Indict means Charge.",
+   "answer": 0,
+   "explanation": "Contempt means Scorn.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0645",
-   "question": "Choose the word most opposite in meaning to Famine.",
+   "id": "gk-misc-p06-0348",
+   "question": "Choose the word most opposite in meaning to Recalcitrant.",
    "options": [
-    "Blameworthy",
-    "Plenty",
-    "Incompetent",
-    "Impossible"
+    "Obedient",
+    "Replenish",
+    "Apathetic",
+    "Accept"
    ],
-   "answer": 1,
-   "explanation": "The opposite of Famine is Plenty.",
+   "answer": 0,
+   "explanation": "The opposite of Recalcitrant is Obedient.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0646",
-   "question": "What is the meaning of the idiom 'Tide over'?",
+   "id": "gk-misc-p06-0349",
+   "question": "What is the meaning of the idiom 'Catch red-handed'?",
    "options": [
-    "Help in a difficult period",
-    "A person used by another",
-    "A railway engine",
-    "To be involved in everything"
+    "To be honest",
+    "Catch in the act of doing wrong",
+    "Without wasting words",
+    "Think before acting"
    ],
-   "answer": 0,
-   "explanation": "'Tide over' means Help in a difficult period.",
+   "answer": 1,
+   "explanation": "'Catch red-handed' means Catch in the act of doing wrong.",
    "topic": "Idioms and Phrases",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0647",
-   "question": "Choose the one word substitute for: One who cannot be imitated",
+   "id": "gk-misc-p06-0350",
+   "question": "Choose the one word substitute for: One who studies rocks",
    "options": [
-    "Psychologist",
-    "Recluse",
-    "Inimitable",
-    "Insolvent"
+    "Contagious",
+    "Somniloquist",
+    "Chauffeur",
+    "Geologist"
    ],
-   "answer": 2,
-   "explanation": "One who cannot be imitated — Inimitable.",
+   "answer": 3,
+   "explanation": "One who studies rocks — Geologist.",
    "topic": "One Word Substitution",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0648",
+   "id": "gk-misc-p06-0351",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Disappoint",
-    "Fourth",
-    "Heroes",
-    "Hygiene"
+    "Receive",
+    "Attendence",
+    "Procede",
+    "Greatful"
    ],
    "answer": 0,
-   "explanation": "The correct spelling is Disappoint.",
+   "explanation": "The correct spelling is Receive.",
    "topic": "Spellings",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0649",
-   "question": "Which of the following is the plural form of Thesis?",
+   "id": "gk-misc-p06-0352",
+   "question": "What is the plural of Louse?",
    "options": [
-    "Men",
-    "Theses",
-    "Bases",
-    "Lice"
+    "Phenomena",
+    "Armies",
+    "Lice",
+    "Oxen"
    ],
-   "answer": 1,
-   "explanation": "The plural of Thesis is Theses.",
+   "answer": 2,
+   "explanation": "The plural of Louse is Lice.",
    "topic": "Plurals",
-   "level": 2,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0650",
-   "question": "The masculine form of Girl is which of the following?",
+   "id": "gk-misc-p06-0353",
+   "question": "The masculine form of Bitch is which of the following?",
    "options": [
-    "Drake",
     "Dog",
     "Boy",
-    "Nephew"
+    "Godfather",
+    "Bull"
    ],
-   "answer": 2,
-   "explanation": "Girl is the feminine of Boy.",
+   "answer": 0,
+   "explanation": "Bitch is the feminine of Dog.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0651",
-   "question": "What is the superlative degree of Intelligent?",
+   "id": "gk-misc-p06-0354",
+   "question": "What is the superlative degree of Good?",
    "options": [
-    "Widest",
-    "Simplest",
-    "Wisest",
-    "Most intelligent"
+    "Noblest",
+    "Best",
+    "Bravest",
+    "Biggest"
    ],
-   "answer": 3,
-   "explanation": "Intelligent — More intelligent — Most intelligent.",
+   "answer": 1,
+   "explanation": "Good — Better — Best.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0652",
+   "id": "gk-misc-p06-0355",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "She is afraid ____ dogs. - with",
-    "She is afraid ____ dogs. - from",
-    "She is afraid ____ dogs. - on",
-    "She is afraid ____ dogs. - of"
+    "She has been waiting ____ two hours. - over",
+    "She has been waiting ____ two hours. - with",
+    "She has been waiting ____ two hours. - of",
+    "She has been waiting ____ two hours. - for"
    ],
    "answer": 3,
-   "explanation": "Only She is afraid ____ dogs. - of is correctly matched.",
+   "explanation": "Only She has been waiting ____ two hours. - for is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0653",
-   "question": "Which Indian railway station has the most platforms?",
+   "id": "gk-misc-p06-0356",
+   "question": "Which Indian port is the largest container port in the country?",
    "options": [
-    "Howrah Junction",
-    "Kerala",
-    "Karpoori Thakur",
-    "2000"
+    "Tejas",
+    "Jawaharlal Nehru Port",
+    "Jal Jeevan Mission",
+    "Bhubaneswar"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0654",
-   "question": "Which scheme is described as: Financial inclusion through zero balance bank accounts?",
+   "id": "gk-misc-p06-0357",
+   "question": "Which scheme is described as: Cleanliness and sanitation for all?",
    "options": [
-    "Ayushman Bharat Vay Vandana Card",
+    "Swachh Bharat Mission",
     "Pradhan Mantri Jan Dhan Yojana",
-    "PM Surya Ghar Muft Bijli Yojana",
-    "Atal Pension Yojana"
+    "Atmanirbhar Bharat Abhiyan",
+    "Ujjwala 2.0"
    ],
-   "answer": 1,
-   "explanation": "Financial inclusion through zero balance bank accounts describes Pradhan Mantri Jan Dhan Yojana.",
+   "answer": 0,
+   "explanation": "Cleanliness and sanitation for all describes Swachh Bharat Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0655",
-   "question": "Which mission is described as: Soft landing near the lunar south pole?",
+   "id": "gk-misc-p06-0358",
+   "question": "Which mission is described as: Electric vehicle promotion?",
    "options": [
-    "e-Kranti",
-    "Ujjwala Mission",
+    "Bharat Bill Payment System",
+    "Chandrayaan-1",
     "Chandrayaan-3",
-    "Gaganyaan"
-   ],
-   "answer": 2,
-   "explanation": "Soft landing near the lunar south pole describes Chandrayaan-3.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0656",
-   "question": "TCP/IP is best described as which of the following?",
-   "options": [
-    "Language used to query databases",
-    "Software that detects and removes malicious programs",
-    "Human readable name of a website",
-    "Core suite of internet protocols"
-   ],
-   "answer": 3,
-   "explanation": "TCP/IP — Core suite of internet protocols.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0657",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "F2 - Find text in a document",
-    "Shift + Delete - Delete an item permanently",
-    "Ctrl + Backspace - Delete the previous word",
-    "Windows + L - Lock the computer"
-   ],
-   "answer": 0,
-   "explanation": "The pair F2 - Find text in a document is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0658",
-   "question": "Which of the following pairs of extension and file type is correctly matched?",
-   "options": [
-    ".exe - Batch file",
-    ".exe - Microsoft Excel workbook",
-    ".exe - Portable Document Format file",
-    ".exe - Executable program file"
-   ],
-   "answer": 3,
-   "explanation": "Only .exe - Executable program file is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0659",
-   "question": "What is the full form of PMFBY?",
-   "options": [
-    "One Time Password",
-    "United Nations High Commissioner for Refugees",
-    "Pradhan Mantri Fasal Bima Yojana",
-    "Federation Internationale de Football Association"
-   ],
-   "answer": 2,
-   "explanation": "PMFBY stands for Pradhan Mantri Fasal Bima Yojana.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0660",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
-    "International Solar Alliance - Cooperation on solar energy",
-    "Stockholm Convention - Elimination of persistent organic pollutants",
-    "Global Tiger Initiative - Conservation of biological diversity"
-   ],
-   "answer": 3,
-   "explanation": "The pair Global Tiger Initiative - Conservation of biological diversity is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0661",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Electronic waste - Releases heavy metals when dumped improperly",
-    "Radioactive waste - Causes genetic damage and cancer",
-    "Chlorofluorocarbons - Destroy the ozone layer",
-    "Thermal discharge from power plants - Bioaccumulates and damages the brain"
-   ],
-   "answer": 3,
-   "explanation": "The pair Thermal discharge from power plants - Bioaccumulates and damages the brain is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0662",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Seshachalam Biosphere Reserve - Rajasthan",
-    "Kanchenjunga Biosphere Reserve - Sikkim",
-    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
-    "Cold Desert Biosphere Reserve - Himachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Seshachalam Biosphere Reserve - Rajasthan is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0663",
-   "question": "What is the capital of Turkey?",
-   "options": [
-    "Montevideo",
-    "Ankara",
-    "Dhaka",
-    "Bogota"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Turkey is Ankara.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0664",
-   "question": "Which element has the chemical symbol Md?",
-   "options": [
-    "Vanadium",
-    "Mendelevium",
-    "Silver",
-    "Rutherfordium"
-   ],
-   "answer": 1,
-   "explanation": "Md is the symbol of Mendelevium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0665",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Himachal Pradesh - Lucknow",
-    "Himachal Pradesh - Shillong",
-    "Himachal Pradesh - Shimla",
-    "Himachal Pradesh - Thiruvananthapuram"
-   ],
-   "answer": 2,
-   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0666",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian to win an individual Olympic gold - Pratibha Patil",
-    "First Indian to win an individual Olympic gold - Aryabhata",
-    "First Indian to win an individual Olympic gold - Abhinav Bindra",
-    "First Indian to win an individual Olympic gold - H. J. Kania"
-   ],
-   "answer": 2,
-   "explanation": "Only First Indian to win an individual Olympic gold - Abhinav Bindra is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0667",
-   "question": "Which of the following dances is associated with Kerala?",
-   "options": [
-    "Theyyam",
-    "Kathak",
-    "Gotipua",
-    "Tamasha"
-   ],
-   "answer": 0,
-   "explanation": "Theyyam is associated with Kerala.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0668",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Chhath Puja - Bihar",
-    "Chhath Puja - Madhya Pradesh",
-    "Chhath Puja - Rajasthan",
-    "Chhath Puja - Assam"
-   ],
-   "answer": 0,
-   "explanation": "Only Chhath Puja - Bihar is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0669",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sabarmati - Udaipur",
-    "Sabarmati - Sihawa",
-    "Sabarmati - Baralacha La",
-    "Sabarmati - Satopanth Glacier"
-   ],
-   "answer": 0,
-   "explanation": "Only Sabarmati - Udaipur is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0670",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Nagarjuna Sagar Dam - Krishna",
-    "Srisailam Dam - Krishna",
-    "Tehri Dam - Bhagirathi",
-    "Maithon Dam - Narmada"
-   ],
-   "answer": 3,
-   "explanation": "The pair Maithon Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0671",
-   "question": "Nagi / Nakti Bird Sanctuary is located in which state?",
-   "options": [
-    "Haryana",
-    "Bihar",
-    "West Bengal",
-    "Kerala"
-   ],
-   "answer": 1,
-   "explanation": "Nagi / Nakti Bird Sanctuary is located in Bihar.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0672",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Khardung La - Arunachal Pradesh",
-    "Khardung La - Himachal Pradesh",
-    "Khardung La - Ladakh",
-    "Khardung La - Maharashtra"
-   ],
-   "answer": 2,
-   "explanation": "Only Khardung La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0673",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Electrical conductance - Siemens",
-    "Electrical conductance - Watt",
-    "Electrical conductance - Volt",
-    "Electrical conductance - Lumen"
-   ],
-   "answer": 0,
-   "explanation": "Only Electrical conductance - Siemens is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0674",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Hygrometer - Heartbeats",
-    "Hygrometer - Humidity",
-    "Hygrometer - Wind speed",
-    "Hygrometer - Time accurately"
-   ],
-   "answer": 1,
-   "explanation": "Only Hygrometer - Humidity is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0675",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Liver - Detoxification and bile secretion",
-    "Liver - Transmission of nerve impulses",
-    "Liver - Taste and speech",
-    "Liver - Production of eggs"
-   ],
-   "answer": 0,
-   "explanation": "Only Liver - Detoxification and bile secretion is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0676",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B7 - Xerophthalmia",
-    "Vitamin B7 - Beri Beri",
-    "Vitamin B7 - Dermatitis",
-    "Vitamin B7 - Anaemia and bone disorders"
-   ],
-   "answer": 2,
-   "explanation": "Only Vitamin B7 - Dermatitis is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0677",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Chikungunya - Chikungunya virus",
-    "Chikungunya - Hepatitis B virus",
-    "Chikungunya - Variola virus",
-    "Chikungunya - Treponema pallidum bacteria"
-   ],
-   "answer": 0,
-   "explanation": "Only Chikungunya - Chikungunya virus is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0678",
-   "question": "Wright Brothers is associated with which of the following?",
-   "options": [
-    "DNA double helix structure",
-    "Proton",
-    "Aeroplane",
-    "Electric generator"
-   ],
-   "answer": 2,
-   "explanation": "Wright Brothers is associated with Aeroplane.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0679",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Washing soda - Acetic acid (CH3COOH)",
-    "Washing soda - Sodium carbonate (Na2CO3)",
-    "Washing soda - Deuterium oxide (D2O)",
-    "Washing soda - Calcium hydroxide (Ca(OH)2)"
-   ],
-   "answer": 1,
-   "explanation": "Only Washing soda - Sodium carbonate (Na2CO3) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0680",
-   "question": "Physics is the study of which of the following?",
-   "options": [
-    "Sound",
-    "Ageing",
-    "Matter, energy and their interactions",
-    "Silk production"
-   ],
-   "answer": 2,
-   "explanation": "Physics is the study of Matter, energy and their interactions.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0681",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Olympus Mons - Red Planet",
-    "Olympus Mons - Position from the Sun",
-    "Olympus Mons - Natural satellite of Earth",
-    "Olympus Mons - Largest volcano in the Solar System"
-   ],
-   "answer": 3,
-   "explanation": "Only Olympus Mons - Largest volcano in the Solar System is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0682",
-   "question": "Which scientist is associated with Laws of motion and gravitation?",
-   "options": [
-    "S. N. Bose",
-    "Karl Landsteiner",
-    "Isaac Newton",
-    "Salim Ali"
-   ],
-   "answer": 2,
-   "explanation": "Laws of motion and gravitation is associated with Isaac Newton.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0683",
-   "question": "Which of the following events took place in 1946?",
-   "options": [
-    "First meeting of the Constituent Assembly",
-    "Demonetisation of high value currency notes",
-    "Indira Gandhi became Prime Minister",
-    "Quit India Movement launched"
-   ],
-   "answer": 0,
-   "explanation": "First meeting of the Constituent Assembly took place in 1946.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0684",
-   "question": "Which of the following events took place in 1990?",
-   "options": [
-    "Beginning of the Korean War",
-    "Release of Nelson Mandela from prison",
-    "Assassination of Abraham Lincoln",
-    "Rio Earth Summit"
-   ],
-   "answer": 1,
-   "explanation": "Release of Nelson Mandela from prison took place in 1990.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0685",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Sunga Dynasty - Babur",
-    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
-    "Chola Dynasty (imperial phase) - Rajaraja Chola I",
-    "Pallava Dynasty - Simhavarman"
-   ],
-   "answer": 0,
-   "explanation": "The pair Sunga Dynasty - Babur is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0686",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Tipu Sultan - Tiger of Mysore",
-    "Tipu Sultan - Built the Taj Mahal",
-    "Tipu Sultan - Greatest of the Peshwas",
-    "Tipu Sultan - Built canals and founded Firozabad"
-   ],
-   "answer": 0,
-   "explanation": "Only Tipu Sultan - Tiger of Mysore is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0687",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Tatya Tope - Grand Old Man of India",
-    "Tatya Tope - Father of the Nation",
-    "Tatya Tope - General of the Revolt of 1857",
-    "Tatya Tope - Nightingale of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Tatya Tope - General of the Revolt of 1857 is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0688",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Emergency provisions - Article 165",
-    "Emergency provisions - Part XVIII, Articles 352-360",
-    "Emergency provisions - Article 324",
-    "Emergency provisions - Article 81"
-   ],
-   "answer": 1,
-   "explanation": "Only Emergency provisions - Part XVIII, Articles 352-360 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0689",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First meeting of the Constituent Assembly - Ireland",
-    "First meeting of the Constituent Assembly - 6 years",
-    "First meeting of the Constituent Assembly - Article 112 (Annual Financial Statement)",
-    "First meeting of the Constituent Assembly - 9 December 1946"
-   ],
-   "answer": 3,
-   "explanation": "Only First meeting of the Constituent Assembly - 9 December 1946 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0690",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "Chief Justice of India - Head of the Indian judiciary",
-    "Chief Justice of India - Recommends distribution of taxes between the Centre and States",
-    "Chief Justice of India - Chief legal adviser to the Government of India",
-    "Chief Justice of India - Administered by the President through administrators"
-   ],
-   "answer": 0,
-   "explanation": "Only Chief Justice of India - Head of the Indian judiciary is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0691",
-   "question": "On which date is World Braille Day observed?",
-   "options": [
-    "25 January",
-    "26 July",
-    "21 May",
-    "4 January"
-   ],
-   "answer": 3,
-   "explanation": "World Braille Day is observed on 4 January.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0692",
-   "question": "Which of the following organisations has its headquarters at Zurich?",
-   "options": [
-    "National Aeronautics and Space Administration",
-    "FIFA",
-    "UN High Commissioner for Refugees",
-    "United Nations"
-   ],
-   "answer": 1,
-   "explanation": "FIFA is headquartered at Zurich.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0693",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Korfball - 8",
-    "Throwball - 7",
-    "Hockey - 11",
-    "Handball - 11"
-   ],
-   "answer": 3,
-   "explanation": "The pair Handball - 11 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0694",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Corbillon Cup - Hockey",
-    "Corbillon Cup - Football",
-    "Corbillon Cup - Tennis",
-    "Corbillon Cup - Table Tennis"
-   ],
-   "answer": 3,
-   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0695",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Gandhi Peace Prize - UNESCO award for popularisation of science",
-    "Gandhi Peace Prize - Coaching excellence in Indian sports",
-    "Gandhi Peace Prize - Fourth highest civilian award of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0696",
-   "question": "Which of the following books was written by Jane Austen?",
-   "options": [
-    "Paradise Lost",
-    "Unbreakable",
-    "Pride and Prejudice",
-    "The Jungle Book"
-   ],
-   "answer": 2,
-   "explanation": "Pride and Prejudice was written by Jane Austen.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0697",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First human in space - Abhinav Bindra",
-    "First human in space - Yuri Gagarin",
-    "First human in space - Junko Tabei",
-    "First human in space - Karnam Malleswari"
-   ],
-   "answer": 1,
-   "explanation": "Only First human in space - Yuri Gagarin is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0698",
-   "question": "Which is the longest river in Europe?",
-   "options": [
-    "Tibetan Plateau",
-    "Volga",
-    "Andes",
-    "Bay of Bengal"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0699",
-   "question": "Which is the largest continent by area?",
-   "options": [
-    "Tropic of Capricorn",
-    "Rajasthan",
-    "Madhya Pradesh",
-    "Asia"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0700",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which instrument measures rainfall - Rain gauge",
-    "Which instrument measures rainfall - Eight",
-    "Which instrument measures rainfall - From the land to the sea",
-    "Which instrument measures rainfall - Eye"
-   ],
-   "answer": 0,
-   "explanation": "Only Which instrument measures rainfall - Rain gauge is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0701",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Rock phosphate - Rajasthan",
-    "Manganese - Madhya Pradesh",
-    "Iron ore - Odisha",
-    "Lead and zinc - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "The pair Manganese - Madhya Pradesh is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0702",
-   "question": "In which year was the Unified Payments Interface launched?",
-   "options": [
-    "D. Udaya Kumar",
-    "Insolvency and Bankruptcy Code, 2016",
-    "Pound Sterling",
-    "2016"
-   ],
-   "answer": 3,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0703",
-   "question": "Choose the word most similar in meaning to Vigilant.",
-   "options": [
-    "Watchful",
-    "Harmful",
-    "Denounce",
-    "Praiseworthy"
-   ],
-   "answer": 0,
-   "explanation": "Vigilant means Watchful.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0704",
-   "question": "Choose the word most opposite in meaning to Humane.",
-   "options": [
-    "Wealthy",
-    "Cruel",
-    "Agreement",
-    "Frugal"
-   ],
-   "answer": 1,
-   "explanation": "The opposite of Humane is Cruel.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0705",
-   "question": "What is the meaning of the idiom 'A bolt from the blue'?",
-   "options": [
-    "A controversial issue",
-    "To face danger boldly",
-    "An unexpected event",
-    "Support"
-   ],
-   "answer": 2,
-   "explanation": "'A bolt from the blue' means An unexpected event.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0706",
-   "question": "Choose the one word substitute for: One who can use both hands equally well",
-   "options": [
-    "Ambidextrous",
-    "Somniloquist",
-    "Philatelist",
-    "Herbivores"
-   ],
-   "answer": 0,
-   "explanation": "One who can use both hands equally well — Ambidextrous.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0707",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Occurred",
-    "Dilemma",
-    "Quantity",
-    "Villain"
-   ],
-   "answer": 3,
-   "explanation": "The correct spelling is Villain.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0708",
-   "question": "Which of the following is the plural form of Commander-in-Chief?",
-   "options": [
-    "Lookers-on",
-    "Lives",
-    "Commanders-in-Chief",
-    "Formulae"
-   ],
-   "answer": 2,
-   "explanation": "The plural of Commander-in-Chief is Commanders-in-Chief.",
-   "topic": "Plurals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0709",
-   "question": "The masculine form of Spinster is which of the following?",
-   "options": [
-    "Widower",
-    "Bachelor",
-    "Monk",
-    "Boar"
-   ],
-   "answer": 1,
-   "explanation": "Spinster is the feminine of Bachelor.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0710",
-   "question": "What is the superlative degree of Big?",
-   "options": [
-    "Lowest",
-    "Darkest",
-    "Biggest",
-    "Most intelligent"
-   ],
-   "answer": 2,
-   "explanation": "Big — Bigger — Biggest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0711",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "She is afraid ____ dogs. - of",
-    "She is afraid ____ dogs. - on",
-    "She is afraid ____ dogs. - with",
-    "She is afraid ____ dogs. - in"
-   ],
-   "answer": 0,
-   "explanation": "Only She is afraid ____ dogs. - of is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0712",
-   "question": "Which scheme provides cash transfer support to pregnant women?",
-   "options": [
-    "New Delhi",
-    "2021",
-    "NavIC",
-    "Pradhan Mantri Matru Vandana Yojana"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0713",
-   "question": "Which scheme is described as: India's central bank digital currency pilot?",
-   "options": [
-    "White Revolution 2.0",
-    "Production Linked Incentive Scheme",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "e-Rupee"
-   ],
-   "answer": 3,
-   "explanation": "India's central bank digital currency pilot describes e-Rupee.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0714",
-   "question": "Which mission is described as: Lifestyle for environment movement?",
-   "options": [
-    "Swachh Survekshan",
-    "Mission LiFE",
-    "Project Elephant",
     "Faster Adoption and Manufacturing of Electric Vehicles"
    ],
-   "answer": 1,
-   "explanation": "Lifestyle for environment movement describes Mission LiFE.",
+   "answer": 3,
+   "explanation": "Electric vehicle promotion describes Faster Adoption and Manufacturing of Electric Vehicles.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0715",
-   "question": "Overclocking is best described as which of the following?",
+   "id": "gk-misc-p06-0359",
+   "question": "Microphone is best described as which of the following?",
    "options": [
-    "Field that uniquely identifies a record",
-    "Data storage on remote internet servers",
+    "Organised collection of data",
     "Program that converts source code into machine code",
-    "Running a processor above its rated speed"
+    "Step by step method to solve a problem",
+    "Input device that captures sound"
    ],
    "answer": 3,
-   "explanation": "Overclocking — Running a processor above its rated speed.",
+   "explanation": "Microphone — Input device that captures sound.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0716",
+   "id": "gk-misc-p06-0360",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "PrtScr - Capture the screen",
-    "Alt + F4 - Close the active program",
-    "Ctrl + O - Show or hide the desktop",
-    "Windows + D - Show or hide the desktop"
+    "Ctrl + Backspace - Delete the previous word",
+    "Ctrl + P - Print the current document",
+    "Ctrl + F - Open a new window or document",
+    "Ctrl + O - Open an existing file"
    ],
    "answer": 2,
-   "explanation": "The pair Ctrl + O - Show or hide the desktop is not correctly matched.",
+   "explanation": "The pair Ctrl + F - Open a new window or document is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0717",
+   "id": "gk-misc-p06-0361",
    "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
-    ".exe - Java source file",
-    ".exe - Cascading style sheet file",
-    ".exe - Executable program file",
-    ".exe - Python source file"
-   ],
-   "answer": 2,
-   "explanation": "Only .exe - Executable program file is correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0718",
-   "question": "What is the full form of KYC?",
-   "options": [
-    "Know Your Customer",
-    "National Aeronautics and Space Administration",
-    "Navigation with Indian Constellation",
-    "Net Asset Value"
-   ],
-   "answer": 0,
-   "explanation": "KYC stands for Know Your Customer.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0719",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Ramsar Montreux Record - Conservation of biological diversity",
-    "Basel Convention - Control of transboundary movement of hazardous waste",
-    "Sendai Framework - Disaster risk reduction",
-    "Global Tiger Initiative - Conservation of wild tigers"
-   ],
-   "answer": 0,
-   "explanation": "The pair Ramsar Montreux Record - Conservation of biological diversity is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0720",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Phosphate detergents - Bioaccumulates and damages the brain",
-    "Methane - Potent greenhouse gas from livestock and paddy fields",
-    "Noise above 85 decibels - Causes hearing loss",
-    "Thermal discharge from power plants - Raises water temperature and harms aquatic life"
-   ],
-   "answer": 0,
-   "explanation": "The pair Phosphate detergents - Bioaccumulates and damages the brain is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0721",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Agasthyamalai Biosphere Reserve - Kerala and Tamil Nadu",
-    "Simlipal Biosphere Reserve - Odisha",
-    "Sundarbans Biosphere Reserve - West Bengal",
-    "Nanda Devi Biosphere Reserve - Tamil Nadu"
-   ],
-   "answer": 3,
-   "explanation": "The pair Nanda Devi Biosphere Reserve - Tamil Nadu is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0722",
-   "question": "What is the capital of Samoa?",
-   "options": [
-    "Paramaribo",
-    "Apia",
-    "Lisbon",
-    "Mbabane"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Samoa is Apia.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0723",
-   "question": "Which element has the chemical symbol Nb?",
-   "options": [
-    "Fermium",
-    "Hassium",
-    "Niobium",
-    "Iridium"
-   ],
-   "answer": 2,
-   "explanation": "Nb is the symbol of Niobium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0724",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Kerala - Aizawl",
-    "Kerala - Thiruvananthapuram",
-    "Kerala - Amaravati",
-    "Kerala - Chennai"
-   ],
-   "answer": 1,
-   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0725",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian woman to climb Mount Everest - Bachendri Pal",
-    "First Indian woman to climb Mount Everest - C. Rajagopalachari",
-    "First Indian woman to climb Mount Everest - Mahesh Bhupathi",
-    "First Indian woman to climb Mount Everest - Justice Fathima Beevi"
-   ],
-   "answer": 0,
-   "explanation": "Only First Indian woman to climb Mount Everest - Bachendri Pal is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0726",
-   "question": "Which of the following dances is associated with Assam?",
-   "options": [
-    "Kuchipudi",
-    "Pulikali",
-    "Tamasha",
-    "Sattriya"
-   ],
-   "answer": 3,
-   "explanation": "Sattriya is associated with Assam.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0727",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Ugadi - Karnataka",
-    "Ugadi - Gujarat",
-    "Ugadi - Rajasthan",
-    "Ugadi - Ladakh"
-   ],
-   "answer": 0,
-   "explanation": "Only Ugadi - Karnataka is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0728",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kaveri - Chota Nagpur Plateau",
-    "Kaveri - Amarkantak",
-    "Kaveri - Chamba",
-    "Kaveri - Talakaveri"
-   ],
-   "answer": 3,
-   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0729",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Tehri Dam - Bhagirathi",
-    "Farakka Barrage - Bhavani",
-    "Mettur Dam - Kaveri",
-    "Srisailam Dam - Krishna"
-   ],
-   "answer": 1,
-   "explanation": "The pair Farakka Barrage - Bhavani is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0730",
-   "question": "Melghat Tiger Reserve is located in which state?",
-   "options": [
-    "Bihar",
-    "Maharashtra",
-    "Uttarakhand",
-    "Madhya Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Melghat Tiger Reserve is located in Maharashtra.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0731",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Pangsau Pass - Jammu and Kashmir",
-    "Pangsau Pass - Arunachal Pradesh",
-    "Pangsau Pass - Rajasthan",
-    "Pangsau Pass - Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0732",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Pressure - Farad",
-    "Pressure - Newton",
-    "Pressure - Coulomb",
-    "Pressure - Pascal"
-   ],
-   "answer": 3,
-   "explanation": "Only Pressure - Pascal is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0733",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Ammeter - Electric current",
-    "Ammeter - Ionising radiation",
-    "Ammeter - Earthquakes",
-    "Ammeter - Objects above obstacles"
-   ],
-   "answer": 0,
-   "explanation": "Only Ammeter - Electric current is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0734",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Thyroid gland - Sensitive layer of the eye",
-    "Thyroid gland - Exchange of oxygen and carbon dioxide",
-    "Thyroid gland - Refraction of light in the eye",
-    "Thyroid gland - Secretion of thyroxine"
-   ],
-   "answer": 3,
-   "explanation": "Only Thyroid gland - Secretion of thyroxine is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0735",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B6 - Anaemia",
-    "Vitamin B6 - Pernicious anaemia",
-    "Vitamin B6 - Scurvy",
-    "Vitamin B6 - Dermatitis"
-   ],
-   "answer": 0,
-   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0736",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Plague - Measles virus",
-    "Plague - Human Immunodeficiency Virus",
-    "Plague - Mumps virus",
-    "Plague - Yersinia pestis bacteria"
-   ],
-   "answer": 3,
-   "explanation": "Only Plague - Yersinia pestis bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0737",
-   "question": "Frank Whittle is associated with which of the following?",
-   "options": [
-    "DNA double helix structure",
-    "Jet engine",
-    "Electric generator",
-    "Motor car"
-   ],
-   "answer": 1,
-   "explanation": "Frank Whittle is associated with Jet engine.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0738",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Gypsum - Magnesium oxide (MgO)",
-    "Gypsum - Ferrous sulphate (FeSO4.7H2O)",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Gypsum - Sodium carbonate (Na2CO3)"
-   ],
-   "answer": 2,
-   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0739",
-   "question": "Horticulture is the study of which of the following?",
-   "options": [
-    "Sound",
-    "Garden cultivation",
-    "Silk production",
-    "Viruses"
-   ],
-   "answer": 1,
-   "explanation": "Horticulture is the study of Garden cultivation.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0740",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Jupiter - Average Earth-Sun distance",
-    "Jupiter - Icy moon of Jupiter",
-    "Jupiter - Position from the Sun",
-    "Jupiter - Dwarf planet formerly ninth planet"
-   ],
-   "answer": 2,
-   "explanation": "Only Jupiter - Position from the Sun is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0741",
-   "question": "Which scientist is associated with Number theory?",
-   "options": [
-    "S. N. Bose",
-    "Srinivasa Ramanujan",
-    "Salim Ali",
-    "Daniel Fahrenheit"
-   ],
-   "answer": 1,
-   "explanation": "Number theory is associated with Srinivasa Ramanujan.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0742",
-   "question": "In which decade did the following event take place: Janata Party formed the government at the Centre?",
-   "options": [
-    "1980s",
-    "1960s",
-    "1970s",
-    "1880s"
-   ],
-   "answer": 2,
-   "explanation": "Janata Party formed the government at the Centre took place in the 1977s.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0743",
-   "question": "Which of the following events took place in 1815?",
-   "options": [
-    "Release of Nelson Mandela from prison",
-    "First powered flight by the Wright brothers",
-    "Glorious Revolution in England",
-    "Battle of Waterloo"
-   ],
-   "answer": 3,
-   "explanation": "Battle of Waterloo took place in 1815.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0744",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Slave Dynasty of Delhi - Qutb-ud-din Aibak",
-    "Pala Dynasty - Gopala",
-    "Sayyid Dynasty - Khizr Khan",
-    "Khilji Dynasty - Shivaji"
-   ],
-   "answer": 3,
-   "explanation": "The pair Khilji Dynasty - Shivaji is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0745",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Aurangzeb - Father of Tipu Sultan and ruler of Mysore",
-    "Aurangzeb - Famous Vijayanagara ruler and author of Amuktamalyada",
-    "Aurangzeb - Founded the Maratha empire and was crowned in 1674",
-    "Aurangzeb - Known as Alamgir and ruled for nearly 50 years"
-   ],
-   "answer": 3,
-   "explanation": "Only Aurangzeb - Known as Alamgir and ruled for nearly 50 years is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0746",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Chandrashekhar Azad - Leader of the Revolt at Kanpur",
-    "Chandrashekhar Azad - Revolutionary executed with Bhagat Singh",
-    "Chandrashekhar Azad - Revolutionary who died at Alfred Park",
-    "Chandrashekhar Azad - Author of the national anthem of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Chandrashekhar Azad - Revolutionary who died at Alfred Park is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0747",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Advocate General of a State - Article 165",
-    "Advocate General of a State - Part IX, Articles 243-243O",
-    "Advocate General of a State - Article 93",
-    "Advocate General of a State - Part IV, Articles 36-51"
-   ],
-   "answer": 0,
-   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0748",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Number of Parts in the Constitution (as amended) - The Chief Justice of the concerned High Court",
-    "Number of Parts in the Constitution (as amended) - The President of India",
-    "Number of Parts in the Constitution (as amended) - 25",
-    "Number of Parts in the Constitution (as amended) - 18 years"
-   ],
-   "answer": 2,
-   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0749",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog - Constitutional head of a State",
-    "NITI Aayog - Audits government accounts",
-    "NITI Aayog - Watches over vigilance in government",
-    "NITI Aayog - Policy think tank of the Government of India"
-   ],
-   "answer": 3,
-   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0750",
-   "question": "On which date is Teachers' Day (India) observed?",
-   "options": [
-    "10 February",
-    "5 September",
-    "24 October",
-    "28 February"
-   ],
-   "answer": 1,
-   "explanation": "Teachers' Day (India) is observed on 5 September.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0751",
-   "question": "Which of the following organisations has its headquarters at Manila?",
-   "options": [
-    "UNESCO",
-    "Asian Development Bank",
-    "NATO",
-    "Universal Postal Union"
-   ],
-   "answer": 1,
-   "explanation": "Asian Development Bank is headquartered at Manila.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0752",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Korfball - 6",
-    "Netball - 7",
-    "Basketball - 5",
-    "Handball - 7"
-   ],
-   "answer": 0,
-   "explanation": "The pair Korfball - 6 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0753",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Beighton Cup - Multi-sport",
-    "Beighton Cup - Football",
-    "Beighton Cup - Tennis",
-    "Beighton Cup - Hockey"
-   ],
-   "answer": 3,
-   "explanation": "Only Beighton Cup - Hockey is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0754",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Arjuna Award - American award for journalism and letters",
-    "Arjuna Award - British award for fiction",
-    "Arjuna Award - Outstanding performance in Indian sports",
-    "Arjuna Award - Fourth highest civilian award of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0755",
-   "question": "Which of the following books was written by Jawaharlal Nehru?",
-   "options": [
-    "Mahabharata",
-    "An Autobiography (Toward Freedom)",
-    "Gaban",
-    "Meghaduta"
-   ],
-   "answer": 1,
-   "explanation": "An Autobiography (Toward Freedom) was written by Jawaharlal Nehru.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0756",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First country to land a man on the Moon - Valentina Tereshkova",
-    "First country to land a man on the Moon - United States of America",
-    "First country to land a man on the Moon - Marie Curie",
-    "First country to land a man on the Moon - New Zealand"
-   ],
-   "answer": 1,
-   "explanation": "Only First country to land a man on the Moon - United States of America is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0757",
-   "question": "Which is the largest gulf in the world?",
-   "options": [
-    "Gulf of Mexico",
-    "Mauna Loa",
-    "Goa",
-    "Cuba"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0758",
-   "question": "Where are the Elephanta Caves located?",
-   "options": [
-    "Sundarbans Delta",
-    "Maharashtra",
-    "Baku",
-    "Norway"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0759",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "How many planets are there in the Solar System - Richter scale",
-    "How many planets are there in the Solar System - Loo",
-    "How many planets are there in the Solar System - Geology",
-    "How many planets are there in the Solar System - Eight"
-   ],
-   "answer": 3,
-   "explanation": "Only How many planets are there in the Solar System - Eight is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0760",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Lead and zinc - Maharashtra",
-    "Limestone - Madhya Pradesh",
-    "Rock phosphate - Rajasthan",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Lead and zinc - Maharashtra is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0761",
-   "question": "Which is the central bank of the United States?",
-   "options": [
-    "Union Budget",
-    "Federal Reserve",
-    "Reverse repo rate",
-    "Nifty"
-   ],
-   "answer": 1,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0762",
-   "question": "Choose the word most similar in meaning to Forbearance.",
-   "options": [
-    "Impending",
-    "Wasteful",
-    "Disgrace",
-    "Patience"
-   ],
-   "answer": 3,
-   "explanation": "Forbearance means Patience.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0763",
-   "question": "Choose the word most opposite in meaning to Esoteric.",
-   "options": [
-    "Talkative",
-    "Acquired",
-    "Familiar",
-    "Plentiful"
-   ],
-   "answer": 2,
-   "explanation": "The opposite of Esoteric is Familiar.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0764",
-   "question": "What is the meaning of the idiom 'In hot water'?",
-   "options": [
-    "By fair or unfair means",
-    "In trouble",
-    "Something that seems bad but turns out to be good",
-    "Gain an advantage secretly"
-   ],
-   "answer": 1,
-   "explanation": "'In hot water' means In trouble.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0765",
-   "question": "Choose the one word substitute for: A word formed from the initial letters of other words",
-   "options": [
-    "Entomologist",
-    "Apiary",
-    "Anarchy",
-    "Acronym"
-   ],
-   "answer": 3,
-   "explanation": "A word formed from the initial letters of other words — Acronym.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0766",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Intelligence",
-    "Interrupt",
-    "Separate",
-    "Recommend"
-   ],
-   "answer": 3,
-   "explanation": "The correct spelling is Recommend.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0767",
-   "question": "Which of the following is the plural form of Deer?",
-   "options": [
-    "Bacteria",
-    "Deer",
-    "Tomatoes",
-    "Armies"
-   ],
-   "answer": 1,
-   "explanation": "The plural of Deer is Deer.",
-   "topic": "Plurals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0768",
-   "question": "The masculine form of Goose is which of the following?",
-   "options": [
-    "Sir",
-    "Gander",
-    "Bachelor",
-    "Foster-father"
-   ],
-   "answer": 1,
-   "explanation": "Goose is the feminine of Gander.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0769",
-   "question": "What is the superlative degree of Courageous?",
-   "options": [
-    "Lowest",
-    "Most courageous",
-    "Most intelligent",
-    "Wisest"
-   ],
-   "answer": 1,
-   "explanation": "Courageous — More courageous — Most courageous.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0770",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "She is different ____ her sister. - on",
-    "She is different ____ her sister. - from",
-    "She is different ____ her sister. - to",
-    "She is different ____ her sister. - in"
-   ],
-   "answer": 1,
-   "explanation": "Only She is different ____ her sister. - from is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0771",
-   "question": "Which Indian chess player challenged for the world title in 2023?",
-   "options": [
-    "D. Gukesh",
-    "Ministry of Health and Family Welfare",
-    "Paris",
-    "Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0772",
-   "question": "Which scheme is described as: Support to traditional artisans and craftspeople?",
-   "options": [
-    "Beti Bachao Beti Padhao",
-    "PM Vishwakarma Yojana",
-    "Rashtriya Gokul Mission",
-    "Swachh Bharat Mission"
-   ],
-   "answer": 1,
-   "explanation": "Support to traditional artisans and craftspeople describes PM Vishwakarma Yojana.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0773",
-   "question": "Which mission is described as: Cloud computing initiative of the government?",
-   "options": [
-    "GSAT",
-    "MeghRaj",
-    "Mission LiFE",
-    "National Skill Development Mission"
-   ],
-   "answer": 1,
-   "explanation": "Cloud computing initiative of the government describes MeghRaj.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0774",
-   "question": "POP3 is best described as which of the following?",
-   "options": [
-    "Devices that work as soon as they are connected",
-    "Malicious program disguised as useful software",
-    "Protocol for retrieving email",
-    "Small file stored by a website in the browser"
-   ],
-   "answer": 2,
-   "explanation": "POP3 — Protocol for retrieving email.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0775",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Alt + Tab - Switch between open windows",
-    "F2 - Rename the selected item",
-    "Windows + D - Show or hide the desktop",
-    "Ctrl + W - Paste the clipboard content"
-   ],
-   "answer": 3,
-   "explanation": "The pair Ctrl + W - Paste the clipboard content is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0776",
-   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
-   "options": [
-    ".jpg - Batch file",
-    ".docx - Microsoft Word document",
-    ".zip - Compressed archive file",
-    ".java - Java source file"
-   ],
-   "answer": 0,
-   "explanation": "The pair .jpg - Batch file is not correctly matched.",
-   "topic": "File Extensions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0777",
-   "question": "What is the full form of RRB?",
-   "options": [
-    "Closed Circuit Television",
-    "Regional Rural Bank",
-    "Indian Institute of Management",
-    "Athletics track and field club naming"
-   ],
-   "answer": 1,
-   "explanation": "RRB stands for Regional Rural Bank.",
-   "topic": "Abbreviations",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0778",
-   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
-   "options": [
-    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius",
-    "Kigali Amendment - Phase down of hydrofluorocarbons",
-    "Stockholm Convention - Elimination of persistent organic pollutants",
-    "Ramsar Convention - Control of international trade in endangered species"
-   ],
-   "answer": 3,
-   "explanation": "The pair Ramsar Convention - Control of international trade in endangered species is not correctly matched.",
-   "topic": "Environmental Agreements",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0779",
-   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
-   "options": [
-    "Nitrogen oxides - Cause acid rain and smog",
-    "Oil spills - Damage marine life and coastlines",
-    "Chlorofluorocarbons - Destroy the ozone layer",
-    "Carbon dioxide - Causes skin lesions and cancer in groundwater"
-   ],
-   "answer": 3,
-   "explanation": "The pair Carbon dioxide - Causes skin lesions and cancer in groundwater is not correctly matched.",
-   "topic": "Pollutants and Effects",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0780",
-   "question": "Which of the following pairs of site and state is NOT correctly matched?",
-   "options": [
-    "Sundarbans Biosphere Reserve - Assam",
-    "Seshachalam Biosphere Reserve - Andhra Pradesh",
-    "Keoladeo Ghana - Rajasthan",
-    "Chilika Lake - Odisha"
-   ],
-   "answer": 0,
-   "explanation": "The pair Sundarbans Biosphere Reserve - Assam is not correctly matched.",
-   "topic": "Biosphere Reserves and Wetlands",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0781",
-   "question": "What is the capital of Kenya?",
-   "options": [
-    "Kathmandu",
-    "Gitega",
-    "Amman",
-    "Nairobi"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Kenya is Nairobi.",
-   "topic": "Countries, Capitals and Currencies",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0782",
-   "question": "Which element has the chemical symbol Ru?",
-   "options": [
-    "Lithium",
-    "Strontium",
-    "Fermium",
-    "Ruthenium"
-   ],
-   "answer": 3,
-   "explanation": "Ru is the symbol of Ruthenium.",
-   "topic": "Periodic Table",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0783",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Kerala - Chennai",
-    "Kerala - Thiruvananthapuram",
-    "Kerala - Chandigarh",
-    "Kerala - Itanagar"
-   ],
-   "answer": 1,
-   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0784",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "First Indian woman to climb Mount Everest - Tenzing Norgay",
-    "First Indian woman to climb Mount Everest - H. J. Kania",
-    "First Indian woman to climb Mount Everest - Bachendri Pal",
-    "First Indian woman to climb Mount Everest - Karnam Malleswari"
-   ],
-   "answer": 2,
-   "explanation": "Only First Indian woman to climb Mount Everest - Bachendri Pal is correctly matched.",
-   "topic": "First in India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0785",
-   "question": "Which of the following dances is associated with Uttar Pradesh?",
-   "options": [
-    "Hojagiri",
-    "Garba",
-    "Kathak",
-    "Sattriya"
-   ],
-   "answer": 2,
-   "explanation": "Kathak is associated with Uttar Pradesh.",
-   "topic": "Folk Dances of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0786",
-   "question": "Which of the following pairs of festival and state is correctly matched?",
-   "options": [
-    "Ugadi - Meghalaya",
-    "Ugadi - Arunachal Pradesh",
-    "Ugadi - Madhya Pradesh",
-    "Ugadi - Karnataka"
-   ],
-   "answer": 3,
-   "explanation": "Only Ugadi - Karnataka is correctly matched.",
-   "topic": "Festivals of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0787",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kaveri - Baralacha La",
-    "Kaveri - Amarkantak",
-    "Kaveri - Mapchachungo",
-    "Kaveri - Talakaveri"
-   ],
-   "answer": 3,
-   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0788",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Hirakud Dam - Mahanadi",
-    "Maithon Dam - Barakar",
-    "Indira Sagar Dam - Mahanadi",
-    "Omkareshwar Dam - Narmada"
-   ],
-   "answer": 2,
-   "explanation": "The pair Indira Sagar Dam - Mahanadi is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0789",
-   "question": "Rajgir Wildlife Sanctuary is located in which state?",
-   "options": [
-    "Maharashtra",
-    "Bihar",
-    "Jammu and Kashmir",
-    "Odisha"
-   ],
-   "answer": 1,
-   "explanation": "Rajgir Wildlife Sanctuary is located in Bihar.",
-   "topic": "National Parks and Tiger Reserves",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0790",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Pangsau Pass - Sikkim",
-    "Pangsau Pass - Himachal Pradesh",
-    "Pangsau Pass - Ladakh",
-    "Pangsau Pass - Arunachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0791",
-   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
-   "options": [
-    "Pressure - Volt",
-    "Pressure - Newton",
-    "Pressure - Weber",
-    "Pressure - Pascal"
-   ],
-   "answer": 3,
-   "explanation": "Only Pressure - Pascal is correctly matched.",
-   "topic": "SI Units",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0792",
-   "question": "Which of the following pairs of instrument and use is correctly matched?",
-   "options": [
-    "Ammeter - Small electric currents",
-    "Ammeter - Humidity",
-    "Ammeter - Electric current",
-    "Ammeter - Electric potential difference"
-   ],
-   "answer": 2,
-   "explanation": "Only Ammeter - Electric current is correctly matched.",
-   "topic": "Scientific Instruments",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0793",
-   "question": "Which of the following pairs of body part and function is correctly matched?",
-   "options": [
-    "Thyroid gland - Protection and temperature regulation",
-    "Thyroid gland - Increase surface area for absorption",
-    "Thyroid gland - Secretion of thyroxine",
-    "Thyroid gland - Control centre of the body"
-   ],
-   "answer": 2,
-   "explanation": "Only Thyroid gland - Secretion of thyroxine is correctly matched.",
-   "topic": "Human Body",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0794",
-   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
-   "options": [
-    "Vitamin B6 - Rickets",
-    "Vitamin B6 - Anaemia",
-    "Vitamin B6 - Night blindness",
-    "Vitamin B6 - Scurvy"
-   ],
-   "answer": 1,
-   "explanation": "Only Vitamin B6 - Anaemia is correctly matched.",
-   "topic": "Vitamins and Deficiencies",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0795",
-   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
-   "options": [
-    "Plague - Poliovirus",
-    "Plague - Sarcoptes scabiei mite",
-    "Plague - Yersinia pestis bacteria",
-    "Plague - Vibrio cholerae bacteria"
-   ],
-   "answer": 2,
-   "explanation": "Only Plague - Yersinia pestis bacteria is correctly matched.",
-   "topic": "Diseases and Causative Agents",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0796",
-   "question": "Jacob Perkins is associated with which of the following?",
-   "options": [
-    "Electron",
-    "Hydrogen",
-    "World Wide Web",
-    "Refrigerator"
-   ],
-   "answer": 3,
-   "explanation": "Jacob Perkins is associated with Refrigerator.",
-   "topic": "Inventions and Discoveries",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0797",
-   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
-   "options": [
-    "Gypsum - Hydrated magnesium silicate",
-    "Gypsum - Acetic acid (CH3COOH)",
-    "Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O)",
-    "Gypsum - Calcium carbonate (CaCO3)"
-   ],
-   "answer": 2,
-   "explanation": "Only Gypsum - Calcium sulphate dihydrate (CaSO4.2H2O) is correctly matched.",
-   "topic": "Chemical Names",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0798",
-   "question": "Taxonomy is the study of which of the following?",
-   "options": [
-    "Eyes",
-    "Atomic nuclei",
-    "Heart",
-    "Classification of organisms"
-   ],
-   "answer": 3,
-   "explanation": "Taxonomy is the study of Classification of organisms.",
-   "topic": "Branches of Science",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0799",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Jupiter - Nearest star to Earth",
-    "Jupiter - Natural satellite of Earth",
-    "Jupiter - Lights caused by solar particles near poles",
-    "Jupiter - Position from the Sun"
-   ],
-   "answer": 3,
-   "explanation": "Only Jupiter - Position from the Sun is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0800",
-   "question": "Which scientist is associated with Absolute temperature scale?",
-   "options": [
-    "Alexander Graham Bell",
-    "A. P. J. Abdul Kalam",
-    "Guglielmo Marconi",
-    "Lord Kelvin"
-   ],
-   "answer": 3,
-   "explanation": "Absolute temperature scale is associated with Lord Kelvin.",
-   "topic": "Scientists",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0801",
-   "question": "In which decade did the following event take place: Royal Indian Navy Mutiny?",
-   "options": [
-    "2000s",
-    "1940s",
-    "2010s",
-    "1970s"
-   ],
-   "answer": 1,
-   "explanation": "Royal Indian Navy Mutiny took place in the 1946s.",
-   "topic": "Indian History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0802",
-   "question": "Which of the following events took place in 2008?",
-   "options": [
-    "Iranian Revolution",
-    "Founding of NATO",
-    "Global financial crisis",
-    "Fall of Constantinople"
-   ],
-   "answer": 2,
-   "explanation": "Global financial crisis took place in 2008.",
-   "topic": "World History Events",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0803",
-   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
-   "options": [
-    "Bahmani Kingdom - Alauddin Bahman Shah",
-    "Slave Dynasty of Delhi - Kujula Kadphises",
-    "Satavahana Dynasty - Simuka",
-    "Pala Dynasty - Gopala"
-   ],
-   "answer": 1,
-   "explanation": "The pair Slave Dynasty of Delhi - Kujula Kadphises is not correctly matched.",
-   "topic": "Dynasties",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0804",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Aurangzeb - Greatest of the Peshwas",
-    "Aurangzeb - Famous Vijayanagara ruler and author of Amuktamalyada",
-    "Aurangzeb - Rani of Jhansi in the Revolt of 1857",
-    "Aurangzeb - Known as Alamgir and ruled for nearly 50 years"
-   ],
-   "answer": 3,
-   "explanation": "Only Aurangzeb - Known as Alamgir and ruled for nearly 50 years is correctly matched.",
-   "topic": "Rulers",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0805",
-   "question": "Which of the following pairs of person and title is correctly matched?",
-   "options": [
-    "Chandrashekhar Azad - First Education Minister of India",
-    "Chandrashekhar Azad - Soldier who sparked the Revolt of 1857",
-    "Chandrashekhar Azad - General of the Revolt of 1857",
-    "Chandrashekhar Azad - Revolutionary who died at Alfred Park"
-   ],
-   "answer": 3,
-   "explanation": "Only Chandrashekhar Azad - Revolutionary who died at Alfred Park is correctly matched.",
-   "topic": "Freedom Fighters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0806",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
-   "options": [
-    "Advocate General of a State - Article 76",
-    "Advocate General of a State - Article 165",
-    "Advocate General of a State - Article 360",
-    "Advocate General of a State - Part XVII, Articles 343-351"
-   ],
-   "answer": 1,
-   "explanation": "Only Advocate General of a State - Article 165 is correctly matched.",
-   "topic": "Constitution Articles",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0807",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Number of Parts in the Constitution (as amended) - The President of India",
-    "Number of Parts in the Constitution (as amended) - The Lok Sabha",
-    "Number of Parts in the Constitution (as amended) - 25",
-    "Number of Parts in the Constitution (as amended) - 26 November 1949"
-   ],
-   "answer": 2,
-   "explanation": "Only Number of Parts in the Constitution (as amended) - 25 is correctly matched.",
-   "topic": "Constitution Facts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0808",
-   "question": "Which of the following pairs of institution and description is correctly matched?",
-   "options": [
-    "NITI Aayog - Chief legal adviser to the Government of India",
-    "NITI Aayog - Audits government accounts",
-    "NITI Aayog - Head of the State Government",
-    "NITI Aayog - Policy think tank of the Government of India"
-   ],
-   "answer": 3,
-   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
-   "topic": "Institutions of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0809",
-   "question": "On which date is World Red Cross Day observed?",
-   "options": [
-    "9 August",
-    "8 May",
-    "23 April",
-    "17 November"
-   ],
-   "answer": 1,
-   "explanation": "World Red Cross Day is observed on 8 May.",
-   "topic": "Important Days",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0810",
-   "question": "Which of the following organisations has its headquarters at New York?",
-   "options": [
-    "UNICEF",
-    "Commonwealth of Nations",
-    "World Bank",
-    "International Olympic Committee"
-   ],
-   "answer": 0,
-   "explanation": "UNICEF is headquartered at New York.",
-   "topic": "Organisations and Headquarters",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0811",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Water polo - 7",
-    "Table tennis (singles) - 1",
-    "Cricket - 11",
-    "Baseball - 4"
-   ],
-   "answer": 3,
-   "explanation": "The pair Baseball - 4 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0812",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Arjuna Award - Awards for Indian cinema",
-    "Arjuna Award - Coaching excellence in Indian sports",
-    "Arjuna Award - Outstanding performance in Indian sports",
-    "Arjuna Award - Performing arts award of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0813",
-   "question": "Which of the following books was written by Maxim Gorky?",
-   "options": [
-    "Mother",
-    "Gitanjali: Rabindranath Tagore's Nobel work",
-    "Broken Wings",
-    "On the Origin of Species"
-   ],
-   "answer": 0,
-   "explanation": "Mother was written by Maxim Gorky.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0814",
-   "question": "Which of the following pairs of achievement and person is correctly matched?",
-   "options": [
-    "First country to land a man on the Moon - Greece",
-    "First country to land a man on the Moon - Edmund Hillary",
-    "First country to land a man on the Moon - United States of America",
-    "First country to land a man on the Moon - Sirimavo Bandaranaike"
-   ],
-   "answer": 2,
-   "explanation": "Only First country to land a man on the Moon - United States of America is correctly matched.",
-   "topic": "First in the World",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0815",
-   "question": "How many countries share a land border with India?",
-   "options": [
-    "India",
-    "Seven",
-    "Rome",
-    "Cuba"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0816",
-   "question": "Which city is known as the Eternal City?",
-   "options": [
-    "Rome",
-    "Suez Canal",
-    "Prime Meridian",
-    "Kazakhstan"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0817",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "How many planets are there in the Solar System - Mawsynram",
-    "How many planets are there in the Solar System - Eight",
-    "How many planets are there in the Solar System - Focus",
-    "How many planets are there in the Solar System - Tropical monsoon climate"
-   ],
-   "answer": 1,
-   "explanation": "Only How many planets are there in the Solar System - Eight is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0818",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Rock phosphate - Maharashtra",
-    "Coal - Jharkhand",
-    "Petroleum - Assam",
-    "Chromite - Odisha"
-   ],
-   "answer": 0,
-   "explanation": "The pair Rock phosphate - Maharashtra is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0819",
-   "question": "In which year was NITI Aayog constituted?",
-   "options": [
-    "Income inequality",
-    "GST",
-    "2015",
-    "1995"
-   ],
-   "answer": 2,
-   "explanation": "Economics and banking fact.",
-   "topic": "Economics and Banking",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0820",
-   "question": "Choose the word most similar in meaning to Stupendous.",
-   "options": [
-    "Compassionate",
-    "Astonishing",
-    "Predicament",
-    "Charity"
-   ],
-   "answer": 1,
-   "explanation": "Stupendous means Astonishing.",
-   "topic": "Synonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0821",
-   "question": "Choose the word most opposite in meaning to Corroborate.",
-   "options": [
-    "Yielding",
-    "Unruly",
-    "Contradict",
-    "Fruitful"
-   ],
-   "answer": 2,
-   "explanation": "The opposite of Corroborate is Contradict.",
-   "topic": "Antonyms",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0822",
-   "question": "What is the meaning of the idiom 'Blue blood'?",
-   "options": [
-    "Just in time",
-    "Noble birth",
-    "A weak point",
-    "Repeat the same point"
-   ],
-   "answer": 1,
-   "explanation": "'Blue blood' means Noble birth.",
-   "topic": "Idioms and Phrases",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0823",
-   "question": "Choose the one word substitute for: The killing of a whole race of people",
-   "options": [
-    "Genocide",
-    "Mortuary",
-    "Ambidextrous",
-    "Astronomer"
-   ],
-   "answer": 0,
-   "explanation": "The killing of a whole race of people — Genocide.",
-   "topic": "One Word Substitution",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0824",
-   "question": "Which of the following words is spelt correctly?",
-   "options": [
-    "Enrolment",
-    "Amateur",
-    "Misspell",
-    "Acquiesce"
-   ],
-   "answer": 1,
-   "explanation": "The correct spelling is Amateur.",
-   "topic": "Spellings",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0825",
-   "question": "Which of the following is the plural form of Wolf?",
-   "options": [
-    "Wolves",
-    "Analyses",
-    "Mice",
-    "Lookers-on"
-   ],
-   "answer": 0,
-   "explanation": "The plural of Wolf is Wolves.",
-   "topic": "Plurals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0826",
-   "question": "The masculine form of Daughter is which of the following?",
-   "options": [
-    "Godfather",
-    "Wizard",
-    "Son",
-    "Priest"
-   ],
-   "answer": 2,
-   "explanation": "Daughter is the feminine of Son.",
-   "topic": "Genders",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0827",
-   "question": "What is the superlative degree of Brave?",
-   "options": [
-    "Shallowest",
-    "Fattest",
-    "Cleverest",
-    "Bravest"
-   ],
-   "answer": 3,
-   "explanation": "Brave — Braver — Bravest.",
-   "topic": "Degrees of Comparison",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0828",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "She is different ____ her sister. - to",
-    "She is different ____ her sister. - in",
-    "She is different ____ her sister. - from",
-    "She is different ____ her sister. - with"
-   ],
-   "answer": 2,
-   "explanation": "Only She is different ____ her sister. - from is correctly matched.",
-   "topic": "Prepositions",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0829",
-   "question": "Which is the largest airport in India by area?",
-   "options": [
-    "Karpoori Thakur",
-    "Jawaharlal Nehru Port",
-    "Kerala",
-    "Indira Gandhi International Airport"
-   ],
-   "answer": 3,
-   "explanation": "Recent events and schemes.",
-   "topic": "Current Affairs",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0830",
-   "question": "Which scheme is described as: Extension of free LPG connections to migrant families?",
-   "options": [
-    "Pradhan Mantri Ujjwala Yojana",
-    "PM Gati Shakti",
-    "Ujjwala 2.0",
-    "PM Vishwakarma Yojana"
-   ],
-   "answer": 2,
-   "explanation": "Extension of free LPG connections to migrant families describes Ujjwala 2.0.",
-   "topic": "Schemes and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0831",
-   "question": "Which mission is described as: Solar observation from the Lagrange point L1?",
-   "options": [
-    "Fit India Movement",
-    "Project Tiger",
-    "Aditya-L1",
-    "Project Cheetah"
-   ],
-   "answer": 2,
-   "explanation": "Solar observation from the Lagrange point L1 describes Aditya-L1.",
-   "topic": "Missions and Programmes",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0832",
-   "question": "Cache hit is best described as which of the following?",
-   "options": [
-    "When data requested is found in cache memory",
-    "Diagram of the steps of an algorithm",
-    "Informal description of a program",
-    "Program that executes code line by line"
-   ],
-   "answer": 0,
-   "explanation": "Cache hit — When data requested is found in cache memory.",
-   "topic": "Computer Fundamentals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0833",
-   "question": "Which of the following pairs is NOT correctly matched?",
-   "options": [
-    "Ctrl + P - Rename the selected item",
-    "Ctrl + A - Select all items",
-    "PrtScr - Capture the screen",
-    "F2 - Rename the selected item"
-   ],
-   "answer": 0,
-   "explanation": "The pair Ctrl + P - Rename the selected item is not correctly matched.",
-   "topic": "Computer Shortcuts",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0834",
-   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
-   "options": [
+    ".csv - Microsoft Word document",
     ".csv - Comma separated values file",
-    ".pptx - Microsoft PowerPoint presentation",
-    ".java - Cascading style sheet file",
-    ".js - JavaScript file"
+    ".csv - Microsoft PowerPoint presentation",
+    ".csv - Java source file"
    ],
-   "answer": 2,
-   "explanation": "The pair .java - Cascading style sheet file is not correctly matched.",
+   "answer": 1,
+   "explanation": "Only .csv - Comma separated values file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0835",
-   "question": "What is the full form of ESOP?",
+   "id": "gk-misc-p06-0362",
+   "question": "What is the full form of PFRDA?",
    "options": [
-    "Indian Institute of Management",
-    "Atal Pension Yojana",
-    "Employee Stock Option Plan",
-    "Council of Scientific and Industrial Research"
+    "Pension Fund Regulatory and Development Authority",
+    "Organization of the Petroleum Exporting Countries",
+    "Comptroller and Auditor General",
+    "Indian Institute of Management"
    ],
-   "answer": 2,
-   "explanation": "ESOP stands for Employee Stock Option Plan.",
+   "answer": 0,
+   "explanation": "PFRDA stands for Pension Fund Regulatory and Development Authority.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0836",
+   "id": "gk-misc-p06-0363",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Cartagena Protocol - Biosafety of living modified organisms",
-    "Paris Agreement - Protection of the ozone layer",
     "International Solar Alliance - Cooperation on solar energy",
-    "Kigali Amendment - Phase down of hydrofluorocarbons"
+    "Sustainable Development Goals - Conservation and wise use of wetlands",
+    "Ramsar Convention - Conservation and wise use of wetlands",
+    "Minamata Convention - Control of mercury emissions"
    ],
    "answer": 1,
-   "explanation": "The pair Paris Agreement - Protection of the ozone layer is not correctly matched.",
+   "explanation": "The pair Sustainable Development Goals - Conservation and wise use of wetlands is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0837",
+   "id": "gk-misc-p06-0364",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Plastic waste - Persists in the environment for centuries",
-    "Nitrogen oxides - Causes eutrophication of water bodies",
     "Radioactive waste - Causes genetic damage and cancer",
-    "Oil spills - Damage marine life and coastlines"
+    "Electronic waste - Traps heat and causes global warming",
+    "Carbon dioxide - Traps heat and causes global warming",
+    "Lead - Damages the nervous system"
    ],
    "answer": 1,
-   "explanation": "The pair Nitrogen oxides - Causes eutrophication of water bodies is not correctly matched.",
+   "explanation": "The pair Electronic waste - Traps heat and causes global warming is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0838",
+   "id": "gk-misc-p06-0365",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Pachmarhi Biosphere Reserve - Madhya Pradesh",
-    "Point Calimere - Madhya Pradesh and Chhattisgarh",
+    "Sundarbans Biosphere Reserve - West Bengal",
+    "Panna Biosphere Reserve - Madhya Pradesh",
     "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
-    "Deepor Beel - Assam"
+    "Achanakmar Amarkantak Biosphere Reserve - Himachal Pradesh"
    ],
-   "answer": 1,
-   "explanation": "The pair Point Calimere - Madhya Pradesh and Chhattisgarh is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Achanakmar Amarkantak Biosphere Reserve - Himachal Pradesh is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0839",
-   "question": "What is the capital of Romania?",
+   "id": "gk-misc-p06-0366",
+   "question": "What is the capital of Slovenia?",
    "options": [
-    "Hanoi",
-    "Belgrade",
-    "Bucharest",
-    "Pretoria"
+    "Prague",
+    "Ljubljana",
+    "Malabo",
+    "Beirut"
    ],
-   "answer": 2,
-   "explanation": "The capital of Romania is Bucharest.",
+   "answer": 1,
+   "explanation": "The capital of Slovenia is Ljubljana.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0840",
-   "question": "Which element has the chemical symbol Ag?",
+   "id": "gk-misc-p06-0367",
+   "question": "Which element has the chemical symbol Lu?",
    "options": [
-    "Mendelevium",
-    "Germanium",
-    "Palladium",
-    "Silver"
+    "Iron",
+    "Lutetium",
+    "Selenium",
+    "Mendelevium"
    ],
-   "answer": 3,
-   "explanation": "Ag is the symbol of Silver.",
+   "answer": 1,
+   "explanation": "Lu is the symbol of Lutetium.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0841",
+   "id": "gk-misc-p06-0368",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Chhattisgarh - Raipur",
-    "Chhattisgarh - Bengaluru",
-    "Chhattisgarh - Gandhinagar",
-    "Chhattisgarh - Imphal"
+    "Mizoram - Raipur",
+    "Mizoram - Dehradun",
+    "Mizoram - Aizawl",
+    "Mizoram - Bhopal"
    ],
-   "answer": 0,
-   "explanation": "Only Chhattisgarh - Raipur is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Mizoram - Aizawl is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0842",
+   "id": "gk-misc-p06-0369",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Indian Governor-General of India - C. Rajagopalachari",
-    "First Indian Governor-General of India - Justice Fathima Beevi",
-    "First Indian Governor-General of India - Kiran Bedi",
-    "First Indian Governor-General of India - G. V. Mavalankar"
+    "First Indian to climb Mount Everest - Tenzing Norgay",
+    "First Indian to climb Mount Everest - Dr. Rajendra Prasad",
+    "First Indian to climb Mount Everest - Dr. S. Radhakrishnan",
+    "First Indian to climb Mount Everest - Lord Mountbatten"
    ],
    "answer": 0,
-   "explanation": "Only First Indian Governor-General of India - C. Rajagopalachari is correctly matched.",
+   "explanation": "Only First Indian to climb Mount Everest - Tenzing Norgay is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0843",
-   "question": "Which of the following dances is associated with Kerala?",
+   "id": "gk-misc-p06-0370",
+   "question": "Which of the following dances is associated with Andhra Pradesh?",
    "options": [
-    "Pulikali",
-    "Ghoomar",
-    "Sambalpuri",
+    "Chakyar Koothu",
+    "Gambhira",
+    "Kuchipudi",
     "Cheraw"
    ],
-   "answer": 0,
-   "explanation": "Pulikali is associated with Kerala.",
+   "answer": 2,
+   "explanation": "Kuchipudi is associated with Andhra Pradesh.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0844",
+   "id": "gk-misc-p06-0371",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Solung - Rajasthan",
-    "Solung - Assam",
+    "Solung - Manipur",
+    "Solung - Nagaland",
     "Solung - Arunachal Pradesh",
-    "Solung - Ladakh"
+    "Solung - Punjab"
    ],
    "answer": 2,
    "explanation": "Only Solung - Arunachal Pradesh is correctly matched.",
@@ -12679,658 +5584,1513 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0845",
+   "id": "gk-misc-p06-0372",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Ravi - Verinag",
-    "Ravi - Chamba",
-    "Ravi - Bokhar Chu",
-    "Ravi - Sihawa"
+    "Narmada - Angsi Glacier",
+    "Narmada - Amarkantak",
+    "Narmada - Yamunotri Glacier",
+    "Narmada - Gangotri Glacier"
    ],
    "answer": 1,
-   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "explanation": "Only Narmada - Amarkantak is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0846",
+   "id": "gk-misc-p06-0373",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Dul Hasti Dam - Chenab",
-    "Baglihar Dam - Narmada",
-    "Maithon Dam - Barakar",
-    "Bhakra Nangal Dam - Sutlej"
+    "Indira Sagar Dam - Narmada",
+    "Baglihar Dam - Krishna",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Mettur Dam - Kaveri"
    ],
    "answer": 1,
-   "explanation": "The pair Baglihar Dam - Narmada is not correctly matched.",
+   "explanation": "The pair Baglihar Dam - Krishna is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0847",
-   "question": "Valmiki Tiger Reserve is located in which state?",
+   "id": "gk-misc-p06-0374",
+   "question": "Sunderbans Tiger Reserve is located in which state?",
    "options": [
+    "Karnataka",
     "Odisha",
-    "Bihar",
-    "Maharashtra",
-    "Uttar Pradesh"
+    "West Bengal",
+    "Bihar"
    ],
-   "answer": 1,
-   "explanation": "Valmiki Tiger Reserve is located in Bihar.",
+   "answer": 2,
+   "explanation": "Sunderbans Tiger Reserve is located in West Bengal.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0848",
+   "id": "gk-misc-p06-0375",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Bhor Ghat - Maharashtra",
-    "Bhor Ghat - Uttarakhand",
-    "Bhor Ghat - Arunachal Pradesh",
-    "Bhor Ghat - Himachal Pradesh"
+    "Niti Pass - Uttarakhand",
+    "Niti Pass - Ladakh",
+    "Niti Pass - Arunachal Pradesh",
+    "Niti Pass - Andhra Pradesh"
    ],
    "answer": 0,
-   "explanation": "Only Bhor Ghat - Maharashtra is correctly matched.",
+   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0849",
+   "id": "gk-misc-p06-0376",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric charge - Ohm",
-    "Electric charge - Coulomb",
-    "Electric charge - Ampere",
-    "Electric charge - Watt"
+    "Length - Hertz",
+    "Length - Candela",
+    "Length - Gray",
+    "Length - Metre"
    ],
-   "answer": 1,
-   "explanation": "Only Electric charge - Coulomb is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Length - Metre is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0850",
+   "id": "gk-misc-p06-0377",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Spectrometer - One form of energy into another",
-    "Spectrometer - Ionising radiation",
-    "Spectrometer - Earthquakes",
-    "Spectrometer - Properties of light"
+    "Geiger counter - Ionising radiation",
+    "Geiger counter - Blood pressure variations",
+    "Geiger counter - Blood pressure",
+    "Geiger counter - Speed and distance"
    ],
-   "answer": 3,
-   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Geiger counter - Ionising radiation is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0851",
+   "id": "gk-misc-p06-0378",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Vena cava - Production of eggs",
-    "Vena cava - Pumping blood",
-    "Vena cava - Largest vein",
-    "Vena cava - Absorption of digested food"
+    "Neurons - Increase surface area for absorption",
+    "Neurons - Transport of oxygen",
+    "Neurons - Secretion of thyroxine",
+    "Neurons - Transmission of nerve impulses"
    ],
-   "answer": 2,
-   "explanation": "Only Vena cava - Largest vein is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Neurons - Transmission of nerve impulses is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0852",
+   "id": "gk-misc-p06-0379",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin A - Pellagra",
-    "Vitamin A - Paresthesia",
-    "Vitamin A - Xerophthalmia",
-    "Vitamin A - Dermatitis"
+    "Vitamin K - Excessive bleeding",
+    "Vitamin K - Delayed blood clotting",
+    "Vitamin K - Anaemia",
+    "Vitamin K - Ariboflavinosis"
    ],
-   "answer": 2,
-   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0853",
+   "id": "gk-misc-p06-0380",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Yellow fever - Treponema pallidum bacteria",
-    "Yellow fever - Plasmodium",
-    "Yellow fever - Yellow fever virus",
-    "Yellow fever - Mycobacterium leprae bacteria"
+    "Whooping cough - Measles virus",
+    "Whooping cough - Corynebacterium diphtheriae bacteria",
+    "Whooping cough - Bacillus anthracis bacteria",
+    "Whooping cough - Bordetella pertussis bacteria"
    ],
-   "answer": 2,
-   "explanation": "Only Yellow fever - Yellow fever virus is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Whooping cough - Bordetella pertussis bacteria is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0854",
-   "question": "John Bardeen and colleagues is associated with which of the following?",
+   "id": "gk-misc-p06-0381",
+   "question": "Gregor Mendel is associated with which of the following?",
    "options": [
-    "Electromagnetic induction",
-    "Telescope (astronomical use)",
-    "World Wide Web",
-    "Transistor"
+    "Law of heredity",
+    "Laser",
+    "Steam engine",
+    "Smallpox vaccine (modern)"
    ],
-   "answer": 3,
-   "explanation": "John Bardeen and colleagues is associated with Transistor.",
+   "answer": 0,
+   "explanation": "Gregor Mendel is associated with Law of heredity.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0855",
+   "id": "gk-misc-p06-0382",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Dry ice - Hydrochloric acid (HCl)",
-    "Dry ice - Magnesium oxide (MgO)",
-    "Dry ice - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
-    "Dry ice - Solid carbon dioxide (CO2)"
+    "Plaster of Paris - Ethanol (C2H5OH)",
+    "Plaster of Paris - Phenol (C6H5OH)",
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Plaster of Paris - Acetylsalicylic acid"
    ],
-   "answer": 3,
-   "explanation": "Only Dry ice - Solid carbon dioxide (CO2) is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0856",
-   "question": "Histology is the study of which of the following?",
+   "id": "gk-misc-p06-0383",
+   "question": "Neurology is the study of which of the following?",
    "options": [
-    "Solid Earth and its rocks",
-    "Fishes",
-    "Heart",
-    "Tissues"
+    "Living organisms",
+    "Nervous system",
+    "Tissues",
+    "Garden cultivation"
    ],
-   "answer": 3,
-   "explanation": "Histology is the study of Tissues.",
+   "answer": 1,
+   "explanation": "Neurology is the study of Nervous system.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0857",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p06-0384",
+   "question": "Which scientist is associated with Improvements to the steam engine?",
    "options": [
-    "Valles Marineris - Position from the Sun",
-    "Valles Marineris - Earth between Sun and Moon",
-    "Valles Marineris - Brightest star in the night sky",
-    "Valles Marineris - Largest canyon system in the Solar System"
+    "Galileo Galilei",
+    "James Watt",
+    "Alessandro Volta",
+    "Srinivasa Ramanujan"
    ],
-   "answer": 3,
-   "explanation": "Only Valles Marineris - Largest canyon system in the Solar System is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0858",
-   "question": "Which scientist is associated with Electric battery?",
-   "options": [
-    "Niels Bohr",
-    "Robert Boyle",
-    "Guglielmo Marconi",
-    "Alessandro Volta"
-   ],
-   "answer": 3,
-   "explanation": "Electric battery is associated with Alessandro Volta.",
+   "answer": 1,
+   "explanation": "Improvements to the steam engine is associated with James Watt.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0859",
-   "question": "In which decade did the following event take place: Demonetisation of high value currency notes?",
+   "id": "gk-misc-p06-0385",
+   "question": "Which of the following events took place in 1930?",
    "options": [
-    "2010s",
-    "1900s",
-    "1930s",
-    "1920s"
+    "National Emergency declared in India",
+    "Dandi March launched by Mahatma Gandhi",
+    "Pokhran-II nuclear tests",
+    "Bhopal gas tragedy"
    ],
-   "answer": 0,
-   "explanation": "Demonetisation of high value currency notes took place in the 2016s.",
+   "answer": 1,
+   "explanation": "Dandi March launched by Mahatma Gandhi took place in 1930.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0860",
-   "question": "Which of the following events took place in 2020?",
+   "id": "gk-misc-p06-0386",
+   "question": "Which of the following events took place in 1919?",
    "options": [
-    "Beginning of the American Civil War",
-    "Battle of Waterloo",
-    "COVID-19 declared a pandemic by WHO",
-    "Assassination of John F. Kennedy"
+    "Treaty of Versailles signed",
+    "Beginning of World War II",
+    "Hitler became Chancellor of Germany",
+    "End of World War I"
    ],
-   "answer": 2,
-   "explanation": "COVID-19 declared a pandemic by WHO took place in 2020.",
+   "answer": 0,
+   "explanation": "Treaty of Versailles signed took place in 1919.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0861",
+   "id": "gk-misc-p06-0387",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Lodi Dynasty - Bahlul Lodi",
-    "Pala Dynasty - Khizr Khan",
-    "Chalukya Dynasty - Pulakeshin I",
-    "Chola Dynasty (imperial phase) - Rajaraja Chola I"
+    "Chola Dynasty (imperial phase) - Rajaraja Chola I",
+    "Lodi Dynasty - Harihara and Bukka",
+    "Maurya Empire - Chandragupta Maurya",
+    "Khilji Dynasty - Jalal-ud-din Khalji"
    ],
    "answer": 1,
-   "explanation": "The pair Pala Dynasty - Khizr Khan is not correctly matched.",
+   "explanation": "The pair Lodi Dynasty - Harihara and Bukka is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0862",
+   "id": "gk-misc-p06-0388",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Shivaji - Founder of the Sikh Empire",
-    "Shivaji - Founded the Maratha empire and was crowned in 1674",
-    "Shivaji - Known as Vikramaditya and patron of the Navaratnas",
-    "Shivaji - Built the Taj Mahal"
+    "Krishnadevaraya - Known as the Napoleon of India",
+    "Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada",
+    "Krishnadevaraya - Spread Buddhism after the Kalinga war",
+    "Krishnadevaraya - Founded the Maurya Empire with the help of Chanakya"
    ],
    "answer": 1,
-   "explanation": "Only Shivaji - Founded the Maratha empire and was crowned in 1674 is correctly matched.",
+   "explanation": "Only Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0863",
+   "id": "gk-misc-p06-0389",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Sukhdev - Leader of the Revolt at Kanpur",
-    "Sukhdev - Revolutionary executed with Bhagat Singh",
-    "Sukhdev - Political mentor of Mahatma Gandhi",
-    "Sukhdev - First Education Minister of India"
+    "Bhagat Singh - Lokamanya",
+    "Bhagat Singh - Revolutionary executed in 1931",
+    "Bhagat Singh - Netaji, leader of the INA",
+    "Bhagat Singh - Father of the Nation"
    ],
    "answer": 1,
-   "explanation": "Only Sukhdev - Revolutionary executed with Bhagat Singh is correctly matched.",
+   "explanation": "Only Bhagat Singh - Revolutionary executed in 1931 is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0864",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "gk-misc-p06-0390",
+   "question": "Article 324 of the Constitution deals with which of the following?",
    "options": [
-    "Council of Ministers to aid and advise the President - Part IV, Articles 36-51",
-    "Council of Ministers to aid and advise the President - Article 360",
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Council of Ministers to aid and advise the President - Part XVIII, Articles 352-360"
+    "Union of India consisting of States and Union Territories",
+    "Fundamental Rights",
+    "Fundamental Duties",
+    "Election Commission of India"
    ],
-   "answer": 2,
-   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
+   "answer": 3,
+   "explanation": "Article 324 deals with Election Commission of India.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0865",
+   "id": "gk-misc-p06-0391",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Constituent Assembly - The Chief Justice of India",
-    "Chairman of the Constituent Assembly - 30 years",
-    "Chairman of the Constituent Assembly - Official languages",
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad"
+    "Minimum age to become a member of the Rajya Sabha - The Chief Justice of the concerned High Court",
+    "Minimum age to become a member of the Rajya Sabha - 26 November 1949",
+    "Minimum age to become a member of the Rajya Sabha - 30 years",
+    "Minimum age to become a member of the Rajya Sabha - Union, State and Concurrent Lists"
    ],
-   "answer": 3,
-   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0866",
+   "id": "gk-misc-p06-0392",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Central Vigilance Commission - Second highest law officer of the Union",
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "Central Vigilance Commission - Aids and advises the President",
-    "Central Vigilance Commission - Recommends distribution of taxes between the Centre and States"
+    "President of India - Protects human rights in India",
+    "President of India - Supervises elections to Parliament and State legislatures",
+    "President of India - Local body at the district level",
+    "President of India - Constitutional head of the Republic"
    ],
-   "answer": 1,
-   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
+   "answer": 3,
+   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0867",
-   "question": "On which date is International Mountain Day observed?",
+   "id": "gk-misc-p06-0393",
+   "question": "On which date is National Voters' Day (India) observed?",
    "options": [
-    "2 February",
     "11 December",
-    "20 October",
-    "26 July"
+    "2 February",
+    "13 February",
+    "25 January"
    ],
-   "answer": 1,
-   "explanation": "International Mountain Day is observed on 11 December.",
+   "answer": 3,
+   "explanation": "National Voters' Day (India) is observed on 25 January.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0868",
-   "question": "Which of the following organisations has its headquarters at Vienna?",
+   "id": "gk-misc-p06-0394",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "Transparency International",
-    "International Atomic Energy Agency",
-    "Food and Agriculture Organization",
-    "UNESCO"
+    "European Space Agency",
+    "SAARC",
+    "World Intellectual Property Organization",
+    "OECD"
    ],
-   "answer": 1,
-   "explanation": "International Atomic Energy Agency is headquartered at Vienna.",
+   "answer": 2,
+   "explanation": "World Intellectual Property Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0869",
+   "id": "gk-misc-p06-0395",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Rugby union - 15",
-    "Baseball - 9",
-    "Cricket - 11",
-    "Volleyball - 7"
+    "Throwball - 7",
+    "Volleyball - 7",
+    "Water polo - 7",
+    "Rugby union - 15"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The pair Volleyball - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0870",
+   "id": "gk-misc-p06-0396",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Wimbledon - Football",
-    "Wimbledon - Tennis",
-    "Wimbledon - Cricket",
-    "Wimbledon - Hockey"
+    "Syed Mushtaq Ali Trophy - Tennis",
+    "Syed Mushtaq Ali Trophy - Badminton",
+    "Syed Mushtaq Ali Trophy - Hockey",
+    "Syed Mushtaq Ali Trophy - Cricket"
    ],
-   "answer": 1,
-   "explanation": "Only Wimbledon - Tennis is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Syed Mushtaq Ali Trophy - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0871",
+   "id": "gk-misc-p06-0397",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dhyan Chand Award - American award for films",
-    "Dhyan Chand Award - Fourth highest civilian award of India",
-    "Dhyan Chand Award - Indian award for social work and peace",
-    "Dhyan Chand Award - Lifetime achievement in Indian sports"
+    "National Bravery Award - Highest award in Indian cinema",
+    "National Bravery Award - Award for brave children in India",
+    "National Bravery Award - British award for fiction",
+    "National Bravery Award - Indian award for research"
    ],
-   "answer": 3,
-   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
+   "answer": 1,
+   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0872",
-   "question": "Which of the following books was written by Milkha Singh?",
+   "id": "gk-misc-p06-0398",
+   "question": "Which of the following books was written by Charles Dickens?",
    "options": [
-    "The Race of My Life",
-    "The Interpretation of Dreams",
-    "Playing It My Way",
-    "The Odyssey"
+    "The Odyssey",
+    "The Story of My Life",
+    "Mother",
+    "Oliver Twist"
    ],
-   "answer": 0,
-   "explanation": "The Race of My Life was written by Milkha Singh.",
+   "answer": 3,
+   "explanation": "Oliver Twist was written by Charles Dickens.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0873",
+   "id": "gk-misc-p06-0399",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to launch a satellite - Abhinav Bindra",
-    "First country to launch a satellite - Soviet Union",
-    "First country to launch a satellite - Karnam Malleswari",
-    "First country to launch a satellite - Greece"
+    "First Cricket World Cup was held in - New Zealand",
+    "First Cricket World Cup was held in - Roger Bannister",
+    "First Cricket World Cup was held in - Rabindranath Tagore",
+    "First Cricket World Cup was held in - England"
    ],
-   "answer": 1,
-   "explanation": "Only First country to launch a satellite - Soviet Union is correctly matched.",
+   "answer": 3,
+   "explanation": "Only First Cricket World Cup was held in - England is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0874",
-   "question": "Which strait separates India from Sri Lanka?",
+   "id": "gk-misc-p06-0400",
+   "question": "Which is the lowest point on land?",
    "options": [
-    "Palk Strait",
-    "Prime Meridian",
-    "La Paz",
-    "New York"
+    "Ireland",
+    "Kerala",
+    "Bhutan",
+    "Dead Sea"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0875",
-   "question": "Which Indian state is called the Granary of India?",
+   "id": "gk-misc-p06-0401",
+   "question": "Which lake is located in the Thar Desert of Rajasthan?",
    "options": [
-    "Punjab",
-    "Ganga",
-    "Jawaharlal Nehru Port",
-    "Indira Point"
+    "Victoria Falls",
+    "Sambhar Lake",
+    "Belgium",
+    "Indonesia"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0876",
+   "id": "gk-misc-p06-0402",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which planet has rings around it - Focus",
-    "Which planet has rings around it - Nitrogen",
-    "Which planet has rings around it - Saturn",
-    "Which planet has rings around it - Richter scale"
+    "Which instrument measures rainfall - Rain gauge",
+    "Which instrument measures rainfall - Carbon dioxide",
+    "Which instrument measures rainfall - Ionosphere",
+    "Which instrument measures rainfall - Nitrogen"
    ],
-   "answer": 2,
-   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Which instrument measures rainfall - Rain gauge is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0877",
+   "id": "gk-misc-p06-0403",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Barytes - Andhra Pradesh",
-    "Graphite - Odisha",
+    "Bauxite - Odisha",
     "Copper - Madhya Pradesh",
-    "Petroleum - Assam"
+    "Coal - Jharkhand",
+    "Gypsum - Rajasthan"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The pair Copper - Madhya Pradesh is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0878",
-   "question": "Which type of bank accepts deposits but cannot lend?",
+   "id": "gk-misc-p06-0404",
+   "question": "What is the fiscal deficit minus interest payments called?",
    "options": [
-    "Payment bank",
-    "2017",
-    "1995",
-    "One lakh rupees"
+    "Beijing",
+    "1776",
+    "Bank of India",
+    "Primary deficit"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0879",
-   "question": "Choose the word most similar in meaning to Sagacious.",
+   "id": "gk-misc-p06-0405",
+   "question": "Choose the word most similar in meaning to Extol.",
    "options": [
-    "Beginning",
-    "Wise",
-    "Sleepy",
-    "Showy"
+    "Praise",
+    "Risky",
+    "Outdated",
+    "Thorough"
    ],
-   "answer": 1,
-   "explanation": "Sagacious means Wise.",
+   "answer": 0,
+   "explanation": "Extol means Praise.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0880",
-   "question": "Choose the word most opposite in meaning to Resilient.",
+   "id": "gk-misc-p06-0406",
+   "question": "Choose the word most opposite in meaning to Proficient.",
    "options": [
-    "Fragile",
-    "Scarce",
-    "Length",
-    "Concealed"
+    "Obscure",
+    "Lazy",
+    "Reasonable",
+    "Incompetent"
    ],
-   "answer": 0,
-   "explanation": "The opposite of Resilient is Fragile.",
+   "answer": 3,
+   "explanation": "The opposite of Proficient is Incompetent.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0881",
-   "question": "What is the meaning of the idiom 'Take a back seat'?",
+   "id": "gk-misc-p06-0407",
+   "question": "What is the meaning of the idiom 'A slap on the wrist'?",
    "options": [
-    "Hope for a good result",
-    "Occupy a less important position",
-    "Fluency of speech",
-    "A comfortable situation"
+    "A mild punishment",
+    "To struggle without hope of success",
+    "Die while working",
+    "Be satisfied with past achievements"
    ],
-   "answer": 1,
-   "explanation": "'Take a back seat' means Occupy a less important position.",
+   "answer": 0,
+   "explanation": "'A slap on the wrist' means A mild punishment.",
    "topic": "Idioms and Phrases",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0882",
-   "question": "Choose the one word substitute for: A person employed to drive a car",
+   "id": "gk-misc-p06-0408",
+   "question": "Choose the one word substitute for: Something that cannot be eaten",
    "options": [
-    "Garrulous",
-    "Chauvinism",
-    "Chauffeur",
-    "Antibiotic"
+    "Xenophobic",
+    "Library",
+    "Panacea",
+    "Inedible"
    ],
-   "answer": 2,
-   "explanation": "A person employed to drive a car — Chauffeur.",
+   "answer": 3,
+   "explanation": "Something that cannot be eaten — Inedible.",
    "topic": "One Word Substitution",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0883",
+   "id": "gk-misc-p06-0409",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Dilemma",
-    "Excellent",
-    "Interrupt",
-    "Rhythm"
+    "Compitent",
+    "Advantagous",
+    "Correspondence",
+    "Mathmatics"
    ],
-   "answer": 3,
-   "explanation": "The correct spelling is Rhythm.",
+   "answer": 2,
+   "explanation": "The correct spelling is Correspondence.",
    "topic": "Spellings",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0884",
-   "question": "Which of the following is the plural form of Army?",
+   "id": "gk-misc-p06-0410",
+   "question": "What is the plural of Loaf?",
    "options": [
-    "Aircraft",
-    "Phenomena",
-    "Armies",
-    "Wolves"
+    "Loaves",
+    "Studios",
+    "Cacti",
+    "Lives"
    ],
-   "answer": 2,
-   "explanation": "The plural of Army is Armies.",
+   "answer": 0,
+   "explanation": "The plural of Loaf is Loaves.",
    "topic": "Plurals",
-   "level": 2,
+   "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0885",
-   "question": "The masculine form of Princess is which of the following?",
+   "id": "gk-misc-p06-0411",
+   "question": "The masculine form of Grandmother is which of the following?",
    "options": [
-    "Uncle",
-    "Poet",
-    "Prince",
-    "Dog"
+    "Manager",
+    "Author",
+    "Grandfather",
+    "Earl"
    ],
    "answer": 2,
-   "explanation": "Princess is the feminine of Prince.",
+   "explanation": "Grandmother is the feminine of Grandfather.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0886",
-   "question": "What is the superlative degree of Simple?",
+   "id": "gk-misc-p06-0412",
+   "question": "What is the superlative degree of Clever?",
    "options": [
-    "Most",
-    "Fastest",
+    "Easiest",
     "Cleverest",
-    "Simplest"
+    "Best",
+    "Hottest"
    ],
-   "answer": 3,
-   "explanation": "Simple — Simpler — Simplest.",
+   "answer": 1,
+   "explanation": "Clever — Cleverer — Cleverest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0887",
+   "id": "gk-misc-p06-0413",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The teacher is popular ____ the students. - for",
-    "The teacher is popular ____ the students. - to",
-    "The teacher is popular ____ the students. - with",
-    "The teacher is popular ____ the students. - on"
+    "She was disgusted ____ his behaviour. - since",
+    "She was disgusted ____ his behaviour. - from",
+    "She was disgusted ____ his behaviour. - over",
+    "She was disgusted ____ his behaviour. - with"
    ],
-   "answer": 2,
-   "explanation": "Only The teacher is popular ____ the students. - with is correctly matched.",
+   "answer": 3,
+   "explanation": "Only She was disgusted ____ his behaviour. - with is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0888",
-   "question": "Which Indian state has the highest number of UNESCO World Heritage Sites?",
+   "id": "gk-misc-p06-0414",
+   "question": "Where is the Satish Dhawan Space Centre located?",
    "options": [
-    "Reporters Without Borders",
-    "PM SVANidhi",
-    "Jal Jeevan Mission",
-    "Maharashtra"
+    "Neeraj Chopra",
+    "Paris",
+    "Sriharikota",
+    "Indira Gandhi International Airport"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0415",
+   "question": "Which scheme is described as: Irrigation coverage and water use efficiency?",
+   "options": [
+    "PM Surya Ghar Muft Bijli Yojana",
+    "Startup India",
+    "Smart Cities Mission",
+    "Pradhan Mantri Krishi Sinchayee Yojana"
+   ],
+   "answer": 3,
+   "explanation": "Irrigation coverage and water use efficiency describes Pradhan Mantri Krishi Sinchayee Yojana.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0416",
+   "question": "Which mission is described as: Reintroduction of cheetahs in India?",
+   "options": [
+    "INSAT",
+    "National Broadband Mission",
+    "Fit India Movement",
+    "Project Cheetah"
+   ],
+   "answer": 3,
+   "explanation": "Reintroduction of cheetahs in India describes Project Cheetah.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0417",
+   "question": "FTP is best described as which of the following?",
+   "options": [
+    "Protocol for transferring files",
+    "Software designed to damage or intrude",
+    "Program that maintains and optimises the system",
+    "Malware that locks files and demands payment"
+   ],
+   "answer": 0,
+   "explanation": "FTP — Protocol for transferring files.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0418",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Windows + E - Delete an item permanently",
+    "Ctrl + P - Print the current document",
+    "Ctrl + Backspace - Delete the previous word",
+    "Ctrl + C - Copy the selected item"
+   ],
+   "answer": 0,
+   "explanation": "The pair Windows + E - Delete an item permanently is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0419",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
+   "options": [
+    ".jpg - Compressed archive file",
+    ".jpg - Data interchange file",
+    ".jpg - Compressed image file",
+    ".jpg - Web page file"
+   ],
+   "answer": 2,
+   "explanation": "Only .jpg - Compressed image file is correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0420",
+   "question": "What is the full form of IB?",
+   "options": [
+    "Intelligence Bureau",
+    "All India Council for Technical Education",
+    "Sports Authority of India",
+    "International Organization for Standardization"
+   ],
+   "answer": 0,
+   "explanation": "IB stands for Intelligence Bureau.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0421",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Sendai Framework - Disaster risk reduction",
+    "Minamata Convention - Access and benefit sharing of genetic resources",
+    "Montreal Protocol - Phasing out ozone depleting substances",
+    "Ramsar Convention - Conservation and wise use of wetlands"
+   ],
+   "answer": 1,
+   "explanation": "The pair Minamata Convention - Access and benefit sharing of genetic resources is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0422",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Noise above 85 decibels - Causes hearing loss",
+    "Lead - Fine particles that reach deep into the lungs",
+    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
+    "Carbon dioxide - Traps heat and causes global warming"
+   ],
+   "answer": 1,
+   "explanation": "The pair Lead - Fine particles that reach deep into the lungs is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0423",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Sundarbans Biosphere Reserve - West Bengal",
+    "Gulf of Mannar Biosphere Reserve - Tamil Nadu",
+    "Simlipal Biosphere Reserve - Madhya Pradesh",
+    "Cold Desert Biosphere Reserve - Himachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "The pair Simlipal Biosphere Reserve - Madhya Pradesh is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0424",
+   "question": "What is the capital of Colombia?",
+   "options": [
+    "Tashkent",
+    "Bandar Seri Begawan",
+    "Sucre",
+    "Bogota"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Colombia is Bogota.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0425",
+   "question": "Which element has the chemical symbol Pm?",
+   "options": [
+    "Rhenium",
+    "Promethium",
+    "Osmium",
+    "Holmium"
+   ],
+   "answer": 1,
+   "explanation": "Pm is the symbol of Promethium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0426",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Mizoram - Chennai",
+    "Mizoram - Dispur",
+    "Mizoram - Aizawl",
+    "Mizoram - Bhopal"
+   ],
+   "answer": 2,
+   "explanation": "Only Mizoram - Aizawl is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0427",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian to climb Mount Everest - Tenzing Norgay",
+    "First Indian to climb Mount Everest - Lord Mountbatten",
+    "First Indian to climb Mount Everest - Abhinav Bindra",
+    "First Indian to climb Mount Everest - Pratibha Patil"
+   ],
+   "answer": 0,
+   "explanation": "Only First Indian to climb Mount Everest - Tenzing Norgay is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0428",
+   "question": "Which of the following dances is associated with Kerala?",
+   "options": [
+    "Rouf",
+    "Nongkrem",
+    "Padayani",
+    "Hojagiri"
+   ],
+   "answer": 2,
+   "explanation": "Padayani is associated with Kerala.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0429",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Solung - Arunachal Pradesh",
+    "Solung - Odisha",
+    "Solung - Ladakh",
+    "Solung - Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "Only Solung - Arunachal Pradesh is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0430",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Narmada - Udaipur",
+    "Narmada - Amarkantak",
+    "Narmada - Rakas Lake",
+    "Narmada - Ambutirtha"
+   ],
+   "answer": 1,
+   "explanation": "Only Narmada - Amarkantak is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0431",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Nagarjuna Sagar Dam - Krishna",
+    "Maithon Dam - Krishna",
+    "Bhakra Nangal Dam - Sutlej",
+    "Salal Dam - Chenab"
+   ],
+   "answer": 1,
+   "explanation": "The pair Maithon Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0432",
+   "question": "Bandhavgarh Tiger Reserve is located in which state?",
+   "options": [
+    "Rajasthan",
+    "Maharashtra",
+    "Chhattisgarh",
+    "Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Bandhavgarh Tiger Reserve is located in Madhya Pradesh.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0433",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Niti Pass - Uttarakhand",
+    "Niti Pass - Tamil Nadu",
+    "Niti Pass - Arunachal Pradesh",
+    "Niti Pass - Ladakh"
+   ],
+   "answer": 0,
+   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0434",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Length - Steradian",
+    "Length - Metre",
+    "Length - Hertz",
+    "Length - Ampere"
+   ],
+   "answer": 1,
+   "explanation": "Only Length - Metre is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0435",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Geiger counter - Time accurately",
+    "Geiger counter - Hearing sensitivity",
+    "Geiger counter - Ionising radiation",
+    "Geiger counter - Depth of the sea"
+   ],
+   "answer": 2,
+   "explanation": "Only Geiger counter - Ionising radiation is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0436",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Neurons - Transmission of nerve impulses",
+    "Neurons - Digestion of food",
+    "Neurons - Control centre of the body",
+    "Neurons - Filtration of blood and urine formation"
+   ],
+   "answer": 0,
+   "explanation": "Only Neurons - Transmission of nerve impulses is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0437",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin K - Excessive bleeding",
+    "Vitamin K - Dermatitis",
+    "Vitamin K - Muscle weakness",
+    "Vitamin K - Tooth decay"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin K - Excessive bleeding is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0438",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Whooping cough - Streptococcus pneumoniae bacteria",
+    "Whooping cough - Sarcoptes scabiei mite",
+    "Whooping cough - Vibrio cholerae bacteria",
+    "Whooping cough - Bordetella pertussis bacteria"
+   ],
+   "answer": 3,
+   "explanation": "Only Whooping cough - Bordetella pertussis bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0439",
+   "question": "Michael Faraday is associated with which of the following?",
+   "options": [
+    "Electric generator",
+    "Jet engine",
+    "Computer (analytical engine)",
+    "Law of planetary motion"
+   ],
+   "answer": 0,
+   "explanation": "Michael Faraday is associated with Electric generator.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0440",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Plaster of Paris - Sulphuric acid (H2SO4)",
+    "Plaster of Paris - Aqueous formaldehyde (HCHO)",
+    "Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Plaster of Paris - Sodium bicarbonate (NaHCO3)"
+   ],
+   "answer": 2,
+   "explanation": "Only Plaster of Paris - Calcium sulphate hemihydrate (CaSO4.1/2H2O) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0441",
+   "question": "Biochemistry is the study of which of the following?",
+   "options": [
+    "Animals",
+    "Chemical processes in living organisms",
+    "Plants",
+    "Coins"
+   ],
+   "answer": 1,
+   "explanation": "Biochemistry is the study of Chemical processes in living organisms.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0442",
+   "question": "Which scientist is associated with Discovery of radium and polonium?",
+   "options": [
+    "Johannes Kepler",
+    "Marie Curie",
+    "Nicolaus Copernicus",
+    "Jagadish Chandra Bose"
+   ],
+   "answer": 1,
+   "explanation": "Discovery of radium and polonium is associated with Marie Curie.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0443",
+   "question": "Which of the following events took place in 1972?",
+   "options": [
+    "Liberation of Goa",
+    "Shimla Agreement signed",
+    "Chauri Chaura incident",
+    "Dandi March launched by Mahatma Gandhi"
+   ],
+   "answer": 1,
+   "explanation": "Shimla Agreement signed took place in 1972.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0444",
+   "question": "Which of the following events took place in 1815?",
+   "options": [
+    "Battle of Waterloo",
+    "American Declaration of Independence",
+    "First Nobel Prizes awarded",
+    "Establishment of the World Trade Organization"
+   ],
+   "answer": 0,
+   "explanation": "Battle of Waterloo took place in 1815.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0445",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Kushana Empire - Kujula Kadphises",
+    "Maratha Empire - Shivaji",
+    "Khilji Dynasty - Jalal-ud-din Khalji",
+    "Sunga Dynasty - Babur"
+   ],
+   "answer": 3,
+   "explanation": "The pair Sunga Dynasty - Babur is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0446",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Krishnadevaraya - Tiger of Mysore",
+    "Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada",
+    "Krishnadevaraya - Convened the Fourth Buddhist Council",
+    "Krishnadevaraya - Last Sultan of Delhi, defeated at Panipat in 1526"
+   ],
+   "answer": 1,
+   "explanation": "Only Krishnadevaraya - Famous Vijayanagara ruler and author of Amuktamalyada is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0447",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Bhagat Singh - General of the Revolt of 1857",
+    "Bhagat Singh - Revolutionary executed in 1931",
+    "Bhagat Singh - Nightingale of India",
+    "Bhagat Singh - Last Governor-General of India"
+   ],
+   "answer": 1,
+   "explanation": "Only Bhagat Singh - Revolutionary executed in 1931 is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0448",
+   "question": "Article 74 of the Constitution deals with which of the following?",
+   "options": [
+    "Council of Ministers to aid and advise the President",
+    "Services under the Union and States",
+    "Citizenship",
+    "Municipalities"
+   ],
+   "answer": 0,
+   "explanation": "Article 74 deals with Council of Ministers to aid and advise the President.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0449",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Minimum age to become a member of the Rajya Sabha - Election Commission of India",
+    "Minimum age to become a member of the Rajya Sabha - Cabinet Mission Plan",
+    "Minimum age to become a member of the Rajya Sabha - Australia",
+    "Minimum age to become a member of the Rajya Sabha - 30 years"
+   ],
+   "answer": 3,
+   "explanation": "Only Minimum age to become a member of the Rajya Sabha - 30 years is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0450",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "President of India - Deputy to the Prime Minister in the policy think tank",
+    "President of India - Constitutional head of the Republic",
+    "President of India - Protects human rights in India",
+    "President of India - Aids and advises the President"
+   ],
+   "answer": 1,
+   "explanation": "Only President of India - Constitutional head of the Republic is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0451",
+   "question": "On which date is Doctors' Day (India) observed?",
+   "options": [
+    "1 July",
+    "8 May",
+    "11 November",
+    "9 October"
+   ],
+   "answer": 0,
+   "explanation": "Doctors' Day (India) is observed on 1 July.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0452",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "International Court of Justice",
+    "OECD",
+    "Board of Control for Cricket in India",
+    "World Economic Forum"
+   ],
+   "answer": 1,
+   "explanation": "OECD is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0453",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Kabaddi - 7",
+    "Handball - 7",
+    "Football - 6",
+    "Netball - 7"
+   ],
+   "answer": 2,
+   "explanation": "The pair Football - 6 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0454",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Syed Mushtaq Ali Trophy - Multi-sport",
+    "Syed Mushtaq Ali Trophy - Tennis",
+    "Syed Mushtaq Ali Trophy - Cricket",
+    "Syed Mushtaq Ali Trophy - Football"
+   ],
+   "answer": 2,
+   "explanation": "Only Syed Mushtaq Ali Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0455",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "National Bravery Award - Asian award for public service",
+    "National Bravery Award - Awards for Indian cinema",
+    "National Bravery Award - Award for brave children in India",
+    "National Bravery Award - Performing arts award of India"
+   ],
+   "answer": 2,
+   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0456",
+   "question": "Which of the following books was written by Maulana Abul Kalam Azad?",
+   "options": [
+    "An Autobiography (Toward Freedom)",
+    "Godaan",
+    "India Wins Freedom",
+    "Mother"
+   ],
+   "answer": 2,
+   "explanation": "India Wins Freedom was written by Maulana Abul Kalam Azad.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0457",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First Cricket World Cup was held in - Greece",
+    "First Cricket World Cup was held in - Chamonix",
+    "First Cricket World Cup was held in - New Zealand",
+    "First Cricket World Cup was held in - England"
+   ],
+   "answer": 3,
+   "explanation": "Only First Cricket World Cup was held in - England is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0458",
+   "question": "Which is the largest river by volume of water?",
+   "options": [
+    "Russia",
+    "Tropic of Cancer",
+    "Bengaluru",
+    "Amazon"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0459",
+   "question": "Which Indian city is called the Lake City?",
+   "options": [
+    "Mississippi",
+    "Tropic of Cancer",
+    "Andes",
+    "Bhopal"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0460",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which instrument measures rainfall - October to December",
+    "Which instrument measures rainfall - Aluminium",
+    "Which instrument measures rainfall - Rain gauge",
+    "Which instrument measures rainfall - Nitrogen"
+   ],
+   "answer": 2,
+   "explanation": "Only Which instrument measures rainfall - Rain gauge is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0461",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Kyanite - Jharkhand",
+    "Natural gas - Jharkhand",
+    "Bauxite - Odisha",
+    "Uranium - Jharkhand"
+   ],
+   "answer": 1,
+   "explanation": "The pair Natural gas - Jharkhand is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0462",
+   "question": "In which year was the Reserve Bank of India nationalised?",
+   "options": [
+    "Geneva",
+    "2017",
+    "1949",
+    "Foreign exchange reserves"
+   ],
+   "answer": 2,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0463",
+   "question": "Choose the word most similar in meaning to Servile.",
+   "options": [
+    "Dilemma",
+    "Clear",
+    "Subservient",
+    "Reprimand"
+   ],
+   "answer": 2,
+   "explanation": "Servile means Subservient.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0464",
+   "question": "Choose the word most opposite in meaning to Detrimental.",
+   "options": [
+    "Careless",
+    "Beneficial",
+    "Even-tempered",
+    "Virtuous"
+   ],
+   "answer": 1,
+   "explanation": "The opposite of Detrimental is Beneficial.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0465",
+   "question": "What is the meaning of the idiom 'An open book'?",
+   "options": [
+    "Something easily understood",
+    "To ask someone to leave",
+    "Just in time",
+    "Stranded"
+   ],
+   "answer": 0,
+   "explanation": "'An open book' means Something easily understood.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0466",
+   "question": "Choose the one word substitute for: The practice of having many husbands",
+   "options": [
+    "Infallible",
+    "Amphibians",
+    "Polyandry",
+    "Chauffeur"
+   ],
+   "answer": 2,
+   "explanation": "The practice of having many husbands — Polyandry.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0467",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Humerous",
+    "Noticable",
+    "Medival",
+    "Innocence"
+   ],
+   "answer": 3,
+   "explanation": "The correct spelling is Innocence.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0468",
+   "question": "What is the plural of Chief?",
+   "options": [
+    "Trout",
+    "Echoes",
+    "Oxen",
+    "Chiefs"
+   ],
+   "answer": 3,
+   "explanation": "The plural of Chief is Chiefs.",
+   "topic": "Plurals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0469",
+   "question": "The masculine form of Baroness is which of the following?",
+   "options": [
+    "Boy",
+    "Baron",
+    "Bachelor",
+    "Lord"
+   ],
+   "answer": 1,
+   "explanation": "Baroness is the feminine of Baron.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0470",
+   "question": "What is the superlative degree of Wise?",
+   "options": [
+    "Longest",
+    "Wisest",
+    "Safest",
+    "Best"
+   ],
+   "answer": 1,
+   "explanation": "Wise — Wiser — Wisest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0471",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "She was disgusted ____ his behaviour. - with",
+    "She was disgusted ____ his behaviour. - for",
+    "She was disgusted ____ his behaviour. - at",
+    "She was disgusted ____ his behaviour. - of"
+   ],
+   "answer": 0,
+   "explanation": "Only She was disgusted ____ his behaviour. - with is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0472",
+   "question": "What is the Indian Regional Navigation Satellite System called?",
+   "options": [
+    "Pradhan Mantri Ujjwala Yojana",
+    "India",
+    "Chilika Lake",
+    "NavIC"
    ],
    "answer": 3,
    "explanation": "Recent events and schemes.",
@@ -13339,192 +7099,192 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0889",
-   "question": "Which scheme is described as: Building a semiconductor ecosystem in India?",
+   "id": "gk-misc-p06-0473",
+   "question": "Which scheme is described as: Production and use of green hydrogen?",
    "options": [
-    "National Education Policy 2020",
-    "Pradhan Mantri Awas Yojana",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "India Semiconductor Mission"
+    "One Nation One Ration Card",
+    "National Green Hydrogen Mission",
+    "Rashtriya Gokul Mission",
+    "Pradhan Mantri Kaushal Vikas Yojana"
    ],
-   "answer": 3,
-   "explanation": "Building a semiconductor ecosystem in India describes India Semiconductor Mission.",
+   "answer": 1,
+   "explanation": "Production and use of green hydrogen describes National Green Hydrogen Mission.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0890",
-   "question": "Which mission is described as: Workhorse polar satellite launch vehicle?",
+   "id": "gk-misc-p06-0474",
+   "question": "Which mission is described as: Cleanliness ranking of Indian cities?",
    "options": [
-    "AstroSat",
-    "Digital India Programme",
-    "PSLV",
-    "Ujjwala Mission"
+    "Unified Payments Interface",
+    "Swachh Survekshan",
+    "AMRUT",
+    "RISAT"
    ],
-   "answer": 2,
-   "explanation": "Workhorse polar satellite launch vehicle describes PSLV.",
+   "answer": 1,
+   "explanation": "Cleanliness ranking of Indian cities describes Swachh Survekshan.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0891",
-   "question": "HTTP is best described as which of the following?",
+   "id": "gk-misc-p06-0475",
+   "question": "Plug and play is best described as which of the following?",
    "options": [
-    "Power supply unit of a computer",
-    "Basic device that connects network devices",
-    "Protocol used to transfer web pages",
-    "Input device that captures sound"
+    "Software that secretly collects information",
+    "Protocol for sending email",
+    "Devices that work as soon as they are connected",
+    "Network covering a wide area"
    ],
    "answer": 2,
-   "explanation": "HTTP — Protocol used to transfer web pages.",
+   "explanation": "Plug and play — Devices that work as soon as they are connected.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0892",
+   "id": "gk-misc-p06-0476",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Ctrl + A - Open an existing file",
-    "Ctrl + W - Close the current window",
+    "Ctrl + O - Refresh the current window",
+    "Delete - Send the selected item to the Recycle Bin",
     "PrtScr - Capture the screen",
-    "Ctrl + F - Find text in a document"
+    "Shift + Delete - Delete an item permanently"
    ],
    "answer": 0,
-   "explanation": "The pair Ctrl + A - Open an existing file is not correctly matched.",
+   "explanation": "The pair Ctrl + O - Refresh the current window is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0893",
-   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
+   "id": "gk-misc-p06-0477",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
    "options": [
     ".jpg - Compressed image file",
-    ".zip - Compressed archive file",
-    ".png - Image file with transparency support",
-    ".exe - Plain text file"
+    ".jpg - Extensible markup language file",
+    ".jpg - JavaScript file",
+    ".jpg - Comma separated values file"
    ],
-   "answer": 3,
-   "explanation": "The pair .exe - Plain text file is not correctly matched.",
+   "answer": 0,
+   "explanation": "Only .jpg - Compressed image file is correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0894",
-   "question": "What is the full form of IIM?",
+   "id": "gk-misc-p06-0478",
+   "question": "What is the full form of CTET?",
    "options": [
-    "Indian Institute of Management",
-    "World Meteorological Organization",
-    "National Testing Agency",
-    "Study Webs of Active Learning for Young Aspiring Minds"
+    "Medecins Sans Frontieres",
+    "Know Your Customer",
+    "Tuberculosis",
+    "Central Teacher Eligibility Test"
    ],
-   "answer": 0,
-   "explanation": "IIM stands for Indian Institute of Management.",
+   "answer": 3,
+   "explanation": "CTET stands for Central Teacher Eligibility Test.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0895",
+   "id": "gk-misc-p06-0479",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Minamata Convention - Control of mercury emissions",
-    "Kigali Amendment - Elimination of persistent organic pollutants",
-    "UN Decade on Ecosystem Restoration - Restoring degraded ecosystems",
-    "Sendai Framework - Disaster risk reduction"
+    "Vienna Convention - Protection of the ozone layer",
+    "CITES - Control of international trade in endangered species",
+    "Ramsar Convention - Conservation and wise use of wetlands",
+    "Ramsar Montreux Record - Conservation of biological diversity"
    ],
-   "answer": 1,
-   "explanation": "The pair Kigali Amendment - Elimination of persistent organic pollutants is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ramsar Montreux Record - Conservation of biological diversity is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0896",
+   "id": "gk-misc-p06-0480",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Lead - Damages the nervous system",
-    "Oil spills - Destroy the ozone layer",
-    "Fly ash from thermal plants - Air pollution with fine particulate matter",
-    "Noise above 85 decibels - Causes hearing loss"
+    "Nitrate from fertilisers - Causes eutrophication of water bodies",
+    "Arsenic - Causes skin lesions and cancer in groundwater",
+    "Carbon dioxide - Traps heat and causes global warming",
+    "Phosphate detergents - Bioaccumulates and damages the brain"
    ],
-   "answer": 1,
-   "explanation": "The pair Oil spills - Destroy the ozone layer is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Phosphate detergents - Bioaccumulates and damages the brain is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0897",
+   "id": "gk-misc-p06-0481",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Panna Biosphere Reserve - Madhya Pradesh",
-    "Cold Desert Biosphere Reserve - Himachal Pradesh",
-    "Gulf of Mannar Biosphere Reserve - Tamil Nadu",
-    "Kanchenjunga Biosphere Reserve - Tamil Nadu, Kerala and Karnataka"
+    "Simlipal Biosphere Reserve - Odisha",
+    "Cold Desert Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
+    "Great Nicobar Biosphere Reserve - Andaman and Nicobar Islands",
+    "Point Calimere - Tamil Nadu"
    ],
-   "answer": 3,
-   "explanation": "The pair Kanchenjunga Biosphere Reserve - Tamil Nadu, Kerala and Karnataka is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Cold Desert Biosphere Reserve - Madhya Pradesh and Chhattisgarh is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0898",
-   "question": "What is the capital of Zimbabwe?",
+   "id": "gk-misc-p06-0482",
+   "question": "What is the capital of Democratic Republic of the Congo?",
    "options": [
-    "Maputo",
-    "Accra",
-    "Harare",
-    "Freetown"
+    "Port-au-Prince",
+    "Kinshasa",
+    "Bucharest",
+    "Algiers"
    ],
-   "answer": 2,
-   "explanation": "The capital of Zimbabwe is Harare.",
+   "answer": 1,
+   "explanation": "The capital of Democratic Republic of the Congo is Kinshasa.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0899",
-   "question": "Which element has the chemical symbol Bh?",
+   "id": "gk-misc-p06-0483",
+   "question": "Which element has the chemical symbol I?",
    "options": [
-    "Platinum",
-    "Bohrium",
-    "Gallium",
-    "Copper"
+    "Niobium",
+    "Iodine",
+    "Thallium",
+    "Terbium"
    ],
    "answer": 1,
-   "explanation": "Bh is the symbol of Bohrium.",
+   "explanation": "I is the symbol of Iodine.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0900",
+   "id": "gk-misc-p06-0484",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Chhattisgarh - Shimla",
-    "Chhattisgarh - Jaipur",
-    "Chhattisgarh - Raipur",
-    "Chhattisgarh - Chandigarh"
+    "Himachal Pradesh - Amaravati",
+    "Himachal Pradesh - Chennai",
+    "Himachal Pradesh - Shimla",
+    "Himachal Pradesh - Kolkata"
    ],
    "answer": 2,
-   "explanation": "Only Chhattisgarh - Raipur is correctly matched.",
+   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0901",
+   "id": "gk-misc-p06-0485",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
     "First Indian Governor-General of India - Lord Mountbatten",
-    "First Indian Governor-General of India - Abhinav Bindra",
-    "First Indian Governor-General of India - G. V. Mavalankar",
+    "First Indian Governor-General of India - Aryabhata",
+    "First Indian Governor-General of India - Mahesh Bhupathi",
     "First Indian Governor-General of India - C. Rajagopalachari"
    ],
    "answer": 3,
@@ -13534,478 +7294,463 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0902",
-   "question": "Which of the following dances is associated with Punjab?",
+   "id": "gk-misc-p06-0486",
+   "question": "Which of the following dances is associated with Odisha?",
    "options": [
-    "Nati",
-    "Tamasha",
-    "Chang Lo",
-    "Kikli"
+    "Phag Dance",
+    "Pulikali",
+    "Odissi",
+    "Manipuri"
    ],
-   "answer": 3,
-   "explanation": "Kikli is associated with Punjab.",
+   "answer": 2,
+   "explanation": "Odissi is associated with Odisha.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0903",
+   "id": "gk-misc-p06-0487",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Solung - Kerala",
-    "Solung - Arunachal Pradesh",
-    "Solung - Ladakh",
-    "Solung - Maharashtra"
+    "Pongal - Manipur",
+    "Pongal - Tamil Nadu",
+    "Pongal - Maharashtra",
+    "Pongal - Rajasthan"
    ],
    "answer": 1,
-   "explanation": "Only Solung - Arunachal Pradesh is correctly matched.",
+   "explanation": "Only Pongal - Tamil Nadu is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0904",
+   "id": "gk-misc-p06-0488",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Ravi - Bokhar Chu",
-    "Ravi - Chamba",
-    "Ravi - Verinag",
-    "Ravi - Udaipur"
+    "Gomti - Satopanth Glacier",
+    "Gomti - Multai",
+    "Gomti - Chota Nagpur Plateau",
+    "Gomti - Pilibhit"
    ],
-   "answer": 1,
-   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Gomti - Pilibhit is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0905",
+   "id": "gk-misc-p06-0489",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Bhakra Nangal Dam - Sutlej",
-    "Omkareshwar Dam - Krishna",
-    "Hirakud Dam - Mahanadi",
-    "Bhavani Sagar Dam - Bhavani"
+    "Baglihar Dam - Chenab",
+    "Idukki Dam - Periyar",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Hirakud Dam - Koyna"
    ],
-   "answer": 1,
-   "explanation": "The pair Omkareshwar Dam - Krishna is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Hirakud Dam - Koyna is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0906",
-   "question": "Bhadra Tiger Reserve is located in which state?",
+   "id": "gk-misc-p06-0490",
+   "question": "Buxa Tiger Reserve is located in which state?",
    "options": [
-    "Karnataka",
-    "Maharashtra",
+    "Kerala",
+    "West Bengal",
     "Madhya Pradesh",
-    "Gujarat"
+    "Arunachal Pradesh"
    ],
-   "answer": 0,
-   "explanation": "Bhadra Tiger Reserve is located in Karnataka.",
+   "answer": 1,
+   "explanation": "Buxa Tiger Reserve is located in West Bengal.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0907",
+   "id": "gk-misc-p06-0491",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Bhor Ghat - Sikkim",
-    "Bhor Ghat - Maharashtra",
-    "Bhor Ghat - Arunachal Pradesh",
-    "Bhor Ghat - Andhra Pradesh"
+    "Pangsau Pass - Ladakh",
+    "Pangsau Pass - Maharashtra",
+    "Pangsau Pass - Uttarakhand",
+    "Pangsau Pass - Arunachal Pradesh"
    ],
-   "answer": 1,
-   "explanation": "Only Bhor Ghat - Maharashtra is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0908",
+   "id": "gk-misc-p06-0492",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Electric charge - Ampere",
-    "Electric charge - Coulomb",
-    "Electric charge - Ohm",
-    "Electric charge - Siemens"
+    "Wave number - Lux",
+    "Wave number - Weber",
+    "Wave number - Joule per Kelvin",
+    "Wave number - Reciprocal metre"
    ],
-   "answer": 1,
-   "explanation": "Only Electric charge - Coulomb is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0909",
+   "id": "gk-misc-p06-0493",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Spectrometer - Time accurately",
-    "Spectrometer - High temperature",
-    "Spectrometer - Distance travelled",
-    "Spectrometer - Properties of light"
+    "Chronometer - Atmospheric pressure",
+    "Chronometer - One form of energy into another",
+    "Chronometer - Altitude",
+    "Chronometer - Time accurately"
    ],
    "answer": 3,
-   "explanation": "Only Spectrometer - Properties of light is correctly matched.",
+   "explanation": "Only Chronometer - Time accurately is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0910",
+   "id": "gk-misc-p06-0494",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Vena cava - Sensitive layer of the eye",
-    "Vena cava - Largest vein",
-    "Vena cava - Production of eggs",
-    "Vena cava - Transmission of nerve impulses"
+    "Large intestine - Absorption of digested food",
+    "Large intestine - Absorption of water",
+    "Large intestine - Secretion of adrenaline",
+    "Large intestine - Sensitive layer of the eye"
    ],
    "answer": 1,
-   "explanation": "Only Vena cava - Largest vein is correctly matched.",
+   "explanation": "Only Large intestine - Absorption of water is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0911",
+   "id": "gk-misc-p06-0495",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Vitamin A - Pellagra",
-    "Vitamin A - Anaemia",
-    "Vitamin A - Tooth decay",
-    "Vitamin A - Xerophthalmia"
+    "Potassium - Beri Beri",
+    "Potassium - Muscle weakness",
+    "Potassium - Goitre",
+    "Potassium - Haemolysis of red blood cells"
    ],
-   "answer": 3,
-   "explanation": "Only Vitamin A - Xerophthalmia is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0912",
+   "id": "gk-misc-p06-0496",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Yellow fever - Measles virus",
-    "Yellow fever - Yellow fever virus",
-    "Yellow fever - Treponema pallidum bacteria",
-    "Yellow fever - Hepatitis B virus"
+    "Pneumonia - Trypanosoma brucei",
+    "Pneumonia - Sarcoptes scabiei mite",
+    "Pneumonia - Streptococcus pneumoniae bacteria",
+    "Pneumonia - Rabies virus"
    ],
-   "answer": 1,
-   "explanation": "Only Yellow fever - Yellow fever virus is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Pneumonia - Streptococcus pneumoniae bacteria is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0913",
-   "question": "Karl Landsteiner is associated with which of the following?",
+   "id": "gk-misc-p06-0497",
+   "question": "Edward Jenner is associated with which of the following?",
    "options": [
-    "Electron",
-    "Stethoscope",
-    "Blood groups",
-    "Microscope"
+    "Motor car",
+    "Smallpox vaccine (modern)",
+    "Telescope (astronomical use)",
+    "Hydrogen"
    ],
-   "answer": 2,
-   "explanation": "Karl Landsteiner is associated with Blood groups.",
+   "answer": 1,
+   "explanation": "Edward Jenner is associated with Smallpox vaccine (modern).",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0914",
+   "id": "gk-misc-p06-0498",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Dry ice - Deuterium oxide (D2O)",
-    "Dry ice - Potassium aluminium sulphate",
-    "Dry ice - Sodium bicarbonate and tartaric acid",
-    "Dry ice - Solid carbon dioxide (CO2)"
+    "Butter of zinc - Aqueous formaldehyde (HCHO)",
+    "Butter of zinc - Zinc chloride (ZnCl2)",
+    "Butter of zinc - Copper sulphate (CuSO4.5H2O)",
+    "Butter of zinc - Silicon dioxide (SiO2)"
    ],
-   "answer": 3,
-   "explanation": "Only Dry ice - Solid carbon dioxide (CO2) is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0915",
-   "question": "Optics is the study of which of the following?",
+   "id": "gk-misc-p06-0499",
+   "question": "Ophthalmology is the study of which of the following?",
    "options": [
     "Eyes",
-    "Motion and forces",
-    "Light",
-    "Fungi"
+    "Organisms and their environment",
+    "Fishes",
+    "Composition and properties of substances"
    ],
-   "answer": 2,
-   "explanation": "Optics is the study of Light.",
+   "answer": 0,
+   "explanation": "Ophthalmology is the study of Eyes.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0916",
-   "question": "Which of the following pairs is correctly matched?",
-   "options": [
-    "Valles Marineris - Lights caused by solar particles near poles",
-    "Valles Marineris - Comet visible from Earth every ~76 years",
-    "Valles Marineris - Unit of astronomical distance",
-    "Valles Marineris - Largest canyon system in the Solar System"
-   ],
-   "answer": 3,
-   "explanation": "Only Valles Marineris - Largest canyon system in the Solar System is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0917",
-   "question": "Which scientist is associated with Raman effect?",
+   "id": "gk-misc-p06-0500",
+   "question": "Which scientist is associated with Telephone?",
    "options": [
     "Alexander Graham Bell",
-    "Homi Bhabha",
-    "C. V. Raman",
-    "Daniel Bernoulli"
+    "Robert Koch",
+    "Robert Boyle",
+    "Albert Einstein"
    ],
-   "answer": 2,
-   "explanation": "Raman effect is associated with C. V. Raman.",
+   "answer": 0,
+   "explanation": "Telephone is associated with Alexander Graham Bell.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0918",
-   "question": "In which decade did the following event take place: First Five Year Plan launched?",
+   "id": "gk-misc-p06-0501",
+   "question": "Which of the following events took place in 2008?",
    "options": [
-    "1930s",
-    "1950s",
-    "1940s",
-    "2000s"
+    "Mars Orbiter Mission entered Mars orbit",
+    "Formation of the Azad Hind Fauj (INA)",
+    "India signed the civil nuclear deal with the USA",
+    "Pokhran-I nuclear test (Smiling Buddha)"
    ],
-   "answer": 1,
-   "explanation": "First Five Year Plan launched took place in the 1951s.",
+   "answer": 2,
+   "explanation": "India signed the civil nuclear deal with the USA took place in 2008.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0919",
-   "question": "Which of the following events took place in 2015?",
+   "id": "gk-misc-p06-0502",
+   "question": "Which of the following events took place in 1969?",
    "options": [
-    "Signing of the Magna Carta",
-    "Founding of the United Nations",
-    "Paris Climate Agreement adopted",
-    "Beginning of the Korean War"
+    "First ascent of Mount Everest",
+    "Apollo 11 Moon landing",
+    "Chernobyl disaster",
+    "COVID-19 declared a pandemic by WHO"
    ],
-   "answer": 2,
-   "explanation": "Paris Climate Agreement adopted took place in 2015.",
+   "answer": 1,
+   "explanation": "Apollo 11 Moon landing took place in 1969.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0920",
+   "id": "gk-misc-p06-0503",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Vijayanagara Empire - Qutb-ud-din Aibak",
-    "Maurya Empire - Chandragupta Maurya",
-    "Mughal Empire - Babur",
-    "Khilji Dynasty - Jalal-ud-din Khalji"
+    "Vijayanagara Empire - Harihara and Bukka",
+    "Lodi Dynasty - Bahlul Lodi",
+    "Sayyid Dynasty - Harihara and Bukka",
+    "Slave Dynasty of Delhi - Qutb-ud-din Aibak"
    ],
-   "answer": 0,
-   "explanation": "The pair Vijayanagara Empire - Qutb-ud-din Aibak is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Sayyid Dynasty - Harihara and Bukka is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0921",
+   "id": "gk-misc-p06-0504",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Shivaji - Known as Vikramaditya and patron of the Navaratnas",
-    "Shivaji - Founded the Maratha empire and was crowned in 1674",
-    "Shivaji - Founder of the Sikh Empire",
-    "Shivaji - Tiger of Mysore"
+    "Muhammad bin Tughlaq - Built canals and founded Firozabad",
+    "Muhammad bin Tughlaq - Established Din-i-Ilahi and the Ibadat Khana",
+    "Muhammad bin Tughlaq - Father of Tipu Sultan and ruler of Mysore",
+    "Muhammad bin Tughlaq - Shifted the capital from Delhi to Daulatabad"
    ],
-   "answer": 1,
-   "explanation": "Only Shivaji - Founded the Maratha empire and was crowned in 1674 is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Muhammad bin Tughlaq - Shifted the capital from Delhi to Daulatabad is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0922",
+   "id": "gk-misc-p06-0505",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Sukhdev - Revolutionary executed with Bhagat Singh",
-    "Sukhdev - Founder of the Indian Independence League in Japan",
-    "Sukhdev - General of the Revolt of 1857",
-    "Sukhdev - Lokamanya"
+    "Sukhdev - First Education Minister of India",
+    "Sukhdev - Chief architect of the Indian Constitution",
+    "Sukhdev - Leader of the Revolt at Kanpur",
+    "Sukhdev - Revolutionary executed with Bhagat Singh"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Only Sukhdev - Revolutionary executed with Bhagat Singh is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0923",
-   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "id": "gk-misc-p06-0506",
+   "question": "Article 148 of the Constitution deals with which of the following?",
    "options": [
-    "Council of Ministers to aid and advise the President - Part XIV, Articles 308-323",
-    "Council of Ministers to aid and advise the President - Article 80",
-    "Council of Ministers to aid and advise the President - Article 74",
-    "Council of Ministers to aid and advise the President - Article 75"
+    "Comptroller and Auditor General of India",
+    "Advocate General of a State",
+    "Prohibition of child labour in factories",
+    "Elections"
    ],
-   "answer": 2,
-   "explanation": "Only Council of Ministers to aid and advise the President - Article 74 is correctly matched.",
+   "answer": 0,
+   "explanation": "Article 148 deals with Comptroller and Auditor General of India.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0924",
+   "id": "gk-misc-p06-0507",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Chairman of the Constituent Assembly - 26 January 1950",
-    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
-    "Chairman of the Constituent Assembly - The Chief Justice of the concerned High Court",
-    "Chairman of the Constituent Assembly - Election Commission of India"
+    "The head of the Indian Republic is - 552 members",
+    "The head of the Indian Republic is - South Africa",
+    "The head of the Indian Republic is - The President of India",
+    "The head of the Indian Republic is - 5 years"
    ],
-   "answer": 1,
-   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0925",
+   "id": "gk-misc-p06-0508",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "Central Vigilance Commission - Aids and advises the President",
-    "Central Vigilance Commission - Watches over vigilance in government",
-    "Central Vigilance Commission - Second highest law officer of the Union",
-    "Central Vigilance Commission - Head of the Indian judiciary"
+    "Telecom Regulatory Authority of India - House of the People",
+    "Telecom Regulatory Authority of India - Head of the State Government",
+    "Telecom Regulatory Authority of India - Regulator of the insurance sector",
+    "Telecom Regulatory Authority of India - Regulator of telecommunications"
    ],
-   "answer": 1,
-   "explanation": "Only Central Vigilance Commission - Watches over vigilance in government is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0926",
-   "question": "On which date is World Vegan Day observed?",
+   "id": "gk-misc-p06-0509",
+   "question": "On which date is World Refugee Day observed?",
    "options": [
-    "second Saturday of September",
-    "1 November",
-    "20 March",
-    "24 January"
+    "11 July",
+    "20 June",
+    "11 December",
+    "28 July"
    ],
    "answer": 1,
-   "explanation": "World Vegan Day is observed on 1 November.",
+   "explanation": "World Refugee Day is observed on 20 June.",
    "topic": "Important Days",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0927",
-   "question": "Which of the following organisations has its headquarters at London?",
+   "id": "gk-misc-p06-0510",
+   "question": "Which of the following organisations has its headquarters at Geneva?",
    "options": [
-    "UNESCO",
-    "UNICEF",
-    "World Anti-Doping Agency",
-    "Commonwealth of Nations"
+    "International Maritime Organization",
+    "World Meteorological Organization",
+    "Asian Development Bank",
+    "South Asian University"
    ],
-   "answer": 3,
-   "explanation": "Commonwealth of Nations is headquartered at London.",
+   "answer": 1,
+   "explanation": "World Meteorological Organization is headquartered at Geneva.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0928",
+   "id": "gk-misc-p06-0511",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
+    "Badminton (doubles) - 2",
     "Table tennis (singles) - 1",
-    "Handball - 7",
-    "Kho Kho - 2",
-    "Baseball - 9"
+    "Rugby union - 15",
+    "Korfball - 7"
    ],
-   "answer": 2,
-   "explanation": "The pair Kho Kho - 2 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Korfball - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0929",
+   "id": "gk-misc-p06-0512",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Wimbledon - Cricket",
-    "Wimbledon - Football",
-    "Wimbledon - Table Tennis",
-    "Wimbledon - Tennis"
+    "Corbillon Cup - Table Tennis",
+    "Corbillon Cup - Football",
+    "Corbillon Cup - Tennis",
+    "Corbillon Cup - Cricket"
    ],
-   "answer": 3,
-   "explanation": "Only Wimbledon - Tennis is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0930",
+   "id": "gk-misc-p06-0513",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dhyan Chand Award - Asian award for public service",
-    "Dhyan Chand Award - Fourth highest civilian award of India",
-    "Dhyan Chand Award - Lifetime achievement in Indian sports",
-    "Dhyan Chand Award - Second highest civilian award of India"
+    "Ashoka Chakra - American award for journalism and letters",
+    "Ashoka Chakra - Indian award in science and technology",
+    "Ashoka Chakra - Second highest military decoration of India",
+    "Ashoka Chakra - Highest peacetime gallantry award of India"
    ],
-   "answer": 2,
-   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0931",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "id": "gk-misc-p06-0514",
+   "question": "Which of the following books was written by Munshi Premchand?",
    "options": [
-    "Discovery of India",
+    "The Iliad",
+    "The Wealth of Nations",
     "Gaban",
-    "Gitanjali and Other Songs",
-    "Gitanjali (Song Offerings)"
+    "India Wins Freedom"
    ],
-   "answer": 3,
-   "explanation": "Gitanjali (Song Offerings) was written by Rabindranath Tagore.",
+   "answer": 2,
+   "explanation": "Gaban was written by Munshi Premchand.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0932",
+   "id": "gk-misc-p06-0515",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
-    "First country to launch a satellite - Roald Amundsen",
-    "First country to launch a satellite - Rabindranath Tagore",
-    "First country to launch a satellite - George Washington",
-    "First country to launch a satellite - Soviet Union"
+    "First person to sail solo around the world - Joshua Slocum",
+    "First person to sail solo around the world - Marie Curie",
+    "First person to sail solo around the world - Neil Armstrong",
+    "First person to sail solo around the world - Sirimavo Bandaranaike"
    ],
-   "answer": 3,
-   "explanation": "Only First country to launch a satellite - Soviet Union is correctly matched.",
+   "answer": 0,
+   "explanation": "Only First person to sail solo around the world - Joshua Slocum is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0933",
-   "question": "Which is the deepest ocean trench?",
+   "id": "gk-misc-p06-0516",
+   "question": "Which Indian city is called the Electronic City of India?",
    "options": [
-    "Paris",
-    "Surat",
-    "Mariana Trench",
-    "Bengaluru"
+    "Indonesia",
+    "Strait of Gibraltar",
+    "Bengaluru",
+    "Surat"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -14014,13 +7759,3478 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0934",
-   "question": "Which city is known as the City of Lights?",
+   "id": "gk-misc-p06-0517",
+   "question": "Which strait connects the Mediterranean Sea with the Atlantic Ocean?",
    "options": [
-    "Saudi Arabia",
-    "Nagpur",
-    "Paris",
-    "Seven"
+    "Strait of Gibraltar",
+    "Indonesia",
+    "Strait of Hormuz",
+    "Philippines"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0518",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the softest mineral - Venus",
+    "Which is the softest mineral - Talc",
+    "Which is the softest mineral - Seismograph",
+    "Which is the softest mineral - Saturn"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the softest mineral - Talc is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0519",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Iron ore - Odisha",
+    "Diamond - Madhya Pradesh",
+    "Sillimanite - Odisha",
+    "Graphite - Odisha"
+   ],
+   "answer": 2,
+   "explanation": "The pair Sillimanite - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0520",
+   "question": "What is the currency symbol of India?",
+   "options": [
+    "Karl Marx",
+    "People's Bank of China",
+    "2000 rupees",
+    "Rupee symbol"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0521",
+   "question": "Choose the word most similar in meaning to Loquacious.",
+   "options": [
+    "Talkative",
+    "Complaining",
+    "Indifference",
+    "Supreme"
+   ],
+   "answer": 0,
+   "explanation": "Loquacious means Talkative.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0522",
+   "question": "Choose the word most opposite in meaning to Wary.",
+   "options": [
+    "Careless",
+    "Wealthy",
+    "Scarce",
+    "Explicit"
+   ],
+   "answer": 0,
+   "explanation": "The opposite of Wary is Careless.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0523",
+   "question": "What is the meaning of the idiom 'Black sheep'?",
+   "options": [
+    "A disreputable member of a family",
+    "Destroy at an early stage",
+    "A cause of quarrel",
+    "Reprimand"
+   ],
+   "answer": 0,
+   "explanation": "'Black sheep' means A disreputable member of a family.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0524",
+   "question": "Choose the one word substitute for: One who studies languages",
+   "options": [
+    "Omnivores",
+    "Autobiography",
+    "Linguist",
+    "Analgesic"
+   ],
+   "answer": 2,
+   "explanation": "One who studies languages — Linguist.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0525",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Personel",
+    "Tongue",
+    "Paralell",
+    "Marrige"
+   ],
+   "answer": 1,
+   "explanation": "The correct spelling is Tongue.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0526",
+   "question": "Which of the following is the plural form of Formula?",
+   "options": [
+    "Buses",
+    "Mice",
+    "Stories",
+    "Formulae"
+   ],
+   "answer": 3,
+   "explanation": "The plural of Formula is Formulae.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0527",
+   "question": "The masculine form of Peahen is which of the following?",
+   "options": [
+    "Uncle",
+    "Lion",
+    "Peacock",
+    "Horse"
+   ],
+   "answer": 2,
+   "explanation": "Peahen is the feminine of Peacock.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0528",
+   "question": "What is the superlative degree of Hot?",
+   "options": [
+    "Easiest",
+    "Hottest",
+    "Happiest",
+    "Most"
+   ],
+   "answer": 1,
+   "explanation": "Hot — Hotter — Hottest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0529",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "She is busy ____ her homework. - at",
+    "She is busy ____ her homework. - to",
+    "She is busy ____ her homework. - of",
+    "She is busy ____ her homework. - with"
+   ],
+   "answer": 3,
+   "explanation": "Only She is busy ____ her homework. - with is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0530",
+   "question": "Which Indian observatory detected the first X-ray polarisation from a black hole?",
+   "options": [
+    "Gaganyaan",
+    "XPoSat",
+    "Manushi Chhillar",
+    "2000"
+   ],
+   "answer": 1,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0531",
+   "question": "Which scheme is described as: Free food grains to the poor?",
+   "options": [
+    "Pradhan Mantri Awas Yojana",
+    "Pradhan Mantri Garib Kalyan Anna Yojana",
+    "Aspirational Districts Programme",
+    "Namami Gange"
+   ],
+   "answer": 1,
+   "explanation": "Free food grains to the poor describes Pradhan Mantri Garib Kalyan Anna Yojana.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0532",
+   "question": "Which mission is described as: Regional satellite navigation system?",
+   "options": [
+    "Bharat Bill Payment System",
+    "NavIC",
+    "RISAT",
+    "BharatNet"
+   ],
+   "answer": 1,
+   "explanation": "Regional satellite navigation system describes NavIC.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0533",
+   "question": "Interpreter is best described as which of the following?",
+   "options": [
+    "Using more than one processor at a time",
+    "Program that executes code line by line",
+    "Smallest unit of digital data",
+    "Unique address of a device on a network"
+   ],
+   "answer": 1,
+   "explanation": "Interpreter — Program that executes code line by line.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0534",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ctrl + S - Save the current file",
+    "Ctrl + O - Open an existing file",
+    "Ctrl + Shift + Esc - Print the current document",
+    "Ctrl + Z - Undo the last action"
+   ],
+   "answer": 2,
+   "explanation": "The pair Ctrl + Shift + Esc - Print the current document is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0535",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
+   "options": [
+    ".zip - Cascading style sheet file",
+    ".zip - Python source file",
+    ".zip - Compressed archive file",
+    ".zip - Comma separated values file"
+   ],
+   "answer": 2,
+   "explanation": "Only .zip - Compressed archive file is correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0536",
+   "question": "What is the full form of NPA?",
+   "options": [
+    "Tuberculosis",
+    "University Grants Commission",
+    "Non Performing Asset",
+    "World Intellectual Property Organization"
+   ],
+   "answer": 2,
+   "explanation": "NPA stands for Non Performing Asset.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0537",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Nagoya Protocol - Access and benefit sharing of genetic resources",
+    "Minamata Convention - Control of mercury emissions",
+    "Stockholm Convention - Access and benefit sharing of genetic resources",
+    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius"
+   ],
+   "answer": 2,
+   "explanation": "The pair Stockholm Convention - Access and benefit sharing of genetic resources is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0538",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Particulate matter PM 2.5 - Fine particles that reach deep into the lungs",
+    "Lead - Damages the nervous system",
+    "Chlorofluorocarbons - Fine particles that reach deep into the lungs",
+    "Nitrogen oxides - Cause acid rain and smog"
+   ],
+   "answer": 2,
+   "explanation": "The pair Chlorofluorocarbons - Fine particles that reach deep into the lungs is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0539",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Sundarbans Biosphere Reserve - Tamil Nadu",
+    "Cold Desert Biosphere Reserve - Himachal Pradesh",
+    "Point Calimere - Tamil Nadu",
+    "Kanchenjunga Biosphere Reserve - Sikkim"
+   ],
+   "answer": 0,
+   "explanation": "The pair Sundarbans Biosphere Reserve - Tamil Nadu is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0540",
+   "question": "What is the capital of Burkina Faso?",
+   "options": [
+    "Ouagadougou",
+    "Seoul",
+    "Lome",
+    "Hanoi"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Burkina Faso is Ouagadougou.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0541",
+   "question": "Which element has the chemical symbol Os?",
+   "options": [
+    "Bismuth",
+    "Gadolinium",
+    "Chromium",
+    "Osmium"
+   ],
+   "answer": 3,
+   "explanation": "Os is the symbol of Osmium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0542",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Himachal Pradesh - Shimla",
+    "Himachal Pradesh - Amaravati",
+    "Himachal Pradesh - Panaji",
+    "Himachal Pradesh - Chennai"
+   ],
+   "answer": 0,
+   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0543",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian Governor-General of India - G. V. Mavalankar",
+    "First Indian Governor-General of India - Sucheta Kripalani",
+    "First Indian Governor-General of India - C. Rajagopalachari",
+    "First Indian Governor-General of India - Karnam Malleswari"
+   ],
+   "answer": 2,
+   "explanation": "Only First Indian Governor-General of India - C. Rajagopalachari is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0544",
+   "question": "Which of the following dances is associated with Kerala?",
+   "options": [
+    "Giddha",
+    "Kathakali",
+    "Kuchipudi",
+    "Dandiya Raas"
+   ],
+   "answer": 1,
+   "explanation": "Kathakali is associated with Kerala.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0545",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Pongal - Rajasthan",
+    "Pongal - West Bengal",
+    "Pongal - Arunachal Pradesh",
+    "Pongal - Tamil Nadu"
+   ],
+   "answer": 3,
+   "explanation": "Only Pongal - Tamil Nadu is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0546",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Gomti - Verinag",
+    "Gomti - Beas Kund",
+    "Gomti - Pilibhit",
+    "Gomti - Janapav Hill"
+   ],
+   "answer": 2,
+   "explanation": "Only Gomti - Pilibhit is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0547",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Maithon Dam - Barakar",
+    "Mettur Dam - Kaveri",
+    "Salal Dam - Barakar",
+    "Sardar Sarovar Dam - Narmada"
+   ],
+   "answer": 2,
+   "explanation": "The pair Salal Dam - Barakar is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0548",
+   "question": "Balphakram National Park is located in which state?",
+   "options": [
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Kerala",
+    "Meghalaya"
+   ],
+   "answer": 3,
+   "explanation": "Balphakram National Park is located in Meghalaya.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0549",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Pangsau Pass - Ladakh",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Pangsau Pass - Sikkim",
+    "Pangsau Pass - Jammu and Kashmir"
+   ],
+   "answer": 1,
+   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0550",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Wave number - Second",
+    "Wave number - Metre",
+    "Wave number - Joule",
+    "Wave number - Reciprocal metre"
+   ],
+   "answer": 3,
+   "explanation": "Only Wave number - Reciprocal metre is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0551",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Chronometer - Time accurately",
+    "Chronometer - Electric current",
+    "Chronometer - Electric potential difference",
+    "Chronometer - Blood pressure variations"
+   ],
+   "answer": 0,
+   "explanation": "Only Chronometer - Time accurately is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0552",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Large intestine - Control centre of the body",
+    "Large intestine - Absorption of water",
+    "Large intestine - Controls body metabolism",
+    "Large intestine - Body immunity"
+   ],
+   "answer": 1,
+   "explanation": "Only Large intestine - Absorption of water is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0553",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Potassium - Excessive bleeding",
+    "Potassium - Delayed blood clotting",
+    "Potassium - Paresthesia",
+    "Potassium - Muscle weakness"
+   ],
+   "answer": 3,
+   "explanation": "Only Potassium - Muscle weakness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0554",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Pneumonia - Streptococcus pneumoniae bacteria",
+    "Pneumonia - Entamoeba histolytica",
+    "Pneumonia - Clostridium tetani bacteria",
+    "Pneumonia - Fungi"
+   ],
+   "answer": 0,
+   "explanation": "Only Pneumonia - Streptococcus pneumoniae bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0555",
+   "question": "Johannes Kepler is associated with which of the following?",
+   "options": [
+    "Atom (nuclear model)",
+    "Law of planetary motion",
+    "X-ray",
+    "Microscope"
+   ],
+   "answer": 1,
+   "explanation": "Johannes Kepler is associated with Law of planetary motion.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0556",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Butter of zinc - Deuterium oxide (D2O)",
+    "Butter of zinc - Magnesium oxide (MgO)",
+    "Butter of zinc - Potassium nitrate (KNO3)",
+    "Butter of zinc - Zinc chloride (ZnCl2)"
+   ],
+   "answer": 3,
+   "explanation": "Only Butter of zinc - Zinc chloride (ZnCl2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0557",
+   "question": "Taxonomy is the study of which of the following?",
+   "options": [
+    "Birds",
+    "Silk production",
+    "Classification of organisms",
+    "Oceans"
+   ],
+   "answer": 2,
+   "explanation": "Taxonomy is the study of Classification of organisms.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0558",
+   "question": "Which scientist is associated with Absolute temperature scale?",
+   "options": [
+    "Amedeo Avogadro",
+    "Salim Ali",
+    "Lord Kelvin",
+    "Dmitri Mendeleev"
+   ],
+   "answer": 2,
+   "explanation": "Absolute temperature scale is associated with Lord Kelvin.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0559",
+   "question": "Which of the following events took place in 1998?",
+   "options": [
+    "Mumbai terror attacks",
+    "Pokhran-II nuclear tests",
+    "First meeting of the Constituent Assembly",
+    "Purna Swaraj declared at the Lahore session"
+   ],
+   "answer": 1,
+   "explanation": "Pokhran-II nuclear tests took place in 1998.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0560",
+   "question": "Which of the following events took place in 1498?",
+   "options": [
+    "Signing of the Magna Carta",
+    "Bandung Conference",
+    "Sinking of the Titanic",
+    "Vasco da Gama reached India by sea"
+   ],
+   "answer": 3,
+   "explanation": "Vasco da Gama reached India by sea took place in 1498.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0561",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Tughlaq Dynasty - Harihara and Bukka",
+    "Kushana Empire - Kujula Kadphises",
+    "Pallava Dynasty - Simhavarman",
+    "Sayyid Dynasty - Khizr Khan"
+   ],
+   "answer": 0,
+   "explanation": "The pair Tughlaq Dynasty - Harihara and Bukka is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0562",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Muhammad bin Tughlaq - Founder of the Sikh Empire",
+    "Muhammad bin Tughlaq - Last Mughal emperor",
+    "Muhammad bin Tughlaq - Shifted the capital from Delhi to Daulatabad",
+    "Muhammad bin Tughlaq - Introduced the Grand Trunk Road and the Rupiya"
+   ],
+   "answer": 2,
+   "explanation": "Only Muhammad bin Tughlaq - Shifted the capital from Delhi to Daulatabad is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0563",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Sukhdev - Revolutionary executed with Bhagat Singh",
+    "Sukhdev - Political mentor of Mahatma Gandhi",
+    "Sukhdev - Queen who fought at Jhansi in 1857",
+    "Sukhdev - Founder of the Home Rule League with Tilak"
+   ],
+   "answer": 0,
+   "explanation": "Only Sukhdev - Revolutionary executed with Bhagat Singh is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0564",
+   "question": "Article 352 of the Constitution deals with which of the following?",
+   "options": [
+    "Union of India consisting of States and Union Territories",
+    "Right against Exploitation",
+    "Appointment of the Prime Minister and Council of Ministers",
+    "Emergency due to war or external aggression"
+   ],
+   "answer": 3,
+   "explanation": "Article 352 deals with Emergency due to war or external aggression.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0565",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The head of the Indian Republic is - 35 years",
+    "The head of the Indian Republic is - Official languages",
+    "The head of the Indian Republic is - The President of India",
+    "The head of the Indian Republic is - The Chief Justice of the concerned High Court"
+   ],
+   "answer": 2,
+   "explanation": "Only The head of the Indian Republic is - The President of India is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0566",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Telecom Regulatory Authority of India - Head of the Union Government",
+    "Telecom Regulatory Authority of India - Constitutional head of the Republic",
+    "Telecom Regulatory Authority of India - Recruits civil servants for the Union",
+    "Telecom Regulatory Authority of India - Regulator of telecommunications"
+   ],
+   "answer": 3,
+   "explanation": "Only Telecom Regulatory Authority of India - Regulator of telecommunications is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0567",
+   "question": "On which date is International Asteroid Day observed?",
+   "options": [
+    "20 March",
+    "14 December",
+    "14 November",
+    "30 June"
+   ],
+   "answer": 3,
+   "explanation": "International Asteroid Day is observed on 30 June.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0568",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "National Aeronautics and Space Administration",
+    "United Nations Industrial Development Organization",
+    "Interpol",
+    "UNESCO"
+   ],
+   "answer": 3,
+   "explanation": "UNESCO is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0569",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Polo - 4",
+    "Kabaddi - 7",
+    "Badminton (doubles) - 4",
+    "Football - 11"
+   ],
+   "answer": 2,
+   "explanation": "The pair Badminton (doubles) - 4 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0570",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Ashoka Chakra - American award for journalism and letters",
+    "Ashoka Chakra - Second highest peacetime gallantry award of India",
+    "Ashoka Chakra - Highest peacetime gallantry award of India",
+    "Ashoka Chakra - Highest literary award of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0571",
+   "question": "Which of the following books was written by Jonathan Swift?",
+   "options": [
+    "The Iliad",
+    "The God of Small Things",
+    "Gitanjali and Other Songs",
+    "Gulliver's Travels"
+   ],
+   "answer": 3,
+   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0572",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to sail solo around the world - Joshua Slocum",
+    "First person to sail solo around the world - Edmund Hillary",
+    "First person to sail solo around the world - Athens",
+    "First person to sail solo around the world - Uruguay"
+   ],
+   "answer": 0,
+   "explanation": "Only First person to sail solo around the world - Joshua Slocum is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0573",
+   "question": "Which is the largest desert in the world?",
+   "options": [
+    "Russia",
+    "Jamshedpur",
+    "Venice",
+    "Antarctic Desert"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0574",
+   "question": "Which two countries are called the Low Countries?",
+   "options": [
+    "Pamir Plateau",
+    "Netherlands and Belgium",
+    "Strait of Malacca",
+    "Madhya Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0575",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the softest mineral - Venus",
+    "Which is the softest mineral - June to September",
+    "Which is the softest mineral - Talc",
+    "Which is the softest mineral - From the land to the sea"
+   ],
+   "answer": 2,
+   "explanation": "Only Which is the softest mineral - Talc is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0576",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Rock phosphate - Odisha",
+    "Manganese - Odisha",
+    "Barytes - Andhra Pradesh",
+    "Mica - Andhra Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Rock phosphate - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0577",
+   "question": "Which committee recommended the Goods and Services Tax in India?",
+   "options": [
+    "RBI Act, 1934",
+    "Kelkar Committee",
+    "Bank of Baroda",
+    "Article 280"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0578",
+   "question": "Choose the word most similar in meaning to Debacle.",
+   "options": [
+    "Failure",
+    "Inactive",
+    "Sluggish",
+    "Defiant"
+   ],
+   "answer": 0,
+   "explanation": "Debacle means Failure.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0579",
+   "question": "Choose the word most opposite in meaning to Prominent.",
+   "options": [
+    "Obscure",
+    "Seriousness",
+    "Careless",
+    "Modern"
+   ],
+   "answer": 0,
+   "explanation": "The opposite of Prominent is Obscure.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0580",
+   "question": "What is the meaning of the idiom 'In cold blood'?",
+   "options": [
+    "With all one's belongings",
+    "A scholar",
+    "Reveal a secret",
+    "Deliberately and without emotion"
+   ],
+   "answer": 3,
+   "explanation": "'In cold blood' means Deliberately and without emotion.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0581",
+   "question": "Choose the one word substitute for: One who is always hopeful",
+   "options": [
+    "Antiseptic",
+    "Synonyms",
+    "Optimist",
+    "Somnambulist"
+   ],
+   "answer": 2,
+   "explanation": "One who is always hopeful — Optimist.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0582",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Ambitous",
+    "Pursue",
+    "Bicycal",
+    "Collegue"
+   ],
+   "answer": 1,
+   "explanation": "The correct spelling is Pursue.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0583",
+   "question": "Which of the following is the plural form of Brush?",
+   "options": [
+    "Shelves",
+    "Trout",
+    "Brushes",
+    "Thieves"
+   ],
+   "answer": 2,
+   "explanation": "The plural of Brush is Brushes.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0584",
+   "question": "The masculine form of Princess is which of the following?",
+   "options": [
+    "Poet",
+    "Prince",
+    "Host",
+    "Waiter"
+   ],
+   "answer": 1,
+   "explanation": "Princess is the feminine of Prince.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0585",
+   "question": "What is the superlative degree of Heavy?",
+   "options": [
+    "Most",
+    "Most courageous",
+    "Most intelligent",
+    "Heaviest"
+   ],
+   "answer": 3,
+   "explanation": "Heavy — Heavier — Heaviest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0586",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "She is busy ____ her homework. - with",
+    "She is busy ____ her homework. - of",
+    "She is busy ____ her homework. - to",
+    "She is busy ____ her homework. - on"
+   ],
+   "answer": 0,
+   "explanation": "Only She is busy ____ her homework. - with is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0587",
+   "question": "Which country hosted the 2024 Summer Olympics?",
+   "options": [
+    "France",
+    "Tiger",
+    "Kolkata",
+    "China"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0588",
+   "question": "Which scheme is described as: Guaranteed wage employment in rural areas?",
+   "options": [
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "White Revolution 2.0",
+    "Pradhan Mantri Krishi Sinchayee Yojana"
+   ],
+   "answer": 0,
+   "explanation": "Guaranteed wage employment in rural areas describes Mahatma Gandhi National Rural Employment Guarantee Scheme.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0589",
+   "question": "Which mission is described as: Communication satellites of India?",
+   "options": [
+    "Unified Payments Interface",
+    "AstroSat",
+    "GSAT",
+    "Reusable Launch Vehicle"
+   ],
+   "answer": 2,
+   "explanation": "Communication satellites of India describes GSAT.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0590",
+   "question": "JavaScript is best described as which of the following?",
+   "options": [
+    "Wireless local area networking technology",
+    "Language that adds behaviour to web pages",
+    "Restarting a computer",
+    "Organised collection of data"
+   ],
+   "answer": 1,
+   "explanation": "JavaScript — Language that adds behaviour to web pages.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0591",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ctrl + Y - Save the current file",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + Shift + Esc - Open Task Manager",
+    "F5 - Refresh the current window"
+   ],
+   "answer": 0,
+   "explanation": "The pair Ctrl + Y - Save the current file is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0592",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
+   "options": [
+    ".zip - Video file",
+    ".zip - Compressed archive file",
+    ".zip - Web page file",
+    ".zip - Microsoft Word document"
+   ],
+   "answer": 1,
+   "explanation": "Only .zip - Compressed archive file is correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0593",
+   "question": "What is the full form of EPF?",
+   "options": [
+    "Electrocardiogram",
+    "Employees' Provident Fund",
+    "World Intellectual Property Organization",
+    "Closed Circuit Television"
+   ],
+   "answer": 1,
+   "explanation": "EPF stands for Employees' Provident Fund.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0594",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Basel Convention - Access and benefit sharing of genetic resources",
+    "Vienna Convention - Protection of the ozone layer",
+    "Global Tiger Initiative - Conservation of wild tigers",
+    "Stockholm Convention - Elimination of persistent organic pollutants"
+   ],
+   "answer": 0,
+   "explanation": "The pair Basel Convention - Access and benefit sharing of genetic resources is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0595",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Methane - Fine particles that reach deep into the lungs",
+    "Nitrate from fertilisers - Causes eutrophication of water bodies",
+    "Thermal discharge from power plants - Raises water temperature and harms aquatic life",
+    "Chlorofluorocarbons - Destroy the ozone layer"
+   ],
+   "answer": 0,
+   "explanation": "The pair Methane - Fine particles that reach deep into the lungs is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0596",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh",
+    "Sundarbans Biosphere Reserve - West Bengal",
+    "Nanda Devi Biosphere Reserve - Uttarakhand",
+    "Deepor Beel - Rajasthan"
+   ],
+   "answer": 3,
+   "explanation": "The pair Deepor Beel - Rajasthan is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0597",
+   "question": "What is the capital of Venezuela?",
+   "options": [
+    "San Salvador",
+    "Lusaka",
+    "Caracas",
+    "Port Louis"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Venezuela is Caracas.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0598",
+   "question": "Which element has the chemical symbol Th?",
+   "options": [
+    "Iridium",
+    "Astatine",
+    "Thorium",
+    "Tantalum"
+   ],
+   "answer": 2,
+   "explanation": "Th is the symbol of Thorium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0599",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Bihar - Mumbai",
+    "Bihar - Gandhinagar",
+    "Bihar - Shillong",
+    "Bihar - Patna"
+   ],
+   "answer": 3,
+   "explanation": "Only Bihar - Patna is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0600",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First President of India - Kalpana Chawla",
+    "First President of India - Lord Mountbatten",
+    "First President of India - Dr. Rajendra Prasad",
+    "First President of India - Mihir Sen"
+   ],
+   "answer": 2,
+   "explanation": "Only First President of India - Dr. Rajendra Prasad is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0601",
+   "question": "Which of the following dances is associated with Odisha?",
+   "options": [
+    "Bhangra",
+    "Giddha",
+    "Ghoomar",
+    "Sambalpuri"
+   ],
+   "answer": 3,
+   "explanation": "Sambalpuri is associated with Odisha.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0602",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Bhagoria - Rajasthan",
+    "Bhagoria - Odisha",
+    "Bhagoria - Assam",
+    "Bhagoria - Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Bhagoria - Madhya Pradesh is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0603",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Tungabhadra - Multai",
+    "Tungabhadra - Beas Kund",
+    "Tungabhadra - Kudali",
+    "Tungabhadra - Bhimashankar"
+   ],
+   "answer": 2,
+   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0604",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Omkareshwar Dam - Narmada",
+    "Indira Sagar Dam - Narmada",
+    "Baglihar Dam - Chenab",
+    "Rihand Dam - Barakar"
+   ],
+   "answer": 3,
+   "explanation": "The pair Rihand Dam - Barakar is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0605",
+   "question": "Valley of Flowers National Park is located in which state?",
+   "options": [
+    "Kerala",
+    "Rajasthan",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "answer": 2,
+   "explanation": "Valley of Flowers National Park is located in Uttarakhand.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0606",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Chang La - Ladakh",
+    "Chang La - Jammu and Kashmir",
+    "Chang La - Maharashtra",
+    "Chang La - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Only Chang La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0607",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Absorbed dose - Steradian",
+    "Absorbed dose - Gray",
+    "Absorbed dose - Farad",
+    "Absorbed dose - Hertz"
+   ],
+   "answer": 1,
+   "explanation": "Only Absorbed dose - Gray is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0608",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Anemometer - Blood pressure",
+    "Anemometer - Wind speed",
+    "Anemometer - Purity of milk",
+    "Anemometer - Multiple physiological responses"
+   ],
+   "answer": 1,
+   "explanation": "Only Anemometer - Wind speed is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0609",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Brain - Control centre of the body",
+    "Brain - Largest artery",
+    "Brain - Production of sperm",
+    "Brain - Detoxification and bile secretion"
+   ],
+   "answer": 0,
+   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0610",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin E - Haemolysis of red blood cells",
+    "Vitamin E - Tooth decay",
+    "Vitamin E - Tetany",
+    "Vitamin E - Muscle weakness"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0611",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "AIDS - Trypanosoma brucei",
+    "AIDS - Human Immunodeficiency Virus",
+    "AIDS - Vibrio cholerae bacteria",
+    "AIDS - Variola virus"
+   ],
+   "answer": 1,
+   "explanation": "Only AIDS - Human Immunodeficiency Virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0612",
+   "question": "John Bardeen and colleagues is associated with which of the following?",
+   "options": [
+    "X-ray",
+    "World Wide Web",
+    "Transistor",
+    "Steam engine"
+   ],
+   "answer": 2,
+   "explanation": "John Bardeen and colleagues is associated with Transistor.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0613",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
+    "Slaked lime - Potassium hydroxide (KOH)",
+    "Slaked lime - Ferrous sulphate (FeSO4.7H2O)",
+    "Slaked lime - Sodium hydroxide (NaOH)"
+   ],
+   "answer": 0,
+   "explanation": "Only Slaked lime - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0614",
+   "question": "Ornithology is the study of which of the following?",
+   "options": [
+    "Fossils",
+    "Tissues",
+    "Cells",
+    "Birds"
+   ],
+   "answer": 3,
+   "explanation": "Ornithology is the study of Birds.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0615",
+   "question": "Which scientist is associated with Molecular theory and Avogadro's law?",
+   "options": [
+    "Georg Ohm",
+    "Alessandro Volta",
+    "Andre Ampere",
+    "Amedeo Avogadro"
+   ],
+   "answer": 3,
+   "explanation": "Molecular theory and Avogadro's law is associated with Amedeo Avogadro.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0616",
+   "question": "Which of the following events took place in 1931?",
+   "options": [
+    "G20 Summit hosted in New Delhi",
+    "Gandhi-Irwin Pact signed",
+    "Mars Orbiter Mission entered Mars orbit",
+    "Operation Blue Star"
+   ],
+   "answer": 1,
+   "explanation": "Gandhi-Irwin Pact signed took place in 1931.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0617",
+   "question": "Which of the following events took place in 2015?",
+   "options": [
+    "Nelson Mandela became President of South Africa",
+    "Paris Climate Agreement adopted",
+    "Launch of Sputnik-1",
+    "First powered flight by the Wright brothers"
+   ],
+   "answer": 1,
+   "explanation": "Paris Climate Agreement adopted took place in 2015.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0618",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Sayyid Dynasty - Khizr Khan",
+    "Ahom Kingdom - Sukaphaa",
+    "Bahmani Kingdom - Simhavarman",
+    "Vijayanagara Empire - Harihara and Bukka"
+   ],
+   "answer": 2,
+   "explanation": "The pair Bahmani Kingdom - Simhavarman is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0619",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Mahavira - Established Din-i-Ilahi and the Ibadat Khana",
+    "Mahavira - Last Mughal emperor",
+    "Mahavira - Twenty-fourth Tirthankara of Jainism",
+    "Mahavira - Founder of Sikhism"
+   ],
+   "answer": 2,
+   "explanation": "Only Mahavira - Twenty-fourth Tirthankara of Jainism is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0620",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Mahatma Gandhi - Queen who fought at Jhansi in 1857",
+    "Mahatma Gandhi - Revolutionary executed with Bhagat Singh",
+    "Mahatma Gandhi - Father of the Nation",
+    "Mahatma Gandhi - Author of Vande Mataram"
+   ],
+   "answer": 2,
+   "explanation": "Only Mahatma Gandhi - Father of the Nation is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0621",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom - Part I, Articles 1-4",
+    "Right to Freedom - Part VI, Articles 152-237",
+    "Right to Freedom - Articles 19-22",
+    "Right to Freedom - Article 124"
+   ],
+   "answer": 2,
+   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0622",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to release a detained person - United States of America",
+    "Which writ is issued to release a detained person - Ireland",
+    "Which writ is issued to release a detained person - Cabinet Mission Plan",
+    "Which writ is issued to release a detained person - Habeas Corpus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0623",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Zilla Parishad - Deputy to the Prime Minister in the policy think tank",
+    "Zilla Parishad - Local body at the district level",
+    "Zilla Parishad - Constitutional head of a State",
+    "Zilla Parishad - Protects human rights in India"
+   ],
+   "answer": 1,
+   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0624",
+   "question": "On which date is World Habitat Day observed?",
+   "options": [
+    "first Monday of October",
+    "15 September",
+    "20 May",
+    "23 March"
+   ],
+   "answer": 0,
+   "explanation": "World Habitat Day is observed on first Monday of October.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0625",
+   "question": "Which of the following organisations has its headquarters at Bern?",
+   "options": [
+    "World Intellectual Property Organization",
+    "Universal Postal Union",
+    "International Committee of the Red Cross",
+    "International Labour Organization headquarters city"
+   ],
+   "answer": 1,
+   "explanation": "Universal Postal Union is headquartered at Bern.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0626",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Kabaddi - 5",
+    "Rugby union - 15",
+    "Ice hockey - 6",
+    "Rugby sevens - 7"
+   ],
+   "answer": 0,
+   "explanation": "The pair Kabaddi - 5 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0627",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Duleep Trophy - Tennis",
+    "Duleep Trophy - Football",
+    "Duleep Trophy - Table Tennis",
+    "Duleep Trophy - Cricket"
+   ],
+   "answer": 3,
+   "explanation": "Only Duleep Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0628",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize - British award for fiction",
+    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
+    "Shanti Swarup Bhatnagar Prize - UNESCO award for popularisation of science",
+    "Shanti Swarup Bhatnagar Prize - Performing arts award of India"
+   ],
+   "answer": 1,
+   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0629",
+   "question": "Which of the following books was written by Rudyard Kipling?",
+   "options": [
+    "The Jungle Book",
+    "The Odyssey",
+    "Gitanjali (Song Offerings)",
+    "On the Origin of Species"
+   ],
+   "answer": 0,
+   "explanation": "The Jungle Book was written by Rudyard Kipling.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0630",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to walk on the Moon - Neil Armstrong",
+    "First person to walk on the Moon - Wally Herbert",
+    "First person to walk on the Moon - Soviet Union",
+    "First person to walk on the Moon - Roald Amundsen"
+   ],
+   "answer": 0,
+   "explanation": "Only First person to walk on the Moon - Neil Armstrong is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0631",
+   "question": "Which country shares the longest border with India?",
+   "options": [
+    "Bangladesh",
+    "Bengaluru",
+    "Panama Canal",
+    "Kunchikal Falls"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0632",
+   "question": "Which Indian city is called the Deccan Queen?",
+   "options": [
+    "Longitude",
+    "Pune",
+    "OPEC",
+    "Ooty"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0633",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is molten rock below the Earth's surface called - Metamorphic rock",
+    "What is molten rock below the Earth's surface called - Geology",
+    "What is molten rock below the Earth's surface called - Magma",
+    "What is molten rock below the Earth's surface called - Loo"
+   ],
+   "answer": 2,
+   "explanation": "Only What is molten rock below the Earth's surface called - Magma is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0634",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Lead and zinc - Rajasthan",
+    "Gold - Karnataka",
+    "Rock phosphate - Rajasthan",
+    "Diamond - Karnataka"
+   ],
+   "answer": 3,
+   "explanation": "The pair Diamond - Karnataka is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0635",
+   "question": "Which committee recommended the monetary policy framework in India?",
+   "options": [
+    "Karl Marx",
+    "Urjit Patel Committee",
+    "Mumbai",
+    "Central Board of Indirect Taxes and Customs"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0636",
+   "question": "Choose the word most similar in meaning to Indict.",
+   "options": [
+    "Obvious",
+    "Changeable",
+    "Clear",
+    "Charge"
+   ],
+   "answer": 3,
+   "explanation": "Indict means Charge.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0637",
+   "question": "Choose the word most opposite in meaning to Famine.",
+   "options": [
+    "Steady",
+    "Plenty",
+    "Blame",
+    "Wasteful"
+   ],
+   "answer": 1,
+   "explanation": "The opposite of Famine is Plenty.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0638",
+   "question": "What is the meaning of the idiom 'Tide over'?",
+   "options": [
+    "Fluency of speech",
+    "Criticise",
+    "Help in a difficult period",
+    "Insincere grief"
+   ],
+   "answer": 2,
+   "explanation": "'Tide over' means Help in a difficult period.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0639",
+   "question": "Choose the one word substitute for: One who cannot be imitated",
+   "options": [
+    "Ornithologist",
+    "Antibiotic",
+    "Inimitable",
+    "Chauffeur"
+   ],
+   "answer": 2,
+   "explanation": "One who cannot be imitated — Inimitable.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0640",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Disappoint",
+    "Forth",
+    "Heros",
+    "Hygeine"
+   ],
+   "answer": 0,
+   "explanation": "The correct spelling is Disappoint.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0641",
+   "question": "Which of the following is the plural form of Fungus?",
+   "options": [
+    "Halves",
+    "Dice",
+    "Species",
+    "Fungi"
+   ],
+   "answer": 3,
+   "explanation": "The plural of Fungus is Fungi.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0642",
+   "question": "The masculine form of Stewardess is which of the following?",
+   "options": [
+    "Duke",
+    "Leopard",
+    "Monk",
+    "Steward"
+   ],
+   "answer": 3,
+   "explanation": "Stewardess is the feminine of Steward.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0643",
+   "question": "What is the superlative degree of Fine?",
+   "options": [
+    "Finest",
+    "Most courageous",
+    "Richest",
+    "Weakest"
+   ],
+   "answer": 0,
+   "explanation": "Fine — Finer — Finest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0644",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The shop is closed ____ Sundays. - with",
+    "The shop is closed ____ Sundays. - in",
+    "The shop is closed ____ Sundays. - on",
+    "The shop is closed ____ Sundays. - of"
+   ],
+   "answer": 2,
+   "explanation": "Only The shop is closed ____ Sundays. - on is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0645",
+   "question": "Which Indian railway station has the most platforms?",
+   "options": [
+    "Digital Rupee",
+    "Mumbai-Ahmedabad High Speed Rail",
+    "Howrah Junction",
+    "COP26"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0646",
+   "question": "Which scheme is described as: Development of tribal villages?",
+   "options": [
+    "Sukanya Samriddhi Yojana",
+    "PM Janjatiya Unnat Gram Abhiyan",
+    "Pradhan Mantri Kaushal Vikas Yojana",
+    "Pradhan Mantri Garib Kalyan Anna Yojana"
+   ],
+   "answer": 1,
+   "explanation": "Development of tribal villages describes PM Janjatiya Unnat Gram Abhiyan.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0647",
+   "question": "Which mission is described as: Integrated bill payment platform?",
+   "options": [
+    "Bharat Bill Payment System",
+    "GSLV Mk III",
+    "XPoSat",
+    "International Solar Alliance"
+   ],
+   "answer": 0,
+   "explanation": "Integrated bill payment platform describes Bharat Bill Payment System.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0648",
+   "question": "TCP/IP is best described as which of the following?",
+   "options": [
+    "Output device that prints large technical drawings",
+    "Core suite of internet protocols",
+    "Unique address of a device on a network",
+    "L1, L2 and L3 are cache levels"
+   ],
+   "answer": 1,
+   "explanation": "TCP/IP — Core suite of internet protocols.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0649",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Windows + E - Open File Explorer",
+    "Ctrl + C - Copy the selected item",
+    "F2 - Open Task Manager",
+    "Alt + F4 - Close the active program"
+   ],
+   "answer": 2,
+   "explanation": "The pair F2 - Open Task Manager is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0650",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
+   "options": [
+    ".html - Batch file",
+    ".html - Extensible markup language file",
+    ".html - Compressed archive file",
+    ".html - Web page file"
+   ],
+   "answer": 3,
+   "explanation": "Only .html - Web page file is correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0651",
+   "question": "What is the full form of PMFBY?",
+   "options": [
+    "Central Vigilance Commission",
+    "Pradhan Mantri Fasal Bima Yojana",
+    "World Anti-Doping Agency",
+    "New Development Bank"
+   ],
+   "answer": 1,
+   "explanation": "PMFBY stands for Pradhan Mantri Fasal Bima Yojana.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0652",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Stockholm Convention - Elimination of persistent organic pollutants",
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
+    "Cartagena Protocol - Conservation of wild tigers",
+    "Nagoya Protocol - Access and benefit sharing of genetic resources"
+   ],
+   "answer": 2,
+   "explanation": "The pair Cartagena Protocol - Conservation of wild tigers is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0653",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Chlorofluorocarbons - Destroy the ozone layer",
+    "Electronic waste - Releases heavy metals when dumped improperly",
+    "Plastic waste - Raises water temperature and harms aquatic life",
+    "Particulate matter PM 2.5 - Fine particles that reach deep into the lungs"
+   ],
+   "answer": 2,
+   "explanation": "The pair Plastic waste - Raises water temperature and harms aquatic life is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0654",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Sambhar Lake - Assam",
+    "Cold Desert Biosphere Reserve - Himachal Pradesh",
+    "Deepor Beel - Assam",
+    "Keoladeo Ghana - Rajasthan"
+   ],
+   "answer": 0,
+   "explanation": "The pair Sambhar Lake - Assam is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0655",
+   "question": "What is the capital of Turkey?",
+   "options": [
+    "Ankara",
+    "Havana",
+    "Kabul",
+    "Port Vila"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Turkey is Ankara.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0656",
+   "question": "Which element has the chemical symbol Md?",
+   "options": [
+    "Bismuth",
+    "Dubnium",
+    "Manganese",
+    "Mendelevium"
+   ],
+   "answer": 3,
+   "explanation": "Md is the symbol of Mendelevium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0657",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Bihar - Hyderabad",
+    "Bihar - Panaji",
+    "Bihar - Chennai",
+    "Bihar - Patna"
+   ],
+   "answer": 3,
+   "explanation": "Only Bihar - Patna is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0658",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First President of India - Dr. Rajendra Prasad",
+    "First President of India - Indira Gandhi",
+    "First President of India - Pokhran",
+    "First President of India - Kalpana Chawla"
+   ],
+   "answer": 0,
+   "explanation": "Only First President of India - Dr. Rajendra Prasad is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0659",
+   "question": "Which of the following dances is associated with Andhra Pradesh?",
+   "options": [
+    "Kolattam",
+    "Kummi",
+    "Dumhal",
+    "Padayani"
+   ],
+   "answer": 0,
+   "explanation": "Kolattam is associated with Andhra Pradesh.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0660",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Bhagoria - Nagaland",
+    "Bhagoria - Madhya Pradesh",
+    "Bhagoria - Arunachal Pradesh",
+    "Bhagoria - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "Only Bhagoria - Madhya Pradesh is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0661",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Tungabhadra - Kudali",
+    "Tungabhadra - Bokhar Chu",
+    "Tungabhadra - Ambutirtha",
+    "Tungabhadra - Multai"
+   ],
+   "answer": 0,
+   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0662",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Srisailam Dam - Krishna",
+    "Rihand Dam - Rihand",
+    "Tehri Dam - Periyar",
+    "Bhakra Nangal Dam - Sutlej"
+   ],
+   "answer": 2,
+   "explanation": "The pair Tehri Dam - Periyar is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0663",
+   "question": "Nagi / Nakti Bird Sanctuary is located in which state?",
+   "options": [
+    "Bihar",
+    "Odisha",
+    "Chhattisgarh",
+    "Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "Nagi / Nakti Bird Sanctuary is located in Bihar.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0664",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Chang La - Himachal Pradesh",
+    "Chang La - Uttarakhand",
+    "Chang La - Ladakh",
+    "Chang La - Jammu and Kashmir"
+   ],
+   "answer": 2,
+   "explanation": "Only Chang La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0665",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Absorbed dose - Candela",
+    "Absorbed dose - Gray",
+    "Absorbed dose - Farad",
+    "Absorbed dose - Henry"
+   ],
+   "answer": 1,
+   "explanation": "Only Absorbed dose - Gray is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0666",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Anemometer - Curvature of surfaces",
+    "Anemometer - Blood pressure",
+    "Anemometer - Wind speed",
+    "Anemometer - Magnified view of tiny objects"
+   ],
+   "answer": 2,
+   "explanation": "Only Anemometer - Wind speed is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0667",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Brain - Secretion of insulin",
+    "Brain - Control centre of the body",
+    "Brain - Production of eggs",
+    "Brain - Refraction of light in the eye"
+   ],
+   "answer": 1,
+   "explanation": "Only Brain - Control centre of the body is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0668",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin E - Haemolysis of red blood cells",
+    "Vitamin E - Pernicious anaemia",
+    "Vitamin E - Delayed blood clotting",
+    "Vitamin E - Beri Beri"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin E - Haemolysis of red blood cells is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0669",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "AIDS - Neisseria meningitidis bacteria",
+    "AIDS - Mumps virus",
+    "AIDS - Corynebacterium diphtheriae bacteria",
+    "AIDS - Human Immunodeficiency Virus"
+   ],
+   "answer": 3,
+   "explanation": "Only AIDS - Human Immunodeficiency Virus is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0670",
+   "question": "J. J. Thomson is associated with which of the following?",
+   "options": [
+    "Computer (analytical engine)",
+    "Electron",
+    "Telephone",
+    "Stethoscope"
+   ],
+   "answer": 1,
+   "explanation": "J. J. Thomson is associated with Electron.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0671",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Slaked lime - Copper sulphate (CuSO4.5H2O)",
+    "Slaked lime - Sodium bicarbonate (NaHCO3)",
+    "Slaked lime - Calcium hydroxide (Ca(OH)2)",
+    "Slaked lime - Sodium chloride (NaCl)"
+   ],
+   "answer": 2,
+   "explanation": "Only Slaked lime - Calcium hydroxide (Ca(OH)2) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0672",
+   "question": "Pathology is the study of which of the following?",
+   "options": [
+    "Radiant energy in medicine",
+    "Living organisms",
+    "Diseases",
+    "Ageing"
+   ],
+   "answer": 2,
+   "explanation": "Pathology is the study of Diseases.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0673",
+   "question": "Which scientist is associated with Germ theory and pasteurisation?",
+   "options": [
+    "Hargobind Khorana",
+    "Galileo Galilei",
+    "Louis Pasteur",
+    "Karl Landsteiner"
+   ],
+   "answer": 2,
+   "explanation": "Germ theory and pasteurisation is associated with Louis Pasteur.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0674",
+   "question": "Which of the following events took place in 2019?",
+   "options": [
+    "Pokhran-I nuclear test (Smiling Buddha)",
+    "India attained independence",
+    "Bangladesh liberation war involving India",
+    "Article 370 provisions abrogated"
+   ],
+   "answer": 3,
+   "explanation": "Article 370 provisions abrogated took place in 2019.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0675",
+   "question": "Which of the following events took place in 1863?",
+   "options": [
+    "Issue of the Emancipation Proclamation",
+    "Treaty of Rome establishing the EEC",
+    "Bandung Conference",
+    "Abolition of slavery in the British Empire"
+   ],
+   "answer": 0,
+   "explanation": "Issue of the Emancipation Proclamation took place in 1863.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0676",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Sikh Empire - Ranjit Singh",
+    "Chalukya Dynasty - Pulakeshin I",
+    "Khilji Dynasty - Jalal-ud-din Khalji",
+    "Gupta Empire - Chandragupta Maurya"
+   ],
+   "answer": 3,
+   "explanation": "The pair Gupta Empire - Chandragupta Maurya is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0677",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Mahavira - Twenty-fourth Tirthankara of Jainism",
+    "Mahavira - Known as Vikramaditya and patron of the Navaratnas",
+    "Mahavira - Last Sultan of Delhi, defeated at Panipat in 1526",
+    "Mahavira - Established Din-i-Ilahi and the Ibadat Khana"
+   ],
+   "answer": 0,
+   "explanation": "Only Mahavira - Twenty-fourth Tirthankara of Jainism is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0678",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Mahatma Gandhi - Father of the Nation",
+    "Mahatma Gandhi - Last Governor-General of India",
+    "Mahatma Gandhi - Chief architect of the Indian Constitution",
+    "Mahatma Gandhi - Political mentor of Mahatma Gandhi"
+   ],
+   "answer": 0,
+   "explanation": "Only Mahatma Gandhi - Father of the Nation is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0679",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Right to Freedom - Articles 19-22",
+    "Right to Freedom - Part V, Articles 52-151",
+    "Right to Freedom - Article 32",
+    "Right to Freedom - Article 124"
+   ],
+   "answer": 0,
+   "explanation": "Only Right to Freedom - Articles 19-22 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0680",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued to release a detained person - Dr. Rajendra Prasad",
+    "Which writ is issued to release a detained person - Habeas Corpus",
+    "Which writ is issued to release a detained person - Powers of Municipalities",
+    "Which writ is issued to release a detained person - 42nd Amendment"
+   ],
+   "answer": 1,
+   "explanation": "Only Which writ is issued to release a detained person - Habeas Corpus is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0681",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Zilla Parishad - Supervises elections to Parliament and State legislatures",
+    "Zilla Parishad - Local body at the district level",
+    "Zilla Parishad - Constitutional head of a State",
+    "Zilla Parishad - Local self-government at the village level"
+   ],
+   "answer": 1,
+   "explanation": "Only Zilla Parishad - Local body at the district level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0682",
+   "question": "On which date is World Braille Day observed?",
+   "options": [
+    "2 December",
+    "4 January",
+    "29 August",
+    "10 January"
+   ],
+   "answer": 1,
+   "explanation": "World Braille Day is observed on 4 January.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0683",
+   "question": "Which of the following organisations has its headquarters at Paris?",
+   "options": [
+    "Asian Development Bank",
+    "International Maritime Organization",
+    "International Criminal Court",
+    "European Space Agency"
+   ],
+   "answer": 3,
+   "explanation": "European Space Agency is headquartered at Paris.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0684",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Rugby sevens - 9",
+    "Kho Kho - 9",
+    "Water polo - 7",
+    "Basketball - 5"
+   ],
+   "answer": 0,
+   "explanation": "The pair Rugby sevens - 9 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0685",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Duleep Trophy - Badminton",
+    "Duleep Trophy - Tennis",
+    "Duleep Trophy - Cricket",
+    "Duleep Trophy - Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Only Duleep Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0686",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
+    "Shanti Swarup Bhatnagar Prize - Indian literary award",
+    "Shanti Swarup Bhatnagar Prize - Second highest military decoration of India",
+    "Shanti Swarup Bhatnagar Prize - British award for fiction"
+   ],
+   "answer": 0,
+   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0687",
+   "question": "Which of the following books was written by Karl Marx and Friedrich Engels?",
+   "options": [
+    "Meghaduta",
+    "The Communist Manifesto",
+    "The Republic",
+    "On the Origin of Species"
+   ],
+   "answer": 1,
+   "explanation": "The Communist Manifesto was written by Karl Marx and Friedrich Engels.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0688",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to walk on the Moon - Rabindranath Tagore",
+    "First person to walk on the Moon - Neil Armstrong",
+    "First person to walk on the Moon - Abhinav Bindra",
+    "First person to walk on the Moon - Trygve Lie"
+   ],
+   "answer": 1,
+   "explanation": "Only First person to walk on the Moon - Neil Armstrong is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0689",
+   "question": "Which is the longest river in Europe?",
+   "options": [
+    "Tamil Nadu",
+    "Amazon",
+    "Tibet",
+    "Volga"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0690",
+   "question": "Which country is the largest consumer of crude oil?",
+   "options": [
+    "United States of America",
+    "Madurai",
+    "Caspian Sea",
+    "Jawaharlal Nehru Port"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0691",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is molten rock below the Earth's surface called - Mawsynram",
+    "What is molten rock below the Earth's surface called - Troposphere",
+    "What is molten rock below the Earth's surface called - Magma",
+    "What is molten rock below the Earth's surface called - Eye"
+   ],
+   "answer": 2,
+   "explanation": "Only What is molten rock below the Earth's surface called - Magma is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0692",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Rock phosphate - Rajasthan",
+    "Gypsum - Andhra Pradesh",
+    "Coal - Jharkhand",
+    "Sillimanite - Maharashtra"
+   ],
+   "answer": 1,
+   "explanation": "The pair Gypsum - Andhra Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0693",
+   "question": "In which year was the Unified Payments Interface launched?",
+   "options": [
+    "1875",
+    "Unified Payments Interface",
+    "Sensex",
+    "2016"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0694",
+   "question": "Choose the word most similar in meaning to Vigilant.",
+   "options": [
+    "Worsen",
+    "Praise",
+    "Strict",
+    "Watchful"
+   ],
+   "answer": 3,
+   "explanation": "Vigilant means Watchful.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0695",
+   "question": "Choose the word most opposite in meaning to Humane.",
+   "options": [
+    "Cruel",
+    "Lenient",
+    "Concealed",
+    "Reject"
+   ],
+   "answer": 0,
+   "explanation": "The opposite of Humane is Cruel.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0696",
+   "question": "What is the meaning of the idiom 'A bolt from the blue'?",
+   "options": [
+    "A short-lived sensation",
+    "An unexpected event",
+    "Reprimand",
+    "Make a poor impression"
+   ],
+   "answer": 1,
+   "explanation": "'A bolt from the blue' means An unexpected event.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0697",
+   "question": "Choose the one word substitute for: One who can use both hands equally well",
+   "options": [
+    "Ambidextrous",
+    "Acrophobic",
+    "Perennials",
+    "Synonyms"
+   ],
+   "answer": 0,
+   "explanation": "One who can use both hands equally well — Ambidextrous.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0698",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Occured",
+    "Dilemna",
+    "Quanity",
+    "Villain"
+   ],
+   "answer": 3,
+   "explanation": "The correct spelling is Villain.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0699",
+   "question": "Which of the following is the plural form of Die?",
+   "options": [
+    "Brushes",
+    "Knives",
+    "Courts Martial",
+    "Dice"
+   ],
+   "answer": 3,
+   "explanation": "The plural of Die is Dice.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0700",
+   "question": "The masculine form of Leopardess is which of the following?",
+   "options": [
+    "Steward",
+    "Husband",
+    "Son",
+    "Leopard"
+   ],
+   "answer": 3,
+   "explanation": "Leopardess is the feminine of Leopard.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0701",
+   "question": "What is the superlative degree of Strong?",
+   "options": [
+    "Brightest",
+    "Cleverest",
+    "Weakest",
+    "Strongest"
+   ],
+   "answer": 3,
+   "explanation": "Strong — Stronger — Strongest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0702",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The shop is closed ____ Sundays. - over",
+    "The shop is closed ____ Sundays. - of",
+    "The shop is closed ____ Sundays. - from",
+    "The shop is closed ____ Sundays. - on"
+   ],
+   "answer": 3,
+   "explanation": "Only The shop is closed ____ Sundays. - on is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0703",
+   "question": "Which scheme provides cash transfer support to pregnant women?",
+   "options": [
+    "Pradhan Mantri Matru Vandana Yojana",
+    "Sukanya Samriddhi Yojana",
+    "Digital Bharat Nidhi",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0704",
+   "question": "Which scheme is described as: Improving nutrition among children and women?",
+   "options": [
+    "National Food Security Act",
+    "e-NAM",
+    "Poshan Abhiyaan",
+    "Smart Cities Mission"
+   ],
+   "answer": 2,
+   "explanation": "Improving nutrition among children and women describes Poshan Abhiyaan.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0705",
+   "question": "Which mission is described as: Indigenous reusable space shuttle technology?",
+   "options": [
+    "Reusable Launch Vehicle",
+    "INSAT",
+    "HRIDAY",
+    "Chandrayaan-1"
+   ],
+   "answer": 0,
+   "explanation": "Indigenous reusable space shuttle technology describes Reusable Launch Vehicle.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0706",
+   "question": "Overclocking is best described as which of the following?",
+   "options": [
+    "Pointing input device",
+    "Output device that displays visuals",
+    "Protocol used to transfer web pages",
+    "Running a processor above its rated speed"
+   ],
+   "answer": 3,
+   "explanation": "Overclocking — Running a processor above its rated speed.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0707",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Alt + Tab - Switch between open windows",
+    "Ctrl + V - Paste the clipboard content",
+    "Ctrl + Alt + Del - Open Task Manager",
+    "Ctrl + Backspace - Delete the previous word"
+   ],
+   "answer": 2,
+   "explanation": "The pair Ctrl + Alt + Del - Open Task Manager is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0708",
+   "question": "Which of the following pairs of extension and file type is correctly matched?",
+   "options": [
+    ".html - Portable Document Format file",
+    ".html - Plain text file",
+    ".html - Web page file",
+    ".html - Image file with transparency support"
+   ],
+   "answer": 2,
+   "explanation": "Only .html - Web page file is correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0709",
+   "question": "What is the full form of KYC?",
+   "options": [
+    "New Development Bank",
+    "Sashastra Seema Bal",
+    "United Nations High Commissioner for Refugees",
+    "Know Your Customer"
+   ],
+   "answer": 3,
+   "explanation": "KYC stands for Know Your Customer.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0710",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "UN Framework Convention on Climate Change - Framework for climate action",
+    "UN Decade on Ecosystem Restoration - Restoring degraded ecosystems",
+    "Ramsar Convention - Conservation and wise use of wetlands",
+    "Kyoto Protocol - Phasing out ozone depleting substances"
+   ],
+   "answer": 3,
+   "explanation": "The pair Kyoto Protocol - Phasing out ozone depleting substances is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0711",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Fluoride - Causes fluorosis in excess",
+    "Fly ash from thermal plants - Air pollution with fine particulate matter",
+    "Carbon dioxide - Traps heat and causes global warming",
+    "Sulphur dioxide - Reduces oxygen carrying capacity of blood"
+   ],
+   "answer": 3,
+   "explanation": "The pair Sulphur dioxide - Reduces oxygen carrying capacity of blood is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0712",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Wular Lake - Tamil Nadu",
+    "Sambhar Lake - Rajasthan",
+    "Point Calimere - Tamil Nadu",
+    "Sundarbans Biosphere Reserve - West Bengal"
+   ],
+   "answer": 0,
+   "explanation": "The pair Wular Lake - Tamil Nadu is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0713",
+   "question": "What is the capital of Samoa?",
+   "options": [
+    "Apia",
+    "Helsinki",
+    "Ouagadougou",
+    "Montevideo"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Samoa is Apia.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0714",
+   "question": "Which element has the chemical symbol Nb?",
+   "options": [
+    "Niobium",
+    "Copernicium",
+    "Magnesium",
+    "Lawrencium"
+   ],
+   "answer": 0,
+   "explanation": "Nb is the symbol of Niobium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0715",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Karnataka - Amaravati",
+    "Karnataka - Patna",
+    "Karnataka - Bengaluru",
+    "Karnataka - Mumbai"
+   ],
+   "answer": 2,
+   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0716",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian to receive the Bharat Ratna - C. Rajagopalachari",
+    "First Indian to receive the Bharat Ratna - Sushmita Sen",
+    "First Indian to receive the Bharat Ratna - Sucheta Kripalani",
+    "First Indian to receive the Bharat Ratna - G. V. Mavalankar"
+   ],
+   "answer": 0,
+   "explanation": "Only First Indian to receive the Bharat Ratna - C. Rajagopalachari is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0717",
+   "question": "Which of the following dances is associated with Assam?",
+   "options": [
+    "Bihu",
+    "Nati",
+    "Garba",
+    "Cheraw"
+   ],
+   "answer": 0,
+   "explanation": "Bihu is associated with Assam.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0718",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Navratri - Kerala",
+    "Navratri - Nagaland",
+    "Navratri - Gujarat",
+    "Navratri - Arunachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Only Navratri - Gujarat is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0719",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Kosi - Nepal Himalayas",
+    "Kosi - Gangotri Glacier",
+    "Kosi - Janapav Hill",
+    "Kosi - Verinag"
+   ],
+   "answer": 0,
+   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0720",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Maithon Dam - Barakar",
+    "Polavaram Dam - Krishna",
+    "Panchet Dam - Damodar",
+    "Srisailam Dam - Krishna"
+   ],
+   "answer": 1,
+   "explanation": "The pair Polavaram Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0721",
+   "question": "Melghat Tiger Reserve is located in which state?",
+   "options": [
+    "Kerala",
+    "Karnataka",
+    "Maharashtra",
+    "Gujarat"
+   ],
+   "answer": 2,
+   "explanation": "Melghat Tiger Reserve is located in Maharashtra.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0722",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Araku Valley Pass - Andhra Pradesh",
+    "Araku Valley Pass - Sikkim",
+    "Araku Valley Pass - Jammu and Kashmir",
+    "Araku Valley Pass - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0723",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Inductance - Mole",
+    "Inductance - Ohm",
+    "Inductance - Henry",
+    "Inductance - Kelvin"
+   ],
+   "answer": 2,
+   "explanation": "Only Inductance - Henry is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0724",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Crescograph - Small electric currents",
+    "Crescograph - Rotational speed",
+    "Crescograph - Curvature of surfaces",
+    "Crescograph - Plant growth"
+   ],
+   "answer": 3,
+   "explanation": "Only Crescograph - Plant growth is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0725",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Thyroxine - Body immunity",
+    "Thyroxine - Absorption of digested food",
+    "Thyroxine - Refraction of light in the eye",
+    "Thyroxine - Controls body metabolism"
+   ],
+   "answer": 3,
+   "explanation": "Only Thyroxine - Controls body metabolism is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0726",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Dehydration",
+    "Vitamin A - Night blindness",
+    "Vitamin A - Tetany",
+    "Vitamin A - Anaemia"
+   ],
+   "answer": 1,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0727",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Leprosy - Fungi",
+    "Leprosy - Mycobacterium leprae bacteria",
+    "Leprosy - Wuchereria bancrofti",
+    "Leprosy - Mumps virus"
+   ],
+   "answer": 1,
+   "explanation": "Only Leprosy - Mycobacterium leprae bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0728",
+   "question": "Ernest Rutherford is associated with which of the following?",
+   "options": [
+    "Proton",
+    "Radium",
+    "Electromagnetic induction",
+    "Printing press"
+   ],
+   "answer": 0,
+   "explanation": "Ernest Rutherford is associated with Proton.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0729",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Formalin - Trichloromethane (CHCl3)",
+    "Formalin - Calcium oxychloride (CaOCl2)",
+    "Formalin - Aqueous formaldehyde (HCHO)",
+    "Formalin - Zinc sulphate (ZnSO4.7H2O)"
+   ],
+   "answer": 2,
+   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0730",
+   "question": "Sericulture is the study of which of the following?",
+   "options": [
+    "Earthquakes",
+    "Coins",
+    "Chemical processes in living organisms",
+    "Silk production"
+   ],
+   "answer": 3,
+   "explanation": "Sericulture is the study of Silk production.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0731",
+   "question": "Which scientist is associated with Ornithology in India?",
+   "options": [
+    "Antoine Lavoisier",
+    "Jagadish Chandra Bose",
+    "Marie Curie",
+    "Salim Ali"
+   ],
+   "answer": 3,
+   "explanation": "Ornithology in India is associated with Salim Ali.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0732",
+   "question": "In which decade did the following event take place: First meeting of the Constituent Assembly?",
+   "options": [
+    "1980s",
+    "1960s",
+    "1970s",
+    "1940s"
+   ],
+   "answer": 3,
+   "explanation": "First meeting of the Constituent Assembly took place in the 1940s.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0733",
+   "question": "Which of the following events took place in 1833?",
+   "options": [
+    "Abolition of slavery in the British Empire",
+    "Issue of the Emancipation Proclamation",
+    "Chernobyl disaster",
+    "Beginning of the French Revolution"
+   ],
+   "answer": 0,
+   "explanation": "Abolition of slavery in the British Empire took place in 1833.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0734",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Slave Dynasty of Delhi - Qutb-ud-din Aibak",
+    "Gupta Empire - Sri Gupta",
+    "Ahom Kingdom - Sukaphaa",
+    "Maratha Empire - Khizr Khan"
+   ],
+   "answer": 3,
+   "explanation": "The pair Maratha Empire - Khizr Khan is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0735",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gautama Buddha - Founder of Buddhism",
+    "Gautama Buddha - Founded the Maurya Empire with the help of Chanakya",
+    "Gautama Buddha - Introduced the Grand Trunk Road and the Rupiya",
+    "Gautama Buddha - Founder of the Sikh Empire"
+   ],
+   "answer": 0,
+   "explanation": "Only Gautama Buddha - Founder of Buddhism is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0736",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Kunwar Singh - Queen who fought at Jhansi in 1857",
+    "Kunwar Singh - Leader of the Revolt in Bihar",
+    "Kunwar Singh - Founder of the Indian Independence League in Japan",
+    "Kunwar Singh - Founder of the Home Rule League with Tilak"
+   ],
+   "answer": 1,
+   "explanation": "Only Kunwar Singh - Leader of the Revolt in Bihar is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0737",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Fundamental Rights - Articles 25-28",
+    "Fundamental Rights - Part I, Articles 1-4",
+    "Fundamental Rights - Part III, Articles 12-35",
+    "Fundamental Rights - Article 23"
+   ],
+   "answer": 2,
+   "explanation": "Only Fundamental Rights - Part III, Articles 12-35 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0738",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued by a higher court to a lower court to send records - 42nd Amendment",
+    "Which writ is issued by a higher court to a lower court to send records - 2019",
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "Which writ is issued by a higher court to a lower court to send records - United States of America"
+   ],
+   "answer": 2,
+   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0739",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Panchayat - Apex judicial body of India",
+    "Panchayat - Second highest law officer of the Union",
+    "Panchayat - Local self-government at the village level",
+    "Panchayat - Union legislature consisting of the President and two Houses"
+   ],
+   "answer": 2,
+   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0740",
+   "question": "On which date is Teachers' Day (India) observed?",
+   "options": [
+    "20 March",
+    "5 September",
+    "28 February",
+    "14 November"
+   ],
+   "answer": 1,
+   "explanation": "Teachers' Day (India) is observed on 5 September.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0741",
+   "question": "Which of the following organisations has its headquarters at Brussels?",
+   "options": [
+    "OECD",
+    "European Union",
+    "Transparency International",
+    "Asian Infrastructure Investment Bank"
+   ],
+   "answer": 1,
+   "explanation": "European Union is headquartered at Brussels.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0742",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Kho Kho - 9",
+    "Hockey - 5",
+    "Netball - 7",
+    "Football - 11"
+   ],
+   "answer": 1,
+   "explanation": "The pair Hockey - 5 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0743",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Deodhar Trophy - Cricket",
+    "Deodhar Trophy - Hockey",
+    "Deodhar Trophy - Football",
+    "Deodhar Trophy - Badminton"
+   ],
+   "answer": 0,
+   "explanation": "Only Deodhar Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0744",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Maha Vir Chakra - Fourth highest civilian award of India",
+    "Maha Vir Chakra - Third highest peacetime gallantry award of India",
+    "Maha Vir Chakra - Third highest military decoration of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0745",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "options": [
+    "Mein Kampf",
+    "Ignited Minds",
+    "A Brief History of Time",
+    "India Wins Freedom"
+   ],
+   "answer": 1,
+   "explanation": "Ignited Minds was written by A. P. J. Abdul Kalam.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0746",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to reach the North Pole by surface - Greece",
+    "First person to reach the North Pole by surface - Roald Amundsen",
+    "First person to reach the North Pole by surface - England",
+    "First person to reach the North Pole by surface - Wally Herbert"
+   ],
+   "answer": 3,
+   "explanation": "Only First person to reach the North Pole by surface - Wally Herbert is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0747",
+   "question": "Which is the largest gulf in the world?",
+   "options": [
+    "Bhutan",
+    "Mumbai",
+    "Gulf of Mexico",
+    "Majuli"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0748",
+   "question": "Which is the smallest landlocked country?",
+   "options": [
+    "Russia",
+    "Delhi",
+    "Vatican City",
+    "Hyderabad"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -14029,12 +11239,882 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0935",
+   "id": "gk-misc-p06-0749",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which planet has rings around it - Monsoon",
-    "Which planet has rings around it - Carbon dioxide",
-    "Which planet has rings around it - Mawsynram",
+    "Which planet has rings around it - Coromandel Coast",
+    "Which planet has rings around it - Saturn",
+    "Which planet has rings around it - Barometer",
+    "Which planet has rings around it - October to November"
+   ],
+   "answer": 1,
+   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0750",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Copper - Rajasthan",
+    "Manganese - Rajasthan",
+    "Uranium - Jharkhand",
+    "Bauxite - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "The pair Manganese - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0751",
+   "question": "Which is the central bank of the United States?",
+   "options": [
+    "Disinvestment",
+    "1955",
+    "Urjit Patel Committee",
+    "Federal Reserve"
+   ],
+   "answer": 3,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0752",
+   "question": "Choose the word most similar in meaning to Forbearance.",
+   "options": [
+    "Patience",
+    "Strict",
+    "Frivolous",
+    "Implied"
+   ],
+   "answer": 0,
+   "explanation": "Forbearance means Patience.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0753",
+   "question": "Choose the word most opposite in meaning to Esoteric.",
+   "options": [
+    "Unruly",
+    "Careless",
+    "Familiar",
+    "Definite"
+   ],
+   "answer": 2,
+   "explanation": "The opposite of Esoteric is Familiar.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0754",
+   "question": "What is the meaning of the idiom 'In hot water'?",
+   "options": [
+    "Full details",
+    "Do or say the right thing",
+    "Help in a difficult period",
+    "In trouble"
+   ],
+   "answer": 3,
+   "explanation": "'In hot water' means In trouble.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0755",
+   "question": "Choose the one word substitute for: A word formed from the initial letters of other words",
+   "options": [
+    "Philanthropist",
+    "Acronym",
+    "Panacea",
+    "Ambidextrous"
+   ],
+   "answer": 1,
+   "explanation": "A word formed from the initial letters of other words — Acronym.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0756",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Inteligence",
+    "Interupt",
+    "Seperate",
+    "Recommend"
+   ],
+   "answer": 3,
+   "explanation": "The correct spelling is Recommend.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0757",
+   "question": "Which of the following is the plural form of Crisis?",
+   "options": [
+    "Crises",
+    "Buffaloes",
+    "Pianos",
+    "Thieves"
+   ],
+   "answer": 0,
+   "explanation": "The plural of Crisis is Crises.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0758",
+   "question": "The masculine form of Spinster is which of the following?",
+   "options": [
+    "Dog",
+    "Lord",
+    "Bachelor",
+    "Waiter"
+   ],
+   "answer": 2,
+   "explanation": "Spinster is the feminine of Bachelor.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0759",
+   "question": "What is the superlative degree of Gentle?",
+   "options": [
+    "Most",
+    "Widest",
+    "Gentlest",
+    "Brightest"
+   ],
+   "answer": 2,
+   "explanation": "Gentle — Gentler — Gentlest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0760",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "He is jealous ____ his friend. - in",
+    "He is jealous ____ his friend. - to",
+    "He is jealous ____ his friend. - over",
+    "He is jealous ____ his friend. - of"
+   ],
+   "answer": 3,
+   "explanation": "Only He is jealous ____ his friend. - of is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0761",
+   "question": "Which Indian chess player challenged for the world title in 2023?",
+   "options": [
+    "BRICS Summit",
+    "United Arab Emirates",
+    "D. Gukesh",
+    "Kerala"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0762",
+   "question": "Which scheme is described as: Digital delivery of services and digital literacy?",
+   "options": [
+    "Green Revolution",
+    "Digital India",
+    "Atmanirbhar Bharat Abhiyan",
+    "PM Gati Shakti"
+   ],
+   "answer": 1,
+   "explanation": "Digital delivery of services and digital literacy describes Digital India.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0763",
+   "question": "Which mission is described as: Adoption of electric vehicles?",
+   "options": [
+    "National Electric Mobility Mission",
+    "Project Dolphin",
+    "AMRUT",
+    "Chandrayaan-1"
+   ],
+   "answer": 0,
+   "explanation": "Adoption of electric vehicles describes National Electric Mobility Mission.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0764",
+   "question": "POP3 is best described as which of the following?",
+   "options": [
+    "Step by step method to solve a problem",
+    "System that translates domain names into IP addresses",
+    "Protocol for retrieving email",
+    "Tool that finds information on the web"
+   ],
+   "answer": 2,
+   "explanation": "POP3 — Protocol for retrieving email.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0765",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ctrl + F - Find text in a document",
+    "Shift + Delete - Delete an item permanently",
+    "Ctrl + Alt + Del - Open the security options screen",
+    "F5 - Delete an item permanently"
+   ],
+   "answer": 3,
+   "explanation": "The pair F5 - Delete an item permanently is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0766",
+   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
+   "options": [
+    ".xlsx - Microsoft Excel workbook",
+    ".exe - Executable program file",
+    ".java - Batch file",
+    ".bat - Batch file"
+   ],
+   "answer": 2,
+   "explanation": "The pair .java - Batch file is not correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0767",
+   "question": "What is the full form of RRB (Banking)?",
+   "options": [
+    "Regional Rural Bank",
+    "Central Board of Secondary Education",
+    "South Asian Association for Regional Cooperation",
+    "Magnetic Resonance Imaging"
+   ],
+   "answer": 0,
+   "explanation": "RRB (Banking) stands for Regional Rural Bank.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0768",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius",
+    "Kyoto Protocol - Reduction of greenhouse gas emissions by developed countries",
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
+    "CITES - Elimination of persistent organic pollutants"
+   ],
+   "answer": 3,
+   "explanation": "The pair CITES - Elimination of persistent organic pollutants is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0769",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Nitrogen oxides - Cause acid rain and smog",
+    "Sulphur dioxide - Causes acid rain",
+    "Electronic waste - Releases heavy metals when dumped improperly",
+    "Arsenic - Destroy the ozone layer"
+   ],
+   "answer": 3,
+   "explanation": "The pair Arsenic - Destroy the ozone layer is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0770",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Keoladeo Ghana - Himachal Pradesh",
+    "Deepor Beel - Assam",
+    "Gulf of Mannar Biosphere Reserve - Tamil Nadu",
+    "Point Calimere - Tamil Nadu"
+   ],
+   "answer": 0,
+   "explanation": "The pair Keoladeo Ghana - Himachal Pradesh is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0771",
+   "question": "What is the capital of Kenya?",
+   "options": [
+    "Nairobi",
+    "Nicosia",
+    "New Delhi",
+    "Podgorica"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Kenya is Nairobi.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0772",
+   "question": "Which element has the chemical symbol Ru?",
+   "options": [
+    "Europium",
+    "Yttrium",
+    "Uranium",
+    "Ruthenium"
+   ],
+   "answer": 3,
+   "explanation": "Ru is the symbol of Ruthenium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0773",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Karnataka - Bengaluru",
+    "Karnataka - Itanagar",
+    "Karnataka - Mumbai",
+    "Karnataka - Lucknow"
+   ],
+   "answer": 0,
+   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0774",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian to receive the Bharat Ratna - G. V. Mavalankar",
+    "First Indian to receive the Bharat Ratna - Sucheta Kripalani",
+    "First Indian to receive the Bharat Ratna - C. Rajagopalachari",
+    "First Indian to receive the Bharat Ratna - Pratibha Patil"
+   ],
+   "answer": 2,
+   "explanation": "Only First Indian to receive the Bharat Ratna - C. Rajagopalachari is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0775",
+   "question": "Which of the following dances is associated with Assam?",
+   "options": [
+    "Hojagiri",
+    "Bhortal",
+    "Kummi",
+    "Cheraw"
+   ],
+   "answer": 1,
+   "explanation": "Bhortal is associated with Assam.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0776",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Navratri - Nagaland",
+    "Navratri - Gujarat",
+    "Navratri - Ladakh",
+    "Navratri - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "Only Navratri - Gujarat is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0777",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Kosi - Amarkantak",
+    "Kosi - Rakas Lake",
+    "Kosi - Nepal Himalayas",
+    "Kosi - Gangotri Glacier"
+   ],
+   "answer": 2,
+   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0778",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Dul Hasti Dam - Chenab",
+    "Koyna Dam - Koyna",
+    "Srisailam Dam - Krishna",
+    "Panchet Dam - Narmada"
+   ],
+   "answer": 3,
+   "explanation": "The pair Panchet Dam - Narmada is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0779",
+   "question": "Rajgir Wildlife Sanctuary is located in which state?",
+   "options": [
+    "Bihar",
+    "Meghalaya",
+    "Chhattisgarh",
+    "Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "Rajgir Wildlife Sanctuary is located in Bihar.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0780",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Araku Valley Pass - Himachal Pradesh",
+    "Araku Valley Pass - Kerala",
+    "Araku Valley Pass - Arunachal Pradesh",
+    "Araku Valley Pass - Andhra Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0781",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Inductance - Henry",
+    "Inductance - Weber",
+    "Inductance - Katal",
+    "Inductance - Ohm"
+   ],
+   "answer": 0,
+   "explanation": "Only Inductance - Henry is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0782",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Crescograph - Plant growth",
+    "Crescograph - Speed of a vehicle",
+    "Crescograph - Curvature of surfaces",
+    "Crescograph - One form of energy into another"
+   ],
+   "answer": 0,
+   "explanation": "Only Crescograph - Plant growth is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0783",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Thyroxine - Controls body metabolism",
+    "Thyroxine - Absorption of water",
+    "Thyroxine - Basic filtering units of the kidney",
+    "Thyroxine - Transport of oxygen"
+   ],
+   "answer": 0,
+   "explanation": "Only Thyroxine - Controls body metabolism is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0784",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin A - Dehydration",
+    "Vitamin A - Tetany",
+    "Vitamin A - Beri Beri",
+    "Vitamin A - Night blindness"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin A - Night blindness is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0785",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Leprosy - Bordetella pertussis bacteria",
+    "Leprosy - Clostridium tetani bacteria",
+    "Leprosy - Wuchereria bancrofti",
+    "Leprosy - Mycobacterium leprae bacteria"
+   ],
+   "answer": 3,
+   "explanation": "Only Leprosy - Mycobacterium leprae bacteria is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0786",
+   "question": "Rene Laennec is associated with which of the following?",
+   "options": [
+    "Blood groups",
+    "Stethoscope",
+    "Oxygen",
+    "Atom (nuclear model)"
+   ],
+   "answer": 1,
+   "explanation": "Rene Laennec is associated with Stethoscope.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0787",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Formalin - Trinitrotoluene",
+    "Formalin - Zinc chloride (ZnCl2)",
+    "Formalin - Aqueous formaldehyde (HCHO)",
+    "Formalin - Ethanol (C2H5OH)"
+   ],
+   "answer": 2,
+   "explanation": "Only Formalin - Aqueous formaldehyde (HCHO) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0788",
+   "question": "Virology is the study of which of the following?",
+   "options": [
+    "Microorganisms",
+    "Viruses",
+    "Classification of organisms",
+    "Postage stamps"
+   ],
+   "answer": 1,
+   "explanation": "Virology is the study of Viruses.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0789",
+   "question": "Which scientist is associated with Fahrenheit temperature scale?",
+   "options": [
+    "Michael Faraday",
+    "Daniel Fahrenheit",
+    "Lord Kelvin",
+    "P. C. Mahalanobis"
+   ],
+   "answer": 1,
+   "explanation": "Fahrenheit temperature scale is associated with Daniel Fahrenheit.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0790",
+   "question": "In which decade did the following event take place: First Five Year Plan launched?",
+   "options": [
+    "2010s",
+    "1940s",
+    "1920s",
+    "1950s"
+   ],
+   "answer": 3,
+   "explanation": "First Five Year Plan launched took place in the 1950s.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0791",
+   "question": "Which of the following events took place in 1914?",
+   "options": [
+    "Beginning of World War I",
+    "Formation of the USSR",
+    "Russian Revolution",
+    "Founding of NATO"
+   ],
+   "answer": 0,
+   "explanation": "Beginning of World War I took place in 1914.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0792",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Vijayanagara Empire - Sukaphaa",
+    "Satavahana Dynasty - Simuka",
+    "Lodi Dynasty - Bahlul Lodi",
+    "Pallava Dynasty - Simhavarman"
+   ],
+   "answer": 0,
+   "explanation": "The pair Vijayanagara Empire - Sukaphaa is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0793",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Gautama Buddha - Nominal leader of the Revolt of 1857",
+    "Gautama Buddha - Convened the Fourth Buddhist Council",
+    "Gautama Buddha - Founder of Buddhism",
+    "Gautama Buddha - Founded the Maurya Empire with the help of Chanakya"
+   ],
+   "answer": 2,
+   "explanation": "Only Gautama Buddha - Founder of Buddhism is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0794",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Kunwar Singh - Leader of the Revolt in Bihar",
+    "Kunwar Singh - Founder of the Indian Independence League in Japan",
+    "Kunwar Singh - Nightingale of India",
+    "Kunwar Singh - Founder of the Home Rule League with Tilak"
+   ],
+   "answer": 0,
+   "explanation": "Only Kunwar Singh - Leader of the Revolt in Bihar is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0795",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Fundamental Rights - Part II, Articles 5-11",
+    "Fundamental Rights - Article 280",
+    "Fundamental Rights - Part IX, Articles 243-243O",
+    "Fundamental Rights - Part III, Articles 12-35"
+   ],
+   "answer": 3,
+   "explanation": "Only Fundamental Rights - Part III, Articles 12-35 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0796",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Which writ is issued by a higher court to a lower court to send records - Certiorari",
+    "Which writ is issued by a higher court to a lower court to send records - The President of India",
+    "Which writ is issued by a higher court to a lower court to send records - Prohibition",
+    "Which writ is issued by a higher court to a lower court to send records - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only Which writ is issued by a higher court to a lower court to send records - Certiorari is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0797",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "Panchayat - Local self-government at the village level",
+    "Panchayat - Head of the State Government",
+    "Panchayat - Central bank and monetary authority",
+    "Panchayat - Second highest law officer of the Union"
+   ],
+   "answer": 0,
+   "explanation": "Only Panchayat - Local self-government at the village level is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0798",
+   "question": "On which date is World Red Cross Day observed?",
+   "options": [
+    "1 June",
+    "8 May",
+    "21 February",
+    "23 March"
+   ],
+   "answer": 1,
+   "explanation": "World Red Cross Day is observed on 8 May.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0799",
+   "question": "Which of the following organisations has its headquarters at Washington, D.C.?",
+   "options": [
+    "International Monetary Fund",
+    "Board of Control for Cricket in India",
+    "International Hockey Federation",
+    "World Health Organization"
+   ],
+   "answer": 0,
+   "explanation": "International Monetary Fund is headquartered at Washington, D.C..",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0800",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Kabaddi - 7",
+    "Volleyball - 6",
+    "Baseball - 9",
+    "Kho Kho - 2"
+   ],
+   "answer": 3,
+   "explanation": "The pair Kho Kho - 2 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0801",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Deodhar Trophy - Golf",
+    "Deodhar Trophy - Badminton",
+    "Deodhar Trophy - Table Tennis",
+    "Deodhar Trophy - Cricket"
+   ],
+   "answer": 3,
+   "explanation": "Only Deodhar Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0802",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Maha Vir Chakra - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Maha Vir Chakra - Award for brave children in India",
+    "Maha Vir Chakra - American award for films"
+   ],
+   "answer": 0,
+   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0803",
+   "question": "Which of the following books was written by Leo Tolstoy?",
+   "options": [
+    "Das Kapital",
+    "The Interpretation of Dreams",
+    "War and Peace",
+    "On the Origin of Species"
+   ],
+   "answer": 2,
+   "explanation": "War and Peace was written by Leo Tolstoy.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0804",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to reach the North Pole by surface - Wally Herbert",
+    "First person to reach the North Pole by surface - Greece",
+    "First person to reach the North Pole by surface - Rabindranath Tagore",
+    "First person to reach the North Pole by surface - Athens"
+   ],
+   "answer": 0,
+   "explanation": "Only First person to reach the North Pole by surface - Wally Herbert is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0805",
+   "question": "How many countries share a land border with India?",
+   "options": [
+    "Andes",
+    "La Paz",
+    "Seven",
+    "Angel Falls"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0806",
+   "question": "Which is the largest country in South America?",
+   "options": [
+    "Norway",
+    "Arctic Ocean",
+    "Peru",
+    "Brazil"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0807",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet has rings around it - Barometer",
+    "Which planet has rings around it - Troposphere",
+    "Which planet has rings around it - Jupiter",
     "Which planet has rings around it - Saturn"
    ],
    "answer": 3,
@@ -14044,28 +12124,28 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0936",
+   "id": "gk-misc-p06-0808",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Rock phosphate - Rajasthan",
-    "Chromite - Rajasthan",
-    "Copper - Rajasthan",
-    "Diamond - Madhya Pradesh"
+    "Iron ore - Assam",
+    "Sillimanite - Maharashtra",
+    "Uranium - Jharkhand",
+    "Gold - Karnataka"
    ],
-   "answer": 1,
-   "explanation": "The pair Chromite - Rajasthan is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Iron ore - Assam is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0937",
-   "question": "Which article of the Constitution provides for the GST Council?",
+   "id": "gk-misc-p06-0809",
+   "question": "In which year was NITI Aayog constituted?",
    "options": [
-    "Article 279A",
-    "Open market operations",
-    "Consolidated Fund of India",
-    "Yen"
+    "2015",
+    "Shanghai",
+    "Bank of India",
+    "Foreign Direct Investment"
    ],
    "answer": 0,
    "explanation": "Economics and banking fact.",
@@ -14074,57 +12154,1797 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0938",
-   "question": "Choose the word most similar in meaning to Pacify.",
+   "id": "gk-misc-p06-0810",
+   "question": "Choose the word most similar in meaning to Stupendous.",
    "options": [
-    "Strange",
-    "Forsake",
-    "Calm",
-    "Wordy"
+    "Astonishing",
+    "Careful",
+    "Calmness",
+    "Enthusiastic"
+   ],
+   "answer": 0,
+   "explanation": "Stupendous means Astonishing.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0811",
+   "question": "Choose the word most opposite in meaning to Corroborate.",
+   "options": [
+    "Contradict",
+    "Irresolute",
+    "Plenty",
+    "Scanty"
+   ],
+   "answer": 0,
+   "explanation": "The opposite of Corroborate is Contradict.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0812",
+   "question": "What is the meaning of the idiom 'Blue blood'?",
+   "options": [
+    "Noble birth",
+    "Reveal secret information",
+    "Something easily understood",
+    "Occupy a less important position"
+   ],
+   "answer": 0,
+   "explanation": "'Blue blood' means Noble birth.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0813",
+   "question": "Choose the one word substitute for: The killing of a whole race of people",
+   "options": [
+    "Invincible",
+    "Biennials",
+    "Herbivores",
+    "Genocide"
+   ],
+   "answer": 3,
+   "explanation": "The killing of a whole race of people — Genocide.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0814",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Enrollment",
+    "Amateur",
+    "Mispell",
+    "Aquiesce"
+   ],
+   "answer": 1,
+   "explanation": "The correct spelling is Amateur.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0815",
+   "question": "Which of the following is the plural form of Focus?",
+   "options": [
+    "Theses",
+    "Commanders-in-Chief",
+    "Foci",
+    "Photos"
    ],
    "answer": 2,
+   "explanation": "The plural of Focus is Foci.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0816",
+   "question": "The masculine form of Hostess is which of the following?",
+   "options": [
+    "Drake",
+    "Bridegroom",
+    "Peacock",
+    "Host"
+   ],
+   "answer": 3,
+   "explanation": "Hostess is the feminine of Host.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0817",
+   "question": "What is the superlative degree of Dark?",
+   "options": [
+    "Darkest",
+    "Coldest",
+    "Most courageous",
+    "Most beautiful"
+   ],
+   "answer": 0,
+   "explanation": "Dark — Darker — Darkest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0818",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "He is jealous ____ his friend. - to",
+    "He is jealous ____ his friend. - of",
+    "He is jealous ____ his friend. - in",
+    "He is jealous ____ his friend. - on"
+   ],
+   "answer": 1,
+   "explanation": "Only He is jealous ____ his friend. - of is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0819",
+   "question": "Which is the largest airport in India by area?",
+   "options": [
+    "Pradhan Mantri Mudra Yojana",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Indira Gandhi International Airport",
+    "G20 Summit"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0820",
+   "question": "Which scheme is described as: Skill development and employability of youth?",
+   "options": [
+    "Production Linked Incentive Scheme",
+    "Skill India Mission",
+    "PM CARES Fund",
+    "National Creche Scheme"
+   ],
+   "answer": 1,
+   "explanation": "Skill development and employability of youth describes Skill India Mission.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0821",
+   "question": "Which mission is described as: Affordable housing in urban areas?",
+   "options": [
+    "Bharat Bill Payment System",
+    "GSLV Mk III",
+    "PSLV",
+    "PMAY-Urban"
+   ],
+   "answer": 3,
+   "explanation": "Affordable housing in urban areas describes PMAY-Urban.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0822",
+   "question": "Cache hit is best described as which of the following?",
+   "options": [
+    "When data requested is found in cache memory",
+    "Secure version of the web transfer protocol",
+    "Two or more connected computers",
+    "Eight bits of digital data"
+   ],
+   "answer": 0,
+   "explanation": "Cache hit — When data requested is found in cache memory.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0823",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "F2 - Rename the selected item",
+    "Ctrl + S - Show or hide the desktop",
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + V - Paste the clipboard content"
+   ],
+   "answer": 1,
+   "explanation": "The pair Ctrl + S - Show or hide the desktop is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0824",
+   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
+   "options": [
+    ".xlsx - Cascading style sheet file",
+    ".pdf - Portable Document Format file",
+    ".svg - Scalable vector graphics file",
+    ".java - Java source file"
+   ],
+   "answer": 0,
+   "explanation": "The pair .xlsx - Cascading style sheet file is not correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0825",
+   "question": "What is the full form of ESOP?",
+   "options": [
+    "Know Your Customer",
+    "Employee Stock Option Plan",
+    "National Stock Exchange",
+    "Sports Authority of India"
+   ],
+   "answer": 1,
+   "explanation": "ESOP stands for Employee Stock Option Plan.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0826",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Nagoya Protocol - Seventeen goals for people and planet by 2030",
+    "International Solar Alliance - Cooperation on solar energy",
+    "Minamata Convention - Control of mercury emissions",
+    "Global Tiger Initiative - Conservation of wild tigers"
+   ],
+   "answer": 0,
+   "explanation": "The pair Nagoya Protocol - Seventeen goals for people and planet by 2030 is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0827",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Particulate matter PM 2.5 - Releases heavy metals when dumped improperly",
+    "Radioactive waste - Causes genetic damage and cancer",
+    "Lead - Damages the nervous system",
+    "Thermal discharge from power plants - Raises water temperature and harms aquatic life"
+   ],
+   "answer": 0,
+   "explanation": "The pair Particulate matter PM 2.5 - Releases heavy metals when dumped improperly is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0828",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Gulf of Mannar Biosphere Reserve - Manipur",
+    "Cold Desert Biosphere Reserve - Himachal Pradesh",
+    "Loktak Lake - Manipur",
+    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Gulf of Mannar Biosphere Reserve - Manipur is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0829",
+   "question": "What is the capital of Romania?",
+   "options": [
+    "Guatemala City",
+    "Berlin",
+    "Tunis",
+    "Bucharest"
+   ],
+   "answer": 3,
+   "explanation": "The capital of Romania is Bucharest.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0830",
+   "question": "Which element has the chemical symbol Ag?",
+   "options": [
+    "Xenon",
+    "Silver",
+    "Gold",
+    "Helium"
+   ],
+   "answer": 1,
+   "explanation": "Ag is the symbol of Silver.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0831",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Tamil Nadu - Itanagar",
+    "Tamil Nadu - Gandhinagar",
+    "Tamil Nadu - Amaravati",
+    "Tamil Nadu - Chennai"
+   ],
+   "answer": 3,
+   "explanation": "Only Tamil Nadu - Chennai is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0832",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian woman IPS officer - Kiran Bedi",
+    "First Indian woman IPS officer - Karnam Malleswari",
+    "First Indian woman IPS officer - Justice Fathima Beevi",
+    "First Indian woman IPS officer - G. V. Mavalankar"
+   ],
+   "answer": 0,
+   "explanation": "Only First Indian woman IPS officer - Kiran Bedi is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0833",
+   "question": "Which of the following dances is associated with Assam?",
+   "options": [
+    "Nautanki",
+    "Bagurumba",
+    "Nati",
+    "Lavani"
+   ],
+   "answer": 1,
+   "explanation": "Bagurumba is associated with Assam.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0834",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Teej - Jharkhand",
+    "Teej - Nagaland",
+    "Teej - Karnataka",
+    "Teej - Rajasthan"
+   ],
+   "answer": 3,
+   "explanation": "Only Teej - Rajasthan is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0835",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ravi - Chamba",
+    "Ravi - Amarkantak",
+    "Ravi - Ambutirtha",
+    "Ravi - Sihawa"
+   ],
+   "answer": 0,
+   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0836",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Omkareshwar Dam - Narmada",
+    "Dul Hasti Dam - Barakar",
+    "Maithon Dam - Barakar",
+    "Farakka Barrage - Ganga"
+   ],
+   "answer": 1,
+   "explanation": "The pair Dul Hasti Dam - Barakar is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0837",
+   "question": "Valmiki Tiger Reserve is located in which state?",
+   "options": [
+    "Bihar",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "answer": 0,
+   "explanation": "Valmiki Tiger Reserve is located in Bihar.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0838",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Se La Pass - Maharashtra",
+    "Se La Pass - Himachal Pradesh",
+    "Se La Pass - Jammu and Kashmir",
+    "Se La Pass - Arunachal Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0839",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Solid angle - Gray",
+    "Solid angle - Steradian",
+    "Solid angle - Tesla",
+    "Solid angle - Farad"
+   ],
+   "answer": 1,
+   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0840",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Ammeter - Ionising radiation",
+    "Ammeter - Gas pressure",
+    "Ammeter - Heat change in reactions",
+    "Ammeter - Electric current"
+   ],
+   "answer": 3,
+   "explanation": "Only Ammeter - Electric current is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0841",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Alveoli - Filtration of blood and urine formation",
+    "Alveoli - Largest vein",
+    "Alveoli - Exchange of oxygen and carbon dioxide",
+    "Alveoli - Body immunity"
+   ],
+   "answer": 2,
+   "explanation": "Only Alveoli - Exchange of oxygen and carbon dioxide is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0842",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin K and Protein - Delayed blood clotting",
+    "Vitamin K and Protein - Xerophthalmia",
+    "Vitamin K and Protein - Goitre",
+    "Vitamin K and Protein - Tooth decay"
+   ],
+   "answer": 0,
+   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0843",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Ringworm - Fungi",
+    "Ringworm - Mycobacterium leprae bacteria",
+    "Ringworm - Human Immunodeficiency Virus",
+    "Ringworm - Yellow fever virus"
+   ],
+   "answer": 0,
+   "explanation": "Only Ringworm - Fungi is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0844",
+   "question": "Niels Bohr is associated with which of the following?",
+   "options": [
+    "Bicycle",
+    "Computer (analytical engine)",
+    "Microscope",
+    "Atom (nuclear model)"
+   ],
+   "answer": 3,
+   "explanation": "Niels Bohr is associated with Atom (nuclear model).",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0845",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Oil of vitriol - Sulphuric acid (H2SO4)",
+    "Oil of vitriol - Phenol (C6H5OH)",
+    "Oil of vitriol - Potassium hydroxide (KOH)",
+    "Oil of vitriol - Nitric acid (HNO3)"
+   ],
+   "answer": 0,
+   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0846",
+   "question": "Cardiology is the study of which of the following?",
+   "options": [
+    "Diseases",
+    "Physics of celestial objects",
+    "Skin",
+    "Heart"
+   ],
+   "answer": 3,
+   "explanation": "Cardiology is the study of Heart.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0847",
+   "question": "Which scientist is associated with Wireless telegraphy?",
+   "options": [
+    "Louis Pasteur",
+    "Max Planck",
+    "Thomas Edison",
+    "Guglielmo Marconi"
+   ],
+   "answer": 3,
+   "explanation": "Wireless telegraphy is associated with Guglielmo Marconi.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0848",
+   "question": "In which decade did the following event take place: First general elections held in India?",
+   "options": [
+    "1960s",
+    "1950s",
+    "1970s",
+    "1980s"
+   ],
+   "answer": 1,
+   "explanation": "First general elections held in India took place in the 1950s.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0849",
+   "question": "Which of the following events took place in 1871?",
+   "options": [
+    "Global financial crisis",
+    "Unification of Germany",
+    "Atomic bombing of Hiroshima and Nagasaki",
+    "Signing of the Magna Carta"
+   ],
+   "answer": 1,
+   "explanation": "Unification of Germany took place in 1871.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0850",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Sunga Dynasty - Pushyamitra Sunga",
+    "Kushana Empire - Chandragupta Maurya",
+    "Slave Dynasty of Delhi - Qutb-ud-din Aibak",
+    "Maratha Empire - Shivaji"
+   ],
+   "answer": 1,
+   "explanation": "The pair Kushana Empire - Chandragupta Maurya is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0851",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Shivaji - Founded the Maratha empire and was crowned in 1674",
+    "Shivaji - Famous Vijayanagara ruler and author of Amuktamalyada",
+    "Shivaji - Last Sultan of Delhi, defeated at Panipat in 1526",
+    "Shivaji - Built the Taj Mahal"
+   ],
+   "answer": 0,
+   "explanation": "Only Shivaji - Founded the Maratha empire and was crowned in 1674 is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0852",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Jayaprakash Narayan - Leader of the 1974-77 movement",
+    "Jayaprakash Narayan - Leader of the Revolt in Awadh",
+    "Jayaprakash Narayan - Author of the national anthem of India",
+    "Jayaprakash Narayan - Queen who fought at Jhansi in 1857"
+   ],
+   "answer": 0,
+   "explanation": "Only Jayaprakash Narayan - Leader of the 1974-77 movement is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0853",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Services under the Union and States - Article 81",
+    "Services under the Union and States - Part III, Articles 12-35",
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Services under the Union and States - Part II, Articles 5-11"
+   ],
+   "answer": 2,
+   "explanation": "Only Services under the Union and States - Part XIV, Articles 308-323 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0854",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Chairman of the Constituent Assembly - 6 years",
+    "Chairman of the Constituent Assembly - Germany",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Chairman of the Constituent Assembly - 11"
+   ],
+   "answer": 2,
+   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0855",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "NITI Aayog Vice Chairman - Local body at the district level",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
+    "NITI Aayog Vice Chairman - Law-making body of a State",
+    "NITI Aayog Vice Chairman - Constitutional head of a State"
+   ],
+   "answer": 1,
+   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0856",
+   "question": "On which date is International Mountain Day observed?",
+   "options": [
+    "22 December",
+    "11 December",
+    "28 February",
+    "21 February"
+   ],
+   "answer": 1,
+   "explanation": "International Mountain Day is observed on 11 December.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0857",
+   "question": "Which of the following organisations has its headquarters at New York?",
+   "options": [
+    "Greenpeace",
+    "Interpol",
+    "World Meteorological Organization",
+    "United Nations"
+   ],
+   "answer": 3,
+   "explanation": "United Nations is headquartered at New York.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0858",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Table tennis (singles) - 1",
+    "Badminton (doubles) - 2",
+    "Volleyball - 6",
+    "Handball - 2"
+   ],
+   "answer": 3,
+   "explanation": "The pair Handball - 2 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0859",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Khelo India Games - Tennis",
+    "Khelo India Games - Multi-sport",
+    "Khelo India Games - Football",
+    "Khelo India Games - Hockey"
+   ],
+   "answer": 1,
+   "explanation": "Only Khelo India Games - Multi-sport is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0860",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Booker Prize - Literary award for Indian languages",
+    "Booker Prize - Awards for Indian cinema",
+    "Booker Prize - British award for fiction",
+    "Booker Prize - American award for films"
+   ],
+   "answer": 2,
+   "explanation": "Only Booker Prize - British award for fiction is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0861",
+   "question": "Which of the following books was written by Jawaharlal Nehru?",
+   "options": [
+    "The Jungle Book",
+    "A Brief History of Time",
+    "Mother",
+    "Discovery of India"
+   ],
+   "answer": 3,
+   "explanation": "Discovery of India was written by Jawaharlal Nehru.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0862",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to run a mile in under four minutes - Roger Bannister",
+    "First person to run a mile in under four minutes - Karnam Malleswari",
+    "First person to run a mile in under four minutes - Rabindranath Tagore",
+    "First person to run a mile in under four minutes - Roald Amundsen"
+   ],
+   "answer": 0,
+   "explanation": "Only First person to run a mile in under four minutes - Roger Bannister is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0863",
+   "question": "Which strait separates India from Sri Lanka?",
+   "options": [
+    "Tibet",
+    "Gujarat",
+    "Palk Strait",
+    "Rome"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0864",
+   "question": "Which continent has no permanent human population?",
+   "options": [
+    "Canada",
+    "New York",
+    "Antarctica",
+    "Russia"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0865",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the thinnest layer of the Earth - Diamond",
+    "Which is the thinnest layer of the Earth - Crust",
+    "Which is the thinnest layer of the Earth - Troposphere",
+    "Which is the thinnest layer of the Earth - Eight"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0866",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Sillimanite - Maharashtra",
+    "Lead and zinc - Rajasthan",
+    "Mica - Andhra Pradesh",
+    "Gold - Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "The pair Gold - Madhya Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0867",
+   "question": "Which type of bank accepts deposits but cannot lend?",
+   "options": [
+    "Payment bank",
+    "ICAR",
+    "International Finance Corporation",
+    "1949"
+   ],
+   "answer": 0,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0868",
+   "question": "Choose the word most similar in meaning to Sagacious.",
+   "options": [
+    "Strict",
+    "Wise",
+    "Unmanageable",
+    "Pleasant"
+   ],
+   "answer": 1,
+   "explanation": "Sagacious means Wise.",
+   "topic": "Synonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0869",
+   "question": "Choose the word most opposite in meaning to Resilient.",
+   "options": [
+    "Abundance",
+    "Fragile",
+    "Assist",
+    "Independent"
+   ],
+   "answer": 1,
+   "explanation": "The opposite of Resilient is Fragile.",
+   "topic": "Antonyms",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0870",
+   "question": "What is the meaning of the idiom 'Take a back seat'?",
+   "options": [
+    "Deceive",
+    "A difficult problem",
+    "To lament what cannot be undone",
+    "Occupy a less important position"
+   ],
+   "answer": 3,
+   "explanation": "'Take a back seat' means Occupy a less important position.",
+   "topic": "Idioms and Phrases",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0871",
+   "question": "Choose the one word substitute for: A person employed to drive a car",
+   "options": [
+    "Analgesic",
+    "Chauffeur",
+    "Gregarious",
+    "Nuisance"
+   ],
+   "answer": 1,
+   "explanation": "A person employed to drive a car — Chauffeur.",
+   "topic": "One Word Substitution",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0872",
+   "question": "Which of the following words is spelt correctly?",
+   "options": [
+    "Dilemna",
+    "Excelent",
+    "Interupt",
+    "Rhythm"
+   ],
+   "answer": 3,
+   "explanation": "The correct spelling is Rhythm.",
+   "topic": "Spellings",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0873",
+   "question": "Which of the following is the plural form of Lady?",
+   "options": [
+    "Ladies",
+    "Mice",
+    "Buffaloes",
+    "Hypotheses"
+   ],
+   "answer": 0,
+   "explanation": "The plural of Lady is Ladies.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0874",
+   "question": "The masculine form of Duck is which of the following?",
+   "options": [
+    "Host",
+    "Author",
+    "Drake",
+    "Monk"
+   ],
+   "answer": 2,
+   "explanation": "Duck is the feminine of Drake.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0875",
+   "question": "What is the superlative degree of Safe?",
+   "options": [
+    "Easiest",
+    "Shallowest",
+    "Safest",
+    "Worst"
+   ],
+   "answer": 2,
+   "explanation": "Safe — Safer — Safest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0876",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "The building is ____ fire. - for",
+    "The building is ____ fire. - to",
+    "The building is ____ fire. - on",
+    "The building is ____ fire. - of"
+   ],
+   "answer": 2,
+   "explanation": "Only The building is ____ fire. - on is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0877",
+   "question": "Which Indian state has the highest number of UNESCO World Heritage Sites?",
+   "options": [
+    "Digital Bharat Nidhi",
+    "Saubhagya Yojana",
+    "Maharashtra",
+    "PM SVANidhi"
+   ],
+   "answer": 2,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0878",
+   "question": "Which scheme is described as: Incentives to boost manufacturing across sectors?",
+   "options": [
+    "National Digital Health Mission",
+    "e-NAM",
+    "Ayushman Bharat Vay Vandana Card",
+    "Production Linked Incentive Scheme"
+   ],
+   "answer": 3,
+   "explanation": "Incentives to boost manufacturing across sectors describes Production Linked Incentive Scheme.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0879",
+   "question": "Which mission is described as: Cultural integration across states?",
+   "options": [
+    "BharatNet",
+    "Reusable Launch Vehicle",
+    "National Skill Development Mission",
+    "Ek Bharat Shreshtha Bharat"
+   ],
+   "answer": 3,
+   "explanation": "Cultural integration across states describes Ek Bharat Shreshtha Bharat.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0880",
+   "question": "HTTP is best described as which of the following?",
+   "options": [
+    "Temporary storage for frequently used data",
+    "Software that manages hardware and applications",
+    "Protocol used to transfer web pages",
+    "Small file stored by a website in the browser"
+   ],
+   "answer": 2,
+   "explanation": "HTTP — Protocol used to transfer web pages.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0881",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ctrl + F - Find text in a document",
+    "F2 - Rename the selected item",
+    "Windows + D - Delete the previous word",
+    "Alt + Tab - Switch between open windows"
+   ],
+   "answer": 2,
+   "explanation": "The pair Windows + D - Delete the previous word is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0882",
+   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
+   "options": [
+    ".rar - Compressed archive file",
+    ".bat - Batch file",
+    ".png - Image file with transparency support",
+    ".css - Plain text file"
+   ],
+   "answer": 3,
+   "explanation": "The pair .css - Plain text file is not correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0883",
+   "question": "What is the full form of IIM?",
+   "options": [
+    "Organization of the Petroleum Exporting Countries",
+    "Indian Institute of Management",
+    "Polar Satellite Launch Vehicle",
+    "Indian Premier League"
+   ],
+   "answer": 1,
+   "explanation": "IIM stands for Indian Institute of Management.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0884",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Ramsar Montreux Record - Wetlands facing ecological change",
+    "Vienna Convention - Phasing out ozone depleting substances",
+    "Paris Agreement - Limiting global temperature rise to well below two degrees Celsius",
+    "CITES - Control of international trade in endangered species"
+   ],
+   "answer": 1,
+   "explanation": "The pair Vienna Convention - Phasing out ozone depleting substances is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0885",
+   "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
+   "options": [
+    "Phosphate detergents - Cause algal blooms in water",
+    "Nitrate from fertilisers - Reduces oxygen carrying capacity of blood",
+    "Nitrogen oxides - Cause acid rain and smog",
+    "Arsenic - Causes skin lesions and cancer in groundwater"
+   ],
+   "answer": 1,
+   "explanation": "The pair Nitrate from fertilisers - Reduces oxygen carrying capacity of blood is not correctly matched.",
+   "topic": "Pollutants and Effects",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0886",
+   "question": "Which of the following pairs of site and state is NOT correctly matched?",
+   "options": [
+    "Wular Lake - Jammu and Kashmir",
+    "Nanda Devi Biosphere Reserve - Rajasthan",
+    "Gulf of Mannar Biosphere Reserve - Tamil Nadu",
+    "Agasthyamalai Biosphere Reserve - Kerala and Tamil Nadu"
+   ],
+   "answer": 1,
+   "explanation": "The pair Nanda Devi Biosphere Reserve - Rajasthan is not correctly matched.",
+   "topic": "Biosphere Reserves and Wetlands",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0887",
+   "question": "What is the capital of Zimbabwe?",
+   "options": [
+    "Harare",
+    "Chisinau",
+    "Ankara",
+    "Copenhagen"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Zimbabwe is Harare.",
+   "topic": "Countries, Capitals and Currencies",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0888",
+   "question": "Which element has the chemical symbol Bh?",
+   "options": [
+    "Darmstadtium",
+    "Tungsten",
+    "Bohrium",
+    "Boron"
+   ],
+   "answer": 2,
+   "explanation": "Bh is the symbol of Bohrium.",
+   "topic": "Periodic Table",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0889",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Tamil Nadu - Ranchi",
+    "Tamil Nadu - Chennai",
+    "Tamil Nadu - Kolkata",
+    "Tamil Nadu - Lucknow"
+   ],
+   "answer": 1,
+   "explanation": "Only Tamil Nadu - Chennai is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0890",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "First Indian woman IPS officer - Kharagpur",
+    "First Indian woman IPS officer - Kiran Bedi",
+    "First Indian woman IPS officer - C. Rajagopalachari",
+    "First Indian woman IPS officer - Mahesh Bhupathi"
+   ],
+   "answer": 1,
+   "explanation": "Only First Indian woman IPS officer - Kiran Bedi is correctly matched.",
+   "topic": "First in India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0891",
+   "question": "Which of the following dances is associated with Kerala?",
+   "options": [
+    "Dumhal",
+    "Nongkrem",
+    "Kathak",
+    "Pulikali"
+   ],
+   "answer": 3,
+   "explanation": "Pulikali is associated with Kerala.",
+   "topic": "Folk Dances of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0892",
+   "question": "Which of the following pairs of festival and state is correctly matched?",
+   "options": [
+    "Teej - Manipur",
+    "Teej - Nagaland",
+    "Teej - Arunachal Pradesh",
+    "Teej - Rajasthan"
+   ],
+   "answer": 3,
+   "explanation": "Only Teej - Rajasthan is correctly matched.",
+   "topic": "Festivals of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0893",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ravi - Amarkantak",
+    "Ravi - Varusanadu Hills",
+    "Ravi - Chamba",
+    "Ravi - Nandi Hills"
+   ],
+   "answer": 2,
+   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0894",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Idukki Dam - Periyar",
+    "Tehri Dam - Bhagirathi",
+    "Maithon Dam - Barakar",
+    "Nagarjuna Sagar Dam - Bhagirathi"
+   ],
+   "answer": 3,
+   "explanation": "The pair Nagarjuna Sagar Dam - Bhagirathi is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0895",
+   "question": "Bhadra Tiger Reserve is located in which state?",
+   "options": [
+    "West Bengal",
+    "Karnataka",
+    "Odisha",
+    "Assam"
+   ],
+   "answer": 1,
+   "explanation": "Bhadra Tiger Reserve is located in Karnataka.",
+   "topic": "National Parks and Tiger Reserves",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0896",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Se La Pass - Jammu and Kashmir",
+    "Se La Pass - Tamil Nadu",
+    "Se La Pass - Arunachal Pradesh",
+    "Se La Pass - Rajasthan"
+   ],
+   "answer": 2,
+   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0897",
+   "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
+   "options": [
+    "Solid angle - Coulomb",
+    "Solid angle - Lumen",
+    "Solid angle - Steradian",
+    "Solid angle - Ohm"
+   ],
+   "answer": 2,
+   "explanation": "Only Solid angle - Steradian is correctly matched.",
+   "topic": "SI Units",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0898",
+   "question": "Which of the following pairs of instrument and use is correctly matched?",
+   "options": [
+    "Ammeter - Electric current",
+    "Ammeter - Purity of milk",
+    "Ammeter - Time accurately",
+    "Ammeter - Earthquakes"
+   ],
+   "answer": 0,
+   "explanation": "Only Ammeter - Electric current is correctly matched.",
+   "topic": "Scientific Instruments",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0899",
+   "question": "Which of the following pairs of body part and function is correctly matched?",
+   "options": [
+    "Alveoli - Production of sperm",
+    "Alveoli - Largest artery",
+    "Alveoli - Basic filtering units of the kidney",
+    "Alveoli - Exchange of oxygen and carbon dioxide"
+   ],
+   "answer": 3,
+   "explanation": "Only Alveoli - Exchange of oxygen and carbon dioxide is correctly matched.",
+   "topic": "Human Body",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0900",
+   "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
+   "options": [
+    "Vitamin K and Protein - Goitre",
+    "Vitamin K and Protein - Muscle weakness",
+    "Vitamin K and Protein - Pellagra",
+    "Vitamin K and Protein - Delayed blood clotting"
+   ],
+   "answer": 3,
+   "explanation": "Only Vitamin K and Protein - Delayed blood clotting is correctly matched.",
+   "topic": "Vitamins and Deficiencies",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0901",
+   "question": "Which of the following pairs of disease and causative agent is correctly matched?",
+   "options": [
+    "Ringworm - Plasmodium",
+    "Ringworm - Neisseria gonorrhoeae bacteria",
+    "Ringworm - Trypanosoma brucei",
+    "Ringworm - Fungi"
+   ],
+   "answer": 3,
+   "explanation": "Only Ringworm - Fungi is correctly matched.",
+   "topic": "Diseases and Causative Agents",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0902",
+   "question": "Marie Curie is associated with which of the following?",
+   "options": [
+    "Transistor",
+    "Radium",
+    "Steam engine",
+    "Chloroform as anaesthetic"
+   ],
+   "answer": 1,
+   "explanation": "Marie Curie is associated with Radium.",
+   "topic": "Inventions and Discoveries",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0903",
+   "question": "Which of the following pairs of common name and chemical name is correctly matched?",
+   "options": [
+    "Oil of vitriol - Copper sulphate (CuSO4.5H2O)",
+    "Oil of vitriol - Sulphuric acid (H2SO4)",
+    "Oil of vitriol - Magnesium hydroxide (Mg(OH)2)",
+    "Oil of vitriol - Ferrous sulphate (FeSO4.7H2O)"
+   ],
+   "answer": 1,
+   "explanation": "Only Oil of vitriol - Sulphuric acid (H2SO4) is correctly matched.",
+   "topic": "Chemical Names",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0904",
+   "question": "Pharmacology is the study of which of the following?",
+   "options": [
+    "Drugs and medicines",
+    "Origin of words",
+    "Structure of the body",
+    "Postage stamps"
+   ],
+   "answer": 0,
+   "explanation": "Pharmacology is the study of Drugs and medicines.",
+   "topic": "Branches of Science",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0905",
+   "question": "Which scientist is associated with Double helix structure of DNA?",
+   "options": [
+    "Watson and Crick",
+    "Birbal Sahni",
+    "Charles Darwin",
+    "P. C. Mahalanobis"
+   ],
+   "answer": 0,
+   "explanation": "Double helix structure of DNA is associated with Watson and Crick.",
+   "topic": "Scientists",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0906",
+   "question": "In which decade did the following event take place: First War of Indian Independence (Revolt of 1857)?",
+   "options": [
+    "2020s",
+    "1920s",
+    "1850s",
+    "1940s"
+   ],
+   "answer": 2,
+   "explanation": "First War of Indian Independence (Revolt of 1857) took place in the 1850s.",
+   "topic": "Indian History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0907",
+   "question": "Which of the following events took place in 1941?",
+   "options": [
+    "Oil crisis",
+    "D-Day landings in Normandy",
+    "Attack on Pearl Harbor",
+    "Adoption of the UN Sustainable Development Goals"
+   ],
+   "answer": 2,
+   "explanation": "Attack on Pearl Harbor took place in 1941.",
+   "topic": "World History Events",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0908",
+   "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
+   "options": [
+    "Pala Dynasty - Gopala",
+    "Ahom Kingdom - Sukaphaa",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
+    "Mughal Empire - Simhavarman"
+   ],
+   "answer": 3,
+   "explanation": "The pair Mughal Empire - Simhavarman is not correctly matched.",
+   "topic": "Dynasties",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0909",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Shivaji - Nominal leader of the Revolt of 1857",
+    "Shivaji - Won the First Battle of Panipat in 1526",
+    "Shivaji - Founded the Maratha empire and was crowned in 1674",
+    "Shivaji - Lost and regained the Mughal throne"
+   ],
+   "answer": 2,
+   "explanation": "Only Shivaji - Founded the Maratha empire and was crowned in 1674 is correctly matched.",
+   "topic": "Rulers",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0910",
+   "question": "Which of the following pairs of person and title is correctly matched?",
+   "options": [
+    "Jayaprakash Narayan - Founder of Banaras Hindu University",
+    "Jayaprakash Narayan - Leader of the 1974-77 movement",
+    "Jayaprakash Narayan - Leader of the Revolt in Bihar",
+    "Jayaprakash Narayan - Leader of the Revolt at Kanpur"
+   ],
+   "answer": 1,
+   "explanation": "Only Jayaprakash Narayan - Leader of the 1974-77 movement is correctly matched.",
+   "topic": "Freedom Fighters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0911",
+   "question": "Which of the following pairs of provision and article is correctly matched?",
+   "options": [
+    "Services under the Union and States - Article 74",
+    "Services under the Union and States - Part XIV, Articles 308-323",
+    "Services under the Union and States - Article 93",
+    "Services under the Union and States - Part VI, Articles 152-237"
+   ],
+   "answer": 1,
+   "explanation": "Only Services under the Union and States - Part XIV, Articles 308-323 is correctly matched.",
+   "topic": "Constitution Articles",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0912",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "Chairman of the Constituent Assembly - 5 years",
+    "Chairman of the Constituent Assembly - 9 December 1946",
+    "Chairman of the Constituent Assembly - Dr. Rajendra Prasad",
+    "Chairman of the Constituent Assembly - Kesavananda Bharati case (1973)"
+   ],
+   "answer": 2,
+   "explanation": "Only Chairman of the Constituent Assembly - Dr. Rajendra Prasad is correctly matched.",
+   "topic": "Constitution Facts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0913",
+   "question": "Which of the following pairs of institution and description is correctly matched?",
+   "options": [
+    "NITI Aayog Vice Chairman - Watches over vigilance in government",
+    "NITI Aayog Vice Chairman - Administered by the President through administrators",
+    "NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank",
+    "NITI Aayog Vice Chairman - Second highest law officer of the Union"
+   ],
+   "answer": 2,
+   "explanation": "Only NITI Aayog Vice Chairman - Deputy to the Prime Minister in the policy think tank is correctly matched.",
+   "topic": "Institutions of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0914",
+   "question": "On which date is World Vegan Day observed?",
+   "options": [
+    "25 January",
+    "1 May",
+    "3 March",
+    "1 November"
+   ],
+   "answer": 3,
+   "explanation": "World Vegan Day is observed on 1 November.",
+   "topic": "Important Days",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0915",
+   "question": "Which of the following organisations has its headquarters at Montreal?",
+   "options": [
+    "International Telecommunication Union",
+    "International Court of Justice",
+    "United Nations Industrial Development Organization",
+    "International Civil Aviation Organization"
+   ],
+   "answer": 3,
+   "explanation": "International Civil Aviation Organization is headquartered at Montreal.",
+   "topic": "Organisations and Headquarters",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0916",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Cricket - 9",
+    "Netball - 7",
+    "Handball - 7",
+    "Volleyball - 6"
+   ],
+   "answer": 0,
+   "explanation": "The pair Cricket - 9 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0917",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Khelo India Games - Badminton",
+    "Khelo India Games - Multi-sport",
+    "Khelo India Games - Tennis",
+    "Khelo India Games - Hockey"
+   ],
+   "answer": 1,
+   "explanation": "Only Khelo India Games - Multi-sport is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0918",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Booker Prize - British award for fiction",
+    "Booker Prize - Indian literary award",
+    "Booker Prize - Indian award in agricultural science",
+    "Booker Prize - Award for progress in spiritual matters"
+   ],
+   "answer": 0,
+   "explanation": "Only Booker Prize - British award for fiction is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0919",
+   "question": "Which of the following books was written by Phanishwar Nath Renu?",
+   "options": [
+    "Maila Anchal",
+    "The Odyssey",
+    "Gitanjali and Other Songs",
+    "Mahabharata"
+   ],
+   "answer": 0,
+   "explanation": "Maila Anchal was written by Phanishwar Nath Renu.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0920",
+   "question": "Which of the following pairs of achievement and person is correctly matched?",
+   "options": [
+    "First person to run a mile in under four minutes - Roald Amundsen",
+    "First person to run a mile in under four minutes - Trygve Lie",
+    "First person to run a mile in under four minutes - Rabindranath Tagore",
+    "First person to run a mile in under four minutes - Roger Bannister"
+   ],
+   "answer": 3,
+   "explanation": "Only First person to run a mile in under four minutes - Roger Bannister is correctly matched.",
+   "topic": "First in the World",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0921",
+   "question": "Which is the deepest ocean trench?",
+   "options": [
+    "Kanchenjunga",
+    "Nile",
+    "Mariana Trench",
+    "Lucknow"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0922",
+   "question": "Which country is known as the Land of Maple Trees?",
+   "options": [
+    "Canada",
+    "Strait of Malacca",
+    "Arunachal Pradesh",
+    "Cholamu Lake"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0923",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the thinnest layer of the Earth - Cherry blossom showers",
+    "Which is the thinnest layer of the Earth - Crust",
+    "Which is the thinnest layer of the Earth - Seismograph",
+    "Which is the thinnest layer of the Earth - Eight"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0924",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Mica - Madhya Pradesh",
+    "Copper - Rajasthan",
+    "Barytes - Andhra Pradesh",
+    "Rock phosphate - Rajasthan"
+   ],
+   "answer": 0,
+   "explanation": "The pair Mica - Madhya Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0925",
+   "question": "Which article of the Constitution provides for the GST Council?",
+   "options": [
+    "Make in India",
+    "Article 279A",
+    "Open market operations",
+    "Income inequality"
+   ],
+   "answer": 1,
+   "explanation": "Economics and banking fact.",
+   "topic": "Economics and Banking",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0926",
+   "question": "Choose the word most similar in meaning to Pacify.",
+   "options": [
+    "Reject",
+    "Failure",
+    "Cautious",
+    "Calm"
+   ],
+   "answer": 3,
    "explanation": "Pacify means Calm.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0939",
+   "id": "gk-misc-p06-0927",
    "question": "Choose the word most opposite in meaning to Deteriorate.",
    "options": [
-    "Serious",
+    "Modern",
+    "Pessimistic",
     "Improve",
-    "Irresolute",
-    "Modest"
+    "Prosperity"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The opposite of Deteriorate is Improve.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0940",
+   "id": "gk-misc-p06-0928",
    "question": "What is the meaning of the idiom 'A fish out of water'?",
    "options": [
-    "Extremely happy",
-    "A person in an uncomfortable situation",
-    "Fail to have the intended effect",
-    "A cause of quarrel"
+    "An important day",
+    "Speak plainly",
+    "Deceive",
+    "A person in an uncomfortable situation"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "'A fish out of water' means A person in an uncomfortable situation.",
    "topic": "Idioms and Phrases",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0941",
+   "id": "gk-misc-p06-0929",
    "question": "Choose the one word substitute for: Animals that live in groups",
    "options": [
-    "Potter",
-    "Cobbler",
-    "Patricide",
+    "Geologist",
+    "Pharmacy",
+    "Endemic",
     "Gregarious"
    ],
    "answer": 3,
@@ -14134,13 +13954,13 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0942",
+   "id": "gk-misc-p06-0930",
    "question": "Which of the following words is spelt correctly?",
    "options": [
     "Column",
-    "Genuine",
-    "Apparent",
-    "Humorous"
+    "Geniune",
+    "Apparant",
+    "Humerous"
    ],
    "answer": 0,
    "explanation": "The correct spelling is Column.",
@@ -14149,643 +13969,628 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0943",
-   "question": "Which of the following is the plural form of Vertex?",
+   "id": "gk-misc-p06-0931",
+   "question": "Which of the following is the plural form of Phenomenon?",
    "options": [
-    "Wives",
-    "Churches",
-    "Vertices",
-    "Halves"
+    "Women",
+    "Feet",
+    "Phenomena",
+    "Knives"
    ],
    "answer": 2,
-   "explanation": "The plural of Vertex is Vertices.",
+   "explanation": "The plural of Phenomenon is Phenomena.",
    "topic": "Plurals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0944",
-   "question": "The masculine form of Authoress is which of the following?",
+   "id": "gk-misc-p06-0932",
+   "question": "The masculine form of Lioness is which of the following?",
    "options": [
+    "Waiter",
+    "Sir",
     "Priest",
-    "Emperor",
-    "Author",
-    "Bridegroom"
+    "Lion"
    ],
-   "answer": 2,
-   "explanation": "Authoress is the feminine of Author.",
+   "answer": 3,
+   "explanation": "Lioness is the feminine of Lion.",
    "topic": "Genders",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0945",
-   "question": "What is the superlative degree of High?",
+   "id": "gk-misc-p06-0933",
+   "question": "What is the superlative degree of Fat?",
    "options": [
-    "Shallowest",
-    "Widest",
-    "Highest",
-    "Strongest"
+    "Farthest",
+    "Tallest",
+    "Poorest",
+    "Fattest"
    ],
-   "answer": 2,
-   "explanation": "High — Higher — Highest.",
+   "answer": 3,
+   "explanation": "Fat — Fatter — Fattest.",
    "topic": "Degrees of Comparison",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0946",
+   "id": "gk-misc-p06-0934",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The teacher is popular ____ the students. - of",
-    "The teacher is popular ____ the students. - with",
-    "The teacher is popular ____ the students. - to",
-    "The teacher is popular ____ the students. - over"
+    "The building is ____ fire. - on",
+    "The building is ____ fire. - of",
+    "The building is ____ fire. - with",
+    "The building is ____ fire. - to"
    ],
-   "answer": 1,
-   "explanation": "Only The teacher is popular ____ the students. - with is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The building is ____ fire. - on is correctly matched.",
    "topic": "Prepositions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0947",
+   "id": "gk-misc-p06-0935",
    "question": "Which Indian won the ICC Cricketer of the Year award in 2023?",
    "options": [
-    "Satwiksairaj Rankireddy and Chirag Shetty",
-    "BRICS Summit",
-    "Rohit Sharma",
-    "Yudh Abhyas"
+    "Panchamrit Commitments",
+    "France",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Rohit Sharma"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0948",
-   "question": "Which scheme is described as: Free food grains to the poor?",
+   "id": "gk-misc-p06-0936",
+   "question": "Which scheme is described as: Free health cover for senior citizens above seventy?",
    "options": [
-    "Pradhan Mantri Garib Kalyan Anna Yojana",
-    "Pradhan Mantri Krishi Sinchayee Yojana",
-    "National Mission on Edible Oils",
-    "PM Vishwakarma Yojana"
+    "Atmanirbhar Bharat Abhiyan",
+    "Blue Revolution",
+    "Ayushman Bharat Vay Vandana Card",
+    "National Creche Scheme"
    ],
-   "answer": 0,
-   "explanation": "Free food grains to the poor describes Pradhan Mantri Garib Kalyan Anna Yojana.",
+   "answer": 2,
+   "explanation": "Free health cover for senior citizens above seventy describes Ayushman Bharat Vay Vandana Card.",
    "topic": "Schemes and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0949",
-   "question": "Which mission is described as: Optical fibre connectivity to gram panchayats?",
+   "id": "gk-misc-p06-0937",
+   "question": "Which mission is described as: Global cooperation on solar energy?",
    "options": [
+    "International Solar Alliance",
     "Project Cheetah",
-    "Reusable Launch Vehicle",
-    "BharatNet",
-    "Ek Bharat Shreshtha Bharat"
+    "National Green Hydrogen Mission",
+    "Mangalyaan"
    ],
-   "answer": 2,
-   "explanation": "Optical fibre connectivity to gram panchayats describes BharatNet.",
+   "answer": 0,
+   "explanation": "Global cooperation on solar energy describes International Solar Alliance.",
    "topic": "Missions and Programmes",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0950",
+   "id": "gk-misc-p06-0938",
    "question": "Wi-Fi is best described as which of the following?",
    "options": [
+    "Devices that work as soon as they are connected",
+    "Main circuit board of a computer",
     "Wireless local area networking technology",
-    "Core part of an operating system",
-    "Malicious program that spreads on its own",
-    "Volatile main memory used for running programs"
+    "Firmware that starts the computer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Wi-Fi — Wireless local area networking technology.",
    "topic": "Computer Fundamentals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0951",
+   "id": "gk-misc-p06-0939",
    "question": "Which of the following pairs is NOT correctly matched?",
    "options": [
-    "Delete - Send the selected item to the Recycle Bin",
-    "PrtScr - Capture the screen",
-    "Ctrl + Y - Open a new window or document",
-    "F5 - Refresh the current window"
+    "Alt + Tab - Undo the last action",
+    "Ctrl + O - Open an existing file",
+    "Ctrl + Z - Undo the last action",
+    "Ctrl + N - Open a new window or document"
    ],
-   "answer": 2,
-   "explanation": "The pair Ctrl + Y - Open a new window or document is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Alt + Tab - Undo the last action is not correctly matched.",
    "topic": "Computer Shortcuts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0952",
+   "id": "gk-misc-p06-0940",
    "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
    "options": [
-    ".css - Cascading style sheet file",
     ".xlsx - Microsoft Excel workbook",
-    ".py - Python source file",
-    ".zip - Compressed image file"
+    ".zip - Compressed archive file",
+    ".gif - Animated image file",
+    ".bat - Comma separated values file"
    ],
    "answer": 3,
-   "explanation": "The pair .zip - Compressed image file is not correctly matched.",
+   "explanation": "The pair .bat - Comma separated values file is not correctly matched.",
    "topic": "File Extensions",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0953",
+   "id": "gk-misc-p06-0941",
    "question": "What is the full form of ITBP?",
    "options": [
-    "National Security Guard",
+    "Consumer Price Index",
+    "International Olympic Committee",
     "Indo-Tibetan Border Police",
-    "Employees' State Insurance",
-    "National Institute of Technology"
+    "Magnetic Ink Character Recognition"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "ITBP stands for Indo-Tibetan Border Police.",
    "topic": "Abbreviations",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0954",
+   "id": "gk-misc-p06-0942",
    "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
    "options": [
-    "Nagoya Protocol - Limiting global temperature rise to well below two degrees Celsius",
-    "Montreal Protocol - Phasing out ozone depleting substances",
-    "Convention on Biological Diversity - Conservation of biological diversity",
-    "Ramsar Convention - Conservation and wise use of wetlands"
+    "Kigali Amendment - Phase down of hydrofluorocarbons",
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030",
+    "Basel Convention - Control of transboundary movement of hazardous waste",
+    "Convention on Biological Diversity - Conservation of wild tigers"
    ],
-   "answer": 0,
-   "explanation": "The pair Nagoya Protocol - Limiting global temperature rise to well below two degrees Celsius is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Convention on Biological Diversity - Conservation of wild tigers is not correctly matched.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0955",
+   "id": "gk-misc-p06-0943",
    "question": "Which of the following pairs of pollutant and effect is NOT correctly matched?",
    "options": [
-    "Particulate matter PM 2.5 - Cause acid rain and smog",
-    "Carbon monoxide - Reduces oxygen carrying capacity of blood",
-    "Mercury - Bioaccumulates and damages the brain",
-    "Carbon dioxide - Traps heat and causes global warming"
+    "Oil spills - Damage marine life and coastlines",
+    "Electronic waste - Releases heavy metals when dumped improperly",
+    "Methane - Potent greenhouse gas from livestock and paddy fields",
+    "Mercury - Raises water temperature and harms aquatic life"
    ],
-   "answer": 0,
-   "explanation": "The pair Particulate matter PM 2.5 - Cause acid rain and smog is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Mercury - Raises water temperature and harms aquatic life is not correctly matched.",
    "topic": "Pollutants and Effects",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0956",
+   "id": "gk-misc-p06-0944",
    "question": "Which of the following pairs of site and state is NOT correctly matched?",
    "options": [
-    "Wular Lake - Jammu and Kashmir",
-    "Sambhar Lake - Odisha",
-    "Cold Desert Biosphere Reserve - Himachal Pradesh",
-    "Achanakmar Amarkantak Biosphere Reserve - Madhya Pradesh and Chhattisgarh"
+    "Sundarbans Biosphere Reserve - West Bengal",
+    "Deepor Beel - Assam",
+    "Simlipal Biosphere Reserve - Odisha",
+    "Loktak Lake - Rajasthan"
    ],
-   "answer": 1,
-   "explanation": "The pair Sambhar Lake - Odisha is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Loktak Lake - Rajasthan is not correctly matched.",
    "topic": "Biosphere Reserves and Wetlands",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0957",
+   "id": "gk-misc-p06-0945",
    "question": "What is the capital of Croatia?",
    "options": [
-    "Manila",
-    "Athens",
-    "Zagreb",
-    "Dushanbe"
+    "Helsinki",
+    "Vilnius",
+    "Washington, D.C.",
+    "Zagreb"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Croatia is Zagreb.",
    "topic": "Countries, Capitals and Currencies",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0958",
+   "id": "gk-misc-p06-0946",
    "question": "Which element has the chemical symbol Pb?",
    "options": [
-    "Zinc",
-    "Ytterbium",
-    "Lead",
-    "Radium"
+    "Zirconium",
+    "Mercury",
+    "Technetium",
+    "Lead"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Pb is the symbol of Lead.",
    "topic": "Periodic Table",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0959",
+   "id": "gk-misc-p06-0947",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Sikkim - Chennai",
-    "Sikkim - Imphal",
-    "Sikkim - Gangtok",
-    "Sikkim - Bengaluru"
+    "Telangana - Hyderabad",
+    "Telangana - Jaipur",
+    "Telangana - Kolkata",
+    "Telangana - Bhubaneswar"
    ],
-   "answer": 2,
-   "explanation": "Only Sikkim - Gangtok is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Telangana - Hyderabad is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0960",
+   "id": "gk-misc-p06-0948",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "First Indian to receive the Bharat Ratna - C. Rajagopalachari",
-    "First Indian to receive the Bharat Ratna - Rakesh Sharma",
-    "First Indian to receive the Bharat Ratna - Sushmita Sen",
-    "First Indian to receive the Bharat Ratna - Lord Mountbatten"
+    "First woman to win a Nobel Prize in India - C. Rajagopalachari",
+    "First woman to win a Nobel Prize in India - Aryabhata",
+    "First woman to win a Nobel Prize in India - Mother Teresa",
+    "First woman to win a Nobel Prize in India - G. V. Mavalankar"
    ],
-   "answer": 0,
-   "explanation": "Only First Indian to receive the Bharat Ratna - C. Rajagopalachari is correctly matched.",
+   "answer": 2,
+   "explanation": "Only First woman to win a Nobel Prize in India - Mother Teresa is correctly matched.",
    "topic": "First in India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0961",
-   "question": "Which of the following dances is associated with Haryana?",
+   "id": "gk-misc-p06-0949",
+   "question": "Which of the following dances is associated with Rajasthan?",
    "options": [
-    "Phag Dance",
-    "Ghoomar",
-    "Jhumur",
-    "Oyilattam"
+    "Karagattam",
+    "Wangala",
+    "Kolattam",
+    "Kalbelia"
    ],
-   "answer": 0,
-   "explanation": "Phag Dance is associated with Haryana.",
+   "answer": 3,
+   "explanation": "Kalbelia is associated with Rajasthan.",
    "topic": "Folk Dances of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0962",
+   "id": "gk-misc-p06-0950",
    "question": "Which of the following pairs of festival and state is correctly matched?",
    "options": [
-    "Bihu - Odisha",
-    "Bihu - Karnataka",
-    "Bihu - Rajasthan",
-    "Bihu - Assam"
+    "Desert Festival - Odisha",
+    "Desert Festival - Rajasthan",
+    "Desert Festival - Bihar",
+    "Desert Festival - Tamil Nadu"
    ],
-   "answer": 3,
-   "explanation": "Only Bihu - Assam is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Desert Festival - Rajasthan is correctly matched.",
    "topic": "Festivals of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0963",
+   "id": "gk-misc-p06-0951",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Son - Nepal Himalayas",
-    "Son - Beas Kund",
-    "Son - Bhimashankar",
-    "Son - Amarkantak"
+    "Sabarmati - Udaipur",
+    "Sabarmati - Baralacha La",
+    "Sabarmati - Beas Kund",
+    "Sabarmati - Sihawa"
    ],
-   "answer": 3,
-   "explanation": "Only Son - Amarkantak is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Sabarmati - Udaipur is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0964",
+   "id": "gk-misc-p06-0952",
    "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Dul Hasti Dam - Periyar",
-    "Nagarjuna Sagar Dam - Krishna",
-    "Koyna Dam - Koyna",
-    "Idukki Dam - Periyar"
+    "Sardar Sarovar Dam - Krishna",
+    "Panchet Dam - Damodar",
+    "Baglihar Dam - Chenab",
+    "Salal Dam - Chenab"
    ],
    "answer": 0,
-   "explanation": "The pair Dul Hasti Dam - Periyar is not correctly matched.",
+   "explanation": "The pair Sardar Sarovar Dam - Krishna is not correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0965",
+   "id": "gk-misc-p06-0953",
    "question": "Gangotri National Park is located in which state?",
    "options": [
-    "Jammu and Kashmir",
+    "Madhya Pradesh",
+    "Rajasthan",
     "Uttarakhand",
-    "Kerala",
-    "Rajasthan"
+    "Maharashtra"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Gangotri National Park is located in Uttarakhand.",
    "topic": "National Parks and Tiger Reserves",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0966",
+   "id": "gk-misc-p06-0954",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Lipulekh Pass - Maharashtra",
-    "Lipulekh Pass - Sikkim",
-    "Lipulekh Pass - Ladakh",
-    "Lipulekh Pass - Uttarakhand"
+    "Khardung La - Himachal Pradesh",
+    "Khardung La - Kerala",
+    "Khardung La - Arunachal Pradesh",
+    "Khardung La - Ladakh"
    ],
    "answer": 3,
-   "explanation": "Only Lipulekh Pass - Uttarakhand is correctly matched.",
+   "explanation": "Only Khardung La - Ladakh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0967",
+   "id": "gk-misc-p06-0955",
    "question": "Which of the following pairs of quantity and SI unit is correctly matched?",
    "options": [
-    "Magnetic flux density - Tesla",
-    "Magnetic flux density - Newton",
-    "Magnetic flux density - Reciprocal metre",
-    "Magnetic flux density - Hertz"
+    "Pressure - Pascal",
+    "Pressure - Lux",
+    "Pressure - Farad",
+    "Pressure - Tesla"
    ],
    "answer": 0,
-   "explanation": "Only Magnetic flux density - Tesla is correctly matched.",
+   "explanation": "Only Pressure - Pascal is correctly matched.",
    "topic": "SI Units",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0968",
+   "id": "gk-misc-p06-0956",
    "question": "Which of the following pairs of instrument and use is correctly matched?",
    "options": [
-    "Odometer - Blood pressure",
-    "Odometer - Distance travelled",
-    "Odometer - Heart activity",
-    "Odometer - Purity of milk"
+    "Fathometer - Heart electrical activity",
+    "Fathometer - Depth of the sea",
+    "Fathometer - Blood pressure",
+    "Fathometer - Blood pressure variations"
    ],
    "answer": 1,
-   "explanation": "Only Odometer - Distance travelled is correctly matched.",
+   "explanation": "Only Fathometer - Depth of the sea is correctly matched.",
    "topic": "Scientific Instruments",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0969",
+   "id": "gk-misc-p06-0957",
    "question": "Which of the following pairs of body part and function is correctly matched?",
    "options": [
-    "Cochlea - Body immunity",
-    "Cochlea - Controls body metabolism",
-    "Cochlea - Hearing in the ear",
-    "Cochlea - Filtration of blood and urine formation"
+    "Liver - Detoxification and bile secretion",
+    "Liver - Production of eggs",
+    "Liver - Formation of blood cells",
+    "Liver - Clotting of blood"
    ],
-   "answer": 2,
-   "explanation": "Only Cochlea - Hearing in the ear is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Liver - Detoxification and bile secretion is correctly matched.",
    "topic": "Human Body",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0970",
+   "id": "gk-misc-p06-0958",
    "question": "Which of the following pairs of nutrient and deficiency disease is correctly matched?",
    "options": [
-    "Magnesium - Excessive bleeding",
-    "Magnesium - Tetany",
-    "Magnesium - Tooth decay",
-    "Magnesium - Anaemia and bone disorders"
+    "Vitamin B3 - Osteoporosis",
+    "Vitamin B3 - Pellagra",
+    "Vitamin B3 - Rickets",
+    "Vitamin B3 - Xerophthalmia"
    ],
    "answer": 1,
-   "explanation": "Only Magnesium - Tetany is correctly matched.",
+   "explanation": "Only Vitamin B3 - Pellagra is correctly matched.",
    "topic": "Vitamins and Deficiencies",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0971",
+   "id": "gk-misc-p06-0959",
    "question": "Which of the following pairs of disease and causative agent is correctly matched?",
    "options": [
-    "Chickenpox - Fungi",
-    "Chickenpox - Streptococcus pneumoniae bacteria",
-    "Chickenpox - Varicella zoster virus",
-    "Chickenpox - Salmonella typhi bacteria"
+    "Malaria - Bordetella pertussis bacteria",
+    "Malaria - Entamoeba histolytica",
+    "Malaria - Plasmodium",
+    "Malaria - Clostridium tetani bacteria"
    ],
    "answer": 2,
-   "explanation": "Only Chickenpox - Varicella zoster virus is correctly matched.",
+   "explanation": "Only Malaria - Plasmodium is correctly matched.",
    "topic": "Diseases and Causative Agents",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0972",
-   "question": "Charles Babbage is associated with which of the following?",
+   "id": "gk-misc-p06-0960",
+   "question": "Joseph Lister is associated with which of the following?",
    "options": [
-    "Electric bulb",
-    "Polio vaccine",
-    "Computer (analytical engine)",
-    "Blood groups"
+    "Periodic table",
+    "Antiseptic surgery",
+    "Jet engine",
+    "Telephone"
    ],
-   "answer": 2,
-   "explanation": "Charles Babbage is associated with Computer (analytical engine).",
+   "answer": 1,
+   "explanation": "Joseph Lister is associated with Antiseptic surgery.",
    "topic": "Inventions and Discoveries",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0973",
+   "id": "gk-misc-p06-0961",
    "question": "Which of the following pairs of common name and chemical name is correctly matched?",
    "options": [
-    "Baking powder - Calcium oxide (CaO)",
-    "Baking powder - Sodium bicarbonate and tartaric acid",
-    "Baking powder - Trichloromethane (CHCl3)",
-    "Baking powder - Sodium hydroxide (NaOH)"
+    "Green vitriol - Calcium sulphate hemihydrate (CaSO4.1/2H2O)",
+    "Green vitriol - Aqueous formaldehyde (HCHO)",
+    "Green vitriol - Ferrous sulphate (FeSO4.7H2O)",
+    "Green vitriol - Calcium oxychloride (CaOCl2)"
    ],
-   "answer": 1,
-   "explanation": "Only Baking powder - Sodium bicarbonate and tartaric acid is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Green vitriol - Ferrous sulphate (FeSO4.7H2O) is correctly matched.",
    "topic": "Chemical Names",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0974",
-   "question": "Neurology is the study of which of the following?",
+   "id": "gk-misc-p06-0962",
+   "question": "Optics is the study of which of the following?",
    "options": [
-    "Living organisms",
-    "Heredity and variation",
-    "Nervous system",
-    "Light"
+    "Plants",
+    "Composition and properties of substances",
+    "Light",
+    "Radiant energy in medicine"
    ],
    "answer": 2,
-   "explanation": "Neurology is the study of Nervous system.",
+   "explanation": "Optics is the study of Light.",
    "topic": "Branches of Science",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0975",
-   "question": "Which of the following pairs is correctly matched?",
+   "id": "gk-misc-p06-0963",
+   "question": "Which scientist is associated with Raman effect?",
    "options": [
-    "Mars - Great Red Spot",
-    "Mars - Hottest planet",
-    "Mars - Position from the Sun",
-    "Mars - Average Earth-Sun distance"
+    "Nicolaus Copernicus",
+    "Albert Einstein",
+    "C. V. Raman",
+    "Hargobind Khorana"
    ],
    "answer": 2,
-   "explanation": "Only Mars - Position from the Sun is correctly matched.",
-   "topic": "Astronomy",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "gk-misc-p06-0976",
-   "question": "Which scientist is associated with Improvements to the steam engine?",
-   "options": [
-    "Galileo Galilei",
-    "Alexander Fleming",
-    "James Watt",
-    "C. V. Raman"
-   ],
-   "answer": 2,
-   "explanation": "Improvements to the steam engine is associated with James Watt.",
+   "explanation": "Raman effect is associated with C. V. Raman.",
    "topic": "Scientists",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0977",
-   "question": "In which decade did the following event take place: Kargil War?",
+   "id": "gk-misc-p06-0964",
+   "question": "In which decade did the following event take place: National Emergency declared in India?",
    "options": [
-    "1930s",
-    "2010s",
+    "2020s",
     "1940s",
-    "1990s"
+    "1950s",
+    "1970s"
    ],
    "answer": 3,
-   "explanation": "Kargil War took place in the 1999s.",
+   "explanation": "National Emergency declared in India took place in the 1970s.",
    "topic": "Indian History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0978",
-   "question": "Which of the following events took place in 1957?",
+   "id": "gk-misc-p06-0965",
+   "question": "Which of the following events took place in 1939?",
    "options": [
-    "Vasco da Gama reached India by sea",
-    "Russian Revolution",
-    "Founding of the People's Republic of China",
-    "Launch of Sputnik-1"
+    "Issue of the Emancipation Proclamation",
+    "Wall Street Crash and start of the Great Depression",
+    "Beginning of World War II",
+    "Release of Nelson Mandela from prison"
    ],
-   "answer": 3,
-   "explanation": "Launch of Sputnik-1 took place in 1957.",
+   "answer": 2,
+   "explanation": "Beginning of World War II took place in 1939.",
    "topic": "World History Events",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0979",
+   "id": "gk-misc-p06-0966",
    "question": "Which of the following pairs of dynasty and founder is NOT correctly matched?",
    "options": [
-    "Satavahana Dynasty - Simuka",
+    "Tughlaq Dynasty - Ghiyas-ud-din Tughlaq",
+    "Chalukya Dynasty - Rajaraja Chola I",
     "Lodi Dynasty - Bahlul Lodi",
-    "Bahmani Kingdom - Alauddin Bahman Shah",
-    "Chola Dynasty (imperial phase) - Harihara and Bukka"
+    "Ahom Kingdom - Sukaphaa"
    ],
-   "answer": 3,
-   "explanation": "The pair Chola Dynasty (imperial phase) - Harihara and Bukka is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Chalukya Dynasty - Rajaraja Chola I is not correctly matched.",
    "topic": "Dynasties",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0980",
+   "id": "gk-misc-p06-0967",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "Bahadur Shah Zafar - Founder of Buddhism",
-    "Bahadur Shah Zafar - Famous Vijayanagara ruler and author of Amuktamalyada",
-    "Bahadur Shah Zafar - Founder of Sikhism",
-    "Bahadur Shah Zafar - Nominal leader of the Revolt of 1857"
+    "Tipu Sultan - Tiger of Mysore",
+    "Tipu Sultan - Greatest of the Peshwas",
+    "Tipu Sultan - Last Mughal emperor",
+    "Tipu Sultan - Built the Taj Mahal"
    ],
-   "answer": 3,
-   "explanation": "Only Bahadur Shah Zafar - Nominal leader of the Revolt of 1857 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Tipu Sultan - Tiger of Mysore is correctly matched.",
    "topic": "Rulers",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0981",
+   "id": "gk-misc-p06-0968",
    "question": "Which of the following pairs of person and title is correctly matched?",
    "options": [
-    "Kunwar Singh - Leader of the Revolt in Bihar",
-    "Kunwar Singh - Revolutionary executed with Bhagat Singh",
-    "Kunwar Singh - Iron Man of India",
-    "Kunwar Singh - Soldier who sparked the Revolt of 1857"
+    "Jawaharlal Nehru - Revolutionary executed with Bhagat Singh",
+    "Jawaharlal Nehru - First Education Minister of India",
+    "Jawaharlal Nehru - First Prime Minister of India",
+    "Jawaharlal Nehru - Queen who fought at Jhansi in 1857"
    ],
-   "answer": 0,
-   "explanation": "Only Kunwar Singh - Leader of the Revolt in Bihar is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Jawaharlal Nehru - First Prime Minister of India is correctly matched.",
    "topic": "Freedom Fighters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0982",
+   "id": "gk-misc-p06-0969",
    "question": "Which of the following pairs of provision and article is correctly matched?",
    "options": [
-    "Panchayats - Article 1",
-    "Panchayats - Part IX, Articles 243-243O",
-    "Panchayats - Part I, Articles 1-4",
-    "Panchayats - Part XVIII, Articles 352-360"
+    "The State Government - Article 18",
+    "The State Government - Part XIV, Articles 308-323",
+    "The State Government - Part VI, Articles 152-237",
+    "The State Government - Article 24"
    ],
-   "answer": 1,
-   "explanation": "Only Panchayats - Part IX, Articles 243-243O is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The State Government - Part VI, Articles 152-237 is correctly matched.",
    "topic": "Constitution Articles",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0983",
+   "id": "gk-misc-p06-0970",
    "question": "Which of the following pairs is correctly matched?",
    "options": [
-    "The First Amendment of the Constitution was made in - 6 months",
-    "The First Amendment of the Constitution was made in - 1951",
-    "The First Amendment of the Constitution was made in - 18 years",
-    "The First Amendment of the Constitution was made in - United States of America"
+    "Tenth Schedule deals with - Anti-defection provisions",
+    "Tenth Schedule deals with - 552 members",
+    "Tenth Schedule deals with - 5 years",
+    "Tenth Schedule deals with - The Governor"
    ],
-   "answer": 1,
-   "explanation": "Only The First Amendment of the Constitution was made in - 1951 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Tenth Schedule deals with - Anti-defection provisions is correctly matched.",
    "topic": "Constitution Facts",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0984",
+   "id": "gk-misc-p06-0971",
    "question": "Which of the following pairs of institution and description is correctly matched?",
    "options": [
-    "State Legislature - Law-making body of a State",
-    "State Legislature - Audits government accounts",
-    "State Legislature - Regulator of telecommunications",
-    "State Legislature - Protects human rights in India"
+    "NITI Aayog - Policy think tank of the Government of India",
+    "NITI Aayog - House of the People",
+    "NITI Aayog - Constitutional head of a State",
+    "NITI Aayog - Law-making body of a State"
    ],
    "answer": 0,
-   "explanation": "Only State Legislature - Law-making body of a State is correctly matched.",
+   "explanation": "Only NITI Aayog - Policy think tank of the Government of India is correctly matched.",
    "topic": "Institutions of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0985",
+   "id": "gk-misc-p06-0972",
    "question": "On which date is World Sparrow Day observed?",
    "options": [
-    "10 October",
-    "8 May",
+    "23 April",
+    "4 January",
     "20 March",
-    "5 September"
+    "10 January"
    ],
    "answer": 2,
    "explanation": "World Sparrow Day is observed on 20 March.",
@@ -14794,88 +14599,103 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0986",
-   "question": "Which of the following organisations has its headquarters at Kathmandu?",
+   "id": "gk-misc-p06-0973",
+   "question": "Which of the following organisations has its headquarters at Rome?",
    "options": [
-    "SAARC",
-    "International Maritime Organization",
-    "New Development Bank",
-    "World Intellectual Property Organization"
+    "World Health Organization",
+    "International Telecommunication Union",
+    "Food and Agriculture Organization",
+    "International Atomic Energy Agency"
    ],
-   "answer": 0,
-   "explanation": "SAARC is headquartered at Kathmandu.",
+   "answer": 2,
+   "explanation": "Food and Agriculture Organization is headquartered at Rome.",
    "topic": "Organisations and Headquarters",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0987",
+   "id": "gk-misc-p06-0974",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Kho Kho - 9",
-    "Throwball - 9",
+    "Rugby union - 6",
     "Kabaddi - 7",
-    "Basketball - 5"
+    "Throwball - 7",
+    "Table tennis (singles) - 1"
    ],
-   "answer": 1,
-   "explanation": "The pair Throwball - 9 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Rugby union - 6 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0988",
+   "id": "gk-misc-p06-0975",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Asia Cup - Hockey",
+    "Asia Cup - Football",
+    "Asia Cup - Cricket",
+    "Asia Cup - Badminton"
+   ],
+   "answer": 2,
+   "explanation": "Only Asia Cup - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0976",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Sahitya Akademi Award - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Sahitya Akademi Award - Awards for Indian cinema",
-    "Sahitya Akademi Award - Award for brave children in India"
+    "Dhyan Chand Award - Indian award for research",
+    "Dhyan Chand Award - Lifetime achievement in Indian sports",
+    "Dhyan Chand Award - Highest literary award of India",
+    "Dhyan Chand Award - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
-   "answer": 0,
-   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0989",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "id": "gk-misc-p06-0977",
+   "question": "Which of the following books was written by Paramahansa Yogananda?",
    "options": [
-    "The Origin of Species by Means of Natural Selection",
-    "Ignited Minds",
-    "My Experiments with Truth",
-    "Gitanjali (Song Offerings)"
+    "Pride and Prejudice",
+    "Autobiography of a Yogi",
+    "Oliver Twist",
+    "The God of Small Things"
    ],
    "answer": 1,
-   "explanation": "Ignited Minds was written by A. P. J. Abdul Kalam.",
+   "explanation": "Autobiography of a Yogi was written by Paramahansa Yogananda.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0990",
+   "id": "gk-misc-p06-0978",
    "question": "Which of the following pairs of achievement and person is correctly matched?",
    "options": [
     "First person to reach the South Pole - Edmund Hillary",
-    "First person to reach the South Pole - Athens",
-    "First person to reach the South Pole - Roald Amundsen",
-    "First person to reach the South Pole - Uruguay"
+    "First person to reach the South Pole - Abhinav Bindra",
+    "First person to reach the South Pole - Valentina Tereshkova",
+    "First person to reach the South Pole - Roald Amundsen"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Only First person to reach the South Pole - Roald Amundsen is correctly matched.",
    "topic": "First in the World",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0991",
+   "id": "gk-misc-p06-0979",
    "question": "Which Indian city is called the Pink City?",
    "options": [
-    "Antarctic Desert",
-    "Bengaluru",
+    "Nile",
+    "Punjab",
     "Jaipur",
-    "Lake Superior"
+    "Tamil Nadu"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -14884,103 +14704,103 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0992",
-   "question": "Which gulf lies to the west of India?",
+   "id": "gk-misc-p06-0980",
+   "question": "Which is the highest peak of the Western Ghats?",
    "options": [
-    "Russia",
-    "Huang He",
-    "Belgium",
-    "Gulf of Kutch"
+    "Anamudi",
+    "Mumbai",
+    "Canada",
+    "Paris"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0993",
+   "id": "gk-misc-p06-0981",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which place receives the highest rainfall in the world - Mawsynram",
-    "Which place receives the highest rainfall in the world - From the sea to the land",
-    "Which place receives the highest rainfall in the world - Eye",
-    "Which place receives the highest rainfall in the world - Wind vane"
+    "Season of the south-west monsoon in India - June to September",
+    "Season of the south-west monsoon in India - Venus",
+    "Season of the south-west monsoon in India - Jupiter",
+    "Season of the south-west monsoon in India - Mawsynram"
    ],
    "answer": 0,
-   "explanation": "Only Which place receives the highest rainfall in the world - Mawsynram is correctly matched.",
+   "explanation": "Only Season of the south-west monsoon in India - June to September is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0994",
+   "id": "gk-misc-p06-0982",
    "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Gypsum - Jharkhand",
     "Kyanite - Jharkhand",
-    "Barytes - Andhra Pradesh",
+    "Rock phosphate - Rajasthan",
+    "Limestone - Odisha",
     "Bauxite - Odisha"
    ],
-   "answer": 0,
-   "explanation": "The pair Gypsum - Jharkhand is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Limestone - Odisha is not correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0995",
+   "id": "gk-misc-p06-0983",
    "question": "Which revolution is associated with oilseeds production?",
    "options": [
-    "Reserve Bank of India",
-    "Bank of India",
     "Yellow Revolution",
-    "Union Budget"
+    "Six",
+    "Central Board of Indirect Taxes and Customs",
+    "DICGC"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0996",
+   "id": "gk-misc-p06-0984",
    "question": "Choose the word most similar in meaning to Diffident.",
    "options": [
-    "Vary",
-    "Shy",
-    "Opinionated",
-    "Frivolity"
+    "Respected",
+    "Inborn",
+    "Flood",
+    "Shy"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Diffident means Shy.",
    "topic": "Synonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0997",
+   "id": "gk-misc-p06-0985",
    "question": "Choose the word most opposite in meaning to Laconic.",
    "options": [
-    "Rare",
-    "Confident",
+    "Fine",
     "Verbose",
-    "Modern"
+    "Luxurious",
+    "Birth"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The opposite of Laconic is Verbose.",
    "topic": "Antonyms",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0998",
+   "id": "gk-misc-p06-0986",
    "question": "What is the meaning of the idiom 'A dark horse'?",
    "options": [
-    "A narrow escape",
-    "Absence without permission",
+    "Become known",
+    "To lament what cannot be undone",
     "An unexpected winner",
-    "Repeat the same point"
+    "By fair or unfair means"
    ],
    "answer": 2,
    "explanation": "'A dark horse' means An unexpected winner.",
@@ -14989,33 +14809,213 @@
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-0999",
+   "id": "gk-misc-p06-0987",
    "question": "Choose the one word substitute for: Government by one person with absolute power",
    "options": [
-    "Infallible",
     "Autocracy",
-    "Illiterate",
-    "Inaudible"
+    "Ornithologist",
+    "Garrulous",
+    "Geologist"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Government by one person with absolute power — Autocracy.",
    "topic": "One Word Substitution",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "gk-misc-p06-1000",
+   "id": "gk-misc-p06-0988",
    "question": "Which of the following words is spelt correctly?",
    "options": [
-    "Literature",
-    "Separately",
-    "Gauge",
+    "Litereture",
+    "Separetly",
+    "Guage",
     "Dependent"
    ],
    "answer": 3,
    "explanation": "The correct spelling is Dependent.",
    "topic": "Spellings",
    "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0989",
+   "question": "Which of the following is the plural form of Bench?",
+   "options": [
+    "Geese",
+    "Benches",
+    "Knives",
+    "Babies"
+   ],
+   "answer": 1,
+   "explanation": "The plural of Bench is Benches.",
+   "topic": "Plurals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0990",
+   "question": "The masculine form of Authoress is which of the following?",
+   "options": [
+    "Author",
+    "Nephew",
+    "Stepfather",
+    "Manager"
+   ],
+   "answer": 0,
+   "explanation": "Authoress is the feminine of Author.",
+   "topic": "Genders",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0991",
+   "question": "What is the superlative degree of Short?",
+   "options": [
+    "Most courageous",
+    "Most difficult",
+    "Most",
+    "Shortest"
+   ],
+   "answer": 3,
+   "explanation": "Short — Shorter — Shortest.",
+   "topic": "Degrees of Comparison",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0992",
+   "question": "Which of the following pairs is correctly matched?",
+   "options": [
+    "He died ____ malaria. - with",
+    "He died ____ malaria. - for",
+    "He died ____ malaria. - of",
+    "He died ____ malaria. - to"
+   ],
+   "answer": 2,
+   "explanation": "Only He died ____ malaria. - of is correctly matched.",
+   "topic": "Prepositions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0993",
+   "question": "Which programme aims to provide electricity to all households?",
+   "options": [
+    "Saubhagya Yojana",
+    "Vande Bharat Express",
+    "Cyclone Amphan",
+    "Sachin Tendulkar"
+   ],
+   "answer": 0,
+   "explanation": "Recent events and schemes.",
+   "topic": "Current Affairs",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0994",
+   "question": "Which scheme is described as: Credit facility for farmers?",
+   "options": [
+    "Jal Jeevan Mission",
+    "Kisan Credit Card",
+    "Pradhan Mantri Kisan Samman Nidhi",
+    "Pradhan Mantri Ujjwala Yojana"
+   ],
+   "answer": 1,
+   "explanation": "Credit facility for farmers describes Kisan Credit Card.",
+   "topic": "Schemes and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0995",
+   "question": "Which mission is described as: Cloud computing initiative of the government?",
+   "options": [
+    "HRIDAY",
+    "MeghRaj",
+    "NavIC",
+    "National Digital Library"
+   ],
+   "answer": 1,
+   "explanation": "Cloud computing initiative of the government describes MeghRaj.",
+   "topic": "Missions and Programmes",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0996",
+   "question": "SQL is best described as which of the following?",
+   "options": [
+    "Language used to query databases",
+    "Program that converts assembly language to machine code",
+    "Using more than one processor at a time",
+    "Software used to view web pages"
+   ],
+   "answer": 0,
+   "explanation": "SQL — Language used to query databases.",
+   "topic": "Computer Fundamentals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0997",
+   "question": "Which of the following pairs is NOT correctly matched?",
+   "options": [
+    "Ctrl + N - Open a new window or document",
+    "Ctrl + O - Open an existing file",
+    "Alt + Tab - Switch between open windows",
+    "PrtScr - Show or hide the desktop"
+   ],
+   "answer": 3,
+   "explanation": "The pair PrtScr - Show or hide the desktop is not correctly matched.",
+   "topic": "Computer Shortcuts",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0998",
+   "question": "Which of the following pairs of extension and file type is NOT correctly matched?",
+   "options": [
+    ".txt - Compressed image file",
+    ".js - JavaScript file",
+    ".csv - Comma separated values file",
+    ".pdf - Portable Document Format file"
+   ],
+   "answer": 0,
+   "explanation": "The pair .txt - Compressed image file is not correctly matched.",
+   "topic": "File Extensions",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-0999",
+   "question": "What is the full form of WIPO?",
+   "options": [
+    "National Cadet Corps",
+    "World Intellectual Property Organization",
+    "International Court of Justice",
+    "Small Industries Development Bank of India"
+   ],
+   "answer": 1,
+   "explanation": "WIPO stands for World Intellectual Property Organization.",
+   "topic": "Abbreviations",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "gk-misc-p06-1000",
+   "question": "Which of the following pairs of agreement and purpose is NOT correctly matched?",
+   "options": [
+    "Basel Convention - Control of transboundary movement of hazardous waste",
+    "UN Decade on Ecosystem Restoration - Disaster risk reduction",
+    "Minamata Convention - Control of mercury emissions",
+    "Sustainable Development Goals - Seventeen goals for people and planet by 2030"
+   ],
+   "answer": 1,
+   "explanation": "The pair UN Decade on Ecosystem Restoration - Disaster risk reduction is not correctly matched.",
+   "topic": "Environmental Agreements",
+   "level": 3,
    "source": "generated"
   }
  ]

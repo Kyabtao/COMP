@@ -537,7 +537,7 @@ const SUBJECT_TABLE_SPECS = [
     topic: "General Science — Atmospheric & Earth Science",
     rows: geography.CLIMATE,
     forms: [
-      { q: "In atmospheric and earth science: {0}?", a: 1, exp: "{0} — {1}." }
+      { q: "In atmospheric and earth science, which answer matches: '{0}'?", a: 1, exp: "{0} — {1}." }
     ]
   },
   /* ---- SCIENCE: ENVIRONMENTAL STUDIES ---- */
@@ -667,7 +667,7 @@ const SUBJECT_TABLE_SPECS = [
     topic: "Indian Polity — Constitutional Governance & Facts",
     rows: polity.CONSTITUTION_FACTS,
     forms: [
-      { q: "In Indian Constitutional Polity: {0}?", a: 1, exp: "{0} — {1}." }
+      { q: "In Indian Constitutional Polity, which answer matches: '{0}'?", a: 1, exp: "{0} — {1}." }
     ]
   },
   {

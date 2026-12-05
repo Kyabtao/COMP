@@ -318,12 +318,12 @@
    "id": "geography-00021",
    "question": "What is the capital of Andhra Pradesh?",
    "options": [
-    "Raipur",
-    "Amaravati",
+    "Jaipur",
+    "Shimla",
     "Lucknow",
-    "Shimla"
+    "Amaravati"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Andhra Pradesh is Amaravati.",
    "topic": "States and Capitals",
    "level": 1,
@@ -334,11 +334,11 @@
    "question": "The river Jhelum originates from which of the following?",
    "options": [
     "Gangotri Glacier",
-    "Verinag",
-    "Talakaveri",
-    "Baralacha La"
+    "Kudali",
+    "Pilibhit",
+    "Verinag"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Jhelum originates from Verinag.",
    "topic": "Rivers of India",
    "level": 3,
@@ -349,11 +349,11 @@
    "question": "Mettur Dam is built on which river?",
    "options": [
     "Narmada",
-    "Kaveri",
     "Mahanadi",
-    "Barakar"
+    "Koyna",
+    "Kaveri"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mettur Dam is built on the Kaveri.",
    "topic": "Dams of India",
    "level": 2,
@@ -363,9 +363,9 @@
    "id": "geography-00024",
    "question": "Khardung La pass is located in which state or union territory?",
    "options": [
+    "Sikkim",
     "Himachal Pradesh",
-    "Tamil Nadu",
-    "Jammu and Kashmir",
+    "Andhra Pradesh",
     "Ladakh"
    ],
    "answer": 3,
@@ -391,14 +391,14 @@
   },
   {
    "id": "geography-00026",
-   "question": "Which country is known as the Playground of Europe?",
+   "question": "Which mountain range runs along the western coast of South America?",
    "options": [
-    "Bay of Bengal",
-    "Egypt",
-    "Vatican City",
-    "Switzerland"
+    "Andes",
+    "Pacific Ocean",
+    "Gobi Desert",
+    "Loktak Lake"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -406,14 +406,14 @@
   },
   {
    "id": "geography-00027",
-   "question": "Which planet is known as the Morning Star?",
+   "question": "In geography and Earth science, which answer matches: Which planet is known as the Morning Star?",
    "options": [
-    "Jupiter",
-    "Oxygen",
     "Venus",
-    "Monsoon"
+    "Saturn",
+    "Troposphere",
+    "Mawsynram"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which planet is known as the Morning Star — Venus.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -423,9 +423,9 @@
    "id": "geography-00028",
    "question": "Which soil is described as: Found in hilly and forest regions?",
    "options": [
-    "Desert soil",
     "Alluvial soil",
     "Laterite soil",
+    "Red soil",
     "Mountain soil"
    ],
    "answer": 3,
@@ -438,12 +438,12 @@
    "id": "geography-00029",
    "question": "Which Indian state is a major producer of Gold?",
    "options": [
+    "Maharashtra",
     "Odisha",
-    "Karnataka",
-    "Assam",
-    "Andhra Pradesh"
+    "Madhya Pradesh",
+    "Karnataka"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Gold is produced in large quantities in Karnataka.",
    "topic": "Minerals and States",
    "level": 3,
@@ -453,12 +453,12 @@
    "id": "geography-00030",
    "question": "What is the capital of Haryana?",
    "options": [
-    "Aizawl",
-    "Shillong",
     "Chandigarh",
-    "Thiruvananthapuram"
+    "Aizawl",
+    "Shimla",
+    "Mumbai"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Haryana is Chandigarh.",
    "topic": "States and Capitals",
    "level": 1,
@@ -468,10 +468,10 @@
    "id": "geography-00031",
    "question": "The river Ghaghara originates from which of the following?",
    "options": [
-    "Janapav Hill",
-    "Vindhya Range",
+    "Yamunotri Glacier",
+    "Bokhar Chu",
     "Mapchachungo",
-    "Sihawa"
+    "Multai"
    ],
    "answer": 2,
    "explanation": "Ghaghara originates from Mapchachungo.",
@@ -483,12 +483,12 @@
    "id": "geography-00032",
    "question": "Koyna Dam is built on which river?",
    "options": [
-    "Periyar",
-    "Koyna",
-    "Narmada",
-    "Krishna"
+    "Damodar",
+    "Krishna",
+    "Bhavani",
+    "Koyna"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Koyna Dam is built on the Koyna.",
    "topic": "Dams of India",
    "level": 2,
@@ -498,12 +498,12 @@
    "id": "geography-00033",
    "question": "Bhor Ghat pass is located in which state or union territory?",
    "options": [
-    "Rajasthan",
+    "Tamil Nadu",
+    "Arunachal Pradesh",
     "Maharashtra",
-    "Jammu and Kashmir",
-    "Ladakh"
+    "Sikkim"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Bhor Ghat is located in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -526,14 +526,14 @@
   },
   {
    "id": "geography-00035",
-   "question": "Which canal is in Egypt?",
+   "question": "Where is the Red Fort located?",
    "options": [
-    "Kerala",
-    "Indira Point",
-    "Suez Canal",
-    "Chhattisgarh"
+    "Sambhar Lake",
+    "Delhi",
+    "Roopkund Lake",
+    "Hyderabad"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -541,12 +541,12 @@
   },
   {
    "id": "geography-00036",
-   "question": "Which coast of India receives winter rainfall from the north-east monsoon?",
+   "question": "In geography and Earth science, which answer matches: Which coast of India receives winter rainfall from the north-east monsoon?",
    "options": [
     "Coromandel Coast",
-    "Ionosphere",
-    "Monsoon",
-    "Saturn"
+    "Hygrometer",
+    "About 21 per cent",
+    "June to September"
    ],
    "answer": 0,
    "explanation": "Which coast of India receives winter rainfall from the north-east monsoon — Coromandel Coast.",
@@ -558,12 +558,12 @@
    "id": "geography-00037",
    "question": "Which soil is described as: Most fertile soil, found in the northern plains?",
    "options": [
-    "Black soil",
-    "Alluvial soil",
+    "Red soil",
+    "Mountain soil",
     "Saline soil",
-    "Red soil"
+    "Alluvial soil"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Alluvial soil — Most fertile soil, found in the northern plains.",
    "topic": "Soils of India",
    "level": 3,
@@ -573,12 +573,12 @@
    "id": "geography-00038",
    "question": "Which Indian state is a major producer of Limestone?",
    "options": [
-    "Odisha",
     "Madhya Pradesh",
-    "Rajasthan",
-    "Maharashtra"
+    "Maharashtra",
+    "Jharkhand",
+    "Andhra Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Limestone is produced in large quantities in Madhya Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
@@ -588,12 +588,12 @@
    "id": "geography-00039",
    "question": "What is the capital of Kerala?",
    "options": [
-    "Amaravati",
     "Thiruvananthapuram",
-    "Aizawl",
-    "Bhopal"
+    "Chennai",
+    "Chandigarh",
+    "Hyderabad"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Kerala is Thiruvananthapuram.",
    "topic": "States and Capitals",
    "level": 1,
@@ -603,12 +603,12 @@
    "id": "geography-00040",
    "question": "The river Ravi originates from which of the following?",
    "options": [
-    "Pilibhit",
-    "Gangotri Glacier",
-    "Satopanth Glacier",
-    "Chamba"
+    "Janapav Hill",
+    "Beas Kund",
+    "Chamba",
+    "Pilibhit"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Ravi originates from Chamba.",
    "topic": "Rivers of India",
    "level": 3,
@@ -618,12 +618,12 @@
    "id": "geography-00041",
    "question": "Rihand Dam is built on which river?",
    "options": [
-    "Godavari",
-    "Chenab",
     "Rihand",
-    "Bhavani"
+    "Narmada",
+    "Krishna",
+    "Chenab"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Rihand Dam is built on the Rihand.",
    "topic": "Dams of India",
    "level": 2,
@@ -633,12 +633,12 @@
    "id": "geography-00042",
    "question": "Palakkad Gap pass is located in which state or union territory?",
    "options": [
-    "Maharashtra",
-    "Kerala",
-    "Ladakh",
-    "Sikkim"
+    "Jammu and Kashmir",
+    "Uttarakhand",
+    "Sikkim",
+    "Kerala"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Palakkad Gap is located in Kerala.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -648,12 +648,12 @@
    "id": "geography-00043",
    "question": "Which is the longest river in the world?",
    "options": [
-    "Volga",
+    "Kanchenjunga",
+    "Venice",
     "Nile",
-    "Palk Strait",
-    "Chilika Lake"
+    "Palk Strait"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -661,14 +661,14 @@
   },
   {
    "id": "geography-00044",
-   "question": "Which country is the largest producer of jute?",
+   "question": "Which city is known as the City of Lights?",
    "options": [
-    "France",
-    "Canada",
-    "Bengaluru",
-    "India"
+    "Paris",
+    "Narmada",
+    "Antarctica",
+    "Latitude"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -676,12 +676,12 @@
   },
   {
    "id": "geography-00045",
-   "question": "Which cyclone season occurs in the Bay of Bengal?",
+   "question": "In geography and Earth science, which answer matches: Which cyclone season occurs in the Bay of Bengal?",
    "options": [
-    "Eye",
+    "Geology",
     "October to December",
-    "Seismograph",
-    "Hygrometer"
+    "Jupiter",
+    "Venus"
    ],
    "answer": 1,
    "explanation": "Which cyclone season occurs in the Bay of Bengal — October to December.",
@@ -693,12 +693,12 @@
    "id": "geography-00046",
    "question": "Which soil is described as: Contains excess salt, found in dry coastal areas?",
    "options": [
-    "Desert soil",
-    "Peaty soil",
+    "Saline soil",
     "Red soil",
-    "Saline soil"
+    "Peaty soil",
+    "Alluvial soil"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Saline soil — Contains excess salt, found in dry coastal areas.",
    "topic": "Soils of India",
    "level": 3,
@@ -706,27 +706,42 @@
   },
   {
    "id": "geography-00047",
+   "question": "Which Indian state is a major producer of Mica?",
+   "options": [
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Maharashtra",
+    "Andhra Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Mica is produced in large quantities in Andhra Pradesh.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00048",
    "question": "What is the capital of Nagaland?",
    "options": [
+    "Thiruvananthapuram",
+    "Raipur",
     "Kohima",
-    "Ranchi",
-    "Gandhinagar",
-    "Hyderabad"
+    "Panaji"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Nagaland is Kohima.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00048",
+   "id": "geography-00049",
    "question": "The river Beas originates from which of the following?",
    "options": [
-    "Chamba",
-    "Sivagiri Hills",
+    "Mapchachungo",
+    "Bhimashankar",
     "Beas Kund",
-    "Yamunotri Glacier"
+    "Multai"
    ],
    "answer": 2,
    "explanation": "Beas originates from Beas Kund.",
@@ -735,13 +750,13 @@
    "source": "generated"
   },
   {
-   "id": "geography-00049",
+   "id": "geography-00050",
    "question": "Srisailam Dam is built on which river?",
    "options": [
-    "Chenab",
+    "Damodar",
     "Krishna",
-    "Sutlej",
-    "Rihand"
+    "Chenab",
+    "Barakar"
    ],
    "answer": 1,
    "explanation": "Srisailam Dam is built on the Krishna.",
@@ -750,103 +765,103 @@
    "source": "generated"
   },
   {
-   "id": "geography-00050",
+   "id": "geography-00051",
    "question": "Chang La pass is located in which state or union territory?",
    "options": [
+    "Tamil Nadu",
     "Ladakh",
-    "Maharashtra",
-    "Himachal Pradesh",
-    "Uttarakhand"
+    "Sikkim",
+    "Jammu and Kashmir"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Chang La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00051",
+   "id": "geography-00052",
    "question": "Which is the longest river in Asia?",
    "options": [
     "Australia",
-    "Yangtze",
-    "Switzerland",
-    "New York"
+    "Strait of Malacca",
+    "Surat",
+    "Yangtze"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00052",
-   "question": "Which lake is located in the Thar Desert of Rajasthan?",
+   "id": "geography-00053",
+   "question": "Which river is called the Sorrow of Bihar?",
    "options": [
-    "Bhopal",
-    "Palk Strait",
-    "Punjab",
-    "Sambhar Lake"
+    "Kosi",
+    "India",
+    "Eleven",
+    "Chile"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00053",
-   "question": "Which instrument measures rainfall?",
+   "id": "geography-00054",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures rainfall?",
    "options": [
-    "Wind vane",
-    "Rain gauge",
-    "Magma",
-    "Nitrogen"
+    "Mars",
+    "Jupiter",
+    "Focus",
+    "Rain gauge"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Which instrument measures rainfall — Rain gauge.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00054",
+   "id": "geography-00055",
    "question": "Which soil is described as: Formed from crystalline rocks, rich in iron?",
    "options": [
-    "Black soil",
-    "Red soil",
+    "Mountain soil",
     "Alluvial soil",
-    "Mountain soil"
+    "Laterite soil",
+    "Red soil"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Red soil — Formed from crystalline rocks, rich in iron.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00055",
+   "id": "geography-00056",
    "question": "Which Indian state is a major producer of Sillimanite?",
    "options": [
     "Odisha",
-    "Maharashtra",
-    "Jharkhand",
-    "Andhra Pradesh"
+    "Andhra Pradesh",
+    "Madhya Pradesh",
+    "Maharashtra"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Sillimanite is produced in large quantities in Maharashtra.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00056",
+   "id": "geography-00057",
    "question": "What is the capital of Tripura?",
    "options": [
-    "Raipur",
-    "Shimla",
+    "Itanagar",
+    "Hyderabad",
     "Agartala",
-    "Patna"
+    "Raipur"
    ],
    "answer": 2,
    "explanation": "The capital of Tripura is Agartala.",
@@ -855,27 +870,27 @@
    "source": "generated"
   },
   {
-   "id": "geography-00057",
+   "id": "geography-00058",
    "question": "The river Godavari originates from which of the following?",
    "options": [
-    "Varusanadu Hills",
     "Janapav Hill",
     "Trimbakeshwar",
-    "Sihawa"
+    "Pilibhit",
+    "Vindhya Range"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Godavari originates from Trimbakeshwar.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00058",
+   "id": "geography-00059",
    "question": "Tehri Dam is built on which river?",
    "options": [
+    "Bhavani",
     "Chenab",
-    "Ganga",
-    "Rihand",
+    "Periyar",
     "Bhagirathi"
    ],
    "answer": 3,
@@ -885,28 +900,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00059",
+   "id": "geography-00060",
    "question": "Pir Panjal Pass pass is located in which state or union territory?",
    "options": [
-    "Uttarakhand",
-    "Andhra Pradesh",
-    "Ladakh",
-    "Jammu and Kashmir"
+    "Jammu and Kashmir",
+    "Maharashtra",
+    "Sikkim",
+    "Andhra Pradesh"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Pir Panjal Pass is located in Jammu and Kashmir.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00060",
+   "id": "geography-00061",
    "question": "Which is the southernmost state of India",
    "options": [
     "Tamil Nadu",
-    "South China Sea",
-    "Surat",
-    "Bengaluru"
+    "Udaipur",
+    "Russia",
+    "Vatican City"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -915,28 +930,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00061",
-   "question": "Where is the Nalanda university ruins located?",
+   "id": "geography-00062",
+   "question": "Where is the Eiffel Tower located?",
    "options": [
-    "Sabarmati",
-    "Jog Falls",
-    "Bihar",
-    "Rajasthan"
+    "Madhya Pradesh",
+    "Paris",
+    "Prime Meridian",
+    "Brazil"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00062",
-   "question": "Which planet is known as the Red Planet?",
+   "id": "geography-00063",
+   "question": "In geography and Earth science, which answer matches: Which planet is known as the Red Planet?",
    "options": [
-    "Aluminium",
-    "Monsoon",
+    "Coromandel Coast",
+    "Wind vane",
     "Mars",
-    "Jaisalmer"
+    "Andhi"
    ],
    "answer": 2,
    "explanation": "Which planet is known as the Red Planet — Mars.",
@@ -945,27 +960,27 @@
    "source": "generated"
   },
   {
-   "id": "geography-00063",
+   "id": "geography-00064",
    "question": "Which soil is described as: Sandy soil of arid regions?",
    "options": [
-    "Desert soil",
-    "Laterite soil",
+    "Red soil",
     "Peaty soil",
-    "Saline soil"
+    "Desert soil",
+    "Mountain soil"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Desert soil — Sandy soil of arid regions.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00064",
+   "id": "geography-00065",
    "question": "Which Indian state is a major producer of Copper?",
    "options": [
     "Odisha",
-    "Madhya Pradesh",
-    "Andhra Pradesh",
+    "Maharashtra",
+    "Karnataka",
     "Rajasthan"
    ],
    "answer": 3,
@@ -975,43 +990,43 @@
    "source": "generated"
   },
   {
-   "id": "geography-00065",
+   "id": "geography-00066",
    "question": "What is the capital of Madhya Pradesh?",
    "options": [
-    "Aizawl",
-    "Dispur",
-    "Bhopal",
-    "Agartala"
+    "Bhubaneswar",
+    "Itanagar",
+    "Chandigarh",
+    "Bhopal"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The capital of Madhya Pradesh is Bhopal.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00066",
+   "id": "geography-00067",
    "question": "The river Tapti originates from which of the following?",
    "options": [
-    "Multai",
-    "Pilibhit",
-    "Satopanth Glacier",
-    "Trimbakeshwar"
+    "Chota Nagpur Plateau",
+    "Bhimashankar",
+    "Amarkantak",
+    "Multai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Tapti originates from Multai.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00067",
+   "id": "geography-00068",
    "question": "Omkareshwar Dam is built on which river?",
    "options": [
     "Narmada",
-    "Sutlej",
-    "Koyna",
-    "Krishna"
+    "Ganga",
+    "Kaveri",
+    "Chenab"
    ],
    "answer": 0,
    "explanation": "Omkareshwar Dam is built on the Narmada.",
@@ -1020,13 +1035,13 @@
    "source": "generated"
   },
   {
-   "id": "geography-00068",
+   "id": "geography-00069",
    "question": "Diphu Pass pass is located in which state or union territory?",
    "options": [
-    "Himachal Pradesh",
+    "Tamil Nadu",
     "Arunachal Pradesh",
     "Ladakh",
-    "Sikkim"
+    "Uttarakhand"
    ],
    "answer": 1,
    "explanation": "Diphu Pass is located in Arunachal Pradesh.",
@@ -1035,13 +1050,13 @@
    "source": "generated"
   },
   {
-   "id": "geography-00069",
+   "id": "geography-00070",
    "question": "Which is the smallest ocean?",
    "options": [
-    "Ethiopia",
+    "Australia",
     "Arctic Ocean",
-    "Sahara Desert",
-    "Anamudi"
+    "Dead Sea",
+    "Indonesia"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -1050,88 +1065,88 @@
    "source": "generated"
   },
   {
-   "id": "geography-00070",
-   "question": "Which is the largest freshwater lake in the world by area?",
+   "id": "geography-00071",
+   "question": "Which country is the largest producer of wind energy?",
    "options": [
-    "Lake Superior",
-    "Sahara Desert",
-    "Russia",
-    "Bengaluru"
+    "Kalahari Desert",
+    "Guru Shikhar",
+    "Godavari",
+    "China"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00071",
-   "question": "Which is the innermost layer of the Earth?",
+   "id": "geography-00072",
+   "question": "In geography and Earth science, which answer matches: Which is the innermost layer of the Earth?",
    "options": [
-    "From the sea to the land",
-    "Eye",
     "Core",
-    "Diamond"
+    "Mango showers",
+    "October to December",
+    "Focus"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which is the innermost layer of the Earth — Core.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00072",
+   "id": "geography-00073",
    "question": "Which soil is described as: Also called regur, ideal for cotton?",
    "options": [
+    "Mountain soil",
+    "Red soil",
     "Black soil",
-    "Laterite soil",
-    "Alluvial soil",
     "Saline soil"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Black soil — Also called regur, ideal for cotton.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00073",
+   "id": "geography-00074",
    "question": "Which Indian state is a major producer of Rock phosphate?",
    "options": [
+    "Madhya Pradesh",
     "Rajasthan",
     "Jharkhand",
-    "Madhya Pradesh",
-    "Maharashtra"
+    "Andhra Pradesh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rock phosphate is produced in large quantities in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00074",
+   "id": "geography-00075",
    "question": "What is the capital of Gujarat?",
    "options": [
+    "Imphal",
+    "Jaipur",
     "Gandhinagar",
-    "Mumbai",
-    "Chandigarh",
-    "Kolkata"
+    "Ranchi"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Gujarat is Gandhinagar.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00075",
+   "id": "geography-00076",
    "question": "The river Yamuna originates from which of the following?",
    "options": [
-    "Udaipur",
+    "Multai",
     "Yamunotri Glacier",
-    "Gangotri Glacier",
-    "Amarkantak"
+    "Vindhya Range",
+    "Ambutirtha"
    ],
    "answer": 1,
    "explanation": "Yamuna originates from Yamunotri Glacier.",
@@ -1140,12 +1155,12 @@
    "source": "generated"
   },
   {
-   "id": "geography-00076",
+   "id": "geography-00077",
    "question": "Indira Sagar Dam is built on which river?",
    "options": [
-    "Ganga",
+    "Krishna",
     "Narmada",
-    "Kaveri",
+    "Bhavani",
     "Sutlej"
    ],
    "answer": 1,
@@ -1155,28 +1170,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00077",
+   "id": "geography-00078",
    "question": "Rohtang Pass pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
     "Arunachal Pradesh",
-    "Himachal Pradesh",
-    "Jammu and Kashmir"
+    "Tamil Nadu",
+    "Ladakh",
+    "Himachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Rohtang Pass is located in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00078",
+   "id": "geography-00079",
    "question": "Which country is called the Sugar Bowl of the World?",
    "options": [
-    "Bengaluru",
-    "Mauna Loa",
+    "Lake Titicaca",
+    "Asia",
     "Cuba",
-    "Seven"
+    "Bhutan"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -1185,43 +1200,43 @@
    "source": "generated"
   },
   {
-   "id": "geography-00079",
-   "question": "Which is the longest river in Europe?",
+   "id": "geography-00080",
+   "question": "Which is the highest peak of the Eastern Ghats?",
    "options": [
-    "Mizoram",
-    "Vatican City",
-    "Sahara Desert",
-    "Volga"
+    "Arma Konda",
+    "Narmada",
+    "France",
+    "India"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00080",
-   "question": "Which instrument measures atmospheric pressure?",
+   "id": "geography-00081",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures atmospheric pressure?",
    "options": [
+    "Nitrogen",
     "Barometer",
-    "Lava",
-    "Wind vane",
-    "Ionosphere"
+    "Jupiter",
+    "Tropical monsoon climate"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Which instrument measures atmospheric pressure — Barometer.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00081",
+   "id": "geography-00082",
    "question": "Which soil is described as: Formed by leaching in high rainfall areas?",
    "options": [
-    "Black soil",
-    "Peaty soil",
+    "Saline soil",
+    "Alluvial soil",
     "Laterite soil",
-    "Alluvial soil"
+    "Black soil"
    ],
    "answer": 2,
    "explanation": "Laterite soil — Formed by leaching in high rainfall areas.",
@@ -1230,28 +1245,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00082",
+   "id": "geography-00083",
    "question": "Which Indian state is a major producer of Lead and zinc?",
    "options": [
-    "Madhya Pradesh",
+    "Maharashtra",
+    "Assam",
     "Rajasthan",
-    "Karnataka",
-    "Jharkhand"
+    "Karnataka"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Lead and zinc is produced in large quantities in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00083",
+   "id": "geography-00084",
    "question": "What is the capital of Jharkhand?",
    "options": [
     "Ranchi",
-    "Agartala",
-    "Dehradun",
-    "Itanagar"
+    "Bhubaneswar",
+    "Bhopal",
+    "Mumbai"
    ],
    "answer": 0,
    "explanation": "The capital of Jharkhand is Ranchi.",
@@ -1260,103 +1275,103 @@
    "source": "generated"
   },
   {
-   "id": "geography-00084",
+   "id": "geography-00085",
    "question": "The river Damodar originates from which of the following?",
    "options": [
-    "Mapchachungo",
-    "Satopanth Glacier",
-    "Chota Nagpur Plateau",
-    "Gangotri Glacier"
+    "Nandi Hills",
+    "Talakaveri",
+    "Sivagiri Hills",
+    "Chota Nagpur Plateau"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Damodar originates from Chota Nagpur Plateau.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00085",
+   "id": "geography-00086",
    "question": "Maithon Dam is built on which river?",
    "options": [
-    "Ganga",
+    "Chenab",
+    "Krishna",
     "Barakar",
-    "Periyar",
-    "Sutlej"
+    "Mahanadi"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Maithon Dam is built on the Barakar.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00086",
+   "id": "geography-00087",
    "question": "Fotu La pass is located in which state or union territory?",
    "options": [
-    "Rajasthan",
-    "Jammu and Kashmir",
-    "Maharashtra",
-    "Ladakh"
+    "Tamil Nadu",
+    "Ladakh",
+    "Uttarakhand",
+    "Himachal Pradesh"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Fotu La is located in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00087",
+   "id": "geography-00088",
    "question": "Which is the highest peak in the Western Ghats?",
    "options": [
-    "Anamudi",
-    "Canada",
-    "Kunchikal Falls",
-    "Caspian Sea"
+    "Bay of Bengal",
+    "Venice",
+    "Mount Everest",
+    "Anamudi"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00088",
-   "question": "Which strait separates Australia from Papua New Guinea?",
+   "id": "geography-00089",
+   "question": "Which is the largest country in Asia by population?",
    "options": [
-    "Nile",
-    "Uttar Pradesh",
-    "Visakhapatnam Port",
-    "Torres Strait"
+    "India",
+    "Latitude",
+    "France",
+    "Kazakhstan"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00089",
-   "question": "Which instrument measures humidity?",
+   "id": "geography-00090",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures humidity?",
    "options": [
-    "Coromandel Coast",
-    "Hygrometer",
-    "Mango showers",
-    "Richter scale"
+    "June to September",
+    "Mawsynram",
+    "Richter scale",
+    "Hygrometer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Which instrument measures humidity — Hygrometer.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00090",
+   "id": "geography-00091",
    "question": "Which soil is described as: Formed in waterlogged areas with organic matter?",
    "options": [
     "Laterite soil",
     "Desert soil",
     "Peaty soil",
-    "Saline soil"
+    "Red soil"
    ],
    "answer": 2,
    "explanation": "Peaty soil — Formed in waterlogged areas with organic matter.",
@@ -1365,12 +1380,12 @@
    "source": "generated"
   },
   {
-   "id": "geography-00091",
+   "id": "geography-00092",
    "question": "Which Indian state is a major producer of Petroleum?",
    "options": [
-    "Madhya Pradesh",
-    "Assam",
     "Odisha",
+    "Assam",
+    "Rajasthan",
     "Jharkhand"
    ],
    "answer": 1,
@@ -1380,28 +1395,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00092",
+   "id": "geography-00093",
    "question": "What is the capital of Assam?",
    "options": [
+    "Patna",
+    "Itanagar",
     "Dispur",
-    "Imphal",
-    "Raipur",
-    "Gangtok"
+    "Chennai"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Assam is Dispur.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00093",
+   "id": "geography-00094",
    "question": "The river Periyar originates from which of the following?",
    "options": [
-    "Bhimashankar",
+    "Bokhar Chu",
     "Sivagiri Hills",
-    "Amarkantak",
-    "Nepal Himalayas"
+    "Multai",
+    "Janapav Hill"
    ],
    "answer": 1,
    "explanation": "Periyar originates from Sivagiri Hills.",
@@ -1410,43 +1425,43 @@
    "source": "generated"
   },
   {
-   "id": "geography-00094",
+   "id": "geography-00095",
    "question": "Hirakud Dam is built on which river?",
    "options": [
-    "Barakar",
-    "Narmada",
-    "Periyar",
-    "Mahanadi"
+    "Sutlej",
+    "Krishna",
+    "Mahanadi",
+    "Narmada"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Hirakud Dam is built on the Mahanadi.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00095",
+   "id": "geography-00096",
    "question": "Banihal Pass pass is located in which state or union territory?",
    "options": [
-    "Jammu and Kashmir",
-    "Sikkim",
     "Ladakh",
-    "Himachal Pradesh"
+    "Uttarakhand",
+    "Kerala",
+    "Jammu and Kashmir"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Banihal Pass is located in Jammu and Kashmir.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00096",
+   "id": "geography-00097",
    "question": "Which is the easternmost state of India?",
    "options": [
-    "Gujarat",
-    "Arunachal Pradesh",
     "Canada",
-    "Amazon Rainforest"
+    "Arunachal Pradesh",
+    "Bengaluru",
+    "Gulf of Mexico"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -1455,41 +1470,176 @@
    "source": "generated"
   },
   {
-   "id": "geography-00097",
-   "question": "Where is the Golden Temple located?",
+   "id": "geography-00098",
+   "question": "Which Indian city is called the Deccan Queen?",
    "options": [
-    "China",
-    "Baku",
-    "Punjab",
-    "Amritsar"
+    "Pune",
+    "Kanchenjunga",
+    "Peru",
+    "Chicago"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00098",
-   "question": "Which planet is called the Earth's twin?",
+   "id": "geography-00099",
+   "question": "In geography and Earth science, which answer matches: Which planet is called the Earth's twin?",
    "options": [
+    "Outer core",
+    "Mawsynram",
     "Venus",
-    "October to December",
-    "Eight",
-    "Jupiter"
+    "Epicentre"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which planet is called the Earth's twin — Venus.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00099",
+   "id": "geography-00100",
+   "question": "Which of the following is true about Black soil?",
+   "options": [
+    "Found in hilly and forest regions",
+    "Also called regur, ideal for cotton",
+    "Most fertile soil, found in the northern plains",
+    "Formed in waterlogged areas with organic matter"
+   ],
+   "answer": 1,
+   "explanation": "Black soil: Also called regur, ideal for cotton.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00101",
+   "question": "Which Indian state is a major producer of Iron ore?",
+   "options": [
+    "Jharkhand",
+    "Assam",
+    "Rajasthan",
+    "Odisha"
+   ],
+   "answer": 3,
+   "explanation": "Iron ore is produced in large quantities in Odisha.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00102",
+   "question": "What is the capital of Arunachal Pradesh?",
+   "options": [
+    "Bhopal",
+    "Dispur",
+    "Itanagar",
+    "Agartala"
+   ],
+   "answer": 2,
+   "explanation": "The capital of Arunachal Pradesh is Itanagar.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00103",
+   "question": "The river Alaknanda originates from which of the following?",
+   "options": [
+    "Amarkantak",
+    "Verinag",
+    "Satopanth Glacier",
+    "Vindhya Range"
+   ],
+   "answer": 2,
+   "explanation": "Alaknanda originates from Satopanth Glacier.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00104",
+   "question": "Bhavani Sagar Dam is built on which river?",
+   "options": [
+    "Koyna",
+    "Bhavani",
+    "Ganga",
+    "Chenab"
+   ],
+   "answer": 1,
+   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00105",
+   "question": "Zoji La pass is located in which state or union territory?",
+   "options": [
+    "Ladakh",
+    "Sikkim",
+    "Jammu and Kashmir",
+    "Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Zoji La is located in Ladakh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00106",
+   "question": "Which is the largest delta in India?",
+   "options": [
+    "Chilika Lake",
+    "Sundarbans",
+    "Volga",
+    "Equator"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00107",
+   "question": "Which country has the largest number of volcanoes?",
+   "options": [
+    "Brazil",
+    "Indonesia",
+    "Bengaluru",
+    "Marina Beach"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00108",
+   "question": "In geography and Earth science, which answer matches: What is the study of the structure of the Earth called?",
+   "options": [
+    "Focus",
+    "Geology",
+    "Troposphere",
+    "Ionosphere"
+   ],
+   "answer": 1,
+   "explanation": "What is the study of the structure of the Earth called — Geology.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00109",
    "question": "Which of the following is true about Peaty soil?",
    "options": [
     "Formed in waterlogged areas with organic matter",
-    "Contains excess salt, found in dry coastal areas",
+    "Formed by leaching in high rainfall areas",
     "Most fertile soil, found in the northern plains",
     "Also called regur, ideal for cotton"
    ],
@@ -1500,207 +1650,72 @@
    "source": "generated"
   },
   {
-   "id": "geography-00100",
-   "question": "Which Indian state is a major producer of Iron ore?",
-   "options": [
-    "Assam",
-    "Rajasthan",
-    "Karnataka",
-    "Odisha"
-   ],
-   "answer": 3,
-   "explanation": "Iron ore is produced in large quantities in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00101",
-   "question": "What is the capital of Arunachal Pradesh?",
-   "options": [
-    "Chandigarh",
-    "Gandhinagar",
-    "Itanagar",
-    "Patna"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Arunachal Pradesh is Itanagar.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00102",
-   "question": "The river Alaknanda originates from which of the following?",
-   "options": [
-    "Satopanth Glacier",
-    "Vindhya Range",
-    "Bhimashankar",
-    "Chamba"
-   ],
-   "answer": 0,
-   "explanation": "Alaknanda originates from Satopanth Glacier.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00103",
-   "question": "Bhavani Sagar Dam is built on which river?",
-   "options": [
-    "Narmada",
-    "Chenab",
-    "Bhavani",
-    "Damodar"
-   ],
-   "answer": 2,
-   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00104",
-   "question": "Zoji La pass is located in which state or union territory?",
-   "options": [
-    "Ladakh",
-    "Arunachal Pradesh",
-    "Rajasthan",
-    "Jammu and Kashmir"
-   ],
-   "answer": 0,
-   "explanation": "Zoji La is located in Ladakh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00105",
-   "question": "Which is the largest delta in India?",
-   "options": [
-    "Norway",
-    "Sundarbans",
-    "India",
-    "Majuli"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00106",
-   "question": "Which waterfall is known as the Niagara of India?",
-   "options": [
-    "Madhya Pradesh",
-    "Kolkata Port",
-    "Longitude",
-    "Dhuandhar Falls"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00107",
-   "question": "What is the study of the structure of the Earth called?",
-   "options": [
-    "Nitrogen",
-    "Geology",
-    "Lava",
-    "Rain gauge"
-   ],
-   "answer": 1,
-   "explanation": "What is the study of the structure of the Earth called — Geology.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00108",
-   "question": "Which of the following is true about Saline soil?",
-   "options": [
-    "Found in hilly and forest regions",
-    "Most fertile soil, found in the northern plains",
-    "Contains excess salt, found in dry coastal areas",
-    "Formed from crystalline rocks, rich in iron"
-   ],
-   "answer": 2,
-   "explanation": "Saline soil: Contains excess salt, found in dry coastal areas.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00109",
+   "id": "geography-00110",
    "question": "Which Indian state is a major producer of Uranium?",
    "options": [
-    "Odisha",
-    "Rajasthan",
     "Jharkhand",
-    "Maharashtra"
+    "Andhra Pradesh",
+    "Rajasthan",
+    "Karnataka"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Uranium is produced in large quantities in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00110",
+   "id": "geography-00111",
    "question": "What is the capital of Rajasthan?",
    "options": [
-    "Agartala",
-    "Bhopal",
-    "Lucknow",
-    "Jaipur"
+    "Dehradun",
+    "Mumbai",
+    "Jaipur",
+    "Chennai"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Rajasthan is Jaipur.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00111",
+   "id": "geography-00112",
    "question": "The river Krishna originates from which of the following?",
    "options": [
-    "Sivagiri Hills",
+    "Amarkantak",
+    "Mahabaleshwar",
     "Verinag",
-    "Chamba",
-    "Mahabaleshwar"
+    "Bhimashankar"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Krishna originates from Mahabaleshwar.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00112",
+   "id": "geography-00113",
    "question": "Bhakra Nangal Dam is built on which river?",
    "options": [
-    "Godavari",
-    "Bhagirathi",
-    "Sutlej",
-    "Bhavani"
+    "Krishna",
+    "Mahanadi",
+    "Chenab",
+    "Sutlej"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Bhakra Nangal Dam is built on the Sutlej.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00113",
+   "id": "geography-00114",
    "question": "Thal Ghat pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
-    "Tamil Nadu",
     "Andhra Pradesh",
+    "Himachal Pradesh",
+    "Ladakh",
     "Maharashtra"
    ],
    "answer": 3,
@@ -1710,837 +1725,162 @@
    "source": "generated"
   },
   {
-   "id": "geography-00114",
+   "id": "geography-00115",
    "question": "Which is the largest ocean?",
    "options": [
+    "Belgium",
+    "Gujarat",
     "Pacific Ocean",
-    "Andes",
-    "Bengaluru",
-    "Prime Meridian"
+    "Gulf of Mexico"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00115",
-   "question": "Where is the Petra monument located?",
+   "id": "geography-00116",
+   "question": "Which country is the largest producer of coffee?",
    "options": [
-    "Jordan",
-    "Belgium",
-    "Dhuandhar Falls",
-    "Yangtze"
+    "Cholamu Lake",
+    "Jaipur",
+    "Brazil",
+    "Suez Canal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00116",
-   "question": "What are the pre-monsoon showers in Karnataka called?",
+   "id": "geography-00117",
+   "question": "In geography and Earth science, which answer matches: What are the pre-monsoon showers in Karnataka called?",
    "options": [
-    "June to September",
-    "Oxygen",
-    "Mars",
-    "Cherry blossom showers"
+    "Cherry blossom showers",
+    "Jupiter",
+    "Mawsynram",
+    "Hygrometer"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "What are the pre-monsoon showers in Karnataka called — Cherry blossom showers.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00117",
-   "question": "Which of the following is true about Laterite soil?",
-   "options": [
-    "Formed from crystalline rocks, rich in iron",
-    "Formed in waterlogged areas with organic matter",
-    "Formed by leaching in high rainfall areas",
-    "Most fertile soil, found in the northern plains"
-   ],
-   "answer": 2,
-   "explanation": "Laterite soil: Formed by leaching in high rainfall areas.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "geography-00118",
-   "question": "Which Indian state is a major producer of Coal?",
-   "options": [
-    "Karnataka",
-    "Maharashtra",
-    "Jharkhand",
-    "Rajasthan"
-   ],
-   "answer": 2,
-   "explanation": "Coal is produced in large quantities in Jharkhand.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00119",
-   "question": "What is the capital of West Bengal?",
-   "options": [
-    "Lucknow",
-    "Mumbai",
-    "Bhopal",
-    "Kolkata"
-   ],
-   "answer": 3,
-   "explanation": "The capital of West Bengal is Kolkata.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00120",
-   "question": "The river Vaigai originates from which of the following?",
-   "options": [
-    "Multai",
-    "Bhimashankar",
-    "Sihawa",
-    "Varusanadu Hills"
-   ],
-   "answer": 3,
-   "explanation": "Vaigai originates from Varusanadu Hills.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00121",
-   "question": "Sardar Sarovar Dam is built on which river?",
-   "options": [
-    "Kaveri",
-    "Ganga",
-    "Narmada",
-    "Sutlej"
-   ],
-   "answer": 2,
-   "explanation": "Sardar Sarovar Dam is built on the Narmada.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00122",
-   "question": "Mana Pass pass is located in which state or union territory?",
-   "options": [
-    "Uttarakhand",
-    "Ladakh",
-    "Jammu and Kashmir",
-    "Sikkim"
-   ],
-   "answer": 0,
-   "explanation": "Mana Pass is located in Uttarakhand.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00123",
-   "question": "Which is the largest freshwater lake in India?",
-   "options": [
-    "Nile",
-    "Wular Lake",
-    "Sahara Desert",
-    "Andes"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00124",
-   "question": "Where is the Hampi ruins site located?",
-   "options": [
-    "Gulf of Kutch",
-    "Rome",
-    "Karnataka",
-    "Antarctica"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00125",
-   "question": "What is the point on the surface above the earthquake focus called?",
-   "options": [
-    "Loo",
-    "Venus",
-    "Barometer",
-    "Epicentre"
-   ],
-   "answer": 3,
-   "explanation": "What is the point on the surface above the earthquake focus called — Epicentre.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00126",
    "question": "Which of the following is true about Alluvial soil?",
    "options": [
     "Also called regur, ideal for cotton",
-    "Sandy soil of arid regions",
-    "Formed from crystalline rocks, rich in iron",
-    "Most fertile soil, found in the northern plains"
+    "Most fertile soil, found in the northern plains",
+    "Contains excess salt, found in dry coastal areas",
+    "Sandy soil of arid regions"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Alluvial soil: Most fertile soil, found in the northern plains.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00127",
-   "question": "Which Indian state is a major producer of Manganese?",
-   "options": [
-    "Karnataka",
-    "Madhya Pradesh",
-    "Odisha",
-    "Jharkhand"
-   ],
-   "answer": 2,
-   "explanation": "Manganese is produced in large quantities in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00128",
-   "question": "What is the capital of Odisha?",
-   "options": [
-    "Raipur",
-    "Bhubaneswar",
-    "Agartala",
-    "Mumbai"
-   ],
-   "answer": 1,
-   "explanation": "The capital of Odisha is Bhubaneswar.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00129",
-   "question": "The river Indus originates from which of the following?",
-   "options": [
-    "Vindhya Range",
-    "Angsi Glacier",
-    "Janapav Hill",
-    "Bokhar Chu"
-   ],
-   "answer": 3,
-   "explanation": "Indus originates from Bokhar Chu.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00130",
-   "question": "Farakka Barrage is built on which river?",
-   "options": [
-    "Bhavani",
-    "Ganga",
-    "Kaveri",
-    "Narmada"
-   ],
-   "answer": 1,
-   "explanation": "Farakka Barrage is built on the Ganga.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00131",
-   "question": "Jelep La pass is located in which state or union territory?",
-   "options": [
-    "Sikkim",
-    "Arunachal Pradesh",
-    "Tamil Nadu",
-    "Jammu and Kashmir"
-   ],
-   "answer": 0,
-   "explanation": "Jelep La is located in Sikkim.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00132",
-   "question": "Which state is called the Rice Bowl of India?",
-   "options": [
-    "Andhra Pradesh",
-    "Punjab",
-    "Varanasi",
-    "Prime Meridian"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00133",
-   "question": "How many countries share a land border with India?",
-   "options": [
-    "Seven",
-    "Agra",
-    "Ellora",
-    "Kanyakumari"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00134",
-   "question": "Type of climate of India?",
-   "options": [
-    "June to September",
-    "Barometer",
-    "Crust",
-    "Tropical monsoon climate"
-   ],
-   "answer": 3,
-   "explanation": "Type of climate of India — Tropical monsoon climate.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00135",
-   "question": "Which of the following is true about Red soil?",
-   "options": [
-    "Most fertile soil, found in the northern plains",
-    "Formed by leaching in high rainfall areas",
-    "Formed from crystalline rocks, rich in iron",
-    "Also called regur, ideal for cotton"
-   ],
-   "answer": 2,
-   "explanation": "Red soil: Formed from crystalline rocks, rich in iron.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00136",
-   "question": "Which Indian state is a major producer of Diamond?",
-   "options": [
-    "Jharkhand",
-    "Madhya Pradesh",
-    "Karnataka",
-    "Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Diamond is produced in large quantities in Madhya Pradesh.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00137",
-   "question": "What is the capital of Karnataka?",
-   "options": [
-    "Chennai",
-    "Panaji",
-    "Bengaluru",
-    "Ranchi"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Karnataka is Bengaluru.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00138",
-   "question": "The river Betwa originates from which of the following?",
-   "options": [
-    "Janapav Hill",
-    "Vindhya Range",
-    "Angsi Glacier",
-    "Multai"
-   ],
-   "answer": 1,
-   "explanation": "Betwa originates from Vindhya Range.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00139",
-   "question": "Nagarjuna Sagar Dam is built on which river?",
-   "options": [
-    "Mahanadi",
-    "Krishna",
-    "Rihand",
-    "Bhagirathi"
-   ],
-   "answer": 1,
-   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00140",
-   "question": "Se La Pass pass is located in which state or union territory?",
-   "options": [
-    "Arunachal Pradesh",
-    "Uttarakhand",
-    "Jammu and Kashmir",
-    "Ladakh"
-   ],
-   "answer": 0,
-   "explanation": "Se La Pass is located in Arunachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00141",
-   "question": "Which is the westernmost state of India?",
-   "options": [
-    "Kerala",
-    "Gujarat",
-    "Bay of Bengal",
-    "Belgium"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00142",
-   "question": "Which is the highest peak of the Aravalli range?",
-   "options": [
-    "Mongolia",
-    "Amazon",
-    "Guru Shikhar",
-    "Strait of Malacca"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00143",
-   "question": "Season of the retreating monsoon in India?",
-   "options": [
-    "Wind vane",
-    "Hygrometer",
-    "October to December",
-    "October to November"
-   ],
-   "answer": 3,
-   "explanation": "Season of the retreating monsoon in India — October to November.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00144",
-   "question": "Which of the following is true about Desert soil?",
-   "options": [
-    "Formed from crystalline rocks, rich in iron",
-    "Most fertile soil, found in the northern plains",
-    "Sandy soil of arid regions",
-    "Also called regur, ideal for cotton"
-   ],
-   "answer": 2,
-   "explanation": "Desert soil: Sandy soil of arid regions.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00145",
-   "question": "Which Indian state is a major producer of Bauxite?",
-   "options": [
-    "Jharkhand",
-    "Odisha",
-    "Andhra Pradesh",
-    "Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Bauxite is produced in large quantities in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00146",
-   "question": "What is the capital of Uttar Pradesh?",
-   "options": [
-    "Agartala",
-    "Mumbai",
-    "Lucknow",
-    "Kohima"
-   ],
-   "answer": 2,
-   "explanation": "The capital of Uttar Pradesh is Lucknow.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00147",
-   "question": "The river Narmada originates from which of the following?",
-   "options": [
-    "Vindhya Range",
-    "Sivagiri Hills",
-    "Amarkantak",
-    "Udaipur"
-   ],
-   "answer": 2,
-   "explanation": "Narmada originates from Amarkantak.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00148",
-   "question": "Panchet Dam is built on which river?",
-   "options": [
-    "Damodar",
-    "Kaveri",
-    "Chenab",
-    "Sutlej"
-   ],
-   "answer": 0,
-   "explanation": "Panchet Dam is built on the Damodar.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00149",
-   "question": "Baralacha La pass is located in which state or union territory?",
-   "options": [
-    "Sikkim",
-    "Rajasthan",
-    "Himachal Pradesh",
-    "Uttarakhand"
-   ],
-   "answer": 2,
-   "explanation": "Baralacha La is located in Himachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00150",
-   "question": "Which is the highest peak in the Himalayan range in India?",
-   "options": [
-    "Belgium",
-    "Wular Lake",
-    "Asia",
-    "Kanchenjunga"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00151",
-   "question": "Which Indian state has the highest percentage of forest cover?",
-   "options": [
-    "Mizoram",
-    "Seven",
-    "Delhi",
-    "Australia"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00152",
-   "question": "Which is the most abundant element in the Earth's crust?",
-   "options": [
-    "Geology",
-    "Wind vane",
-    "Ionosphere",
-    "Oxygen"
-   ],
-   "answer": 3,
-   "explanation": "Which is the most abundant element in the Earth's crust — Oxygen.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00153",
-   "question": "Which of the following is true about Black soil?",
-   "options": [
-    "Sandy soil of arid regions",
-    "Also called regur, ideal for cotton",
-    "Formed from crystalline rocks, rich in iron",
-    "Formed in waterlogged areas with organic matter"
-   ],
-   "answer": 1,
-   "explanation": "Black soil: Also called regur, ideal for cotton.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00154",
-   "question": "Which Indian state is a major producer of Natural gas?",
+   "id": "geography-00119",
+   "question": "Which Indian state is a major producer of Coal?",
    "options": [
     "Maharashtra",
-    "Karnataka",
-    "Andhra Pradesh",
-    "Jharkhand"
+    "Jharkhand",
+    "Rajasthan",
+    "Assam"
    ],
-   "answer": 0,
-   "explanation": "Natural gas is produced in large quantities in Maharashtra.",
+   "answer": 1,
+   "explanation": "Coal is produced in large quantities in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00155",
-   "question": "What is the capital of Punjab?",
+   "id": "geography-00120",
+   "question": "What is the capital of West Bengal?",
    "options": [
-    "Lucknow",
-    "Kohima",
-    "Aizawl",
-    "Chandigarh"
+    "Itanagar",
+    "Panaji",
+    "Kolkata",
+    "Agartala"
    ],
-   "answer": 3,
-   "explanation": "The capital of Punjab is Chandigarh.",
+   "answer": 2,
+   "explanation": "The capital of West Bengal is Kolkata.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00156",
-   "question": "The river Ganga originates from which of the following?",
+   "id": "geography-00121",
+   "question": "The river Vaigai originates from which of the following?",
    "options": [
-    "Gangotri Glacier",
-    "Trimbakeshwar",
-    "Verinag",
-    "Sivagiri Hills"
+    "Sihawa",
+    "Talakaveri",
+    "Varusanadu Hills",
+    "Mahabaleshwar"
    ],
-   "answer": 0,
-   "explanation": "Ganga originates from Gangotri Glacier.",
+   "answer": 2,
+   "explanation": "Vaigai originates from Varusanadu Hills.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00157",
-   "question": "Baglihar Dam is built on which river?",
+   "id": "geography-00122",
+   "question": "Sardar Sarovar Dam is built on which river?",
    "options": [
+    "Koyna",
     "Narmada",
     "Chenab",
-    "Periyar",
-    "Krishna"
+    "Bhavani"
    ],
    "answer": 1,
-   "explanation": "Baglihar Dam is built on the Chenab.",
+   "explanation": "Sardar Sarovar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00158",
-   "question": "Shipki La pass is located in which state or union territory?",
+   "id": "geography-00123",
+   "question": "Mana Pass pass is located in which state or union territory?",
    "options": [
-    "Arunachal Pradesh",
-    "Ladakh",
     "Himachal Pradesh",
-    "Uttarakhand"
-   ],
-   "answer": 2,
-   "explanation": "Shipki La is located in Himachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00159",
-   "question": "Which is the longest river in Europe?",
-   "options": [
-    "Kunchikal Falls",
-    "Majuli",
-    "Bengaluru",
-    "Volga"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00160",
-   "question": "Which Indian city is called the City of Temples?",
-   "options": [
-    "Latitude",
-    "Nepal",
-    "Varanasi",
-    "Kalahari Desert"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00161",
-   "question": "What is the point of origin of an earthquake called?",
-   "options": [
-    "Crust",
-    "Coromandel Coast",
-    "Lava",
-    "Focus"
-   ],
-   "answer": 3,
-   "explanation": "What is the point of origin of an earthquake called — Focus.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00162",
-   "question": "Which of the following is true about Mountain soil?",
-   "options": [
-    "Most fertile soil, found in the northern plains",
-    "Formed from crystalline rocks, rich in iron",
-    "Found in hilly and forest regions",
-    "Sandy soil of arid regions"
-   ],
-   "answer": 2,
-   "explanation": "Mountain soil: Found in hilly and forest regions.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00163",
-   "question": "Which Indian state is a major producer of Graphite?",
-   "options": [
-    "Maharashtra",
-    "Odisha",
-    "Madhya Pradesh",
-    "Andhra Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Graphite is produced in large quantities in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00164",
-   "question": "What is the capital of Himachal Pradesh?",
-   "options": [
-    "Dispur",
-    "Amaravati",
-    "Aizawl",
-    "Shimla"
-   ],
-   "answer": 3,
-   "explanation": "The capital of Himachal Pradesh is Shimla.",
-   "topic": "States and Capitals",
-   "level": 1,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00165",
-   "question": "The river Gomti originates from which of the following?",
-   "options": [
-    "Verinag",
-    "Satopanth Glacier",
-    "Mapchachungo",
-    "Pilibhit"
-   ],
-   "answer": 3,
-   "explanation": "Gomti originates from Pilibhit.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00166",
-   "question": "Polavaram Dam is built on which river?",
-   "options": [
-    "Mahanadi",
-    "Krishna",
-    "Ganga",
-    "Godavari"
-   ],
-   "answer": 3,
-   "explanation": "Polavaram Dam is built on the Godavari.",
-   "topic": "Dams of India",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00167",
-   "question": "Haldighati Pass pass is located in which state or union territory?",
-   "options": [
     "Jammu and Kashmir",
-    "Rajasthan",
-    "Arunachal Pradesh",
-    "Andhra Pradesh"
+    "Uttarakhand",
+    "Arunachal Pradesh"
    ],
-   "answer": 1,
-   "explanation": "Haldighati Pass is located in Rajasthan.",
+   "answer": 2,
+   "explanation": "Mana Pass is located in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00168",
-   "question": "Which canal connects the Mediterranean Sea and the Red Sea?",
+   "id": "geography-00124",
+   "question": "Which is the largest freshwater lake in India?",
    "options": [
-    "Amazon",
-    "Tibet",
-    "Suez Canal",
-    "Arabian Peninsula"
+    "Wular Lake",
+    "Ireland",
+    "Majuli",
+    "Jamshedpur"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00169",
-   "question": "How many oceans are there on Earth?",
+   "id": "geography-00125",
+   "question": "Where is the Golden Temple located?",
    "options": [
     "Karnataka",
-    "Five",
-    "Vatican City",
+    "Amritsar",
+    "Guru Shikhar",
     "Bihar"
    ],
    "answer": 1,
@@ -2550,45 +1890,705 @@
    "source": "generated"
   },
   {
-   "id": "geography-00170",
-   "question": "Which is the largest planet in the Solar System?",
+   "id": "geography-00126",
+   "question": "In geography and Earth science, which answer matches: What is the point on the surface above the earthquake focus called?",
    "options": [
-    "Cherry blossom showers",
-    "Norwester (Kal Baisakhi)",
-    "Jupiter",
-    "Venus"
+    "About 21 per cent",
+    "Oxygen",
+    "Epicentre",
+    "Jupiter"
    ],
    "answer": 2,
+   "explanation": "What is the point on the surface above the earthquake focus called — Epicentre.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00127",
+   "question": "Which of the following is true about Mountain soil?",
+   "options": [
+    "Also called regur, ideal for cotton",
+    "Sandy soil of arid regions",
+    "Formed from crystalline rocks, rich in iron",
+    "Found in hilly and forest regions"
+   ],
+   "answer": 3,
+   "explanation": "Mountain soil: Found in hilly and forest regions.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00128",
+   "question": "Which Indian state is a major producer of Manganese?",
+   "options": [
+    "Andhra Pradesh",
+    "Jharkhand",
+    "Assam",
+    "Odisha"
+   ],
+   "answer": 3,
+   "explanation": "Manganese is produced in large quantities in Odisha.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00129",
+   "question": "What is the capital of Odisha?",
+   "options": [
+    "Agartala",
+    "Bhubaneswar",
+    "Gandhinagar",
+    "Chandigarh"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Odisha is Bhubaneswar.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00130",
+   "question": "The river Indus originates from which of the following?",
+   "options": [
+    "Janapav Hill",
+    "Rakas Lake",
+    "Sihawa",
+    "Bokhar Chu"
+   ],
+   "answer": 3,
+   "explanation": "Indus originates from Bokhar Chu.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00131",
+   "question": "Farakka Barrage is built on which river?",
+   "options": [
+    "Sutlej",
+    "Chenab",
+    "Ganga",
+    "Bhavani"
+   ],
+   "answer": 2,
+   "explanation": "Farakka Barrage is built on the Ganga.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00132",
+   "question": "Jelep La pass is located in which state or union territory?",
+   "options": [
+    "Sikkim",
+    "Uttarakhand",
+    "Maharashtra",
+    "Himachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Jelep La is located in Sikkim.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00133",
+   "question": "Which state is called the Rice Bowl of India?",
+   "options": [
+    "Russia",
+    "Andhra Pradesh",
+    "Bengaluru",
+    "Ireland"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00134",
+   "question": "Which river flows through the city of Srinagar?",
+   "options": [
+    "Victoria Falls",
+    "Jhelum",
+    "Brazil",
+    "Africa"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00135",
+   "question": "In geography and Earth science, which answer matches: Type of climate of India?",
+   "options": [
+    "Focus",
+    "June to September",
+    "October to December",
+    "Tropical monsoon climate"
+   ],
+   "answer": 3,
+   "explanation": "Type of climate of India — Tropical monsoon climate.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00136",
+   "question": "Which of the following is true about Desert soil?",
+   "options": [
+    "Sandy soil of arid regions",
+    "Formed from crystalline rocks, rich in iron",
+    "Contains excess salt, found in dry coastal areas",
+    "Also called regur, ideal for cotton"
+   ],
+   "answer": 0,
+   "explanation": "Desert soil: Sandy soil of arid regions.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00137",
+   "question": "Which Indian state is a major producer of Diamond?",
+   "options": [
+    "Madhya Pradesh",
+    "Jharkhand",
+    "Assam",
+    "Odisha"
+   ],
+   "answer": 0,
+   "explanation": "Diamond is produced in large quantities in Madhya Pradesh.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00138",
+   "question": "What is the capital of Karnataka?",
+   "options": [
+    "Agartala",
+    "Bengaluru",
+    "Dehradun",
+    "Patna"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Karnataka is Bengaluru.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00139",
+   "question": "The river Betwa originates from which of the following?",
+   "options": [
+    "Gangotri Glacier",
+    "Multai",
+    "Varusanadu Hills",
+    "Vindhya Range"
+   ],
+   "answer": 3,
+   "explanation": "Betwa originates from Vindhya Range.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00140",
+   "question": "Nagarjuna Sagar Dam is built on which river?",
+   "options": [
+    "Barakar",
+    "Krishna",
+    "Koyna",
+    "Narmada"
+   ],
+   "answer": 1,
+   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00141",
+   "question": "Se La Pass pass is located in which state or union territory?",
+   "options": [
+    "Ladakh",
+    "Uttarakhand",
+    "Arunachal Pradesh",
+    "Tamil Nadu"
+   ],
+   "answer": 2,
+   "explanation": "Se La Pass is located in Arunachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00142",
+   "question": "Which is the westernmost state of India?",
+   "options": [
+    "Atacama Desert",
+    "Ireland",
+    "Gujarat",
+    "Netherlands"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00143",
+   "question": "Which Indian state has the lowest literacy rate?",
+   "options": [
+    "Bihar",
+    "Dhebar Lake",
+    "Narmada",
+    "Madhya Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00144",
+   "question": "In geography and Earth science, which answer matches: Season of the retreating monsoon in India?",
+   "options": [
+    "Eye",
+    "Seismograph",
+    "October to November",
+    "Geology"
+   ],
+   "answer": 2,
+   "explanation": "Season of the retreating monsoon in India — October to November.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00145",
+   "question": "Which of the following is true about Laterite soil?",
+   "options": [
+    "Most fertile soil, found in the northern plains",
+    "Found in hilly and forest regions",
+    "Formed by leaching in high rainfall areas",
+    "Contains excess salt, found in dry coastal areas"
+   ],
+   "answer": 2,
+   "explanation": "Laterite soil: Formed by leaching in high rainfall areas.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00146",
+   "question": "Which Indian state is a major producer of Bauxite?",
+   "options": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Odisha",
+    "Jharkhand"
+   ],
+   "answer": 2,
+   "explanation": "Bauxite is produced in large quantities in Odisha.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00147",
+   "question": "What is the capital of Uttar Pradesh?",
+   "options": [
+    "Lucknow",
+    "Raipur",
+    "Kolkata",
+    "Imphal"
+   ],
+   "answer": 0,
+   "explanation": "The capital of Uttar Pradesh is Lucknow.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00148",
+   "question": "The river Narmada originates from which of the following?",
+   "options": [
+    "Udaipur",
+    "Trimbakeshwar",
+    "Talakaveri",
+    "Amarkantak"
+   ],
+   "answer": 3,
+   "explanation": "Narmada originates from Amarkantak.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00149",
+   "question": "Panchet Dam is built on which river?",
+   "options": [
+    "Mahanadi",
+    "Narmada",
+    "Damodar",
+    "Bhagirathi"
+   ],
+   "answer": 2,
+   "explanation": "Panchet Dam is built on the Damodar.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00150",
+   "question": "Baralacha La pass is located in which state or union territory?",
+   "options": [
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Ladakh",
+    "Uttarakhand"
+   ],
+   "answer": 0,
+   "explanation": "Baralacha La is located in Himachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00151",
+   "question": "Which is the highest peak in the Himalayan range in India?",
+   "options": [
+    "Belgium",
+    "Kanchenjunga",
+    "Ireland",
+    "Lucknow"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00152",
+   "question": "Which is the easternmost point of India?",
+   "options": [
+    "Mexico",
+    "Kibithu",
+    "Venezuela",
+    "Egypt"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00153",
+   "question": "In geography and Earth science, which answer matches: Which is the most abundant element in the Earth's crust?",
+   "options": [
+    "Hygrometer",
+    "Oxygen",
+    "Metamorphic rock",
+    "About 21 per cent"
+   ],
+   "answer": 1,
+   "explanation": "Which is the most abundant element in the Earth's crust — Oxygen.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00154",
+   "question": "Which of the following is true about Red soil?",
+   "options": [
+    "Most fertile soil, found in the northern plains",
+    "Contains excess salt, found in dry coastal areas",
+    "Found in hilly and forest regions",
+    "Formed from crystalline rocks, rich in iron"
+   ],
+   "answer": 3,
+   "explanation": "Red soil: Formed from crystalline rocks, rich in iron.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00155",
+   "question": "Which Indian state is a major producer of Natural gas?",
+   "options": [
+    "Maharashtra",
+    "Rajasthan",
+    "Odisha",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "explanation": "Natural gas is produced in large quantities in Maharashtra.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00156",
+   "question": "What is the capital of Punjab?",
+   "options": [
+    "Gangtok",
+    "Chandigarh",
+    "Aizawl",
+    "Gandhinagar"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Punjab is Chandigarh.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00157",
+   "question": "The river Ganga originates from which of the following?",
+   "options": [
+    "Amarkantak",
+    "Yamunotri Glacier",
+    "Udaipur",
+    "Gangotri Glacier"
+   ],
+   "answer": 3,
+   "explanation": "Ganga originates from Gangotri Glacier.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00158",
+   "question": "Baglihar Dam is built on which river?",
+   "options": [
+    "Bhavani",
+    "Bhagirathi",
+    "Narmada",
+    "Chenab"
+   ],
+   "answer": 3,
+   "explanation": "Baglihar Dam is built on the Chenab.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00159",
+   "question": "Shipki La pass is located in which state or union territory?",
+   "options": [
+    "Ladakh",
+    "Maharashtra",
+    "Arunachal Pradesh",
+    "Himachal Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Shipki La is located in Himachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00160",
+   "question": "Which is the longest river in Europe?",
+   "options": [
+    "Bay of Bengal",
+    "Jodhpur",
+    "Strait of Gibraltar",
+    "Volga"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00161",
+   "question": "Which Indian state is called the Rice Bowl of India?",
+   "options": [
+    "Ganga",
+    "India",
+    "Iran",
+    "Andhra Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00162",
+   "question": "In geography and Earth science, which answer matches: What is the point of origin of an earthquake called?",
+   "options": [
+    "Focus",
+    "Mawsynram",
+    "Ionosphere",
+    "Magma"
+   ],
+   "answer": 0,
+   "explanation": "What is the point of origin of an earthquake called — Focus.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00163",
+   "question": "Which of the following is true about Saline soil?",
+   "options": [
+    "Contains excess salt, found in dry coastal areas",
+    "Found in hilly and forest regions",
+    "Sandy soil of arid regions",
+    "Most fertile soil, found in the northern plains"
+   ],
+   "answer": 0,
+   "explanation": "Saline soil: Contains excess salt, found in dry coastal areas.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00164",
+   "question": "Which Indian state is a major producer of Graphite?",
+   "options": [
+    "Andhra Pradesh",
+    "Jharkhand",
+    "Rajasthan",
+    "Odisha"
+   ],
+   "answer": 3,
+   "explanation": "Graphite is produced in large quantities in Odisha.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00165",
+   "question": "What is the capital of Himachal Pradesh?",
+   "options": [
+    "Shillong",
+    "Shimla",
+    "Amaravati",
+    "Agartala"
+   ],
+   "answer": 1,
+   "explanation": "The capital of Himachal Pradesh is Shimla.",
+   "topic": "States and Capitals",
+   "level": 1,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00166",
+   "question": "The river Gomti originates from which of the following?",
+   "options": [
+    "Janapav Hill",
+    "Amarkantak",
+    "Pilibhit",
+    "Angsi Glacier"
+   ],
+   "answer": 2,
+   "explanation": "Gomti originates from Pilibhit.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00167",
+   "question": "Polavaram Dam is built on which river?",
+   "options": [
+    "Godavari",
+    "Rihand",
+    "Periyar",
+    "Mahanadi"
+   ],
+   "answer": 0,
+   "explanation": "Polavaram Dam is built on the Godavari.",
+   "topic": "Dams of India",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00168",
+   "question": "Haldighati Pass pass is located in which state or union territory?",
+   "options": [
+    "Jammu and Kashmir",
+    "Sikkim",
+    "Rajasthan",
+    "Tamil Nadu"
+   ],
+   "answer": 2,
+   "explanation": "Haldighati Pass is located in Rajasthan.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00169",
+   "question": "Which canal connects the Mediterranean Sea and the Red Sea?",
+   "options": [
+    "Kanchenjunga",
+    "Sahara Desert",
+    "Wular Lake",
+    "Suez Canal"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00170",
+   "question": "Where is the Hampi ruins site located?",
+   "options": [
+    "Bay of Bengal",
+    "Sahara Desert",
+    "Tapti",
+    "Karnataka"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00171",
+   "question": "In geography and Earth science, which answer matches: Which is the largest planet in the Solar System?",
+   "options": [
+    "Magma",
+    "Jupiter",
+    "Mawsynram",
+    "Venus"
+   ],
+   "answer": 1,
    "explanation": "Which is the largest planet in the Solar System — Jupiter.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00171",
-   "question": "Which of the following pairs of soil and feature is correctly matched?",
-   "options": [
-    "Laterite soil - Formed by leaching in high rainfall areas",
-    "Laterite soil - Formed in waterlogged areas with organic matter",
-    "Laterite soil - Formed from crystalline rocks, rich in iron",
-    "Laterite soil - Most fertile soil, found in the northern plains"
-   ],
-   "answer": 0,
-   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "geography-00172",
    "question": "Which Indian state is a major producer of Kyanite?",
    "options": [
+    "Assam",
+    "Jharkhand",
     "Odisha",
-    "Maharashtra",
-    "Madhya Pradesh",
-    "Jharkhand"
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Kyanite is produced in large quantities in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2598,12 +2598,12 @@
    "id": "geography-00173",
    "question": "What is the capital of Meghalaya?",
    "options": [
-    "Dispur",
     "Shillong",
-    "Gangtok",
-    "Chandigarh"
+    "Chandigarh",
+    "Bhubaneswar",
+    "Gandhinagar"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Meghalaya is Shillong.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2613,12 +2613,12 @@
    "id": "geography-00174",
    "question": "The river Chenab originates from which of the following?",
    "options": [
-    "Sihawa",
-    "Baralacha La",
-    "Ambutirtha",
-    "Varusanadu Hills"
+    "Vindhya Range",
+    "Verinag",
+    "Pilibhit",
+    "Baralacha La"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Chenab originates from Baralacha La.",
    "topic": "Rivers of India",
    "level": 3,
@@ -2629,9 +2629,9 @@
    "question": "Idukki Dam is built on which river?",
    "options": [
     "Bhavani",
-    "Rihand",
+    "Godavari",
     "Periyar",
-    "Godavari"
+    "Sutlej"
    ],
    "answer": 2,
    "explanation": "Idukki Dam is built on the Periyar.",
@@ -2643,12 +2643,12 @@
    "id": "geography-00176",
    "question": "Pangsau Pass pass is located in which state or union territory?",
    "options": [
-    "Maharashtra",
+    "Tamil Nadu",
     "Ladakh",
-    "Jammu and Kashmir",
-    "Arunachal Pradesh"
+    "Arunachal Pradesh",
+    "Uttarakhand"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Pangsau Pass is located in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -2658,12 +2658,12 @@
    "id": "geography-00177",
    "question": "Which is the longest mountain range in the world?",
    "options": [
-    "Venice",
     "Andes",
-    "Arma Konda",
-    "Finland"
+    "Finland",
+    "Punjab",
+    "Seven"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -2671,12 +2671,12 @@
   },
   {
    "id": "geography-00178",
-   "question": "Where is the Leaning Tower of Pisa located?",
+   "question": "Which river flows through the city of Varanasi?",
    "options": [
-    "Bangladesh",
-    "Egypt",
-    "Italy",
-    "Arctic Ocean"
+    "Mississippi",
+    "Latitude",
+    "Ganga",
+    "Maharashtra"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -2686,14 +2686,14 @@
   },
   {
    "id": "geography-00179",
-   "question": "What is molten rock that reaches the surface called?",
+   "question": "In geography and Earth science, which answer matches: What is molten rock that reaches the surface called?",
    "options": [
-    "Geology",
+    "Richter scale",
+    "Outer core",
     "Lava",
-    "Core",
-    "Wind vane"
+    "Eye"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "What is molten rock that reaches the surface called — Lava.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -2703,13 +2703,13 @@
    "id": "geography-00180",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Laterite soil - Formed from crystalline rocks, rich in iron",
-    "Laterite soil - Formed by leaching in high rainfall areas",
-    "Laterite soil - Also called regur, ideal for cotton",
-    "Laterite soil - Most fertile soil, found in the northern plains"
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Red soil - Formed in waterlogged areas with organic matter",
+    "Red soil - Most fertile soil, found in the northern plains",
+    "Red soil - Found in hilly and forest regions"
    ],
-   "answer": 1,
-   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -2718,12 +2718,12 @@
    "id": "geography-00181",
    "question": "Which Indian state is a major producer of Chromite?",
    "options": [
-    "Jharkhand",
-    "Andhra Pradesh",
+    "Rajasthan",
     "Odisha",
-    "Rajasthan"
+    "Maharashtra",
+    "Andhra Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Chromite is produced in large quantities in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2733,12 +2733,12 @@
    "id": "geography-00182",
    "question": "What is the capital of Sikkim?",
    "options": [
+    "Aizawl",
+    "Imphal",
     "Gangtok",
-    "Shillong",
-    "Gandhinagar",
-    "Dispur"
+    "Patna"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Sikkim is Gangtok.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2748,12 +2748,12 @@
    "id": "geography-00183",
    "question": "The river Kaveri originates from which of the following?",
    "options": [
-    "Trimbakeshwar",
+    "Baralacha La",
+    "Sihawa",
     "Talakaveri",
-    "Mahabaleshwar",
-    "Chamba"
+    "Amarkantak"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Kaveri originates from Talakaveri.",
    "topic": "Rivers of India",
    "level": 3,
@@ -2763,12 +2763,12 @@
    "id": "geography-00184",
    "question": "Salal Dam is built on which river?",
    "options": [
-    "Periyar",
-    "Krishna",
-    "Ganga",
-    "Chenab"
+    "Chenab",
+    "Godavari",
+    "Mahanadi",
+    "Koyna"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Salal Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 2,
@@ -2778,8 +2778,8 @@
    "id": "geography-00185",
    "question": "Nathu La pass is located in which state or union territory?",
    "options": [
-    "Jammu and Kashmir",
     "Arunachal Pradesh",
+    "Rajasthan",
     "Uttarakhand",
     "Sikkim"
    ],
@@ -2793,10 +2793,10 @@
    "id": "geography-00186",
    "question": "Which is the least populous state of India?",
    "options": [
-    "Asia",
-    "Mumbai",
+    "Wular Lake",
+    "Bengaluru",
     "Sikkim",
-    "Sundarbans"
+    "Jamshedpur"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -2806,14 +2806,14 @@
   },
   {
    "id": "geography-00187",
-   "question": "Which Indian state is called the Land of Five Rivers?",
+   "question": "Which Indian state has the lowest sex ratio?",
    "options": [
-    "Punjab",
+    "Netherlands and Belgium",
+    "Nepal and Bhutan",
     "Haryana",
-    "Sambhar Lake",
-    "Jaipur"
+    "Ganga"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -2821,14 +2821,14 @@
   },
   {
    "id": "geography-00188",
-   "question": "Season of the south-west monsoon in India?",
+   "question": "In geography and Earth science, which answer matches: Season of the south-west monsoon in India?",
    "options": [
-    "Hygrometer",
-    "October to November",
-    "Barometer",
-    "June to September"
+    "Lava",
+    "June to September",
+    "Magma",
+    "Troposphere"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Season of the south-west monsoon in India — June to September.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -2838,13 +2838,13 @@
    "id": "geography-00189",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Saline soil - Formed from crystalline rocks, rich in iron",
-    "Saline soil - Also called regur, ideal for cotton",
-    "Saline soil - Sandy soil of arid regions"
+    "Alluvial soil - Formed from crystalline rocks, rich in iron",
+    "Alluvial soil - Most fertile soil, found in the northern plains",
+    "Alluvial soil - Also called regur, ideal for cotton",
+    "Alluvial soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 0,
-   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -2853,12 +2853,12 @@
    "id": "geography-00190",
    "question": "Which Indian state is a major producer of Barytes?",
    "options": [
-    "Jharkhand",
     "Odisha",
-    "Madhya Pradesh",
-    "Andhra Pradesh"
+    "Rajasthan",
+    "Andhra Pradesh",
+    "Madhya Pradesh"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Barytes is produced in large quantities in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
@@ -2868,10 +2868,10 @@
    "id": "geography-00191",
    "question": "What is the capital of Chhattisgarh?",
    "options": [
-    "Amaravati",
+    "Chennai",
     "Raipur",
-    "Dispur",
-    "Gangtok"
+    "Lucknow",
+    "Patna"
    ],
    "answer": 1,
    "explanation": "The capital of Chhattisgarh is Raipur.",
@@ -2883,12 +2883,12 @@
    "id": "geography-00192",
    "question": "The river Sharavati originates from which of the following?",
    "options": [
-    "Vindhya Range",
-    "Nepal Himalayas",
+    "Verinag",
     "Ambutirtha",
-    "Amarkantak"
+    "Janapav Hill",
+    "Angsi Glacier"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Sharavati originates from Ambutirtha.",
    "topic": "Rivers of India",
    "level": 3,
@@ -2898,12 +2898,12 @@
    "id": "geography-00193",
    "question": "Dul Hasti Dam is built on which river?",
    "options": [
-    "Sutlej",
-    "Narmada",
     "Chenab",
-    "Bhagirathi"
+    "Mahanadi",
+    "Godavari",
+    "Narmada"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Dul Hasti Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 2,
@@ -2913,12 +2913,12 @@
    "id": "geography-00194",
    "question": "Araku Valley Pass pass is located in which state or union territory?",
    "options": [
-    "Ladakh",
-    "Andhra Pradesh",
-    "Uttarakhand",
-    "Tamil Nadu"
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Maharashtra",
+    "Andhra Pradesh"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Araku Valley Pass is located in Andhra Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -2928,12 +2928,12 @@
    "id": "geography-00195",
    "question": "Which canal connects the Atlantic and Pacific Oceans?",
    "options": [
-    "Panama Canal",
-    "Sundarbans Delta",
+    "Arctic Ocean",
     "Jodhpur",
-    "Equator"
+    "Panama Canal",
+    "Norway"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -2941,14 +2941,14 @@
   },
   {
    "id": "geography-00196",
-   "question": "Which island is called the Emerald Isle?",
+   "question": "Which waterfall is on the Sharavati river?",
    "options": [
-    "Maharashtra",
-    "Kerala",
-    "Ireland",
-    "Rajasthan"
+    "Jog Falls",
+    "Arunachal Pradesh",
+    "Amazon",
+    "Huang He"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -2956,11 +2956,11 @@
   },
   {
    "id": "geography-00197",
-   "question": "Which type of rock is formed from sediments?",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed from sediments?",
    "options": [
-    "Lava",
-    "Richter scale",
-    "Hygrometer",
+    "Focus",
+    "Mawsynram",
+    "Nitrogen",
     "Sedimentary rock"
    ],
    "answer": 3,
@@ -2973,13 +2973,13 @@
    "id": "geography-00198",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Saline soil - Most fertile soil, found in the northern plains",
-    "Saline soil - Also called regur, ideal for cotton",
-    "Saline soil - Formed in waterlogged areas with organic matter",
-    "Saline soil - Contains excess salt, found in dry coastal areas"
+    "Alluvial soil - Most fertile soil, found in the northern plains",
+    "Alluvial soil - Formed from crystalline rocks, rich in iron",
+    "Alluvial soil - Also called regur, ideal for cotton",
+    "Alluvial soil - Sandy soil of arid regions"
    ],
-   "answer": 3,
-   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -2988,10 +2988,10 @@
    "id": "geography-00199",
    "question": "Which Indian state is a major producer of Gypsum?",
    "options": [
+    "Odisha",
     "Andhra Pradesh",
-    "Madhya Pradesh",
     "Rajasthan",
-    "Jharkhand"
+    "Assam"
    ],
    "answer": 2,
    "explanation": "Gypsum is produced in large quantities in Rajasthan.",
@@ -3003,12 +3003,12 @@
    "id": "geography-00200",
    "question": "What is the capital of Manipur?",
    "options": [
+    "Bhopal",
+    "Thiruvananthapuram",
     "Imphal",
-    "Ranchi",
-    "Panaji",
-    "Kohima"
+    "Mumbai"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Manipur is Imphal.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3018,12 +3018,12 @@
    "id": "geography-00201",
    "question": "The river Chambal originates from which of the following?",
    "options": [
+    "Baralacha La",
+    "Mahabaleshwar",
     "Janapav Hill",
-    "Satopanth Glacier",
-    "Amarkantak",
-    "Chota Nagpur Plateau"
+    "Gangotri Glacier"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Chambal originates from Janapav Hill.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3031,15 +3031,15 @@
   },
   {
    "id": "geography-00202",
-   "question": "Which of the following dams is built on the river Bhavani?",
+   "question": "Which of the following dams is built on the river Koyna?",
    "options": [
-    "Bhakra Nangal Dam",
-    "Nagarjuna Sagar Dam",
-    "Sardar Sarovar Dam",
-    "Bhavani Sagar Dam"
+    "Koyna Dam",
+    "Idukki Dam",
+    "Baglihar Dam",
+    "Maithon Dam"
    ],
-   "answer": 3,
-   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
+   "answer": 0,
+   "explanation": "Koyna Dam is built on the Koyna.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3048,12 +3048,12 @@
    "id": "geography-00203",
    "question": "Niti Pass pass is located in which state or union territory?",
    "options": [
-    "Kerala",
     "Uttarakhand",
-    "Maharashtra",
-    "Himachal Pradesh"
+    "Kerala",
+    "Arunachal Pradesh",
+    "Sikkim"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Niti Pass is located in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -3063,12 +3063,12 @@
    "id": "geography-00204",
    "question": "Which is the most populous state of India?",
    "options": [
-    "Lake Baikal",
-    "Indonesia",
-    "Nagpur",
-    "Uttar Pradesh"
+    "Greenland",
+    "Uttar Pradesh",
+    "Bangladesh",
+    "Tibetan Plateau"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3076,12 +3076,12 @@
   },
   {
    "id": "geography-00205",
-   "question": "Which country has the largest Muslim population?",
+   "question": "Which river flows through Egypt?",
    "options": [
-    "Strait of Malacca",
-    "China",
-    "Bay of Bengal",
-    "Indonesia"
+    "Ganga",
+    "Hyderabad",
+    "Agra",
+    "Nile"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -3091,14 +3091,14 @@
   },
   {
    "id": "geography-00206",
-   "question": "Which planet is nearest to the Earth?",
+   "question": "In geography and Earth science, which answer matches: Which planet is nearest to the Earth?",
    "options": [
-    "Andhi",
-    "About 21 per cent",
-    "Richter scale",
-    "Venus"
+    "Epicentre",
+    "Venus",
+    "Troposphere",
+    "Metamorphic rock"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Which planet is nearest to the Earth — Venus.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -3108,28 +3108,28 @@
    "id": "geography-00207",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Red soil - Also called regur, ideal for cotton",
-    "Red soil - Formed by leaching in high rainfall areas",
-    "Red soil - Contains excess salt, found in dry coastal areas",
-    "Red soil - Formed from crystalline rocks, rich in iron"
+    "Mountain soil - Found in hilly and forest regions",
+    "Mountain soil - Most fertile soil, found in the northern plains",
+    "Mountain soil - Contains excess salt, found in dry coastal areas",
+    "Mountain soil - Formed in waterlogged areas with organic matter"
    ],
-   "answer": 3,
-   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00208",
-   "question": "Which mineral is found in large quantities in Jharkhand?",
+   "question": "Which mineral is found in large quantities in Maharashtra?",
    "options": [
-    "Coal",
-    "Bauxite",
-    "Manganese",
-    "Uranium"
+    "Iron ore",
+    "Natural gas",
+    "Graphite",
+    "Gold"
    ],
-   "answer": 3,
-   "explanation": "Uranium is found in Jharkhand.",
+   "answer": 1,
+   "explanation": "Natural gas is found in Maharashtra.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3138,12 +3138,12 @@
    "id": "geography-00209",
    "question": "What is the capital of Tamil Nadu?",
    "options": [
-    "Amaravati",
-    "Patna",
-    "Dehradun",
-    "Chennai"
+    "Ranchi",
+    "Agartala",
+    "Chennai",
+    "Itanagar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Tamil Nadu is Chennai.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3153,12 +3153,12 @@
    "id": "geography-00210",
    "question": "The river Son originates from which of the following?",
    "options": [
+    "Sivagiri Hills",
     "Amarkantak",
-    "Kudali",
-    "Varusanadu Hills",
-    "Sivagiri Hills"
+    "Rakas Lake",
+    "Verinag"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Son originates from Amarkantak.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3166,15 +3166,15 @@
   },
   {
    "id": "geography-00211",
-   "question": "Which of the following dams is built on the river Chenab?",
+   "question": "Which of the following dams is built on the river Ganga?",
    "options": [
-    "Rihand Dam",
-    "Koyna Dam",
-    "Salal Dam",
-    "Bhakra Nangal Dam"
+    "Maithon Dam",
+    "Polavaram Dam",
+    "Farakka Barrage",
+    "Mettur Dam"
    ],
    "answer": 2,
-   "explanation": "Salal Dam is built on the Chenab.",
+   "explanation": "Farakka Barrage is built on the Ganga.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3183,12 +3183,12 @@
    "id": "geography-00212",
    "question": "Lipulekh Pass pass is located in which state or union territory?",
    "options": [
+    "Kerala",
     "Uttarakhand",
-    "Ladakh",
-    "Arunachal Pradesh",
-    "Sikkim"
+    "Himachal Pradesh",
+    "Ladakh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Lipulekh Pass is located in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -3198,10 +3198,10 @@
    "id": "geography-00213",
    "question": "Which imaginary line passes through India?",
    "options": [
-    "Maharashtra",
+    "Ireland",
     "Tropic of Cancer",
     "Kanchenjunga",
-    "Yangtze"
+    "Gujarat"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -3211,12 +3211,12 @@
   },
   {
    "id": "geography-00214",
-   "question": "Which is the largest island in the world?",
+   "question": "Where are the Ellora Caves located?",
    "options": [
-    "Indian Ocean",
-    "Greenland",
-    "Africa",
-    "Arma Konda"
+    "Sadbhawna Shikhar",
+    "Maharashtra",
+    "Jawaharlal Nehru Port",
+    "Mumbai"
    ],
    "answer": 1,
    "explanation": "Geography fact.",
@@ -3226,14 +3226,14 @@
   },
   {
    "id": "geography-00215",
-   "question": "Which place receives the highest rainfall in India?",
+   "question": "In geography and Earth science, which answer matches: Which place receives the highest rainfall in India?",
    "options": [
-    "Igneous rock",
-    "Geology",
     "Mawsynram",
-    "Focus"
+    "Crust",
+    "Stratosphere",
+    "Tropical monsoon climate"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which place receives the highest rainfall in India — Mawsynram.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -3243,28 +3243,28 @@
    "id": "geography-00216",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Red soil - Found in hilly and forest regions",
-    "Red soil - Also called regur, ideal for cotton",
-    "Red soil - Formed by leaching in high rainfall areas",
-    "Red soil - Formed from crystalline rocks, rich in iron"
+    "Mountain soil - Formed from crystalline rocks, rich in iron",
+    "Mountain soil - Also called regur, ideal for cotton",
+    "Mountain soil - Found in hilly and forest regions",
+    "Mountain soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 3,
-   "explanation": "Only Red soil - Formed from crystalline rocks, rich in iron is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00217",
-   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
    "options": [
-    "Mica",
-    "Limestone",
-    "Barytes",
-    "Coal"
+    "Petroleum",
+    "Manganese",
+    "Rock phosphate",
+    "Sillimanite"
    ],
    "answer": 2,
-   "explanation": "Barytes is found in Andhra Pradesh.",
+   "explanation": "Rock phosphate is found in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3273,12 +3273,12 @@
    "id": "geography-00218",
    "question": "What is the capital of Bihar?",
    "options": [
-    "Chandigarh",
     "Hyderabad",
-    "Bengaluru",
-    "Patna"
+    "Patna",
+    "Dispur",
+    "Bhopal"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Bihar is Patna.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3288,12 +3288,12 @@
    "id": "geography-00219",
    "question": "The river Penna originates from which of the following?",
    "options": [
+    "Janapav Hill",
     "Nandi Hills",
-    "Multai",
-    "Amarkantak",
-    "Mahabaleshwar"
+    "Trimbakeshwar",
+    "Beas Kund"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Penna originates from Nandi Hills.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3301,15 +3301,15 @@
   },
   {
    "id": "geography-00220",
-   "question": "Which of the following dams is built on the river Chenab?",
+   "question": "Which of the following dams is built on the river Bhagirathi?",
    "options": [
-    "Rihand Dam",
-    "Dul Hasti Dam",
-    "Panchet Dam",
-    "Sardar Sarovar Dam"
+    "Idukki Dam",
+    "Tehri Dam",
+    "Bhavani Sagar Dam",
+    "Omkareshwar Dam"
    ],
    "answer": 1,
-   "explanation": "Dul Hasti Dam is built on the Chenab.",
+   "explanation": "Tehri Dam is built on the Bhagirathi.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3318,12 +3318,12 @@
    "id": "geography-00221",
    "question": "Shencottah Gap pass is located in which state or union territory?",
    "options": [
-    "Tamil Nadu",
-    "Rajasthan",
-    "Uttarakhand",
-    "Kerala"
+    "Ladakh",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Tamil Nadu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Shencottah Gap is located in Tamil Nadu.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -3333,10 +3333,10 @@
    "id": "geography-00222",
    "question": "Which Indian city is called the Manchester of India?",
    "options": [
-    "Kanchenjunga",
-    "Asia",
+    "Tibet",
+    "India",
     "Ahmedabad",
-    "New York"
+    "Canada"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -3346,14 +3346,14 @@
   },
   {
    "id": "geography-00223",
-   "question": "Which country is known as the Land of Kangaroos?",
+   "question": "In which country is the Atacama Desert located?",
    "options": [
-    "OPEC",
-    "Australia",
-    "Indonesia",
-    "Odisha"
+    "Gobind Ballabh Pant Sagar",
+    "Indian Ocean",
+    "Iran",
+    "Chile"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -3361,14 +3361,14 @@
   },
   {
    "id": "geography-00224",
-   "question": "Which is the hardest natural mineral?",
+   "question": "In geography and Earth science, which answer matches: Which is the hardest natural mineral?",
    "options": [
     "Venus",
-    "Coromandel Coast",
     "Diamond",
-    "Tropical monsoon climate"
+    "Tropical monsoon climate",
+    "Geology"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which is the hardest natural mineral — Diamond.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -3378,28 +3378,28 @@
    "id": "geography-00225",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Black soil - Formed in waterlogged areas with organic matter",
-    "Black soil - Formed by leaching in high rainfall areas",
-    "Black soil - Also called regur, ideal for cotton",
-    "Black soil - Most fertile soil, found in the northern plains"
+    "Desert soil - Formed by leaching in high rainfall areas",
+    "Desert soil - Formed from crystalline rocks, rich in iron",
+    "Desert soil - Formed in waterlogged areas with organic matter",
+    "Desert soil - Sandy soil of arid regions"
    ],
-   "answer": 2,
-   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00226",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "question": "Which mineral is found in large quantities in Jharkhand?",
    "options": [
-    "Mica",
-    "Gypsum",
-    "Natural gas",
-    "Manganese"
+    "Uranium",
+    "Barytes",
+    "Petroleum",
+    "Sillimanite"
    ],
-   "answer": 1,
-   "explanation": "Gypsum is found in Rajasthan.",
+   "answer": 0,
+   "explanation": "Uranium is found in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3409,11 +3409,11 @@
    "question": "What is the capital of Goa?",
    "options": [
     "Shimla",
-    "Panaji",
-    "Hyderabad",
-    "Lucknow"
+    "Imphal",
+    "Mumbai",
+    "Panaji"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Goa is Panaji.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3423,10 +3423,10 @@
    "id": "geography-00228",
    "question": "The river Bhima originates from which of the following?",
    "options": [
-    "Mahabaleshwar",
+    "Nepal Himalayas",
     "Bhimashankar",
-    "Baralacha La",
-    "Amarkantak"
+    "Gangotri Glacier",
+    "Chamba"
    ],
    "answer": 1,
    "explanation": "Bhima originates from Bhimashankar.",
@@ -3436,15 +3436,15 @@
   },
   {
    "id": "geography-00229",
-   "question": "Which of the following dams is built on the river Mahanadi?",
+   "question": "Which of the following dams is built on the river Narmada?",
    "options": [
-    "Tehri Dam",
+    "Srisailam Dam",
     "Bhakra Nangal Dam",
-    "Hirakud Dam",
-    "Rihand Dam"
+    "Indira Sagar Dam",
+    "Panchet Dam"
    ],
    "answer": 2,
-   "explanation": "Hirakud Dam is built on the Mahanadi.",
+   "explanation": "Indira Sagar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
@@ -3453,12 +3453,12 @@
    "id": "geography-00230",
    "question": "Bomdila Pass pass is located in which state or union territory?",
    "options": [
-    "Tamil Nadu",
+    "Uttarakhand",
     "Ladakh",
-    "Arunachal Pradesh",
-    "Himachal Pradesh"
+    "Kerala",
+    "Arunachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Bomdila Pass is located in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
@@ -3468,12 +3468,12 @@
    "id": "geography-00231",
    "question": "Which country is known as the Land of Windmills?",
    "options": [
-    "Kanpur",
-    "New York",
+    "Australia",
     "Lake Superior",
-    "Netherlands"
+    "Netherlands",
+    "La Paz"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3481,14 +3481,14 @@
   },
   {
    "id": "geography-00232",
-   "question": "How many continents are there on Earth?",
+   "question": "Which Indian city is called the City of Palaces?",
    "options": [
-    "Brazil",
-    "Seven",
-    "Tropic of Cancer",
-    "Sikkim"
+    "Jaipur",
+    "Rome",
+    "Ganga",
+    "Kolkata"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -3496,11 +3496,11 @@
   },
   {
    "id": "geography-00233",
-   "question": "What are the pre-monsoon showers in Kerala called?",
+   "question": "In geography and Earth science, which answer matches: What are the pre-monsoon showers in Kerala called?",
    "options": [
-    "Mars",
-    "Jupiter",
-    "Outer core",
+    "Norwester (Kal Baisakhi)",
+    "Wind vane",
+    "Mawsynram",
     "Mango showers"
    ],
    "answer": 3,
@@ -3513,28 +3513,28 @@
    "id": "geography-00234",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Black soil - Found in hilly and forest regions",
-    "Black soil - Also called regur, ideal for cotton",
-    "Black soil - Most fertile soil, found in the northern plains",
-    "Black soil - Contains excess salt, found in dry coastal areas"
+    "Desert soil - Most fertile soil, found in the northern plains",
+    "Desert soil - Sandy soil of arid regions",
+    "Desert soil - Formed in waterlogged areas with organic matter",
+    "Desert soil - Formed by leaching in high rainfall areas"
    ],
    "answer": 1,
-   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
+   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00235",
-   "question": "Which mineral is found in large quantities in Odisha?",
+   "question": "Which mineral is found in large quantities in Assam?",
    "options": [
-    "Copper",
-    "Coal",
-    "Iron ore",
-    "Mica"
+    "Lead and zinc",
+    "Barytes",
+    "Limestone",
+    "Petroleum"
    ],
-   "answer": 2,
-   "explanation": "Iron ore is found in Odisha.",
+   "answer": 3,
+   "explanation": "Petroleum is found in Assam.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3543,12 +3543,12 @@
    "id": "geography-00236",
    "question": "What is the capital of Mizoram?",
    "options": [
-    "Bhopal",
-    "Aizawl",
+    "Kohima",
+    "Shimla",
     "Jaipur",
-    "Bengaluru"
+    "Aizawl"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Mizoram is Aizawl.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3558,12 +3558,12 @@
    "id": "geography-00237",
    "question": "The river Sutlej originates from which of the following?",
    "options": [
-    "Vindhya Range",
-    "Talakaveri",
     "Rakas Lake",
-    "Amarkantak"
+    "Vindhya Range",
+    "Sihawa",
+    "Trimbakeshwar"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Sutlej originates from Rakas Lake.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3571,30 +3571,30 @@
   },
   {
    "id": "geography-00238",
-   "question": "Which of the following dams is built on the river Bhagirathi?",
+   "question": "Which of the following dams is built on the river Kaveri?",
    "options": [
-    "Dul Hasti Dam",
-    "Tehri Dam",
     "Idukki Dam",
-    "Indira Sagar Dam"
+    "Mettur Dam",
+    "Sardar Sarovar Dam",
+    "Koyna Dam"
    ],
    "answer": 1,
-   "explanation": "Tehri Dam is built on the Bhagirathi.",
+   "explanation": "Mettur Dam is built on the Kaveri.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00239",
-   "question": "Which of the following passes is located in Maharashtra?",
+   "question": "Which of the following passes is located in Sikkim?",
    "options": [
-    "Zoji La",
-    "Bhor Ghat",
-    "Rohtang Pass",
-    "Jelep La"
+    "Diphu Pass",
+    "Nathu La",
+    "Araku Valley Pass",
+    "Se La Pass"
    ],
    "answer": 1,
-   "explanation": "Bhor Ghat is a pass in Maharashtra.",
+   "explanation": "Nathu La is a pass in Sikkim.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -3603,12 +3603,12 @@
    "id": "geography-00240",
    "question": "Which is the largest bay in the world?",
    "options": [
-    "Dead Sea",
-    "Strait of Malacca",
-    "Jammu and Kashmir",
-    "Bay of Bengal"
+    "Pacific Ocean",
+    "Ahmedabad",
+    "Bay of Bengal",
+    "Atacama Desert"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -3616,14 +3616,14 @@
   },
   {
    "id": "geography-00241",
-   "question": "Which is the highest peak in India?",
+   "question": "Which Indian state does not have a coastline?",
    "options": [
-    "Kanchenjunga",
-    "Mumbai",
-    "Strait of Hormuz",
-    "Bering Strait"
+    "Kibithu",
+    "Chhattisgarh",
+    "Latitude",
+    "India"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -3631,14 +3631,14 @@
   },
   {
    "id": "geography-00242",
-   "question": "What percentage of the atmosphere is oxygen?",
+   "question": "In geography and Earth science, which answer matches: What percentage of the atmosphere is oxygen?",
    "options": [
-    "Core",
-    "Igneous rock",
-    "Oxygen",
-    "About 21 per cent"
+    "Norwester (Kal Baisakhi)",
+    "Rain gauge",
+    "About 21 per cent",
+    "Eight"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "What percentage of the atmosphere is oxygen — About 21 per cent.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -3646,117 +3646,132 @@
   },
   {
    "id": "geography-00243",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Gypsum",
-    "Copper",
-    "Chromite",
-    "Lead and zinc"
+    "Saline soil - Found in hilly and forest regions",
+    "Saline soil - Contains excess salt, found in dry coastal areas",
+    "Saline soil - Most fertile soil, found in the northern plains",
+    "Saline soil - Sandy soil of arid regions"
    ],
    "answer": 1,
-   "explanation": "Copper is found in Rajasthan.",
-   "topic": "Minerals and States",
+   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
+   "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00244",
+   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
+   "options": [
+    "Graphite",
+    "Diamond",
+    "Mica",
+    "Iron ore"
+   ],
+   "answer": 2,
+   "explanation": "Mica is found in Andhra Pradesh.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00245",
    "question": "What is the capital of Telangana?",
    "options": [
-    "Hyderabad",
     "Gangtok",
-    "Chandigarh",
-    "Kolkata"
+    "Mumbai",
+    "Hyderabad",
+    "Aizawl"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Telangana is Hyderabad.",
    "topic": "States and Capitals",
    "level": 1,
    "source": "generated"
   },
   {
-   "id": "geography-00245",
+   "id": "geography-00246",
    "question": "The river Kosi originates from which of the following?",
    "options": [
-    "Baralacha La",
-    "Nepal Himalayas",
-    "Chamba",
-    "Sivagiri Hills"
+    "Bokhar Chu",
+    "Talakaveri",
+    "Amarkantak",
+    "Nepal Himalayas"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Kosi originates from Nepal Himalayas.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00246",
+   "id": "geography-00247",
    "question": "Which of the following dams is built on the river Narmada?",
    "options": [
-    "Baglihar Dam",
+    "Rihand Dam",
+    "Bhakra Nangal Dam",
     "Sardar Sarovar Dam",
-    "Indira Sagar Dam",
-    "Bhavani Sagar Dam"
+    "Mettur Dam"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sardar Sarovar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00247",
-   "question": "Which of the following passes is located in Kerala?",
+   "id": "geography-00248",
+   "question": "Which of the following passes is located in Ladakh?",
    "options": [
-    "Shencottah Gap",
+    "Diphu Pass",
     "Nathu La",
-    "Palakkad Gap",
-    "Se La Pass"
+    "Chang La",
+    "Pangsau Pass"
    ],
    "answer": 2,
-   "explanation": "Palakkad Gap is a pass in Kerala.",
+   "explanation": "Chang La is a pass in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00248",
+   "id": "geography-00249",
    "question": "Which city is known as the Eternal City?",
    "options": [
-    "Wular Lake",
-    "Antarctic Desert",
-    "Australia",
-    "Rome"
+    "Lake Superior",
+    "Kanpur",
+    "Rome",
+    "Tamil Nadu"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00249",
-   "question": "Where is the Brihadeeswarar Temple located?",
+   "id": "geography-00250",
+   "question": "Which sea has no coastline?",
    "options": [
-    "Bihar",
-    "Jodhpur",
-    "Thanjavur",
-    "Mussoorie"
+    "Sargasso Sea",
+    "Indian Ocean",
+    "Tapti",
+    "Godavari"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00250",
-   "question": "Which instrument measures wind direction?",
+   "id": "geography-00251",
+   "question": "In geography and Earth science, which answer matches: Which instrument measures wind direction?",
    "options": [
-    "Stratosphere",
+    "Core",
     "Wind vane",
-    "From the land to the sea",
-    "Eye"
+    "Richter scale",
+    "Venus"
    ],
    "answer": 1,
    "explanation": "Which instrument measures wind direction — Wind vane.",
@@ -3765,43 +3780,43 @@
    "source": "generated"
   },
   {
-   "id": "geography-00251",
+   "id": "geography-00252",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Desert soil - Sandy soil of arid regions",
-    "Desert soil - Also called regur, ideal for cotton",
-    "Desert soil - Formed by leaching in high rainfall areas",
-    "Desert soil - Formed from crystalline rocks, rich in iron"
+    "Saline soil - Most fertile soil, found in the northern plains",
+    "Saline soil - Also called regur, ideal for cotton",
+    "Saline soil - Contains excess salt, found in dry coastal areas",
+    "Saline soil - Formed in waterlogged areas with organic matter"
    ],
-   "answer": 0,
-   "explanation": "Only Desert soil - Sandy soil of arid regions is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Saline soil - Contains excess salt, found in dry coastal areas is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00252",
+   "id": "geography-00253",
    "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Graphite",
+    "Barytes",
+    "Rock phosphate",
     "Manganese",
-    "Lead and zinc",
-    "Uranium"
+    "Coal"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Manganese is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00253",
+   "id": "geography-00254",
    "question": "What is the capital of Uttarakhand?",
    "options": [
     "Dehradun",
     "Dispur",
-    "Panaji",
-    "Patna"
+    "Aizawl",
+    "Jaipur"
    ],
    "answer": 0,
    "explanation": "The capital of Uttarakhand is Dehradun.",
@@ -3810,121 +3825,106 @@
    "source": "generated"
   },
   {
-   "id": "geography-00254",
+   "id": "geography-00255",
    "question": "The river Tungabhadra originates from which of the following?",
    "options": [
-    "Baralacha La",
+    "Kudali",
     "Trimbakeshwar",
-    "Nepal Himalayas",
-    "Kudali"
+    "Varusanadu Hills",
+    "Ambutirtha"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Tungabhadra originates from Kudali.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00255",
-   "question": "Which of the following dams is built on the river Narmada?",
+   "id": "geography-00256",
+   "question": "Which of the following dams is built on the river Krishna?",
    "options": [
-    "Indira Sagar Dam",
-    "Omkareshwar Dam",
-    "Nagarjuna Sagar Dam",
-    "Hirakud Dam"
+    "Polavaram Dam",
+    "Baglihar Dam",
+    "Idukki Dam",
+    "Srisailam Dam"
    ],
-   "answer": 1,
-   "explanation": "Omkareshwar Dam is built on the Narmada.",
+   "answer": 3,
+   "explanation": "Srisailam Dam is built on the Krishna.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00256",
-   "question": "Which of the following passes is located in Ladakh?",
+   "id": "geography-00257",
+   "question": "Which of the following passes is located in Maharashtra?",
    "options": [
+    "Bhor Ghat",
     "Fotu La",
-    "Rohtang Pass",
     "Baralacha La",
-    "Pangsau Pass"
+    "Araku Valley Pass"
    ],
    "answer": 0,
-   "explanation": "Fotu La is a pass in Ladakh.",
+   "explanation": "Bhor Ghat is a pass in Maharashtra.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00257",
+   "id": "geography-00258",
    "question": "Which city is called the City of Canals?",
    "options": [
-    "Gulf of Mexico",
-    "Mauna Loa",
-    "Venice",
-    "Mount Kilimanjaro"
+    "Chilika Lake",
+    "Prime Meridian",
+    "Indonesia",
+    "Venice"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00258",
-   "question": "Which is the highest peak of the Satpura range?",
+   "id": "geography-00259",
+   "question": "Which Indian state is called the Granary of India?",
    "options": [
-    "Ganga",
-    "Bering Strait",
-    "Visakhapatnam Port",
-    "Dhupgarh"
+    "Caspian Sea",
+    "Punjab",
+    "Andes",
+    "Bihar"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00259",
-   "question": "Which place in India receives the lowest rainfall?",
+   "id": "geography-00260",
+   "question": "In geography and Earth science, which answer matches: Which place in India receives the lowest rainfall?",
    "options": [
+    "Talc",
+    "Epicentre",
     "Jaisalmer",
-    "Monsoon",
-    "Tropical monsoon climate",
     "Eye"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which place in India receives the lowest rainfall — Jaisalmer.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00260",
-   "question": "Which of the following pairs of soil and feature is correctly matched?",
-   "options": [
-    "Peaty soil - Also called regur, ideal for cotton",
-    "Peaty soil - Formed by leaching in high rainfall areas",
-    "Peaty soil - Found in hilly and forest regions",
-    "Peaty soil - Formed in waterlogged areas with organic matter"
-   ],
-   "answer": 3,
-   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "geography-00261",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Lead and zinc",
-    "Rock phosphate",
-    "Bauxite",
-    "Iron ore"
+    "Coal",
+    "Uranium",
+    "Graphite",
+    "Petroleum"
    ],
-   "answer": 1,
-   "explanation": "Rock phosphate is found in Rajasthan.",
+   "answer": 2,
+   "explanation": "Graphite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
@@ -3933,12 +3933,12 @@
    "id": "geography-00262",
    "question": "What is the capital of Maharashtra?",
    "options": [
-    "Dispur",
-    "Shimla",
     "Mumbai",
-    "Chandigarh"
+    "Dispur",
+    "Panaji",
+    "Patna"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The capital of Maharashtra is Mumbai.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3948,12 +3948,12 @@
    "id": "geography-00263",
    "question": "The river Brahmaputra originates from which of the following?",
    "options": [
-    "Talakaveri",
-    "Yamunotri Glacier",
     "Angsi Glacier",
-    "Sivagiri Hills"
+    "Sivagiri Hills",
+    "Verinag",
+    "Bhimashankar"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Brahmaputra originates from Angsi Glacier.",
    "topic": "Rivers of India",
    "level": 3,
@@ -3961,30 +3961,30 @@
   },
   {
    "id": "geography-00264",
-   "question": "Which of the following dams is built on the river Chenab?",
+   "question": "Which of the following dams is built on the river Krishna?",
    "options": [
-    "Baglihar Dam",
+    "Panchet Dam",
+    "Omkareshwar Dam",
     "Nagarjuna Sagar Dam",
-    "Idukki Dam",
     "Polavaram Dam"
    ],
-   "answer": 0,
-   "explanation": "Baglihar Dam is built on the Chenab.",
+   "answer": 2,
+   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00265",
-   "question": "Which of the following passes is located in Rajasthan?",
+   "question": "Which of the following passes is located in Tamil Nadu?",
    "options": [
-    "Baralacha La",
-    "Shencottah Gap",
-    "Shipki La",
-    "Haldighati Pass"
+    "Rohtang Pass",
+    "Niti Pass",
+    "Bomdila Pass",
+    "Shencottah Gap"
    ],
    "answer": 3,
-   "explanation": "Haldighati Pass is a pass in Rajasthan.",
+   "explanation": "Shencottah Gap is a pass in Tamil Nadu.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -3993,9 +3993,9 @@
    "id": "geography-00266",
    "question": "Which Indian city is called the Blue City?",
    "options": [
-    "Dead Sea",
-    "Atacama Desert",
-    "Indira Point",
+    "Bay of Bengal",
+    "Arctic Ocean",
+    "Mount Everest",
     "Jodhpur"
    ],
    "answer": 3,
@@ -4006,14 +4006,14 @@
   },
   {
    "id": "geography-00267",
-   "question": "Which is the oldest port of India?",
+   "question": "Which is the smallest landlocked country?",
    "options": [
-    "Mongolia",
+    "Maharashtra",
+    "Russia",
     "Kolkata Port",
-    "Punjab",
-    "Bihar"
+    "Vatican City"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -4021,14 +4021,14 @@
   },
   {
    "id": "geography-00268",
-   "question": "Which is the most abundant metal in the Earth's crust?",
+   "question": "In geography and Earth science, which answer matches: Which is the most abundant metal in the Earth's crust?",
    "options": [
-    "Venus",
-    "Lava",
+    "Talc",
     "Aluminium",
-    "Seismograph"
+    "Rain gauge",
+    "Magma"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Which is the most abundant metal in the Earth's crust — Aluminium.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4038,43 +4038,43 @@
    "id": "geography-00269",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Peaty soil - Formed in waterlogged areas with organic matter",
-    "Peaty soil - Formed by leaching in high rainfall areas",
-    "Peaty soil - Contains excess salt, found in dry coastal areas",
-    "Peaty soil - Most fertile soil, found in the northern plains"
+    "Laterite soil - Formed from crystalline rocks, rich in iron",
+    "Laterite soil - Also called regur, ideal for cotton",
+    "Laterite soil - Found in hilly and forest regions",
+    "Laterite soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 0,
-   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Laterite soil - Formed by leaching in high rainfall areas is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00270",
-   "question": "Which mineral is found in large quantities in Odisha?",
+   "question": "Which mineral is found in large quantities in Karnataka?",
    "options": [
-    "Graphite",
-    "Bauxite",
-    "Chromite",
-    "Kyanite"
+    "Sillimanite",
+    "Coal",
+    "Mica",
+    "Gold"
    ],
-   "answer": 0,
-   "explanation": "Graphite is found in Odisha.",
+   "answer": 3,
+   "explanation": "Gold is found in Karnataka.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00271",
-   "question": "Shimla is the capital of which Indian state?",
+   "question": "Chandigarh is the capital of which Indian state?",
    "options": [
-    "Uttarakhand",
-    "Madhya Pradesh",
-    "Himachal Pradesh",
-    "Meghalaya"
+    "Nagaland",
+    "Gujarat",
+    "Odisha",
+    "Punjab"
    ],
-   "answer": 2,
-   "explanation": "Shimla is the capital of Himachal Pradesh.",
+   "answer": 3,
+   "explanation": "Chandigarh is the capital of Punjab.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
@@ -4083,9 +4083,9 @@
    "id": "geography-00272",
    "question": "The river Sabarmati originates from which of the following?",
    "options": [
-    "Nandi Hills",
-    "Nepal Himalayas",
-    "Mahabaleshwar",
+    "Yamunotri Glacier",
+    "Beas Kund",
+    "Satopanth Glacier",
     "Udaipur"
    ],
    "answer": 3,
@@ -4096,30 +4096,30 @@
   },
   {
    "id": "geography-00273",
-   "question": "Which of the following dams is built on the river Sutlej?",
+   "question": "Which of the following dams is built on the river Damodar?",
    "options": [
-    "Bhavani Sagar Dam",
+    "Hirakud Dam",
+    "Sardar Sarovar Dam",
     "Bhakra Nangal Dam",
-    "Mettur Dam",
-    "Nagarjuna Sagar Dam"
+    "Panchet Dam"
    ],
-   "answer": 1,
-   "explanation": "Bhakra Nangal Dam is built on the Sutlej.",
+   "answer": 3,
+   "explanation": "Panchet Dam is built on the Damodar.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00274",
-   "question": "Which of the following passes is located in Tamil Nadu?",
+   "question": "Which of the following passes is located in Arunachal Pradesh?",
    "options": [
-    "Bhor Ghat",
-    "Araku Valley Pass",
-    "Rohtang Pass",
-    "Shencottah Gap"
+    "Thal Ghat",
+    "Khardung La",
+    "Nathu La",
+    "Pangsau Pass"
    ],
    "answer": 3,
-   "explanation": "Shencottah Gap is a pass in Tamil Nadu.",
+   "explanation": "Pangsau Pass is a pass in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4128,12 +4128,12 @@
    "id": "geography-00275",
    "question": "Which country has the largest population of any landlocked country?",
    "options": [
-    "Ethiopia",
-    "Ganga",
-    "Jammu and Kashmir",
-    "Sikkim"
+    "Tamil Nadu",
+    "Tibet",
+    "Mariana Trench",
+    "Ethiopia"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4141,12 +4141,12 @@
   },
   {
    "id": "geography-00276",
-   "question": "In which country is Lake Baikal located?",
+   "question": "Which country is the largest producer of silver?",
    "options": [
-    "Tamil Nadu",
-    "Tibet",
-    "Russia",
-    "Peru"
+    "Indira Col",
+    "Brazil",
+    "Mexico",
+    "Ganga"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -4156,14 +4156,14 @@
   },
   {
    "id": "geography-00277",
-   "question": "Which place receives the highest rainfall in the world?",
+   "question": "In geography and Earth science, which answer matches: Which place receives the highest rainfall in the world?",
    "options": [
-    "Stratosphere",
-    "Tropical monsoon climate",
-    "Mawsynram",
-    "Focus"
+    "Venus",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Mawsynram"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Which place receives the highest rainfall in the world — Mawsynram.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4173,43 +4173,43 @@
    "id": "geography-00278",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Mountain soil - Found in hilly and forest regions",
-    "Mountain soil - Formed from crystalline rocks, rich in iron",
-    "Mountain soil - Formed in waterlogged areas with organic matter",
-    "Mountain soil - Also called regur, ideal for cotton"
+    "Peaty soil - Sandy soil of arid regions",
+    "Peaty soil - Formed in waterlogged areas with organic matter",
+    "Peaty soil - Contains excess salt, found in dry coastal areas",
+    "Peaty soil - Also called regur, ideal for cotton"
    ],
-   "answer": 0,
-   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00279",
-   "question": "Which mineral is found in large quantities in Jharkhand?",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
    "options": [
-    "Uranium",
-    "Coal",
-    "Gold",
-    "Bauxite"
+    "Sillimanite",
+    "Manganese",
+    "Natural gas",
+    "Copper"
    ],
-   "answer": 1,
-   "explanation": "Coal is found in Jharkhand.",
+   "answer": 3,
+   "explanation": "Copper is found in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00280",
-   "question": "Dispur is the capital of which Indian state?",
+   "question": "Shimla is the capital of which Indian state?",
    "options": [
     "Assam",
-    "Sikkim",
-    "West Bengal",
-    "Madhya Pradesh"
+    "Kerala",
+    "Himachal Pradesh",
+    "Punjab"
    ],
-   "answer": 0,
-   "explanation": "Dispur is the capital of Assam.",
+   "answer": 2,
+   "explanation": "Shimla is the capital of Himachal Pradesh.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
@@ -4218,12 +4218,12 @@
    "id": "geography-00281",
    "question": "The river Mahanadi originates from which of the following?",
    "options": [
-    "Multai",
-    "Sihawa",
-    "Chamba",
-    "Udaipur"
+    "Sivagiri Hills",
+    "Angsi Glacier",
+    "Mahabaleshwar",
+    "Sihawa"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mahanadi originates from Sihawa.",
    "topic": "Rivers of India",
    "level": 3,
@@ -4231,30 +4231,30 @@
   },
   {
    "id": "geography-00282",
-   "question": "Which of the following dams is built on the river Krishna?",
+   "question": "Which of the following dams is built on the river Chenab?",
    "options": [
     "Farakka Barrage",
-    "Baglihar Dam",
-    "Srisailam Dam",
-    "Sardar Sarovar Dam"
+    "Dul Hasti Dam",
+    "Indira Sagar Dam",
+    "Rihand Dam"
    ],
-   "answer": 2,
-   "explanation": "Srisailam Dam is built on the Krishna.",
+   "answer": 1,
+   "explanation": "Dul Hasti Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00283",
-   "question": "Which of the following passes is located in Sikkim?",
+   "question": "Which of the following passes is located in Himachal Pradesh?",
    "options": [
-    "Fotu La",
-    "Nathu La",
-    "Diphu Pass",
-    "Pangsau Pass"
+    "Pir Panjal Pass",
+    "Haldighati Pass",
+    "Baralacha La",
+    "Nathu La"
    ],
-   "answer": 1,
-   "explanation": "Nathu La is a pass in Sikkim.",
+   "answer": 2,
+   "explanation": "Baralacha La is a pass in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4263,12 +4263,12 @@
    "id": "geography-00284",
    "question": "Which is the largest freshwater lake by area?",
    "options": [
-    "Tropic of Cancer",
-    "Tibetan Plateau",
-    "Chilika Lake",
-    "Lake Superior"
+    "Lake Superior",
+    "Maharashtra",
+    "Goa",
+    "Venice"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4276,14 +4276,14 @@
   },
   {
    "id": "geography-00285",
-   "question": "Where is the Gateway of India located?",
+   "question": "Which country is the largest exporter of crude oil?",
    "options": [
-    "Goa",
-    "Bhopal",
-    "Mumbai",
-    "Chilika Lake"
+    "Saudi Arabia",
+    "United States of America",
+    "Chile",
+    "Ganga"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -4291,14 +4291,14 @@
   },
   {
    "id": "geography-00286",
-   "question": "Which planet has the shortest day?",
+   "question": "In geography and Earth science, which answer matches: Which planet has the shortest day?",
    "options": [
-    "Oxygen",
-    "South-west monsoon",
     "Jupiter",
-    "Epicentre"
+    "Geology",
+    "Venus",
+    "Saturn"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Which planet has the shortest day — Jupiter.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4308,88 +4308,88 @@
    "id": "geography-00287",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Mountain soil - Formed in waterlogged areas with organic matter",
-    "Mountain soil - Found in hilly and forest regions",
-    "Mountain soil - Most fertile soil, found in the northern plains",
-    "Mountain soil - Formed from crystalline rocks, rich in iron"
+    "Peaty soil - Also called regur, ideal for cotton",
+    "Peaty soil - Formed from crystalline rocks, rich in iron",
+    "Peaty soil - Formed in waterlogged areas with organic matter",
+    "Peaty soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 1,
-   "explanation": "Only Mountain soil - Found in hilly and forest regions is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Peaty soil - Formed in waterlogged areas with organic matter is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00288",
-   "question": "Which mineral is found in large quantities in Maharashtra?",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Diamond",
-    "Graphite",
-    "Sillimanite",
-    "Manganese"
+    "Gold",
+    "Uranium",
+    "Natural gas",
+    "Chromite"
    ],
-   "answer": 2,
-   "explanation": "Sillimanite is found in Maharashtra.",
+   "answer": 3,
+   "explanation": "Chromite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00289",
-   "question": "Imphal is the capital of which Indian state?",
+   "question": "Dispur is the capital of which Indian state?",
    "options": [
-    "Sikkim",
-    "Uttar Pradesh",
-    "Bihar",
-    "Manipur"
+    "Mizoram",
+    "Gujarat",
+    "Nagaland",
+    "Assam"
    ],
    "answer": 3,
-   "explanation": "Imphal is the capital of Manipur.",
+   "explanation": "Dispur is the capital of Assam.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00290",
-   "question": "Kudali is the origin of which river?",
+   "question": "Udaipur is the origin of which river?",
    "options": [
-    "Betwa",
-    "Ravi",
-    "Tungabhadra",
-    "Kaveri"
+    "Chenab",
+    "Tapti",
+    "Kosi",
+    "Sabarmati"
    ],
-   "answer": 2,
-   "explanation": "Kudali is the origin of the river Tungabhadra.",
+   "answer": 3,
+   "explanation": "Udaipur is the origin of the river Sabarmati.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00291",
-   "question": "Which of the following dams is built on the river Koyna?",
+   "question": "Which of the following dams is built on the river Bhavani?",
    "options": [
-    "Tehri Dam",
-    "Idukki Dam",
-    "Bhakra Nangal Dam",
-    "Koyna Dam"
+    "Rihand Dam",
+    "Indira Sagar Dam",
+    "Bhavani Sagar Dam",
+    "Hirakud Dam"
    ],
-   "answer": 3,
-   "explanation": "Koyna Dam is built on the Koyna.",
+   "answer": 2,
+   "explanation": "Bhavani Sagar Dam is built on the Bhavani.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00292",
-   "question": "Which of the following passes is located in Maharashtra?",
+   "question": "Which of the following passes is located in Himachal Pradesh?",
    "options": [
-    "Zoji La",
-    "Khardung La",
-    "Haldighati Pass",
-    "Thal Ghat"
+    "Se La Pass",
+    "Niti Pass",
+    "Lipulekh Pass",
+    "Rohtang Pass"
    ],
    "answer": 3,
-   "explanation": "Thal Ghat is a pass in Maharashtra.",
+   "explanation": "Rohtang Pass is a pass in Himachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4398,12 +4398,12 @@
    "id": "geography-00293",
    "question": "Which is the largest plateau in the world?",
    "options": [
-    "Venice",
-    "Bengaluru",
-    "Australia",
-    "Tibetan Plateau"
+    "Tibetan Plateau",
+    "Punjab",
+    "Nathu La",
+    "Paris"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4411,14 +4411,14 @@
   },
   {
    "id": "geography-00294",
-   "question": "Where is the Colosseum located?",
+   "question": "Which is the largest country in the world by area?",
    "options": [
-    "Rome",
-    "Panama",
-    "Chile",
-    "Marina Beach"
+    "Tamil Nadu",
+    "Maharashtra",
+    "Madhya Pradesh",
+    "Russia"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -4426,14 +4426,14 @@
   },
   {
    "id": "geography-00295",
-   "question": "Which type of rock is formed by heat and pressure?",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed by heat and pressure?",
    "options": [
+    "Norwester (Kal Baisakhi)",
+    "Coromandel Coast",
     "Metamorphic rock",
-    "Jaisalmer",
-    "From the sea to the land",
-    "Diamond"
+    "Jaisalmer"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which type of rock is formed by heat and pressure — Metamorphic rock.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4443,88 +4443,88 @@
    "id": "geography-00296",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Alluvial soil - Most fertile soil, found in the northern plains",
-    "Alluvial soil - Formed in waterlogged areas with organic matter",
-    "Alluvial soil - Sandy soil of arid regions",
-    "Alluvial soil - Formed by leaching in high rainfall areas"
+    "Black soil - Formed from crystalline rocks, rich in iron",
+    "Black soil - Sandy soil of arid regions",
+    "Black soil - Also called regur, ideal for cotton",
+    "Black soil - Most fertile soil, found in the northern plains"
    ],
-   "answer": 0,
-   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00297",
-   "question": "Which mineral is found in large quantities in Madhya Pradesh?",
+   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
    "options": [
-    "Copper",
-    "Chromite",
-    "Coal",
-    "Limestone"
+    "Sillimanite",
+    "Iron ore",
+    "Barytes",
+    "Gypsum"
    ],
-   "answer": 3,
-   "explanation": "Limestone is found in Madhya Pradesh.",
+   "answer": 2,
+   "explanation": "Barytes is found in Andhra Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00298",
-   "question": "Gangtok is the capital of which Indian state?",
+   "question": "Bengaluru is the capital of which Indian state?",
    "options": [
-    "Himachal Pradesh",
-    "Sikkim",
-    "Kerala",
-    "Bihar"
+    "Karnataka",
+    "Chhattisgarh",
+    "Nagaland",
+    "Tamil Nadu"
    ],
-   "answer": 1,
-   "explanation": "Gangtok is the capital of Sikkim.",
+   "answer": 0,
+   "explanation": "Bengaluru is the capital of Karnataka.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00299",
-   "question": "Udaipur is the origin of which river?",
+   "question": "Chamba is the origin of which river?",
    "options": [
-    "Sharavati",
-    "Betwa",
-    "Sabarmati",
-    "Alaknanda"
+    "Periyar",
+    "Ravi",
+    "Chambal",
+    "Tungabhadra"
    ],
-   "answer": 2,
-   "explanation": "Udaipur is the origin of the river Sabarmati.",
+   "answer": 1,
+   "explanation": "Chamba is the origin of the river Ravi.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00300",
-   "question": "Which of the following dams is built on the river Barakar?",
+   "question": "Which of the following dams is built on the river Rihand?",
    "options": [
-    "Srisailam Dam",
-    "Bhakra Nangal Dam",
-    "Idukki Dam",
-    "Maithon Dam"
+    "Rihand Dam",
+    "Salal Dam",
+    "Indira Sagar Dam",
+    "Srisailam Dam"
    ],
-   "answer": 3,
-   "explanation": "Maithon Dam is built on the Barakar.",
+   "answer": 0,
+   "explanation": "Rihand Dam is built on the Rihand.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00301",
-   "question": "Which of the following passes is located in Ladakh?",
+   "question": "Which of the following passes is located in Uttarakhand?",
    "options": [
-    "Chang La",
+    "Bhor Ghat",
     "Zoji La",
-    "Se La Pass",
+    "Shipki La",
     "Mana Pass"
    ],
-   "answer": 0,
-   "explanation": "Chang La is a pass in Ladakh.",
+   "answer": 3,
+   "explanation": "Mana Pass is a pass in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4533,12 +4533,12 @@
    "id": "geography-00302",
    "question": "Which country is called the Roof of the World?",
    "options": [
-    "Strait of Gibraltar",
-    "Kerala",
-    "Nile",
-    "Tibet"
+    "Jaipur",
+    "Tibet",
+    "Tibetan Plateau",
+    "Arctic Ocean"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4546,14 +4546,14 @@
   },
   {
    "id": "geography-00303",
-   "question": "What is the time difference between Indian Standard Time and Greenwich Mean Time?",
+   "question": "Which is the largest country with no coastline?",
    "options": [
-    "Japan",
-    "Ooty",
-    "Russia",
-    "Five and a half hours"
+    "Roopkund Lake",
+    "Kazakhstan",
+    "Lake Superior",
+    "Andes"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -4561,14 +4561,14 @@
   },
   {
    "id": "geography-00304",
-   "question": "Which type of rock is formed from cooled magma?",
+   "question": "In geography and Earth science, which answer matches: Which type of rock is formed from cooled magma?",
    "options": [
+    "Tropical monsoon climate",
+    "Magma",
     "Igneous rock",
-    "Lava",
-    "Hygrometer",
-    "Stratosphere"
+    "Oxygen"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Which type of rock is formed from cooled magma — Igneous rock.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4578,88 +4578,88 @@
    "id": "geography-00305",
    "question": "Which of the following pairs of soil and feature is correctly matched?",
    "options": [
-    "Alluvial soil - Formed in waterlogged areas with organic matter",
-    "Alluvial soil - Most fertile soil, found in the northern plains",
-    "Alluvial soil - Formed by leaching in high rainfall areas",
-    "Alluvial soil - Contains excess salt, found in dry coastal areas"
+    "Black soil - Contains excess salt, found in dry coastal areas",
+    "Black soil - Formed by leaching in high rainfall areas",
+    "Black soil - Most fertile soil, found in the northern plains",
+    "Black soil - Also called regur, ideal for cotton"
    ],
-   "answer": 1,
-   "explanation": "Only Alluvial soil - Most fertile soil, found in the northern plains is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Black soil - Also called regur, ideal for cotton is correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00306",
-   "question": "Which mineral is found in large quantities in Assam?",
+   "question": "Which mineral is found in large quantities in Jharkhand?",
    "options": [
-    "Sillimanite",
     "Coal",
-    "Chromite",
-    "Petroleum"
+    "Diamond",
+    "Limestone",
+    "Chromite"
    ],
-   "answer": 3,
-   "explanation": "Petroleum is found in Assam.",
+   "answer": 0,
+   "explanation": "Coal is found in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00307",
-   "question": "Patna is the capital of which Indian state?",
+   "question": "Amaravati is the capital of which Indian state?",
    "options": [
-    "Bihar",
-    "West Bengal",
-    "Uttar Pradesh",
-    "Manipur"
+    "Mizoram",
+    "Tripura",
+    "Andhra Pradesh",
+    "West Bengal"
    ],
-   "answer": 0,
-   "explanation": "Patna is the capital of Bihar.",
+   "answer": 2,
+   "explanation": "Amaravati is the capital of Andhra Pradesh.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00308",
-   "question": "Angsi Glacier is the origin of which river?",
+   "question": "Multai is the origin of which river?",
    "options": [
-    "Godavari",
-    "Mahanadi",
-    "Vaigai",
-    "Brahmaputra"
+    "Penna",
+    "Tapti",
+    "Ravi",
+    "Krishna"
    ],
-   "answer": 3,
-   "explanation": "Angsi Glacier is the origin of the river Brahmaputra.",
+   "answer": 1,
+   "explanation": "Multai is the origin of the river Tapti.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00309",
-   "question": "Which of the following dams is built on the river Rihand?",
+   "question": "Which of the following dams is built on the river Periyar?",
    "options": [
-    "Indira Sagar Dam",
-    "Hirakud Dam",
-    "Rihand Dam",
-    "Panchet Dam"
+    "Dul Hasti Dam",
+    "Tehri Dam",
+    "Idukki Dam",
+    "Salal Dam"
    ],
    "answer": 2,
-   "explanation": "Rihand Dam is built on the Rihand.",
+   "explanation": "Idukki Dam is built on the Periyar.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00310",
-   "question": "Which of the following passes is located in Uttarakhand?",
+   "question": "Which of the following passes is located in Ladakh?",
    "options": [
-    "Haldighati Pass",
-    "Rohtang Pass",
-    "Mana Pass",
-    "Zoji La"
+    "Lipulekh Pass",
+    "Fotu La",
+    "Araku Valley Pass",
+    "Diphu Pass"
    ],
-   "answer": 2,
-   "explanation": "Mana Pass is a pass in Uttarakhand.",
+   "answer": 1,
+   "explanation": "Fotu La is a pass in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4668,12 +4668,12 @@
    "id": "geography-00311",
    "question": "Which is the largest hot desert?",
    "options": [
-    "Angel Falls",
+    "Arabian Peninsula",
+    "South China Sea",
     "Sahara Desert",
-    "Kanchenjunga",
-    "Ahmedabad"
+    "Bhutan"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4681,14 +4681,14 @@
   },
   {
    "id": "geography-00312",
-   "question": "Which river flows through the city of Ahmedabad?",
+   "question": "Which canal connects the Mediterranean Sea with the Red Sea?",
    "options": [
-    "Sabarmati",
-    "Asia",
-    "Kerala",
-    "Sundarbans"
+    "Antarctic Desert",
+    "Brazil",
+    "Indian Ocean",
+    "Suez Canal"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -4696,14 +4696,14 @@
   },
   {
    "id": "geography-00313",
-   "question": "Direction of the south-west monsoon winds?",
+   "question": "In geography and Earth science, which answer matches: Direction of the south-west monsoon winds?",
    "options": [
-    "Eight",
+    "Diamond",
+    "From the sea to the land",
     "Aluminium",
-    "Core",
-    "From the sea to the land"
+    "October to December"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Direction of the south-west monsoon winds — From the sea to the land.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4713,88 +4713,88 @@
    "id": "geography-00314",
    "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
    "options": [
+    "Red soil - Also called regur, ideal for cotton",
+    "Laterite soil - Formed by leaching in high rainfall areas",
     "Desert soil - Sandy soil of arid regions",
-    "Peaty soil - Found in hilly and forest regions",
-    "Red soil - Formed from crystalline rocks, rich in iron",
-    "Black soil - Also called regur, ideal for cotton"
+    "Alluvial soil - Most fertile soil, found in the northern plains"
    ],
-   "answer": 1,
-   "explanation": "The pair Peaty soil - Found in hilly and forest regions is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Red soil - Also called regur, ideal for cotton is not correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00315",
-   "question": "Which mineral is found in large quantities in Andhra Pradesh?",
+   "question": "Which mineral is found in large quantities in Madhya Pradesh?",
    "options": [
-    "Lead and zinc",
-    "Iron ore",
-    "Mica",
-    "Natural gas"
+    "Diamond",
+    "Kyanite",
+    "Coal",
+    "Chromite"
    ],
-   "answer": 2,
-   "explanation": "Mica is found in Andhra Pradesh.",
+   "answer": 0,
+   "explanation": "Diamond is found in Madhya Pradesh.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00316",
-   "question": "Bengaluru is the capital of which Indian state?",
+   "question": "Gandhinagar is the capital of which Indian state?",
    "options": [
+    "Uttarakhand",
     "Uttar Pradesh",
-    "Madhya Pradesh",
-    "Karnataka",
-    "Maharashtra"
+    "Gujarat",
+    "Kerala"
    ],
    "answer": 2,
-   "explanation": "Bengaluru is the capital of Karnataka.",
+   "explanation": "Gandhinagar is the capital of Gujarat.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00317",
-   "question": "Beas Kund is the origin of which river?",
+   "question": "Nepal Himalayas is the origin of which river?",
    "options": [
-    "Krishna",
+    "Penna",
+    "Kosi",
     "Beas",
-    "Indus",
-    "Ravi"
+    "Jhelum"
    ],
    "answer": 1,
-   "explanation": "Beas Kund is the origin of the river Beas.",
+   "explanation": "Nepal Himalayas is the origin of the river Kosi.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00318",
-   "question": "Which of the following dams is built on the river Godavari?",
+   "question": "Which of the following dams is built on the river Narmada?",
    "options": [
-    "Polavaram Dam",
+    "Baglihar Dam",
+    "Omkareshwar Dam",
     "Maithon Dam",
-    "Mettur Dam",
-    "Bhavani Sagar Dam"
+    "Srisailam Dam"
    ],
-   "answer": 0,
-   "explanation": "Polavaram Dam is built on the Godavari.",
+   "answer": 1,
+   "explanation": "Omkareshwar Dam is built on the Narmada.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00319",
-   "question": "Which of the following passes is located in Himachal Pradesh?",
+   "question": "Which of the following passes is located in Sikkim?",
    "options": [
-    "Shencottah Gap",
-    "Baralacha La",
+    "Thal Ghat",
+    "Jelep La",
     "Bomdila Pass",
-    "Mana Pass"
+    "Niti Pass"
    ],
    "answer": 1,
-   "explanation": "Baralacha La is a pass in Himachal Pradesh.",
+   "explanation": "Jelep La is a pass in Sikkim.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4803,12 +4803,12 @@
    "id": "geography-00320",
    "question": "Which Indian state shares the longest border with China?",
    "options": [
-    "Kanchenjunga",
-    "Nile",
-    "Mount Everest",
-    "Arunachal Pradesh"
+    "Mount Kilimanjaro",
+    "Arunachal Pradesh",
+    "Majuli",
+    "Ganga"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4816,12 +4816,12 @@
   },
   {
    "id": "geography-00321",
-   "question": "Which country is the largest producer of solar energy?",
+   "question": "Which country has the largest reserves of coal?",
    "options": [
-    "Maharashtra",
-    "Doddabetta",
-    "China",
-    "India"
+    "Pamir Plateau",
+    "Panama Canal",
+    "United States of America",
+    "Pacific Ocean"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -4831,14 +4831,14 @@
   },
   {
    "id": "geography-00322",
-   "question": "What is the hot dry wind of northern India called?",
+   "question": "In geography and Earth science, which answer matches: What is the hot dry wind of northern India called?",
    "options": [
-    "Magma",
+    "Carbon dioxide",
+    "Lava",
     "Loo",
-    "Igneous rock",
-    "Eight"
+    "Andhi"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "What is the hot dry wind of northern India called — Loo.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -4848,13 +4848,13 @@
    "id": "geography-00323",
    "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
    "options": [
-    "Black soil - Also called regur, ideal for cotton",
-    "Red soil - Formed from crystalline rocks, rich in iron",
-    "Mountain soil - Formed by leaching in high rainfall areas",
-    "Laterite soil - Formed by leaching in high rainfall areas"
+    "Laterite soil - Formed by leaching in high rainfall areas",
+    "Mountain soil - Most fertile soil, found in the northern plains",
+    "Peaty soil - Formed in waterlogged areas with organic matter",
+    "Alluvial soil - Most fertile soil, found in the northern plains"
    ],
-   "answer": 2,
-   "explanation": "The pair Mountain soil - Formed by leaching in high rainfall areas is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Mountain soil - Most fertile soil, found in the northern plains is not correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
@@ -4863,12 +4863,12 @@
    "id": "geography-00324",
    "question": "Which mineral is found in large quantities in Jharkhand?",
    "options": [
+    "Sillimanite",
     "Kyanite",
-    "Petroleum",
-    "Gold",
-    "Uranium"
+    "Chromite",
+    "Gold"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kyanite is found in Jharkhand.",
    "topic": "Minerals and States",
    "level": 3,
@@ -4876,60 +4876,60 @@
   },
   {
    "id": "geography-00325",
-   "question": "Shillong is the capital of which Indian state?",
+   "question": "Dehradun is the capital of which Indian state?",
    "options": [
-    "Uttar Pradesh",
-    "West Bengal",
-    "Meghalaya",
-    "Kerala"
+    "Kerala",
+    "Rajasthan",
+    "Chhattisgarh",
+    "Uttarakhand"
    ],
-   "answer": 2,
-   "explanation": "Shillong is the capital of Meghalaya.",
+   "answer": 3,
+   "explanation": "Dehradun is the capital of Uttarakhand.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00326",
-   "question": "Multai is the origin of which river?",
+   "question": "Rakas Lake is the origin of which river?",
    "options": [
-    "Gomti",
-    "Chenab",
-    "Tapti",
-    "Tungabhadra"
+    "Krishna",
+    "Sutlej",
+    "Indus",
+    "Kaveri"
    ],
-   "answer": 2,
-   "explanation": "Multai is the origin of the river Tapti.",
+   "answer": 1,
+   "explanation": "Rakas Lake is the origin of the river Sutlej.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00327",
-   "question": "Which of the following dams is built on the river Kaveri?",
+   "question": "Which of the following dams is built on the river Chenab?",
    "options": [
-    "Omkareshwar Dam",
+    "Baglihar Dam",
+    "Bhakra Nangal Dam",
     "Bhavani Sagar Dam",
-    "Mettur Dam",
-    "Salal Dam"
+    "Srisailam Dam"
    ],
-   "answer": 2,
-   "explanation": "Mettur Dam is built on the Kaveri.",
+   "answer": 0,
+   "explanation": "Baglihar Dam is built on the Chenab.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00328",
-   "question": "Which of the following passes is located in Arunachal Pradesh?",
+   "question": "Which of the following passes is located in Uttarakhand?",
    "options": [
-    "Chang La",
-    "Niti Pass",
-    "Banihal Pass",
-    "Se La Pass"
+    "Bomdila Pass",
+    "Pir Panjal Pass",
+    "Araku Valley Pass",
+    "Lipulekh Pass"
    ],
    "answer": 3,
-   "explanation": "Se La Pass is a pass in Arunachal Pradesh.",
+   "explanation": "Lipulekh Pass is a pass in Uttarakhand.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -4938,12 +4938,12 @@
    "id": "geography-00329",
    "question": "Which country shares the longest border with India?",
    "options": [
+    "Dead Sea",
     "Bangladesh",
-    "Arunachal Pradesh",
-    "Mauna Loa",
-    "Kunchikal Falls"
+    "Japan",
+    "Prime Meridian"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -4951,12 +4951,12 @@
   },
   {
    "id": "geography-00330",
-   "question": "Which is the deepest lake in the world?",
+   "question": "Which is the largest oil producing organisation?",
    "options": [
-    "Lake Baikal",
-    "India",
-    "Saudi Arabia",
-    "Dhuandhar Falls"
+    "OPEC",
+    "Uttar Pradesh",
+    "Apennines",
+    "Arma Konda"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -4966,11 +4966,11 @@
   },
   {
    "id": "geography-00331",
-   "question": "What is the instrument used to measure earthquake intensity?",
+   "question": "In geography and Earth science, which answer matches: What is the instrument used to measure earthquake intensity?",
    "options": [
-    "Sedimentary rock",
-    "Venus",
-    "Mango showers",
+    "Aluminium",
+    "Norwester (Kal Baisakhi)",
+    "Epicentre",
     "Seismograph"
    ],
    "answer": 3,
@@ -4983,88 +4983,88 @@
    "id": "geography-00332",
    "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
    "options": [
-    "Desert soil - Most fertile soil, found in the northern plains",
-    "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Black soil - Also called regur, ideal for cotton",
+    "Alluvial soil - Most fertile soil, found in the northern plains",
+    "Black soil - Formed from crystalline rocks, rich in iron",
+    "Red soil - Formed from crystalline rocks, rich in iron",
     "Laterite soil - Formed by leaching in high rainfall areas"
    ],
-   "answer": 0,
-   "explanation": "The pair Desert soil - Most fertile soil, found in the northern plains is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Black soil - Formed from crystalline rocks, rich in iron is not correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00333",
-   "question": "Which mineral is found in large quantities in Karnataka?",
+   "question": "Which mineral is found in large quantities in Odisha?",
    "options": [
-    "Rock phosphate",
-    "Uranium",
-    "Gold",
-    "Barytes"
+    "Bauxite",
+    "Natural gas",
+    "Lead and zinc",
+    "Mica"
    ],
-   "answer": 2,
-   "explanation": "Gold is found in Karnataka.",
+   "answer": 0,
+   "explanation": "Bauxite is found in Odisha.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00334",
-   "question": "Chennai is the capital of which Indian state?",
+   "question": "Aizawl is the capital of which Indian state?",
    "options": [
-    "Bihar",
-    "Uttar Pradesh",
-    "Tamil Nadu",
-    "Andhra Pradesh"
+    "Gujarat",
+    "Mizoram",
+    "Kerala",
+    "Karnataka"
    ],
-   "answer": 2,
-   "explanation": "Chennai is the capital of Tamil Nadu.",
+   "answer": 1,
+   "explanation": "Aizawl is the capital of Mizoram.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00335",
-   "question": "Nepal Himalayas is the origin of which river?",
+   "question": "Janapav Hill is the origin of which river?",
    "options": [
-    "Beas",
-    "Periyar",
     "Damodar",
-    "Kosi"
+    "Jhelum",
+    "Chambal",
+    "Ghaghara"
    ],
-   "answer": 3,
-   "explanation": "Nepal Himalayas is the origin of the river Kosi.",
+   "answer": 2,
+   "explanation": "Janapav Hill is the origin of the river Chambal.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00336",
-   "question": "Which of the following dams is built on the river Damodar?",
+   "question": "Which of the following dams is built on the river Godavari?",
    "options": [
-    "Panchet Dam",
-    "Hirakud Dam",
-    "Tehri Dam",
-    "Dul Hasti Dam"
+    "Omkareshwar Dam",
+    "Sardar Sarovar Dam",
+    "Maithon Dam",
+    "Polavaram Dam"
    ],
-   "answer": 0,
-   "explanation": "Panchet Dam is built on the Damodar.",
+   "answer": 3,
+   "explanation": "Polavaram Dam is built on the Godavari.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00337",
-   "question": "Which of the following passes is located in Arunachal Pradesh?",
+   "question": "Which of the following passes is located in Ladakh?",
    "options": [
-    "Diphu Pass",
-    "Chang La",
-    "Mana Pass",
-    "Rohtang Pass"
+    "Khardung La",
+    "Baralacha La",
+    "Thal Ghat",
+    "Pir Panjal Pass"
    ],
    "answer": 0,
-   "explanation": "Diphu Pass is a pass in Arunachal Pradesh.",
+   "explanation": "Khardung La is a pass in Ladakh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
@@ -5073,12 +5073,12 @@
    "id": "geography-00338",
    "question": "Which city is known as the Forbidden City?",
    "options": [
-    "Lucknow",
     "Beijing",
-    "Antarctica",
-    "Mount Kilimanjaro"
+    "Mumbai",
+    "West Bengal",
+    "Russia"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
@@ -5086,14 +5086,14 @@
   },
   {
    "id": "geography-00339",
-   "question": "Which Indian city is called the Electronic City?",
+   "question": "Which river flows through the Grand Canyon?",
    "options": [
-    "Bengaluru",
-    "Angel Falls",
-    "Nile",
-    "Jamshedpur"
+    "Nepal",
+    "Kolkata",
+    "OPEC",
+    "Colorado"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -5101,14 +5101,14 @@
   },
   {
    "id": "geography-00340",
-   "question": "How many planets are there in the Solar System?",
+   "question": "In geography and Earth science, which answer matches: How many planets are there in the Solar System?",
    "options": [
-    "Igneous rock",
-    "Mars",
-    "Eight",
-    "Stratosphere"
+    "About 21 per cent",
+    "Tropical monsoon climate",
+    "October to November",
+    "Eight"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "How many planets are there in the Solar System — Eight.",
    "topic": "Climate and Atmosphere",
    "level": 2,
@@ -5118,1297 +5118,52 @@
    "id": "geography-00341",
    "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
    "options": [
-    "Laterite soil - Formed by leaching in high rainfall areas",
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Peaty soil - Formed in waterlogged areas with organic matter",
     "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Alluvial soil - Most fertile soil, found in the northern plains",
-    "Black soil - Formed in waterlogged areas with organic matter"
+    "Alluvial soil - Formed by leaching in high rainfall areas"
    ],
    "answer": 3,
-   "explanation": "The pair Black soil - Formed in waterlogged areas with organic matter is not correctly matched.",
+   "explanation": "The pair Alluvial soil - Formed by leaching in high rainfall areas is not correctly matched.",
    "topic": "Soils of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00342",
-   "question": "Which mineral is found in large quantities in Maharashtra?",
-   "options": [
-    "Natural gas",
-    "Iron ore",
-    "Copper",
-    "Gypsum"
-   ],
-   "answer": 0,
-   "explanation": "Natural gas is found in Maharashtra.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00343",
-   "question": "Jaipur is the capital of which Indian state?",
-   "options": [
-    "Rajasthan",
-    "Gujarat",
-    "Uttar Pradesh",
-    "Tripura"
-   ],
-   "answer": 0,
-   "explanation": "Jaipur is the capital of Rajasthan.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00344",
-   "question": "Varusanadu Hills is the origin of which river?",
-   "options": [
-    "Vaigai",
-    "Beas",
-    "Brahmaputra",
-    "Son"
-   ],
-   "answer": 0,
-   "explanation": "Varusanadu Hills is the origin of the river Vaigai.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00345",
-   "question": "Which of the following dams is built on the river Periyar?",
-   "options": [
-    "Bhakra Nangal Dam",
-    "Srisailam Dam",
-    "Idukki Dam",
-    "Maithon Dam"
-   ],
-   "answer": 2,
-   "explanation": "Idukki Dam is built on the Periyar.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00346",
-   "question": "Which of the following passes is located in Ladakh?",
-   "options": [
-    "Thal Ghat",
-    "Se La Pass",
-    "Chang La",
-    "Zoji La"
-   ],
-   "answer": 3,
-   "explanation": "Zoji La is a pass in Ladakh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00347",
-   "question": "Which is the busiest ocean strait in the world?",
-   "options": [
-    "Strait of Malacca",
-    "Gujarat",
-    "Andes",
-    "Arabian Peninsula"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00348",
-   "question": "Which is the largest bay in the world?",
-   "options": [
-    "Sahara Desert",
-    "Bay of Bengal",
-    "Jamshedpur",
-    "Nepal"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00349",
-   "question": "What is the scale used to measure earthquake magnitude?",
-   "options": [
-    "Richter scale",
-    "Core",
-    "Oxygen",
-    "From the land to the sea"
-   ],
-   "answer": 0,
-   "explanation": "What is the scale used to measure earthquake magnitude — Richter scale.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00350",
-   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
-   "options": [
-    "Peaty soil - Formed in waterlogged areas with organic matter",
-    "Desert soil - Sandy soil of arid regions",
-    "Mountain soil - Found in hilly and forest regions",
-    "Saline soil - Formed in waterlogged areas with organic matter"
-   ],
-   "answer": 3,
-   "explanation": "The pair Saline soil - Formed in waterlogged areas with organic matter is not correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00351",
-   "question": "Which mineral is found in large quantities in Odisha?",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
    "options": [
     "Coal",
-    "Sillimanite",
-    "Chromite",
+    "Kyanite",
+    "Lead and zinc",
     "Petroleum"
    ],
    "answer": 2,
-   "explanation": "Chromite is found in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00352",
-   "question": "Amaravati is the capital of which Indian state?",
-   "options": [
-    "Telangana",
-    "Mizoram",
-    "Arunachal Pradesh",
-    "Andhra Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Amaravati is the capital of Andhra Pradesh.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00353",
-   "question": "Vindhya Range is the origin of which river?",
-   "options": [
-    "Damodar",
-    "Jhelum",
-    "Periyar",
-    "Betwa"
-   ],
-   "answer": 3,
-   "explanation": "Vindhya Range is the origin of the river Betwa.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00354",
-   "question": "Which of the following dams is built on the river Narmada?",
-   "options": [
-    "Indira Sagar Dam",
-    "Bhakra Nangal Dam",
-    "Idukki Dam",
-    "Bhavani Sagar Dam"
-   ],
-   "answer": 0,
-   "explanation": "Indira Sagar Dam is built on the Narmada.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00355",
-   "question": "Which of the following passes is located in Sikkim?",
-   "options": [
-    "Thal Ghat",
-    "Palakkad Gap",
-    "Araku Valley Pass",
-    "Jelep La"
-   ],
-   "answer": 3,
-   "explanation": "Jelep La is a pass in Sikkim.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00356",
-   "question": "Which is the largest island in the world?",
-   "options": [
-    "Greenland",
-    "Suez Canal",
-    "Paris",
-    "Sahara Desert"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00357",
-   "question": "Which state of India touches the Bay of Bengal and the Arabian Sea?",
-   "options": [
-    "Tamil Nadu",
-    "Delhi",
-    "Wular Lake",
-    "Jog Falls"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00358",
-   "question": "What is the local storm of West Bengal in summer called?",
-   "options": [
-    "Norwester (Kal Baisakhi)",
-    "From the land to the sea",
-    "Rain gauge",
-    "Barometer"
-   ],
-   "answer": 0,
-   "explanation": "What is the local storm of West Bengal in summer called — Norwester (Kal Baisakhi).",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00359",
-   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
-   "options": [
-    "Alluvial soil - Found in hilly and forest regions",
-    "Laterite soil - Formed by leaching in high rainfall areas",
-    "Mountain soil - Found in hilly and forest regions",
-    "Desert soil - Sandy soil of arid regions"
-   ],
-   "answer": 0,
-   "explanation": "The pair Alluvial soil - Found in hilly and forest regions is not correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00360",
-   "question": "Which mineral is found in large quantities in Rajasthan?",
-   "options": [
-    "Lead and zinc",
-    "Coal",
-    "Chromite",
-    "Uranium"
-   ],
-   "answer": 0,
    "explanation": "Lead and zinc is found in Rajasthan.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00361",
-   "question": "Kohima is the capital of which Indian state?",
+   "id": "geography-00343",
+   "question": "Ranchi is the capital of which Indian state?",
    "options": [
-    "Nagaland",
-    "Assam",
-    "Kerala",
-    "Manipur"
-   ],
-   "answer": 0,
-   "explanation": "Kohima is the capital of Nagaland.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00362",
-   "question": "Talakaveri is the origin of which river?",
-   "options": [
-    "Kaveri",
-    "Jhelum",
-    "Godavari",
-    "Sharavati"
-   ],
-   "answer": 0,
-   "explanation": "Talakaveri is the origin of the river Kaveri.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00363",
-   "question": "Which of the following dams is built on the river Ganga?",
-   "options": [
-    "Sardar Sarovar Dam",
-    "Nagarjuna Sagar Dam",
-    "Bhavani Sagar Dam",
-    "Farakka Barrage"
-   ],
-   "answer": 3,
-   "explanation": "Farakka Barrage is built on the Ganga.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00364",
-   "question": "Which of the following passes is located in Arunachal Pradesh?",
-   "options": [
-    "Mana Pass",
-    "Haldighati Pass",
-    "Se La Pass",
-    "Pangsau Pass"
-   ],
-   "answer": 3,
-   "explanation": "Pangsau Pass is a pass in Arunachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00365",
-   "question": "Which is the largest desert in the world?",
-   "options": [
-    "Antarctic Desert",
-    "Ganga",
-    "Russia",
-    "Finland"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00366",
-   "question": "Which Indian state is called the Spice Garden of India?",
-   "options": [
-    "Kerala",
-    "Guhar Moti",
-    "Paris",
-    "Madhya Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00367",
-   "question": "Which layer of the atmosphere contains the ozone layer?",
-   "options": [
-    "Stratosphere",
-    "Seismograph",
-    "Venus",
-    "Coromandel Coast"
-   ],
-   "answer": 0,
-   "explanation": "Which layer of the atmosphere contains the ozone layer — Stratosphere.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00368",
-   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
-   "options": [
-    "Peaty soil - Formed in waterlogged areas with organic matter",
-    "Mountain soil - Found in hilly and forest regions",
-    "Laterite soil - Formed from crystalline rocks, rich in iron",
-    "Desert soil - Sandy soil of arid regions"
-   ],
-   "answer": 2,
-   "explanation": "The pair Laterite soil - Formed from crystalline rocks, rich in iron is not correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00369",
-   "question": "Which mineral is found in large quantities in Madhya Pradesh?",
-   "options": [
-    "Manganese",
-    "Bauxite",
-    "Uranium",
-    "Diamond"
-   ],
-   "answer": 3,
-   "explanation": "Diamond is found in Madhya Pradesh.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00370",
-   "question": "Dehradun is the capital of which Indian state?",
-   "options": [
+    "Andhra Pradesh",
     "Jharkhand",
-    "Tripura",
-    "Kerala",
-    "Uttarakhand"
-   ],
-   "answer": 3,
-   "explanation": "Dehradun is the capital of Uttarakhand.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00371",
-   "question": "Pilibhit is the origin of which river?",
-   "options": [
-    "Tapti",
-    "Krishna",
-    "Gomti",
-    "Ganga"
-   ],
-   "answer": 2,
-   "explanation": "Pilibhit is the origin of the river Gomti.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00372",
-   "question": "Which of the following dams is built on the river Krishna?",
-   "options": [
-    "Bhavani Sagar Dam",
-    "Bhakra Nangal Dam",
-    "Nagarjuna Sagar Dam",
-    "Srisailam Dam"
-   ],
-   "answer": 2,
-   "explanation": "Nagarjuna Sagar Dam is built on the Krishna.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00373",
-   "question": "Which of the following passes is located in Jammu and Kashmir?",
-   "options": [
-    "Bomdila Pass",
-    "Pir Panjal Pass",
-    "Niti Pass",
-    "Bhor Ghat"
-   ],
-   "answer": 1,
-   "explanation": "Pir Panjal Pass is a pass in Jammu and Kashmir.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00374",
-   "question": "Which is the largest river island in the world?",
-   "options": [
-    "Nathu La",
-    "Majuli",
-    "Kolkata",
-    "Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00375",
-   "question": "Which country is known as the Land of Maple Trees?",
-   "options": [
-    "Maharashtra",
-    "Brazil",
-    "Canada",
-    "Murray"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00376",
-   "question": "Which gas is most abundant in the Earth's atmosphere?",
-   "options": [
-    "Nitrogen",
-    "Hygrometer",
-    "Venus",
-    "Monsoon"
-   ],
-   "answer": 0,
-   "explanation": "Which gas is most abundant in the Earth's atmosphere — Nitrogen.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00377",
-   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
-   "options": [
-    "Black soil - Also called regur, ideal for cotton",
-    "Red soil - Also called regur, ideal for cotton",
-    "Saline soil - Contains excess salt, found in dry coastal areas",
-    "Mountain soil - Found in hilly and forest regions"
-   ],
-   "answer": 1,
-   "explanation": "The pair Red soil - Also called regur, ideal for cotton is not correctly matched.",
-   "topic": "Soils of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00378",
-   "question": "Which mineral is found in large quantities in Odisha?",
-   "options": [
-    "Uranium",
-    "Coal",
-    "Bauxite",
-    "Sillimanite"
-   ],
-   "answer": 2,
-   "explanation": "Bauxite is found in Odisha.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00379",
-   "question": "Aizawl is the capital of which Indian state?",
-   "options": [
-    "Mizoram",
-    "Chhattisgarh",
-    "West Bengal",
-    "Odisha"
-   ],
-   "answer": 0,
-   "explanation": "Aizawl is the capital of Mizoram.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00380",
-   "question": "Baralacha La is the origin of which river?",
-   "options": [
-    "Sutlej",
-    "Periyar",
-    "Jhelum",
-    "Chenab"
-   ],
-   "answer": 3,
-   "explanation": "Baralacha La is the origin of the river Chenab.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00381",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Bhagirathi",
-    "Sardar Sarovar Dam - Sutlej",
-    "Sardar Sarovar Dam - Barakar",
-    "Sardar Sarovar Dam - Narmada"
-   ],
-   "answer": 3,
-   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00382",
-   "question": "Which Indian city is called the Gateway of India?",
-   "options": [
-    "Mumbai",
-    "Lake Superior",
-    "Udaipur",
-    "Arunachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00383",
-   "question": "Which is the largest continent by area?",
-   "options": [
-    "Ganga",
-    "Asia",
-    "Mussoorie",
-    "Tunga"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00384",
-   "question": "What is the dust storm of Rajasthan called?",
-   "options": [
-    "Stratosphere",
-    "Richter scale",
-    "Andhi",
-    "About 21 per cent"
-   ],
-   "answer": 2,
-   "explanation": "What is the dust storm of Rajasthan called — Andhi.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00385",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Manganese - Jharkhand",
-    "Manganese - Rajasthan",
-    "Manganese - Assam",
-    "Manganese - Odisha"
-   ],
-   "answer": 3,
-   "explanation": "Only Manganese - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00386",
-   "question": "Chandigarh is the capital of which Indian state?",
-   "options": [
-    "Himachal Pradesh",
-    "Bihar",
-    "Haryana",
-    "Uttarakhand"
-   ],
-   "answer": 2,
-   "explanation": "Chandigarh is the capital of Haryana.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00387",
-   "question": "Nandi Hills is the origin of which river?",
-   "options": [
-    "Penna",
-    "Tapti",
-    "Yamuna",
-    "Narmada"
-   ],
-   "answer": 0,
-   "explanation": "Nandi Hills is the origin of the river Penna.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00388",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Narmada",
-    "Sardar Sarovar Dam - Chenab",
-    "Sardar Sarovar Dam - Mahanadi",
-    "Sardar Sarovar Dam - Rihand"
-   ],
-   "answer": 0,
-   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00389",
-   "question": "Which of the following passes is located in Andhra Pradesh?",
-   "options": [
-    "Pir Panjal Pass",
-    "Jelep La",
-    "Baralacha La",
-    "Araku Valley Pass"
-   ],
-   "answer": 3,
-   "explanation": "Araku Valley Pass is a pass in Andhra Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00390",
-   "question": "Which is the largest sea in the world?",
-   "options": [
-    "Nile",
-    "South China Sea",
-    "Sahara Desert",
-    "Majuli"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00391",
-   "question": "Which lake in India is famous for its floating islands?",
-   "options": [
-    "Loktak Lake",
-    "Narmada",
-    "Prime Meridian",
-    "China"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00392",
-   "question": "Which is the softest mineral?",
-   "options": [
-    "Norwester (Kal Baisakhi)",
-    "Saturn",
-    "Talc",
-    "Monsoon"
-   ],
-   "answer": 2,
-   "explanation": "Which is the softest mineral — Talc.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00393",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Manganese - Madhya Pradesh",
-    "Manganese - Odisha",
-    "Manganese - Andhra Pradesh",
-    "Manganese - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Only Manganese - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00394",
-   "question": "Bhopal is the capital of which Indian state?",
-   "options": [
-    "Arunachal Pradesh",
     "Nagaland",
-    "Tamil Nadu",
-    "Madhya Pradesh"
+    "Uttar Pradesh"
    ],
-   "answer": 3,
-   "explanation": "Bhopal is the capital of Madhya Pradesh.",
+   "answer": 1,
+   "explanation": "Ranchi is the capital of Jharkhand.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00395",
-   "question": "Gangotri Glacier is the origin of which river?",
-   "options": [
-    "Ganga",
-    "Vaigai",
-    "Gomti",
-    "Mahanadi"
-   ],
-   "answer": 0,
-   "explanation": "Gangotri Glacier is the origin of the river Ganga.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00396",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Bhakra Nangal Dam - Chenab",
-    "Bhakra Nangal Dam - Krishna",
-    "Bhakra Nangal Dam - Ganga",
-    "Bhakra Nangal Dam - Sutlej"
-   ],
-   "answer": 3,
-   "explanation": "Only Bhakra Nangal Dam - Sutlej is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00397",
-   "question": "Which of the following passes is located in Himachal Pradesh?",
-   "options": [
-    "Palakkad Gap",
-    "Rohtang Pass",
-    "Haldighati Pass",
-    "Banihal Pass"
-   ],
-   "answer": 1,
-   "explanation": "Rohtang Pass is a pass in Himachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00398",
-   "question": "Which is the largest country by area?",
-   "options": [
-    "Russia",
-    "Lake Superior",
-    "Kanchenjunga",
-    "Goa"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00399",
-   "question": "Which waterfall is on the border of Zambia and Zimbabwe?",
-   "options": [
-    "Rome",
-    "Pune",
-    "Victoria Falls",
-    "Panama Canal"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00400",
-   "question": "What is the greenhouse gas most responsible for global warming?",
-   "options": [
-    "From the land to the sea",
-    "Diamond",
-    "Carbon dioxide",
-    "Barometer"
-   ],
-   "answer": 2,
-   "explanation": "What is the greenhouse gas most responsible for global warming — Carbon dioxide.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00401",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Coal - Madhya Pradesh",
-    "Coal - Odisha",
-    "Coal - Karnataka",
-    "Coal - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Coal - Jharkhand is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00402",
-   "question": "Thiruvananthapuram is the capital of which Indian state?",
-   "options": [
-    "Kerala",
-    "Maharashtra",
-    "Meghalaya",
-    "Punjab"
-   ],
-   "answer": 0,
-   "explanation": "Thiruvananthapuram is the capital of Kerala.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00403",
-   "question": "Chota Nagpur Plateau is the origin of which river?",
-   "options": [
-    "Penna",
-    "Son",
-    "Damodar",
-    "Chambal"
-   ],
-   "answer": 2,
-   "explanation": "Chota Nagpur Plateau is the origin of the river Damodar.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00404",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Bhakra Nangal Dam - Godavari",
-    "Bhakra Nangal Dam - Sutlej",
-    "Bhakra Nangal Dam - Kaveri",
-    "Bhakra Nangal Dam - Ganga"
-   ],
-   "answer": 1,
-   "explanation": "Only Bhakra Nangal Dam - Sutlej is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00405",
-   "question": "Which of the following passes is located in Uttarakhand?",
-   "options": [
-    "Niti Pass",
-    "Palakkad Gap",
-    "Khardung La",
-    "Lipulekh Pass"
-   ],
-   "answer": 0,
-   "explanation": "Niti Pass is a pass in Uttarakhand.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00406",
-   "question": "Which is the smallest country by area?",
-   "options": [
-    "Beijing",
-    "Vatican City",
-    "India",
-    "Gujarat"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00407",
-   "question": "What is the angular distance of a place east or west of the Prime Meridian called?",
-   "options": [
-    "Longitude",
-    "Venice",
-    "Lake Superior",
-    "Russia"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00408",
-   "question": "What is the seasonal reversal of winds called?",
-   "options": [
-    "Mawsynram",
-    "Monsoon",
-    "Jupiter",
-    "Outer core"
-   ],
-   "answer": 1,
-   "explanation": "What is the seasonal reversal of winds called — Monsoon.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00409",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Coal - Maharashtra",
-    "Coal - Andhra Pradesh",
-    "Coal - Rajasthan",
-    "Coal - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Coal - Jharkhand is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00410",
-   "question": "Mumbai is the capital of which Indian state?",
-   "options": [
-    "Arunachal Pradesh",
-    "Jharkhand",
-    "Uttarakhand",
-    "Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "Mumbai is the capital of Maharashtra.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00411",
-   "question": "Rakas Lake is the origin of which river?",
-   "options": [
-    "Sharavati",
-    "Sutlej",
-    "Vaigai",
-    "Tapti"
-   ],
-   "answer": 1,
-   "explanation": "Rakas Lake is the origin of the river Sutlej.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00412",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Nagarjuna Sagar Dam - Koyna",
-    "Nagarjuna Sagar Dam - Krishna",
-    "Nagarjuna Sagar Dam - Bhagirathi",
-    "Nagarjuna Sagar Dam - Godavari"
-   ],
-   "answer": 1,
-   "explanation": "Only Nagarjuna Sagar Dam - Krishna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00413",
-   "question": "Which of the following passes is located in Himachal Pradesh?",
-   "options": [
-    "Shipki La",
-    "Se La Pass",
-    "Baralacha La",
-    "Lipulekh Pass"
-   ],
-   "answer": 0,
-   "explanation": "Shipki La is a pass in Himachal Pradesh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00414",
-   "question": "Which Indian city is called the Electronic City of India?",
-   "options": [
-    "Ethiopia",
-    "Bengaluru",
-    "Kanchenjunga",
-    "Caspian Sea"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00415",
-   "question": "Which country is the largest producer of wind energy?",
-   "options": [
-    "Brahmaputra",
-    "China",
-    "Amazon",
-    "Jaipur"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00416",
-   "question": "Which layer of the Earth is responsible for its magnetic field?",
-   "options": [
-    "Lava",
-    "Rain gauge",
-    "Outer core",
-    "Venus"
-   ],
-   "answer": 2,
-   "explanation": "Which layer of the Earth is responsible for its magnetic field — Outer core.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00417",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Bauxite - Odisha",
-    "Bauxite - Madhya Pradesh",
-    "Bauxite - Andhra Pradesh",
-    "Bauxite - Rajasthan"
-   ],
-   "answer": 0,
-   "explanation": "Only Bauxite - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00418",
-   "question": "Agartala is the capital of which Indian state?",
-   "options": [
-    "Mizoram",
-    "Manipur",
-    "West Bengal",
-    "Tripura"
-   ],
-   "answer": 3,
-   "explanation": "Agartala is the capital of Tripura.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00419",
-   "question": "Mahabaleshwar is the origin of which river?",
-   "options": [
-    "Ravi",
-    "Tungabhadra",
-    "Jhelum",
-    "Krishna"
-   ],
-   "answer": 3,
-   "explanation": "Mahabaleshwar is the origin of the river Krishna.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00420",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Nagarjuna Sagar Dam - Chenab",
-    "Nagarjuna Sagar Dam - Krishna",
-    "Nagarjuna Sagar Dam - Godavari",
-    "Nagarjuna Sagar Dam - Ganga"
-   ],
-   "answer": 1,
-   "explanation": "Only Nagarjuna Sagar Dam - Krishna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00421",
-   "question": "Which of the following passes is located in Ladakh?",
-   "options": [
-    "Banihal Pass",
-    "Bomdila Pass",
-    "Thal Ghat",
-    "Khardung La"
-   ],
-   "answer": 3,
-   "explanation": "Khardung La is a pass in Ladakh.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00422",
-   "question": "Which is the largest state of India by population after Uttar Pradesh?",
-   "options": [
-    "Tibet",
-    "Gujarat",
-    "Wular Lake",
-    "Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00423",
-   "question": "Which Indian city is called the Silicon Valley of India?",
-   "options": [
-    "Caspian Sea",
-    "Bengaluru",
-    "Punjab",
-    "Cholamu Lake"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00424",
-   "question": "Which wind is responsible for rainfall in the Indian summer?",
-   "options": [
-    "South-west monsoon",
-    "Crust",
-    "Oxygen",
-    "Saturn"
-   ],
-   "answer": 0,
-   "explanation": "Which wind is responsible for rainfall in the Indian summer — South-west monsoon.",
-   "topic": "Climate and Atmosphere",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00425",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Bauxite - Odisha",
-    "Bauxite - Karnataka",
-    "Bauxite - Rajasthan",
-    "Bauxite - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "Only Bauxite - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00426",
-   "question": "Kolkata is the capital of which Indian state?",
-   "options": [
-    "West Bengal",
-    "Telangana",
-    "Kerala",
-    "Bihar"
-   ],
-   "answer": 0,
-   "explanation": "Kolkata is the capital of West Bengal.",
-   "topic": "States and Capitals",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00427",
+   "id": "geography-00344",
    "question": "Satopanth Glacier is the origin of which river?",
    "options": [
-    "Periyar",
+    "Krishna",
     "Brahmaputra",
     "Damodar",
     "Alaknanda"
@@ -6420,42 +5175,1272 @@
    "source": "generated"
   },
   {
-   "id": "geography-00428",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "id": "geography-00345",
+   "question": "Which of the following dams is built on the river Mahanadi?",
    "options": [
-    "Dul Hasti Dam - Chenab",
-    "Dul Hasti Dam - Bhavani",
-    "Dul Hasti Dam - Kaveri",
-    "Dul Hasti Dam - Damodar"
+    "Tehri Dam",
+    "Mettur Dam",
+    "Bhakra Nangal Dam",
+    "Hirakud Dam"
    ],
-   "answer": 0,
-   "explanation": "Only Dul Hasti Dam - Chenab is correctly matched.",
+   "answer": 3,
+   "explanation": "Hirakud Dam is built on the Mahanadi.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00429",
+   "id": "geography-00346",
    "question": "Which of the following passes is located in Arunachal Pradesh?",
    "options": [
-    "Mana Pass",
-    "Zoji La",
-    "Bomdila Pass",
-    "Shipki La"
+    "Nathu La",
+    "Se La Pass",
+    "Fotu La",
+    "Pir Panjal Pass"
+   ],
+   "answer": 1,
+   "explanation": "Se La Pass is a pass in Arunachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00347",
+   "question": "Which is the busiest ocean strait in the world?",
+   "options": [
+    "Strait of Malacca",
+    "Norway",
+    "Arma Konda",
+    "Amazon Rainforest"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00348",
+   "question": "Which hill station is called the Queen of Hills?",
+   "options": [
+    "Karnataka",
+    "Dead Sea",
+    "Tropic of Capricorn",
+    "Mussoorie"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00349",
+   "question": "In geography and Earth science, which answer matches: What is the scale used to measure earthquake magnitude?",
+   "options": [
+    "Richter scale",
+    "October to December",
+    "Epicentre",
+    "Core"
+   ],
+   "answer": 0,
+   "explanation": "What is the scale used to measure earthquake magnitude — Richter scale.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00350",
+   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
+   "options": [
+    "Alluvial soil - Most fertile soil, found in the northern plains",
+    "Mountain soil - Found in hilly and forest regions",
+    "Desert soil - Sandy soil of arid regions",
+    "Peaty soil - Formed from crystalline rocks, rich in iron"
+   ],
+   "answer": 3,
+   "explanation": "The pair Peaty soil - Formed from crystalline rocks, rich in iron is not correctly matched.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00351",
+   "question": "Which mineral is found in large quantities in Rajasthan?",
+   "options": [
+    "Limestone",
+    "Gypsum",
+    "Coal",
+    "Barytes"
+   ],
+   "answer": 1,
+   "explanation": "Gypsum is found in Rajasthan.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00352",
+   "question": "Panaji is the capital of which Indian state?",
+   "options": [
+    "Kerala",
+    "Bihar",
+    "Goa",
+    "Odisha"
    ],
    "answer": 2,
+   "explanation": "Panaji is the capital of Goa.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00353",
+   "question": "Gangotri Glacier is the origin of which river?",
+   "options": [
+    "Sabarmati",
+    "Chenab",
+    "Ganga",
+    "Bhima"
+   ],
+   "answer": 2,
+   "explanation": "Gangotri Glacier is the origin of the river Ganga.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00354",
+   "question": "Which of the following dams is built on the river Sutlej?",
+   "options": [
+    "Farakka Barrage",
+    "Dul Hasti Dam",
+    "Bhakra Nangal Dam",
+    "Koyna Dam"
+   ],
+   "answer": 2,
+   "explanation": "Bhakra Nangal Dam is built on the Sutlej.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00355",
+   "question": "Which of the following passes is located in Arunachal Pradesh?",
+   "options": [
+    "Zoji La",
+    "Bhor Ghat",
+    "Diphu Pass",
+    "Khardung La"
+   ],
+   "answer": 2,
+   "explanation": "Diphu Pass is a pass in Arunachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00356",
+   "question": "Which is the largest island in the world?",
+   "options": [
+    "Jodhpur",
+    "Nagpur",
+    "Tropic of Cancer",
+    "Greenland"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00357",
+   "question": "Which is the largest continent by population density?",
+   "options": [
+    "Asia",
+    "Madhya Pradesh",
+    "Mussoorie",
+    "Vatican City"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00358",
+   "question": "In geography and Earth science, which answer matches: What is the local storm of West Bengal in summer called?",
+   "options": [
+    "Mawsynram",
+    "About 21 per cent",
+    "Diamond",
+    "Norwester (Kal Baisakhi)"
+   ],
+   "answer": 3,
+   "explanation": "What is the local storm of West Bengal in summer called — Norwester (Kal Baisakhi).",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00359",
+   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
+   "options": [
+    "Desert soil - Formed in waterlogged areas with organic matter",
+    "Peaty soil - Formed in waterlogged areas with organic matter",
+    "Mountain soil - Found in hilly and forest regions",
+    "Alluvial soil - Most fertile soil, found in the northern plains"
+   ],
+   "answer": 0,
+   "explanation": "The pair Desert soil - Formed in waterlogged areas with organic matter is not correctly matched.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00360",
+   "question": "Which mineral is found in large quantities in Odisha?",
+   "options": [
+    "Gold",
+    "Iron ore",
+    "Coal",
+    "Lead and zinc"
+   ],
+   "answer": 1,
+   "explanation": "Iron ore is found in Odisha.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00361",
+   "question": "Shillong is the capital of which Indian state?",
+   "options": [
+    "Assam",
+    "Telangana",
+    "Meghalaya",
+    "West Bengal"
+   ],
+   "answer": 2,
+   "explanation": "Shillong is the capital of Meghalaya.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00362",
+   "question": "Ambutirtha is the origin of which river?",
+   "options": [
+    "Indus",
+    "Kaveri",
+    "Sharavati",
+    "Chenab"
+   ],
+   "answer": 2,
+   "explanation": "Ambutirtha is the origin of the river Sharavati.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00363",
+   "question": "Which of the following dams is built on the river Chenab?",
+   "options": [
+    "Mettur Dam",
+    "Farakka Barrage",
+    "Hirakud Dam",
+    "Salal Dam"
+   ],
+   "answer": 3,
+   "explanation": "Salal Dam is built on the Chenab.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00364",
+   "question": "Which of the following passes is located in Kerala?",
+   "options": [
+    "Nathu La",
+    "Haldighati Pass",
+    "Palakkad Gap",
+    "Bhor Ghat"
+   ],
+   "answer": 2,
+   "explanation": "Palakkad Gap is a pass in Kerala.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00365",
+   "question": "Which is the largest desert in the world?",
+   "options": [
+    "Angel Falls",
+    "Palk Strait",
+    "Nile",
+    "Antarctic Desert"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00366",
+   "question": "Which is the longest mountain range on land?",
+   "options": [
+    "Andes",
+    "Ganga",
+    "Eleven",
+    "Pamir Plateau"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00367",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere contains the ozone layer?",
+   "options": [
+    "Hygrometer",
+    "Diamond",
+    "October to December",
+    "Stratosphere"
+   ],
+   "answer": 3,
+   "explanation": "Which layer of the atmosphere contains the ozone layer — Stratosphere.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00368",
+   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
+   "options": [
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Alluvial soil - Most fertile soil, found in the northern plains",
+    "Desert soil - Sandy soil of arid regions",
+    "Saline soil - Also called regur, ideal for cotton"
+   ],
+   "answer": 3,
+   "explanation": "The pair Saline soil - Also called regur, ideal for cotton is not correctly matched.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00369",
+   "question": "Which mineral is found in large quantities in Maharashtra?",
+   "options": [
+    "Lead and zinc",
+    "Gypsum",
+    "Iron ore",
+    "Sillimanite"
+   ],
+   "answer": 3,
+   "explanation": "Sillimanite is found in Maharashtra.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00370",
+   "question": "Thiruvananthapuram is the capital of which Indian state?",
+   "options": [
+    "West Bengal",
+    "Odisha",
+    "Kerala",
+    "Manipur"
+   ],
+   "answer": 2,
+   "explanation": "Thiruvananthapuram is the capital of Kerala.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00371",
+   "question": "Verinag is the origin of which river?",
+   "options": [
+    "Sabarmati",
+    "Vaigai",
+    "Jhelum",
+    "Tungabhadra"
+   ],
+   "answer": 2,
+   "explanation": "Verinag is the origin of the river Jhelum.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00372",
+   "question": "Which of the following dams is built on the river Barakar?",
+   "options": [
+    "Salal Dam",
+    "Koyna Dam",
+    "Bhakra Nangal Dam",
+    "Maithon Dam"
+   ],
+   "answer": 3,
+   "explanation": "Maithon Dam is built on the Barakar.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00373",
+   "question": "Which of the following passes is located in Maharashtra?",
+   "options": [
+    "Shipki La",
+    "Fotu La",
+    "Thal Ghat",
+    "Chang La"
+   ],
+   "answer": 2,
+   "explanation": "Thal Ghat is a pass in Maharashtra.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00374",
+   "question": "Which is the largest river island in the world?",
+   "options": [
+    "Majuli",
+    "Kerala",
+    "Udaipur",
+    "Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00375",
+   "question": "Which country is the largest producer of rubber?",
+   "options": [
+    "Bengaluru",
+    "China",
+    "Thailand",
+    "Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00376",
+   "question": "In geography and Earth science, which answer matches: Which gas is most abundant in the Earth's atmosphere?",
+   "options": [
+    "Loo",
+    "Seismograph",
+    "Nitrogen",
+    "Jupiter"
+   ],
+   "answer": 2,
+   "explanation": "Which gas is most abundant in the Earth's atmosphere — Nitrogen.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00377",
+   "question": "Which of the following pairs of soil and feature is NOT correctly matched?",
+   "options": [
+    "Red soil - Formed from crystalline rocks, rich in iron",
+    "Laterite soil - Contains excess salt, found in dry coastal areas",
+    "Black soil - Also called regur, ideal for cotton",
+    "Desert soil - Sandy soil of arid regions"
+   ],
+   "answer": 1,
+   "explanation": "The pair Laterite soil - Contains excess salt, found in dry coastal areas is not correctly matched.",
+   "topic": "Soils of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00378",
+   "question": "Which mineral is found in large quantities in Madhya Pradesh?",
+   "options": [
+    "Copper",
+    "Lead and zinc",
+    "Limestone",
+    "Coal"
+   ],
+   "answer": 2,
+   "explanation": "Limestone is found in Madhya Pradesh.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00379",
+   "question": "Itanagar is the capital of which Indian state?",
+   "options": [
+    "Odisha",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Madhya Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Itanagar is the capital of Arunachal Pradesh.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00380",
+   "question": "Bhimashankar is the origin of which river?",
+   "options": [
+    "Jhelum",
+    "Periyar",
+    "Penna",
+    "Bhima"
+   ],
+   "answer": 3,
+   "explanation": "Bhimashankar is the origin of the river Bhima.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00381",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Bhakra Nangal Dam - Sutlej",
+    "Bhakra Nangal Dam - Chenab",
+    "Bhakra Nangal Dam - Mahanadi",
+    "Bhakra Nangal Dam - Godavari"
+   ],
+   "answer": 0,
+   "explanation": "Only Bhakra Nangal Dam - Sutlej is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00382",
+   "question": "Which of the following passes is located in Himachal Pradesh?",
+   "options": [
+    "Thal Ghat",
+    "Banihal Pass",
+    "Zoji La",
+    "Shipki La"
+   ],
+   "answer": 3,
+   "explanation": "Shipki La is a pass in Himachal Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00383",
+   "question": "Which Indian city is called the Gateway of India?",
+   "options": [
+    "Mumbai",
+    "Jaipur",
+    "Rome",
+    "Chilika Lake"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00384",
+   "question": "Which waterfall is known as the Niagara of India?",
+   "options": [
+    "Punjab",
+    "Brazil",
+    "Dhuandhar Falls",
+    "Kanyakumari"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00385",
+   "question": "In geography and Earth science, which answer matches: What is the dust storm of Rajasthan called?",
+   "options": [
+    "Jupiter",
+    "Andhi",
+    "Venus",
+    "Mars"
+   ],
+   "answer": 1,
+   "explanation": "What is the dust storm of Rajasthan called — Andhi.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00386",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Petroleum - Karnataka",
+    "Petroleum - Maharashtra",
+    "Petroleum - Odisha",
+    "Petroleum - Assam"
+   ],
+   "answer": 3,
+   "explanation": "Only Petroleum - Assam is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00387",
+   "question": "Kolkata is the capital of which Indian state?",
+   "options": [
+    "West Bengal",
+    "Chhattisgarh",
+    "Andhra Pradesh",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "explanation": "Kolkata is the capital of West Bengal.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00388",
+   "question": "Chota Nagpur Plateau is the origin of which river?",
+   "options": [
+    "Ghaghara",
+    "Ravi",
+    "Damodar",
+    "Narmada"
+   ],
+   "answer": 2,
+   "explanation": "Chota Nagpur Plateau is the origin of the river Damodar.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00389",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Bhakra Nangal Dam - Godavari",
+    "Bhakra Nangal Dam - Damodar",
+    "Bhakra Nangal Dam - Chenab",
+    "Bhakra Nangal Dam - Sutlej"
+   ],
+   "answer": 3,
+   "explanation": "Only Bhakra Nangal Dam - Sutlej is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00390",
+   "question": "Which of the following passes is located in Andhra Pradesh?",
+   "options": [
+    "Pir Panjal Pass",
+    "Bhor Ghat",
+    "Araku Valley Pass",
+    "Palakkad Gap"
+   ],
+   "answer": 2,
+   "explanation": "Araku Valley Pass is a pass in Andhra Pradesh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00391",
+   "question": "Which is the largest sea in the world?",
+   "options": [
+    "Udaipur",
+    "South China Sea",
+    "Pacific Ocean",
+    "Majuli"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00392",
+   "question": "Where is the Christ the Redeemer statue located?",
+   "options": [
+    "Bay of Bengal",
+    "Maharashtra",
+    "Brazil",
+    "India"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00393",
+   "question": "In geography and Earth science, which answer matches: Which is the softest mineral?",
+   "options": [
+    "Epicentre",
+    "Magma",
+    "Talc",
+    "October to December"
+   ],
+   "answer": 2,
+   "explanation": "Which is the softest mineral — Talc.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00394",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Petroleum - Jharkhand",
+    "Petroleum - Rajasthan",
+    "Petroleum - Odisha",
+    "Petroleum - Assam"
+   ],
+   "answer": 3,
+   "explanation": "Only Petroleum - Assam is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00395",
+   "question": "Chennai is the capital of which Indian state?",
+   "options": [
+    "Telangana",
+    "Meghalaya",
+    "Chhattisgarh",
+    "Tamil Nadu"
+   ],
+   "answer": 3,
+   "explanation": "Chennai is the capital of Tamil Nadu.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00396",
+   "question": "Talakaveri is the origin of which river?",
+   "options": [
+    "Kaveri",
+    "Ravi",
+    "Tapti",
+    "Chambal"
+   ],
+   "answer": 0,
+   "explanation": "Talakaveri is the origin of the river Kaveri.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00397",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Idukki Dam - Periyar",
+    "Idukki Dam - Chenab",
+    "Idukki Dam - Kaveri",
+    "Idukki Dam - Mahanadi"
+   ],
+   "answer": 0,
+   "explanation": "Only Idukki Dam - Periyar is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00398",
+   "question": "Which of the following passes is located in Ladakh?",
+   "options": [
+    "Palakkad Gap",
+    "Baralacha La",
+    "Zoji La",
+    "Rohtang Pass"
+   ],
+   "answer": 2,
+   "explanation": "Zoji La is a pass in Ladakh.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00399",
+   "question": "Which is the largest country by area?",
+   "options": [
+    "Kunchikal Falls",
+    "Punjab",
+    "Netherlands",
+    "Russia"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00400",
+   "question": "Where is the Meenakshi Temple located?",
+   "options": [
+    "Murray",
+    "China",
+    "Russia",
+    "Madurai"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00401",
+   "question": "In geography and Earth science, which answer matches: What is the greenhouse gas most responsible for global warming?",
+   "options": [
+    "Norwester (Kal Baisakhi)",
+    "Eight",
+    "Carbon dioxide",
+    "Monsoon"
+   ],
+   "answer": 2,
+   "explanation": "What is the greenhouse gas most responsible for global warming — Carbon dioxide.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00402",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Natural gas - Rajasthan",
+    "Natural gas - Odisha",
+    "Natural gas - Madhya Pradesh",
+    "Natural gas - Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "Only Natural gas - Maharashtra is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00403",
+   "question": "Kohima is the capital of which Indian state?",
+   "options": [
+    "Punjab",
+    "Telangana",
+    "Nagaland",
+    "Meghalaya"
+   ],
+   "answer": 2,
+   "explanation": "Kohima is the capital of Nagaland.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00404",
+   "question": "Pilibhit is the origin of which river?",
+   "options": [
+    "Krishna",
+    "Gomti",
+    "Chambal",
+    "Damodar"
+   ],
+   "answer": 1,
+   "explanation": "Pilibhit is the origin of the river Gomti.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00405",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Idukki Dam - Krishna",
+    "Idukki Dam - Chenab",
+    "Idukki Dam - Periyar",
+    "Idukki Dam - Bhavani"
+   ],
+   "answer": 2,
+   "explanation": "Only Idukki Dam - Periyar is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00406",
+   "question": "Which of the following passes is located in Arunachal Pradesh?",
+   "options": [
+    "Nathu La",
+    "Banihal Pass",
+    "Shencottah Gap",
+    "Bomdila Pass"
+   ],
+   "answer": 3,
    "explanation": "Bomdila Pass is a pass in Arunachal Pradesh.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00430",
+   "id": "geography-00407",
+   "question": "Which is the smallest country by area?",
+   "options": [
+    "Kanpur",
+    "Varanasi",
+    "Vatican City",
+    "Indira Point"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00408",
+   "question": "Which country is the largest producer of diamonds?",
+   "options": [
+    "Punjab",
+    "Madhya Pradesh",
+    "Victoria Falls",
+    "Russia"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00409",
+   "question": "In geography and Earth science, which answer matches: What is the seasonal reversal of winds called?",
+   "options": [
+    "Diamond",
+    "Troposphere",
+    "Eye",
+    "Monsoon"
+   ],
+   "answer": 3,
+   "explanation": "What is the seasonal reversal of winds called — Monsoon.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00410",
+   "question": "Patna is the capital of which Indian state?",
+   "options": [
+    "Goa",
+    "Andhra Pradesh",
+    "Bihar",
+    "Haryana"
+   ],
+   "answer": 2,
+   "explanation": "Patna is the capital of Bihar.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00411",
+   "question": "Angsi Glacier is the origin of which river?",
+   "options": [
+    "Vaigai",
+    "Sharavati",
+    "Bhima",
+    "Brahmaputra"
+   ],
+   "answer": 3,
+   "explanation": "Angsi Glacier is the origin of the river Brahmaputra.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00412",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Koyna Dam - Koyna",
+    "Koyna Dam - Bhavani",
+    "Koyna Dam - Ganga",
+    "Koyna Dam - Chenab"
+   ],
+   "answer": 0,
+   "explanation": "Only Koyna Dam - Koyna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00413",
+   "question": "Which of the following passes is located in Jammu and Kashmir?",
+   "options": [
+    "Pangsau Pass",
+    "Jelep La",
+    "Shencottah Gap",
+    "Banihal Pass"
+   ],
+   "answer": 3,
+   "explanation": "Banihal Pass is a pass in Jammu and Kashmir.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00414",
+   "question": "Which Indian city is called the Electronic City of India?",
+   "options": [
+    "Surat",
+    "Bengaluru",
+    "Arma Konda",
+    "Lake Superior"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00415",
+   "question": "Which river originates from the Gangotri Glacier?",
+   "options": [
+    "Kerala",
+    "Ganga",
+    "Ooty",
+    "Thailand"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00416",
+   "question": "In geography and Earth science, which answer matches: Which layer of the Earth is responsible for its magnetic field?",
+   "options": [
+    "Metamorphic rock",
+    "Outer core",
+    "Mawsynram",
+    "Focus"
+   ],
+   "answer": 1,
+   "explanation": "Which layer of the Earth is responsible for its magnetic field — Outer core.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00417",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Copper - Andhra Pradesh",
+    "Copper - Jharkhand",
+    "Copper - Odisha",
+    "Copper - Rajasthan"
+   ],
+   "answer": 3,
+   "explanation": "Only Copper - Rajasthan is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00418",
+   "question": "Chandigarh is the capital of which Indian state?",
+   "options": [
+    "Mizoram",
+    "Uttarakhand",
+    "Haryana",
+    "Nagaland"
+   ],
+   "answer": 2,
+   "explanation": "Chandigarh is the capital of Haryana.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00419",
+   "question": "Trimbakeshwar is the origin of which river?",
+   "options": [
+    "Alaknanda",
+    "Ghaghara",
+    "Godavari",
+    "Kosi"
+   ],
+   "answer": 2,
+   "explanation": "Trimbakeshwar is the origin of the river Godavari.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00420",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Koyna Dam - Rihand",
+    "Koyna Dam - Krishna",
+    "Koyna Dam - Koyna",
+    "Koyna Dam - Narmada"
+   ],
+   "answer": 2,
+   "explanation": "Only Koyna Dam - Koyna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00421",
+   "question": "Which of the following passes is located in Rajasthan?",
+   "options": [
+    "Bomdila Pass",
+    "Haldighati Pass",
+    "Araku Valley Pass",
+    "Se La Pass"
+   ],
+   "answer": 1,
+   "explanation": "Haldighati Pass is a pass in Rajasthan.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00422",
+   "question": "Which is the largest state of India by population after Uttar Pradesh?",
+   "options": [
+    "Jammu and Kashmir",
+    "Jamshedpur",
+    "Maharashtra",
+    "Uttar Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00423",
+   "question": "Which river is the longest in India?",
+   "options": [
+    "Bihar",
+    "Lake Superior",
+    "Ganga",
+    "Arma Konda"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00424",
+   "question": "In geography and Earth science, which answer matches: Which wind is responsible for rainfall in the Indian summer?",
+   "options": [
+    "June to September",
+    "Mawsynram",
+    "Nitrogen",
+    "South-west monsoon"
+   ],
+   "answer": 3,
+   "explanation": "Which wind is responsible for rainfall in the Indian summer — South-west monsoon.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00425",
+   "question": "Bhopal is the capital of which Indian state?",
+   "options": [
+    "Himachal Pradesh",
+    "Madhya Pradesh",
+    "Assam",
+    "West Bengal"
+   ],
+   "answer": 1,
+   "explanation": "Bhopal is the capital of Madhya Pradesh.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00426",
+   "question": "Nandi Hills is the origin of which river?",
+   "options": [
+    "Periyar",
+    "Sabarmati",
+    "Kaveri",
+    "Penna"
+   ],
+   "answer": 3,
+   "explanation": "Nandi Hills is the origin of the river Penna.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00427",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Panchet Dam - Narmada",
+    "Panchet Dam - Krishna",
+    "Panchet Dam - Bhagirathi",
+    "Panchet Dam - Damodar"
+   ],
+   "answer": 3,
+   "explanation": "Only Panchet Dam - Damodar is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00428",
+   "question": "Which of the following passes is located in Uttarakhand?",
+   "options": [
+    "Pir Panjal Pass",
+    "Jelep La",
+    "Baralacha La",
+    "Niti Pass"
+   ],
+   "answer": 3,
+   "explanation": "Niti Pass is a pass in Uttarakhand.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00429",
    "question": "Which Indian city is called the Diamond City?",
    "options": [
-    "Andes",
-    "Majuli",
     "Bengaluru",
+    "Greenland",
+    "Andhra Pradesh",
     "Surat"
    ],
    "answer": 3,
@@ -6465,28 +6450,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00431",
-   "question": "Which is the largest saltwater lake in the world?",
+   "id": "geography-00430",
+   "question": "Which country has the largest Muslim population?",
    "options": [
-    "Venice",
-    "Caspian Sea",
-    "Bihar",
-    "Madhya Pradesh"
+    "Kerala",
+    "Madhya Pradesh",
+    "China",
+    "Indonesia"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00432",
-   "question": "Direction of the north-east monsoon winds?",
+   "id": "geography-00431",
+   "question": "In geography and Earth science, which answer matches: Direction of the north-east monsoon winds?",
    "options": [
-    "June to September",
+    "Talc",
     "From the land to the sea",
-    "Stratosphere",
-    "Saturn"
+    "Aluminium",
+    "October to December"
    ],
    "answer": 1,
    "explanation": "Direction of the north-east monsoon winds — From the land to the sea.",
@@ -6495,103 +6480,103 @@
    "source": "generated"
   },
   {
-   "id": "geography-00433",
+   "id": "geography-00432",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Gypsum - Odisha",
-    "Gypsum - Rajasthan",
-    "Gypsum - Karnataka",
-    "Gypsum - Assam"
+    "Rock phosphate - Madhya Pradesh",
+    "Rock phosphate - Karnataka",
+    "Rock phosphate - Rajasthan",
+    "Rock phosphate - Odisha"
    ],
-   "answer": 1,
-   "explanation": "Only Gypsum - Rajasthan is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Rock phosphate - Rajasthan is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00434",
+   "id": "geography-00433",
    "question": "Bhubaneswar is the capital of which Indian state?",
    "options": [
-    "Tripura",
     "Odisha",
-    "Kerala",
-    "Jharkhand"
+    "Haryana",
+    "Rajasthan",
+    "Uttar Pradesh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Bhubaneswar is the capital of Odisha.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00435",
-   "question": "Yamunotri Glacier is the origin of which river?",
+   "id": "geography-00434",
+   "question": "Amarkantak is the origin of which river?",
    "options": [
-    "Indus",
-    "Penna",
-    "Yamuna",
-    "Sharavati"
+    "Chambal",
+    "Son",
+    "Sabarmati",
+    "Betwa"
    ],
-   "answer": 2,
-   "explanation": "Yamunotri Glacier is the origin of the river Yamuna.",
+   "answer": 1,
+   "explanation": "Amarkantak is the origin of the river Son.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00436",
+   "id": "geography-00435",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Dul Hasti Dam - Rihand",
-    "Dul Hasti Dam - Ganga",
-    "Dul Hasti Dam - Chenab",
-    "Dul Hasti Dam - Koyna"
+    "Panchet Dam - Koyna",
+    "Panchet Dam - Damodar",
+    "Panchet Dam - Mahanadi",
+    "Panchet Dam - Chenab"
    ],
-   "answer": 2,
-   "explanation": "Only Dul Hasti Dam - Chenab is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Panchet Dam - Damodar is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00437",
+   "id": "geography-00436",
    "question": "Which of the following passes is located in Jammu and Kashmir?",
    "options": [
-    "Banihal Pass",
-    "Araku Valley Pass",
-    "Palakkad Gap",
-    "Lipulekh Pass"
+    "Shencottah Gap",
+    "Lipulekh Pass",
+    "Pangsau Pass",
+    "Pir Panjal Pass"
    ],
-   "answer": 0,
-   "explanation": "Banihal Pass is a pass in Jammu and Kashmir.",
+   "answer": 3,
+   "explanation": "Pir Panjal Pass is a pass in Jammu and Kashmir.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00438",
+   "id": "geography-00437",
    "question": "Which is the largest rainforest in the world?",
    "options": [
-    "Rome",
-    "Caspian Sea",
-    "Punjab",
-    "Amazon Rainforest"
+    "Amazon Rainforest",
+    "Dead Sea",
+    "Bengaluru",
+    "Norway"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00439",
-   "question": "Which city is known as the Big Apple?",
+   "id": "geography-00438",
+   "question": "Where is the Leaning Tower of Pisa located?",
    "options": [
-    "Panama",
-    "Italy",
-    "West Bengal",
-    "New York"
+    "Canada",
+    "Japan",
+    "Delhi",
+    "Italy"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -6600,223 +6585,223 @@
    "source": "generated"
   },
   {
-   "id": "geography-00440",
-   "question": "Which layer of the atmosphere is closest to the Earth?",
+   "id": "geography-00439",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere is closest to the Earth?",
    "options": [
+    "Eight",
     "Troposphere",
-    "Diamond",
-    "Venus",
-    "Eye"
+    "Epicentre",
+    "About 21 per cent"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Which layer of the atmosphere is closest to the Earth — Troposphere.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00441",
+   "id": "geography-00440",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Gypsum - Jharkhand",
-    "Gypsum - Rajasthan",
-    "Gypsum - Odisha",
-    "Gypsum - Assam"
+    "Rock phosphate - Madhya Pradesh",
+    "Rock phosphate - Maharashtra",
+    "Rock phosphate - Rajasthan",
+    "Rock phosphate - Odisha"
    ],
-   "answer": 1,
-   "explanation": "Only Gypsum - Rajasthan is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Rock phosphate - Rajasthan is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00442",
-   "question": "Hyderabad is the capital of which Indian state?",
+   "id": "geography-00441",
+   "question": "Mumbai is the capital of which Indian state?",
    "options": [
-    "Karnataka",
-    "Telangana",
-    "Manipur",
-    "Tripura"
+    "Madhya Pradesh",
+    "West Bengal",
+    "Uttar Pradesh",
+    "Maharashtra"
    ],
-   "answer": 1,
-   "explanation": "Hyderabad is the capital of Telangana.",
+   "answer": 3,
+   "explanation": "Mumbai is the capital of Maharashtra.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00443",
-   "question": "Ambutirtha is the origin of which river?",
+   "id": "geography-00442",
+   "question": "Mahabaleshwar is the origin of which river?",
    "options": [
-    "Brahmaputra",
-    "Ghaghara",
-    "Penna",
-    "Sharavati"
+    "Damodar",
+    "Krishna",
+    "Sabarmati",
+    "Bhima"
    ],
-   "answer": 3,
-   "explanation": "Ambutirtha is the origin of the river Sharavati.",
+   "answer": 1,
+   "explanation": "Mahabaleshwar is the origin of the river Krishna.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00444",
+   "id": "geography-00443",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Idukki Dam - Barakar",
-    "Idukki Dam - Bhagirathi",
-    "Idukki Dam - Periyar",
-    "Idukki Dam - Narmada"
+    "Mettur Dam - Periyar",
+    "Mettur Dam - Kaveri",
+    "Mettur Dam - Ganga",
+    "Mettur Dam - Godavari"
    ],
-   "answer": 2,
-   "explanation": "Only Idukki Dam - Periyar is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mettur Dam - Kaveri is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00445",
+   "id": "geography-00444",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Jelep La - Ladakh",
-    "Jelep La - Rajasthan",
-    "Jelep La - Maharashtra",
-    "Jelep La - Sikkim"
+    "Mana Pass - Uttarakhand",
+    "Mana Pass - Maharashtra",
+    "Mana Pass - Himachal Pradesh",
+    "Mana Pass - Ladakh"
    ],
-   "answer": 3,
-   "explanation": "Only Jelep La - Sikkim is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00446",
+   "id": "geography-00445",
    "question": "Which Indian city is called the City of Temples?",
    "options": [
-    "Ireland",
-    "Arunachal Pradesh",
-    "Varanasi",
-    "Majuli"
+    "South China Sea",
+    "Venice",
+    "Norway",
+    "Varanasi"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00447",
-   "question": "Which country shares the longest border with India?",
+   "id": "geography-00446",
+   "question": "Which Indian state is called the Tiger State of India?",
    "options": [
-    "Bangladesh",
-    "Italy",
-    "Brahmaputra",
-    "China"
+    "Russia",
+    "Madhya Pradesh",
+    "Gobind Ballabh Pant Sagar",
+    "Equator"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00448",
-   "question": "What is the calm centre of a cyclone called?",
+   "id": "geography-00447",
+   "question": "In geography and Earth science, which answer matches: What is the calm centre of a cyclone called?",
    "options": [
-    "October to November",
-    "Andhi",
-    "Epicentre",
-    "Eye"
+    "Talc",
+    "Geology",
+    "Eye",
+    "Venus"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "What is the calm centre of a cyclone called — Eye.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00449",
+   "id": "geography-00448",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Chromite - Rajasthan",
-    "Chromite - Assam",
-    "Chromite - Odisha",
-    "Chromite - Andhra Pradesh"
+    "Kyanite - Madhya Pradesh",
+    "Kyanite - Assam",
+    "Kyanite - Odisha",
+    "Kyanite - Jharkhand"
    ],
-   "answer": 2,
-   "explanation": "Only Chromite - Odisha is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Kyanite - Jharkhand is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00450",
-   "question": "Chandigarh is the capital of which Indian state?",
+   "id": "geography-00449",
+   "question": "Imphal is the capital of which Indian state?",
    "options": [
-    "Punjab",
-    "Chhattisgarh",
-    "Madhya Pradesh",
-    "Tamil Nadu"
+    "Manipur",
+    "Uttar Pradesh",
+    "Gujarat",
+    "Himachal Pradesh"
    ],
    "answer": 0,
-   "explanation": "Chandigarh is the capital of Punjab.",
+   "explanation": "Imphal is the capital of Manipur.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00451",
-   "question": "Verinag is the origin of which river?",
+   "id": "geography-00450",
+   "question": "Baralacha La is the origin of which river?",
    "options": [
-    "Jhelum",
-    "Sabarmati",
-    "Beas",
-    "Penna"
+    "Godavari",
+    "Chenab",
+    "Chambal",
+    "Narmada"
    ],
-   "answer": 0,
-   "explanation": "Verinag is the origin of the river Jhelum.",
+   "answer": 1,
+   "explanation": "Baralacha La is the origin of the river Chenab.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00452",
+   "id": "geography-00451",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Idukki Dam - Ganga",
-    "Idukki Dam - Periyar",
-    "Idukki Dam - Krishna",
-    "Idukki Dam - Barakar"
+    "Mettur Dam - Bhagirathi",
+    "Mettur Dam - Kaveri",
+    "Mettur Dam - Chenab",
+    "Mettur Dam - Narmada"
    ],
    "answer": 1,
-   "explanation": "Only Idukki Dam - Periyar is correctly matched.",
+   "explanation": "Only Mettur Dam - Kaveri is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00453",
+   "id": "geography-00452",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Jelep La - Ladakh",
-    "Jelep La - Himachal Pradesh",
-    "Jelep La - Arunachal Pradesh",
-    "Jelep La - Sikkim"
+    "Mana Pass - Arunachal Pradesh",
+    "Mana Pass - Himachal Pradesh",
+    "Mana Pass - Uttarakhand",
+    "Mana Pass - Ladakh"
    ],
-   "answer": 3,
-   "explanation": "Only Jelep La - Sikkim is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00454",
+   "id": "geography-00453",
    "question": "Which pass connects India with Tibet near Sikkim?",
    "options": [
     "Nathu La",
-    "Japan",
-    "Amazon",
-    "Ireland"
+    "Andhra Pradesh",
+    "Dead Sea",
+    "Kolkata"
    ],
    "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -6825,28 +6810,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00455",
-   "question": "Which desert covers much of northern Africa?",
+   "id": "geography-00454",
+   "question": "Which Indian state is called God's Own Country?",
    "options": [
-    "Japan",
-    "Colorado",
-    "Pamir Plateau",
-    "Sahara Desert"
+    "Indian Ocean",
+    "Kerala",
+    "Dhupgarh",
+    "Colorado"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00456",
-   "question": "What is molten rock below the Earth's surface called?",
+   "id": "geography-00455",
+   "question": "In geography and Earth science, which answer matches: What is molten rock below the Earth's surface called?",
    "options": [
-    "South-west monsoon",
-    "June to September",
+    "Mawsynram",
+    "Diamond",
     "Magma",
-    "About 21 per cent"
+    "Talc"
    ],
    "answer": 2,
    "explanation": "What is molten rock below the Earth's surface called — Magma.",
@@ -6855,118 +6840,118 @@
    "source": "generated"
   },
   {
-   "id": "geography-00457",
+   "id": "geography-00456",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Chromite - Jharkhand",
-    "Chromite - Rajasthan",
-    "Chromite - Odisha",
-    "Chromite - Assam"
+    "Kyanite - Karnataka",
+    "Kyanite - Jharkhand",
+    "Kyanite - Assam",
+    "Kyanite - Madhya Pradesh"
    ],
-   "answer": 2,
-   "explanation": "Only Chromite - Odisha is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Kyanite - Jharkhand is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00458",
-   "question": "Gandhinagar is the capital of which Indian state?",
+   "id": "geography-00457",
+   "question": "Agartala is the capital of which Indian state?",
    "options": [
-    "Jharkhand",
-    "Chhattisgarh",
-    "Gujarat",
-    "Assam"
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Manipur",
+    "Tripura"
    ],
-   "answer": 2,
-   "explanation": "Gandhinagar is the capital of Gujarat.",
+   "answer": 3,
+   "explanation": "Agartala is the capital of Tripura.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00459",
-   "question": "Sihawa is the origin of which river?",
+   "id": "geography-00458",
+   "question": "Amarkantak is the origin of which river?",
    "options": [
-    "Gomti",
+    "Kaveri",
+    "Narmada",
     "Periyar",
-    "Chenab",
-    "Mahanadi"
+    "Sutlej"
    ],
-   "answer": 3,
-   "explanation": "Sihawa is the origin of the river Mahanadi.",
+   "answer": 1,
+   "explanation": "Amarkantak is the origin of the river Narmada.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00460",
+   "id": "geography-00459",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Farakka Barrage - Ganga",
-    "Farakka Barrage - Narmada",
-    "Farakka Barrage - Chenab",
-    "Farakka Barrage - Kaveri"
+    "Hirakud Dam - Sutlej",
+    "Hirakud Dam - Mahanadi",
+    "Hirakud Dam - Narmada",
+    "Hirakud Dam - Chenab"
    ],
-   "answer": 0,
-   "explanation": "Only Farakka Barrage - Ganga is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Hirakud Dam - Mahanadi is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00461",
+   "id": "geography-00460",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Shencottah Gap - Jammu and Kashmir",
-    "Shencottah Gap - Uttarakhand",
-    "Shencottah Gap - Andhra Pradesh",
-    "Shencottah Gap - Tamil Nadu"
+    "Zoji La - Ladakh",
+    "Zoji La - Andhra Pradesh",
+    "Zoji La - Himachal Pradesh",
+    "Zoji La - Uttarakhand"
    ],
-   "answer": 3,
-   "explanation": "Only Shencottah Gap - Tamil Nadu is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Zoji La - Ladakh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00462",
+   "id": "geography-00461",
    "question": "Which country is called the Land of Thousand Lakes?",
    "options": [
-    "Rajasthan",
     "Finland",
-    "Venice",
-    "Bangladesh"
+    "Switzerland",
+    "Seven",
+    "Majuli"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00463",
-   "question": "Which is the largest country in the world by area?",
+   "id": "geography-00462",
+   "question": "Which country is known as the country of a thousand hills?",
    "options": [
-    "Gobi Desert",
-    "Russia",
-    "Rajasthan",
-    "Asia"
+    "Rwanda",
+    "Five",
+    "Africa",
+    "Nile"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00464",
-   "question": "Which planet has the longest day?",
+   "id": "geography-00463",
+   "question": "In geography and Earth science, which answer matches: Which planet has the longest day?",
    "options": [
     "Venus",
-    "Oxygen",
-    "October to December",
-    "From the sea to the land"
+    "Andhi",
+    "Core",
+    "October to November"
    ],
    "answer": 0,
    "explanation": "Which planet has the longest day — Venus.",
@@ -6975,147 +6960,147 @@
    "source": "generated"
   },
   {
-   "id": "geography-00465",
+   "id": "geography-00464",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Diamond - Jharkhand",
-    "Diamond - Maharashtra",
-    "Diamond - Odisha",
-    "Diamond - Madhya Pradesh"
+    "Limestone - Odisha",
+    "Limestone - Maharashtra",
+    "Limestone - Rajasthan",
+    "Limestone - Madhya Pradesh"
    ],
    "answer": 3,
-   "explanation": "Only Diamond - Madhya Pradesh is correctly matched.",
+   "explanation": "Only Limestone - Madhya Pradesh is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00466",
-   "question": "Itanagar is the capital of which Indian state?",
+   "id": "geography-00465",
+   "question": "Jaipur is the capital of which Indian state?",
    "options": [
     "Odisha",
-    "Arunachal Pradesh",
-    "Uttar Pradesh",
-    "Gujarat"
+    "Rajasthan",
+    "Mizoram",
+    "Tamil Nadu"
    ],
    "answer": 1,
-   "explanation": "Itanagar is the capital of Arunachal Pradesh.",
+   "explanation": "Jaipur is the capital of Rajasthan.",
    "topic": "States and Capitals",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00467",
-   "question": "Amarkantak is the origin of which river?",
+   "id": "geography-00466",
+   "question": "Kudali is the origin of which river?",
    "options": [
+    "Son",
+    "Penna",
     "Brahmaputra",
-    "Krishna",
-    "Narmada",
-    "Betwa"
+    "Tungabhadra"
    ],
-   "answer": 2,
-   "explanation": "Amarkantak is the origin of the river Narmada.",
+   "answer": 3,
+   "explanation": "Kudali is the origin of the river Tungabhadra.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00468",
+   "id": "geography-00467",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Farakka Barrage - Ganga",
-    "Farakka Barrage - Krishna",
-    "Farakka Barrage - Bhavani",
-    "Farakka Barrage - Godavari"
+    "Hirakud Dam - Mahanadi",
+    "Hirakud Dam - Ganga",
+    "Hirakud Dam - Periyar",
+    "Hirakud Dam - Narmada"
    ],
    "answer": 0,
-   "explanation": "Only Farakka Barrage - Ganga is correctly matched.",
+   "explanation": "Only Hirakud Dam - Mahanadi is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00469",
+   "id": "geography-00468",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Shencottah Gap - Andhra Pradesh",
-    "Shencottah Gap - Ladakh",
-    "Shencottah Gap - Uttarakhand",
-    "Shencottah Gap - Tamil Nadu"
+    "Zoji La - Tamil Nadu",
+    "Zoji La - Sikkim",
+    "Zoji La - Andhra Pradesh",
+    "Zoji La - Ladakh"
    ],
    "answer": 3,
-   "explanation": "Only Shencottah Gap - Tamil Nadu is correctly matched.",
+   "explanation": "Only Zoji La - Ladakh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00470",
+   "id": "geography-00469",
    "question": "Which is the smallest continent by area?",
    "options": [
-    "Rajasthan",
+    "Antarctica",
+    "Majuli",
     "Australia",
-    "Chilika Lake",
-    "New York"
+    "Paris"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00471",
-   "question": "What is the standard meridian of India?",
+   "id": "geography-00470",
+   "question": "Which country has the most neighbours?",
    "options": [
-    "Tamil Nadu",
-    "82 degrees 30 minutes East",
-    "Paris",
-    "China"
+    "China",
+    "Narmada",
+    "Venice",
+    "Mumbai"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00472",
-   "question": "Which layer of the atmosphere reflects radio waves?",
+   "id": "geography-00471",
+   "question": "In geography and Earth science, which answer matches: Which layer of the atmosphere reflects radio waves?",
    "options": [
-    "Saturn",
     "Ionosphere",
-    "From the sea to the land",
-    "South-west monsoon"
+    "Igneous rock",
+    "Troposphere",
+    "Andhi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Which layer of the atmosphere reflects radio waves — Ionosphere.",
    "topic": "Climate and Atmosphere",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00473",
+   "id": "geography-00472",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Diamond - Odisha",
-    "Diamond - Andhra Pradesh",
-    "Diamond - Madhya Pradesh",
-    "Diamond - Rajasthan"
+    "Limestone - Madhya Pradesh",
+    "Limestone - Rajasthan",
+    "Limestone - Karnataka",
+    "Limestone - Odisha"
    ],
-   "answer": 2,
-   "explanation": "Only Diamond - Madhya Pradesh is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Limestone - Madhya Pradesh is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00474",
+   "id": "geography-00473",
    "question": "Raipur is the capital of which Indian state?",
    "options": [
-    "Jharkhand",
-    "Rajasthan",
+    "Odisha",
     "Telangana",
+    "West Bengal",
     "Chhattisgarh"
    ],
    "answer": 3,
@@ -7125,87 +7110,87 @@
    "source": "generated"
   },
   {
-   "id": "geography-00475",
-   "question": "Janapav Hill is the origin of which river?",
+   "id": "geography-00474",
+   "question": "Sihawa is the origin of which river?",
    "options": [
-    "Damodar",
-    "Chambal",
-    "Kaveri",
-    "Ganga"
+    "Sharavati",
+    "Ravi",
+    "Mahanadi",
+    "Vaigai"
    ],
-   "answer": 1,
-   "explanation": "Janapav Hill is the origin of the river Chambal.",
+   "answer": 2,
+   "explanation": "Sihawa is the origin of the river Mahanadi.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00476",
+   "id": "geography-00475",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Bhavani Sagar Dam - Damodar",
-    "Bhavani Sagar Dam - Narmada",
+    "Bhavani Sagar Dam - Chenab",
     "Bhavani Sagar Dam - Bhavani",
-    "Bhavani Sagar Dam - Periyar"
+    "Bhavani Sagar Dam - Periyar",
+    "Bhavani Sagar Dam - Damodar"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Only Bhavani Sagar Dam - Bhavani is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00477",
+   "id": "geography-00476",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Banihal Pass - Jammu and Kashmir",
-    "Banihal Pass - Kerala",
-    "Banihal Pass - Sikkim",
-    "Banihal Pass - Uttarakhand"
+    "Baralacha La - Kerala",
+    "Baralacha La - Himachal Pradesh",
+    "Baralacha La - Maharashtra",
+    "Baralacha La - Uttarakhand"
    ],
-   "answer": 0,
-   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Baralacha La - Himachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00478",
+   "id": "geography-00477",
    "question": "Which is the highest mountain peak in Africa?",
    "options": [
-    "Mount Kilimanjaro",
-    "Sahara Desert",
+    "Norway",
+    "Yangtze",
     "Gujarat",
-    "Rajasthan"
+    "Mount Kilimanjaro"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00479",
-   "question": "Which city is known as the Forbidden City?",
+   "id": "geography-00478",
+   "question": "Which country is known as the Land of White Elephants?",
    "options": [
-    "Beijing",
-    "Murray",
-    "Maharashtra",
-    "Lucknow"
+    "West Bengal",
+    "Pacific Ocean",
+    "Thailand",
+    "Seven"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00480",
-   "question": "Which is the thinnest layer of the Earth?",
+   "id": "geography-00479",
+   "question": "In geography and Earth science, which answer matches: Which is the thinnest layer of the Earth?",
    "options": [
-    "Focus",
-    "Carbon dioxide",
-    "Saturn",
+    "Epicentre",
+    "Monsoon",
+    "Eye",
     "Crust"
    ],
    "answer": 3,
@@ -7215,22 +7200,262 @@
    "source": "generated"
   },
   {
-   "id": "geography-00481",
+   "id": "geography-00480",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Uranium - Rajasthan",
-    "Uranium - Jharkhand",
-    "Uranium - Odisha",
-    "Uranium - Assam"
+    "Diamond - Maharashtra",
+    "Diamond - Andhra Pradesh",
+    "Diamond - Rajasthan",
+    "Diamond - Madhya Pradesh"
    ],
-   "answer": 1,
-   "explanation": "Only Uranium - Jharkhand is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Diamond - Madhya Pradesh is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
+   "id": "geography-00481",
+   "question": "Hyderabad is the capital of which Indian state?",
+   "options": [
+    "Telangana",
+    "West Bengal",
+    "Assam",
+    "Himachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Hyderabad is the capital of Telangana.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
    "id": "geography-00482",
+   "question": "Mapchachungo is the origin of which river?",
+   "options": [
+    "Penna",
+    "Chambal",
+    "Mahanadi",
+    "Ghaghara"
+   ],
+   "answer": 3,
+   "explanation": "Mapchachungo is the origin of the river Ghaghara.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00483",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Bhavani Sagar Dam - Sutlej",
+    "Bhavani Sagar Dam - Damodar",
+    "Bhavani Sagar Dam - Bhavani",
+    "Bhavani Sagar Dam - Chenab"
+   ],
+   "answer": 2,
+   "explanation": "Only Bhavani Sagar Dam - Bhavani is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00484",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Baralacha La - Himachal Pradesh",
+    "Baralacha La - Ladakh",
+    "Baralacha La - Tamil Nadu",
+    "Baralacha La - Sikkim"
+   ],
+   "answer": 0,
+   "explanation": "Only Baralacha La - Himachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00485",
+   "question": "Which Indian city is called the Orange City?",
+   "options": [
+    "Arabian Peninsula",
+    "Nagpur",
+    "Gujarat",
+    "Angel Falls"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00486",
+   "question": "Which country is known as the Land of Maple Trees?",
+   "options": [
+    "Ganga",
+    "Canada",
+    "Tamil Nadu",
+    "Five and a half hours"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00487",
+   "question": "In geography and Earth science, which answer matches: Which planet has rings around it?",
+   "options": [
+    "October to November",
+    "Venus",
+    "Saturn",
+    "Oxygen"
+   ],
+   "answer": 2,
+   "explanation": "Which planet has rings around it — Saturn.",
+   "topic": "Climate and Atmosphere",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00488",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Diamond - Andhra Pradesh",
+    "Diamond - Odisha",
+    "Diamond - Rajasthan",
+    "Diamond - Madhya Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Diamond - Madhya Pradesh is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00489",
+   "question": "Gangtok is the capital of which Indian state?",
+   "options": [
+    "Karnataka",
+    "Haryana",
+    "Uttar Pradesh",
+    "Sikkim"
+   ],
+   "answer": 3,
+   "explanation": "Gangtok is the capital of Sikkim.",
+   "topic": "States and Capitals",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00490",
+   "question": "Beas Kund is the origin of which river?",
+   "options": [
+    "Beas",
+    "Ravi",
+    "Kaveri",
+    "Krishna"
+   ],
+   "answer": 0,
+   "explanation": "Beas Kund is the origin of the river Beas.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00491",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Dul Hasti Dam - Krishna",
+    "Dul Hasti Dam - Narmada",
+    "Dul Hasti Dam - Bhagirathi",
+    "Dul Hasti Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "Only Dul Hasti Dam - Chenab is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00492",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Niti Pass - Ladakh",
+    "Niti Pass - Maharashtra",
+    "Niti Pass - Uttarakhand",
+    "Niti Pass - Kerala"
+   ],
+   "answer": 2,
+   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00493",
+   "question": "Which is the largest saltwater lake in India?",
+   "options": [
+    "La Paz",
+    "Atacama Desert",
+    "Chilika Lake",
+    "Vatican City"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00494",
+   "question": "Where are the Ajanta Caves located?",
+   "options": [
+    "Gobind Ballabh Pant Sagar",
+    "Kibithu",
+    "Jhelum",
+    "Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00495",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is known as the Morning Star - Cherry blossom showers",
+    "Which planet is known as the Morning Star - Venus",
+    "Which planet is known as the Morning Star - Lava",
+    "Which planet is known as the Morning Star - Oxygen"
+   ],
+   "answer": 1,
+   "explanation": "Only Which planet is known as the Morning Star - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00496",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Manganese - Odisha",
+    "Manganese - Karnataka",
+    "Manganese - Rajasthan",
+    "Manganese - Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "Only Manganese - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00497",
    "question": "Lucknow is the capital of which Indian state?",
    "options": [
     "Bihar",
@@ -7245,133 +7470,253 @@
    "source": "generated"
   },
   {
-   "id": "geography-00483",
-   "question": "Amarkantak is the origin of which river?",
+   "id": "geography-00498",
+   "question": "Yamunotri Glacier is the origin of which river?",
    "options": [
-    "Alaknanda",
-    "Jhelum",
+    "Tapti",
+    "Brahmaputra",
     "Son",
-    "Sabarmati"
+    "Yamuna"
    ],
-   "answer": 2,
-   "explanation": "Amarkantak is the origin of the river Son.",
+   "answer": 3,
+   "explanation": "Yamunotri Glacier is the origin of the river Yamuna.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00484",
+   "id": "geography-00499",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Bhavani Sagar Dam - Bhavani",
-    "Bhavani Sagar Dam - Narmada",
-    "Bhavani Sagar Dam - Chenab",
-    "Bhavani Sagar Dam - Mahanadi"
+    "Dul Hasti Dam - Periyar",
+    "Dul Hasti Dam - Chenab",
+    "Dul Hasti Dam - Narmada",
+    "Dul Hasti Dam - Krishna"
    ],
-   "answer": 0,
-   "explanation": "Only Bhavani Sagar Dam - Bhavani is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Dul Hasti Dam - Chenab is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00485",
+   "id": "geography-00500",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Banihal Pass - Uttarakhand",
-    "Banihal Pass - Himachal Pradesh",
-    "Banihal Pass - Jammu and Kashmir",
-    "Banihal Pass - Arunachal Pradesh"
+    "Niti Pass - Kerala",
+    "Niti Pass - Ladakh",
+    "Niti Pass - Andhra Pradesh",
+    "Niti Pass - Uttarakhand"
    ],
-   "answer": 2,
-   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00486",
-   "question": "Which Indian city is called the Orange City?",
+   "id": "geography-00501",
+   "question": "Which is the highest peak in the Eastern Ghats?",
    "options": [
-    "Canada",
-    "Nagpur",
-    "Majuli",
-    "Venice"
+    "Gujarat",
+    "Mariana Trench",
+    "Arma Konda",
+    "Bay of Bengal"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00487",
-   "question": "Which lake is the largest saltwater lake in India?",
+   "id": "geography-00502",
+   "question": "Which sea lies to the west of India?",
    "options": [
-    "Seven",
-    "Chilika Lake",
-    "Chicago",
-    "Nagpur"
+    "Asia",
+    "Nepal",
+    "Vatican City",
+    "Arabian Sea"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00488",
-   "question": "Which planet has rings around it?",
+   "id": "geography-00503",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Jupiter",
-    "Saturn",
-    "Richter scale",
-    "Mars"
+    "Which planet is known as the Morning Star - Jupiter",
+    "Which planet is known as the Morning Star - Venus",
+    "Which planet is known as the Morning Star - Loo",
+    "Which planet is known as the Morning Star - From the land to the sea"
    ],
    "answer": 1,
-   "explanation": "Which planet has rings around it — Saturn.",
+   "explanation": "Only Which planet is known as the Morning Star - Venus is correctly matched.",
    "topic": "Climate and Atmosphere",
-   "level": 2,
+   "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00489",
+   "id": "geography-00504",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Uranium - Karnataka",
-    "Uranium - Jharkhand",
-    "Uranium - Andhra Pradesh",
-    "Uranium - Odisha"
+    "Manganese - Assam",
+    "Manganese - Karnataka",
+    "Manganese - Odisha",
+    "Manganese - Madhya Pradesh"
    ],
-   "answer": 1,
-   "explanation": "Only Uranium - Jharkhand is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Manganese - Odisha is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00490",
-   "question": "Panaji is the capital of which Indian state?",
+   "id": "geography-00505",
+   "question": "In which region of India is Nagaland located?",
    "options": [
-    "Rajasthan",
-    "Nagaland",
-    "Goa",
-    "Madhya Pradesh"
+    "North",
+    "East",
+    "West",
+    "North-East"
+   ],
+   "answer": 3,
+   "explanation": "Nagaland lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00506",
+   "question": "Vindhya Range is the origin of which river?",
+   "options": [
+    "Vaigai",
+    "Beas",
+    "Jhelum",
+    "Betwa"
+   ],
+   "answer": 3,
+   "explanation": "Vindhya Range is the origin of the river Betwa.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00507",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Maithon Dam - Chenab",
+    "Maithon Dam - Barakar",
+    "Maithon Dam - Krishna",
+    "Maithon Dam - Koyna"
+   ],
+   "answer": 1,
+   "explanation": "Only Maithon Dam - Barakar is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00508",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Thal Ghat - Ladakh",
+    "Thal Ghat - Tamil Nadu",
+    "Thal Ghat - Maharashtra",
+    "Thal Ghat - Kerala"
    ],
    "answer": 2,
-   "explanation": "Panaji is the capital of Goa.",
-   "topic": "States and Capitals",
+   "explanation": "Only Thal Ghat - Maharashtra is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00509",
+   "question": "Which country is called the Land of the Midnight Sun?",
+   "options": [
+    "Kerala",
+    "Tamil Nadu",
+    "Norway",
+    "Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00491",
+   "id": "geography-00510",
+   "question": "In which country is Lake Baikal located?",
+   "options": [
+    "Equator",
+    "Arunachal Pradesh",
+    "Russia",
+    "New York"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00511",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the hardest natural mineral - Diamond",
+    "Which is the hardest natural mineral - Ionosphere",
+    "Which is the hardest natural mineral - Mawsynram",
+    "Which is the hardest natural mineral - Jaisalmer"
+   ],
+   "answer": 0,
+   "explanation": "Only Which is the hardest natural mineral - Diamond is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00512",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Lead and zinc - Jharkhand",
+    "Lead and zinc - Rajasthan",
+    "Lead and zinc - Odisha",
+    "Lead and zinc - Assam"
+   ],
+   "answer": 1,
+   "explanation": "Only Lead and zinc - Rajasthan is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00513",
+   "question": "In which region of India is Rajasthan located?",
+   "options": [
+    "South",
+    "Central",
+    "North",
+    "East"
+   ],
+   "answer": 2,
+   "explanation": "Rajasthan lies in the North region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00514",
    "question": "Sivagiri Hills is the origin of which river?",
    "options": [
     "Periyar",
-    "Kosi",
-    "Jhelum",
-    "Ravi"
+    "Damodar",
+    "Yamuna",
+    "Penna"
    ],
    "answer": 0,
    "explanation": "Sivagiri Hills is the origin of the river Periyar.",
@@ -7380,58 +7725,58 @@
    "source": "generated"
   },
   {
-   "id": "geography-00492",
+   "id": "geography-00515",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Hirakud Dam - Mahanadi",
-    "Hirakud Dam - Bhagirathi",
-    "Hirakud Dam - Kaveri",
-    "Hirakud Dam - Narmada"
+    "Maithon Dam - Chenab",
+    "Maithon Dam - Koyna",
+    "Maithon Dam - Godavari",
+    "Maithon Dam - Barakar"
    ],
-   "answer": 0,
-   "explanation": "Only Hirakud Dam - Mahanadi is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Maithon Dam - Barakar is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00493",
+   "id": "geography-00516",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Rohtang Pass - Sikkim",
-    "Rohtang Pass - Himachal Pradesh",
-    "Rohtang Pass - Maharashtra",
-    "Rohtang Pass - Ladakh"
+    "Thal Ghat - Sikkim",
+    "Thal Ghat - Maharashtra",
+    "Thal Ghat - Rajasthan",
+    "Thal Ghat - Kerala"
    ],
    "answer": 1,
-   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
+   "explanation": "Only Thal Ghat - Maharashtra is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00494",
-   "question": "Which is the largest saltwater lake in India?",
+   "id": "geography-00517",
+   "question": "Which is the largest river by volume of water?",
    "options": [
-    "Majuli",
-    "Chilika Lake",
-    "West Bengal",
-    "Tibetan Plateau"
+    "Bengaluru",
+    "Jamshedpur",
+    "Prime Meridian",
+    "Amazon"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00495",
-   "question": "Which strait connects the Persian Gulf with the Gulf of Oman?",
+   "id": "geography-00518",
+   "question": "Which ocean lies to the south of India?",
    "options": [
-    "Strait of Hormuz",
-    "Venezuela",
-    "82 degrees 30 minutes East",
-    "Loktak Lake"
+    "Indian Ocean",
+    "Tropic of Capricorn",
+    "Godavari",
+    "Amazon"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -7440,103 +7785,343 @@
    "source": "generated"
   },
   {
-   "id": "geography-00496",
+   "id": "geography-00519",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Season of the south-west monsoon in India - Outer core",
-    "Season of the south-west monsoon in India - From the sea to the land",
-    "Season of the south-west monsoon in India - Oxygen",
-    "Season of the south-west monsoon in India - June to September"
+    "Which is the hardest natural mineral - Diamond",
+    "Which is the hardest natural mineral - Andhi",
+    "Which is the hardest natural mineral - Venus",
+    "Which is the hardest natural mineral - Core"
    ],
-   "answer": 3,
-   "explanation": "Only Season of the south-west monsoon in India - June to September is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Which is the hardest natural mineral - Diamond is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00497",
+   "id": "geography-00520",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Iron ore - Rajasthan",
-    "Iron ore - Andhra Pradesh",
-    "Iron ore - Maharashtra",
-    "Iron ore - Odisha"
+    "Lead and zinc - Odisha",
+    "Lead and zinc - Assam",
+    "Lead and zinc - Rajasthan",
+    "Lead and zinc - Andhra Pradesh"
    ],
-   "answer": 3,
-   "explanation": "Only Iron ore - Odisha is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Lead and zinc - Rajasthan is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00498",
-   "question": "Ranchi is the capital of which Indian state?",
+   "id": "geography-00521",
+   "question": "In which region of India is Madhya Pradesh located?",
    "options": [
-    "Madhya Pradesh",
-    "Bihar",
-    "Gujarat",
-    "Jharkhand"
+    "East",
+    "North-East",
+    "Central",
+    "West"
+   ],
+   "answer": 2,
+   "explanation": "Madhya Pradesh lies in the Central region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00522",
+   "question": "Varusanadu Hills is the origin of which river?",
+   "options": [
+    "Brahmaputra",
+    "Vaigai",
+    "Ganga",
+    "Chambal"
+   ],
+   "answer": 1,
+   "explanation": "Varusanadu Hills is the origin of the river Vaigai.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00523",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Farakka Barrage - Damodar",
+    "Farakka Barrage - Narmada",
+    "Farakka Barrage - Ganga",
+    "Farakka Barrage - Godavari"
+   ],
+   "answer": 2,
+   "explanation": "Only Farakka Barrage - Ganga is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00524",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Shencottah Gap - Uttarakhand",
+    "Shencottah Gap - Tamil Nadu",
+    "Shencottah Gap - Himachal Pradesh",
+    "Shencottah Gap - Arunachal Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "Only Shencottah Gap - Tamil Nadu is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00525",
+   "question": "Which is the deepest lake in the world?",
+   "options": [
+    "Ireland",
+    "Australia",
+    "Seven",
+    "Lake Baikal"
    ],
    "answer": 3,
-   "explanation": "Ranchi is the capital of Jharkhand.",
-   "topic": "States and Capitals",
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00499",
-   "question": "Bokhar Chu is the origin of which river?",
+   "id": "geography-00526",
+   "question": "Which country is the largest producer of saffron?",
    "options": [
-    "Ghaghara",
-    "Indus",
-    "Jhelum",
-    "Sutlej"
+    "Murray",
+    "Iran",
+    "Antarctica",
+    "Punjab"
    ],
    "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00527",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is molten rock that reaches the surface called - Lava",
+    "What is molten rock that reaches the surface called - Seismograph",
+    "What is molten rock that reaches the surface called - June to September",
+    "What is molten rock that reaches the surface called - October to November"
+   ],
+   "answer": 0,
+   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00528",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Bauxite - Jharkhand",
+    "Bauxite - Rajasthan",
+    "Bauxite - Odisha",
+    "Bauxite - Assam"
+   ],
+   "answer": 2,
+   "explanation": "Only Bauxite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00529",
+   "question": "In which region of India is Uttar Pradesh located?",
+   "options": [
+    "North-East",
+    "East",
+    "North",
+    "South"
+   ],
+   "answer": 2,
+   "explanation": "Uttar Pradesh lies in the North region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00530",
+   "question": "Bokhar Chu is the origin of which river?",
+   "options": [
+    "Narmada",
+    "Sabarmati",
+    "Indus",
+    "Krishna"
+   ],
+   "answer": 2,
    "explanation": "Bokhar Chu is the origin of the river Indus.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00500",
+   "id": "geography-00531",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Hirakud Dam - Ganga",
-    "Hirakud Dam - Barakar",
-    "Hirakud Dam - Godavari",
-    "Hirakud Dam - Mahanadi"
+    "Farakka Barrage - Ganga",
+    "Farakka Barrage - Damodar",
+    "Farakka Barrage - Periyar",
+    "Farakka Barrage - Kaveri"
    ],
-   "answer": 3,
-   "explanation": "Only Hirakud Dam - Mahanadi is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Farakka Barrage - Ganga is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00501",
+   "id": "geography-00532",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Rohtang Pass - Uttarakhand",
-    "Rohtang Pass - Jammu and Kashmir",
-    "Rohtang Pass - Ladakh",
-    "Rohtang Pass - Himachal Pradesh"
+    "Shencottah Gap - Himachal Pradesh",
+    "Shencottah Gap - Tamil Nadu",
+    "Shencottah Gap - Ladakh",
+    "Shencottah Gap - Arunachal Pradesh"
    ],
-   "answer": 3,
-   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Shencottah Gap - Tamil Nadu is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00502",
-   "question": "Which is the highest peak in the Eastern Ghats?",
+   "id": "geography-00533",
+   "question": "Which is the largest lake in the world?",
    "options": [
-    "Palk Strait",
     "Caspian Sea",
-    "Arma Konda",
-    "Mumbai"
+    "Russia",
+    "Kerala",
+    "Norway"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00534",
+   "question": "Which is the largest desert in Asia?",
+   "options": [
+    "Sri Lanka",
+    "Gobi Desert",
+    "Delhi",
+    "Indonesia"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00535",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is molten rock that reaches the surface called - Lava",
+    "What is molten rock that reaches the surface called - About 21 per cent",
+    "What is molten rock that reaches the surface called - Tropical monsoon climate",
+    "What is molten rock that reaches the surface called - Coromandel Coast"
+   ],
+   "answer": 0,
+   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00536",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Bauxite - Maharashtra",
+    "Bauxite - Rajasthan",
+    "Bauxite - Odisha",
+    "Bauxite - Jharkhand"
+   ],
+   "answer": 2,
+   "explanation": "Only Bauxite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00537",
+   "question": "In which region of India is Telangana located?",
+   "options": [
+    "Central",
+    "South",
+    "North-East",
+    "East"
+   ],
+   "answer": 1,
+   "explanation": "Telangana lies in the South region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00538",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Godavari - Trimbakeshwar",
+    "Godavari - Angsi Glacier",
+    "Godavari - Multai",
+    "Godavari - Talakaveri"
+   ],
+   "answer": 0,
+   "explanation": "Only Godavari - Trimbakeshwar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00539",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Sardar Sarovar Dam - Chenab",
+    "Sardar Sarovar Dam - Narmada",
+    "Sardar Sarovar Dam - Periyar",
+    "Sardar Sarovar Dam - Barakar"
+   ],
+   "answer": 1,
+   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00540",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Lipulekh Pass - Rajasthan",
+    "Lipulekh Pass - Ladakh",
+    "Lipulekh Pass - Uttarakhand",
+    "Lipulekh Pass - Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Only Lipulekh Pass - Uttarakhand is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00541",
+   "question": "Which country is called the Cockpit of Europe?",
+   "options": [
+    "Arunachal Pradesh",
+    "Goa",
+    "Belgium",
+    "Surat"
    ],
    "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -7545,13 +8130,133 @@
    "source": "generated"
   },
   {
-   "id": "geography-00503",
-   "question": "Which Indian city is called the Manchester of India?",
+   "id": "geography-00542",
+   "question": "Where is the Bodh Gaya temple located?",
    "options": [
-    "Caspian Sea",
-    "Sahara Desert",
+    "Bihar",
+    "Odisha",
+    "Indonesia",
+    "Ganga"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00543",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the largest planet in the Solar System - Igneous rock",
+    "Which is the largest planet in the Solar System - Crust",
+    "Which is the largest planet in the Solar System - Tropical monsoon climate",
+    "Which is the largest planet in the Solar System - Jupiter"
+   ],
+   "answer": 3,
+   "explanation": "Only Which is the largest planet in the Solar System - Jupiter is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00544",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Sillimanite - Maharashtra",
+    "Sillimanite - Rajasthan",
+    "Sillimanite - Odisha",
+    "Sillimanite - Assam"
+   ],
+   "answer": 0,
+   "explanation": "Only Sillimanite - Maharashtra is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00545",
+   "question": "In which region of India is Himachal Pradesh located?",
+   "options": [
+    "North-East",
+    "North",
+    "Central",
+    "South"
+   ],
+   "answer": 1,
+   "explanation": "Himachal Pradesh lies in the North region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00546",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Godavari - Mapchachungo",
+    "Godavari - Multai",
+    "Godavari - Trimbakeshwar",
+    "Godavari - Sihawa"
+   ],
+   "answer": 2,
+   "explanation": "Only Godavari - Trimbakeshwar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00547",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Sardar Sarovar Dam - Barakar",
+    "Sardar Sarovar Dam - Ganga",
+    "Sardar Sarovar Dam - Bhavani",
+    "Sardar Sarovar Dam - Narmada"
+   ],
+   "answer": 3,
+   "explanation": "Only Sardar Sarovar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00548",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Lipulekh Pass - Ladakh",
+    "Lipulekh Pass - Jammu and Kashmir",
+    "Lipulekh Pass - Uttarakhand",
+    "Lipulekh Pass - Arunachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Only Lipulekh Pass - Uttarakhand is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00549",
+   "question": "Which strait separates Africa from Europe?",
+   "options": [
     "Ahmedabad",
-    "Kolkata"
+    "Suez Canal",
+    "Mount Everest",
+    "Strait of Gibraltar"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00550",
+   "question": "Which country has the largest reserves of rare earth minerals?",
+   "options": [
+    "West Bengal",
+    "Antarctica",
+    "China",
+    "Venezuela"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -7560,82 +8265,682 @@
    "source": "generated"
   },
   {
-   "id": "geography-00504",
+   "id": "geography-00551",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Season of the south-west monsoon in India - Venus",
-    "Season of the south-west monsoon in India - Cherry blossom showers",
-    "Season of the south-west monsoon in India - Aluminium",
-    "Season of the south-west monsoon in India - June to September"
+    "Which is the largest planet in the Solar System - Oxygen",
+    "Which is the largest planet in the Solar System - Ionosphere",
+    "Which is the largest planet in the Solar System - Jupiter",
+    "Which is the largest planet in the Solar System - Focus"
    ],
-   "answer": 3,
-   "explanation": "Only Season of the south-west monsoon in India - June to September is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Which is the largest planet in the Solar System - Jupiter is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00505",
+   "id": "geography-00552",
    "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Iron ore - Rajasthan",
-    "Iron ore - Madhya Pradesh",
-    "Iron ore - Andhra Pradesh",
-    "Iron ore - Odisha"
+    "Sillimanite - Jharkhand",
+    "Sillimanite - Maharashtra",
+    "Sillimanite - Karnataka",
+    "Sillimanite - Rajasthan"
+   ],
+   "answer": 1,
+   "explanation": "Only Sillimanite - Maharashtra is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00553",
+   "question": "In which region of India is Jharkhand located?",
+   "options": [
+    "West",
+    "East",
+    "South",
+    "North"
+   ],
+   "answer": 1,
+   "explanation": "Jharkhand lies in the East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00554",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Bhima - Bhimashankar",
+    "Bhima - Chota Nagpur Plateau",
+    "Bhima - Yamunotri Glacier",
+    "Bhima - Amarkantak"
+   ],
+   "answer": 0,
+   "explanation": "Only Bhima - Bhimashankar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00555",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Tehri Dam - Damodar",
+    "Tehri Dam - Chenab",
+    "Tehri Dam - Bhagirathi",
+    "Tehri Dam - Periyar"
+   ],
+   "answer": 2,
+   "explanation": "Only Tehri Dam - Bhagirathi is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00556",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Palakkad Gap - Ladakh",
+    "Palakkad Gap - Rajasthan",
+    "Palakkad Gap - Maharashtra",
+    "Palakkad Gap - Kerala"
    ],
    "answer": 3,
+   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00557",
+   "question": "Which is the highest mountain peak in the world?",
+   "options": [
+    "Volga",
+    "Mount Everest",
+    "India",
+    "Antarctica"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00558",
+   "question": "Which two countries are called the Low Countries?",
+   "options": [
+    "Russia",
+    "China",
+    "Godavari",
+    "Netherlands and Belgium"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00559",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which layer of the Earth is responsible for its magnetic field - Outer core",
+    "Which layer of the Earth is responsible for its magnetic field - Venus",
+    "Which layer of the Earth is responsible for its magnetic field - Carbon dioxide",
+    "Which layer of the Earth is responsible for its magnetic field - Monsoon"
+   ],
+   "answer": 0,
+   "explanation": "Only Which layer of the Earth is responsible for its magnetic field - Outer core is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00560",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Coal - Jharkhand",
+    "Coal - Assam",
+    "Coal - Madhya Pradesh",
+    "Coal - Odisha"
+   ],
+   "answer": 0,
+   "explanation": "Only Coal - Jharkhand is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00561",
+   "question": "In which region of India is Assam located?",
+   "options": [
+    "East",
+    "Central",
+    "North-East",
+    "South"
+   ],
+   "answer": 2,
+   "explanation": "Assam lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00562",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Bhima - Kudali",
+    "Bhima - Bhimashankar",
+    "Bhima - Verinag",
+    "Bhima - Bokhar Chu"
+   ],
+   "answer": 1,
+   "explanation": "Only Bhima - Bhimashankar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00563",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Tehri Dam - Sutlej",
+    "Tehri Dam - Bhagirathi",
+    "Tehri Dam - Chenab",
+    "Tehri Dam - Damodar"
+   ],
+   "answer": 1,
+   "explanation": "Only Tehri Dam - Bhagirathi is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00564",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Palakkad Gap - Arunachal Pradesh",
+    "Palakkad Gap - Kerala",
+    "Palakkad Gap - Maharashtra",
+    "Palakkad Gap - Jammu and Kashmir"
+   ],
+   "answer": 1,
+   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00565",
+   "question": "Which is the largest continent by area?",
+   "options": [
+    "Gujarat",
+    "Asia",
+    "Bengaluru",
+    "Mariana Trench"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00566",
+   "question": "Where is Machu Picchu located?",
+   "options": [
+    "Antarctica",
+    "Mussoorie",
+    "Kazakhstan",
+    "Peru"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00567",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which layer of the Earth is responsible for its magnetic field - Outer core",
+    "Which layer of the Earth is responsible for its magnetic field - Rain gauge",
+    "Which layer of the Earth is responsible for its magnetic field - South-west monsoon",
+    "Which layer of the Earth is responsible for its magnetic field - Eight"
+   ],
+   "answer": 0,
+   "explanation": "Only Which layer of the Earth is responsible for its magnetic field - Outer core is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00568",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Coal - Odisha",
+    "Coal - Jharkhand",
+    "Coal - Maharashtra",
+    "Coal - Andhra Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "Only Coal - Jharkhand is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00569",
+   "question": "In which region of India is West Bengal located?",
+   "options": [
+    "North-East",
+    "East",
+    "Central",
+    "North"
+   ],
+   "answer": 1,
+   "explanation": "West Bengal lies in the East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00570",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Kosi - Vindhya Range",
+    "Kosi - Nepal Himalayas",
+    "Kosi - Kudali",
+    "Kosi - Talakaveri"
+   ],
+   "answer": 1,
+   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00571",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Polavaram Dam - Godavari",
+    "Polavaram Dam - Barakar",
+    "Polavaram Dam - Kaveri",
+    "Polavaram Dam - Chenab"
+   ],
+   "answer": 0,
+   "explanation": "Only Polavaram Dam - Godavari is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00572",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Se La Pass - Ladakh",
+    "Se La Pass - Sikkim",
+    "Se La Pass - Arunachal Pradesh",
+    "Se La Pass - Himachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00573",
+   "question": "Which is the most populous country in the world?",
+   "options": [
+    "Nagpur",
+    "Jaipur",
+    "India",
+    "Surat"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00574",
+   "question": "Which Indian state is called the Heart of India?",
+   "options": [
+    "Madhya Pradesh",
+    "Hyderabad",
+    "Nepal",
+    "Delhi"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00575",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the most abundant metal in the Earth's crust - Richter scale",
+    "Which is the most abundant metal in the Earth's crust - Aluminium",
+    "Which is the most abundant metal in the Earth's crust - Core",
+    "Which is the most abundant metal in the Earth's crust - Stratosphere"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the most abundant metal in the Earth's crust - Aluminium is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00576",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Iron ore - Madhya Pradesh",
+    "Iron ore - Odisha",
+    "Iron ore - Jharkhand",
+    "Iron ore - Maharashtra"
+   ],
+   "answer": 1,
    "explanation": "Only Iron ore - Odisha is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00506",
-   "question": "In which region of India is Punjab located?",
+   "id": "geography-00577",
+   "question": "In which region of India is Andhra Pradesh located?",
    "options": [
-    "North",
-    "Central",
     "West",
-    "North-East"
+    "South",
+    "Central",
+    "North"
    ],
-   "answer": 0,
-   "explanation": "Punjab lies in the North region.",
+   "answer": 1,
+   "explanation": "Andhra Pradesh lies in the South region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00507",
-   "question": "Trimbakeshwar is the origin of which river?",
+   "id": "geography-00578",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Tungabhadra",
-    "Godavari",
-    "Ganga",
-    "Narmada"
+    "Kosi - Angsi Glacier",
+    "Kosi - Nepal Himalayas",
+    "Kosi - Sivagiri Hills",
+    "Kosi - Baralacha La"
    ],
    "answer": 1,
-   "explanation": "Trimbakeshwar is the origin of the river Godavari.",
+   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00508",
+   "id": "geography-00579",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Baglihar Dam - Periyar",
-    "Baglihar Dam - Chenab",
-    "Baglihar Dam - Krishna",
-    "Baglihar Dam - Narmada"
+    "Polavaram Dam - Narmada",
+    "Polavaram Dam - Barakar",
+    "Polavaram Dam - Godavari",
+    "Polavaram Dam - Damodar"
    ],
-   "answer": 1,
-   "explanation": "Only Baglihar Dam - Chenab is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Polavaram Dam - Godavari is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00509",
+   "id": "geography-00580",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Se La Pass - Ladakh",
+    "Se La Pass - Arunachal Pradesh",
+    "Se La Pass - Maharashtra",
+    "Se La Pass - Himachal Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00581",
+   "question": "Which Indian state has the longest coastline?",
+   "options": [
+    "Mumbai",
+    "Volga",
+    "Tibetan Plateau",
+    "Gujarat"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00582",
+   "question": "Which strait separates Malaysia from Indonesia?",
+   "options": [
+    "Strait of Malacca",
+    "Peru",
+    "Eleven",
+    "China"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00583",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the most abundant metal in the Earth's crust - Sedimentary rock",
+    "Which is the most abundant metal in the Earth's crust - Aluminium",
+    "Which is the most abundant metal in the Earth's crust - Rain gauge",
+    "Which is the most abundant metal in the Earth's crust - Jaisalmer"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the most abundant metal in the Earth's crust - Aluminium is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00584",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Iron ore - Andhra Pradesh",
+    "Iron ore - Odisha",
+    "Iron ore - Jharkhand",
+    "Iron ore - Rajasthan"
+   ],
+   "answer": 1,
+   "explanation": "Only Iron ore - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00585",
+   "question": "In which region of India is Odisha located?",
+   "options": [
+    "East",
+    "South",
+    "North",
+    "Central"
+   ],
+   "answer": 0,
+   "explanation": "Odisha lies in the East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00586",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Mahanadi - Satopanth Glacier",
+    "Mahanadi - Rakas Lake",
+    "Mahanadi - Sihawa",
+    "Mahanadi - Chamba"
+   ],
+   "answer": 2,
+   "explanation": "Only Mahanadi - Sihawa is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00587",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Indira Sagar Dam - Barakar",
+    "Indira Sagar Dam - Godavari",
+    "Indira Sagar Dam - Narmada",
+    "Indira Sagar Dam - Bhavani"
+   ],
+   "answer": 2,
+   "explanation": "Only Indira Sagar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00588",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Pir Panjal Pass - Himachal Pradesh",
+    "Pir Panjal Pass - Uttarakhand",
+    "Pir Panjal Pass - Ladakh",
+    "Pir Panjal Pass - Jammu and Kashmir"
+   ],
+   "answer": 3,
+   "explanation": "Only Pir Panjal Pass - Jammu and Kashmir is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00589",
+   "question": "Which city is known as the Big Apple?",
+   "options": [
+    "Yangtze",
+    "Kolkata",
+    "New York",
+    "Bhutan"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00590",
+   "question": "Which gulf lies to the west of India?",
+   "options": [
+    "Kerala",
+    "Gulf of Kutch",
+    "Nile",
+    "Tropic of Capricorn"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00591",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the scale used to measure earthquake magnitude - Jupiter",
+    "What is the scale used to measure earthquake magnitude - Richter scale",
+    "What is the scale used to measure earthquake magnitude - Eight",
+    "What is the scale used to measure earthquake magnitude - June to September"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the scale used to measure earthquake magnitude - Richter scale is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00592",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Gypsum - Maharashtra",
+    "Gypsum - Assam",
+    "Gypsum - Rajasthan",
+    "Gypsum - Odisha"
+   ],
+   "answer": 2,
+   "explanation": "Only Gypsum - Rajasthan is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00593",
+   "question": "In which region of India is Mizoram located?",
+   "options": [
+    "East",
+    "Central",
+    "North",
+    "North-East"
+   ],
+   "answer": 3,
+   "explanation": "Mizoram lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00594",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Mahanadi - Mapchachungo",
+    "Mahanadi - Sihawa",
+    "Mahanadi - Satopanth Glacier",
+    "Mahanadi - Mahabaleshwar"
+   ],
+   "answer": 1,
+   "explanation": "Only Mahanadi - Sihawa is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00595",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Indira Sagar Dam - Narmada",
+    "Indira Sagar Dam - Chenab",
+    "Indira Sagar Dam - Barakar",
+    "Indira Sagar Dam - Rihand"
+   ],
+   "answer": 0,
+   "explanation": "Only Indira Sagar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00596",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
     "Pir Panjal Pass - Maharashtra",
@@ -7650,3193 +8955,133 @@
    "source": "generated"
   },
   {
-   "id": "geography-00510",
-   "question": "Which country is called the Land of the Midnight Sun?",
-   "options": [
-    "West Bengal",
-    "Norway",
-    "Wular Lake",
-    "Belgium"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00511",
-   "question": "Which Indian city is called the City of Pearls?",
-   "options": [
-    "Strait of Malacca",
-    "Bay of Bengal",
-    "Hyderabad",
-    "Delhi"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00512",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere is closest to the Earth - Nitrogen",
-    "Which layer of the atmosphere is closest to the Earth - Troposphere",
-    "Which layer of the atmosphere is closest to the Earth - Jupiter",
-    "Which layer of the atmosphere is closest to the Earth - Seismograph"
-   ],
-   "answer": 1,
-   "explanation": "Only Which layer of the atmosphere is closest to the Earth - Troposphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00513",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Graphite - Jharkhand",
-    "Graphite - Assam",
-    "Graphite - Odisha",
-    "Graphite - Rajasthan"
-   ],
-   "answer": 2,
-   "explanation": "Only Graphite - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00514",
-   "question": "In which region of India is West Bengal located?",
-   "options": [
-    "South",
-    "North-East",
-    "East",
-    "West"
-   ],
-   "answer": 2,
-   "explanation": "West Bengal lies in the East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00515",
-   "question": "Mapchachungo is the origin of which river?",
-   "options": [
-    "Krishna",
-    "Jhelum",
-    "Ghaghara",
-    "Godavari"
-   ],
-   "answer": 2,
-   "explanation": "Mapchachungo is the origin of the river Ghaghara.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00516",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Baglihar Dam - Ganga",
-    "Baglihar Dam - Chenab",
-    "Baglihar Dam - Sutlej",
-    "Baglihar Dam - Krishna"
-   ],
-   "answer": 1,
-   "explanation": "Only Baglihar Dam - Chenab is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00517",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Pir Panjal Pass - Andhra Pradesh",
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Pir Panjal Pass - Kerala",
-    "Pir Panjal Pass - Ladakh"
-   ],
-   "answer": 1,
-   "explanation": "Only Pir Panjal Pass - Jammu and Kashmir is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00518",
-   "question": "Which is the largest river by volume of water?",
-   "options": [
-    "Arunachal Pradesh",
-    "Punjab",
-    "Arma Konda",
-    "Amazon"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00519",
-   "question": "Which river flows through the city of Kanpur?",
-   "options": [
-    "Mumbai",
-    "Ganga",
-    "Dead Sea",
-    "Algeria"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00520",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere is closest to the Earth - Geology",
-    "Which layer of the atmosphere is closest to the Earth - Cherry blossom showers",
-    "Which layer of the atmosphere is closest to the Earth - Focus",
-    "Which layer of the atmosphere is closest to the Earth - Troposphere"
-   ],
-   "answer": 3,
-   "explanation": "Only Which layer of the atmosphere is closest to the Earth - Troposphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00521",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Graphite - Maharashtra",
-    "Graphite - Assam",
-    "Graphite - Odisha",
-    "Graphite - Rajasthan"
-   ],
-   "answer": 2,
-   "explanation": "Only Graphite - Odisha is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00522",
-   "question": "In which region of India is Karnataka located?",
-   "options": [
-    "West",
-    "North",
-    "South",
-    "East"
-   ],
-   "answer": 2,
-   "explanation": "Karnataka lies in the South region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00523",
-   "question": "Chamba is the origin of which river?",
-   "options": [
-    "Kosi",
-    "Godavari",
-    "Ravi",
-    "Bhima"
-   ],
-   "answer": 2,
-   "explanation": "Chamba is the origin of the river Ravi.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00524",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Omkareshwar Dam - Chenab",
-    "Omkareshwar Dam - Narmada",
-    "Omkareshwar Dam - Godavari",
-    "Omkareshwar Dam - Bhagirathi"
-   ],
-   "answer": 1,
-   "explanation": "Only Omkareshwar Dam - Narmada is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00525",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Palakkad Gap - Himachal Pradesh",
-    "Palakkad Gap - Ladakh",
-    "Palakkad Gap - Uttarakhand",
-    "Palakkad Gap - Kerala"
-   ],
-   "answer": 3,
-   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00526",
-   "question": "Which is the deepest lake in the world?",
-   "options": [
-    "Lake Baikal",
-    "Japan",
-    "Strait of Gibraltar",
-    "Australia"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00527",
-   "question": "Which river flows through the city of Srinagar?",
-   "options": [
-    "Yangtze",
-    "Bay of Bengal",
-    "New York",
-    "Jhelum"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00528",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the Earth is responsible for its magnetic field - Mawsynram",
-    "Which layer of the Earth is responsible for its magnetic field - Core",
-    "Which layer of the Earth is responsible for its magnetic field - Outer core",
-    "Which layer of the Earth is responsible for its magnetic field - October to December"
-   ],
-   "answer": 2,
-   "explanation": "Only Which layer of the Earth is responsible for its magnetic field - Outer core is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00529",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Rock phosphate - Jharkhand",
-    "Rock phosphate - Odisha",
-    "Rock phosphate - Rajasthan",
-    "Rock phosphate - Assam"
-   ],
-   "answer": 2,
-   "explanation": "Only Rock phosphate - Rajasthan is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00530",
-   "question": "In which region of India is Mizoram located?",
-   "options": [
-    "North-East",
-    "North",
-    "South",
-    "East"
-   ],
-   "answer": 0,
-   "explanation": "Mizoram lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00531",
-   "question": "Bhimashankar is the origin of which river?",
-   "options": [
-    "Bhima",
-    "Yamuna",
-    "Krishna",
-    "Sutlej"
-   ],
-   "answer": 0,
-   "explanation": "Bhimashankar is the origin of the river Bhima.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00532",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Omkareshwar Dam - Damodar",
-    "Omkareshwar Dam - Barakar",
-    "Omkareshwar Dam - Narmada",
-    "Omkareshwar Dam - Mahanadi"
-   ],
-   "answer": 2,
-   "explanation": "Only Omkareshwar Dam - Narmada is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00533",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Palakkad Gap - Arunachal Pradesh",
-    "Palakkad Gap - Kerala",
-    "Palakkad Gap - Himachal Pradesh",
-    "Palakkad Gap - Ladakh"
-   ],
-   "answer": 1,
-   "explanation": "Only Palakkad Gap - Kerala is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00534",
-   "question": "Which is the largest lake in the world?",
-   "options": [
-    "Caspian Sea",
-    "La Paz",
-    "Tibetan Plateau",
-    "Jammu and Kashmir"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00535",
-   "question": "Where is the Red Fort located?",
-   "options": [
-    "Canada",
-    "Nepal",
-    "Delhi",
-    "Jawaharlal Nehru Port"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00536",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the Earth is responsible for its magnetic field - From the land to the sea",
-    "Which layer of the Earth is responsible for its magnetic field - Cherry blossom showers",
-    "Which layer of the Earth is responsible for its magnetic field - Metamorphic rock",
-    "Which layer of the Earth is responsible for its magnetic field - Outer core"
-   ],
-   "answer": 3,
-   "explanation": "Only Which layer of the Earth is responsible for its magnetic field - Outer core is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00537",
-   "question": "In which region of India is Maharashtra located?",
-   "options": [
-    "West",
-    "North",
-    "East",
-    "Central"
-   ],
-   "answer": 0,
-   "explanation": "Maharashtra lies in the West region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00538",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sutlej - Rakas Lake",
-    "Sutlej - Chota Nagpur Plateau",
-    "Sutlej - Mapchachungo",
-    "Sutlej - Pilibhit"
-   ],
-   "answer": 0,
-   "explanation": "Only Sutlej - Rakas Lake is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00539",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Panchet Dam - Bhavani",
-    "Panchet Dam - Narmada",
-    "Panchet Dam - Damodar",
-    "Panchet Dam - Barakar"
-   ],
-   "answer": 2,
-   "explanation": "Only Panchet Dam - Damodar is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00540",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Thal Ghat - Uttarakhand",
-    "Thal Ghat - Arunachal Pradesh",
-    "Thal Ghat - Maharashtra",
-    "Thal Ghat - Himachal Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Only Thal Ghat - Maharashtra is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00541",
-   "question": "Which country is called the Cockpit of Europe?",
-   "options": [
-    "Nile",
-    "South China Sea",
-    "Belgium",
-    "Nathu La"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00542",
-   "question": "Which is the largest delta in the world?",
-   "options": [
-    "United States of America",
-    "Paris",
-    "Sundarbans Delta",
-    "Australia"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00543",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which place receives the highest rainfall in the world - October to December",
-    "Which place receives the highest rainfall in the world - Mawsynram",
-    "Which place receives the highest rainfall in the world - Seismograph",
-    "Which place receives the highest rainfall in the world - From the land to the sea"
-   ],
-   "answer": 1,
-   "explanation": "Only Which place receives the highest rainfall in the world - Mawsynram is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00544",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Natural gas - Madhya Pradesh",
-    "Natural gas - Maharashtra",
-    "Natural gas - Odisha",
-    "Natural gas - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Only Natural gas - Maharashtra is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00545",
-   "question": "In which region of India is Telangana located?",
-   "options": [
-    "North",
-    "South",
-    "West",
-    "North-East"
-   ],
-   "answer": 1,
-   "explanation": "Telangana lies in the South region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00546",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sutlej - Rakas Lake",
-    "Sutlej - Ambutirtha",
-    "Sutlej - Baralacha La",
-    "Sutlej - Mapchachungo"
-   ],
-   "answer": 0,
-   "explanation": "Only Sutlej - Rakas Lake is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00547",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Panchet Dam - Sutlej",
-    "Panchet Dam - Damodar",
-    "Panchet Dam - Chenab",
-    "Panchet Dam - Barakar"
-   ],
-   "answer": 1,
-   "explanation": "Only Panchet Dam - Damodar is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00548",
-   "question": "Which strait separates Africa from Europe?",
-   "options": [
-    "Mariana Trench",
-    "Strait of Gibraltar",
-    "Sundarbans Delta",
-    "Pacific Ocean"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00549",
-   "question": "Which Indian port is a natural harbour on the west coast?",
-   "options": [
-    "Brahmaputra",
-    "Odisha",
-    "Mumbai Port",
-    "Strait of Malacca"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00550",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which place receives the highest rainfall in the world - Mawsynram",
-    "Which place receives the highest rainfall in the world - October to November",
-    "Which place receives the highest rainfall in the world - October to December",
-    "Which place receives the highest rainfall in the world - Troposphere"
-   ],
-   "answer": 0,
-   "explanation": "Only Which place receives the highest rainfall in the world - Mawsynram is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00551",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Natural gas - Odisha",
-    "Natural gas - Karnataka",
-    "Natural gas - Jharkhand",
-    "Natural gas - Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "Only Natural gas - Maharashtra is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00552",
-   "question": "In which region of India is Tripura located?",
-   "options": [
-    "East",
-    "North-East",
-    "North",
-    "West"
-   ],
-   "answer": 1,
-   "explanation": "Tripura lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00553",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kosi - Kudali",
-    "Kosi - Vindhya Range",
-    "Kosi - Nepal Himalayas",
-    "Kosi - Trimbakeshwar"
-   ],
-   "answer": 2,
-   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00554",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Tehri Dam - Ganga",
-    "Tehri Dam - Bhagirathi",
-    "Tehri Dam - Periyar",
-    "Tehri Dam - Narmada"
-   ],
-   "answer": 1,
-   "explanation": "Only Tehri Dam - Bhagirathi is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00555",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Haldighati Pass - Rajasthan",
-    "Haldighati Pass - Uttarakhand",
-    "Haldighati Pass - Arunachal Pradesh",
-    "Haldighati Pass - Himachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Only Haldighati Pass - Rajasthan is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00556",
-   "question": "Which is the highest mountain peak in the world?",
-   "options": [
-    "Venice",
-    "La Paz",
-    "Paris",
-    "Mount Everest"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00557",
-   "question": "Which Indian city is called the Orange City?",
-   "options": [
-    "Nagpur",
-    "Russia",
-    "Yangtze",
-    "Strait of Malacca"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00558",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which type of rock is formed by heat and pressure - Metamorphic rock",
-    "Which type of rock is formed by heat and pressure - Ionosphere",
-    "Which type of rock is formed by heat and pressure - Venus",
-    "Which type of rock is formed by heat and pressure - Focus"
-   ],
-   "answer": 0,
-   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00559",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Copper - Odisha",
-    "Copper - Rajasthan",
-    "Copper - Jharkhand",
-    "Copper - Assam"
-   ],
-   "answer": 1,
-   "explanation": "Only Copper - Rajasthan is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00560",
-   "question": "In which region of India is Madhya Pradesh located?",
-   "options": [
-    "Central",
-    "North-East",
-    "East",
-    "North"
-   ],
-   "answer": 0,
-   "explanation": "Madhya Pradesh lies in the Central region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00561",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kosi - Gangotri Glacier",
-    "Kosi - Bokhar Chu",
-    "Kosi - Nepal Himalayas",
-    "Kosi - Sihawa"
-   ],
-   "answer": 2,
-   "explanation": "Only Kosi - Nepal Himalayas is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00562",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Tehri Dam - Narmada",
-    "Tehri Dam - Kaveri",
-    "Tehri Dam - Sutlej",
-    "Tehri Dam - Bhagirathi"
-   ],
-   "answer": 3,
-   "explanation": "Only Tehri Dam - Bhagirathi is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00563",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Haldighati Pass - Ladakh",
-    "Haldighati Pass - Arunachal Pradesh",
-    "Haldighati Pass - Himachal Pradesh",
-    "Haldighati Pass - Rajasthan"
-   ],
-   "answer": 3,
-   "explanation": "Only Haldighati Pass - Rajasthan is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00564",
-   "question": "Which is the largest continent by area?",
-   "options": [
-    "Switzerland",
-    "Mount Kilimanjaro",
-    "Asia",
-    "Ireland"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00565",
-   "question": "Which river is called the Dakshin Ganga?",
-   "options": [
-    "Russia",
-    "Bihar",
-    "Mizoram",
-    "Godavari"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00566",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which type of rock is formed by heat and pressure - Ionosphere",
-    "Which type of rock is formed by heat and pressure - Metamorphic rock",
-    "Which type of rock is formed by heat and pressure - Geology",
-    "Which type of rock is formed by heat and pressure - Cherry blossom showers"
-   ],
-   "answer": 1,
-   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00567",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Copper - Jharkhand",
-    "Copper - Maharashtra",
-    "Copper - Odisha",
-    "Copper - Rajasthan"
-   ],
-   "answer": 3,
-   "explanation": "Only Copper - Rajasthan is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00568",
-   "question": "In which region of India is Tamil Nadu located?",
-   "options": [
-    "South",
-    "East",
-    "North-East",
-    "West"
-   ],
-   "answer": 0,
-   "explanation": "Tamil Nadu lies in the South region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00569",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Yamuna - Yamunotri Glacier",
-    "Yamuna - Janapav Hill",
-    "Yamuna - Talakaveri",
-    "Yamuna - Satopanth Glacier"
-   ],
-   "answer": 0,
-   "explanation": "Only Yamuna - Yamunotri Glacier is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00570",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Polavaram Dam - Krishna",
-    "Polavaram Dam - Godavari",
-    "Polavaram Dam - Chenab",
-    "Polavaram Dam - Sutlej"
-   ],
-   "answer": 1,
-   "explanation": "Only Polavaram Dam - Godavari is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00571",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Khardung La - Rajasthan",
-    "Khardung La - Ladakh",
-    "Khardung La - Uttarakhand",
-    "Khardung La - Himachal Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Only Khardung La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00572",
-   "question": "Which is the most populous country in the world?",
-   "options": [
-    "India",
-    "Jaipur",
-    "Chilika Lake",
-    "Surat"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00573",
-   "question": "Which is the smallest country in the world?",
-   "options": [
-    "Sahara Desert",
-    "Vatican City",
-    "Bhutan",
-    "Indira Point"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00574",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What percentage of the atmosphere is oxygen - About 21 per cent",
-    "What percentage of the atmosphere is oxygen - Saturn",
-    "What percentage of the atmosphere is oxygen - October to December",
-    "What percentage of the atmosphere is oxygen - Seismograph"
-   ],
-   "answer": 0,
-   "explanation": "Only What percentage of the atmosphere is oxygen - About 21 per cent is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00575",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Kyanite - Rajasthan",
-    "Kyanite - Odisha",
-    "Kyanite - Andhra Pradesh",
-    "Kyanite - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Kyanite - Jharkhand is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00576",
-   "question": "In which region of India is Haryana located?",
-   "options": [
-    "North",
-    "South",
-    "East",
-    "Central"
-   ],
-   "answer": 0,
-   "explanation": "Haryana lies in the North region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00577",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Yamuna - Yamunotri Glacier",
-    "Yamuna - Pilibhit",
-    "Yamuna - Sihawa",
-    "Yamuna - Janapav Hill"
-   ],
-   "answer": 0,
-   "explanation": "Only Yamuna - Yamunotri Glacier is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00578",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Polavaram Dam - Mahanadi",
-    "Polavaram Dam - Chenab",
-    "Polavaram Dam - Godavari",
-    "Polavaram Dam - Damodar"
-   ],
-   "answer": 2,
-   "explanation": "Only Polavaram Dam - Godavari is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00579",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Khardung La - Himachal Pradesh",
-    "Khardung La - Jammu and Kashmir",
-    "Khardung La - Tamil Nadu",
-    "Khardung La - Ladakh"
-   ],
-   "answer": 3,
-   "explanation": "Only Khardung La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00580",
-   "question": "Which Indian state has the longest coastline?",
-   "options": [
-    "Arunachal Pradesh",
-    "New York",
-    "Gujarat",
-    "Majuli"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00581",
-   "question": "Which Indian state is called the Rice Bowl of India?",
-   "options": [
-    "Andhra Pradesh",
-    "Sadbhawna Shikhar",
-    "Hyderabad",
-    "Seven"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00582",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What percentage of the atmosphere is oxygen - Magma",
-    "What percentage of the atmosphere is oxygen - Outer core",
-    "What percentage of the atmosphere is oxygen - Mawsynram",
-    "What percentage of the atmosphere is oxygen - About 21 per cent"
-   ],
-   "answer": 3,
-   "explanation": "Only What percentage of the atmosphere is oxygen - About 21 per cent is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00583",
-   "question": "In which region of India is Himachal Pradesh located?",
-   "options": [
-    "Central",
-    "South",
-    "North",
-    "East"
-   ],
-   "answer": 2,
-   "explanation": "Himachal Pradesh lies in the North region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00584",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Gomti - Janapav Hill",
-    "Gomti - Amarkantak",
-    "Gomti - Chamba",
-    "Gomti - Pilibhit"
-   ],
-   "answer": 3,
-   "explanation": "Only Gomti - Pilibhit is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00585",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Mettur Dam - Chenab",
-    "Mettur Dam - Narmada",
-    "Mettur Dam - Damodar",
-    "Mettur Dam - Kaveri"
-   ],
-   "answer": 3,
-   "explanation": "Only Mettur Dam - Kaveri is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00586",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Niti Pass - Arunachal Pradesh",
-    "Niti Pass - Himachal Pradesh",
-    "Niti Pass - Jammu and Kashmir",
-    "Niti Pass - Uttarakhand"
-   ],
-   "answer": 3,
-   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00587",
-   "question": "Which city is known as the Big Apple?",
-   "options": [
-    "Mumbai",
-    "Paris",
-    "New York",
-    "Bering Strait"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00588",
-   "question": "Which Indian city is called the Leather City?",
-   "options": [
-    "Bihar",
-    "Kanpur",
-    "Murray",
-    "West Bengal"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00589",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere reflects radio waves - Hygrometer",
-    "Which layer of the atmosphere reflects radio waves - Rain gauge",
-    "Which layer of the atmosphere reflects radio waves - Ionosphere",
-    "Which layer of the atmosphere reflects radio waves - From the land to the sea"
-   ],
-   "answer": 2,
-   "explanation": "Only Which layer of the atmosphere reflects radio waves - Ionosphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00590",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Gold - Madhya Pradesh",
-    "Gold - Karnataka",
-    "Gold - Jharkhand",
-    "Gold - Odisha"
-   ],
-   "answer": 1,
-   "explanation": "Only Gold - Karnataka is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00591",
-   "question": "In which region of India is Rajasthan located?",
-   "options": [
-    "Central",
-    "South",
-    "North-East",
-    "North"
-   ],
-   "answer": 3,
-   "explanation": "Rajasthan lies in the North region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00592",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Gomti - Janapav Hill",
-    "Gomti - Kudali",
-    "Gomti - Amarkantak",
-    "Gomti - Pilibhit"
-   ],
-   "answer": 3,
-   "explanation": "Only Gomti - Pilibhit is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00593",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Mettur Dam - Kaveri",
-    "Mettur Dam - Periyar",
-    "Mettur Dam - Krishna",
-    "Mettur Dam - Chenab"
-   ],
-   "answer": 0,
-   "explanation": "Only Mettur Dam - Kaveri is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00594",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Niti Pass - Uttarakhand",
-    "Niti Pass - Maharashtra",
-    "Niti Pass - Ladakh",
-    "Niti Pass - Arunachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Only Niti Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00595",
+   "id": "geography-00597",
    "question": "How many countries share a land border with India?",
    "options": [
-    "West Bengal",
-    "Amazon Rainforest",
+    "Sundarbans",
     "Seven",
-    "Punjab"
+    "Sundarbans Delta",
+    "Arunachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00596",
-   "question": "Which river flows through the city of Varanasi?",
-   "options": [
-    "Bhopal",
-    "Greenland",
-    "Hyderabad",
-    "Ganga"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00597",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere reflects radio waves - Ionosphere",
-    "Which layer of the atmosphere reflects radio waves - Nitrogen",
-    "Which layer of the atmosphere reflects radio waves - Core",
-    "Which layer of the atmosphere reflects radio waves - Epicentre"
-   ],
-   "answer": 0,
-   "explanation": "Only Which layer of the atmosphere reflects radio waves - Ionosphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00598",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "question": "Which country is the largest producer of pulses?",
    "options": [
-    "Gold - Andhra Pradesh",
-    "Gold - Jharkhand",
-    "Gold - Karnataka",
-    "Gold - Rajasthan"
+    "India",
+    "Rwanda",
+    "Maharashtra",
+    "Arunachal Pradesh"
    ],
-   "answer": 2,
-   "explanation": "Only Gold - Karnataka is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "geography-00599",
-   "question": "In which region of India is Uttar Pradesh located?",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "West",
-    "North",
-    "North-East",
-    "East"
+    "What is the scale used to measure earthquake magnitude - June to September",
+    "What is the scale used to measure earthquake magnitude - Wind vane",
+    "What is the scale used to measure earthquake magnitude - Igneous rock",
+    "What is the scale used to measure earthquake magnitude - Richter scale"
    ],
-   "answer": 1,
-   "explanation": "Uttar Pradesh lies in the North region.",
-   "topic": "States and Capitals",
+   "answer": 3,
+   "explanation": "Only What is the scale used to measure earthquake magnitude - Richter scale is correctly matched.",
+   "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00600",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Ghaghara - Beas Kund",
-    "Ghaghara - Verinag",
-    "Ghaghara - Bokhar Chu",
-    "Ghaghara - Mapchachungo"
+    "Gypsum - Jharkhand",
+    "Gypsum - Odisha",
+    "Gypsum - Rajasthan",
+    "Gypsum - Assam"
    ],
-   "answer": 3,
-   "explanation": "Only Ghaghara - Mapchachungo is correctly matched.",
-   "topic": "Rivers of India",
+   "answer": 2,
+   "explanation": "Only Gypsum - Rajasthan is correctly matched.",
+   "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00601",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Srisailam Dam - Narmada",
-    "Srisailam Dam - Bhagirathi",
-    "Srisailam Dam - Godavari",
-    "Srisailam Dam - Krishna"
-   ],
-   "answer": 3,
-   "explanation": "Only Srisailam Dam - Krishna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00602",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Baralacha La - Ladakh",
-    "Baralacha La - Kerala",
-    "Baralacha La - Maharashtra",
-    "Baralacha La - Himachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Baralacha La - Himachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00603",
-   "question": "Which Indian city is called the Garden City?",
-   "options": [
-    "Arabian Peninsula",
-    "Kolkata",
-    "Bay of Bengal",
-    "Bengaluru"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00604",
-   "question": "Where is the Great Wall of China located?",
-   "options": [
-    "Volga",
-    "Kalahari Desert",
-    "Mumbai Port",
-    "China"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00605",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet has rings around it - Mawsynram",
-    "Which planet has rings around it - Aluminium",
-    "Which planet has rings around it - Coromandel Coast",
-    "Which planet has rings around it - Saturn"
-   ],
-   "answer": 3,
-   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00606",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Sillimanite - Andhra Pradesh",
-    "Sillimanite - Rajasthan",
-    "Sillimanite - Odisha",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "Only Sillimanite - Maharashtra is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00607",
-   "question": "In which region of India is Manipur located?",
-   "options": [
-    "South",
-    "North-East",
-    "East",
-    "North"
-   ],
-   "answer": 1,
-   "explanation": "Manipur lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00608",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Ghaghara - Mapchachungo",
-    "Ghaghara - Mahabaleshwar",
-    "Ghaghara - Ambutirtha",
-    "Ghaghara - Sihawa"
-   ],
-   "answer": 0,
-   "explanation": "Only Ghaghara - Mapchachungo is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00609",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Srisailam Dam - Barakar",
-    "Srisailam Dam - Sutlej",
-    "Srisailam Dam - Chenab",
-    "Srisailam Dam - Krishna"
-   ],
-   "answer": 3,
-   "explanation": "Only Srisailam Dam - Krishna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00610",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Baralacha La - Arunachal Pradesh",
-    "Baralacha La - Ladakh",
-    "Baralacha La - Uttarakhand",
-    "Baralacha La - Himachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Baralacha La - Himachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00611",
-   "question": "Which country is known as the Land of Thunder Dragon?",
-   "options": [
-    "Bhutan",
-    "Kanchenjunga",
-    "Gujarat",
-    "Beijing"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00612",
-   "question": "Which river forms the Sundarbans delta with the Brahmaputra?",
-   "options": [
-    "Pune",
-    "China",
-    "Brahmaputra",
-    "Ganga"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00613",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet has rings around it - Wind vane",
-    "Which planet has rings around it - Saturn",
-    "Which planet has rings around it - Norwester (Kal Baisakhi)",
-    "Which planet has rings around it - Hygrometer"
-   ],
-   "answer": 1,
-   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00614",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Sillimanite - Odisha",
-    "Sillimanite - Maharashtra",
-    "Sillimanite - Karnataka",
-    "Sillimanite - Jharkhand"
-   ],
-   "answer": 1,
-   "explanation": "Only Sillimanite - Maharashtra is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00615",
-   "question": "In which region of India is Gujarat located?",
-   "options": [
-    "North-East",
-    "West",
-    "East",
-    "North"
-   ],
-   "answer": 1,
-   "explanation": "Gujarat lies in the West region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00616",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Jhelum - Verinag",
-    "Jhelum - Trimbakeshwar",
-    "Jhelum - Mapchachungo",
-    "Jhelum - Multai"
-   ],
-   "answer": 0,
-   "explanation": "Only Jhelum - Verinag is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00617",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Koyna Dam - Periyar",
-    "Koyna Dam - Krishna",
-    "Koyna Dam - Koyna",
-    "Koyna Dam - Rihand"
-   ],
-   "answer": 2,
-   "explanation": "Only Koyna Dam - Koyna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00618",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Pangsau Pass - Arunachal Pradesh",
-    "Pangsau Pass - Himachal Pradesh",
-    "Pangsau Pass - Maharashtra",
-    "Pangsau Pass - Sikkim"
-   ],
-   "answer": 0,
-   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00619",
-   "question": "Which country has the longest coastline?",
-   "options": [
-    "Uttar Pradesh",
-    "Tropic of Cancer",
-    "Canada",
-    "Tibetan Plateau"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00620",
-   "question": "Which is the most populous country in the world?",
-   "options": [
-    "Thailand",
-    "India",
-    "Pacific Ocean",
-    "Russia"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00621",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock that reaches the surface called - Sedimentary rock",
-    "What is molten rock that reaches the surface called - Lava",
-    "What is molten rock that reaches the surface called - Mawsynram",
-    "What is molten rock that reaches the surface called - Loo"
-   ],
-   "answer": 1,
-   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00622",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Limestone - Odisha",
-    "Limestone - Assam",
-    "Limestone - Maharashtra",
-    "Limestone - Madhya Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Limestone - Madhya Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00623",
-   "question": "In which region of India is Bihar located?",
-   "options": [
-    "North",
-    "North-East",
-    "East",
-    "Central"
-   ],
-   "answer": 2,
-   "explanation": "Bihar lies in the East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00624",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Jhelum - Rakas Lake",
-    "Jhelum - Verinag",
-    "Jhelum - Sivagiri Hills",
-    "Jhelum - Bokhar Chu"
-   ],
-   "answer": 1,
-   "explanation": "Only Jhelum - Verinag is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00625",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Koyna Dam - Kaveri",
-    "Koyna Dam - Sutlej",
-    "Koyna Dam - Koyna",
-    "Koyna Dam - Chenab"
-   ],
-   "answer": 2,
-   "explanation": "Only Koyna Dam - Koyna is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00626",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Pangsau Pass - Tamil Nadu",
-    "Pangsau Pass - Himachal Pradesh",
-    "Pangsau Pass - Arunachal Pradesh",
-    "Pangsau Pass - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00627",
-   "question": "Which is the smallest state of India by area?",
-   "options": [
-    "Netherlands",
-    "Goa",
-    "Bangladesh",
-    "Mauna Loa"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00628",
-   "question": "Which is the longest river in North America?",
-   "options": [
-    "Yangtze",
-    "India",
-    "Mississippi",
-    "Volga"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00629",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock that reaches the surface called - Stratosphere",
-    "What is molten rock that reaches the surface called - Lava",
-    "What is molten rock that reaches the surface called - Metamorphic rock",
-    "What is molten rock that reaches the surface called - October to November"
-   ],
-   "answer": 1,
-   "explanation": "Only What is molten rock that reaches the surface called - Lava is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00630",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Limestone - Andhra Pradesh",
-    "Limestone - Madhya Pradesh",
-    "Limestone - Odisha",
-    "Limestone - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "Only Limestone - Madhya Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00631",
-   "question": "In which region of India is Goa located?",
-   "options": [
-    "West",
-    "North-East",
-    "East",
-    "North"
-   ],
-   "answer": 0,
-   "explanation": "Goa lies in the West region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00632",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Brahmaputra - Janapav Hill",
-    "Brahmaputra - Pilibhit",
-    "Brahmaputra - Mapchachungo",
-    "Brahmaputra - Angsi Glacier"
-   ],
-   "answer": 3,
-   "explanation": "Only Brahmaputra - Angsi Glacier is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00633",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Maithon Dam - Barakar",
-    "Maithon Dam - Krishna",
-    "Maithon Dam - Damodar",
-    "Maithon Dam - Narmada"
-   ],
-   "answer": 0,
-   "explanation": "Only Maithon Dam - Barakar is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00634",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Mana Pass - Sikkim",
-    "Mana Pass - Uttarakhand",
-    "Mana Pass - Kerala",
-    "Mana Pass - Arunachal Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00635",
-   "question": "Which strait separates Asia from North America?",
-   "options": [
-    "Bering Strait",
-    "Kunchikal Falls",
-    "Kanpur",
-    "Indira Point"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00636",
-   "question": "Which country has the most neighbours?",
-   "options": [
-    "China",
-    "Kolkata",
-    "Kazakhstan",
-    "Antarctica"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00637",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the point of origin of an earthquake called - Ionosphere",
-    "What is the point of origin of an earthquake called - Lava",
-    "What is the point of origin of an earthquake called - Focus",
-    "What is the point of origin of an earthquake called - Jupiter"
-   ],
-   "answer": 2,
-   "explanation": "Only What is the point of origin of an earthquake called - Focus is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00638",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Petroleum - Andhra Pradesh",
-    "Petroleum - Karnataka",
-    "Petroleum - Rajasthan",
-    "Petroleum - Assam"
-   ],
-   "answer": 3,
-   "explanation": "Only Petroleum - Assam is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00639",
    "question": "In which region of India is Arunachal Pradesh located?",
    "options": [
-    "North",
-    "North-East",
     "South",
-    "East"
+    "West",
+    "North",
+    "North-East"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Arunachal Pradesh lies in the North-East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00640",
+   "id": "geography-00602",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Brahmaputra - Nandi Hills",
-    "Brahmaputra - Chamba",
-    "Brahmaputra - Angsi Glacier",
-    "Brahmaputra - Bokhar Chu"
+    "Sabarmati - Udaipur",
+    "Sabarmati - Beas Kund",
+    "Sabarmati - Sihawa",
+    "Sabarmati - Amarkantak"
    ],
-   "answer": 2,
-   "explanation": "Only Brahmaputra - Angsi Glacier is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Sabarmati - Udaipur is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00641",
+   "id": "geography-00603",
    "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Maithon Dam - Damodar",
-    "Maithon Dam - Periyar",
-    "Maithon Dam - Barakar",
-    "Maithon Dam - Krishna"
+    "Baglihar Dam - Bhavani",
+    "Baglihar Dam - Narmada",
+    "Baglihar Dam - Ganga",
+    "Baglihar Dam - Chenab"
    ],
-   "answer": 2,
-   "explanation": "Only Maithon Dam - Barakar is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Baglihar Dam - Chenab is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00642",
+   "id": "geography-00604",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Mana Pass - Uttarakhand",
-    "Mana Pass - Maharashtra",
-    "Mana Pass - Sikkim",
-    "Mana Pass - Andhra Pradesh"
+    "Haldighati Pass - Andhra Pradesh",
+    "Haldighati Pass - Jammu and Kashmir",
+    "Haldighati Pass - Rajasthan",
+    "Haldighati Pass - Ladakh"
    ],
-   "answer": 0,
-   "explanation": "Only Mana Pass - Uttarakhand is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Haldighati Pass - Rajasthan is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00643",
-   "question": "Which is the largest volcano in the world?",
-   "options": [
-    "Kolkata",
-    "Sikkim",
-    "Rajasthan",
-    "Mauna Loa"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00644",
-   "question": "Which Indian city is called the City of Lakes?",
-   "options": [
-    "Hyderabad",
-    "Lake Victoria",
-    "82 degrees 30 minutes East",
-    "Udaipur"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00645",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the point of origin of an earthquake called - Saturn",
-    "What is the point of origin of an earthquake called - Mawsynram",
-    "What is the point of origin of an earthquake called - Focus",
-    "What is the point of origin of an earthquake called - Lava"
-   ],
-   "answer": 2,
-   "explanation": "Only What is the point of origin of an earthquake called - Focus is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00646",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Petroleum - Assam",
-    "Petroleum - Karnataka",
-    "Petroleum - Rajasthan",
-    "Petroleum - Madhya Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Only Petroleum - Assam is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00647",
-   "question": "In which region of India is Jharkhand located?",
-   "options": [
-    "West",
-    "North",
-    "North-East",
-    "East"
-   ],
-   "answer": 3,
-   "explanation": "Jharkhand lies in the East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00648",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Tungabhadra - Chamba",
-    "Tungabhadra - Angsi Glacier",
-    "Tungabhadra - Varusanadu Hills",
-    "Tungabhadra - Kudali"
-   ],
-   "answer": 3,
-   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00649",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Salal Dam - Chenab",
-    "Salal Dam - Godavari",
-    "Salal Dam - Narmada",
-    "Salal Dam - Barakar"
-   ],
-   "answer": 0,
-   "explanation": "Only Salal Dam - Chenab is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00650",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Bomdila Pass - Arunachal Pradesh",
-    "Bomdila Pass - Sikkim",
-    "Bomdila Pass - Himachal Pradesh",
-    "Bomdila Pass - Uttarakhand"
-   ],
-   "answer": 0,
-   "explanation": "Only Bomdila Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00651",
-   "question": "Which is the largest gulf in the world?",
-   "options": [
-    "Mount Kilimanjaro",
-    "Bengaluru",
-    "Bay of Bengal",
-    "Gulf of Mexico"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00652",
-   "question": "Which country is the largest producer of diamonds?",
-   "options": [
-    "Russia",
-    "Kanchenjunga",
-    "Anamudi",
-    "Mumbai Port"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00653",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which is the thinnest layer of the Earth - Cherry blossom showers",
-    "Which is the thinnest layer of the Earth - Focus",
-    "Which is the thinnest layer of the Earth - Crust",
-    "Which is the thinnest layer of the Earth - Rain gauge"
-   ],
-   "answer": 2,
-   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00654",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Barytes - Andhra Pradesh",
-    "Barytes - Madhya Pradesh",
-    "Barytes - Assam",
-    "Barytes - Odisha"
-   ],
-   "answer": 0,
-   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00655",
-   "question": "In which region of India is Sikkim located?",
-   "options": [
-    "North-East",
-    "West",
-    "Central",
-    "North"
-   ],
-   "answer": 0,
-   "explanation": "Sikkim lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00656",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Tungabhadra - Kudali",
-    "Tungabhadra - Bokhar Chu",
-    "Tungabhadra - Verinag",
-    "Tungabhadra - Chamba"
-   ],
-   "answer": 0,
-   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00657",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Salal Dam - Kaveri",
-    "Salal Dam - Chenab",
-    "Salal Dam - Koyna",
-    "Salal Dam - Godavari"
-   ],
-   "answer": 1,
-   "explanation": "Only Salal Dam - Chenab is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00658",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Bomdila Pass - Himachal Pradesh",
-    "Bomdila Pass - Arunachal Pradesh",
-    "Bomdila Pass - Maharashtra",
-    "Bomdila Pass - Andhra Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Only Bomdila Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00659",
-   "question": "Which Indian city is called the Silicon Valley of India?",
-   "options": [
-    "Jammu and Kashmir",
-    "Ganga",
-    "Bengaluru",
-    "Arctic Ocean"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00660",
-   "question": "Which country is known as the Land of a Thousand Lakes?",
-   "options": [
-    "Punjab",
-    "Bhutan",
-    "Bering Strait",
-    "Finland"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00661",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which is the thinnest layer of the Earth - Barometer",
-    "Which is the thinnest layer of the Earth - Crust",
-    "Which is the thinnest layer of the Earth - Nitrogen",
-    "Which is the thinnest layer of the Earth - Core"
-   ],
-   "answer": 1,
-   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00662",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Barytes - Andhra Pradesh",
-    "Barytes - Jharkhand",
-    "Barytes - Madhya Pradesh",
-    "Barytes - Assam"
-   ],
-   "answer": 0,
-   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00663",
-   "question": "In which region of India is Andhra Pradesh located?",
-   "options": [
-    "North",
-    "South",
-    "East",
-    "West"
-   ],
-   "answer": 1,
-   "explanation": "Andhra Pradesh lies in the South region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00664",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Tapti - Pilibhit",
-    "Tapti - Multai",
-    "Tapti - Gangotri Glacier",
-    "Tapti - Varusanadu Hills"
-   ],
-   "answer": 1,
-   "explanation": "Only Tapti - Multai is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00665",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Rihand Dam - Rihand",
-    "Rihand Dam - Krishna",
-    "Rihand Dam - Barakar",
-    "Rihand Dam - Periyar"
-   ],
-   "answer": 0,
-   "explanation": "Only Rihand Dam - Rihand is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00666",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Zoji La - Sikkim",
-    "Zoji La - Uttarakhand",
-    "Zoji La - Ladakh",
-    "Zoji La - Kerala"
-   ],
-   "answer": 2,
-   "explanation": "Only Zoji La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00667",
-   "question": "Which Indian city is called the City of Nawabs?",
-   "options": [
-    "Paris",
-    "Lucknow",
-    "Sundarbans Delta",
-    "Tibetan Plateau"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00668",
-   "question": "Which country is surrounded by India on three sides?",
-   "options": [
-    "India",
-    "Jawaharlal Nehru Port",
-    "United States of America",
-    "Nepal"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00669",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which wind is responsible for rainfall in the Indian summer - Crust",
-    "Which wind is responsible for rainfall in the Indian summer - South-west monsoon",
-    "Which wind is responsible for rainfall in the Indian summer - Jaisalmer",
-    "Which wind is responsible for rainfall in the Indian summer - Igneous rock"
-   ],
-   "answer": 1,
-   "explanation": "Only Which wind is responsible for rainfall in the Indian summer - South-west monsoon is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00670",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Mica - Odisha",
-    "Mica - Andhra Pradesh",
-    "Mica - Maharashtra",
-    "Mica - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Only Mica - Andhra Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00671",
-   "question": "In which region of India is Kerala located?",
-   "options": [
-    "North",
-    "West",
-    "North-East",
-    "South"
-   ],
-   "answer": 3,
-   "explanation": "Kerala lies in the South region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00672",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Tapti - Bokhar Chu",
-    "Tapti - Sihawa",
-    "Tapti - Multai",
-    "Tapti - Pilibhit"
-   ],
-   "answer": 2,
-   "explanation": "Only Tapti - Multai is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00673",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Rihand Dam - Chenab",
-    "Rihand Dam - Godavari",
-    "Rihand Dam - Koyna",
-    "Rihand Dam - Rihand"
-   ],
-   "answer": 3,
-   "explanation": "Only Rihand Dam - Rihand is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00674",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Zoji La - Ladakh",
-    "Zoji La - Arunachal Pradesh",
-    "Zoji La - Jammu and Kashmir",
-    "Zoji La - Himachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "Only Zoji La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00675",
-   "question": "Which Indian city is called the Steel City?",
-   "options": [
-    "Arunachal Pradesh",
-    "Jamshedpur",
-    "Indira Point",
-    "Vatican City"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00676",
-   "question": "Which line divides the Earth into the Eastern and Western Hemispheres?",
-   "options": [
-    "Mongolia",
-    "Prime Meridian",
-    "Dhebar Lake",
-    "Pamir Plateau"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00677",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which wind is responsible for rainfall in the Indian summer - About 21 per cent",
-    "Which wind is responsible for rainfall in the Indian summer - Outer core",
-    "Which wind is responsible for rainfall in the Indian summer - South-west monsoon",
-    "Which wind is responsible for rainfall in the Indian summer - Coromandel Coast"
-   ],
-   "answer": 2,
-   "explanation": "Only Which wind is responsible for rainfall in the Indian summer - South-west monsoon is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00678",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Mica - Odisha",
-    "Mica - Rajasthan",
-    "Mica - Andhra Pradesh",
-    "Mica - Karnataka"
-   ],
-   "answer": 2,
-   "explanation": "Only Mica - Andhra Pradesh is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00679",
-   "question": "In which region of India is Chhattisgarh located?",
-   "options": [
-    "Central",
-    "North-East",
-    "North",
-    "South"
-   ],
-   "answer": 0,
-   "explanation": "Chhattisgarh lies in the Central region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00680",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Vaigai - Sihawa",
-    "Vaigai - Janapav Hill",
-    "Vaigai - Mahabaleshwar",
-    "Vaigai - Varusanadu Hills"
-   ],
-   "answer": 3,
-   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00681",
-   "question": "Which of the following pairs of dam and river is correctly matched?",
-   "options": [
-    "Indira Sagar Dam - Periyar",
-    "Indira Sagar Dam - Narmada",
-    "Indira Sagar Dam - Krishna",
-    "Indira Sagar Dam - Chenab"
-   ],
-   "answer": 1,
-   "explanation": "Only Indira Sagar Dam - Narmada is correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00682",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Se La Pass - Jammu and Kashmir",
-    "Se La Pass - Arunachal Pradesh",
-    "Se La Pass - Tamil Nadu",
-    "Se La Pass - Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00683",
-   "question": "Which is the driest place on Earth?",
-   "options": [
-    "Pacific Ocean",
-    "Ethiopia",
-    "Atacama Desert",
-    "Anamudi"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00684",
-   "question": "Which is the highest peak of the Eastern Ghats?",
-   "options": [
-    "Arma Konda",
-    "Uttar Pradesh",
-    "Beijing",
-    "Visakhapatnam Port"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00685",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet is known as the Morning Star - Cherry blossom showers",
-    "Which planet is known as the Morning Star - Focus",
-    "Which planet is known as the Morning Star - Nitrogen",
-    "Which planet is known as the Morning Star - Venus"
-   ],
-   "answer": 3,
-   "explanation": "Only Which planet is known as the Morning Star - Venus is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00686",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Lead and zinc - Odisha",
-    "Lead and zinc - Madhya Pradesh",
-    "Lead and zinc - Rajasthan",
-    "Lead and zinc - Andhra Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Only Lead and zinc - Rajasthan is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00687",
-   "question": "In which region of India is Odisha located?",
-   "options": [
-    "East",
-    "West",
-    "South",
-    "North-East"
-   ],
-   "answer": 0,
-   "explanation": "Odisha lies in the East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00688",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Vaigai - Talakaveri",
-    "Vaigai - Udaipur",
-    "Vaigai - Kudali",
-    "Vaigai - Varusanadu Hills"
-   ],
-   "answer": 3,
-   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00689",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Se La Pass - Himachal Pradesh",
-    "Se La Pass - Sikkim",
-    "Se La Pass - Jammu and Kashmir",
-    "Se La Pass - Arunachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Se La Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00690",
-   "question": "Which is the highest capital city in the world?",
-   "options": [
-    "La Paz",
-    "Belgium",
-    "Arabian Peninsula",
-    "Netherlands"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00691",
-   "question": "Which Indian city is called the Deccan Queen?",
-   "options": [
-    "Sikkim",
-    "Pune",
-    "Canada",
-    "Chhattisgarh"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00692",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet is known as the Morning Star - Venus",
-    "Which planet is known as the Morning Star - Loo",
-    "Which planet is known as the Morning Star - Wind vane",
-    "Which planet is known as the Morning Star - October to November"
-   ],
-   "answer": 0,
-   "explanation": "Only Which planet is known as the Morning Star - Venus is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00693",
-   "question": "Which of the following pairs of mineral and state is correctly matched?",
-   "options": [
-    "Lead and zinc - Rajasthan",
-    "Lead and zinc - Jharkhand",
-    "Lead and zinc - Andhra Pradesh",
-    "Lead and zinc - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "Only Lead and zinc - Rajasthan is correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00694",
-   "question": "In which region of India is Uttarakhand located?",
-   "options": [
-    "West",
-    "North",
-    "South",
-    "North-East"
-   ],
-   "answer": 1,
-   "explanation": "Uttarakhand lies in the North region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00695",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Chambal - Bhimashankar",
-    "Chambal - Nepal Himalayas",
-    "Chambal - Bokhar Chu",
-    "Chambal - Janapav Hill"
-   ],
-   "answer": 3,
-   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00696",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Narmada",
-    "Omkareshwar Dam - Rihand",
-    "Tehri Dam - Bhagirathi",
-    "Srisailam Dam - Krishna"
-   ],
-   "answer": 1,
-   "explanation": "The pair Omkareshwar Dam - Rihand is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00697",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Lipulekh Pass - Maharashtra",
-    "Lipulekh Pass - Uttarakhand",
-    "Lipulekh Pass - Ladakh",
-    "Lipulekh Pass - Jammu and Kashmir"
-   ],
-   "answer": 1,
-   "explanation": "Only Lipulekh Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00698",
-   "question": "Which Indian city is called the Pink City?",
-   "options": [
-    "Dead Sea",
-    "Finland",
-    "South China Sea",
-    "Jaipur"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00699",
-   "question": "Which country is known as the Land of Windmills?",
-   "options": [
-    "Finland",
-    "Bay of Bengal",
-    "Netherlands",
-    "Iran"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00700",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Direction of the south-west monsoon winds - Saturn",
-    "Direction of the south-west monsoon winds - Hygrometer",
-    "Direction of the south-west monsoon winds - From the sea to the land",
-    "Direction of the south-west monsoon winds - October to November"
-   ],
-   "answer": 2,
-   "explanation": "Only Direction of the south-west monsoon winds - From the sea to the land is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00701",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Uranium - Jharkhand",
-    "Iron ore - Rajasthan",
-    "Barytes - Andhra Pradesh",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "The pair Iron ore - Rajasthan is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00702",
-   "question": "In which region of India is Meghalaya located?",
-   "options": [
-    "East",
-    "North-East",
-    "North",
-    "West"
-   ],
-   "answer": 1,
-   "explanation": "Meghalaya lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00703",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Chambal - Nepal Himalayas",
-    "Chambal - Yamunotri Glacier",
-    "Chambal - Sihawa",
-    "Chambal - Janapav Hill"
-   ],
-   "answer": 3,
-   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00704",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Tehri Dam - Bhagirathi",
-    "Indira Sagar Dam - Narmada",
-    "Bhakra Nangal Dam - Koyna",
-    "Rihand Dam - Rihand"
-   ],
-   "answer": 2,
-   "explanation": "The pair Bhakra Nangal Dam - Koyna is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00705",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Lipulekh Pass - Jammu and Kashmir",
-    "Lipulekh Pass - Arunachal Pradesh",
-    "Lipulekh Pass - Uttarakhand",
-    "Lipulekh Pass - Sikkim"
-   ],
-   "answer": 2,
-   "explanation": "Only Lipulekh Pass - Uttarakhand is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00706",
-   "question": "Which is the lowest point on land?",
-   "options": [
-    "Dead Sea",
-    "Strait of Gibraltar",
-    "Bay of Bengal",
-    "Nathu La"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00707",
-   "question": "Which is the smallest continent?",
-   "options": [
-    "Loktak Lake",
-    "Australia",
-    "Sargasso Sea",
-    "Lake Titicaca"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00708",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Direction of the south-west monsoon winds - Talc",
-    "Direction of the south-west monsoon winds - October to December",
-    "Direction of the south-west monsoon winds - From the sea to the land",
-    "Direction of the south-west monsoon winds - From the land to the sea"
-   ],
-   "answer": 2,
-   "explanation": "Only Direction of the south-west monsoon winds - From the sea to the land is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00709",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Barytes - Andhra Pradesh",
-    "Rock phosphate - Jharkhand",
-    "Copper - Rajasthan",
-    "Lead and zinc - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "The pair Rock phosphate - Jharkhand is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00710",
-   "question": "In which region of India is Assam located?",
-   "options": [
-    "South",
-    "North-East",
-    "North",
-    "West"
-   ],
-   "answer": 1,
-   "explanation": "Assam lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00711",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Periyar - Angsi Glacier",
-    "Periyar - Sivagiri Hills",
-    "Periyar - Amarkantak",
-    "Periyar - Chota Nagpur Plateau"
-   ],
-   "answer": 1,
-   "explanation": "Only Periyar - Sivagiri Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00712",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Baglihar Dam - Chenab",
-    "Polavaram Dam - Godavari",
-    "Farakka Barrage - Periyar",
-    "Dul Hasti Dam - Chenab"
-   ],
-   "answer": 2,
-   "explanation": "The pair Farakka Barrage - Periyar is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00713",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Chang La - Ladakh",
-    "Chang La - Uttarakhand",
-    "Chang La - Sikkim",
-    "Chang La - Kerala"
-   ],
-   "answer": 0,
-   "explanation": "Only Chang La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00714",
-   "question": "Which is the longest river in Africa?",
+   "id": "geography-00605",
+   "question": "Which Indian city is called the Garden City?",
    "options": [
     "Nile",
-    "Ireland",
-    "Netherlands",
-    "Dead Sea"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00715",
-   "question": "Which river originates from Amarkantak?",
-   "options": [
-    "Andes",
-    "Kosi",
-    "Maharashtra",
-    "Narmada"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00716",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Season of the retreating monsoon in India - October to November",
-    "Season of the retreating monsoon in India - South-west monsoon",
-    "Season of the retreating monsoon in India - Sedimentary rock",
-    "Season of the retreating monsoon in India - October to December"
-   ],
-   "answer": 0,
-   "explanation": "Only Season of the retreating monsoon in India - October to November is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00717",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Lead and zinc - Assam",
-    "Petroleum - Assam",
-    "Mica - Andhra Pradesh",
-    "Diamond - Madhya Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Lead and zinc - Assam is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00718",
-   "question": "In which region of India is Nagaland located?",
-   "options": [
-    "North",
-    "South",
-    "West",
-    "North-East"
-   ],
-   "answer": 3,
-   "explanation": "Nagaland lies in the North-East region.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00719",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Periyar - Verinag",
-    "Periyar - Sivagiri Hills",
-    "Periyar - Beas Kund",
-    "Periyar - Varusanadu Hills"
-   ],
-   "answer": 1,
-   "explanation": "Only Periyar - Sivagiri Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00720",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Polavaram Dam - Godavari",
-    "Salal Dam - Chenab",
-    "Rihand Dam - Rihand",
-    "Mettur Dam - Rihand"
-   ],
-   "answer": 3,
-   "explanation": "The pair Mettur Dam - Rihand is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00721",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Chang La - Uttarakhand",
-    "Chang La - Ladakh",
-    "Chang La - Himachal Pradesh",
-    "Chang La - Andhra Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "Only Chang La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00722",
-   "question": "Which state of India is called the Spice Garden of India?",
-   "options": [
     "Bengaluru",
-    "Kerala",
-    "Bay of Bengal",
-    "Australia"
+    "Rajasthan",
+    "Netherlands"
    ],
    "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
@@ -10845,133 +9090,13 @@
    "source": "generated"
   },
   {
-   "id": "geography-00723",
-   "question": "Which is the smallest state of India by area?",
+   "id": "geography-00606",
+   "question": "Which Indian state shares borders with the maximum number of states?",
    "options": [
-    "Sikkim",
-    "Madhya Pradesh",
-    "Jaipur",
-    "Goa"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00724",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Season of the retreating monsoon in India - Talc",
-    "Season of the retreating monsoon in India - Ionosphere",
-    "Season of the retreating monsoon in India - Troposphere",
-    "Season of the retreating monsoon in India - October to November"
-   ],
-   "answer": 3,
-   "explanation": "Only Season of the retreating monsoon in India - October to November is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00725",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Manganese - Odisha",
-    "Coal - Jharkhand",
-    "Diamond - Jharkhand",
-    "Petroleum - Assam"
-   ],
-   "answer": 2,
-   "explanation": "The pair Diamond - Jharkhand is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00726",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Andhra Pradesh - Ranchi",
-    "Andhra Pradesh - Amaravati",
-    "Andhra Pradesh - Aizawl",
-    "Andhra Pradesh - Dispur"
-   ],
-   "answer": 1,
-   "explanation": "Only Andhra Pradesh - Amaravati is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00727",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Alaknanda - Angsi Glacier",
-    "Alaknanda - Satopanth Glacier",
-    "Alaknanda - Udaipur",
-    "Alaknanda - Amarkantak"
-   ],
-   "answer": 1,
-   "explanation": "Only Alaknanda - Satopanth Glacier is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00728",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Salal Dam - Kaveri",
-    "Idukki Dam - Periyar",
-    "Rihand Dam - Rihand",
-    "Bhakra Nangal Dam - Sutlej"
-   ],
-   "answer": 0,
-   "explanation": "The pair Salal Dam - Kaveri is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00729",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Diphu Pass - Jammu and Kashmir",
-    "Diphu Pass - Arunachal Pradesh",
-    "Diphu Pass - Ladakh",
-    "Diphu Pass - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "Only Diphu Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00730",
-   "question": "Which line divides the Earth into Northern and Southern hemispheres?",
-   "options": [
+    "Uttar Pradesh",
+    "Russia",
     "Equator",
-    "Bhutan",
-    "Ethiopia",
-    "Punjab"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00731",
-   "question": "Which is the most populous state of India?",
-   "options": [
-    "Uttar Pradesh",
-    "United States of America",
-    "China",
-    "Antarctic Desert"
+    "Brahmaputra"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -10980,642 +9105,57 @@
    "source": "generated"
   },
   {
-   "id": "geography-00732",
+   "id": "geography-00607",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which is the most abundant element in the Earth's crust - Nitrogen",
-    "Which is the most abundant element in the Earth's crust - South-west monsoon",
-    "Which is the most abundant element in the Earth's crust - Oxygen",
-    "Which is the most abundant element in the Earth's crust - Eight"
-   ],
-   "answer": 2,
-   "explanation": "Only Which is the most abundant element in the Earth's crust - Oxygen is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00733",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Gold - Karnataka",
-    "Iron ore - Odisha",
-    "Limestone - Madhya Pradesh",
-    "Coal - Odisha"
-   ],
-   "answer": 3,
-   "explanation": "The pair Coal - Odisha is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00734",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Andhra Pradesh - Chennai",
-    "Andhra Pradesh - Bhubaneswar",
-    "Andhra Pradesh - Raipur",
-    "Andhra Pradesh - Amaravati"
-   ],
-   "answer": 3,
-   "explanation": "Only Andhra Pradesh - Amaravati is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00735",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Alaknanda - Udaipur",
-    "Alaknanda - Satopanth Glacier",
-    "Alaknanda - Multai",
-    "Alaknanda - Ambutirtha"
-   ],
-   "answer": 1,
-   "explanation": "Only Alaknanda - Satopanth Glacier is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00736",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Maithon Dam - Chenab",
-    "Tehri Dam - Bhagirathi",
-    "Hirakud Dam - Mahanadi",
-    "Bhavani Sagar Dam - Bhavani"
-   ],
-   "answer": 0,
-   "explanation": "The pair Maithon Dam - Chenab is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00737",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Diphu Pass - Maharashtra",
-    "Diphu Pass - Ladakh",
-    "Diphu Pass - Sikkim",
-    "Diphu Pass - Arunachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Diphu Pass - Arunachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00738",
-   "question": "Which Indian city is called the City of Joy?",
-   "options": [
-    "Mumbai",
-    "Pacific Ocean",
-    "Kolkata",
-    "Tibet"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00739",
-   "question": "Which gulf lies between India and Sri Lanka?",
-   "options": [
-    "Netherlands",
-    "Gujarat",
-    "Gulf of Mannar",
-    "Rome"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00740",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which is the most abundant element in the Earth's crust - Richter scale",
-    "Which is the most abundant element in the Earth's crust - Igneous rock",
-    "Which is the most abundant element in the Earth's crust - Monsoon",
-    "Which is the most abundant element in the Earth's crust - Oxygen"
-   ],
-   "answer": 3,
-   "explanation": "Only Which is the most abundant element in the Earth's crust - Oxygen is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00741",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Iron ore - Odisha",
-    "Natural gas - Odisha",
-    "Petroleum - Assam",
-    "Chromite - Odisha"
-   ],
-   "answer": 1,
-   "explanation": "The pair Natural gas - Odisha is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00742",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Karnataka - Bengaluru",
-    "Karnataka - Thiruvananthapuram",
-    "Karnataka - Jaipur",
-    "Karnataka - Lucknow"
-   ],
-   "answer": 0,
-   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00743",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Krishna - Amarkantak",
-    "Krishna - Beas Kund",
-    "Krishna - Mahabaleshwar",
-    "Krishna - Nepal Himalayas"
-   ],
-   "answer": 2,
-   "explanation": "Only Krishna - Mahabaleshwar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00744",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Narmada",
-    "Polavaram Dam - Narmada",
-    "Hirakud Dam - Mahanadi",
-    "Indira Sagar Dam - Narmada"
-   ],
-   "answer": 1,
-   "explanation": "The pair Polavaram Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00745",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Bhor Ghat - Jammu and Kashmir",
-    "Bhor Ghat - Arunachal Pradesh",
-    "Bhor Ghat - Maharashtra",
-    "Bhor Ghat - Himachal Pradesh"
-   ],
-   "answer": 2,
-   "explanation": "Only Bhor Ghat - Maharashtra is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00746",
-   "question": "Which line of longitude is at zero degrees?",
-   "options": [
-    "Maharashtra",
-    "Prime Meridian",
-    "Canada",
-    "Caspian Sea"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00747",
-   "question": "Which continent is called the Dark Continent?",
-   "options": [
-    "Godavari",
-    "Victoria Falls",
-    "Africa",
-    "Bengaluru"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00748",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere contains the ozone layer - Mawsynram",
-    "Which layer of the atmosphere contains the ozone layer - October to December",
+    "Which layer of the atmosphere contains the ozone layer - Sedimentary rock",
     "Which layer of the atmosphere contains the ozone layer - Stratosphere",
-    "Which layer of the atmosphere contains the ozone layer - Rain gauge"
+    "Which layer of the atmosphere contains the ozone layer - Venus",
+    "Which layer of the atmosphere contains the ozone layer - South-west monsoon"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Only Which layer of the atmosphere contains the ozone layer - Stratosphere is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00749",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "id": "geography-00608",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Diamond - Madhya Pradesh",
-    "Limestone - Madhya Pradesh",
-    "Gold - Karnataka",
-    "Chromite - Rajasthan"
+    "Mica - Jharkhand",
+    "Mica - Andhra Pradesh",
+    "Mica - Odisha",
+    "Mica - Assam"
    ],
-   "answer": 3,
-   "explanation": "The pair Chromite - Rajasthan is not correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mica - Andhra Pradesh is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00750",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "id": "geography-00609",
+   "question": "In which region of India is Bihar located?",
    "options": [
-    "Karnataka - Bengaluru",
-    "Karnataka - Gangtok",
-    "Karnataka - Mumbai",
-    "Karnataka - Chandigarh"
+    "South",
+    "East",
+    "North-East",
+    "West"
    ],
-   "answer": 0,
-   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
+   "answer": 1,
+   "explanation": "Bihar lies in the East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00751",
+   "id": "geography-00610",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Krishna - Mahabaleshwar",
-    "Krishna - Talakaveri",
-    "Krishna - Baralacha La",
-    "Krishna - Sivagiri Hills"
-   ],
-   "answer": 0,
-   "explanation": "Only Krishna - Mahabaleshwar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00752",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Srisailam Dam - Krishna",
-    "Salal Dam - Chenab",
-    "Rihand Dam - Narmada",
-    "Dul Hasti Dam - Chenab"
-   ],
-   "answer": 2,
-   "explanation": "The pair Rihand Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00753",
-   "question": "Which is the largest peninsula in the world?",
-   "options": [
-    "Bering Strait",
-    "Amazon",
-    "Arabian Peninsula",
-    "Nile"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00754",
-   "question": "Which river is called the Ganga of the South?",
-   "options": [
-    "Chile",
-    "Pamir Plateau",
-    "Godavari",
-    "Punjab"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00755",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which layer of the atmosphere contains the ozone layer - Jaisalmer",
-    "Which layer of the atmosphere contains the ozone layer - Talc",
-    "Which layer of the atmosphere contains the ozone layer - October to November",
-    "Which layer of the atmosphere contains the ozone layer - Stratosphere"
-   ],
-   "answer": 3,
-   "explanation": "Only Which layer of the atmosphere contains the ozone layer - Stratosphere is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00756",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Kyanite - Andhra Pradesh",
-    "Bauxite - Odisha",
-    "Barytes - Andhra Pradesh",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Kyanite - Andhra Pradesh is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00757",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Meghalaya - Aizawl",
-    "Meghalaya - Dispur",
-    "Meghalaya - Shillong",
-    "Meghalaya - Bengaluru"
-   ],
-   "answer": 2,
-   "explanation": "Only Meghalaya - Shillong is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00758",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kaveri - Talakaveri",
-    "Kaveri - Sivagiri Hills",
-    "Kaveri - Pilibhit",
-    "Kaveri - Udaipur"
-   ],
-   "answer": 0,
-   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00759",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Narmada",
-    "Srisailam Dam - Krishna",
-    "Hirakud Dam - Ganga",
-    "Mettur Dam - Kaveri"
-   ],
-   "answer": 2,
-   "explanation": "The pair Hirakud Dam - Ganga is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00760",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Araku Valley Pass - Ladakh",
-    "Araku Valley Pass - Himachal Pradesh",
-    "Araku Valley Pass - Jammu and Kashmir",
-    "Araku Valley Pass - Andhra Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00761",
-   "question": "Which city is called the City of Lights?",
-   "options": [
-    "Caspian Sea",
-    "Paris",
-    "Arctic Ocean",
-    "Lake Baikal"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00762",
-   "question": "Which is the driest desert in the world?",
-   "options": [
-    "Lake Victoria",
-    "Bengaluru",
-    "Philippines",
-    "Atacama Desert"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00763",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which cyclone season occurs in the Bay of Bengal - Focus",
-    "Which cyclone season occurs in the Bay of Bengal - Rain gauge",
-    "Which cyclone season occurs in the Bay of Bengal - Geology",
-    "Which cyclone season occurs in the Bay of Bengal - October to December"
-   ],
-   "answer": 3,
-   "explanation": "Only Which cyclone season occurs in the Bay of Bengal - October to December is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00764",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Sillimanite - Andhra Pradesh",
-    "Rock phosphate - Rajasthan",
-    "Chromite - Odisha",
-    "Coal - Jharkhand"
-   ],
-   "answer": 0,
-   "explanation": "The pair Sillimanite - Andhra Pradesh is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00765",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Meghalaya - Gangtok",
-    "Meghalaya - Itanagar",
-    "Meghalaya - Shillong",
-    "Meghalaya - Bhopal"
-   ],
-   "answer": 2,
-   "explanation": "Only Meghalaya - Shillong is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00766",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Kaveri - Talakaveri",
-    "Kaveri - Multai",
-    "Kaveri - Trimbakeshwar",
-    "Kaveri - Sivagiri Hills"
-   ],
-   "answer": 0,
-   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00767",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Hirakud Dam - Mahanadi",
-    "Polavaram Dam - Godavari",
-    "Omkareshwar Dam - Narmada",
-    "Koyna Dam - Chenab"
-   ],
-   "answer": 3,
-   "explanation": "The pair Koyna Dam - Chenab is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00768",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Araku Valley Pass - Andhra Pradesh",
-    "Araku Valley Pass - Uttarakhand",
-    "Araku Valley Pass - Arunachal Pradesh",
-    "Araku Valley Pass - Ladakh"
-   ],
-   "answer": 0,
-   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00769",
-   "question": "Which is the largest mountain range in the world by length?",
-   "options": [
-    "Chilika Lake",
-    "Andes",
-    "Punjab",
-    "Mumbai"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00770",
-   "question": "Where is the Statue of Liberty located?",
-   "options": [
-    "United States of America",
-    "Uttar Pradesh",
-    "Mumbai Port",
-    "Netherlands and Belgium"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00771",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which cyclone season occurs in the Bay of Bengal - Loo",
-    "Which cyclone season occurs in the Bay of Bengal - October to December",
-    "Which cyclone season occurs in the Bay of Bengal - October to November",
-    "Which cyclone season occurs in the Bay of Bengal - Hygrometer"
-   ],
-   "answer": 1,
-   "explanation": "Only Which cyclone season occurs in the Bay of Bengal - October to December is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00772",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Rock phosphate - Rajasthan",
-    "Limestone - Madhya Pradesh",
-    "Bauxite - Odisha",
-    "Copper - Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "The pair Copper - Maharashtra is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00773",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Bihar - Agartala",
-    "Bihar - Patna",
-    "Bihar - Panaji",
-    "Bihar - Amaravati"
-   ],
-   "answer": 1,
-   "explanation": "Only Bihar - Patna is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00774",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sabarmati - Amarkantak",
-    "Sabarmati - Talakaveri",
-    "Sabarmati - Vindhya Range",
+    "Sabarmati - Multai",
+    "Sabarmati - Trimbakeshwar",
+    "Sabarmati - Baralacha La",
     "Sabarmati - Udaipur"
    ],
    "answer": 3,
@@ -11625,1138 +9165,58 @@
    "source": "generated"
   },
   {
-   "id": "geography-00775",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "id": "geography-00611",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Nagarjuna Sagar Dam - Krishna",
-    "Mettur Dam - Kaveri",
-    "Srisailam Dam - Krishna",
-    "Indira Sagar Dam - Godavari"
-   ],
-   "answer": 3,
-   "explanation": "The pair Indira Sagar Dam - Godavari is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00776",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Fotu La - Ladakh",
-    "Fotu La - Uttarakhand",
-    "Fotu La - Arunachal Pradesh",
-    "Fotu La - Tamil Nadu"
-   ],
-   "answer": 0,
-   "explanation": "Only Fotu La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00777",
-   "question": "Which is the highest waterfall in India?",
-   "options": [
-    "Kunchikal Falls",
-    "New York",
-    "Lucknow",
-    "Mount Kilimanjaro"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00778",
-   "question": "Which country is called the Land of a Thousand Dances?",
-   "options": [
-    "Philippines",
-    "Kunchikal Falls",
-    "Godavari",
-    "Jog Falls"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00779",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock below the Earth's surface called - Magma",
-    "What is molten rock below the Earth's surface called - Carbon dioxide",
-    "What is molten rock below the Earth's surface called - Outer core",
-    "What is molten rock below the Earth's surface called - Cherry blossom showers"
-   ],
-   "answer": 0,
-   "explanation": "Only What is molten rock below the Earth's surface called - Magma is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00780",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Kyanite - Jharkhand",
-    "Uranium - Rajasthan",
-    "Coal - Jharkhand",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "The pair Uranium - Rajasthan is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00781",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Bihar - Gandhinagar",
-    "Bihar - Lucknow",
-    "Bihar - Ranchi",
-    "Bihar - Patna"
-   ],
-   "answer": 3,
-   "explanation": "Only Bihar - Patna is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00782",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sabarmati - Varusanadu Hills",
-    "Sabarmati - Udaipur",
-    "Sabarmati - Sihawa",
-    "Sabarmati - Mahabaleshwar"
-   ],
-   "answer": 1,
-   "explanation": "Only Sabarmati - Udaipur is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00783",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Polavaram Dam - Godavari",
-    "Panchet Dam - Damodar",
-    "Koyna Dam - Koyna",
-    "Dul Hasti Dam - Periyar"
-   ],
-   "answer": 3,
-   "explanation": "The pair Dul Hasti Dam - Periyar is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00784",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Fotu La - Uttarakhand",
-    "Fotu La - Kerala",
-    "Fotu La - Ladakh",
-    "Fotu La - Rajasthan"
-   ],
-   "answer": 2,
-   "explanation": "Only Fotu La - Ladakh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00785",
-   "question": "Which state is called the Land of Five Rivers?",
-   "options": [
-    "Amazon",
-    "Punjab",
-    "Sahara Desert",
-    "Bengaluru"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00786",
-   "question": "Which Indian city is called the Pink City?",
-   "options": [
-    "India",
-    "Ganga",
-    "Jaipur",
-    "Damodar"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00787",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is molten rock below the Earth's surface called - Rain gauge",
-    "What is molten rock below the Earth's surface called - Carbon dioxide",
-    "What is molten rock below the Earth's surface called - Oxygen",
-    "What is molten rock below the Earth's surface called - Magma"
-   ],
-   "answer": 3,
-   "explanation": "Only What is molten rock below the Earth's surface called - Magma is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00788",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Graphite - Odisha",
-    "Bauxite - Karnataka",
-    "Limestone - Madhya Pradesh",
-    "Natural gas - Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "The pair Bauxite - Karnataka is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00789",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Mizoram - Bengaluru",
-    "Mizoram - Dispur",
-    "Mizoram - Aizawl",
-    "Mizoram - Patna"
-   ],
-   "answer": 2,
-   "explanation": "Only Mizoram - Aizawl is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00790",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Godavari - Satopanth Glacier",
-    "Godavari - Nepal Himalayas",
-    "Godavari - Trimbakeshwar",
-    "Godavari - Mahabaleshwar"
-   ],
-   "answer": 2,
-   "explanation": "Only Godavari - Trimbakeshwar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00791",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Nagarjuna Sagar Dam - Krishna",
-    "Rihand Dam - Rihand",
-    "Baglihar Dam - Bhagirathi",
-    "Omkareshwar Dam - Narmada"
-   ],
-   "answer": 2,
-   "explanation": "The pair Baglihar Dam - Bhagirathi is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00792",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Nathu La - Tamil Nadu",
-    "Nathu La - Sikkim",
-    "Nathu La - Maharashtra",
-    "Nathu La - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "Only Nathu La - Sikkim is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00793",
-   "question": "Which is the largest delta in the world?",
-   "options": [
-    "Anamudi",
-    "Varanasi",
-    "Japan",
-    "Sundarbans Delta"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00794",
-   "question": "Which river is known as the Yarlung Tsangpo in China?",
-   "options": [
-    "Pacific Ocean",
-    "Brahmaputra",
-    "Agra",
-    "Brazil"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00795",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the study of the structure of the Earth called - Mars",
-    "What is the study of the structure of the Earth called - Venus",
-    "What is the study of the structure of the Earth called - Hygrometer",
-    "What is the study of the structure of the Earth called - Geology"
-   ],
-   "answer": 3,
-   "explanation": "Only What is the study of the structure of the Earth called - Geology is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00796",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Sillimanite - Maharashtra",
-    "Manganese - Jharkhand",
-    "Rock phosphate - Rajasthan",
-    "Lead and zinc - Rajasthan"
-   ],
-   "answer": 1,
-   "explanation": "The pair Manganese - Jharkhand is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00797",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Mizoram - Bengaluru",
-    "Mizoram - Gangtok",
-    "Mizoram - Aizawl",
-    "Mizoram - Chandigarh"
-   ],
-   "answer": 2,
-   "explanation": "Only Mizoram - Aizawl is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00798",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Godavari - Chota Nagpur Plateau",
-    "Godavari - Nandi Hills",
-    "Godavari - Kudali",
-    "Godavari - Trimbakeshwar"
-   ],
-   "answer": 3,
-   "explanation": "Only Godavari - Trimbakeshwar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00799",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Srisailam Dam - Krishna",
-    "Polavaram Dam - Godavari",
-    "Tehri Dam - Krishna",
-    "Farakka Barrage - Ganga"
-   ],
-   "answer": 2,
-   "explanation": "The pair Tehri Dam - Krishna is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00800",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Nathu La - Ladakh",
-    "Nathu La - Tamil Nadu",
-    "Nathu La - Uttarakhand",
-    "Nathu La - Sikkim"
-   ],
-   "answer": 3,
-   "explanation": "Only Nathu La - Sikkim is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00801",
-   "question": "Which country is called the Playground of Europe?",
-   "options": [
-    "Andes",
-    "Gulf of Mexico",
-    "Venice",
-    "Switzerland"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00802",
-   "question": "Which mountain range is called the Roof of the World?",
-   "options": [
-    "Paris",
-    "Bengaluru",
-    "Himalayas",
-    "Chicago"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00803",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the study of the structure of the Earth called - Geology",
-    "What is the study of the structure of the Earth called - Oxygen",
-    "What is the study of the structure of the Earth called - From the sea to the land",
-    "What is the study of the structure of the Earth called - Monsoon"
-   ],
-   "answer": 0,
-   "explanation": "Only What is the study of the structure of the Earth called - Geology is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00804",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Manganese - Odisha",
-    "Sillimanite - Maharashtra",
-    "Diamond - Madhya Pradesh",
-    "Barytes - Jharkhand"
-   ],
-   "answer": 3,
-   "explanation": "The pair Barytes - Jharkhand is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00805",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Uttarakhand - Imphal",
-    "Uttarakhand - Amaravati",
-    "Uttarakhand - Chandigarh",
-    "Uttarakhand - Dehradun"
-   ],
-   "answer": 3,
-   "explanation": "Only Uttarakhand - Dehradun is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00806",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Bhima - Amarkantak",
-    "Bhima - Vindhya Range",
-    "Bhima - Bhimashankar",
-    "Bhima - Trimbakeshwar"
-   ],
-   "answer": 2,
-   "explanation": "Only Bhima - Bhimashankar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00807",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Bhakra Nangal Dam - Sutlej",
-    "Tehri Dam - Bhagirathi",
-    "Panchet Dam - Damodar",
-    "Bhavani Sagar Dam - Mahanadi"
-   ],
-   "answer": 3,
-   "explanation": "The pair Bhavani Sagar Dam - Mahanadi is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00808",
-   "question": "Which of the following pairs of pass and state is correctly matched?",
-   "options": [
-    "Shipki La - Arunachal Pradesh",
-    "Shipki La - Himachal Pradesh",
-    "Shipki La - Uttarakhand",
-    "Shipki La - Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00809",
-   "question": "Which Indian state has the longest land border with another country?",
-   "options": [
-    "Antarctica",
-    "West Bengal",
-    "Arunachal Pradesh",
-    "Nile"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00810",
-   "question": "Which Indian city is called the Steel City?",
-   "options": [
-    "Five",
-    "Nepal",
-    "Jamshedpur",
-    "Pune"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00811",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Type of climate of India - Tropical monsoon climate",
-    "Type of climate of India - October to December",
-    "Type of climate of India - Igneous rock",
-    "Type of climate of India - Venus"
-   ],
-   "answer": 0,
-   "explanation": "Only Type of climate of India - Tropical monsoon climate is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00812",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Coal - Jharkhand",
-    "Mica - Rajasthan",
-    "Limestone - Madhya Pradesh",
-    "Bauxite - Odisha"
-   ],
-   "answer": 1,
-   "explanation": "The pair Mica - Rajasthan is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00813",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Uttarakhand - Dehradun",
-    "Uttarakhand - Patna",
-    "Uttarakhand - Lucknow",
-    "Uttarakhand - Bhopal"
-   ],
-   "answer": 0,
-   "explanation": "Only Uttarakhand - Dehradun is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00814",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Bhima - Bhimashankar",
-    "Bhima - Baralacha La",
-    "Bhima - Mapchachungo",
-    "Bhima - Vindhya Range"
-   ],
-   "answer": 0,
-   "explanation": "Only Bhima - Bhimashankar is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00815",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
+    "Baglihar Dam - Ganga",
+    "Baglihar Dam - Kaveri",
     "Baglihar Dam - Chenab",
-    "Koyna Dam - Koyna",
-    "Idukki Dam - Damodar",
-    "Bhavani Sagar Dam - Bhavani"
+    "Baglihar Dam - Narmada"
    ],
    "answer": 2,
-   "explanation": "The pair Idukki Dam - Damodar is not correctly matched.",
+   "explanation": "Only Baglihar Dam - Chenab is correctly matched.",
    "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00816",
+   "id": "geography-00612",
    "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
-    "Shipki La - Ladakh",
-    "Shipki La - Himachal Pradesh",
-    "Shipki La - Rajasthan",
-    "Shipki La - Kerala"
+    "Haldighati Pass - Rajasthan",
+    "Haldighati Pass - Jammu and Kashmir",
+    "Haldighati Pass - Uttarakhand",
+    "Haldighati Pass - Ladakh"
    ],
-   "answer": 1,
-   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Haldighati Pass - Rajasthan is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00817",
-   "question": "Which strait separates India from Sri Lanka?",
-   "options": [
-    "India",
-    "Palk Strait",
-    "Antarctica",
-    "Bengaluru"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00818",
-   "question": "Which is the smallest landlocked country?",
-   "options": [
-    "Indonesia",
-    "Vatican City",
-    "Dead Sea",
-    "Punjab"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00819",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Type of climate of India - Troposphere",
-    "Type of climate of India - Tropical monsoon climate",
-    "Type of climate of India - Venus",
-    "Type of climate of India - Aluminium"
-   ],
-   "answer": 1,
-   "explanation": "Only Type of climate of India - Tropical monsoon climate is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00820",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Diamond - Madhya Pradesh",
-    "Barytes - Andhra Pradesh",
-    "Limestone - Madhya Pradesh",
-    "Petroleum - Andhra Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "The pair Petroleum - Andhra Pradesh is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00821",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Tripura - Dispur",
-    "Tripura - Agartala",
-    "Tripura - Hyderabad",
-    "Tripura - Ranchi"
-   ],
-   "answer": 1,
-   "explanation": "Only Tripura - Agartala is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00822",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Betwa - Janapav Hill",
-    "Betwa - Amarkantak",
-    "Betwa - Vindhya Range",
-    "Betwa - Kudali"
-   ],
-   "answer": 2,
-   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00823",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Sardar Sarovar Dam - Narmada",
-    "Nagarjuna Sagar Dam - Narmada",
-    "Hirakud Dam - Mahanadi",
-    "Baglihar Dam - Chenab"
-   ],
-   "answer": 1,
-   "explanation": "The pair Nagarjuna Sagar Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00824",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Nathu La - Sikkim",
-    "Zoji La - Ladakh",
-    "Shencottah Gap - Arunachal Pradesh",
-    "Chang La - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "The pair Shencottah Gap - Arunachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00825",
-   "question": "Which Indian city is called the City of Lakes?",
-   "options": [
-    "Panama Canal",
-    "Udaipur",
-    "Antarctica",
-    "Russia"
-   ],
-   "answer": 1,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00826",
-   "question": "Where is the Taj Mahal located?",
-   "options": [
-    "Dead Sea",
-    "Agra",
-    "India",
-    "Arabian Sea"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00827",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the local storm of West Bengal in summer called - Igneous rock",
-    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)",
-    "What is the local storm of West Bengal in summer called - Tropical monsoon climate",
-    "What is the local storm of West Bengal in summer called - Loo"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00828",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Gold - Rajasthan",
-    "Mica - Andhra Pradesh",
-    "Gypsum - Rajasthan",
-    "Sillimanite - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Gold - Rajasthan is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00829",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Tripura - Agartala",
-    "Tripura - Bhopal",
-    "Tripura - Raipur",
-    "Tripura - Chandigarh"
-   ],
-   "answer": 0,
-   "explanation": "Only Tripura - Agartala is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00830",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Betwa - Vindhya Range",
-    "Betwa - Varusanadu Hills",
-    "Betwa - Kudali",
-    "Betwa - Bokhar Chu"
-   ],
-   "answer": 0,
-   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00831",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Omkareshwar Dam - Narmada",
-    "Baglihar Dam - Chenab",
-    "Sardar Sarovar Dam - Sutlej",
-    "Dul Hasti Dam - Chenab"
-   ],
-   "answer": 2,
-   "explanation": "The pair Sardar Sarovar Dam - Sutlej is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00832",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Thal Ghat - Arunachal Pradesh",
-    "Se La Pass - Arunachal Pradesh",
-    "Nathu La - Sikkim"
-   ],
-   "answer": 1,
-   "explanation": "The pair Thal Ghat - Arunachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00833",
-   "question": "Which country is called the Land of the Rising Sun?",
-   "options": [
-    "Kanchenjunga",
-    "Kunchikal Falls",
-    "Japan",
-    "Amazon"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00834",
-   "question": "Which country has the longest coastline?",
-   "options": [
-    "Nile",
-    "Canada",
-    "Yangtze",
-    "Sri Lanka"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00835",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the local storm of West Bengal in summer called - Eight",
-    "What is the local storm of West Bengal in summer called - Lava",
-    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)",
-    "What is the local storm of West Bengal in summer called - Venus"
-   ],
-   "answer": 2,
-   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00836",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Limestone - Madhya Pradesh",
-    "Gypsum - Maharashtra",
-    "Graphite - Odisha",
-    "Uranium - Jharkhand"
-   ],
-   "answer": 1,
-   "explanation": "The pair Gypsum - Maharashtra is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00837",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Goa - Dehradun",
-    "Goa - Panaji",
-    "Goa - Chandigarh",
-    "Goa - Imphal"
-   ],
-   "answer": 1,
-   "explanation": "Only Goa - Panaji is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00838",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Narmada - Bhimashankar",
-    "Narmada - Amarkantak",
-    "Narmada - Janapav Hill",
-    "Narmada - Bokhar Chu"
-   ],
-   "answer": 1,
-   "explanation": "Only Narmada - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00839",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Srisailam Dam - Narmada",
-    "Omkareshwar Dam - Narmada",
-    "Tehri Dam - Bhagirathi",
-    "Bhakra Nangal Dam - Sutlej"
-   ],
-   "answer": 0,
-   "explanation": "The pair Srisailam Dam - Narmada is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00840",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Rohtang Pass - Himachal Pradesh",
-    "Diphu Pass - Ladakh",
-    "Nathu La - Sikkim",
-    "Lipulekh Pass - Uttarakhand"
-   ],
-   "answer": 1,
-   "explanation": "The pair Diphu Pass - Ladakh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00841",
-   "question": "Which is the largest state of India by area?",
-   "options": [
-    "Maharashtra",
-    "Lake Titicaca",
-    "Nile",
-    "Rajasthan"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00842",
-   "question": "Which country has the largest reserves of coal?",
-   "options": [
-    "Amazon",
-    "United States of America",
-    "Tropic of Capricorn",
-    "Maharashtra"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00843",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which type of rock is formed from sediments - Mawsynram",
-    "Which type of rock is formed from sediments - Sedimentary rock",
-    "Which type of rock is formed from sediments - Lava",
-    "Which type of rock is formed from sediments - Stratosphere"
-   ],
-   "answer": 1,
-   "explanation": "Only Which type of rock is formed from sediments - Sedimentary rock is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00844",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
-   "options": [
-    "Gold - Karnataka",
-    "Sillimanite - Maharashtra",
-    "Kyanite - Jharkhand",
-    "Graphite - Maharashtra"
-   ],
-   "answer": 3,
-   "explanation": "The pair Graphite - Maharashtra is not correctly matched.",
-   "topic": "Minerals and States",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00845",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Goa - Panaji",
-    "Goa - Bhopal",
-    "Goa - Kolkata",
-    "Goa - Shimla"
-   ],
-   "answer": 0,
-   "explanation": "Only Goa - Panaji is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00846",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Narmada - Amarkantak",
-    "Narmada - Bhimashankar",
-    "Narmada - Kudali",
-    "Narmada - Talakaveri"
-   ],
-   "answer": 0,
-   "explanation": "Only Narmada - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00847",
-   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
-   "options": [
-    "Panchet Dam - Barakar",
-    "Nagarjuna Sagar Dam - Krishna",
-    "Hirakud Dam - Mahanadi",
-    "Mettur Dam - Kaveri"
-   ],
-   "answer": 0,
-   "explanation": "The pair Panchet Dam - Barakar is not correctly matched.",
-   "topic": "Dams of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00848",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Se La Pass - Arunachal Pradesh",
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Chang La - Uttarakhand",
-    "Palakkad Gap - Kerala"
-   ],
-   "answer": 2,
-   "explanation": "The pair Chang La - Uttarakhand is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00849",
-   "question": "Which country is known as the Emerald Isle?",
+   "id": "geography-00613",
+   "question": "Which country is known as the Land of Thunder Dragon?",
    "options": [
     "Bhutan",
-    "India",
-    "Ireland",
-    "Amazon"
+    "Dead Sea",
+    "Arunachal Pradesh",
+    "Bangladesh"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00850",
-   "question": "Which Indian state is called the Heart of India?",
+   "id": "geography-00614",
+   "question": "Which river is called the Sorrow of Bengal?",
    "options": [
-    "Rajasthan",
-    "Madhya Pradesh",
-    "Bay of Bengal",
-    "Narmada"
+    "Strait of Gibraltar",
+    "Damodar",
+    "Jawaharlal Nehru Port",
+    "Hyderabad"
    ],
    "answer": 1,
    "explanation": "Geography fact.",
@@ -12765,778 +9225,298 @@
    "source": "generated"
   },
   {
-   "id": "geography-00851",
+   "id": "geography-00615",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which type of rock is formed from sediments - Sedimentary rock",
-    "Which type of rock is formed from sediments - Metamorphic rock",
-    "Which type of rock is formed from sediments - Loo",
-    "Which type of rock is formed from sediments - Troposphere"
+    "Which layer of the atmosphere contains the ozone layer - Talc",
+    "Which layer of the atmosphere contains the ozone layer - Stratosphere",
+    "Which layer of the atmosphere contains the ozone layer - Rain gauge",
+    "Which layer of the atmosphere contains the ozone layer - Lava"
    ],
-   "answer": 0,
-   "explanation": "Only Which type of rock is formed from sediments - Sedimentary rock is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Which layer of the atmosphere contains the ozone layer - Stratosphere is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00852",
-   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "id": "geography-00616",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Rock phosphate - Rajasthan",
-    "Chromite - Odisha",
-    "Manganese - Odisha",
-    "Limestone - Odisha"
+    "Mica - Madhya Pradesh",
+    "Mica - Andhra Pradesh",
+    "Mica - Odisha",
+    "Mica - Rajasthan"
    ],
-   "answer": 3,
-   "explanation": "The pair Limestone - Odisha is not correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mica - Andhra Pradesh is correctly matched.",
    "topic": "Minerals and States",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00853",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "id": "geography-00617",
+   "question": "In which region of India is Karnataka located?",
    "options": [
-    "Punjab - Chandigarh",
-    "Punjab - Panaji",
-    "Punjab - Itanagar",
-    "Punjab - Gangtok"
+    "North",
+    "Central",
+    "North-East",
+    "South"
    ],
-   "answer": 0,
-   "explanation": "Only Punjab - Chandigarh is correctly matched.",
+   "answer": 3,
+   "explanation": "Karnataka lies in the South region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00854",
+   "id": "geography-00618",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Ganga - Gangotri Glacier",
-    "Ganga - Multai",
-    "Ganga - Bokhar Chu",
-    "Ganga - Janapav Hill"
+    "Narmada - Amarkantak",
+    "Narmada - Varusanadu Hills",
+    "Narmada - Vindhya Range",
+    "Narmada - Verinag"
    ],
    "answer": 0,
-   "explanation": "Only Ganga - Gangotri Glacier is correctly matched.",
+   "explanation": "Only Narmada - Amarkantak is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00855",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "id": "geography-00619",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Shencottah Gap - Tamil Nadu",
-    "Shipki La - Rajasthan",
-    "Fotu La - Ladakh",
-    "Nathu La - Sikkim"
+    "Omkareshwar Dam - Krishna",
+    "Omkareshwar Dam - Narmada",
+    "Omkareshwar Dam - Chenab",
+    "Omkareshwar Dam - Sutlej"
    ],
    "answer": 1,
-   "explanation": "The pair Shipki La - Rajasthan is not correctly matched.",
+   "explanation": "Only Omkareshwar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00620",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Diphu Pass - Maharashtra",
+    "Diphu Pass - Arunachal Pradesh",
+    "Diphu Pass - Himachal Pradesh",
+    "Diphu Pass - Ladakh"
+   ],
+   "answer": 1,
+   "explanation": "Only Diphu Pass - Arunachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00856",
-   "question": "Which is the highest mountain peak in India?",
+   "id": "geography-00621",
+   "question": "Which country has the longest coastline?",
    "options": [
-    "Vatican City",
-    "Varanasi",
-    "Asia",
-    "Kanchenjunga"
+    "India",
+    "Mauna Loa",
+    "Canada",
+    "Gujarat"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00857",
-   "question": "Which Indian state has the lowest sex ratio?",
+   "id": "geography-00622",
+   "question": "Which port is known as the Queen of the Arabian Sea?",
    "options": [
-    "Lake Titicaca",
-    "Haryana",
-    "Bhopal",
-    "Kerala"
+    "Angel Falls",
+    "Suez Canal",
+    "Kochi",
+    "Chhattisgarh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00858",
+   "id": "geography-00623",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which planet is nearest to the Earth - Lava",
-    "Which planet is nearest to the Earth - Carbon dioxide",
-    "Which planet is nearest to the Earth - Venus",
-    "Which planet is nearest to the Earth - Aluminium"
+    "Which layer of the atmosphere is closest to the Earth - Carbon dioxide",
+    "Which layer of the atmosphere is closest to the Earth - Andhi",
+    "Which layer of the atmosphere is closest to the Earth - From the land to the sea",
+    "Which layer of the atmosphere is closest to the Earth - Troposphere"
    ],
-   "answer": 2,
-   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Which layer of the atmosphere is closest to the Earth - Troposphere is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00859",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "id": "geography-00624",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Punjab - Hyderabad",
-    "Punjab - Bengaluru",
-    "Punjab - Panaji",
-    "Punjab - Chandigarh"
+    "Graphite - Madhya Pradesh",
+    "Graphite - Jharkhand",
+    "Graphite - Odisha",
+    "Graphite - Karnataka"
    ],
-   "answer": 3,
-   "explanation": "Only Punjab - Chandigarh is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Graphite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00625",
+   "question": "In which region of India is Chhattisgarh located?",
+   "options": [
+    "North",
+    "South",
+    "Central",
+    "North-East"
+   ],
+   "answer": 2,
+   "explanation": "Chhattisgarh lies in the Central region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00860",
+   "id": "geography-00626",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Ganga - Verinag",
-    "Ganga - Angsi Glacier",
-    "Ganga - Gangotri Glacier",
-    "Ganga - Sihawa"
+    "Narmada - Beas Kund",
+    "Narmada - Yamunotri Glacier",
+    "Narmada - Amarkantak",
+    "Narmada - Gangotri Glacier"
    ],
    "answer": 2,
-   "explanation": "Only Ganga - Gangotri Glacier is correctly matched.",
+   "explanation": "Only Narmada - Amarkantak is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00861",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "id": "geography-00627",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Baralacha La - Arunachal Pradesh",
-    "Pangsau Pass - Arunachal Pradesh",
-    "Lipulekh Pass - Uttarakhand",
-    "Diphu Pass - Arunachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Baralacha La - Arunachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00862",
-   "question": "Which is the longest river in South America?",
-   "options": [
-    "Rome",
-    "Volga",
-    "Caspian Sea",
-    "Amazon"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00863",
-   "question": "Which city is known as the City of Lights?",
-   "options": [
-    "Arctic Ocean",
-    "Hyderabad",
-    "Rome",
-    "Paris"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00864",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet is nearest to the Earth - Monsoon",
-    "Which planet is nearest to the Earth - Mars",
-    "Which planet is nearest to the Earth - From the land to the sea",
-    "Which planet is nearest to the Earth - Venus"
-   ],
-   "answer": 3,
-   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00865",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "West Bengal - Chennai",
-    "West Bengal - Gandhinagar",
-    "West Bengal - Kolkata",
-    "West Bengal - Itanagar"
+    "Omkareshwar Dam - Mahanadi",
+    "Omkareshwar Dam - Chenab",
+    "Omkareshwar Dam - Narmada",
+    "Omkareshwar Dam - Damodar"
    ],
    "answer": 2,
-   "explanation": "Only West Bengal - Kolkata is correctly matched.",
-   "topic": "States and Capitals",
+   "explanation": "Only Omkareshwar Dam - Narmada is correctly matched.",
+   "topic": "Dams of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00866",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Ravi - Kudali",
-    "Ravi - Ambutirtha",
-    "Ravi - Chamba",
-    "Ravi - Sivagiri Hills"
-   ],
-   "answer": 2,
-   "explanation": "Only Ravi - Chamba is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00867",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Rohtang Pass - Himachal Pradesh",
-    "Araku Valley Pass - Jammu and Kashmir",
-    "Pangsau Pass - Arunachal Pradesh",
-    "Zoji La - Ladakh"
-   ],
-   "answer": 1,
-   "explanation": "The pair Araku Valley Pass - Jammu and Kashmir is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00868",
-   "question": "Which Indian city is called the Leather City?",
-   "options": [
-    "Kanpur",
-    "Lake Titicaca",
-    "Strait of Gibraltar",
-    "Gulf of Mexico"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00869",
-   "question": "Which is the westernmost point of India?",
-   "options": [
-    "Antarctica",
-    "New York",
-    "Jhelum",
-    "Guhar Moti"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00870",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the hot dry wind of northern India called - Igneous rock",
-    "What is the hot dry wind of northern India called - Outer core",
-    "What is the hot dry wind of northern India called - Coromandel Coast",
-    "What is the hot dry wind of northern India called - Loo"
-   ],
-   "answer": 3,
-   "explanation": "Only What is the hot dry wind of northern India called - Loo is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00871",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "West Bengal - Bengaluru",
-    "West Bengal - Aizawl",
-    "West Bengal - Kolkata",
-    "West Bengal - Shillong"
-   ],
-   "answer": 2,
-   "explanation": "Only West Bengal - Kolkata is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00872",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Ravi - Gangotri Glacier",
-    "Ravi - Chamba",
-    "Ravi - Nandi Hills",
-    "Ravi - Mahabaleshwar"
-   ],
-   "answer": 1,
-   "explanation": "Only Ravi - Chamba is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00873",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Baralacha La - Himachal Pradesh",
-    "Fotu La - Ladakh",
-    "Niti Pass - Ladakh",
-    "Bhor Ghat - Maharashtra"
-   ],
-   "answer": 2,
-   "explanation": "The pair Niti Pass - Ladakh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00874",
-   "question": "Which is the highest plateau in the world?",
-   "options": [
-    "Tibetan Plateau",
-    "Japan",
-    "Kanchenjunga",
-    "Venice"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00875",
-   "question": "Which is the longest mountain range on land?",
-   "options": [
-    "Agra",
-    "Beijing",
-    "Australia",
-    "Andes"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00876",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the hot dry wind of northern India called - Loo",
-    "What is the hot dry wind of northern India called - Core",
-    "What is the hot dry wind of northern India called - Diamond",
-    "What is the hot dry wind of northern India called - Jupiter"
-   ],
-   "answer": 0,
-   "explanation": "Only What is the hot dry wind of northern India called - Loo is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00877",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Gujarat - Gandhinagar",
-    "Gujarat - Chennai",
-    "Gujarat - Hyderabad",
-    "Gujarat - Agartala"
-   ],
-   "answer": 0,
-   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00878",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Mahanadi - Vindhya Range",
-    "Mahanadi - Sihawa",
-    "Mahanadi - Verinag",
-    "Mahanadi - Chamba"
-   ],
-   "answer": 1,
-   "explanation": "Only Mahanadi - Sihawa is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00879",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Nathu La - Sikkim",
-    "Khardung La - Ladakh",
-    "Se La Pass - Arunachal Pradesh",
-    "Palakkad Gap - Uttarakhand"
-   ],
-   "answer": 3,
-   "explanation": "The pair Palakkad Gap - Uttarakhand is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00880",
-   "question": "Which is the highest waterfall in the world?",
-   "options": [
-    "Lake Titicaca",
-    "Greenland",
-    "Palk Strait",
-    "Angel Falls"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00881",
-   "question": "Which country is the largest producer of spices?",
-   "options": [
-    "United States of America",
-    "Colorado",
-    "Lake Superior",
-    "India"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00882",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which type of rock is formed from cooled magma - Tropical monsoon climate",
-    "Which type of rock is formed from cooled magma - Igneous rock",
-    "Which type of rock is formed from cooled magma - Aluminium",
-    "Which type of rock is formed from cooled magma - Magma"
-   ],
-   "answer": 1,
-   "explanation": "Only Which type of rock is formed from cooled magma - Igneous rock is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00883",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Gujarat - Dispur",
-    "Gujarat - Bhopal",
-    "Gujarat - Thiruvananthapuram",
-    "Gujarat - Gandhinagar"
-   ],
-   "answer": 3,
-   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00884",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Mahanadi - Sihawa",
-    "Mahanadi - Sivagiri Hills",
-    "Mahanadi - Mapchachungo",
-    "Mahanadi - Satopanth Glacier"
-   ],
-   "answer": 0,
-   "explanation": "Only Mahanadi - Sihawa is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00885",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "id": "geography-00628",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
    "options": [
     "Diphu Pass - Arunachal Pradesh",
-    "Zoji La - Ladakh",
-    "Rohtang Pass - Jammu and Kashmir",
-    "Khardung La - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "The pair Rohtang Pass - Jammu and Kashmir is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00886",
-   "question": "Which is the longest river in India?",
-   "options": [
-    "Ganga",
-    "Uttar Pradesh",
-    "Andes",
-    "Australia"
+    "Diphu Pass - Maharashtra",
+    "Diphu Pass - Uttarakhand",
+    "Diphu Pass - Himachal Pradesh"
    ],
    "answer": 0,
+   "explanation": "Only Diphu Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00629",
+   "question": "Which is the smallest state of India by area?",
+   "options": [
+    "Antarctica",
+    "La Paz",
+    "Goa",
+    "Mumbai"
+   ],
+   "answer": 2,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00887",
-   "question": "Where is the Eiffel Tower located?",
+   "id": "geography-00630",
+   "question": "Which Indian beach is the longest in India?",
    "options": [
-    "Jawaharlal Nehru Port",
-    "Paris",
-    "Mount Everest",
-    "Chicago"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00888",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which type of rock is formed from cooled magma - Focus",
-    "Which type of rock is formed from cooled magma - Igneous rock",
-    "Which type of rock is formed from cooled magma - Crust",
-    "Which type of rock is formed from cooled magma - Richter scale"
-   ],
-   "answer": 1,
-   "explanation": "Only Which type of rock is formed from cooled magma - Igneous rock is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00889",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Kerala - Thiruvananthapuram",
-    "Kerala - Hyderabad",
-    "Kerala - Dispur",
-    "Kerala - Gangtok"
+    "Marina Beach",
+    "Gulf of Kutch",
+    "Russia",
+    "Dhupgarh"
    ],
    "answer": 0,
-   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00890",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Son - Ambutirtha",
-    "Son - Beas Kund",
-    "Son - Udaipur",
-    "Son - Amarkantak"
-   ],
-   "answer": 3,
-   "explanation": "Only Son - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00891",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Khardung La - Ladakh",
-    "Rohtang Pass - Himachal Pradesh",
-    "Lipulekh Pass - Ladakh",
-    "Shencottah Gap - Tamil Nadu"
-   ],
-   "answer": 2,
-   "explanation": "The pair Lipulekh Pass - Ladakh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00892",
-   "question": "Which country is known as the Land of Kangaroos?",
-   "options": [
-    "Sikkim",
-    "Mariana Trench",
-    "Arunachal Pradesh",
-    "Australia"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00893",
-   "question": "Which strait separates India from Sri Lanka?",
-   "options": [
-    "Madhya Pradesh",
-    "Palk Strait",
-    "Gujarat",
-    "New York"
-   ],
-   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00894",
+   "id": "geography-00631",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which planet has the shortest day - June to September",
-    "Which planet has the shortest day - From the sea to the land",
-    "Which planet has the shortest day - Eight",
-    "Which planet has the shortest day - Jupiter"
+    "Which layer of the atmosphere is closest to the Earth - Richter scale",
+    "Which layer of the atmosphere is closest to the Earth - Troposphere",
+    "Which layer of the atmosphere is closest to the Earth - About 21 per cent",
+    "Which layer of the atmosphere is closest to the Earth - Mars"
    ],
-   "answer": 3,
-   "explanation": "Only Which planet has the shortest day - Jupiter is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Which layer of the atmosphere is closest to the Earth - Troposphere is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00895",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "id": "geography-00632",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
    "options": [
-    "Kerala - Bhopal",
-    "Kerala - Aizawl",
-    "Kerala - Itanagar",
-    "Kerala - Thiruvananthapuram"
+    "Graphite - Assam",
+    "Graphite - Jharkhand",
+    "Graphite - Odisha",
+    "Graphite - Rajasthan"
+   ],
+   "answer": 2,
+   "explanation": "Only Graphite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00633",
+   "question": "In which region of India is Haryana located?",
+   "options": [
+    "West",
+    "East",
+    "South",
+    "North"
    ],
    "answer": 3,
-   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
+   "explanation": "Haryana lies in the North region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00896",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Son - Trimbakeshwar",
-    "Son - Satopanth Glacier",
-    "Son - Pilibhit",
-    "Son - Amarkantak"
-   ],
-   "answer": 3,
-   "explanation": "Only Son - Amarkantak is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00897",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Jelep La - Sikkim",
-    "Haldighati Pass - Ladakh",
-    "Thal Ghat - Maharashtra",
-    "Rohtang Pass - Himachal Pradesh"
-   ],
-   "answer": 1,
-   "explanation": "The pair Haldighati Pass - Ladakh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00898",
-   "question": "Which is the largest river island in India?",
-   "options": [
-    "Jamshedpur",
-    "Lake Superior",
-    "Seven",
-    "Majuli"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00899",
-   "question": "Which city is called the Windy City?",
-   "options": [
-    "Atacama Desert",
-    "Chicago",
-    "Longitude",
-    "Russia"
-   ],
-   "answer": 1,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00900",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which planet has the shortest day - Eight",
-    "Which planet has the shortest day - Magma",
-    "Which planet has the shortest day - Jupiter",
-    "Which planet has the shortest day - Venus"
-   ],
-   "answer": 2,
-   "explanation": "Only Which planet has the shortest day - Jupiter is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00901",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Assam - Dehradun",
-    "Assam - Gandhinagar",
-    "Assam - Dispur",
-    "Assam - Hyderabad"
-   ],
-   "answer": 2,
-   "explanation": "Only Assam - Dispur is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00902",
+   "id": "geography-00634",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
     "Beas - Beas Kund",
-    "Beas - Multai",
-    "Beas - Sihawa",
-    "Beas - Udaipur"
+    "Beas - Satopanth Glacier",
+    "Beas - Ambutirtha",
+    "Beas - Baralacha La"
    ],
    "answer": 0,
    "explanation": "Only Beas - Beas Kund is correctly matched.",
@@ -13545,43 +9525,178 @@
    "source": "generated"
   },
   {
-   "id": "geography-00903",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "id": "geography-00635",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
    "options": [
-    "Nathu La - Himachal Pradesh",
-    "Khardung La - Ladakh",
-    "Niti Pass - Uttarakhand",
-    "Zoji La - Ladakh"
+    "Nagarjuna Sagar Dam - Chenab",
+    "Nagarjuna Sagar Dam - Narmada",
+    "Nagarjuna Sagar Dam - Damodar",
+    "Nagarjuna Sagar Dam - Krishna"
+   ],
+   "answer": 3,
+   "explanation": "Only Nagarjuna Sagar Dam - Krishna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00636",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Rohtang Pass - Himachal Pradesh",
+    "Rohtang Pass - Arunachal Pradesh",
+    "Rohtang Pass - Maharashtra",
+    "Rohtang Pass - Ladakh"
    ],
    "answer": 0,
-   "explanation": "The pair Nathu La - Himachal Pradesh is not correctly matched.",
+   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00904",
-   "question": "Which state of India is called the Granary of India?",
+   "id": "geography-00637",
+   "question": "Which strait separates Asia from North America?",
    "options": [
-    "Punjab",
-    "Bangladesh",
-    "Tibetan Plateau",
-    "Gujarat"
+    "West Bengal",
+    "Tibet",
+    "Andes",
+    "Bering Strait"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00905",
-   "question": "Which Indian city is called the Diamond City?",
+   "id": "geography-00638",
+   "question": "Which city is known as the City of Canals?",
    "options": [
-    "Surat",
-    "Visakhapatnam Port",
-    "Seven",
-    "Sadbhawna Shikhar"
+    "Madurai",
+    "Venice",
+    "Japan",
+    "Angel Falls"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00639",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Season of the south-west monsoon in India - From the land to the sea",
+    "Season of the south-west monsoon in India - Mawsynram",
+    "Season of the south-west monsoon in India - June to September",
+    "Season of the south-west monsoon in India - About 21 per cent"
+   ],
+   "answer": 2,
+   "explanation": "Only Season of the south-west monsoon in India - June to September is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00640",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Uranium - Maharashtra",
+    "Uranium - Jharkhand",
+    "Uranium - Madhya Pradesh",
+    "Uranium - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "Only Uranium - Jharkhand is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00641",
+   "question": "In which region of India is Meghalaya located?",
+   "options": [
+    "North",
+    "South",
+    "North-East",
+    "East"
+   ],
+   "answer": 2,
+   "explanation": "Meghalaya lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00642",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Beas - Baralacha La",
+    "Beas - Beas Kund",
+    "Beas - Sivagiri Hills",
+    "Beas - Chota Nagpur Plateau"
+   ],
+   "answer": 1,
+   "explanation": "Only Beas - Beas Kund is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00643",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Nagarjuna Sagar Dam - Godavari",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Nagarjuna Sagar Dam - Periyar",
+    "Nagarjuna Sagar Dam - Chenab"
+   ],
+   "answer": 1,
+   "explanation": "Only Nagarjuna Sagar Dam - Krishna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00644",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Rohtang Pass - Andhra Pradesh",
+    "Rohtang Pass - Himachal Pradesh",
+    "Rohtang Pass - Uttarakhand",
+    "Rohtang Pass - Arunachal Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "Only Rohtang Pass - Himachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00645",
+   "question": "Which is the largest volcano in the world?",
+   "options": [
+    "Strait of Gibraltar",
+    "Indira Point",
+    "Mauna Loa",
+    "Switzerland"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00646",
+   "question": "Which Indian state is called the Elephant State of India?",
+   "options": [
+    "Kerala",
+    "Godavari",
+    "Sadbhawna Shikhar",
+    "Prime Meridian"
    ],
    "answer": 0,
    "explanation": "Geography fact.",
@@ -13590,12 +9705,1092 @@
    "source": "generated"
   },
   {
-   "id": "geography-00906",
+   "id": "geography-00647",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Season of the south-west monsoon in India - Sedimentary rock",
+    "Season of the south-west monsoon in India - June to September",
+    "Season of the south-west monsoon in India - Hygrometer",
+    "Season of the south-west monsoon in India - Troposphere"
+   ],
+   "answer": 1,
+   "explanation": "Only Season of the south-west monsoon in India - June to September is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00648",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Uranium - Assam",
+    "Uranium - Jharkhand",
+    "Uranium - Rajasthan",
+    "Uranium - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "Only Uranium - Jharkhand is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00649",
+   "question": "In which region of India is Manipur located?",
+   "options": [
+    "West",
+    "North",
+    "South",
+    "North-East"
+   ],
+   "answer": 3,
+   "explanation": "Manipur lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00650",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Kaveri - Talakaveri",
+    "Kaveri - Trimbakeshwar",
+    "Kaveri - Varusanadu Hills",
+    "Kaveri - Nepal Himalayas"
+   ],
+   "answer": 0,
+   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00651",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Salal Dam - Bhagirathi",
+    "Salal Dam - Krishna",
+    "Salal Dam - Narmada",
+    "Salal Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "Only Salal Dam - Chenab is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00652",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Bomdila Pass - Uttarakhand",
+    "Bomdila Pass - Sikkim",
+    "Bomdila Pass - Arunachal Pradesh",
+    "Bomdila Pass - Jammu and Kashmir"
+   ],
+   "answer": 2,
+   "explanation": "Only Bomdila Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00653",
+   "question": "Which is the largest gulf in the world?",
+   "options": [
+    "Wular Lake",
+    "Gulf of Mexico",
+    "Mariana Trench",
+    "Punjab"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00654",
+   "question": "Which city is known as the City of Seven Hills?",
+   "options": [
+    "Kazakhstan",
+    "Strait of Hormuz",
+    "Rome",
+    "Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00655",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the most abundant element in the Earth's crust - Troposphere",
+    "Which is the most abundant element in the Earth's crust - October to November",
+    "Which is the most abundant element in the Earth's crust - Oxygen",
+    "Which is the most abundant element in the Earth's crust - Lava"
+   ],
+   "answer": 2,
+   "explanation": "Only Which is the most abundant element in the Earth's crust - Oxygen is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00656",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Barytes - Odisha",
+    "Barytes - Jharkhand",
+    "Barytes - Madhya Pradesh",
+    "Barytes - Andhra Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00657",
+   "question": "In which region of India is Kerala located?",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "North-East"
+   ],
+   "answer": 0,
+   "explanation": "Kerala lies in the South region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00658",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Kaveri - Mapchachungo",
+    "Kaveri - Sivagiri Hills",
+    "Kaveri - Talakaveri",
+    "Kaveri - Multai"
+   ],
+   "answer": 2,
+   "explanation": "Only Kaveri - Talakaveri is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00659",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Salal Dam - Chenab",
+    "Salal Dam - Krishna",
+    "Salal Dam - Narmada",
+    "Salal Dam - Sutlej"
+   ],
+   "answer": 0,
+   "explanation": "Only Salal Dam - Chenab is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00660",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Bomdila Pass - Jammu and Kashmir",
+    "Bomdila Pass - Uttarakhand",
+    "Bomdila Pass - Arunachal Pradesh",
+    "Bomdila Pass - Ladakh"
+   ],
+   "answer": 2,
+   "explanation": "Only Bomdila Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00661",
+   "question": "Which Indian city is called the Silicon Valley of India?",
+   "options": [
+    "Sundarbans Delta",
+    "Beijing",
+    "Sundarbans",
+    "Bengaluru"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00662",
+   "question": "Which country is known as the Land of a Thousand Lakes?",
+   "options": [
+    "Finland",
+    "Russia",
+    "Iran",
+    "Paris"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00663",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the most abundant element in the Earth's crust - Igneous rock",
+    "Which is the most abundant element in the Earth's crust - Wind vane",
+    "Which is the most abundant element in the Earth's crust - Oxygen",
+    "Which is the most abundant element in the Earth's crust - Venus"
+   ],
+   "answer": 2,
+   "explanation": "Only Which is the most abundant element in the Earth's crust - Oxygen is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00664",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Barytes - Maharashtra",
+    "Barytes - Andhra Pradesh",
+    "Barytes - Jharkhand",
+    "Barytes - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "Only Barytes - Andhra Pradesh is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00665",
+   "question": "In which region of India is Tamil Nadu located?",
+   "options": [
+    "North",
+    "South",
+    "North-East",
+    "Central"
+   ],
+   "answer": 1,
+   "explanation": "Tamil Nadu lies in the South region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00666",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Brahmaputra - Udaipur",
+    "Brahmaputra - Rakas Lake",
+    "Brahmaputra - Angsi Glacier",
+    "Brahmaputra - Trimbakeshwar"
+   ],
+   "answer": 2,
+   "explanation": "Only Brahmaputra - Angsi Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00667",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Rihand Dam - Chenab",
+    "Rihand Dam - Barakar",
+    "Rihand Dam - Rihand",
+    "Rihand Dam - Krishna"
+   ],
+   "answer": 2,
+   "explanation": "Only Rihand Dam - Rihand is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00668",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Pangsau Pass - Tamil Nadu",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Pangsau Pass - Jammu and Kashmir",
+    "Pangsau Pass - Ladakh"
+   ],
+   "answer": 1,
+   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00669",
+   "question": "Which Indian city is called the City of Nawabs?",
+   "options": [
+    "Rome",
+    "Kolkata",
+    "Lucknow",
+    "Ahmedabad"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00670",
+   "question": "Which is the longest river in Australia?",
+   "options": [
+    "Murray",
+    "Equator",
+    "Thailand",
+    "Kerala"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00671",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Type of climate of India - Mawsynram",
+    "Type of climate of India - Core",
+    "Type of climate of India - Cherry blossom showers",
+    "Type of climate of India - Tropical monsoon climate"
+   ],
+   "answer": 3,
+   "explanation": "Only Type of climate of India - Tropical monsoon climate is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00672",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Gold - Karnataka",
+    "Gold - Maharashtra",
+    "Gold - Rajasthan",
+    "Gold - Odisha"
+   ],
+   "answer": 0,
+   "explanation": "Only Gold - Karnataka is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00673",
+   "question": "In which region of India is Goa located?",
+   "options": [
+    "South",
+    "North-East",
+    "West",
+    "Central"
+   ],
+   "answer": 2,
+   "explanation": "Goa lies in the West region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00674",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Brahmaputra - Angsi Glacier",
+    "Brahmaputra - Multai",
+    "Brahmaputra - Rakas Lake",
+    "Brahmaputra - Gangotri Glacier"
+   ],
+   "answer": 0,
+   "explanation": "Only Brahmaputra - Angsi Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00675",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Rihand Dam - Narmada",
+    "Rihand Dam - Koyna",
+    "Rihand Dam - Krishna",
+    "Rihand Dam - Rihand"
+   ],
+   "answer": 3,
+   "explanation": "Only Rihand Dam - Rihand is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00676",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Pangsau Pass - Jammu and Kashmir",
+    "Pangsau Pass - Ladakh",
+    "Pangsau Pass - Himachal Pradesh",
+    "Pangsau Pass - Arunachal Pradesh"
+   ],
+   "answer": 3,
+   "explanation": "Only Pangsau Pass - Arunachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00677",
+   "question": "Which Indian city is called the Steel City?",
+   "options": [
+    "Yangtze",
+    "Jamshedpur",
+    "Majuli",
+    "Arunachal Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00678",
+   "question": "Which is the largest waterfall in the world by height?",
+   "options": [
+    "Dead Sea",
+    "Murray",
+    "China",
+    "Angel Falls"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00679",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Type of climate of India - Tropical monsoon climate",
+    "Type of climate of India - South-west monsoon",
+    "Type of climate of India - Stratosphere",
+    "Type of climate of India - Mars"
+   ],
+   "answer": 0,
+   "explanation": "Only Type of climate of India - Tropical monsoon climate is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00680",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Gold - Rajasthan",
+    "Gold - Assam",
+    "Gold - Karnataka",
+    "Gold - Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Only Gold - Karnataka is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00681",
+   "question": "In which region of India is Uttarakhand located?",
+   "options": [
+    "South",
+    "North-East",
+    "Central",
+    "North"
+   ],
+   "answer": 3,
+   "explanation": "Uttarakhand lies in the North region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00682",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Betwa - Vindhya Range",
+    "Betwa - Amarkantak",
+    "Betwa - Ambutirtha",
+    "Betwa - Chamba"
+   ],
+   "answer": 0,
+   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00683",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Srisailam Dam - Barakar",
+    "Srisailam Dam - Krishna",
+    "Srisailam Dam - Narmada",
+    "Srisailam Dam - Damodar"
+   ],
+   "answer": 1,
+   "explanation": "Only Srisailam Dam - Krishna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00684",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Araku Valley Pass - Andhra Pradesh",
+    "Araku Valley Pass - Kerala",
+    "Araku Valley Pass - Maharashtra",
+    "Araku Valley Pass - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00685",
+   "question": "Which is the driest place on Earth?",
+   "options": [
+    "Punjab",
+    "Atacama Desert",
+    "Anamudi",
+    "New York"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00686",
+   "question": "Where is the Brihadeeswarar Temple located?",
+   "options": [
+    "Ganga",
+    "Thanjavur",
+    "Tamil Nadu",
+    "China"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00687",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the point of origin of an earthquake called - Stratosphere",
+    "What is the point of origin of an earthquake called - Focus",
+    "What is the point of origin of an earthquake called - Ionosphere",
+    "What is the point of origin of an earthquake called - Crust"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the point of origin of an earthquake called - Focus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00688",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Chromite - Rajasthan",
+    "Chromite - Madhya Pradesh",
+    "Chromite - Maharashtra",
+    "Chromite - Odisha"
+   ],
+   "answer": 3,
+   "explanation": "Only Chromite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00689",
+   "question": "In which region of India is Punjab located?",
+   "options": [
+    "South",
+    "East",
+    "North-East",
+    "North"
+   ],
+   "answer": 3,
+   "explanation": "Punjab lies in the North region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00690",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Betwa - Rakas Lake",
+    "Betwa - Mapchachungo",
+    "Betwa - Varusanadu Hills",
+    "Betwa - Vindhya Range"
+   ],
+   "answer": 3,
+   "explanation": "Only Betwa - Vindhya Range is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00691",
+   "question": "Which of the following pairs of dam and river is correctly matched?",
+   "options": [
+    "Srisailam Dam - Chenab",
+    "Srisailam Dam - Damodar",
+    "Srisailam Dam - Krishna",
+    "Srisailam Dam - Kaveri"
+   ],
+   "answer": 2,
+   "explanation": "Only Srisailam Dam - Krishna is correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00692",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Araku Valley Pass - Andhra Pradesh",
+    "Araku Valley Pass - Arunachal Pradesh",
+    "Araku Valley Pass - Ladakh",
+    "Araku Valley Pass - Himachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Only Araku Valley Pass - Andhra Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00693",
+   "question": "Which is the highest capital city in the world?",
+   "options": [
+    "Australia",
+    "Jammu and Kashmir",
+    "Kunchikal Falls",
+    "La Paz"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00694",
+   "question": "Which is the driest desert in the world?",
+   "options": [
+    "Kanchenjunga",
+    "Chilika Lake",
+    "Murray",
+    "Atacama Desert"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00695",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the point of origin of an earthquake called - Venus",
+    "What is the point of origin of an earthquake called - Focus",
+    "What is the point of origin of an earthquake called - Outer core",
+    "What is the point of origin of an earthquake called - Mawsynram"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the point of origin of an earthquake called - Focus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00696",
+   "question": "Which of the following pairs of mineral and state is correctly matched?",
+   "options": [
+    "Chromite - Madhya Pradesh",
+    "Chromite - Assam",
+    "Chromite - Odisha",
+    "Chromite - Maharashtra"
+   ],
+   "answer": 2,
+   "explanation": "Only Chromite - Odisha is correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00697",
+   "question": "In which region of India is Gujarat located?",
+   "options": [
+    "East",
+    "North",
+    "West",
+    "South"
+   ],
+   "answer": 2,
+   "explanation": "Gujarat lies in the West region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00698",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ravi - Satopanth Glacier",
+    "Ravi - Chamba",
+    "Ravi - Ambutirtha",
+    "Ravi - Nandi Hills"
+   ],
+   "answer": 1,
+   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00699",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Srisailam Dam - Koyna",
+    "Farakka Barrage - Ganga",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Idukki Dam - Periyar"
+   ],
+   "answer": 0,
+   "explanation": "The pair Srisailam Dam - Koyna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00700",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Bhor Ghat - Arunachal Pradesh",
+    "Bhor Ghat - Ladakh",
+    "Bhor Ghat - Uttarakhand",
+    "Bhor Ghat - Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "Only Bhor Ghat - Maharashtra is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00701",
+   "question": "Which Indian city is called the Pink City?",
+   "options": [
+    "Jaipur",
+    "Goa",
+    "New York",
+    "Bengaluru"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00702",
+   "question": "Which is the highest peak in the Vindhya range?",
+   "options": [
+    "Andes",
+    "Sadbhawna Shikhar",
+    "Kochi",
+    "Dead Sea"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00703",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which place receives the highest rainfall in India - Rain gauge",
+    "Which place receives the highest rainfall in India - Mawsynram",
+    "Which place receives the highest rainfall in India - Geology",
+    "Which place receives the highest rainfall in India - Metamorphic rock"
+   ],
+   "answer": 1,
+   "explanation": "Only Which place receives the highest rainfall in India - Mawsynram is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00704",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Diamond - Madhya Pradesh",
+    "Gypsum - Jharkhand",
+    "Kyanite - Jharkhand",
+    "Gold - Karnataka"
+   ],
+   "answer": 1,
+   "explanation": "The pair Gypsum - Jharkhand is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00705",
+   "question": "In which region of India is Maharashtra located?",
+   "options": [
+    "South",
+    "West",
+    "North-East",
+    "North"
+   ],
+   "answer": 1,
+   "explanation": "Maharashtra lies in the West region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00706",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ravi - Pilibhit",
+    "Ravi - Amarkantak",
+    "Ravi - Chamba",
+    "Ravi - Ambutirtha"
+   ],
+   "answer": 2,
+   "explanation": "Only Ravi - Chamba is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00707",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Maithon Dam - Barakar",
+    "Omkareshwar Dam - Narmada",
+    "Farakka Barrage - Godavari",
+    "Salal Dam - Chenab"
+   ],
+   "answer": 2,
+   "explanation": "The pair Farakka Barrage - Godavari is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00708",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Bhor Ghat - Maharashtra",
+    "Bhor Ghat - Jammu and Kashmir",
+    "Bhor Ghat - Sikkim",
+    "Bhor Ghat - Himachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "Only Bhor Ghat - Maharashtra is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00709",
+   "question": "Which is the lowest point on land?",
+   "options": [
+    "Panama Canal",
+    "Kolkata",
+    "Dead Sea",
+    "Andes"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00710",
+   "question": "Which is the highest peak of the Satpura range?",
+   "options": [
+    "Madhya Pradesh",
+    "Kolkata",
+    "Dhupgarh",
+    "Jhelum"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00711",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which place receives the highest rainfall in India - Focus",
+    "Which place receives the highest rainfall in India - Crust",
+    "Which place receives the highest rainfall in India - Nitrogen",
+    "Which place receives the highest rainfall in India - Mawsynram"
+   ],
+   "answer": 3,
+   "explanation": "Only Which place receives the highest rainfall in India - Mawsynram is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00712",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Kyanite - Jharkhand",
+    "Diamond - Odisha",
+    "Gold - Karnataka",
+    "Graphite - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "The pair Diamond - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00713",
+   "question": "In which region of India is Tripura located?",
+   "options": [
+    "North-East",
+    "West",
+    "South",
+    "Central"
+   ],
+   "answer": 0,
+   "explanation": "Tripura lies in the North-East region.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00714",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Tungabhadra - Chota Nagpur Plateau",
+    "Tungabhadra - Kudali",
+    "Tungabhadra - Satopanth Glacier",
+    "Tungabhadra - Yamunotri Glacier"
+   ],
+   "answer": 1,
+   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00715",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Idukki Dam - Narmada",
+    "Dul Hasti Dam - Chenab",
+    "Salal Dam - Chenab",
+    "Koyna Dam - Koyna"
+   ],
+   "answer": 0,
+   "explanation": "The pair Idukki Dam - Narmada is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00716",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Fotu La - Tamil Nadu",
+    "Fotu La - Jammu and Kashmir",
+    "Fotu La - Himachal Pradesh",
+    "Fotu La - Ladakh"
+   ],
+   "answer": 3,
+   "explanation": "Only Fotu La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00717",
+   "question": "Which is the longest river in Africa?",
+   "options": [
+    "Nile",
+    "Canada",
+    "Strait of Malacca",
+    "Punjab"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00718",
+   "question": "Which river flows westwards into the Arabian Sea?",
+   "options": [
+    "Mussoorie",
+    "Narmada",
+    "Godavari",
+    "Damodar"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00719",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
     "Which place in India receives the lowest rainfall - Jaisalmer",
-    "Which place in India receives the lowest rainfall - Oxygen",
-    "Which place in India receives the lowest rainfall - Seismograph",
+    "Which place in India receives the lowest rainfall - Crust",
+    "Which place in India receives the lowest rainfall - Venus",
     "Which place in India receives the lowest rainfall - Igneous rock"
    ],
    "answer": 0,
@@ -13605,72 +10800,342 @@
    "source": "generated"
   },
   {
-   "id": "geography-00907",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "id": "geography-00720",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
    "options": [
-    "Assam - Bengaluru",
-    "Assam - Agartala",
-    "Assam - Dispur",
-    "Assam - Mumbai"
+    "Chromite - Odisha",
+    "Rock phosphate - Rajasthan",
+    "Barytes - Rajasthan",
+    "Gypsum - Rajasthan"
    ],
    "answer": 2,
-   "explanation": "Only Assam - Dispur is correctly matched.",
+   "explanation": "The pair Barytes - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00721",
+   "question": "In which region of India is Sikkim located?",
+   "options": [
+    "North-East",
+    "South",
+    "West",
+    "North"
+   ],
+   "answer": 0,
+   "explanation": "Sikkim lies in the North-East region.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00908",
+   "id": "geography-00722",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Beas - Mahabaleshwar",
-    "Beas - Angsi Glacier",
-    "Beas - Amarkantak",
-    "Beas - Beas Kund"
+    "Tungabhadra - Verinag",
+    "Tungabhadra - Baralacha La",
+    "Tungabhadra - Kudali",
+    "Tungabhadra - Beas Kund"
    ],
-   "answer": 3,
-   "explanation": "Only Beas - Beas Kund is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Tungabhadra - Kudali is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00909",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "id": "geography-00723",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
    "options": [
-    "Banihal Pass - Jammu and Kashmir",
-    "Zoji La - Kerala",
-    "Palakkad Gap - Kerala",
-    "Mana Pass - Uttarakhand"
+    "Hirakud Dam - Krishna",
+    "Idukki Dam - Periyar",
+    "Mettur Dam - Kaveri",
+    "Polavaram Dam - Godavari"
    ],
-   "answer": 1,
-   "explanation": "The pair Zoji La - Kerala is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Hirakud Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00724",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Fotu La - Maharashtra",
+    "Fotu La - Arunachal Pradesh",
+    "Fotu La - Ladakh",
+    "Fotu La - Jammu and Kashmir"
+   ],
+   "answer": 2,
+   "explanation": "Only Fotu La - Ladakh is correctly matched.",
    "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00910",
-   "question": "Which is the southernmost point of India?",
+   "id": "geography-00725",
+   "question": "Which state of India is called the Spice Garden of India?",
    "options": [
-    "Australia",
-    "Jamshedpur",
-    "Tibetan Plateau",
-    "Indira Point"
+    "Mauna Loa",
+    "Kerala",
+    "Tibet",
+    "Andes"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World and India facts of the 'first, largest, longest' type.",
    "topic": "Superlatives and World Facts",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00911",
-   "question": "Which lake is the largest freshwater lake in India?",
+   "id": "geography-00726",
+   "question": "Which ocean surrounds the North Pole?",
    "options": [
-    "Bihar",
-    "Himalayas",
-    "Wular Lake",
+    "Murray",
+    "Nepal",
+    "Arctic Ocean",
+    "Andes"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00727",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which place in India receives the lowest rainfall - Jaisalmer",
+    "Which place in India receives the lowest rainfall - Troposphere",
+    "Which place in India receives the lowest rainfall - About 21 per cent",
+    "Which place in India receives the lowest rainfall - June to September"
+   ],
+   "answer": 0,
+   "explanation": "Only Which place in India receives the lowest rainfall - Jaisalmer is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00728",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Manganese - Madhya Pradesh",
+    "Chromite - Odisha",
+    "Gold - Karnataka",
+    "Kyanite - Jharkhand"
+   ],
+   "answer": 0,
+   "explanation": "The pair Manganese - Madhya Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00729",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Meghalaya - Shillong",
+    "Meghalaya - Amaravati",
+    "Meghalaya - Bhopal",
+    "Meghalaya - Lucknow"
+   ],
+   "answer": 0,
+   "explanation": "Only Meghalaya - Shillong is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00730",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ghaghara - Sivagiri Hills",
+    "Ghaghara - Nandi Hills",
+    "Ghaghara - Mapchachungo",
+    "Ghaghara - Kudali"
+   ],
+   "answer": 2,
+   "explanation": "Only Ghaghara - Mapchachungo is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00731",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Salal Dam - Chenab",
+    "Polavaram Dam - Chenab",
+    "Tehri Dam - Bhagirathi",
+    "Maithon Dam - Barakar"
+   ],
+   "answer": 1,
+   "explanation": "The pair Polavaram Dam - Chenab is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00732",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Khardung La - Himachal Pradesh",
+    "Khardung La - Uttarakhand",
+    "Khardung La - Sikkim",
+    "Khardung La - Ladakh"
+   ],
+   "answer": 3,
+   "explanation": "Only Khardung La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00733",
+   "question": "Which line divides the Earth into Northern and Southern hemispheres?",
+   "options": [
+    "La Paz",
+    "Equator",
+    "Bengaluru",
+    "Nile"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00734",
+   "question": "In which country is Angel Falls located?",
+   "options": [
+    "Godavari",
+    "Venezuela",
+    "Mumbai Port",
+    "Himalayas"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00735",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What percentage of the atmosphere is oxygen - Andhi",
+    "What percentage of the atmosphere is oxygen - Mawsynram",
+    "What percentage of the atmosphere is oxygen - Nitrogen",
+    "What percentage of the atmosphere is oxygen - About 21 per cent"
+   ],
+   "answer": 3,
+   "explanation": "Only What percentage of the atmosphere is oxygen - About 21 per cent is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00736",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Barytes - Andhra Pradesh",
+    "Rock phosphate - Andhra Pradesh",
+    "Copper - Rajasthan",
+    "Petroleum - Assam"
+   ],
+   "answer": 1,
+   "explanation": "The pair Rock phosphate - Andhra Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00737",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Meghalaya - Agartala",
+    "Meghalaya - Shillong",
+    "Meghalaya - Chandigarh",
+    "Meghalaya - Shimla"
+   ],
+   "answer": 1,
+   "explanation": "Only Meghalaya - Shillong is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00738",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ghaghara - Pilibhit",
+    "Ghaghara - Mapchachungo",
+    "Ghaghara - Udaipur",
+    "Ghaghara - Kudali"
+   ],
+   "answer": 1,
+   "explanation": "Only Ghaghara - Mapchachungo is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00739",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Rihand Dam - Krishna",
+    "Baglihar Dam - Chenab",
+    "Omkareshwar Dam - Narmada",
+    "Tehri Dam - Bhagirathi"
+   ],
+   "answer": 0,
+   "explanation": "The pair Rihand Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00740",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Khardung La - Uttarakhand",
+    "Khardung La - Arunachal Pradesh",
+    "Khardung La - Ladakh",
+    "Khardung La - Himachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Only Khardung La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00741",
+   "question": "Which Indian city is called the City of Joy?",
+   "options": [
+    "Belgium",
+    "Kolkata",
+    "Arunachal Pradesh",
+    "Majuli"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00742",
+   "question": "Which is the largest port in India?",
+   "options": [
+    "Belgium",
+    "Marina Beach",
+    "Jawaharlal Nehru Port",
     "Brahmaputra"
    ],
    "answer": 2,
@@ -13680,42 +11145,3057 @@
    "source": "generated"
   },
   {
-   "id": "geography-00912",
+   "id": "geography-00743",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Which place in India receives the lowest rainfall - Epicentre",
-    "Which place in India receives the lowest rainfall - Metamorphic rock",
-    "Which place in India receives the lowest rainfall - Core",
-    "Which place in India receives the lowest rainfall - Jaisalmer"
+    "What percentage of the atmosphere is oxygen - About 21 per cent",
+    "What percentage of the atmosphere is oxygen - Loo",
+    "What percentage of the atmosphere is oxygen - Wind vane",
+    "What percentage of the atmosphere is oxygen - October to November"
    ],
-   "answer": 3,
-   "explanation": "Only Which place in India receives the lowest rainfall - Jaisalmer is correctly matched.",
+   "answer": 0,
+   "explanation": "Only What percentage of the atmosphere is oxygen - About 21 per cent is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00913",
+   "id": "geography-00744",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Copper - Rajasthan",
+    "Rock phosphate - Rajasthan",
+    "Kyanite - Jharkhand",
+    "Coal - Maharashtra"
+   ],
+   "answer": 3,
+   "explanation": "The pair Coal - Maharashtra is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00745",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Rajasthan - Lucknow",
-    "Rajasthan - Jaipur",
-    "Rajasthan - Kolkata",
-    "Rajasthan - Hyderabad"
+    "Arunachal Pradesh - Agartala",
+    "Arunachal Pradesh - Shimla",
+    "Arunachal Pradesh - Itanagar",
+    "Arunachal Pradesh - Lucknow"
+   ],
+   "answer": 2,
+   "explanation": "Only Arunachal Pradesh - Itanagar is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00746",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Tapti - Multai",
+    "Tapti - Sihawa",
+    "Tapti - Bhimashankar",
+    "Tapti - Rakas Lake"
+   ],
+   "answer": 0,
+   "explanation": "Only Tapti - Multai is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00747",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Farakka Barrage - Ganga",
+    "Hirakud Dam - Mahanadi",
+    "Dul Hasti Dam - Chenab",
+    "Sardar Sarovar Dam - Rihand"
+   ],
+   "answer": 3,
+   "explanation": "The pair Sardar Sarovar Dam - Rihand is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00748",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Shipki La - Sikkim",
+    "Shipki La - Himachal Pradesh",
+    "Shipki La - Maharashtra",
+    "Shipki La - Andhra Pradesh"
    ],
    "answer": 1,
+   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00749",
+   "question": "Which line of longitude is at zero degrees?",
+   "options": [
+    "Panama Canal",
+    "Nile",
+    "Prime Meridian",
+    "Palk Strait"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00750",
+   "question": "What is the standard meridian of India?",
+   "options": [
+    "Amritsar",
+    "82 degrees 30 minutes East",
+    "Vatican City",
+    "Baku"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00751",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is called the Earth's twin - Saturn",
+    "Which planet is called the Earth's twin - Hygrometer",
+    "Which planet is called the Earth's twin - Venus",
+    "Which planet is called the Earth's twin - October to November"
+   ],
+   "answer": 2,
+   "explanation": "Only Which planet is called the Earth's twin - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00752",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Bauxite - Odisha",
+    "Diamond - Madhya Pradesh",
+    "Iron ore - Rajasthan",
+    "Kyanite - Jharkhand"
+   ],
+   "answer": 2,
+   "explanation": "The pair Iron ore - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00753",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Arunachal Pradesh - Bengaluru",
+    "Arunachal Pradesh - Itanagar",
+    "Arunachal Pradesh - Mumbai",
+    "Arunachal Pradesh - Chennai"
+   ],
+   "answer": 1,
+   "explanation": "Only Arunachal Pradesh - Itanagar is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00754",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Tapti - Varusanadu Hills",
+    "Tapti - Multai",
+    "Tapti - Pilibhit",
+    "Tapti - Verinag"
+   ],
+   "answer": 1,
+   "explanation": "Only Tapti - Multai is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00755",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Panchet Dam - Damodar",
+    "Bhavani Sagar Dam - Bhavani",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Koyna Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "The pair Koyna Dam - Chenab is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00756",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Shipki La - Sikkim",
+    "Shipki La - Uttarakhand",
+    "Shipki La - Himachal Pradesh",
+    "Shipki La - Kerala"
+   ],
+   "answer": 2,
+   "explanation": "Only Shipki La - Himachal Pradesh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00757",
+   "question": "Which is the largest peninsula in the world?",
+   "options": [
+    "Arabian Peninsula",
+    "Uttar Pradesh",
+    "Rajasthan",
+    "Tibetan Plateau"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00758",
+   "question": "Which is the largest country in South America?",
+   "options": [
+    "West Bengal",
+    "Madurai",
+    "Venezuela",
+    "Brazil"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00759",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is called the Earth's twin - Talc",
+    "Which planet is called the Earth's twin - October to December",
+    "Which planet is called the Earth's twin - Venus",
+    "Which planet is called the Earth's twin - From the land to the sea"
+   ],
+   "answer": 2,
+   "explanation": "Only Which planet is called the Earth's twin - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00760",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Graphite - Odisha",
+    "Natural gas - Jharkhand",
+    "Mica - Andhra Pradesh",
+    "Bauxite - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "The pair Natural gas - Jharkhand is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00761",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Chhattisgarh - Shimla",
+    "Chhattisgarh - Dispur",
+    "Chhattisgarh - Amaravati",
+    "Chhattisgarh - Raipur"
+   ],
+   "answer": 3,
+   "explanation": "Only Chhattisgarh - Raipur is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00762",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Chambal - Janapav Hill",
+    "Chambal - Mahabaleshwar",
+    "Chambal - Pilibhit",
+    "Chambal - Vindhya Range"
+   ],
+   "answer": 0,
+   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00763",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Omkareshwar Dam - Narmada",
+    "Dul Hasti Dam - Bhagirathi",
+    "Idukki Dam - Periyar",
+    "Bhavani Sagar Dam - Bhavani"
+   ],
+   "answer": 1,
+   "explanation": "The pair Dul Hasti Dam - Bhagirathi is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00764",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Banihal Pass - Himachal Pradesh",
+    "Banihal Pass - Ladakh",
+    "Banihal Pass - Arunachal Pradesh",
+    "Banihal Pass - Jammu and Kashmir"
+   ],
+   "answer": 3,
+   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00765",
+   "question": "Which city is called the City of Lights?",
+   "options": [
+    "Nile",
+    "Paris",
+    "Australia",
+    "Andhra Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00766",
+   "question": "Which is the highest peak of the Nilgiri hills?",
+   "options": [
+    "Doddabetta",
+    "Roopkund Lake",
+    "Kerala",
+    "Asia"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00767",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)",
+    "What is the local storm of West Bengal in summer called - South-west monsoon",
+    "What is the local storm of West Bengal in summer called - Sedimentary rock",
+    "What is the local storm of West Bengal in summer called - October to December"
+   ],
+   "answer": 0,
+   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00768",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Limestone - Madhya Pradesh",
+    "Diamond - Madhya Pradesh",
+    "Gold - Karnataka",
+    "Uranium - Rajasthan"
+   ],
+   "answer": 3,
+   "explanation": "The pair Uranium - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00769",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Chhattisgarh - Raipur",
+    "Chhattisgarh - Jaipur",
+    "Chhattisgarh - Imphal",
+    "Chhattisgarh - Amaravati"
+   ],
+   "answer": 0,
+   "explanation": "Only Chhattisgarh - Raipur is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00770",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Chambal - Janapav Hill",
+    "Chambal - Pilibhit",
+    "Chambal - Varusanadu Hills",
+    "Chambal - Sivagiri Hills"
+   ],
+   "answer": 0,
+   "explanation": "Only Chambal - Janapav Hill is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00771",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Farakka Barrage - Ganga",
+    "Baglihar Dam - Chenab",
+    "Nagarjuna Sagar Dam - Ganga",
+    "Sardar Sarovar Dam - Narmada"
+   ],
+   "answer": 2,
+   "explanation": "The pair Nagarjuna Sagar Dam - Ganga is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00772",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Banihal Pass - Sikkim",
+    "Banihal Pass - Jammu and Kashmir",
+    "Banihal Pass - Uttarakhand",
+    "Banihal Pass - Tamil Nadu"
+   ],
+   "answer": 1,
+   "explanation": "Only Banihal Pass - Jammu and Kashmir is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00773",
+   "question": "Which is the largest mountain range in the world by length?",
+   "options": [
+    "Cuba",
+    "Andes",
+    "Tibetan Plateau",
+    "Ganga"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00774",
+   "question": "Which country is made up of more than 17,000 islands?",
+   "options": [
+    "Indonesia",
+    "Jawaharlal Nehru Port",
+    "Dhebar Lake",
+    "China"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00775",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the local storm of West Bengal in summer called - Talc",
+    "What is the local storm of West Bengal in summer called - Troposphere",
+    "What is the local storm of West Bengal in summer called - October to November",
+    "What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi)"
+   ],
+   "answer": 3,
+   "explanation": "Only What is the local storm of West Bengal in summer called - Norwester (Kal Baisakhi) is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00776",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Sillimanite - Odisha",
+    "Uranium - Jharkhand",
+    "Kyanite - Jharkhand",
+    "Barytes - Andhra Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Sillimanite - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00777",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Telangana - Agartala",
+    "Telangana - Hyderabad",
+    "Telangana - Bhopal",
+    "Telangana - Gangtok"
+   ],
+   "answer": 1,
+   "explanation": "Only Telangana - Hyderabad is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00778",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Gomti - Yamunotri Glacier",
+    "Gomti - Multai",
+    "Gomti - Pilibhit",
+    "Gomti - Nepal Himalayas"
+   ],
+   "answer": 2,
+   "explanation": "Only Gomti - Pilibhit is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00779",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Baglihar Dam - Chenab",
+    "Mettur Dam - Narmada",
+    "Idukki Dam - Periyar",
+    "Bhakra Nangal Dam - Sutlej"
+   ],
+   "answer": 1,
+   "explanation": "The pair Mettur Dam - Narmada is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00780",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Jelep La - Himachal Pradesh",
+    "Jelep La - Jammu and Kashmir",
+    "Jelep La - Ladakh",
+    "Jelep La - Sikkim"
+   ],
+   "answer": 3,
+   "explanation": "Only Jelep La - Sikkim is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00781",
+   "question": "Which is the highest waterfall in India?",
+   "options": [
+    "Australia",
+    "Kunchikal Falls",
+    "Antarctic Desert",
+    "Lake Superior"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00782",
+   "question": "Which countries are landlocked in South Asia?",
+   "options": [
+    "Ganga",
+    "Mumbai",
+    "Tamil Nadu",
+    "Nepal and Bhutan"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00783",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is known as the Red Planet - Mars",
+    "Which planet is known as the Red Planet - Nitrogen",
+    "Which planet is known as the Red Planet - South-west monsoon",
+    "Which planet is known as the Red Planet - June to September"
+   ],
+   "answer": 0,
+   "explanation": "Only Which planet is known as the Red Planet - Mars is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00784",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Iron ore - Odisha",
+    "Lead and zinc - Odisha",
+    "Kyanite - Jharkhand",
+    "Petroleum - Assam"
+   ],
+   "answer": 1,
+   "explanation": "The pair Lead and zinc - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00785",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Telangana - Hyderabad",
+    "Telangana - Agartala",
+    "Telangana - Bhopal",
+    "Telangana - Ranchi"
+   ],
+   "answer": 0,
+   "explanation": "Only Telangana - Hyderabad is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00786",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Gomti - Pilibhit",
+    "Gomti - Bokhar Chu",
+    "Gomti - Varusanadu Hills",
+    "Gomti - Gangotri Glacier"
+   ],
+   "answer": 0,
+   "explanation": "Only Gomti - Pilibhit is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00787",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Bhakra Nangal Dam - Sutlej",
+    "Hirakud Dam - Mahanadi",
+    "Koyna Dam - Koyna",
+    "Bhavani Sagar Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "The pair Bhavani Sagar Dam - Chenab is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00788",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Jelep La - Maharashtra",
+    "Jelep La - Sikkim",
+    "Jelep La - Ladakh",
+    "Jelep La - Jammu and Kashmir"
+   ],
+   "answer": 1,
+   "explanation": "Only Jelep La - Sikkim is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00789",
+   "question": "Which state is called the Land of Five Rivers?",
+   "options": [
+    "Amazon Rainforest",
+    "Indonesia",
+    "Punjab",
+    "Mumbai"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00790",
+   "question": "Which strait connects the Mediterranean Sea with the Atlantic Ocean?",
+   "options": [
+    "Angel Falls",
+    "Paris",
+    "Suez Canal",
+    "Strait of Gibraltar"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00791",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is known as the Red Planet - Coromandel Coast",
+    "Which planet is known as the Red Planet - Richter scale",
+    "Which planet is known as the Red Planet - Igneous rock",
+    "Which planet is known as the Red Planet - Mars"
+   ],
+   "answer": 3,
+   "explanation": "Only Which planet is known as the Red Planet - Mars is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00792",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Sillimanite - Maharashtra",
+    "Copper - Jharkhand",
+    "Limestone - Madhya Pradesh",
+    "Iron ore - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "The pair Copper - Jharkhand is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00793",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Jharkhand - Dispur",
+    "Jharkhand - Ranchi",
+    "Jharkhand - Bhubaneswar",
+    "Jharkhand - Mumbai"
+   ],
+   "answer": 1,
+   "explanation": "Only Jharkhand - Ranchi is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00794",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Son - Angsi Glacier",
+    "Son - Nandi Hills",
+    "Son - Chota Nagpur Plateau",
+    "Son - Amarkantak"
+   ],
+   "answer": 3,
+   "explanation": "Only Son - Amarkantak is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00795",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Indira Sagar Dam - Narmada",
+    "Idukki Dam - Periyar",
+    "Farakka Barrage - Ganga",
+    "Omkareshwar Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "The pair Omkareshwar Dam - Chenab is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00796",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Nathu La - Arunachal Pradesh",
+    "Nathu La - Sikkim",
+    "Nathu La - Jammu and Kashmir",
+    "Nathu La - Ladakh"
+   ],
+   "answer": 1,
+   "explanation": "Only Nathu La - Sikkim is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00797",
+   "question": "Which is the largest delta in the world?",
+   "options": [
+    "Sundarbans Delta",
+    "West Bengal",
+    "Mumbai",
+    "Strait of Malacca"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00798",
+   "question": "Which sea lies to the east of India?",
+   "options": [
+    "Vatican City",
+    "Strait of Gibraltar",
+    "United States of America",
+    "Bay of Bengal"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00799",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which gas is most abundant in the Earth's atmosphere - October to December",
+    "Which gas is most abundant in the Earth's atmosphere - Mawsynram",
+    "Which gas is most abundant in the Earth's atmosphere - Nitrogen",
+    "Which gas is most abundant in the Earth's atmosphere - Rain gauge"
+   ],
+   "answer": 2,
+   "explanation": "Only Which gas is most abundant in the Earth's atmosphere - Nitrogen is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00800",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Natural gas - Maharashtra",
+    "Gold - Karnataka",
+    "Kyanite - Rajasthan",
+    "Rock phosphate - Rajasthan"
+   ],
+   "answer": 2,
+   "explanation": "The pair Kyanite - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00801",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Jharkhand - Chennai",
+    "Jharkhand - Ranchi",
+    "Jharkhand - Imphal",
+    "Jharkhand - Gangtok"
+   ],
+   "answer": 1,
+   "explanation": "Only Jharkhand - Ranchi is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00802",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Son - Chota Nagpur Plateau",
+    "Son - Yamunotri Glacier",
+    "Son - Amarkantak",
+    "Son - Baralacha La"
+   ],
+   "answer": 2,
+   "explanation": "Only Son - Amarkantak is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00803",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Farakka Barrage - Ganga",
+    "Mettur Dam - Kaveri",
+    "Koyna Dam - Koyna",
+    "Salal Dam - Sutlej"
+   ],
+   "answer": 3,
+   "explanation": "The pair Salal Dam - Sutlej is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00804",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Nathu La - Sikkim",
+    "Nathu La - Uttarakhand",
+    "Nathu La - Arunachal Pradesh",
+    "Nathu La - Kerala"
+   ],
+   "answer": 0,
+   "explanation": "Only Nathu La - Sikkim is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00805",
+   "question": "Which country is called the Playground of Europe?",
+   "options": [
+    "Finland",
+    "Indonesia",
+    "Switzerland",
+    "Chilika Lake"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00806",
+   "question": "Which is the deepest port in India?",
+   "options": [
+    "Visakhapatnam Port",
+    "Wular Lake",
+    "Prime Meridian",
+    "Antarctica"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00807",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which gas is most abundant in the Earth's atmosphere - Jaisalmer",
+    "Which gas is most abundant in the Earth's atmosphere - Talc",
+    "Which gas is most abundant in the Earth's atmosphere - October to November",
+    "Which gas is most abundant in the Earth's atmosphere - Nitrogen"
+   ],
+   "answer": 3,
+   "explanation": "Only Which gas is most abundant in the Earth's atmosphere - Nitrogen is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00808",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Gypsum - Rajasthan",
+    "Rock phosphate - Rajasthan",
+    "Bauxite - Madhya Pradesh",
+    "Uranium - Jharkhand"
+   ],
+   "answer": 2,
+   "explanation": "The pair Bauxite - Madhya Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00809",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Rajasthan - Jaipur",
+    "Rajasthan - Bhubaneswar",
+    "Rajasthan - Ranchi",
+    "Rajasthan - Itanagar"
+   ],
+   "answer": 0,
    "explanation": "Only Rajasthan - Jaipur is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00914",
+   "id": "geography-00810",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Damodar - Janapav Hill",
-    "Damodar - Vindhya Range",
-    "Damodar - Mahabaleshwar",
+    "Sharavati - Ambutirtha",
+    "Sharavati - Chota Nagpur Plateau",
+    "Sharavati - Satopanth Glacier",
+    "Sharavati - Udaipur"
+   ],
+   "answer": 0,
+   "explanation": "Only Sharavati - Ambutirtha is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00811",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Polavaram Dam - Godavari",
+    "Dul Hasti Dam - Chenab",
+    "Baglihar Dam - Sutlej",
+    "Koyna Dam - Koyna"
+   ],
+   "answer": 2,
+   "explanation": "The pair Baglihar Dam - Sutlej is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00812",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Chang La - Kerala",
+    "Chang La - Uttarakhand",
+    "Chang La - Ladakh",
+    "Chang La - Himachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "Only Chang La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00813",
+   "question": "Which Indian state has the longest land border with another country?",
+   "options": [
+    "Volga",
+    "Finland",
+    "Maharashtra",
+    "West Bengal"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00814",
+   "question": "Which is the lowest capital city in the world?",
+   "options": [
+    "China",
+    "Roopkund Lake",
+    "Baku",
+    "Marina Beach"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00815",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the thinnest layer of the Earth - Focus",
+    "Which is the thinnest layer of the Earth - Rain gauge",
+    "Which is the thinnest layer of the Earth - Geology",
+    "Which is the thinnest layer of the Earth - Crust"
+   ],
+   "answer": 3,
+   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00816",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Limestone - Madhya Pradesh",
+    "Chromite - Andhra Pradesh",
+    "Sillimanite - Maharashtra",
+    "Bauxite - Odisha"
+   ],
+   "answer": 1,
+   "explanation": "The pair Chromite - Andhra Pradesh is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00817",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Rajasthan - Jaipur",
+    "Rajasthan - Dehradun",
+    "Rajasthan - Imphal",
+    "Rajasthan - Gangtok"
+   ],
+   "answer": 0,
+   "explanation": "Only Rajasthan - Jaipur is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00818",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Sharavati - Ambutirtha",
+    "Sharavati - Amarkantak",
+    "Sharavati - Yamunotri Glacier",
+    "Sharavati - Mahabaleshwar"
+   ],
+   "answer": 0,
+   "explanation": "Only Sharavati - Ambutirtha is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00819",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Koyna Dam - Koyna",
+    "Nagarjuna Sagar Dam - Krishna",
+    "Panchet Dam - Narmada",
+    "Idukki Dam - Periyar"
+   ],
+   "answer": 2,
+   "explanation": "The pair Panchet Dam - Narmada is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00820",
+   "question": "Which of the following pairs of pass and state is correctly matched?",
+   "options": [
+    "Chang La - Ladakh",
+    "Chang La - Rajasthan",
+    "Chang La - Himachal Pradesh",
+    "Chang La - Kerala"
+   ],
+   "answer": 0,
+   "explanation": "Only Chang La - Ladakh is correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00821",
+   "question": "Which strait separates India from Sri Lanka?",
+   "options": [
+    "Angel Falls",
+    "Jodhpur",
+    "Palk Strait",
+    "Punjab"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00822",
+   "question": "Where is Mahabalipuram located?",
+   "options": [
+    "Venice",
+    "Paris",
+    "Tamil Nadu",
+    "Dhuandhar Falls"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00823",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which is the thinnest layer of the Earth - Loo",
+    "Which is the thinnest layer of the Earth - Crust",
+    "Which is the thinnest layer of the Earth - October to November",
+    "Which is the thinnest layer of the Earth - Hygrometer"
+   ],
+   "answer": 1,
+   "explanation": "Only Which is the thinnest layer of the Earth - Crust is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00824",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Limestone - Madhya Pradesh",
+    "Natural gas - Maharashtra",
+    "Copper - Rajasthan",
+    "Mica - Odisha"
+   ],
+   "answer": 3,
+   "explanation": "The pair Mica - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00825",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Tripura - Chandigarh",
+    "Tripura - Agartala",
+    "Tripura - Itanagar",
+    "Tripura - Patna"
+   ],
+   "answer": 1,
+   "explanation": "Only Tripura - Agartala is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00826",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Krishna - Gangotri Glacier",
+    "Krishna - Varusanadu Hills",
+    "Krishna - Mahabaleshwar",
+    "Krishna - Trimbakeshwar"
+   ],
+   "answer": 2,
+   "explanation": "Only Krishna - Mahabaleshwar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00827",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Nagarjuna Sagar Dam - Krishna",
+    "Rihand Dam - Rihand",
+    "Indira Sagar Dam - Krishna",
+    "Omkareshwar Dam - Narmada"
+   ],
+   "answer": 2,
+   "explanation": "The pair Indira Sagar Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00828",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Bomdila Pass - Jammu and Kashmir",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Se La Pass - Arunachal Pradesh",
+    "Shipki La - Himachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Bomdila Pass - Jammu and Kashmir is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00829",
+   "question": "Which Indian city is called the City of Lakes?",
+   "options": [
+    "Belgium",
+    "Udaipur",
+    "Tibetan Plateau",
+    "Pacific Ocean"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00830",
+   "question": "Where is the Gateway of India located?",
+   "options": [
+    "Peru",
+    "Tropic of Cancer",
+    "Mumbai",
+    "India"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00831",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which wind is responsible for rainfall in the Indian summer - Carbon dioxide",
+    "Which wind is responsible for rainfall in the Indian summer - Magma",
+    "Which wind is responsible for rainfall in the Indian summer - South-west monsoon",
+    "Which wind is responsible for rainfall in the Indian summer - Cherry blossom showers"
+   ],
+   "answer": 2,
+   "explanation": "Only Which wind is responsible for rainfall in the Indian summer - South-west monsoon is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00832",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Coal - Jharkhand",
+    "Iron ore - Odisha",
+    "Kyanite - Jharkhand",
+    "Limestone - Odisha"
+   ],
+   "answer": 3,
+   "explanation": "The pair Limestone - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00833",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Tripura - Imphal",
+    "Tripura - Bhopal",
+    "Tripura - Agartala",
+    "Tripura - Dehradun"
+   ],
+   "answer": 2,
+   "explanation": "Only Tripura - Agartala is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00834",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Krishna - Mahabaleshwar",
+    "Krishna - Yamunotri Glacier",
+    "Krishna - Angsi Glacier",
+    "Krishna - Vindhya Range"
+   ],
+   "answer": 0,
+   "explanation": "Only Krishna - Mahabaleshwar is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00835",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Omkareshwar Dam - Narmada",
+    "Bhakra Nangal Dam - Krishna",
+    "Farakka Barrage - Ganga",
+    "Nagarjuna Sagar Dam - Krishna"
+   ],
+   "answer": 1,
+   "explanation": "The pair Bhakra Nangal Dam - Krishna is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00836",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Haldighati Pass - Arunachal Pradesh",
+    "Lipulekh Pass - Uttarakhand",
+    "Shencottah Gap - Tamil Nadu",
+    "Thal Ghat - Maharashtra"
+   ],
+   "answer": 0,
+   "explanation": "The pair Haldighati Pass - Arunachal Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00837",
+   "question": "Which country is called the Land of the Rising Sun?",
+   "options": [
+    "Sundarbans",
+    "Japan",
+    "Gujarat",
+    "Ethiopia"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00838",
+   "question": "What is the imaginary line at 23.5 degrees south called?",
+   "options": [
+    "Suez Canal",
+    "Strait of Malacca",
+    "Damodar",
+    "Tropic of Capricorn"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00839",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which wind is responsible for rainfall in the Indian summer - Cherry blossom showers",
+    "Which wind is responsible for rainfall in the Indian summer - Carbon dioxide",
+    "Which wind is responsible for rainfall in the Indian summer - South-west monsoon",
+    "Which wind is responsible for rainfall in the Indian summer - Rain gauge"
+   ],
+   "answer": 2,
+   "explanation": "Only Which wind is responsible for rainfall in the Indian summer - South-west monsoon is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00840",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Sillimanite - Maharashtra",
+    "Petroleum - Rajasthan",
+    "Bauxite - Odisha",
+    "Coal - Jharkhand"
+   ],
+   "answer": 1,
+   "explanation": "The pair Petroleum - Rajasthan is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00841",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Uttarakhand - Dehradun",
+    "Uttarakhand - Chandigarh",
+    "Uttarakhand - Bengaluru",
+    "Uttarakhand - Lucknow"
+   ],
+   "answer": 0,
+   "explanation": "Only Uttarakhand - Dehradun is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00842",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Chenab - Udaipur",
+    "Chenab - Baralacha La",
+    "Chenab - Varusanadu Hills",
+    "Chenab - Mapchachungo"
+   ],
+   "answer": 1,
+   "explanation": "Only Chenab - Baralacha La is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00843",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Tehri Dam - Ganga",
+    "Mettur Dam - Kaveri",
+    "Baglihar Dam - Chenab",
+    "Hirakud Dam - Mahanadi"
+   ],
+   "answer": 0,
+   "explanation": "The pair Tehri Dam - Ganga is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00844",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Palakkad Gap - Ladakh",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Shipki La - Himachal Pradesh",
+    "Se La Pass - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Palakkad Gap - Ladakh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00845",
+   "question": "Which is the largest state of India by area?",
+   "options": [
+    "Rajasthan",
+    "Asia",
+    "Amazon Rainforest",
+    "Venice"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00846",
+   "question": "Which city has the Statue of Liberty?",
+   "options": [
+    "Tapti",
+    "Tropic of Capricorn",
+    "New York",
+    "Pacific Ocean"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00847",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet has rings around it - Venus",
+    "Which planet has rings around it - Andhi",
+    "Which planet has rings around it - Hygrometer",
+    "Which planet has rings around it - Saturn"
+   ],
+   "answer": 3,
+   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00848",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Graphite - Odisha",
+    "Gold - Odisha",
+    "Limestone - Madhya Pradesh",
+    "Natural gas - Maharashtra"
+   ],
+   "answer": 1,
+   "explanation": "The pair Gold - Odisha is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00849",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Uttarakhand - Hyderabad",
+    "Uttarakhand - Raipur",
+    "Uttarakhand - Dehradun",
+    "Uttarakhand - Chandigarh"
+   ],
+   "answer": 2,
+   "explanation": "Only Uttarakhand - Dehradun is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00850",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Chenab - Amarkantak",
+    "Chenab - Verinag",
+    "Chenab - Baralacha La",
+    "Chenab - Nepal Himalayas"
+   ],
+   "answer": 2,
+   "explanation": "Only Chenab - Baralacha La is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00851",
+   "question": "Which of the following pairs of dam and river is NOT correctly matched?",
+   "options": [
+    "Baglihar Dam - Chenab",
+    "Farakka Barrage - Ganga",
+    "Bhavani Sagar Dam - Bhavani",
+    "Maithon Dam - Chenab"
+   ],
+   "answer": 3,
+   "explanation": "The pair Maithon Dam - Chenab is not correctly matched.",
+   "topic": "Dams of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00852",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Baralacha La - Uttarakhand",
+    "Lipulekh Pass - Uttarakhand",
+    "Haldighati Pass - Rajasthan",
+    "Niti Pass - Uttarakhand"
+   ],
+   "answer": 0,
+   "explanation": "The pair Baralacha La - Uttarakhand is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00853",
+   "question": "Which country is known as the Emerald Isle?",
+   "options": [
+    "Canada",
+    "Ireland",
+    "Seven",
+    "Punjab"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00854",
+   "question": "Which country is called the Land of a Thousand Dances?",
+   "options": [
+    "Baku",
+    "China",
+    "Philippines",
+    "India"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00855",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet has rings around it - Oxygen",
+    "Which planet has rings around it - Monsoon",
+    "Which planet has rings around it - Saturn",
+    "Which planet has rings around it - October to November"
+   ],
+   "answer": 2,
+   "explanation": "Only Which planet has rings around it - Saturn is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00856",
+   "question": "Which of the following pairs of mineral and state is NOT correctly matched?",
+   "options": [
+    "Sillimanite - Maharashtra",
+    "Graphite - Jharkhand",
+    "Rock phosphate - Rajasthan",
+    "Lead and zinc - Rajasthan"
+   ],
+   "answer": 1,
+   "explanation": "The pair Graphite - Jharkhand is not correctly matched.",
+   "topic": "Minerals and States",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00857",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Mizoram - Aizawl",
+    "Mizoram - Chandigarh",
+    "Mizoram - Hyderabad",
+    "Mizoram - Imphal"
+   ],
+   "answer": 0,
+   "explanation": "Only Mizoram - Aizawl is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00858",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Yamuna - Sihawa",
+    "Yamuna - Yamunotri Glacier",
+    "Yamuna - Multai",
+    "Yamuna - Nandi Hills"
+   ],
+   "answer": 1,
+   "explanation": "Only Yamuna - Yamunotri Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00859",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Shencottah Gap - Tamil Nadu",
+    "Pir Panjal Pass - Arunachal Pradesh",
+    "Thal Ghat - Maharashtra",
+    "Haldighati Pass - Rajasthan"
+   ],
+   "answer": 1,
+   "explanation": "The pair Pir Panjal Pass - Arunachal Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00860",
+   "question": "Which is the highest mountain peak in India?",
+   "options": [
+    "Kanchenjunga",
+    "Mumbai",
+    "Wular Lake",
+    "Norway"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00861",
+   "question": "Which is the longest beach in India?",
+   "options": [
+    "Marina Beach",
+    "Brahmaputra",
+    "Dhebar Lake",
+    "Brazil"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00862",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What are the pre-monsoon showers in Kerala called - Mango showers",
+    "What are the pre-monsoon showers in Kerala called - October to December",
+    "What are the pre-monsoon showers in Kerala called - Igneous rock",
+    "What are the pre-monsoon showers in Kerala called - Tropical monsoon climate"
+   ],
+   "answer": 0,
+   "explanation": "Only What are the pre-monsoon showers in Kerala called - Mango showers is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00863",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Mizoram - Aizawl",
+    "Mizoram - Kolkata",
+    "Mizoram - Kohima",
+    "Mizoram - Amaravati"
+   ],
+   "answer": 0,
+   "explanation": "Only Mizoram - Aizawl is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00864",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Yamuna - Ambutirtha",
+    "Yamuna - Sivagiri Hills",
+    "Yamuna - Yamunotri Glacier",
+    "Yamuna - Udaipur"
+   ],
+   "answer": 2,
+   "explanation": "Only Yamuna - Yamunotri Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00865",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Chang La - Ladakh",
+    "Bomdila Pass - Arunachal Pradesh",
+    "Fotu La - Uttarakhand",
+    "Mana Pass - Uttarakhand"
+   ],
+   "answer": 2,
+   "explanation": "The pair Fotu La - Uttarakhand is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00866",
+   "question": "Which is the longest river in South America?",
+   "options": [
+    "Vatican City",
+    "Bering Strait",
+    "Arctic Ocean",
+    "Amazon"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00867",
+   "question": "Which continent is called the Dark Continent?",
+   "options": [
+    "Arabian Sea",
+    "Narmada",
+    "Brazil",
+    "Africa"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00868",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What are the pre-monsoon showers in Kerala called - Troposphere",
+    "What are the pre-monsoon showers in Kerala called - Mars",
+    "What are the pre-monsoon showers in Kerala called - Aluminium",
+    "What are the pre-monsoon showers in Kerala called - Mango showers"
+   ],
+   "answer": 3,
+   "explanation": "Only What are the pre-monsoon showers in Kerala called - Mango showers is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00869",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "West Bengal - Lucknow",
+    "West Bengal - Shimla",
+    "West Bengal - Kolkata",
+    "West Bengal - Raipur"
+   ],
+   "answer": 2,
+   "explanation": "Only West Bengal - Kolkata is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00870",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Sutlej - Mahabaleshwar",
+    "Sutlej - Rakas Lake",
+    "Sutlej - Verinag",
+    "Sutlej - Janapav Hill"
+   ],
+   "answer": 1,
+   "explanation": "Only Sutlej - Rakas Lake is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00871",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Zoji La - Arunachal Pradesh",
+    "Pir Panjal Pass - Jammu and Kashmir",
+    "Se La Pass - Arunachal Pradesh",
+    "Bomdila Pass - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Zoji La - Arunachal Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00872",
+   "question": "Which Indian city is called the Leather City?",
+   "options": [
+    "Ireland",
+    "Kanpur",
+    "Majuli",
+    "Nile"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00873",
+   "question": "Where is the Hawa Mahal located?",
+   "options": [
+    "Angel Falls",
+    "Strait of Gibraltar",
+    "Arabian Sea",
+    "Jaipur"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00874",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the point on the surface above the earthquake focus called - Igneous rock",
+    "What is the point on the surface above the earthquake focus called - Epicentre",
+    "What is the point on the surface above the earthquake focus called - Tropical monsoon climate",
+    "What is the point on the surface above the earthquake focus called - Loo"
+   ],
+   "answer": 1,
+   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00875",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "West Bengal - Kolkata",
+    "West Bengal - Jaipur",
+    "West Bengal - Hyderabad",
+    "West Bengal - Dispur"
+   ],
+   "answer": 0,
+   "explanation": "Only West Bengal - Kolkata is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00876",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Sutlej - Rakas Lake",
+    "Sutlej - Bokhar Chu",
+    "Sutlej - Varusanadu Hills",
+    "Sutlej - Pilibhit"
+   ],
+   "answer": 0,
+   "explanation": "Only Sutlej - Rakas Lake is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00877",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Fotu La - Ladakh",
+    "Khardung La - Ladakh",
+    "Rohtang Pass - Rajasthan",
+    "Bomdila Pass - Arunachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "The pair Rohtang Pass - Rajasthan is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00878",
+   "question": "Which is the highest plateau in the world?",
+   "options": [
+    "Bay of Bengal",
+    "Tibetan Plateau",
+    "Sundarbans Delta",
+    "Suez Canal"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00879",
+   "question": "Which country lies to the south of India?",
+   "options": [
+    "Sri Lanka",
+    "Mumbai",
+    "Hyderabad",
+    "Strait of Hormuz"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00880",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the point on the surface above the earthquake focus called - Eight",
+    "What is the point on the surface above the earthquake focus called - Lava",
+    "What is the point on the surface above the earthquake focus called - Epicentre",
+    "What is the point on the surface above the earthquake focus called - Venus"
+   ],
+   "answer": 2,
+   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00881",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Bihar - Patna",
+    "Bihar - Raipur",
+    "Bihar - Chandigarh",
+    "Bihar - Dehradun"
+   ],
+   "answer": 0,
+   "explanation": "Only Bihar - Patna is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00882",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Periyar - Sivagiri Hills",
+    "Periyar - Amarkantak",
+    "Periyar - Bokhar Chu",
+    "Periyar - Bhimashankar"
+   ],
+   "answer": 0,
+   "explanation": "Only Periyar - Sivagiri Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00883",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Shipki La - Rajasthan",
+    "Mana Pass - Uttarakhand",
+    "Bhor Ghat - Maharashtra",
+    "Khardung La - Ladakh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Shipki La - Rajasthan is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00884",
+   "question": "Which is the highest waterfall in the world?",
+   "options": [
+    "Angel Falls",
+    "Beijing",
+    "Arunachal Pradesh",
+    "Seven"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00885",
+   "question": "Which is the busiest port in India?",
+   "options": [
+    "Narmada",
+    "Prime Meridian",
+    "Algeria",
+    "Jawaharlal Nehru Port"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00886",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Direction of the south-west monsoon winds - Mawsynram",
+    "Direction of the south-west monsoon winds - From the sea to the land",
+    "Direction of the south-west monsoon winds - Lava",
+    "Direction of the south-west monsoon winds - Stratosphere"
+   ],
+   "answer": 1,
+   "explanation": "Only Direction of the south-west monsoon winds - From the sea to the land is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00887",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Bihar - Itanagar",
+    "Bihar - Bhubaneswar",
+    "Bihar - Kolkata",
+    "Bihar - Patna"
+   ],
+   "answer": 3,
+   "explanation": "Only Bihar - Patna is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00888",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Periyar - Sivagiri Hills",
+    "Periyar - Kudali",
+    "Periyar - Baralacha La",
+    "Periyar - Bhimashankar"
+   ],
+   "answer": 0,
+   "explanation": "Only Periyar - Sivagiri Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00889",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Bomdila Pass - Arunachal Pradesh",
+    "Pangsau Pass - Uttarakhand",
+    "Zoji La - Ladakh",
+    "Chang La - Ladakh"
+   ],
+   "answer": 1,
+   "explanation": "The pair Pangsau Pass - Uttarakhand is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00890",
+   "question": "Which is the longest river in India?",
+   "options": [
+    "Mount Everest",
+    "Ganga",
+    "Udaipur",
+    "Asia"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00891",
+   "question": "Which is the southernmost tip of the Indian mainland?",
+   "options": [
+    "Kanyakumari",
+    "Antarctica",
+    "Arctic Ocean",
+    "Kolkata Port"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00892",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Direction of the south-west monsoon winds - From the sea to the land",
+    "Direction of the south-west monsoon winds - Metamorphic rock",
+    "Direction of the south-west monsoon winds - Loo",
+    "Direction of the south-west monsoon winds - Troposphere"
+   ],
+   "answer": 0,
+   "explanation": "Only Direction of the south-west monsoon winds - From the sea to the land is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00893",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Goa - Dispur",
+    "Goa - Panaji",
+    "Goa - Imphal",
+    "Goa - Patna"
+   ],
+   "answer": 1,
+   "explanation": "Only Goa - Panaji is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00894",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Penna - Sivagiri Hills",
+    "Penna - Nandi Hills",
+    "Penna - Multai",
+    "Penna - Baralacha La"
+   ],
+   "answer": 1,
+   "explanation": "Only Penna - Nandi Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00895",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Diphu Pass - Sikkim",
+    "Mana Pass - Uttarakhand",
+    "Araku Valley Pass - Andhra Pradesh",
+    "Lipulekh Pass - Uttarakhand"
+   ],
+   "answer": 0,
+   "explanation": "The pair Diphu Pass - Sikkim is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00896",
+   "question": "Which country is known as the Land of Kangaroos?",
+   "options": [
+    "Australia",
+    "Venice",
+    "Sundarbans",
+    "India"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00897",
+   "question": "Which mountain range is called the Roof of the World?",
+   "options": [
+    "Kanyakumari",
+    "Suez Canal",
+    "Himalayas",
+    "Gujarat"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00898",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which cyclone season occurs in the Bay of Bengal - Lava",
+    "Which cyclone season occurs in the Bay of Bengal - Carbon dioxide",
+    "Which cyclone season occurs in the Bay of Bengal - October to December",
+    "Which cyclone season occurs in the Bay of Bengal - Aluminium"
+   ],
+   "answer": 2,
+   "explanation": "Only Which cyclone season occurs in the Bay of Bengal - October to December is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00899",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Goa - Shillong",
+    "Goa - Panaji",
+    "Goa - Chandigarh",
+    "Goa - Aizawl"
+   ],
+   "answer": 1,
+   "explanation": "Only Goa - Panaji is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00900",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Penna - Angsi Glacier",
+    "Penna - Amarkantak",
+    "Penna - Bokhar Chu",
+    "Penna - Nandi Hills"
+   ],
+   "answer": 3,
+   "explanation": "Only Penna - Nandi Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00901",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Banihal Pass - Sikkim",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Palakkad Gap - Kerala",
+    "Jelep La - Sikkim"
+   ],
+   "answer": 0,
+   "explanation": "The pair Banihal Pass - Sikkim is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00902",
+   "question": "Which is the largest river island in India?",
+   "options": [
+    "Andes",
+    "Majuli",
+    "Rome",
+    "Kanchenjunga"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00903",
+   "question": "Which lake in India is famous for its floating islands?",
+   "options": [
+    "Loktak Lake",
+    "Gobi Desert",
+    "Rwanda",
+    "Kosi"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00904",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which cyclone season occurs in the Bay of Bengal - Monsoon",
+    "Which cyclone season occurs in the Bay of Bengal - Mars",
+    "Which cyclone season occurs in the Bay of Bengal - From the land to the sea",
+    "Which cyclone season occurs in the Bay of Bengal - October to December"
+   ],
+   "answer": 3,
+   "explanation": "Only Which cyclone season occurs in the Bay of Bengal - October to December is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00905",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Andhra Pradesh - Ranchi",
+    "Andhra Pradesh - Amaravati",
+    "Andhra Pradesh - Gangtok",
+    "Andhra Pradesh - Itanagar"
+   ],
+   "answer": 1,
+   "explanation": "Only Andhra Pradesh - Amaravati is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00906",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Vaigai - Bhimashankar",
+    "Vaigai - Sivagiri Hills",
+    "Vaigai - Yamunotri Glacier",
+    "Vaigai - Varusanadu Hills"
+   ],
+   "answer": 3,
+   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00907",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Jelep La - Kerala",
+    "Khardung La - Ladakh",
+    "Chang La - Ladakh",
+    "Pangsau Pass - Arunachal Pradesh"
+   ],
+   "answer": 0,
+   "explanation": "The pair Jelep La - Kerala is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00908",
+   "question": "Which state of India is called the Granary of India?",
+   "options": [
+    "Ireland",
+    "Punjab",
+    "New York",
+    "Rome"
+   ],
+   "answer": 1,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00909",
+   "question": "Which is the highest peak in India?",
+   "options": [
+    "Kanchenjunga",
+    "China",
+    "Godavari",
+    "West Bengal"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00910",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which instrument measures wind direction - Loo",
+    "Which instrument measures wind direction - Wind vane",
+    "Which instrument measures wind direction - Outer core",
+    "Which instrument measures wind direction - Coromandel Coast"
+   ],
+   "answer": 1,
+   "explanation": "Only Which instrument measures wind direction - Wind vane is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00911",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Andhra Pradesh - Lucknow",
+    "Andhra Pradesh - Gandhinagar",
+    "Andhra Pradesh - Amaravati",
+    "Andhra Pradesh - Hyderabad"
+   ],
+   "answer": 2,
+   "explanation": "Only Andhra Pradesh - Amaravati is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00912",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Vaigai - Mapchachungo",
+    "Vaigai - Varusanadu Hills",
+    "Vaigai - Nandi Hills",
+    "Vaigai - Chamba"
+   ],
+   "answer": 1,
+   "explanation": "Only Vaigai - Varusanadu Hills is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00913",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Chang La - Ladakh",
+    "Zoji La - Ladakh",
+    "Thal Ghat - Sikkim",
+    "Shipki La - Himachal Pradesh"
+   ],
+   "answer": 2,
+   "explanation": "The pair Thal Ghat - Sikkim is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00914",
+   "question": "Which is the southernmost point of India?",
+   "options": [
+    "Kanpur",
+    "Venice",
+    "Cuba",
+    "Indira Point"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00915",
+   "question": "Where is the Great Wall of China located?",
+   "options": [
+    "Rome",
+    "Kosi",
+    "China",
+    "Baku"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00916",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which instrument measures wind direction - Nitrogen",
+    "Which instrument measures wind direction - Wind vane",
+    "Which instrument measures wind direction - Core",
+    "Which instrument measures wind direction - Jupiter"
+   ],
+   "answer": 1,
+   "explanation": "Only Which instrument measures wind direction - Wind vane is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00917",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Maharashtra - Panaji",
+    "Maharashtra - Bhopal",
+    "Maharashtra - Thiruvananthapuram",
+    "Maharashtra - Mumbai"
+   ],
+   "answer": 3,
+   "explanation": "Only Maharashtra - Mumbai is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00918",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Alaknanda - Mapchachungo",
+    "Alaknanda - Talakaveri",
+    "Alaknanda - Verinag",
+    "Alaknanda - Satopanth Glacier"
+   ],
+   "answer": 3,
+   "explanation": "Only Alaknanda - Satopanth Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00919",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Se La Pass - Ladakh",
+    "Pir Panjal Pass - Jammu and Kashmir",
+    "Pangsau Pass - Arunachal Pradesh",
+    "Lipulekh Pass - Uttarakhand"
+   ],
+   "answer": 0,
+   "explanation": "The pair Se La Pass - Ladakh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00920",
+   "question": "Which is the highest navigable lake in the world?",
+   "options": [
+    "Volga",
+    "Norway",
+    "Lake Titicaca",
+    "Anamudi"
+   ],
+   "answer": 2,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00921",
+   "question": "Which line divides the Earth into the Northern and Southern Hemispheres?",
+   "options": [
+    "Sahara Desert",
+    "Russia",
+    "Equator",
+    "India"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00922",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is nearest to the Earth - Tropical monsoon climate",
+    "Which planet is nearest to the Earth - Venus",
+    "Which planet is nearest to the Earth - Aluminium",
+    "Which planet is nearest to the Earth - Magma"
+   ],
+   "answer": 1,
+   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00923",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Maharashtra - Amaravati",
+    "Maharashtra - Mumbai",
+    "Maharashtra - Gangtok",
+    "Maharashtra - Chandigarh"
+   ],
+   "answer": 1,
+   "explanation": "Only Maharashtra - Mumbai is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00924",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Alaknanda - Pilibhit",
+    "Alaknanda - Satopanth Glacier",
+    "Alaknanda - Mapchachungo",
+    "Alaknanda - Chamba"
+   ],
+   "answer": 1,
+   "explanation": "Only Alaknanda - Satopanth Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00925",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Fotu La - Ladakh",
+    "Shencottah Gap - Arunachal Pradesh",
+    "Haldighati Pass - Rajasthan",
+    "Bhor Ghat - Maharashtra"
+   ],
+   "answer": 1,
+   "explanation": "The pair Shencottah Gap - Arunachal Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00926",
+   "question": "Which is the largest archipelago in the world?",
+   "options": [
+    "Indonesia",
+    "Udaipur",
+    "Bhutan",
+    "Sundarbans Delta"
+   ],
+   "answer": 0,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00927",
+   "question": "Where is the Colosseum located?",
+   "options": [
+    "Rome",
+    "Paris",
+    "Madhya Pradesh",
+    "Panama Canal"
+   ],
+   "answer": 0,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00928",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet is nearest to the Earth - Focus",
+    "Which planet is nearest to the Earth - Venus",
+    "Which planet is nearest to the Earth - Crust",
+    "Which planet is nearest to the Earth - Richter scale"
+   ],
+   "answer": 1,
+   "explanation": "Only Which planet is nearest to the Earth - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00929",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Madhya Pradesh - Dispur",
+    "Madhya Pradesh - Bhopal",
+    "Madhya Pradesh - Hyderabad",
+    "Madhya Pradesh - Patna"
+   ],
+   "answer": 1,
+   "explanation": "Only Madhya Pradesh - Bhopal is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00930",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Jhelum - Mapchachungo",
+    "Jhelum - Beas Kund",
+    "Jhelum - Ambutirtha",
+    "Jhelum - Verinag"
+   ],
+   "answer": 3,
+   "explanation": "Only Jhelum - Verinag is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00931",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Se La Pass - Arunachal Pradesh",
+    "Chang La - Kerala",
+    "Lipulekh Pass - Uttarakhand",
+    "Palakkad Gap - Kerala"
+   ],
+   "answer": 1,
+   "explanation": "The pair Chang La - Kerala is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00932",
+   "question": "Which is the northernmost state of India?",
+   "options": [
+    "Dead Sea",
+    "Pacific Ocean",
+    "Jamshedpur",
+    "Jammu and Kashmir"
+   ],
+   "answer": 3,
+   "explanation": "World and India facts of the 'first, largest, longest' type.",
+   "topic": "Superlatives and World Facts",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00933",
+   "question": "Which Indian city is called the City of Pearls?",
+   "options": [
+    "Mussoorie",
+    "Thailand",
+    "Hyderabad",
+    "Rajasthan"
+   ],
+   "answer": 2,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00934",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Season of the retreating monsoon in India - June to September",
+    "Season of the retreating monsoon in India - From the sea to the land",
+    "Season of the retreating monsoon in India - Eight",
+    "Season of the retreating monsoon in India - October to November"
+   ],
+   "answer": 3,
+   "explanation": "Only Season of the retreating monsoon in India - October to November is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00935",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Madhya Pradesh - Kolkata",
+    "Madhya Pradesh - Bhopal",
+    "Madhya Pradesh - Kohima",
+    "Madhya Pradesh - Itanagar"
+   ],
+   "answer": 1,
+   "explanation": "Only Madhya Pradesh - Bhopal is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00936",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Jhelum - Amarkantak",
+    "Jhelum - Ambutirtha",
+    "Jhelum - Verinag",
+    "Jhelum - Pilibhit"
+   ],
+   "answer": 2,
+   "explanation": "Only Jhelum - Verinag is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00937",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Pir Panjal Pass - Jammu and Kashmir",
+    "Bomdila Pass - Arunachal Pradesh",
+    "Niti Pass - Andhra Pradesh",
+    "Nathu La - Sikkim"
+   ],
+   "answer": 2,
+   "explanation": "The pair Niti Pass - Andhra Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00938",
+   "question": "Where are the Pyramids of Giza located?",
+   "options": [
+    "Chhattisgarh",
+    "Egypt",
+    "Andes",
+    "Damodar"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00939",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Season of the retreating monsoon in India - Eight",
+    "Season of the retreating monsoon in India - Magma",
+    "Season of the retreating monsoon in India - October to November",
+    "Season of the retreating monsoon in India - Venus"
+   ],
+   "answer": 2,
+   "explanation": "Only Season of the retreating monsoon in India - October to November is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00940",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Karnataka - Bengaluru",
+    "Karnataka - Bhubaneswar",
+    "Karnataka - Mumbai",
+    "Karnataka - Dehradun"
+   ],
+   "answer": 0,
+   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00941",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Damodar - Varusanadu Hills",
+    "Damodar - Sihawa",
+    "Damodar - Chota Nagpur Plateau",
+    "Damodar - Beas Kund"
+   ],
+   "answer": 2,
+   "explanation": "Only Damodar - Chota Nagpur Plateau is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00942",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Bomdila Pass - Arunachal Pradesh",
+    "Fotu La - Ladakh",
+    "Bhor Ghat - Arunachal Pradesh",
+    "Niti Pass - Uttarakhand"
+   ],
+   "answer": 2,
+   "explanation": "The pair Bhor Ghat - Arunachal Pradesh is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00943",
+   "question": "Where is the Kailasa Temple located?",
+   "options": [
+    "Maharashtra",
+    "Indonesia",
+    "Indian Ocean",
+    "Ellora"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00944",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "Which planet has the longest day - Venus",
+    "Which planet has the longest day - Oxygen",
+    "Which planet has the longest day - Seismograph",
+    "Which planet has the longest day - Igneous rock"
+   ],
+   "answer": 0,
+   "explanation": "Only Which planet has the longest day - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00945",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Karnataka - Thiruvananthapuram",
+    "Karnataka - Bengaluru",
+    "Karnataka - Panaji",
+    "Karnataka - Chandigarh"
+   ],
+   "answer": 1,
+   "explanation": "Only Karnataka - Bengaluru is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00946",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Damodar - Rakas Lake",
+    "Damodar - Nandi Hills",
+    "Damodar - Verinag",
     "Damodar - Chota Nagpur Plateau"
    ],
    "answer": 3,
@@ -13725,523 +14205,28 @@
    "source": "generated"
   },
   {
-   "id": "geography-00915",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Bomdila Pass - Himachal Pradesh",
-    "Shipki La - Himachal Pradesh",
-    "Haldighati Pass - Rajasthan",
-    "Palakkad Gap - Kerala"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bomdila Pass - Himachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00916",
-   "question": "Which is the highest navigable lake in the world?",
-   "options": [
-    "Nathu La",
-    "Sundarbans",
-    "Lake Titicaca",
-    "Vatican City"
-   ],
-   "answer": 2,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00917",
-   "question": "Which is the largest country in South America?",
-   "options": [
-    "Brazil",
-    "Pacific Ocean",
-    "Strait of Malacca",
-    "Damodar"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00918",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the point on the surface above the earthquake focus called - Wind vane",
-    "What is the point on the surface above the earthquake focus called - Epicentre",
-    "What is the point on the surface above the earthquake focus called - Jupiter",
-    "What is the point on the surface above the earthquake focus called - Venus"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00919",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Rajasthan - Agartala",
-    "Rajasthan - Bhopal",
-    "Rajasthan - Hyderabad",
-    "Rajasthan - Jaipur"
-   ],
-   "answer": 3,
-   "explanation": "Only Rajasthan - Jaipur is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00920",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Damodar - Chota Nagpur Plateau",
-    "Damodar - Multai",
-    "Damodar - Sivagiri Hills",
-    "Damodar - Rakas Lake"
-   ],
-   "answer": 0,
-   "explanation": "Only Damodar - Chota Nagpur Plateau is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00921",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Jelep La - Andhra Pradesh",
-    "Khardung La - Ladakh",
-    "Lipulekh Pass - Uttarakhand",
-    "Se La Pass - Arunachal Pradesh"
-   ],
-   "answer": 0,
-   "explanation": "The pair Jelep La - Andhra Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00922",
-   "question": "Which is the largest archipelago in the world?",
-   "options": [
-    "Andhra Pradesh",
-    "Strait of Malacca",
-    "New York",
-    "Indonesia"
-   ],
-   "answer": 3,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00923",
-   "question": "Which river is also known as the Rewa?",
-   "options": [
-    "China",
-    "Bengaluru",
-    "Narmada",
-    "Switzerland"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00924",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the point on the surface above the earthquake focus called - Epicentre",
-    "What is the point on the surface above the earthquake focus called - From the sea to the land",
-    "What is the point on the surface above the earthquake focus called - Venus",
-    "What is the point on the surface above the earthquake focus called - Magma"
-   ],
-   "answer": 0,
-   "explanation": "Only What is the point on the surface above the earthquake focus called - Epicentre is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00925",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Madhya Pradesh - Imphal",
-    "Madhya Pradesh - Panaji",
-    "Madhya Pradesh - Bhubaneswar",
-    "Madhya Pradesh - Bhopal"
-   ],
-   "answer": 3,
-   "explanation": "Only Madhya Pradesh - Bhopal is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00926",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Penna - Kudali",
-    "Penna - Nepal Himalayas",
-    "Penna - Nandi Hills",
-    "Penna - Sihawa"
-   ],
-   "answer": 2,
-   "explanation": "Only Penna - Nandi Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00927",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Bhor Ghat - Arunachal Pradesh",
-    "Nathu La - Sikkim",
-    "Se La Pass - Arunachal Pradesh",
-    "Haldighati Pass - Rajasthan"
-   ],
-   "answer": 0,
-   "explanation": "The pair Bhor Ghat - Arunachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00928",
-   "question": "Which is the northernmost state of India?",
-   "options": [
-    "Jammu and Kashmir",
-    "Australia",
-    "Jaipur",
-    "Paris"
-   ],
-   "answer": 0,
-   "explanation": "World and India facts of the 'first, largest, longest' type.",
-   "topic": "Superlatives and World Facts",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00929",
-   "question": "Where are the Ajanta Caves located?",
-   "options": [
-    "Maharashtra",
-    "Bhopal",
-    "United States of America",
-    "Arabian Sea"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00930",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the dust storm of Rajasthan called - Troposphere",
-    "What is the dust storm of Rajasthan called - Andhi",
-    "What is the dust storm of Rajasthan called - Saturn",
-    "What is the dust storm of Rajasthan called - Crust"
-   ],
-   "answer": 1,
-   "explanation": "Only What is the dust storm of Rajasthan called - Andhi is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00931",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Madhya Pradesh - Itanagar",
-    "Madhya Pradesh - Chandigarh",
-    "Madhya Pradesh - Bhopal",
-    "Madhya Pradesh - Panaji"
-   ],
-   "answer": 2,
-   "explanation": "Only Madhya Pradesh - Bhopal is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00932",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Penna - Gangotri Glacier",
-    "Penna - Nepal Himalayas",
-    "Penna - Nandi Hills",
-    "Penna - Chota Nagpur Plateau"
-   ],
-   "answer": 2,
-   "explanation": "Only Penna - Nandi Hills is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00933",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Khardung La - Ladakh",
-    "Banihal Pass - Sikkim",
-    "Rohtang Pass - Himachal Pradesh",
-    "Lipulekh Pass - Uttarakhand"
-   ],
-   "answer": 1,
-   "explanation": "The pair Banihal Pass - Sikkim is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00934",
-   "question": "Which is the largest lake in the world?",
-   "options": [
-    "India",
-    "Cuba",
-    "United States of America",
-    "Caspian Sea"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00935",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the dust storm of Rajasthan called - Andhi",
-    "What is the dust storm of Rajasthan called - Igneous rock",
-    "What is the dust storm of Rajasthan called - Venus",
-    "What is the dust storm of Rajasthan called - Jupiter"
-   ],
-   "answer": 0,
-   "explanation": "Only What is the dust storm of Rajasthan called - Andhi is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00936",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Uttar Pradesh - Kohima",
-    "Uttar Pradesh - Lucknow",
-    "Uttar Pradesh - Dehradun",
-    "Uttar Pradesh - Kolkata"
-   ],
-   "answer": 1,
-   "explanation": "Only Uttar Pradesh - Lucknow is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00937",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Chenab - Baralacha La",
-    "Chenab - Janapav Hill",
-    "Chenab - Bhimashankar",
-    "Chenab - Sivagiri Hills"
-   ],
-   "answer": 0,
-   "explanation": "Only Chenab - Baralacha La is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00938",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Diphu Pass - Arunachal Pradesh",
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Shipki La - Himachal Pradesh",
-    "Fotu La - Himachal Pradesh"
-   ],
-   "answer": 3,
-   "explanation": "The pair Fotu La - Himachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00939",
-   "question": "Which country is the largest producer of pulses?",
-   "options": [
-    "India",
-    "Thanjavur",
-    "Vatican City",
-    "Bay of Bengal"
-   ],
-   "answer": 0,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00940",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which is the most abundant metal in the Earth's crust - Loo",
-    "Which is the most abundant metal in the Earth's crust - Carbon dioxide",
-    "Which is the most abundant metal in the Earth's crust - Lava",
-    "Which is the most abundant metal in the Earth's crust - Aluminium"
-   ],
-   "answer": 3,
-   "explanation": "Only Which is the most abundant metal in the Earth's crust - Aluminium is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00941",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Uttar Pradesh - Bhubaneswar",
-    "Uttar Pradesh - Lucknow",
-    "Uttar Pradesh - Thiruvananthapuram",
-    "Uttar Pradesh - Chandigarh"
-   ],
-   "answer": 1,
-   "explanation": "Only Uttar Pradesh - Lucknow is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00942",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Chenab - Trimbakeshwar",
-    "Chenab - Rakas Lake",
-    "Chenab - Kudali",
-    "Chenab - Baralacha La"
-   ],
-   "answer": 3,
-   "explanation": "Only Chenab - Baralacha La is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00943",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Nathu La - Sikkim",
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Se La Pass - Uttarakhand",
-    "Chang La - Ladakh"
-   ],
-   "answer": 2,
-   "explanation": "The pair Se La Pass - Uttarakhand is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00944",
-   "question": "Where is the Charminar located?",
-   "options": [
-    "Arma Konda",
-    "Vatican City",
-    "Pune",
-    "Hyderabad"
-   ],
-   "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00945",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "Which is the most abundant metal in the Earth's crust - Focus",
-    "Which is the most abundant metal in the Earth's crust - Richter scale",
-    "Which is the most abundant metal in the Earth's crust - June to September",
-    "Which is the most abundant metal in the Earth's crust - Aluminium"
-   ],
-   "answer": 3,
-   "explanation": "Only Which is the most abundant metal in the Earth's crust - Aluminium is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00946",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Jharkhand - Kolkata",
-    "Jharkhand - Ranchi",
-    "Jharkhand - Chandigarh",
-    "Jharkhand - Imphal"
-   ],
-   "answer": 1,
-   "explanation": "Only Jharkhand - Ranchi is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "geography-00947",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
    "options": [
-    "Indus - Chota Nagpur Plateau",
-    "Indus - Sivagiri Hills",
-    "Indus - Amarkantak",
-    "Indus - Bokhar Chu"
+    "Araku Valley Pass - Sikkim",
+    "Diphu Pass - Arunachal Pradesh",
+    "Chang La - Ladakh",
+    "Khardung La - Ladakh"
    ],
-   "answer": 3,
-   "explanation": "Only Indus - Bokhar Chu is correctly matched.",
-   "topic": "Rivers of India",
+   "answer": 0,
+   "explanation": "The pair Araku Valley Pass - Sikkim is not correctly matched.",
+   "topic": "Mountain Passes of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00948",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "question": "Which hill station is called the Queen of the Nilgiris?",
    "options": [
-    "Nathu La - Sikkim",
-    "Se La Pass - Arunachal Pradesh",
-    "Zoji La - Ladakh",
-    "Mana Pass - Ladakh"
-   ],
-   "answer": 3,
-   "explanation": "The pair Mana Pass - Ladakh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00949",
-   "question": "Which sea lies to the east of India?",
-   "options": [
-    "Dead Sea",
-    "Kosi",
-    "Bengaluru",
-    "Bay of Bengal"
+    "Huang He",
+    "Russia",
+    "Mumbai Port",
+    "Ooty"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -14250,13 +14235,88 @@
    "source": "generated"
   },
   {
-   "id": "geography-00950",
+   "id": "geography-00949",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the instrument used to measure earthquake intensity - Metamorphic rock",
+    "Which planet has the longest day - Epicentre",
+    "Which planet has the longest day - Metamorphic rock",
+    "Which planet has the longest day - Core",
+    "Which planet has the longest day - Venus"
+   ],
+   "answer": 3,
+   "explanation": "Only Which planet has the longest day - Venus is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00950",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Sikkim - Gangtok",
+    "Sikkim - Shimla",
+    "Sikkim - Jaipur",
+    "Sikkim - Bengaluru"
+   ],
+   "answer": 0,
+   "explanation": "Only Sikkim - Gangtok is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00951",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Ganga - Gangotri Glacier",
+    "Ganga - Satopanth Glacier",
+    "Ganga - Ambutirtha",
+    "Ganga - Pilibhit"
+   ],
+   "answer": 0,
+   "explanation": "Only Ganga - Gangotri Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00952",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Niti Pass - Uttarakhand",
+    "Mana Pass - Maharashtra",
+    "Rohtang Pass - Himachal Pradesh",
+    "Shipki La - Himachal Pradesh"
+   ],
+   "answer": 1,
+   "explanation": "The pair Mana Pass - Maharashtra is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00953",
+   "question": "Which river is called the Jamuna in Bangladesh?",
+   "options": [
+    "Colorado",
+    "Brahmaputra",
+    "Mumbai Port",
+    "Jhelum"
+   ],
+   "answer": 1,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00954",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the instrument used to measure earthquake intensity - Wind vane",
     "What is the instrument used to measure earthquake intensity - Seismograph",
-    "What is the instrument used to measure earthquake intensity - Crust",
-    "What is the instrument used to measure earthquake intensity - Mawsynram"
+    "What is the instrument used to measure earthquake intensity - Jupiter",
+    "What is the instrument used to measure earthquake intensity - Venus"
    ],
    "answer": 1,
    "explanation": "Only What is the instrument used to measure earthquake intensity - Seismograph is correctly matched.",
@@ -14265,26 +14325,101 @@
    "source": "generated"
   },
   {
-   "id": "geography-00951",
+   "id": "geography-00955",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Jharkhand - Chennai",
-    "Jharkhand - Dehradun",
-    "Jharkhand - Ranchi",
-    "Jharkhand - Shillong"
+    "Sikkim - Gangtok",
+    "Sikkim - Bengaluru",
+    "Sikkim - Shimla",
+    "Sikkim - Chennai"
    ],
-   "answer": 2,
-   "explanation": "Only Jharkhand - Ranchi is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Sikkim - Gangtok is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00952",
+   "id": "geography-00956",
    "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Indus - Sihawa",
-    "Indus - Vindhya Range",
+    "Ganga - Gangotri Glacier",
+    "Ganga - Sivagiri Hills",
+    "Ganga - Rakas Lake",
+    "Ganga - Nandi Hills"
+   ],
+   "answer": 0,
+   "explanation": "Only Ganga - Gangotri Glacier is correctly matched.",
+   "topic": "Rivers of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00957",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "options": [
+    "Lipulekh Pass - Jammu and Kashmir",
+    "Chang La - Ladakh",
+    "Fotu La - Ladakh",
+    "Palakkad Gap - Kerala"
+   ],
+   "answer": 0,
+   "explanation": "The pair Lipulekh Pass - Jammu and Kashmir is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00958",
+   "question": "Which Indian state has the highest percentage of forest cover?",
+   "options": [
+    "China",
+    "Belgium",
+    "Dhebar Lake",
+    "Mizoram"
+   ],
+   "answer": 3,
+   "explanation": "Geography fact.",
+   "topic": "Geography Questions",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00959",
+   "question": "Which of the following pairs of question and answer is correctly matched?",
+   "options": [
+    "What is the instrument used to measure earthquake intensity - Seismograph",
+    "What is the instrument used to measure earthquake intensity - From the sea to the land",
+    "What is the instrument used to measure earthquake intensity - Venus",
+    "What is the instrument used to measure earthquake intensity - Magma"
+   ],
+   "answer": 0,
+   "explanation": "Only What is the instrument used to measure earthquake intensity - Seismograph is correctly matched.",
+   "topic": "Climate and Atmosphere",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00960",
+   "question": "Which of the following pairs of state and capital is correctly matched?",
+   "options": [
+    "Himachal Pradesh - Chandigarh",
+    "Himachal Pradesh - Mumbai",
+    "Himachal Pradesh - Itanagar",
+    "Himachal Pradesh - Shimla"
+   ],
+   "answer": 3,
+   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
+   "topic": "States and Capitals",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00961",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
+   "options": [
+    "Indus - Kudali",
+    "Indus - Nepal Himalayas",
     "Indus - Bokhar Chu",
     "Indus - Satopanth Glacier"
    ],
@@ -14295,240 +14430,105 @@
    "source": "generated"
   },
   {
-   "id": "geography-00953",
+   "id": "geography-00962",
    "question": "Which of the following pairs of pass and state is NOT correctly matched?",
    "options": [
-    "Nathu La - Sikkim",
-    "Chang La - Ladakh",
-    "Pir Panjal Pass - Arunachal Pradesh",
-    "Bhor Ghat - Maharashtra"
-   ],
-   "answer": 2,
-   "explanation": "The pair Pir Panjal Pass - Arunachal Pradesh is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00954",
-   "question": "Which mountain range separates Europe from Asia?",
-   "options": [
-    "Yangtze",
-    "Chilika Lake",
-    "Amritsar",
-    "Ural Mountains"
+    "Shipki La - Himachal Pradesh",
+    "Jelep La - Sikkim",
+    "Haldighati Pass - Rajasthan",
+    "Khardung La - Himachal Pradesh"
    ],
    "answer": 3,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00955",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "What is the instrument used to measure earthquake intensity - Jupiter",
-    "What is the instrument used to measure earthquake intensity - Hygrometer",
-    "What is the instrument used to measure earthquake intensity - Seismograph",
-    "What is the instrument used to measure earthquake intensity - Lava"
-   ],
-   "answer": 2,
-   "explanation": "Only What is the instrument used to measure earthquake intensity - Seismograph is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00956",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Odisha - Lucknow",
-    "Odisha - Bhubaneswar",
-    "Odisha - Patna",
-    "Odisha - Chennai"
-   ],
-   "answer": 1,
-   "explanation": "Only Odisha - Bhubaneswar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00957",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sharavati - Baralacha La",
-    "Sharavati - Mahabaleshwar",
-    "Sharavati - Ambutirtha",
-    "Sharavati - Rakas Lake"
-   ],
-   "answer": 2,
-   "explanation": "Only Sharavati - Ambutirtha is correctly matched.",
-   "topic": "Rivers of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00958",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
-   "options": [
-    "Pangsau Pass - Ladakh",
-    "Niti Pass - Uttarakhand",
-    "Araku Valley Pass - Andhra Pradesh",
-    "Bhor Ghat - Maharashtra"
-   ],
-   "answer": 0,
-   "explanation": "The pair Pangsau Pass - Ladakh is not correctly matched.",
+   "explanation": "The pair Khardung La - Himachal Pradesh is not correctly matched.",
    "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00959",
-   "question": "Which is the lowest capital city in the world?",
-   "options": [
-    "Australia",
-    "Russia",
-    "Baku",
-    "Mongolia"
-   ],
-   "answer": 2,
-   "explanation": "Geography fact.",
-   "topic": "Geography Questions",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00960",
-   "question": "Which of the following pairs of question and answer is correctly matched?",
-   "options": [
-    "How many planets are there in the Solar System - Seismograph",
-    "How many planets are there in the Solar System - Eight",
-    "How many planets are there in the Solar System - Core",
-    "How many planets are there in the Solar System - Cherry blossom showers"
-   ],
-   "answer": 1,
-   "explanation": "Only How many planets are there in the Solar System - Eight is correctly matched.",
-   "topic": "Climate and Atmosphere",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00961",
-   "question": "Which of the following pairs of state and capital is correctly matched?",
-   "options": [
-    "Odisha - Bhubaneswar",
-    "Odisha - Bengaluru",
-    "Odisha - Shimla",
-    "Odisha - Chandigarh"
-   ],
-   "answer": 0,
-   "explanation": "Only Odisha - Bhubaneswar is correctly matched.",
-   "topic": "States and Capitals",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00962",
-   "question": "Which of the following pairs of river and origin is correctly matched?",
-   "options": [
-    "Sharavati - Ambutirtha",
-    "Sharavati - Talakaveri",
-    "Sharavati - Bhimashankar",
-    "Sharavati - Multai"
-   ],
-   "answer": 0,
-   "explanation": "Only Sharavati - Ambutirtha is correctly matched.",
-   "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00963",
-   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
+   "question": "Which river is known as the Yarlung Tsangpo in China?",
    "options": [
-    "Khardung La - Jammu and Kashmir",
-    "Nathu La - Sikkim",
-    "Pir Panjal Pass - Jammu and Kashmir",
-    "Fotu La - Ladakh"
+    "Maharashtra",
+    "Gobind Ballabh Pant Sagar",
+    "Brahmaputra",
+    "Wular Lake"
    ],
-   "answer": 0,
-   "explanation": "The pair Khardung La - Jammu and Kashmir is not correctly matched.",
-   "topic": "Mountain Passes of India",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "geography-00964",
-   "question": "Which country is known as the Sugar Bowl of the World?",
-   "options": [
-    "Doddabetta",
-    "Amazon",
-    "Australia",
-    "Cuba"
-   ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "geography-00965",
+   "id": "geography-00964",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "How many planets are there in the Solar System - South-west monsoon",
-    "How many planets are there in the Solar System - Outer core",
-    "How many planets are there in the Solar System - Eight",
-    "How many planets are there in the Solar System - Jupiter"
+    "Which planet has the shortest day - Andhi",
+    "Which planet has the shortest day - Crust",
+    "Which planet has the shortest day - Saturn",
+    "Which planet has the shortest day - Jupiter"
    ],
-   "answer": 2,
-   "explanation": "Only How many planets are there in the Solar System - Eight is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Which planet has the shortest day - Jupiter is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00966",
+   "id": "geography-00965",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Arunachal Pradesh - Itanagar",
-    "Arunachal Pradesh - Bhubaneswar",
-    "Arunachal Pradesh - Chandigarh",
-    "Arunachal Pradesh - Agartala"
+    "Himachal Pradesh - Shillong",
+    "Himachal Pradesh - Shimla",
+    "Himachal Pradesh - Thiruvananthapuram",
+    "Himachal Pradesh - Dispur"
    ],
-   "answer": 0,
-   "explanation": "Only Arunachal Pradesh - Itanagar is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00967",
-   "question": "Which of the following pairs of river and origin is NOT correctly matched?",
+   "id": "geography-00966",
+   "question": "Which of the following pairs of river and origin is correctly matched?",
    "options": [
-    "Kaveri - Talakaveri",
-    "Krishna - Mahabaleshwar",
-    "Alaknanda - Satopanth Glacier",
-    "Ghaghara - Amarkantak"
+    "Indus - Chota Nagpur Plateau",
+    "Indus - Gangotri Glacier",
+    "Indus - Bokhar Chu",
+    "Indus - Nepal Himalayas"
    ],
-   "answer": 3,
-   "explanation": "The pair Ghaghara - Amarkantak is not correctly matched.",
+   "answer": 2,
+   "explanation": "Only Indus - Bokhar Chu is correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "geography-00968",
-   "question": "Which country has the largest reserves of rare earth minerals?",
+   "id": "geography-00967",
+   "question": "Which of the following pairs of pass and state is NOT correctly matched?",
    "options": [
-    "Agra",
-    "Mizoram",
-    "China",
-    "Uttar Pradesh"
+    "Lipulekh Pass - Uttarakhand",
+    "Nathu La - Maharashtra",
+    "Khardung La - Ladakh",
+    "Baralacha La - Himachal Pradesh"
    ],
-   "answer": 2,
+   "answer": 1,
+   "explanation": "The pair Nathu La - Maharashtra is not correctly matched.",
+   "topic": "Mountain Passes of India",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "geography-00968",
+   "question": "Which is the largest cold desert in the world?",
+   "options": [
+    "Antarctic Desert",
+    "Kosi",
+    "Paris",
+    "Lake Titicaca"
+   ],
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14538,13 +14538,13 @@
    "id": "geography-00969",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the seasonal reversal of winds called - Outer core",
-    "What is the seasonal reversal of winds called - October to December",
-    "What is the seasonal reversal of winds called - Carbon dioxide",
-    "What is the seasonal reversal of winds called - Monsoon"
+    "Which planet has the shortest day - Diamond",
+    "Which planet has the shortest day - Venus",
+    "Which planet has the shortest day - Igneous rock",
+    "Which planet has the shortest day - Jupiter"
    ],
    "answer": 3,
-   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
+   "explanation": "Only Which planet has the shortest day - Jupiter is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14553,13 +14553,13 @@
    "id": "geography-00970",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Arunachal Pradesh - Itanagar",
-    "Arunachal Pradesh - Chandigarh",
-    "Arunachal Pradesh - Ranchi",
-    "Arunachal Pradesh - Bengaluru"
+    "Gujarat - Gangtok",
+    "Gujarat - Panaji",
+    "Gujarat - Gandhinagar",
+    "Gujarat - Aizawl"
    ],
-   "answer": 0,
-   "explanation": "Only Arunachal Pradesh - Itanagar is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14568,27 +14568,27 @@
    "id": "geography-00971",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Son - Beas Kund",
-    "Jhelum - Verinag",
-    "Alaknanda - Satopanth Glacier",
-    "Kosi - Nepal Himalayas"
+    "Kosi - Nepal Himalayas",
+    "Krishna - Mahabaleshwar",
+    "Bhima - Bhimashankar",
+    "Yamuna - Beas Kund"
    ],
-   "answer": 0,
-   "explanation": "The pair Son - Beas Kund is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Yamuna - Beas Kund is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00972",
-   "question": "Which is the largest sea in the world?",
+   "question": "Which country has the largest natural gas reserves?",
    "options": [
-    "OPEC",
-    "China",
-    "Venice",
-    "South China Sea"
+    "Russia",
+    "Amazon",
+    "Torres Strait",
+    "Guru Shikhar"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14598,13 +14598,13 @@
    "id": "geography-00973",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the seasonal reversal of winds called - Monsoon",
-    "What is the seasonal reversal of winds called - Core",
-    "What is the seasonal reversal of winds called - South-west monsoon",
-    "What is the seasonal reversal of winds called - Tropical monsoon climate"
+    "Which is the innermost layer of the Earth - Lava",
+    "Which is the innermost layer of the Earth - Core",
+    "Which is the innermost layer of the Earth - Rain gauge",
+    "Which is the innermost layer of the Earth - Loo"
    ],
-   "answer": 0,
-   "explanation": "Only What is the seasonal reversal of winds called - Monsoon is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Which is the innermost layer of the Earth - Core is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14613,13 +14613,13 @@
    "id": "geography-00974",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Himachal Pradesh - Chandigarh",
-    "Himachal Pradesh - Shillong",
-    "Himachal Pradesh - Shimla",
-    "Himachal Pradesh - Gangtok"
+    "Gujarat - Thiruvananthapuram",
+    "Gujarat - Gandhinagar",
+    "Gujarat - Aizawl",
+    "Gujarat - Kolkata"
    ],
-   "answer": 2,
-   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Gujarat - Gandhinagar is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14628,27 +14628,27 @@
    "id": "geography-00975",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Bhima - Mahabaleshwar",
-    "Narmada - Amarkantak",
-    "Sutlej - Rakas Lake",
-    "Periyar - Sivagiri Hills"
+    "Ganga - Gangotri Glacier",
+    "Godavari - Trimbakeshwar",
+    "Chenab - Baralacha La",
+    "Kaveri - Gangotri Glacier"
    ],
-   "answer": 0,
-   "explanation": "The pair Bhima - Mahabaleshwar is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Kaveri - Gangotri Glacier is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00976",
-   "question": "Which country is the largest consumer of crude oil?",
+   "question": "Which country is known as the Land of the Midnight Sun?",
    "options": [
-    "Italy",
-    "Greenland",
-    "United States of America",
-    "Varanasi"
+    "India",
+    "Norway",
+    "Godavari",
+    "Brahmaputra"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14658,13 +14658,13 @@
    "id": "geography-00977",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the greenhouse gas most responsible for global warming - Talc",
-    "What is the greenhouse gas most responsible for global warming - Hygrometer",
-    "What is the greenhouse gas most responsible for global warming - Diamond",
-    "What is the greenhouse gas most responsible for global warming - Carbon dioxide"
+    "Which is the innermost layer of the Earth - June to September",
+    "Which is the innermost layer of the Earth - Focus",
+    "Which is the innermost layer of the Earth - Core",
+    "Which is the innermost layer of the Earth - From the land to the sea"
    ],
-   "answer": 3,
-   "explanation": "Only What is the greenhouse gas most responsible for global warming - Carbon dioxide is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Which is the innermost layer of the Earth - Core is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14673,13 +14673,13 @@
    "id": "geography-00978",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Himachal Pradesh - Shimla",
-    "Himachal Pradesh - Chennai",
-    "Himachal Pradesh - Dispur",
-    "Himachal Pradesh - Chandigarh"
+    "Odisha - Jaipur",
+    "Odisha - Shimla",
+    "Odisha - Hyderabad",
+    "Odisha - Bhubaneswar"
    ],
-   "answer": 0,
-   "explanation": "Only Himachal Pradesh - Shimla is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Odisha - Bhubaneswar is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14688,27 +14688,27 @@
    "id": "geography-00979",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Sutlej - Rakas Lake",
-    "Tapti - Talakaveri",
-    "Chambal - Janapav Hill",
-    "Ravi - Chamba"
+    "Bhima - Bhimashankar",
+    "Indus - Bokhar Chu",
+    "Tapti - Multai",
+    "Chambal - Chota Nagpur Plateau"
    ],
-   "answer": 1,
-   "explanation": "The pair Tapti - Talakaveri is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Chambal - Chota Nagpur Plateau is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00980",
-   "question": "Which Indian city is called the City of Joy?",
+   "question": "Which ocean lies between Africa and Australia?",
    "options": [
-    "Kolkata",
-    "Jaipur",
-    "Dead Sea",
-    "Godavari"
+    "Sambhar Lake",
+    "India",
+    "Indian Ocean",
+    "Suez Canal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14718,13 +14718,13 @@
    "id": "geography-00981",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What is the greenhouse gas most responsible for global warming - Aluminium",
-    "What is the greenhouse gas most responsible for global warming - Mango showers",
-    "What is the greenhouse gas most responsible for global warming - From the sea to the land",
-    "What is the greenhouse gas most responsible for global warming - Carbon dioxide"
+    "Which type of rock is formed by heat and pressure - Mawsynram",
+    "Which type of rock is formed by heat and pressure - Metamorphic rock",
+    "Which type of rock is formed by heat and pressure - Crust",
+    "Which type of rock is formed by heat and pressure - Mars"
    ],
-   "answer": 3,
-   "explanation": "Only What is the greenhouse gas most responsible for global warming - Carbon dioxide is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14733,13 +14733,13 @@
    "id": "geography-00982",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Sikkim - Shillong",
-    "Sikkim - Chandigarh",
-    "Sikkim - Gangtok",
-    "Sikkim - Dehradun"
+    "Odisha - Chandigarh",
+    "Odisha - Hyderabad",
+    "Odisha - Bhubaneswar",
+    "Odisha - Patna"
    ],
    "answer": 2,
-   "explanation": "Only Sikkim - Gangtok is correctly matched.",
+   "explanation": "Only Odisha - Bhubaneswar is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14748,27 +14748,27 @@
    "id": "geography-00983",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Periyar - Sivagiri Hills",
-    "Narmada - Verinag",
-    "Ganga - Gangotri Glacier",
-    "Yamuna - Yamunotri Glacier"
+    "Sharavati - Ambutirtha",
+    "Kosi - Nepal Himalayas",
+    "Yamuna - Yamunotri Glacier",
+    "Bhima - Udaipur"
    ],
-   "answer": 1,
-   "explanation": "The pair Narmada - Verinag is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Bhima - Udaipur is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00984",
-   "question": "Which country has the largest number of volcanoes?",
+   "question": "What is the angular distance of a place east or west of the Prime Meridian called?",
    "options": [
-    "Marina Beach",
-    "Antarctica",
-    "Delhi",
-    "Indonesia"
+    "Longitude",
+    "Kerala",
+    "Venice",
+    "China"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14778,13 +14778,13 @@
    "id": "geography-00985",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What are the pre-monsoon showers in Kerala called - Mango showers",
-    "What are the pre-monsoon showers in Kerala called - Norwester (Kal Baisakhi)",
-    "What are the pre-monsoon showers in Kerala called - Andhi",
-    "What are the pre-monsoon showers in Kerala called - South-west monsoon"
+    "Which type of rock is formed by heat and pressure - Venus",
+    "Which type of rock is formed by heat and pressure - Lava",
+    "Which type of rock is formed by heat and pressure - Jupiter",
+    "Which type of rock is formed by heat and pressure - Metamorphic rock"
    ],
-   "answer": 0,
-   "explanation": "Only What are the pre-monsoon showers in Kerala called - Mango showers is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Which type of rock is formed by heat and pressure - Metamorphic rock is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14793,13 +14793,13 @@
    "id": "geography-00986",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Sikkim - Gandhinagar",
-    "Sikkim - Imphal",
-    "Sikkim - Gangtok",
-    "Sikkim - Raipur"
+    "Kerala - Hyderabad",
+    "Kerala - Thiruvananthapuram",
+    "Kerala - Agartala",
+    "Kerala - Kohima"
    ],
-   "answer": 2,
-   "explanation": "Only Sikkim - Gangtok is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14809,26 +14809,26 @@
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
     "Kaveri - Talakaveri",
-    "Kosi - Chota Nagpur Plateau",
-    "Yamuna - Yamunotri Glacier",
-    "Jhelum - Verinag"
+    "Sutlej - Rakas Lake",
+    "Kosi - Bokhar Chu",
+    "Mahanadi - Sihawa"
    ],
-   "answer": 1,
-   "explanation": "The pair Kosi - Chota Nagpur Plateau is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Kosi - Bokhar Chu is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00988",
-   "question": "Which is the largest waterfall in the world by height?",
+   "question": "Where is the Petra monument located?",
    "options": [
-    "Prime Meridian",
-    "Narmada",
-    "Angel Falls",
-    "Gulf of Mannar"
+    "Australia",
+    "Jordan",
+    "Kibithu",
+    "Agra"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Geography fact.",
    "topic": "Geography Questions",
    "level": 2,
@@ -14838,13 +14838,13 @@
    "id": "geography-00989",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "What are the pre-monsoon showers in Kerala called - Mawsynram",
-    "What are the pre-monsoon showers in Kerala called - Oxygen",
-    "What are the pre-monsoon showers in Kerala called - Epicentre",
-    "What are the pre-monsoon showers in Kerala called - Mango showers"
+    "Direction of the north-east monsoon winds - From the land to the sea",
+    "Direction of the north-east monsoon winds - Seismograph",
+    "Direction of the north-east monsoon winds - Ionosphere",
+    "Direction of the north-east monsoon winds - Cherry blossom showers"
    ],
-   "answer": 3,
-   "explanation": "Only What are the pre-monsoon showers in Kerala called - Mango showers is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Direction of the north-east monsoon winds - From the land to the sea is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14853,13 +14853,13 @@
    "id": "geography-00990",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Haryana - Chandigarh",
-    "Haryana - Panaji",
-    "Haryana - Raipur",
-    "Haryana - Gandhinagar"
+    "Kerala - Thiruvananthapuram",
+    "Kerala - Amaravati",
+    "Kerala - Gandhinagar",
+    "Kerala - Lucknow"
    ],
    "answer": 0,
-   "explanation": "Only Haryana - Chandigarh is correctly matched.",
+   "explanation": "Only Kerala - Thiruvananthapuram is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14868,25 +14868,25 @@
    "id": "geography-00991",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Son - Amarkantak",
-    "Kaveri - Talakaveri",
-    "Ganga - Amarkantak",
-    "Bhima - Bhimashankar"
+    "Narmada - Amarkantak",
+    "Tapti - Mahabaleshwar",
+    "Chenab - Baralacha La",
+    "Sabarmati - Udaipur"
    ],
-   "answer": 2,
-   "explanation": "The pair Ganga - Amarkantak is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Tapti - Mahabaleshwar is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00992",
-   "question": "Which is the longest river in the world?",
+   "question": "Which mountain range is known as the backbone of Italy?",
    "options": [
-    "Visakhapatnam Port",
-    "Bering Strait",
-    "Rome",
-    "Nile"
+    "China",
+    "Norway",
+    "Five and a half hours",
+    "Apennines"
    ],
    "answer": 3,
    "explanation": "Geography fact.",
@@ -14898,12 +14898,12 @@
    "id": "geography-00993",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Direction of the north-east monsoon winds - Epicentre",
     "Direction of the north-east monsoon winds - From the land to the sea",
+    "Direction of the north-east monsoon winds - Barometer",
     "Direction of the north-east monsoon winds - Outer core",
-    "Direction of the north-east monsoon winds - Barometer"
+    "Direction of the north-east monsoon winds - South-west monsoon"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Only Direction of the north-east monsoon winds - From the land to the sea is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
@@ -14913,13 +14913,13 @@
    "id": "geography-00994",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Haryana - Chandigarh",
-    "Haryana - Aizawl",
-    "Haryana - Gangtok",
-    "Haryana - Raipur"
+    "Nagaland - Kohima",
+    "Nagaland - Gandhinagar",
+    "Nagaland - Gangtok",
+    "Nagaland - Patna"
    ],
    "answer": 0,
-   "explanation": "Only Haryana - Chandigarh is correctly matched.",
+   "explanation": "Only Nagaland - Kohima is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14928,25 +14928,25 @@
    "id": "geography-00995",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Alaknanda - Satopanth Glacier",
-    "Damodar - Chota Nagpur Plateau",
-    "Jhelum - Udaipur",
-    "Penna - Nandi Hills"
+    "Penna - Satopanth Glacier",
+    "Narmada - Amarkantak",
+    "Mahanadi - Sihawa",
+    "Sutlej - Rakas Lake"
    ],
-   "answer": 2,
-   "explanation": "The pair Jhelum - Udaipur is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Penna - Satopanth Glacier is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-00996",
-   "question": "Where are the Pyramids of Giza located?",
+   "question": "Which Indian state has the highest sex ratio?",
    "options": [
-    "Five",
-    "Russia",
-    "Egypt",
-    "Guhar Moti"
+    "Tamil Nadu",
+    "Kanyakumari",
+    "Kerala",
+    "Mississippi"
    ],
    "answer": 2,
    "explanation": "Geography fact.",
@@ -14958,13 +14958,13 @@
    "id": "geography-00997",
    "question": "Which of the following pairs of question and answer is correctly matched?",
    "options": [
-    "Direction of the north-east monsoon winds - Rain gauge",
-    "Direction of the north-east monsoon winds - From the land to the sea",
-    "Direction of the north-east monsoon winds - Diamond",
-    "Direction of the north-east monsoon winds - Mawsynram"
+    "Which coast of India receives winter rainfall from the north-east monsoon - Coromandel Coast",
+    "Which coast of India receives winter rainfall from the north-east monsoon - October to December",
+    "Which coast of India receives winter rainfall from the north-east monsoon - Monsoon",
+    "Which coast of India receives winter rainfall from the north-east monsoon - Outer core"
    ],
-   "answer": 1,
-   "explanation": "Only Direction of the north-east monsoon winds - From the land to the sea is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Which coast of India receives winter rainfall from the north-east monsoon - Coromandel Coast is correctly matched.",
    "topic": "Climate and Atmosphere",
    "level": 3,
    "source": "generated"
@@ -14973,13 +14973,13 @@
    "id": "geography-00998",
    "question": "Which of the following pairs of state and capital is correctly matched?",
    "options": [
-    "Manipur - Dehradun",
-    "Manipur - Aizawl",
-    "Manipur - Imphal",
-    "Manipur - Amaravati"
+    "Nagaland - Imphal",
+    "Nagaland - Mumbai",
+    "Nagaland - Hyderabad",
+    "Nagaland - Kohima"
    ],
-   "answer": 2,
-   "explanation": "Only Manipur - Imphal is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Nagaland - Kohima is correctly matched.",
    "topic": "States and Capitals",
    "level": 3,
    "source": "generated"
@@ -14988,25 +14988,25 @@
    "id": "geography-00999",
    "question": "Which of the following pairs of river and origin is NOT correctly matched?",
    "options": [
-    "Tungabhadra - Kudali",
-    "Kaveri - Janapav Hill",
-    "Sharavati - Ambutirtha",
-    "Bhima - Bhimashankar"
+    "Sharavati - Amarkantak",
+    "Sutlej - Rakas Lake",
+    "Bhima - Bhimashankar",
+    "Tungabhadra - Kudali"
    ],
-   "answer": 1,
-   "explanation": "The pair Kaveri - Janapav Hill is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Sharavati - Amarkantak is not correctly matched.",
    "topic": "Rivers of India",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "geography-01000",
-   "question": "Which Indian state has no international border?",
+   "question": "Which gulf lies between India and Sri Lanka?",
    "options": [
-    "Canada",
-    "Guru Shikhar",
-    "Madhya Pradesh",
-    "Sundarbans"
+    "Prime Meridian",
+    "Kochi",
+    "Gulf of Mannar",
+    "United States of America"
    ],
    "answer": 2,
    "explanation": "Geography fact.",

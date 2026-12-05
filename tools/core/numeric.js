@@ -12,8 +12,9 @@ const rup = (n, unit) => `${r2(n)} ${unit}`;
 
 /** Build a question from a stem, numeric answer and near-miss distractor maker. */
 function numQ(rand, q, answer, unit, mk, level, topic, exp) {
-  const ans = unit ? rup(answer, unit) : txt(answer);
-  const cands = mk().map((v) => (unit ? rup(v, unit) : txt(v)));
+  const fmt = (v) => (unit ? rup(v, unit) : (typeof v === "number" ? txt(r2(v)) : txt(v)));
+  const ans = fmt(answer);
+  const cands = mk().map(fmt);
   const built = options(rand, ans, cands, 4);
   if (!built) return null;
   return { q, opts: built.opts, ans: built.ans, topic, level, e: exp };
@@ -55,6 +56,7 @@ const QUANT = [
   },
   (rand) => {
     const total = 100 + rand.int(400), parts = [1 + rand.int(5), 1 + rand.int(5)];
+    if (parts[0] === parts[1]) return null;
     const sumParts = parts[0] + parts[1], unit = total / sumParts;
     if (!Number.isInteger(unit)) return null;
     const ans = unit * parts[0];
@@ -150,7 +152,10 @@ const MATHS = [
     const n = 10 + rand.int(120);
     const isPrime = (v) => { for (let i = 2; i * i <= v; i++) if (v % i === 0) return false; return v > 1; };
     const target = isPrime(n) ? n : (() => { let k = n; while (!isPrime(k)) k++; return k; })();
-    const others = [n + 2, n + 4, n + 6].map((v) => (isPrime(v) ? v + 2 : v));
+    const others = [];
+    for (let v = target + 1; others.length < 5; v++) {
+      if (!isPrime(v)) others.push(v);
+    }
     return numQ(rand, `Which of the following numbers is prime?`, target, "", () => uniq(others), 2, "Number System", `${target} has no factor other than 1 and itself.`);
   },
   (rand) => {
@@ -163,7 +168,7 @@ const MATHS = [
     const n = 2 + rand.int(8), r = 1 + rand.int(n - 1);
     const fact = (v) => { let f = 1; for (let i = 2; i <= v; i++) f *= i; return f; };
     const ans = fact(n) / fact(n - r);
-    return numQ(rand, `In how many ways can ${r} distinct items be arranged in order out of ${n} available items? (nPr)`, ans, "", () => uniq([fact(n), fact(r), ans / 2, ans + n, fact(n) / (fact(r) * fact(n - r))]), 3, "Permutations", `nPr = ${n}! / (${n} - ${r})! = ${ans}.`);
+    return numQ(rand, `In how many ways can ${r} distinct items be arranged in order out of ${n} available items? (nPr)`, ans, "", () => uniq([fact(n), fact(r), ans / 2, ans + n, fact(n) / (fact(r) * fact(n - r)), ans * 2, ans + 1, ans + 3]), 3, "Permutations", `nPr = ${n}! / (${n} - ${r})! = ${ans}.`);
   },
   (rand) => {
     const data = [rand.int(20) + 1, rand.int(20) + 1, rand.int(20) + 1, rand.int(20) + 1, rand.int(20) + 1].sort((a, b) => a - b);
@@ -239,8 +244,14 @@ const REASONING = [
     const nums = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => n * n);
     const pick = rand.int(nums.length);
     const answer = nums[pick];
-    const others = nums.filter((v) => v !== answer).filter((v, i) => i % 2 === 0).slice(0, 6);
-    return numQ(rand, `Which of the following is a perfect square?`, answer, "", () => uniq(others.map((v) => v + 1).concat(others)), 2, "Odd One Out", `${answer} is a perfect square.`);
+    const isSq = (v) => { const r = Math.round(Math.sqrt(v)); return r * r === v; };
+    const nonSquares = [];
+    for (let offset = 1; nonSquares.length < 5; offset++) {
+      for (const cand of [answer + offset, answer - offset]) {
+        if (cand > 1 && !isSq(cand)) nonSquares.push(cand);
+      }
+    }
+    return numQ(rand, `Which of the following is a perfect square?`, answer, "", () => uniq(nonSquares), 2, "Odd One Out", `${answer} is a perfect square.`);
   },
   (rand) => {
     const names = ["Amit", "Bina", "Chetan", "Divya", "Esha", "Farhan"];
@@ -311,7 +322,7 @@ function makeStream(list, topicSet, seed) {
  * keeps the historic seeds, so the main bank never changes.
  */
 module.exports = {
-  quantStream: (seed) => makeStream(QUANT.filter((g, i) => i !== QUANT.length - 1), "quant", seed === undefined ? 20240501 : seed),
-  mathsStream: (seed) => makeStream(MATHS.filter((g, i) => i !== MATHS.length - 1), "maths", seed === undefined ? 987654321 : seed),
+  quantStream: (seed) => makeStream(QUANT, "quant", seed === undefined ? 20240501 : seed),
+  mathsStream: (seed) => makeStream(MATHS, "maths", seed === undefined ? 987654321 : seed),
   reasoningStream: (seed) => makeStream(REASONING, "reasoning", seed === undefined ? 13579 : seed)
 };

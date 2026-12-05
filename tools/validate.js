@@ -2,30 +2,39 @@
 "use strict";
 /**
  * Validates the generated bank and prints a deliverable checklist.
+ * Use --check to verify tools/reports/qbank-report.json is fresh without modifying it.
  * Exit code is non zero when a hard check fails; soft spec misses are reported.
  */
 const fs = require("fs");
 const path = require("path");
 const { CATEGORIES, CLASSES, EXAMS, EXAM_RULES, TARGETS } = require("./core/spec");
-const manifest = require("./categories/index.js");
 const { questionErrors } = require("./core/question-schema");
+const { keyOf } = require("./core/daily-utils");
 
+const CATEGORIES_DIR = process.env.QBANK_OUT || path.join(__dirname, "categories");
+const DAILY_DIR = process.env.DAILY_DIR || path.join(__dirname, "daily");
+const REPORT_FILE = path.join(__dirname, "reports", "qbank-report.json");
+const checkOnly = process.argv.includes("--check");
+
+const manifest = require(path.join(CATEGORIES_DIR, "index.js"));
 const checks = [];
 const ok = (name, pass, detail) => { checks.push({ name, pass, detail }); };
 
 const categories = manifest.map((m) => {
-  const file = path.join(__dirname, "categories", m.file + ".js");
+  const file = path.join(CATEGORIES_DIR, m.file + ".js");
   const data = require(file);
   return { meta: m, data };
 });
 
 let total = 0;
 const allIds = new Set();
-const allQuestions = new Set();
+const allQuestionKeys = new Set();
 let badShape = [];
 let dupOptions = 0;
 let answerOutOfRange = 0;
 let missingExplanations = 0;
+let unresolvedTemplates = 0;
+let floatArtifacts = 0;
 
 function validateQuestions(questions, context) {
   for (const q of questions) {
@@ -34,6 +43,9 @@ function validateQuestions(questions, context) {
     if (!q || !Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) answerOutOfRange++;
     if (q && Array.isArray(q.options) && new Set(q.options.map((o) => String(o).trim().toLowerCase())).size !== q.options.length) dupOptions++;
     if (!q || typeof q.explanation !== "string" || !q.explanation.trim()) missingExplanations++;
+    const text = (q && q.question ? q.question : "") + " " + (q && q.explanation ? q.explanation : "") + " " + ((q && q.options) || []).join(" ");
+    if (/\{(?:\d+|derived)\}/.test(text)) unresolvedTemplates++;
+    if ((!q || q.source !== "daily") && /\d+\.\d{5,}/.test(text)) floatArtifacts++;
   }
 }
 
@@ -47,15 +59,30 @@ for (const { meta, data } of categories) {
     }
     if (allIds.has(q.id)) badShape.push("duplicate id " + q.id);
     allIds.add(q.id);
-    allQuestions.add(String(q.question).toLowerCase().replace(/\s+/g, " ").trim());
+    allQuestionKeys.add(keyOf(q.question, q.options));
+  }
+}
+
+let dailyFilesCount = 0;
+let dailyBadCount = 0;
+if (fs.existsSync(DAILY_DIR)) {
+  const dayFiles = fs.readdirSync(DAILY_DIR).filter((f) => /^\d{4}-\d{2}-\d{2}\.js$/.test(f)).sort();
+  dailyFilesCount = dayFiles.length;
+  for (const f of dayFiles) {
+    const day = require(path.join(DAILY_DIR, f));
+    const list = (day && day.questions) || [];
+    if (!list.length) dailyBadCount++;
+    for (const q of list) {
+      if (questionErrors(q).length) dailyBadCount++;
+    }
   }
 }
 
 /* hard checks */
 const gk = categories.find((c) => c.meta.slug === "gk-misc");
-const gkParts = fs.readdirSync(path.join(__dirname, "categories", "gk-misc")).filter((f) => /^part-\d+\.js$/.test(f));
+const gkParts = fs.readdirSync(path.join(CATEGORIES_DIR, "gk-misc")).filter((f) => /^part-\d+\.js$/.test(f));
 const partCounts = gkParts.map((f) => {
-  const questions = require(path.join(__dirname, "categories", "gk-misc", f)).questions;
+  const questions = require(path.join(CATEGORIES_DIR, "gk-misc", f)).questions;
   validateQuestions(questions, "gk-misc/" + f);
   return questions.length;
 });
@@ -67,6 +94,10 @@ ok("every question has a non-empty explanation", missingExplanations === 0, miss
 ok("no duplicate option inside a question", dupOptions === 0, dupOptions + " questions affected");
 ok("answer index always points to a real option", answerOutOfRange === 0, answerOutOfRange + " questions affected");
 ok("question ids are unique", allIds.size === total, allIds.size + " unique ids for " + total + " questions");
+ok("no duplicate question+option sets across the bank", allQuestionKeys.size === total, allQuestionKeys.size + " unique keys for " + total + " questions");
+ok("no unresolved template tokens or float precision artifacts", unresolvedTemplates === 0 && floatArtifacts === 0,
+  "templates=" + unresolvedTemplates + ", floats=" + floatArtifacts);
+ok("daily sets follow schema", dailyBadCount === 0, dailyFilesCount + " daily files checked");
 ok("class selection covers 1-12 and Graduation", CLASSES.length === 13 && CLASSES[12] === "Graduation", CLASSES.join(", "));
 ok("four exam tracks configured", EXAMS.length === 4, EXAMS.map((e) => e.name).join(", "));
 ok("merged target list holds 13 classes + 4 exams in one pattern",
@@ -88,18 +119,29 @@ const report = {
   gkMiscParts: partCounts,
   checks
 };
-const reportsDir = path.join(__dirname, "reports");
-fs.mkdirSync(reportsDir, { recursive: true });
-fs.writeFileSync(path.join(reportsDir, "qbank-report.json"), JSON.stringify(report, null, 2));
+
+let reportMatches = true;
+if (checkOnly) {
+  if (!fs.existsSync(REPORT_FILE)) {
+    reportMatches = false;
+  } else {
+    reportMatches = JSON.stringify(JSON.parse(fs.readFileSync(REPORT_FILE, "utf8"))) === JSON.stringify(report);
+  }
+  if (!reportMatches) {
+    console.error("FAIL: tools/reports/qbank-report.json is out of date. Run: node tools/validate.js");
+  }
+} else {
+  fs.mkdirSync(path.dirname(REPORT_FILE), { recursive: true });
+  fs.writeFileSync(REPORT_FILE, JSON.stringify(report, null, 2));
+}
 
 console.log("Question bank validation\n=========================");
 for (const c of checks) console.log((c.pass ? "  PASS  " : "  MISS  ") + c.name + "  [" + c.detail + "]");
 console.log("\nPer category:");
 for (const row of report.perCategory) {
-  const pad = row.slug === "gk-misc" ? "" : "";
-  console.log("  " + pad + row.slug.padEnd(26) + String(row.count).padStart(6) + "  (target " + row.target + ")");
+  console.log("  " + row.slug.padEnd(26) + String(row.count).padStart(6) + "  (target " + row.target + ")");
 }
 console.log("\nTotal questions: " + total);
 const missed = checks.filter((c) => !c.pass && c.name.startsWith("[spec]"));
 console.log("Spec items not met: " + (missed.length ? missed.length : 0));
-process.exitCode = checks.filter((c) => !c.pass && !c.name.startsWith("[spec]")).length ? 1 : 0;
+process.exitCode = (checks.filter((c) => !c.pass && !c.name.startsWith("[spec]")).length || !reportMatches) ? 1 : 0;

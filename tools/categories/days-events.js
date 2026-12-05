@@ -349,12 +349,12 @@
    "id": "days-events-00023",
    "question": "On which date is World Population Day observed?",
    "options": [
-    "11 July",
-    "19 August",
-    "4 February",
-    "12 September"
+    "23 March",
+    "14 December",
+    "12 September",
+    "11 July"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Population Day is observed on 11 July.",
    "topic": "Important Days",
    "level": 1,
@@ -364,12 +364,12 @@
    "id": "days-events-00024",
    "question": "On which date is International Yoga Day observed?",
    "options": [
-    "21 June",
-    "19 November",
-    "22 April",
-    "28 July"
+    "8 June",
+    "2 October",
+    "14 October",
+    "21 June"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "International Yoga Day is observed on 21 June.",
    "topic": "Important Days",
    "level": 1,
@@ -379,12 +379,12 @@
    "id": "days-events-00025",
    "question": "On which date is World Animal Day observed?",
    "options": [
-    "1 June",
+    "1 May",
+    "28 February",
     "4 October",
-    "22 March",
-    "30 November"
+    "21 June"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World Animal Day is observed on 4 October.",
    "topic": "Important Days",
    "level": 1,
@@ -394,9 +394,9 @@
    "id": "days-events-00026",
    "question": "On which date is World Health Day observed?",
    "options": [
-    "4 February",
-    "15 September",
-    "8 June",
+    "24 October",
+    "27 September",
+    "10 October",
     "7 April"
    ],
    "answer": 3,
@@ -409,12 +409,12 @@
    "id": "days-events-00027",
    "question": "On which date is World Red Cross Day observed?",
    "options": [
-    "8 March",
+    "8 June",
+    "25 January",
     "8 May",
-    "10 October",
-    "14 October"
+    "31 October"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World Red Cross Day is observed on 8 May.",
    "topic": "Important Days",
    "level": 1,
@@ -424,12 +424,12 @@
    "id": "days-events-00028",
    "question": "On which date is World Wetlands Day observed?",
    "options": [
-    "28 February",
-    "20 May",
-    "2 February",
-    "9 August"
+    "8 June",
+    "10 February",
+    "16 September",
+    "2 February"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Wetlands Day is observed on 2 February.",
    "topic": "Important Days",
    "level": 1,
@@ -439,12 +439,12 @@
    "id": "days-events-00029",
    "question": "On which date is World Hypertension Day observed?",
    "options": [
+    "second Saturday of September",
+    "25 January",
     "17 May",
-    "11 December",
-    "10 January",
-    "15 September"
+    "24 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Hypertension Day is observed on 17 May.",
    "topic": "Important Days",
    "level": 1,
@@ -454,12 +454,12 @@
    "id": "days-events-00030",
    "question": "On which date is World Food Day observed?",
    "options": [
-    "16 October",
-    "13 February",
-    "4 October",
-    "1 December"
+    "7 April",
+    "26 November",
+    "26 July",
+    "16 October"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Food Day is observed on 16 October.",
    "topic": "Important Days",
    "level": 1,
@@ -469,9 +469,9 @@
    "id": "days-events-00031",
    "question": "On which date is World Rivers Day observed?",
    "options": [
-    "14 November",
-    "19 August",
-    "1 May",
+    "12 May",
+    "3 May",
+    "21 September",
     "fourth Sunday of September"
    ],
    "answer": 3,
@@ -484,9 +484,9 @@
    "id": "days-events-00032",
    "question": "On which date is Teachers' Day (India) observed?",
    "options": [
-    "10 January",
-    "10 October",
-    "16 October",
+    "11 November",
+    "28 February",
+    "21 June",
     "5 September"
    ],
    "answer": 3,
@@ -499,10 +499,10 @@
    "id": "days-events-00033",
    "question": "On which date is World Radiography Day observed?",
    "options": [
-    "8 September",
+    "22 April",
     "8 November",
-    "12 September",
-    "3 May"
+    "2 February",
+    "second Saturday of September"
    ],
    "answer": 1,
    "explanation": "World Radiography Day is observed on 8 November.",
@@ -515,9 +515,9 @@
    "question": "On which date is International Nurses Day observed?",
    "options": [
     "12 May",
-    "15 October",
-    "20 March",
-    "22 April"
+    "29 September",
+    "18 December",
+    "21 June"
    ],
    "answer": 0,
    "explanation": "International Nurses Day is observed on 12 May.",
@@ -529,12 +529,12 @@
    "id": "days-events-00035",
    "question": "On which date is Doctors' Day (India) observed?",
    "options": [
-    "21 November",
     "1 July",
-    "4 January",
-    "28 July"
+    "10 October",
+    "17 November",
+    "4 October"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Doctors' Day (India) is observed on 1 July.",
    "topic": "Important Days",
    "level": 1,
@@ -544,12 +544,12 @@
    "id": "days-events-00036",
    "question": "On which date is World Braille Day observed?",
    "options": [
-    "8 June",
     "26 July",
-    "21 February",
-    "4 January"
+    "22 April",
+    "4 January",
+    "15 August"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Braille Day is observed on 4 January.",
    "topic": "Important Days",
    "level": 1,
@@ -559,12 +559,12 @@
    "id": "days-events-00037",
    "question": "On which date is Republic Day (India) observed?",
    "options": [
-    "26 January",
     "1 July",
-    "15 October",
-    "10 January"
+    "26 January",
+    "22 March",
+    "2 December"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Republic Day (India) is observed on 26 January.",
    "topic": "Important Days",
    "level": 1,
@@ -574,9 +574,9 @@
    "id": "days-events-00038",
    "question": "On which date is World Meteorological Day observed?",
    "options": [
-    "29 August",
-    "4 October",
-    "30 April",
+    "fourth Sunday of September",
+    "24 January",
+    "4 January",
     "23 March"
    ],
    "answer": 3,
@@ -589,10 +589,10 @@
    "id": "days-events-00039",
    "question": "On which date is World Osteoporosis Day observed?",
    "options": [
-    "10 October",
-    "14 December",
+    "29 September",
+    "19 August",
     "20 October",
-    "8 June"
+    "23 April"
    ],
    "answer": 2,
    "explanation": "World Osteoporosis Day is observed on 20 October.",
@@ -604,12 +604,12 @@
    "id": "days-events-00040",
    "question": "On which date is World Habitat Day observed?",
    "options": [
-    "14 November",
+    "16 October",
+    "24 January",
     "first Monday of October",
-    "10 February",
-    "11 July"
+    "14 December"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World Habitat Day is observed on first Monday of October.",
    "topic": "Important Days",
    "level": 1,
@@ -620,9 +620,9 @@
    "question": "On which date is National Science Day (India) observed?",
    "options": [
     "28 February",
-    "26 November",
-    "20 May",
-    "2 December"
+    "2 October",
+    "15 August",
+    "20 October"
    ],
    "answer": 0,
    "explanation": "National Science Day (India) is observed on 28 February.",
@@ -634,12 +634,12 @@
    "id": "days-events-00042",
    "question": "On which date is Gandhi Jayanti observed?",
    "options": [
+    "5 June",
+    "31 October",
     "2 October",
-    "9 October",
-    "1 July",
-    "24 October"
+    "16 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Gandhi Jayanti is observed on 2 October.",
    "topic": "Important Days",
    "level": 1,
@@ -650,9 +650,9 @@
    "question": "On which date is Independence Day (India) observed?",
    "options": [
     "15 August",
-    "21 February",
-    "8 March",
-    "30 June"
+    "fourth Sunday of September",
+    "24 January",
+    "8 November"
    ],
    "answer": 0,
    "explanation": "Independence Day (India) is observed on 15 August.",
@@ -665,9 +665,9 @@
    "question": "On which date is World First Aid Day observed?",
    "options": [
     "second Saturday of September",
-    "14 December",
-    "9 October",
-    "20 March"
+    "1 July",
+    "11 July",
+    "14 November"
    ],
    "answer": 0,
    "explanation": "World First Aid Day is observed on second Saturday of September.",
@@ -679,12 +679,12 @@
    "id": "days-events-00045",
    "question": "On which date is World Oceans Day observed?",
    "options": [
+    "26 November",
+    "29 September",
     "8 June",
-    "5 September",
-    "20 June",
-    "4 February"
+    "1 June"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Oceans Day is observed on 8 June.",
    "topic": "Important Days",
    "level": 1,
@@ -694,12 +694,12 @@
    "id": "days-events-00046",
    "question": "On which date is International Students' Day observed?",
    "options": [
-    "8 June",
-    "third Thursday of November",
-    "26 July",
-    "17 November"
+    "17 November",
+    "24 October",
+    "12 January",
+    "28 July"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "International Students' Day is observed on 17 November.",
    "topic": "Important Days",
    "level": 1,
@@ -709,9 +709,9 @@
    "id": "days-events-00047",
    "question": "On which date is International Migrants Day observed?",
    "options": [
-    "15 August",
-    "14 November",
-    "11 December",
+    "8 March",
+    "19 August",
+    "21 May",
     "18 December"
    ],
    "answer": 3,
@@ -724,12 +724,12 @@
    "id": "days-events-00048",
    "question": "On which date is World Cities Day observed?",
    "options": [
-    "11 October",
     "31 October",
-    "2 October",
-    "15 September"
+    "29 September",
+    "11 May",
+    "14 November"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World Cities Day is observed on 31 October.",
    "topic": "Important Days",
    "level": 1,
@@ -739,12 +739,12 @@
    "id": "days-events-00049",
    "question": "On which date is World Milk Day observed?",
    "options": [
-    "fourth Sunday of September",
-    "11 December",
-    "20 May",
-    "1 June"
+    "24 January",
+    "1 May",
+    "1 June",
+    "15 September"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Milk Day is observed on 1 June.",
    "topic": "Important Days",
    "level": 1,
@@ -754,12 +754,12 @@
    "id": "days-events-00050",
    "question": "On which date is Human Rights Day observed?",
    "options": [
-    "10 December",
-    "17 May",
+    "9 October",
     "24 October",
-    "15 October"
+    "30 June",
+    "10 December"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Human Rights Day is observed on 10 December.",
    "topic": "Important Days",
    "level": 1,
@@ -770,9 +770,9 @@
    "question": "On which date is World No Tobacco Day observed?",
    "options": [
     "31 May",
-    "3 May",
-    "12 September",
-    "17 May"
+    "5 September",
+    "3 March",
+    "4 July"
    ],
    "answer": 0,
    "explanation": "World No Tobacco Day is observed on 31 May.",
@@ -784,12 +784,12 @@
    "id": "days-events-00052",
    "question": "On which date is Earth Day observed?",
    "options": [
-    "9 October",
-    "third Thursday of November",
     "22 April",
-    "20 June"
+    "8 November",
+    "2 October",
+    "4 July"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Earth Day is observed on 22 April.",
    "topic": "Important Days",
    "level": 1,
@@ -799,12 +799,12 @@
    "id": "days-events-00053",
    "question": "On which date is World AIDS Day observed?",
    "options": [
-    "4 July",
-    "1 December",
-    "11 December",
-    "24 October"
+    "14 December",
+    "14 November",
+    "8 June",
+    "1 December"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World AIDS Day is observed on 1 December.",
    "topic": "Important Days",
    "level": 1,
@@ -814,12 +814,12 @@
    "id": "days-events-00054",
    "question": "On which date is World Bee Day observed?",
    "options": [
-    "21 May",
+    "19 August",
+    "5 June",
     "20 May",
-    "17 November",
-    "4 July"
+    "24 October"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "World Bee Day is observed on 20 May.",
    "topic": "Important Days",
    "level": 1,
@@ -829,12 +829,12 @@
    "id": "days-events-00055",
    "question": "On which date is United Nations Day observed?",
    "options": [
-    "13 November",
-    "20 October",
     "24 October",
-    "third Thursday of November"
+    "20 October",
+    "12 May",
+    "second Saturday of September"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "United Nations Day is observed on 24 October.",
    "topic": "Important Days",
    "level": 1,
@@ -844,12 +844,12 @@
    "id": "days-events-00056",
    "question": "On which date is National Sports Day (India) observed?",
    "options": [
+    "11 November",
     "29 August",
-    "9 December",
-    "21 November",
-    "18 April"
+    "8 May",
+    "11 July"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "National Sports Day (India) is observed on 29 August.",
    "topic": "Important Days",
    "level": 1,
@@ -859,10 +859,10 @@
    "id": "days-events-00057",
    "question": "On which date is World Toilet Day observed?",
    "options": [
-    "20 October",
+    "11 October",
     "19 November",
-    "21 November",
-    "12 May"
+    "third Thursday of November",
+    "15 September"
    ],
    "answer": 1,
    "explanation": "World Toilet Day is observed on 19 November.",
@@ -874,12 +874,12 @@
    "id": "days-events-00058",
    "question": "On which date is Independence Day (USA) observed?",
    "options": [
-    "26 July",
+    "11 November",
+    "1 June",
     "4 July",
-    "11 October",
-    "29 September"
+    "24 October"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Independence Day (USA) is observed on 4 July.",
    "topic": "Important Days",
    "level": 1,
@@ -889,9 +889,9 @@
    "id": "days-events-00059",
    "question": "On which date is World Photography Day observed?",
    "options": [
-    "9 August",
-    "12 May",
-    "29 September",
+    "13 February",
+    "15 October",
+    "1 December",
     "19 August"
    ],
    "answer": 3,
@@ -904,12 +904,12 @@
    "id": "days-events-00060",
    "question": "On which date is World Wildlife Day observed?",
    "options": [
-    "14 November",
-    "1 December",
-    "third Thursday of November",
-    "3 March"
+    "15 September",
+    "21 May",
+    "3 March",
+    "31 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Wildlife Day is observed on 3 March.",
    "topic": "Important Days",
    "level": 1,
@@ -919,12 +919,12 @@
    "id": "days-events-00061",
    "question": "On which date is World Computer Security Day observed?",
    "options": [
-    "19 August",
-    "third Thursday of November",
-    "26 July",
-    "30 November"
+    "4 January",
+    "8 September",
+    "30 November",
+    "21 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Computer Security Day is observed on 30 November.",
    "topic": "Important Days",
    "level": 1,
@@ -934,12 +934,12 @@
    "id": "days-events-00062",
    "question": "On which date is World Energy Conservation Day observed?",
    "options": [
+    "24 October",
+    "22 March",
     "14 December",
-    "15 September",
-    "14 November",
-    "31 October"
+    "14 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Energy Conservation Day is observed on 14 December.",
    "topic": "Important Days",
    "level": 1,
@@ -949,9 +949,9 @@
    "id": "days-events-00063",
    "question": "On which date is National Technology Day (India) observed?",
    "options": [
-    "8 November",
-    "1 July",
-    "10 February",
+    "17 May",
+    "1 May",
+    "18 December",
     "11 May"
    ],
    "answer": 3,
@@ -964,12 +964,12 @@
    "id": "days-events-00064",
    "question": "On which date is International Mountain Day observed?",
    "options": [
-    "22 December",
-    "20 June",
     "11 December",
-    "8 May"
+    "first Monday of October",
+    "8 June",
+    "10 October"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "International Mountain Day is observed on 11 December.",
    "topic": "Important Days",
    "level": 1,
@@ -979,12 +979,12 @@
    "id": "days-events-00065",
    "question": "On which date is World Ozone Day observed?",
    "options": [
+    "9 August",
+    "14 November",
     "16 September",
-    "3 May",
-    "7 April",
-    "third Thursday of November"
+    "9 October"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Ozone Day is observed on 16 September.",
    "topic": "Important Days",
    "level": 1,
@@ -994,10 +994,10 @@
    "id": "days-events-00066",
    "question": "On which date is International Labour Day observed?",
    "options": [
-    "14 November",
+    "14 October",
     "1 May",
-    "15 August",
-    "5 June"
+    "30 April",
+    "25 January"
    ],
    "answer": 1,
    "explanation": "International Labour Day is observed on 1 May.",
@@ -1009,12 +1009,12 @@
    "id": "days-events-00067",
    "question": "On which date is World Post Day observed?",
    "options": [
+    "31 October",
     "9 October",
-    "23 April",
-    "28 July",
-    "20 October"
+    "2 October",
+    "26 July"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "World Post Day is observed on 9 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1025,9 +1025,9 @@
    "question": "On which date is World Computer Literacy Day observed?",
    "options": [
     "2 December",
+    "14 November",
     "22 April",
-    "11 November",
-    "12 September"
+    "second Saturday of September"
    ],
    "answer": 0,
    "explanation": "World Computer Literacy Day is observed on 2 December.",
@@ -1040,9 +1040,9 @@
    "question": "On which date is National Energy Conservation Day (India) observed?",
    "options": [
     "14 December",
-    "24 January",
-    "12 January",
-    "13 November"
+    "4 October",
+    "31 October",
+    "15 September"
    ],
    "answer": 0,
    "explanation": "National Energy Conservation Day (India) is observed on 14 December.",
@@ -1054,10 +1054,10 @@
    "id": "days-events-00070",
    "question": "On which date is International Anti-Corruption Day observed?",
    "options": [
-    "13 November",
-    "14 November",
+    "17 November",
+    "third Thursday of November",
     "9 December",
-    "19 August"
+    "11 October"
    ],
    "answer": 2,
    "explanation": "International Anti-Corruption Day is observed on 9 December.",
@@ -1069,10 +1069,10 @@
    "id": "days-events-00071",
    "question": "On which date is World Hindi Day observed?",
    "options": [
-    "31 May",
-    "2 February",
+    "23 April",
+    "21 June",
     "10 January",
-    "10 February"
+    "1 June"
    ],
    "answer": 2,
    "explanation": "World Hindi Day is observed on 10 January.",
@@ -1084,12 +1084,12 @@
    "id": "days-events-00072",
    "question": "On which date is Engineers' Day (India) observed?",
    "options": [
-    "18 December",
-    "15 September",
-    "10 February",
-    "14 November"
+    "5 September",
+    "28 February",
+    "12 September",
+    "15 September"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Engineers' Day (India) is observed on 15 September.",
    "topic": "Important Days",
    "level": 1,
@@ -1099,12 +1099,12 @@
    "id": "days-events-00073",
    "question": "On which date is World Heritage Day observed?",
    "options": [
-    "16 September",
-    "7 April",
-    "20 October",
-    "18 April"
+    "18 April",
+    "17 November",
+    "14 November",
+    "5 June"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Heritage Day is observed on 18 April.",
    "topic": "Important Days",
    "level": 1,
@@ -1114,12 +1114,12 @@
    "id": "days-events-00074",
    "question": "On which date is World Polio Day observed?",
    "options": [
-    "31 May",
-    "10 January",
-    "24 October",
-    "11 December"
+    "third Thursday of November",
+    "8 March",
+    "26 November",
+    "24 October"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Polio Day is observed on 24 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1129,9 +1129,9 @@
    "id": "days-events-00075",
    "question": "On which date is World Students' Day observed?",
    "options": [
-    "1 December",
-    "9 December",
-    "14 December",
+    "fourth Sunday of September",
+    "21 May",
+    "3 March",
     "15 October"
    ],
    "answer": 3,
@@ -1144,12 +1144,12 @@
    "id": "days-events-00076",
    "question": "On which date is World Cancer Day observed?",
    "options": [
-    "2 February",
-    "4 February",
-    "20 March",
-    "21 November"
+    "16 September",
+    "21 November",
+    "21 June",
+    "4 February"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "World Cancer Day is observed on 4 February.",
    "topic": "Important Days",
    "level": 1,
@@ -1160,9 +1160,9 @@
    "question": "On which date is International Mother Language Day observed?",
    "options": [
     "21 February",
-    "first Monday of October",
-    "23 March",
-    "1 November"
+    "18 April",
+    "19 August",
+    "24 October"
    ],
    "answer": 0,
    "explanation": "International Mother Language Day is observed on 21 February.",
@@ -1174,12 +1174,12 @@
    "id": "days-events-00078",
    "question": "On which date is International Day of the World's Indigenous Peoples observed?",
    "options": [
-    "fourth Sunday of September",
+    "9 August",
+    "25 January",
     "12 May",
-    "14 December",
-    "9 August"
+    "11 October"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "International Day of the World's Indigenous Peoples is observed on 9 August.",
    "topic": "Important Days",
    "level": 1,
@@ -1189,12 +1189,12 @@
    "id": "days-events-00079",
    "question": "On which date is World Mental Health Day observed?",
    "options": [
+    "15 October",
+    "14 October",
     "10 October",
-    "17 May",
-    "16 September",
-    "28 July"
+    "1 July"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "World Mental Health Day is observed on 10 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1204,10 +1204,10 @@
    "id": "days-events-00080",
    "question": "On which date is National Youth Day (India) observed?",
    "options": [
-    "22 April",
-    "31 May",
+    "9 August",
+    "8 May",
     "12 January",
-    "20 May"
+    "2 December"
    ],
    "answer": 2,
    "explanation": "National Youth Day (India) is observed on 12 January.",
@@ -1219,12 +1219,12 @@
    "id": "days-events-00081",
    "question": "On which date is World Statistics Day observed?",
    "options": [
-    "13 November",
     "20 October",
-    "12 January",
-    "13 February"
+    "13 February",
+    "28 February",
+    "17 May"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "World Statistics Day is observed on 20 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1234,10 +1234,10 @@
    "id": "days-events-00082",
    "question": "On which date is International Women's Day observed?",
    "options": [
-    "8 June",
+    "30 June",
     "8 March",
-    "4 October",
-    "1 November"
+    "2 October",
+    "1 June"
    ],
    "answer": 1,
    "explanation": "International Women's Day is observed on 8 March.",
@@ -1249,9 +1249,9 @@
    "id": "days-events-00083",
    "question": "On which date is International Day of Democracy observed?",
    "options": [
-    "24 October",
-    "17 November",
-    "second Saturday of September",
+    "3 May",
+    "21 May",
+    "10 February",
     "15 September"
    ],
    "answer": 3,
@@ -1264,10 +1264,10 @@
    "id": "days-events-00084",
    "question": "On which date is World Radio Day observed?",
    "options": [
-    "30 April",
+    "2 October",
     "13 February",
-    "11 November",
-    "21 May"
+    "fourth Sunday of September",
+    "25 January"
    ],
    "answer": 1,
    "explanation": "World Radio Day is observed on 13 February.",
@@ -1279,12 +1279,12 @@
    "id": "days-events-00085",
    "question": "On which date is National Girl Child Day (India) observed?",
    "options": [
-    "12 September",
-    "24 January",
-    "5 September",
-    "14 November"
+    "20 October",
+    "1 November",
+    "28 July",
+    "24 January"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "National Girl Child Day (India) is observed on 24 January.",
    "topic": "Important Days",
    "level": 1,
@@ -1294,9 +1294,9 @@
    "id": "days-events-00086",
    "question": "On which date is World Pulses Day observed?",
    "options": [
-    "1 November",
-    "11 July",
-    "20 March",
+    "1 May",
+    "fourth Sunday of September",
+    "9 October",
     "10 February"
    ],
    "answer": 3,
@@ -1309,12 +1309,12 @@
    "id": "days-events-00087",
    "question": "On which date is National Education Day (India) observed?",
    "options": [
-    "11 December",
+    "12 September",
+    "21 November",
     "11 November",
-    "30 November",
-    "15 September"
+    "30 April"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "National Education Day (India) is observed on 11 November.",
    "topic": "Important Days",
    "level": 1,
@@ -1324,12 +1324,12 @@
    "id": "days-events-00088",
    "question": "On which date is World Sparrow Day observed?",
    "options": [
-    "4 October",
-    "8 September",
-    "3 March",
-    "20 March"
+    "23 March",
+    "20 March",
+    "30 April",
+    "4 February"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Sparrow Day is observed on 20 March.",
    "topic": "Important Days",
    "level": 1,
@@ -1339,12 +1339,12 @@
    "id": "days-events-00089",
    "question": "On which date is World Vegan Day observed?",
    "options": [
-    "second Saturday of September",
-    "23 March",
-    "1 November",
-    "15 September"
+    "21 February",
+    "14 November",
+    "16 October",
+    "1 November"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "World Vegan Day is observed on 1 November.",
    "topic": "Important Days",
    "level": 1,
@@ -1354,12 +1354,12 @@
    "id": "days-events-00090",
    "question": "On which date is National Voters' Day (India) observed?",
    "options": [
-    "21 June",
-    "3 May",
+    "15 September",
     "25 January",
-    "13 February"
+    "3 May",
+    "22 December"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "National Voters' Day (India) is observed on 25 January.",
    "topic": "Important Days",
    "level": 1,
@@ -1369,12 +1369,12 @@
    "id": "days-events-00091",
    "question": "On which date is National Mathematics Day (India) observed?",
    "options": [
-    "4 January",
-    "21 May",
-    "8 March",
-    "22 December"
+    "3 March",
+    "4 October",
+    "22 December",
+    "25 January"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "National Mathematics Day (India) is observed on 22 December.",
    "topic": "Important Days",
    "level": 1,
@@ -1384,12 +1384,12 @@
    "id": "days-events-00092",
    "question": "On which date is International Asteroid Day observed?",
    "options": [
+    "18 April",
     "30 June",
-    "8 June",
-    "22 December",
-    "29 August"
+    "26 July",
+    "23 March"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "International Asteroid Day is observed on 30 June.",
    "topic": "Important Days",
    "level": 1,
@@ -1399,12 +1399,12 @@
    "id": "days-events-00093",
    "question": "On which date is International Jazz Day observed?",
    "options": [
-    "9 August",
-    "14 November",
-    "11 November",
-    "30 April"
+    "26 July",
+    "14 October",
+    "30 April",
+    "2 December"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "International Jazz Day is observed on 30 April.",
    "topic": "Important Days",
    "level": 1,
@@ -1414,9 +1414,9 @@
    "id": "days-events-00094",
    "question": "On which date is World Nature Conservation Day observed?",
    "options": [
-    "14 November",
-    "15 October",
-    "5 September",
+    "24 January",
+    "12 May",
+    "1 May",
     "28 July"
    ],
    "answer": 3,
@@ -1429,12 +1429,12 @@
    "id": "days-events-00095",
    "question": "On which date is World Press Freedom Day observed?",
    "options": [
-    "3 May",
-    "8 March",
-    "21 May",
-    "21 February"
+    "12 May",
+    "fourth Sunday of September",
+    "21 June",
+    "3 May"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Press Freedom Day is observed on 3 May.",
    "topic": "Important Days",
    "level": 1,
@@ -1444,10 +1444,10 @@
    "id": "days-events-00096",
    "question": "On which date is International Day of Peace observed?",
    "options": [
-    "14 November",
-    "2 February",
+    "16 October",
+    "26 November",
     "21 September",
-    "20 October"
+    "18 April"
    ],
    "answer": 2,
    "explanation": "International Day of Peace is observed on 21 September.",
@@ -1459,12 +1459,12 @@
    "id": "days-events-00097",
    "question": "On which date is World Book Day observed?",
    "options": [
-    "23 April",
-    "29 August",
-    "13 November",
-    "15 August"
+    "4 February",
+    "15 September",
+    "17 May",
+    "23 April"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "World Book Day is observed on 23 April.",
    "topic": "Important Days",
    "level": 1,
@@ -1474,9 +1474,9 @@
    "id": "days-events-00098",
    "question": "On which date is World Tourism Day observed?",
    "options": [
-    "1 June",
-    "8 September",
-    "9 December",
+    "4 October",
+    "24 January",
+    "21 May",
     "27 September"
    ],
    "answer": 3,
@@ -1489,12 +1489,12 @@
    "id": "days-events-00099",
    "question": "On which date is Kargil Vijay Diwas observed?",
    "options": [
+    "1 June",
+    "9 December",
     "26 July",
-    "27 September",
-    "5 September",
-    "10 February"
+    "1 December"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Kargil Vijay Diwas is observed on 26 July.",
    "topic": "Important Days",
    "level": 1,
@@ -1504,12 +1504,12 @@
    "id": "days-events-00100",
    "question": "On which date is International Tea Day observed?",
    "options": [
-    "9 October",
-    "21 May",
-    "12 September",
-    "15 September"
+    "8 June",
+    "21 September",
+    "28 February",
+    "21 May"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "International Tea Day is observed on 21 May.",
    "topic": "Important Days",
    "level": 1,
@@ -1519,12 +1519,12 @@
    "id": "days-events-00101",
    "question": "On which date is International Literacy Day observed?",
    "options": [
-    "8 September",
-    "28 July",
-    "23 March",
-    "22 April"
+    "13 February",
+    "26 November",
+    "12 September",
+    "8 September"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "International Literacy Day is observed on 8 September.",
    "topic": "Important Days",
    "level": 1,
@@ -1534,10 +1534,10 @@
    "id": "days-events-00102",
    "question": "On which date is World Television Day observed?",
    "options": [
-    "15 October",
-    "22 March",
+    "15 August",
+    "8 June",
     "21 November",
-    "12 September"
+    "13 February"
    ],
    "answer": 2,
    "explanation": "World Television Day is observed on 21 November.",
@@ -1549,10 +1549,10 @@
    "id": "days-events-00103",
    "question": "On which date is World Environment Day observed?",
    "options": [
-    "11 May",
+    "12 May",
     "5 June",
-    "22 April",
-    "20 October"
+    "30 April",
+    "15 October"
    ],
    "answer": 1,
    "explanation": "World Environment Day is observed on 5 June.",
@@ -1565,9 +1565,9 @@
    "question": "On which date is World Diabetes Day observed?",
    "options": [
     "14 December",
-    "1 November",
+    "18 April",
     "14 November",
-    "16 October"
+    "29 August"
    ],
    "answer": 2,
    "explanation": "World Diabetes Day is observed on 14 November.",
@@ -1579,12 +1579,12 @@
    "id": "days-events-00105",
    "question": "On which date is World Standards Day observed?",
    "options": [
-    "24 January",
-    "3 March",
-    "22 December",
-    "14 October"
+    "8 June",
+    "14 October",
+    "27 September",
+    "14 December"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Standards Day is observed on 14 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1594,10 +1594,10 @@
    "id": "days-events-00106",
    "question": "On which date is World Philosophy Day observed?",
    "options": [
-    "11 December",
+    "14 December",
     "third Thursday of November",
-    "14 November",
-    "15 September"
+    "10 October",
+    "28 July"
    ],
    "answer": 1,
    "explanation": "World Philosophy Day is observed on third Thursday of November.",
@@ -1609,12 +1609,12 @@
    "id": "days-events-00107",
    "question": "On which date is World Refugee Day observed?",
    "options": [
-    "21 May",
-    "16 October",
-    "20 May",
-    "20 June"
+    "14 December",
+    "20 June",
+    "14 November",
+    "15 September"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Refugee Day is observed on 20 June.",
    "topic": "Important Days",
    "level": 1,
@@ -1624,12 +1624,12 @@
    "id": "days-events-00108",
    "question": "On which date is International Day of Education observed?",
    "options": [
-    "20 June",
-    "11 May",
-    "30 November",
-    "24 January"
+    "24 January",
+    "second Saturday of September",
+    "20 October",
+    "25 January"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "International Day of Education is observed on 24 January.",
    "topic": "Important Days",
    "level": 1,
@@ -1639,9 +1639,9 @@
    "id": "days-events-00109",
    "question": "On which date is World Kindness Day observed?",
    "options": [
-    "8 September",
-    "7 April",
-    "24 January",
+    "11 December",
+    "10 February",
+    "11 July",
     "13 November"
    ],
    "answer": 3,
@@ -1654,12 +1654,12 @@
    "id": "days-events-00110",
    "question": "On which date is World Hepatitis Day observed?",
    "options": [
-    "14 November",
-    "5 September",
-    "12 May",
-    "28 July"
+    "30 June",
+    "28 July",
+    "13 November",
+    "2 October"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "World Hepatitis Day is observed on 28 July.",
    "topic": "Important Days",
    "level": 1,
@@ -1669,12 +1669,12 @@
    "id": "days-events-00111",
    "question": "On which date is International Mother Earth Day observed?",
    "options": [
-    "21 November",
-    "26 November",
-    "28 July",
-    "22 April"
+    "20 June",
+    "8 June",
+    "22 April",
+    "8 May"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "International Mother Earth Day is observed on 22 April.",
    "topic": "Important Days",
    "level": 1,
@@ -1684,10 +1684,10 @@
    "id": "days-events-00112",
    "question": "On which date is Children's Day (India) observed?",
    "options": [
-    "16 October",
-    "30 June",
+    "second Saturday of September",
+    "27 September",
     "14 November",
-    "18 December"
+    "5 June"
    ],
    "answer": 2,
    "explanation": "Children's Day (India) is observed on 14 November.",
@@ -1699,12 +1699,12 @@
    "id": "days-events-00113",
    "question": "On which date is World Water Day observed?",
    "options": [
-    "19 August",
-    "20 June",
-    "10 February",
-    "22 March"
+    "17 May",
+    "first Monday of October",
+    "22 March",
+    "20 October"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "World Water Day is observed on 22 March.",
    "topic": "Important Days",
    "level": 1,
@@ -1714,12 +1714,12 @@
    "id": "days-events-00114",
    "question": "On which date is United Nations Day for South-South Cooperation observed?",
    "options": [
-    "11 December",
-    "15 September",
-    "1 July",
-    "12 September"
+    "second Saturday of September",
+    "12 September",
+    "22 April",
+    "26 July"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "United Nations Day for South-South Cooperation is observed on 12 September.",
    "topic": "Important Days",
    "level": 1,
@@ -1729,12 +1729,12 @@
    "id": "days-events-00115",
    "question": "On which date is International Day of the Girl Child observed?",
    "options": [
+    "third Thursday of November",
     "11 October",
-    "22 December",
-    "28 July",
-    "14 November"
+    "28 February",
+    "12 January"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "International Day of the Girl Child is observed on 11 October.",
    "topic": "Important Days",
    "level": 1,
@@ -1744,9 +1744,9 @@
    "id": "days-events-00116",
    "question": "On which date is Constitution Day (India) observed?",
    "options": [
-    "17 May",
-    "12 September",
-    "18 April",
+    "15 October",
+    "10 December",
+    "23 April",
     "26 November"
    ],
    "answer": 3,
@@ -1759,12 +1759,12 @@
    "id": "days-events-00117",
    "question": "On which date is World Heart Day observed?",
    "options": [
-    "4 January",
-    "26 November",
-    "8 May",
-    "29 September"
+    "29 September",
+    "22 December",
+    "1 July",
+    "15 September"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Heart Day is observed on 29 September.",
    "topic": "Important Days",
    "level": 1,
@@ -1772,341 +1772,221 @@
   },
   {
    "id": "days-events-00118",
-   "question": "Which of the following days is observed on 9 October?",
+   "question": "Which of the following days is observed on 21 June?",
    "options": [
-    "Kargil Vijay Diwas",
-    "World Post Day",
-    "Human Rights Day",
-    "Gandhi Jayanti"
+    "World Cancer Day",
+    "International Day of Education",
+    "International Yoga Day",
+    "International Migrants Day"
    ],
-   "answer": 1,
-   "explanation": "9 October is observed as World Post Day.",
+   "answer": 2,
+   "explanation": "21 June is observed as International Yoga Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00119",
-   "question": "Which of the following days is observed on 10 January?",
+   "question": "Which of the following days is observed on 30 November?",
    "options": [
-    "World Philosophy Day",
-    "World Press Freedom Day",
-    "Human Rights Day",
-    "World Hindi Day"
+    "World Radiography Day",
+    "World Computer Security Day",
+    "Engineers' Day (India)",
+    "Children's Day (India)"
    ],
-   "answer": 3,
-   "explanation": "10 January is observed as World Hindi Day.",
+   "answer": 1,
+   "explanation": "30 November is observed as World Computer Security Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00120",
-   "question": "Which of the following days is observed on 30 April?",
+   "question": "Which of the following days is observed on 11 November?",
    "options": [
-    "International Day of the Girl Child",
-    "World Nature Conservation Day",
-    "International Jazz Day",
+    "National Education Day (India)",
+    "Independence Day (India)",
+    "World Book Day",
     "Earth Day"
    ],
-   "answer": 2,
-   "explanation": "30 April is observed as International Jazz Day.",
+   "answer": 0,
+   "explanation": "11 November is observed as National Education Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00121",
-   "question": "Which of the following days is observed on 8 May?",
-   "options": [
-    "World Heart Day",
-    "World Braille Day",
-    "World Red Cross Day",
-    "United Nations Day"
-   ],
-   "answer": 2,
-   "explanation": "8 May is observed as World Red Cross Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00122",
-   "question": "Which of the following days is observed on 14 November?",
-   "options": [
-    "World Water Day",
-    "International Day of Education",
-    "World Diabetes Day",
-    "World Hypertension Day"
-   ],
-   "answer": 2,
-   "explanation": "14 November is observed as World Diabetes Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00123",
-   "question": "Which of the following days is observed on 3 March?",
-   "options": [
-    "World Wildlife Day",
-    "International Students' Day",
-    "Gandhi Jayanti",
-    "World Diabetes Day"
-   ],
-   "answer": 0,
-   "explanation": "3 March is observed as World Wildlife Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00124",
-   "question": "Which of the following days is observed on 11 May?",
-   "options": [
-    "World Post Day",
-    "International Day of the Girl Child",
-    "National Technology Day (India)",
-    "World Heart Day"
-   ],
-   "answer": 2,
-   "explanation": "11 May is observed as National Technology Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00125",
-   "question": "Which of the following days is observed on 1 November?",
-   "options": [
-    "World Vegan Day",
-    "World Polio Day",
-    "Earth Day",
-    "International Literacy Day"
-   ],
-   "answer": 0,
-   "explanation": "1 November is observed as World Vegan Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00126",
-   "question": "Which of the following days is observed on 28 July?",
-   "options": [
-    "World Toilet Day",
-    "International Tea Day",
-    "World Radiography Day",
-    "World Hepatitis Day"
-   ],
-   "answer": 3,
-   "explanation": "28 July is observed as World Hepatitis Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00127",
-   "question": "Which of the following days is observed on 10 February?",
-   "options": [
-    "World Tourism Day",
-    "International Nurses Day",
-    "World Pulses Day",
-    "World Cancer Day"
-   ],
-   "answer": 2,
-   "explanation": "10 February is observed as World Pulses Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00128",
-   "question": "Which of the following days is observed on 9 December?",
-   "options": [
-    "World Statistics Day",
-    "World Red Cross Day",
-    "National Science Day (India)",
-    "International Anti-Corruption Day"
-   ],
-   "answer": 3,
-   "explanation": "9 December is observed as International Anti-Corruption Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00129",
    "question": "Which of the following days is observed on 24 October?",
    "options": [
-    "World Bee Day",
-    "World Population Day",
-    "World Cities Day",
-    "United Nations Day"
+    "Independence Day (India)",
+    "United Nations Day",
+    "World Wetlands Day",
+    "National Girl Child Day (India)"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "24 October is observed as United Nations Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00130",
-   "question": "Which of the following days is observed on 22 December?",
+   "id": "days-events-00122",
+   "question": "Which of the following days is observed on 4 February?",
    "options": [
-    "World Polio Day",
-    "World First Aid Day",
-    "National Mathematics Day (India)",
-    "World Cancer Day"
+    "World Cancer Day",
+    "World Cities Day",
+    "World Tourism Day",
+    "World Radiography Day"
+   ],
+   "answer": 0,
+   "explanation": "4 February is observed as World Cancer Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00123",
+   "question": "Which of the following days is observed on 10 January?",
+   "options": [
+    "World Braille Day",
+    "World Computer Security Day",
+    "World Hindi Day",
+    "International Mother Language Day"
    ],
    "answer": 2,
-   "explanation": "22 December is observed as National Mathematics Day (India).",
+   "explanation": "10 January is observed as World Hindi Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00124",
+   "question": "Which of the following days is observed on 31 May?",
+   "options": [
+    "World No Tobacco Day",
+    "International Day of the World's Indigenous Peoples",
+    "World Nature Conservation Day",
+    "World Milk Day"
+   ],
+   "answer": 0,
+   "explanation": "31 May is observed as World No Tobacco Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00125",
+   "question": "Which of the following days is observed on 8 June?",
+   "options": [
+    "Republic Day (India)",
+    "World Oceans Day",
+    "World Kindness Day",
+    "World Standards Day"
+   ],
+   "answer": 1,
+   "explanation": "8 June is observed as World Oceans Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00126",
+   "question": "Which of the following days is observed on second Saturday of September?",
+   "options": [
+    "World First Aid Day",
+    "World Heritage Day",
+    "International Tea Day",
+    "World Braille Day"
+   ],
+   "answer": 0,
+   "explanation": "second Saturday of September is observed as World First Aid Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00127",
+   "question": "Which of the following days is observed on 14 November?",
+   "options": [
+    "World Press Freedom Day",
+    "International Jazz Day",
+    "World Photography Day",
+    "World Diabetes Day"
+   ],
+   "answer": 3,
+   "explanation": "14 November is observed as World Diabetes Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00128",
+   "question": "Which of the following days is observed on 19 August?",
+   "options": [
+    "International Day of Education",
+    "World Photography Day",
+    "World Wetlands Day",
+    "World Heart Day"
+   ],
+   "answer": 1,
+   "explanation": "19 August is observed as World Photography Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00129",
+   "question": "Which of the following days is observed on 2 October?",
+   "options": [
+    "Gandhi Jayanti",
+    "International Anti-Corruption Day",
+    "World Water Day",
+    "Independence Day (India)"
+   ],
+   "answer": 0,
+   "explanation": "2 October is observed as Gandhi Jayanti.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00130",
+   "question": "Which of the following days is observed on 28 February?",
+   "options": [
+    "International Nurses Day",
+    "International Day of Democracy",
+    "World Students' Day",
+    "National Science Day (India)"
+   ],
+   "answer": 3,
+   "explanation": "28 February is observed as National Science Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00131",
-   "question": "Which of the following days is observed on 16 September?",
-   "options": [
-    "World Red Cross Day",
-    "World Ozone Day",
-    "World Cities Day",
-    "World Sparrow Day"
-   ],
-   "answer": 1,
-   "explanation": "16 September is observed as World Ozone Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00132",
-   "question": "Which of the following days is observed on 15 September?",
-   "options": [
-    "International Day of Democracy",
-    "World Red Cross Day",
-    "World Sparrow Day",
-    "World Diabetes Day"
-   ],
-   "answer": 0,
-   "explanation": "15 September is observed as International Day of Democracy.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00133",
-   "question": "Which of the following days is observed on 13 February?",
-   "options": [
-    "World Press Freedom Day",
-    "World Radio Day",
-    "World Oceans Day",
-    "International Mountain Day"
-   ],
-   "answer": 1,
-   "explanation": "13 February is observed as World Radio Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00134",
-   "question": "Which of the following days is observed on 1 May?",
-   "options": [
-    "Gandhi Jayanti",
-    "World Tourism Day",
-    "International Labour Day",
-    "World Heart Day"
-   ],
-   "answer": 2,
-   "explanation": "1 May is observed as International Labour Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00135",
-   "question": "Which of the following days is observed on 11 December?",
-   "options": [
-    "World Computer Security Day",
-    "International Mountain Day",
-    "World Health Day",
-    "World Television Day"
-   ],
-   "answer": 1,
-   "explanation": "11 December is observed as International Mountain Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00136",
-   "question": "Which of the following days is observed on 28 July?",
-   "options": [
-    "World First Aid Day",
-    "World Cities Day",
-    "International Jazz Day",
-    "World Nature Conservation Day"
-   ],
-   "answer": 3,
-   "explanation": "28 July is observed as World Nature Conservation Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00137",
-   "question": "Which of the following days is observed on first Monday of October?",
-   "options": [
-    "World Habitat Day",
-    "World Book Day",
-    "World Hypertension Day",
-    "International Jazz Day"
-   ],
-   "answer": 0,
-   "explanation": "first Monday of October is observed as World Habitat Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00138",
    "question": "Which of the following days is observed on 4 January?",
    "options": [
-    "Gandhi Jayanti",
-    "World Computer Literacy Day",
-    "Engineers' Day (India)",
-    "World Braille Day"
+    "International Labour Day",
+    "World Braille Day",
+    "World Vegan Day",
+    "International Mother Language Day"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "4 January is observed as World Braille Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00139",
-   "question": "Which of the following days is observed on 11 July?",
-   "options": [
-    "World Food Day",
-    "World Mental Health Day",
-    "World Population Day",
-    "World Vegan Day"
-   ],
-   "answer": 2,
-   "explanation": "11 July is observed as World Population Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00140",
+   "id": "days-events-00132",
    "question": "Which of the following days is observed on 15 August?",
    "options": [
-    "World Philosophy Day",
-    "World Braille Day",
-    "Republic Day (India)",
+    "World Hindi Day",
+    "World Mental Health Day",
+    "Gandhi Jayanti",
     "Independence Day (India)"
    ],
    "answer": 3,
@@ -2116,222 +1996,27 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00141",
-   "question": "Which of the following days is observed on 10 December?",
+   "id": "days-events-00133",
+   "question": "Which of the following days is observed on 14 November?",
    "options": [
-    "Human Rights Day",
-    "World Hindi Day",
-    "National Technology Day (India)",
-    "World Mental Health Day"
-   ],
-   "answer": 0,
-   "explanation": "10 December is observed as Human Rights Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00142",
-   "question": "Which of the following days is observed on 31 May?",
-   "options": [
-    "World No Tobacco Day",
-    "Human Rights Day",
-    "World Wetlands Day",
-    "World Book Day"
-   ],
-   "answer": 0,
-   "explanation": "31 May is observed as World No Tobacco Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00143",
-   "question": "Which of the following days is observed on 20 June?",
-   "options": [
-    "Constitution Day (India)",
-    "World AIDS Day",
-    "National Sports Day (India)",
-    "World Refugee Day"
-   ],
-   "answer": 3,
-   "explanation": "20 June is observed as World Refugee Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00144",
-   "question": "Which of the following days is observed on third Thursday of November?",
-   "options": [
-    "World Philosophy Day",
-    "World Hypertension Day",
-    "World Bee Day",
-    "Constitution Day (India)"
-   ],
-   "answer": 0,
-   "explanation": "third Thursday of November is observed as World Philosophy Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00145",
-   "question": "Which of the following days is observed on 19 November?",
-   "options": [
-    "World Toilet Day",
-    "World Hypertension Day",
-    "World First Aid Day",
-    "International Day of Education"
-   ],
-   "answer": 0,
-   "explanation": "19 November is observed as World Toilet Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00146",
-   "question": "Which of the following days is observed on 15 September?",
-   "options": [
-    "Republic Day (India)",
-    "World Toilet Day",
-    "Engineers' Day (India)",
-    "World AIDS Day"
+    "World Water Day",
+    "Teachers' Day (India)",
+    "Children's Day (India)",
+    "World Photography Day"
    ],
    "answer": 2,
-   "explanation": "15 September is observed as Engineers' Day (India).",
+   "explanation": "14 November is observed as Children's Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00147",
-   "question": "Which of the following days is observed on 17 May?",
-   "options": [
-    "World Television Day",
-    "World Hypertension Day",
-    "National Sports Day (India)",
-    "World Heritage Day"
-   ],
-   "answer": 1,
-   "explanation": "17 May is observed as World Hypertension Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00148",
-   "question": "Which of the following days is observed on 14 December?",
-   "options": [
-    "National Energy Conservation Day (India)",
-    "World AIDS Day",
-    "World Wildlife Day",
-    "National Technology Day (India)"
-   ],
-   "answer": 0,
-   "explanation": "14 December is observed as National Energy Conservation Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00149",
-   "question": "Which of the following days is observed on 30 November?",
-   "options": [
-    "World First Aid Day",
-    "Independence Day (USA)",
-    "World Computer Security Day",
-    "International Yoga Day"
-   ],
-   "answer": 2,
-   "explanation": "30 November is observed as World Computer Security Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00150",
-   "question": "Which of the following days is observed on 2 December?",
-   "options": [
-    "World Computer Literacy Day",
-    "World Post Day",
-    "World Tourism Day",
-    "World Animal Day"
-   ],
-   "answer": 0,
-   "explanation": "2 December is observed as World Computer Literacy Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00151",
-   "question": "Which of the following days is observed on 24 January?",
-   "options": [
-    "United Nations Day for South-South Cooperation",
-    "International Day of Education",
-    "International Women's Day",
-    "World Radiography Day"
-   ],
-   "answer": 1,
-   "explanation": "24 January is observed as International Day of Education.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00152",
-   "question": "Which of the following days is observed on 3 May?",
-   "options": [
-    "International Day of the Girl Child",
-    "World Press Freedom Day",
-    "International Women's Day",
-    "World Energy Conservation Day"
-   ],
-   "answer": 1,
-   "explanation": "3 May is observed as World Press Freedom Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00153",
-   "question": "Which of the following days is observed on 18 April?",
-   "options": [
-    "World Heritage Day",
-    "World Radio Day",
-    "World Cancer Day",
-    "World Refugee Day"
-   ],
-   "answer": 0,
-   "explanation": "18 April is observed as World Heritage Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00154",
-   "question": "Which of the following days is observed on 24 January?",
-   "options": [
-    "World Radiography Day",
-    "World AIDS Day",
-    "National Girl Child Day (India)",
-    "Constitution Day (India)"
-   ],
-   "answer": 2,
-   "explanation": "24 January is observed as National Girl Child Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00155",
+   "id": "days-events-00134",
    "question": "Which of the following days is observed on 4 July?",
    "options": [
-    "Doctors' Day (India)",
+    "World Radiography Day",
+    "Kargil Vijay Diwas",
     "World Philosophy Day",
-    "Children's Day (India)",
     "Independence Day (USA)"
    ],
    "answer": 3,
@@ -2341,58 +2026,643 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00156",
-   "question": "Which of the following days is observed on 29 August?",
+   "id": "days-events-00135",
+   "question": "Which of the following days is observed on 21 May?",
    "options": [
-    "World Standards Day",
+    "International Tea Day",
+    "International Anti-Corruption Day",
     "National Sports Day (India)",
-    "International Day of Democracy",
-    "World AIDS Day"
+    "World Tourism Day"
+   ],
+   "answer": 0,
+   "explanation": "21 May is observed as International Tea Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00136",
+   "question": "Which of the following days is observed on 11 May?",
+   "options": [
+    "National Sports Day (India)",
+    "World Animal Day",
+    "Human Rights Day",
+    "National Technology Day (India)"
+   ],
+   "answer": 3,
+   "explanation": "11 May is observed as National Technology Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00137",
+   "question": "Which of the following days is observed on 20 May?",
+   "options": [
+    "World Students' Day",
+    "International Yoga Day",
+    "World Bee Day",
+    "World Health Day"
+   ],
+   "answer": 2,
+   "explanation": "20 May is observed as World Bee Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00138",
+   "question": "Which of the following days is observed on 17 November?",
+   "options": [
+    "National Mathematics Day (India)",
+    "Gandhi Jayanti",
+    "International Students' Day",
+    "World Computer Literacy Day"
+   ],
+   "answer": 2,
+   "explanation": "17 November is observed as International Students' Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00139",
+   "question": "Which of the following days is observed on 22 December?",
+   "options": [
+    "International Yoga Day",
+    "Gandhi Jayanti",
+    "Constitution Day (India)",
+    "National Mathematics Day (India)"
+   ],
+   "answer": 3,
+   "explanation": "22 December is observed as National Mathematics Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00140",
+   "question": "Which of the following days is observed on 29 September?",
+   "options": [
+    "World Sparrow Day",
+    "International Day of the Girl Child",
+    "World Braille Day",
+    "World Heart Day"
+   ],
+   "answer": 3,
+   "explanation": "29 September is observed as World Heart Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00141",
+   "question": "Which of the following days is observed on 12 May?",
+   "options": [
+    "International Yoga Day",
+    "International Nurses Day",
+    "World Students' Day",
+    "World Refugee Day"
    ],
    "answer": 1,
-   "explanation": "29 August is observed as National Sports Day (India).",
+   "explanation": "12 May is observed as International Nurses Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00142",
+   "question": "Which of the following days is observed on 1 May?",
+   "options": [
+    "International Labour Day",
+    "International Tea Day",
+    "World First Aid Day",
+    "World Environment Day"
+   ],
+   "answer": 0,
+   "explanation": "1 May is observed as International Labour Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00143",
+   "question": "Which of the following days is observed on 22 April?",
+   "options": [
+    "World Wildlife Day",
+    "World Ozone Day",
+    "International Mountain Day",
+    "Earth Day"
+   ],
+   "answer": 3,
+   "explanation": "22 April is observed as Earth Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00144",
+   "question": "Which of the following days is observed on 30 April?",
+   "options": [
+    "World Food Day",
+    "Independence Day (USA)",
+    "World Cancer Day",
+    "International Jazz Day"
+   ],
+   "answer": 3,
+   "explanation": "30 April is observed as International Jazz Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00145",
+   "question": "Which of the following days is observed on 28 July?",
+   "options": [
+    "World Hypertension Day",
+    "World Nature Conservation Day",
+    "World Computer Security Day",
+    "National Energy Conservation Day (India)"
+   ],
+   "answer": 1,
+   "explanation": "28 July is observed as World Nature Conservation Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00146",
+   "question": "Which of the following days is observed on 2 February?",
+   "options": [
+    "World Nature Conservation Day",
+    "World Wetlands Day",
+    "Earth Day",
+    "World Statistics Day"
+   ],
+   "answer": 1,
+   "explanation": "2 February is observed as World Wetlands Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00147",
+   "question": "Which of the following days is observed on fourth Sunday of September?",
+   "options": [
+    "International Mother Earth Day",
+    "International Day of Democracy",
+    "National Energy Conservation Day (India)",
+    "World Rivers Day"
+   ],
+   "answer": 3,
+   "explanation": "fourth Sunday of September is observed as World Rivers Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00148",
+   "question": "Which of the following days is observed on 14 December?",
+   "options": [
+    "Doctors' Day (India)",
+    "World Bee Day",
+    "Gandhi Jayanti",
+    "National Energy Conservation Day (India)"
+   ],
+   "answer": 3,
+   "explanation": "14 December is observed as National Energy Conservation Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00149",
+   "question": "Which of the following days is observed on 13 November?",
+   "options": [
+    "World Braille Day",
+    "World Kindness Day",
+    "International Tea Day",
+    "World Vegan Day"
+   ],
+   "answer": 1,
+   "explanation": "13 November is observed as World Kindness Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00150",
+   "question": "Which of the following days is observed on 25 January?",
+   "options": [
+    "World Meteorological Day",
+    "National Mathematics Day (India)",
+    "National Voters' Day (India)",
+    "World Population Day"
+   ],
+   "answer": 2,
+   "explanation": "25 January is observed as National Voters' Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00151",
+   "question": "Which of the following days is observed on 9 October?",
+   "options": [
+    "National Youth Day (India)",
+    "World Post Day",
+    "Constitution Day (India)",
+    "Gandhi Jayanti"
+   ],
+   "answer": 1,
+   "explanation": "9 October is observed as World Post Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00152",
+   "question": "Which of the following days is observed on 16 September?",
+   "options": [
+    "World Ozone Day",
+    "World Radio Day",
+    "International Day of the World's Indigenous Peoples",
+    "World Meteorological Day"
+   ],
+   "answer": 0,
+   "explanation": "16 September is observed as World Ozone Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00153",
+   "question": "Which of the following days is observed on 17 May?",
+   "options": [
+    "World Environment Day",
+    "International Mountain Day",
+    "World Hypertension Day",
+    "World Habitat Day"
+   ],
+   "answer": 2,
+   "explanation": "17 May is observed as World Hypertension Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00154",
+   "question": "Which of the following days is observed on 24 January?",
+   "options": [
+    "National Girl Child Day (India)",
+    "Earth Day",
+    "World Book Day",
+    "International Asteroid Day"
+   ],
+   "answer": 0,
+   "explanation": "24 January is observed as National Girl Child Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00155",
+   "question": "Which of the following days is observed on 28 July?",
+   "options": [
+    "Gandhi Jayanti",
+    "World Vegan Day",
+    "World Pulses Day",
+    "World Hepatitis Day"
+   ],
+   "answer": 3,
+   "explanation": "28 July is observed as World Hepatitis Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00156",
+   "question": "Which of the following days is observed on 4 October?",
+   "options": [
+    "World Water Day",
+    "Constitution Day (India)",
+    "World Animal Day",
+    "World Diabetes Day"
+   ],
+   "answer": 2,
+   "explanation": "4 October is observed as World Animal Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00157",
-   "question": "Which of the following days is observed on 19 August?",
+   "question": "Which of the following days is observed on 20 June?",
    "options": [
-    "International Mother Language Day",
-    "World Meteorological Day",
-    "World Heart Day",
-    "World Photography Day"
+    "World Hindi Day",
+    "World Animal Day",
+    "World Habitat Day",
+    "World Refugee Day"
    ],
    "answer": 3,
-   "explanation": "19 August is observed as World Photography Day.",
+   "explanation": "20 June is observed as World Refugee Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00158",
-   "question": "Which of the following days is observed on 5 September?",
+   "question": "Which of the following days is observed on 12 September?",
    "options": [
-    "Doctors' Day (India)",
-    "International Nurses Day",
-    "Teachers' Day (India)",
-    "International Mother Earth Day"
+    "World Food Day",
+    "World Bee Day",
+    "United Nations Day for South-South Cooperation",
+    "Constitution Day (India)"
    ],
    "answer": 2,
-   "explanation": "5 September is observed as Teachers' Day (India).",
+   "explanation": "12 September is observed as United Nations Day for South-South Cooperation.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00159",
-   "question": "Which of the following days is observed on 22 March?",
+   "question": "Which of the following days is observed on 23 April?",
+   "options": [
+    "International Labour Day",
+    "World Hypertension Day",
+    "World Book Day",
+    "World Television Day"
+   ],
+   "answer": 2,
+   "explanation": "23 April is observed as World Book Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00160",
+   "question": "Which of the following days is observed on 1 November?",
+   "options": [
+    "National Science Day (India)",
+    "World Oceans Day",
+    "World Vegan Day",
+    "World Food Day"
+   ],
+   "answer": 2,
+   "explanation": "1 November is observed as World Vegan Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00161",
+   "question": "Which of the following days is observed on third Thursday of November?",
+   "options": [
+    "National Technology Day (India)",
+    "National Girl Child Day (India)",
+    "World Computer Literacy Day",
+    "World Philosophy Day"
+   ],
+   "answer": 3,
+   "explanation": "third Thursday of November is observed as World Philosophy Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00162",
+   "question": "Which of the following days is observed on 24 January?",
+   "options": [
+    "International Day of the Girl Child",
+    "World Hindi Day",
+    "World Hepatitis Day",
+    "International Day of Education"
+   ],
+   "answer": 3,
+   "explanation": "24 January is observed as International Day of Education.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00163",
+   "question": "Which of the following days is observed on 26 January?",
    "options": [
     "Earth Day",
+    "Republic Day (India)",
+    "World Computer Security Day",
+    "World Environment Day"
+   ],
+   "answer": 1,
+   "explanation": "26 January is observed as Republic Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00164",
+   "question": "Which of the following days is observed on 20 October?",
+   "options": [
+    "Earth Day",
+    "International Mother Earth Day",
+    "World Osteoporosis Day",
+    "World Sparrow Day"
+   ],
+   "answer": 2,
+   "explanation": "20 October is observed as World Osteoporosis Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00165",
+   "question": "Which of the following days is observed on 27 September?",
+   "options": [
+    "World Tourism Day",
+    "Independence Day (USA)",
+    "World AIDS Day",
+    "World Hepatitis Day"
+   ],
+   "answer": 0,
+   "explanation": "27 September is observed as World Tourism Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00166",
+   "question": "Which of the following days is observed on 8 September?",
+   "options": [
+    "National Youth Day (India)",
+    "International Jazz Day",
+    "International Literacy Day",
+    "Doctors' Day (India)"
+   ],
+   "answer": 2,
+   "explanation": "8 September is observed as International Literacy Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00167",
+   "question": "Which of the following days is observed on 9 December?",
+   "options": [
+    "United Nations Day",
+    "International Anti-Corruption Day",
+    "World Polio Day",
+    "World Population Day"
+   ],
+   "answer": 1,
+   "explanation": "9 December is observed as International Anti-Corruption Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00168",
+   "question": "Which of the following days is observed on 2 December?",
+   "options": [
+    "World Rivers Day",
+    "World Computer Literacy Day",
+    "World Radio Day",
+    "World Pulses Day"
+   ],
+   "answer": 1,
+   "explanation": "2 December is observed as World Computer Literacy Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00169",
+   "question": "Which of the following days is observed on 8 May?",
+   "options": [
+    "World Red Cross Day",
+    "World Hepatitis Day",
+    "World Vegan Day",
+    "World Osteoporosis Day"
+   ],
+   "answer": 0,
+   "explanation": "8 May is observed as World Red Cross Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00170",
+   "question": "Which of the following days is observed on 11 December?",
+   "options": [
+    "World Meteorological Day",
+    "International Mountain Day",
     "World Ozone Day",
+    "World Food Day"
+   ],
+   "answer": 1,
+   "explanation": "11 December is observed as International Mountain Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00171",
+   "question": "Which of the following days is observed on 8 November?",
+   "options": [
+    "Earth Day",
+    "World Vegan Day",
+    "World Ozone Day",
+    "World Radiography Day"
+   ],
+   "answer": 3,
+   "explanation": "8 November is observed as World Radiography Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00172",
+   "question": "Which of the following days is observed on 10 December?",
+   "options": [
+    "International Jazz Day",
+    "Human Rights Day",
+    "World Cancer Day",
+    "International Tea Day"
+   ],
+   "answer": 1,
+   "explanation": "10 December is observed as Human Rights Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00173",
+   "question": "Which of the following days is observed on 18 April?",
+   "options": [
+    "International Migrants Day",
+    "World Food Day",
+    "World Heritage Day",
+    "World Nature Conservation Day"
+   ],
+   "answer": 2,
+   "explanation": "18 April is observed as World Heritage Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00174",
+   "question": "Which of the following days is observed on 21 September?",
+   "options": [
+    "Kargil Vijay Diwas",
+    "World Diabetes Day",
+    "World Standards Day",
+    "International Day of Peace"
+   ],
+   "answer": 3,
+   "explanation": "21 September is observed as International Day of Peace.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00175",
+   "question": "Which of the following days is observed on 10 October?",
+   "options": [
+    "United Nations Day",
+    "International Tea Day",
+    "World Osteoporosis Day",
+    "World Mental Health Day"
+   ],
+   "answer": 3,
+   "explanation": "10 October is observed as World Mental Health Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00176",
+   "question": "Which of the following days is observed on 24 October?",
+   "options": [
+    "World Hindi Day",
+    "World Heritage Day",
+    "World Oceans Day",
+    "World Polio Day"
+   ],
+   "answer": 3,
+   "explanation": "24 October is observed as World Polio Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00177",
+   "question": "Which of the following days is observed on 22 March?",
+   "options": [
+    "World Braille Day",
+    "International Yoga Day",
     "World Water Day",
-    "World Computer Literacy Day"
+    "Gandhi Jayanti"
    ],
    "answer": 2,
    "explanation": "22 March is observed as World Water Day.",
@@ -2401,56 +2671,116 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00160",
-   "question": "Which of the following days is observed on 2 October?",
+   "id": "days-events-00178",
+   "question": "Which of the following days is observed on 1 June?",
    "options": [
-    "World Sparrow Day",
-    "World AIDS Day",
-    "Gandhi Jayanti",
-    "World Ozone Day"
+    "World Computer Literacy Day",
+    "International Mother Earth Day",
+    "World Milk Day",
+    "World Diabetes Day"
    ],
    "answer": 2,
-   "explanation": "2 October is observed as Gandhi Jayanti.",
+   "explanation": "1 June is observed as World Milk Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00161",
-   "question": "Which of the following days is observed on 21 September?",
+   "id": "days-events-00179",
+   "question": "Which of the following days is observed on 22 April?",
    "options": [
-    "International Day of Peace",
-    "National Youth Day (India)",
-    "World Animal Day",
-    "International Labour Day"
+    "International Literacy Day",
+    "National Girl Child Day (India)",
+    "International Mother Earth Day",
+    "World Cancer Day"
    ],
-   "answer": 0,
-   "explanation": "21 September is observed as International Day of Peace.",
+   "answer": 2,
+   "explanation": "22 April is observed as International Mother Earth Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00162",
-   "question": "Which of the following days is observed on 8 March?",
+   "id": "days-events-00180",
+   "question": "Which of the following days is observed on 15 September?",
    "options": [
-    "World Heritage Day",
-    "International Women's Day",
-    "World Cities Day",
-    "International Day of the World's Indigenous Peoples"
+    "World Computer Security Day",
+    "World Energy Conservation Day",
+    "World Osteoporosis Day",
+    "Engineers' Day (India)"
    ],
-   "answer": 1,
-   "explanation": "8 March is observed as International Women's Day.",
+   "answer": 3,
+   "explanation": "15 September is observed as Engineers' Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00163",
+   "id": "days-events-00181",
+   "question": "Which of the following days is observed on 18 December?",
+   "options": [
+    "Children's Day (India)",
+    "World Post Day",
+    "International Migrants Day",
+    "International Jazz Day"
+   ],
+   "answer": 2,
+   "explanation": "18 December is observed as International Migrants Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00182",
+   "question": "Which of the following days is observed on 16 October?",
+   "options": [
+    "Republic Day (India)",
+    "World Radio Day",
+    "World Vegan Day",
+    "World Food Day"
+   ],
+   "answer": 3,
+   "explanation": "16 October is observed as World Food Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00183",
+   "question": "Which of the following days is observed on 3 March?",
+   "options": [
+    "World Book Day",
+    "World First Aid Day",
+    "World Wildlife Day",
+    "International Mountain Day"
+   ],
+   "answer": 2,
+   "explanation": "3 March is observed as World Wildlife Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00184",
+   "question": "Which of the following days is observed on 23 March?",
+   "options": [
+    "United Nations Day",
+    "International Day of the Girl Child",
+    "World Meteorological Day",
+    "National Youth Day (India)"
+   ],
+   "answer": 2,
+   "explanation": "23 March is observed as World Meteorological Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00185",
    "question": "Which of the following days is observed on 31 October?",
    "options": [
-    "International Asteroid Day",
-    "World Hepatitis Day",
+    "World Nature Conservation Day",
+    "International Migrants Day",
     "World Cities Day",
     "International Day of the World's Indigenous Peoples"
    ],
@@ -2461,658 +2791,28 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00164",
-   "question": "Which of the following days is observed on 30 June?",
-   "options": [
-    "United Nations Day for South-South Cooperation",
-    "International Asteroid Day",
-    "World Wetlands Day",
-    "World Computer Literacy Day"
-   ],
-   "answer": 1,
-   "explanation": "30 June is observed as International Asteroid Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00165",
-   "question": "Which of the following days is observed on 2 February?",
-   "options": [
-    "World Environment Day",
-    "International Migrants Day",
-    "World Wetlands Day",
-    "World Toilet Day"
-   ],
-   "answer": 2,
-   "explanation": "2 February is observed as World Wetlands Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00166",
-   "question": "Which of the following days is observed on 20 May?",
-   "options": [
-    "World Press Freedom Day",
-    "World Bee Day",
-    "Independence Day (India)",
-    "International Students' Day"
-   ],
-   "answer": 1,
-   "explanation": "20 May is observed as World Bee Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00167",
-   "question": "Which of the following days is observed on 7 April?",
-   "options": [
-    "World Post Day",
-    "International Day of Education",
-    "Independence Day (India)",
-    "World Health Day"
-   ],
-   "answer": 3,
-   "explanation": "7 April is observed as World Health Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00168",
-   "question": "Which of the following days is observed on second Saturday of September?",
-   "options": [
-    "Kargil Vijay Diwas",
-    "World Cities Day",
-    "World First Aid Day",
-    "World Hindi Day"
-   ],
-   "answer": 2,
-   "explanation": "second Saturday of September is observed as World First Aid Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00169",
-   "question": "Which of the following days is observed on 23 March?",
-   "options": [
-    "World Polio Day",
-    "World Press Freedom Day",
-    "World Meteorological Day",
-    "World Post Day"
-   ],
-   "answer": 2,
-   "explanation": "23 March is observed as World Meteorological Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00170",
-   "question": "Which of the following days is observed on 9 August?",
-   "options": [
-    "World Red Cross Day",
-    "World Refugee Day",
-    "International Day of the World's Indigenous Peoples",
-    "World Tourism Day"
-   ],
-   "answer": 2,
-   "explanation": "9 August is observed as International Day of the World's Indigenous Peoples.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00171",
-   "question": "Which of the following days is observed on 21 February?",
-   "options": [
-    "World Toilet Day",
-    "International Mother Language Day",
-    "National Girl Child Day (India)",
-    "World Heritage Day"
-   ],
-   "answer": 1,
-   "explanation": "21 February is observed as International Mother Language Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00172",
-   "question": "Which of the following days is observed on 23 April?",
-   "options": [
-    "United Nations Day for South-South Cooperation",
-    "World Energy Conservation Day",
-    "World Book Day",
-    "World Health Day"
-   ],
-   "answer": 2,
-   "explanation": "23 April is observed as World Book Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00173",
+   "id": "days-events-00186",
    "question": "Which of the following days is observed on 12 January?",
    "options": [
+    "World Animal Day",
+    "World No Tobacco Day",
     "National Youth Day (India)",
-    "International Mother Earth Day",
-    "Constitution Day (India)",
-    "World Milk Day"
+    "World Computer Security Day"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "12 January is observed as National Youth Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "days-events-00174",
-   "question": "Which of the following days is observed on 8 September?",
-   "options": [
-    "World Post Day",
-    "National Mathematics Day (India)",
-    "International Literacy Day",
-    "International Migrants Day"
-   ],
-   "answer": 2,
-   "explanation": "8 September is observed as International Literacy Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00175",
-   "question": "Which of the following days is observed on 16 October?",
-   "options": [
-    "Independence Day (USA)",
-    "World Hindi Day",
-    "World Kindness Day",
-    "World Food Day"
-   ],
-   "answer": 3,
-   "explanation": "16 October is observed as World Food Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00176",
-   "question": "Which of the following days is observed on 20 March?",
-   "options": [
-    "World Bee Day",
-    "Independence Day (India)",
-    "World Sparrow Day",
-    "World First Aid Day"
-   ],
-   "answer": 2,
-   "explanation": "20 March is observed as World Sparrow Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00177",
-   "question": "Which of the following days is observed on 27 September?",
-   "options": [
-    "National Girl Child Day (India)",
-    "World Hypertension Day",
-    "World AIDS Day",
-    "World Tourism Day"
-   ],
-   "answer": 3,
-   "explanation": "27 September is observed as World Tourism Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00178",
-   "question": "Which of the following days is observed on 21 November?",
-   "options": [
-    "Earth Day",
-    "World Television Day",
-    "International Mother Earth Day",
-    "National Youth Day (India)"
-   ],
-   "answer": 1,
-   "explanation": "21 November is observed as World Television Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00179",
-   "question": "Which of the following days is observed on 15 October?",
-   "options": [
-    "World Energy Conservation Day",
-    "World Students' Day",
-    "International Day of the World's Indigenous Peoples",
-    "World First Aid Day"
-   ],
-   "answer": 1,
-   "explanation": "15 October is observed as World Students' Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00180",
-   "question": "Which of the following days is observed on 26 January?",
-   "options": [
-    "World Water Day",
-    "Republic Day (India)",
-    "International Anti-Corruption Day",
-    "World Food Day"
-   ],
-   "answer": 1,
-   "explanation": "26 January is observed as Republic Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00181",
-   "question": "Which of the following days is observed on fourth Sunday of September?",
-   "options": [
-    "National Education Day (India)",
-    "International Literacy Day",
-    "World Rivers Day",
-    "Independence Day (USA)"
-   ],
-   "answer": 2,
-   "explanation": "fourth Sunday of September is observed as World Rivers Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00182",
-   "question": "Which of the following days is observed on 18 December?",
-   "options": [
-    "International Migrants Day",
-    "International Yoga Day",
-    "International Day of the World's Indigenous Peoples",
-    "World Television Day"
-   ],
-   "answer": 0,
-   "explanation": "18 December is observed as International Migrants Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00183",
-   "question": "Which of the following days is observed on 28 February?",
-   "options": [
-    "Earth Day",
-    "World Heritage Day",
-    "World Health Day",
-    "National Science Day (India)"
-   ],
-   "answer": 3,
-   "explanation": "28 February is observed as National Science Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00184",
-   "question": "Which of the following days is observed on 14 October?",
-   "options": [
-    "World Oceans Day",
-    "World Heritage Day",
-    "World Standards Day",
-    "World Pulses Day"
-   ],
-   "answer": 2,
-   "explanation": "14 October is observed as World Standards Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00185",
-   "question": "Which of the following days is observed on 17 November?",
-   "options": [
-    "World Television Day",
-    "International Students' Day",
-    "International Asteroid Day",
-    "International Nurses Day"
-   ],
-   "answer": 1,
-   "explanation": "17 November is observed as International Students' Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00186",
-   "question": "Which of the following days is observed on 12 September?",
-   "options": [
-    "Gandhi Jayanti",
-    "United Nations Day for South-South Cooperation",
-    "National Mathematics Day (India)",
-    "World Radiography Day"
-   ],
-   "answer": 1,
-   "explanation": "12 September is observed as United Nations Day for South-South Cooperation.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "days-events-00187",
-   "question": "Which of the following days is observed on 12 May?",
-   "options": [
-    "World Toilet Day",
-    "World Standards Day",
-    "International Nurses Day",
-    "World Polio Day"
-   ],
-   "answer": 2,
-   "explanation": "12 May is observed as International Nurses Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00188",
-   "question": "Which of the following days is observed on 22 April?",
-   "options": [
-    "Republic Day (India)",
-    "International Mother Earth Day",
-    "International Women's Day",
-    "World Radiography Day"
-   ],
-   "answer": 1,
-   "explanation": "22 April is observed as International Mother Earth Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00189",
-   "question": "Which of the following days is observed on 20 October?",
-   "options": [
-    "Republic Day (India)",
-    "National Youth Day (India)",
-    "World Osteoporosis Day",
-    "World Philosophy Day"
-   ],
-   "answer": 2,
-   "explanation": "20 October is observed as World Osteoporosis Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00190",
-   "question": "Which of the following days is observed on 21 June?",
-   "options": [
-    "National Energy Conservation Day (India)",
-    "International Labour Day",
-    "International Yoga Day",
-    "World Food Day"
-   ],
-   "answer": 2,
-   "explanation": "21 June is observed as International Yoga Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00191",
-   "question": "Which of the following days is observed on 8 June?",
-   "options": [
-    "World Population Day",
-    "World Oceans Day",
-    "World Water Day",
-    "Teachers' Day (India)"
-   ],
-   "answer": 1,
-   "explanation": "8 June is observed as World Oceans Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00192",
-   "question": "Which of the following days is observed on 26 November?",
-   "options": [
-    "Constitution Day (India)",
-    "World Toilet Day",
-    "National Education Day (India)",
-    "Human Rights Day"
-   ],
-   "answer": 0,
-   "explanation": "26 November is observed as Constitution Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00193",
-   "question": "Which of the following days is observed on 11 October?",
-   "options": [
-    "World Pulses Day",
-    "International Day of the Girl Child",
-    "National Girl Child Day (India)",
-    "World Hypertension Day"
-   ],
-   "answer": 1,
-   "explanation": "11 October is observed as International Day of the Girl Child.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00194",
-   "question": "Which of the following days is observed on 5 June?",
-   "options": [
-    "World Statistics Day",
-    "World Heritage Day",
-    "World Sparrow Day",
-    "World Environment Day"
-   ],
-   "answer": 3,
-   "explanation": "5 June is observed as World Environment Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00195",
-   "question": "Which of the following days is observed on 14 November?",
-   "options": [
-    "International Tea Day",
-    "International Mother Earth Day",
-    "Doctors' Day (India)",
-    "Children's Day (India)"
-   ],
-   "answer": 3,
-   "explanation": "14 November is observed as Children's Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00196",
-   "question": "Which of the following days is observed on 11 November?",
-   "options": [
-    "World Osteoporosis Day",
-    "United Nations Day",
-    "International Asteroid Day",
-    "National Education Day (India)"
-   ],
-   "answer": 3,
-   "explanation": "11 November is observed as National Education Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00197",
-   "question": "Which of the following days is observed on 4 February?",
-   "options": [
-    "World Pulses Day",
-    "National Science Day (India)",
-    "Children's Day (India)",
-    "World Cancer Day"
-   ],
-   "answer": 3,
-   "explanation": "4 February is observed as World Cancer Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00198",
-   "question": "Which of the following days is observed on 1 July?",
-   "options": [
-    "Doctors' Day (India)",
-    "World Hepatitis Day",
-    "International Day of Democracy",
-    "United Nations Day"
-   ],
-   "answer": 0,
-   "explanation": "1 July is observed as Doctors' Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00199",
-   "question": "Which of the following days is observed on 20 October?",
-   "options": [
-    "World Statistics Day",
-    "International Yoga Day",
-    "Gandhi Jayanti",
-    "World Tourism Day"
-   ],
-   "answer": 0,
-   "explanation": "20 October is observed as World Statistics Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00200",
-   "question": "Which of the following days is observed on 25 January?",
-   "options": [
-    "World Habitat Day",
-    "World Refugee Day",
-    "National Voters' Day (India)",
-    "National Youth Day (India)"
-   ],
-   "answer": 2,
-   "explanation": "25 January is observed as National Voters' Day (India).",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00201",
-   "question": "Which of the following days is observed on 1 June?",
-   "options": [
-    "World Habitat Day",
-    "World Osteoporosis Day",
-    "World Milk Day",
-    "World Wetlands Day"
-   ],
-   "answer": 2,
-   "explanation": "1 June is observed as World Milk Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00202",
-   "question": "Which of the following days is observed on 24 October?",
-   "options": [
-    "World Vegan Day",
-    "Kargil Vijay Diwas",
-    "World Polio Day",
-    "Constitution Day (India)"
-   ],
-   "answer": 2,
-   "explanation": "24 October is observed as World Polio Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00203",
-   "question": "Which of the following days is observed on 10 October?",
-   "options": [
-    "World Mental Health Day",
-    "United Nations Day for South-South Cooperation",
-    "International Nurses Day",
-    "Human Rights Day"
-   ],
-   "answer": 0,
-   "explanation": "10 October is observed as World Mental Health Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00204",
-   "question": "Which of the following days is observed on 8 November?",
-   "options": [
-    "Kargil Vijay Diwas",
-    "World Radiography Day",
-    "World Ozone Day",
-    "International Anti-Corruption Day"
-   ],
-   "answer": 1,
-   "explanation": "8 November is observed as World Radiography Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00205",
-   "question": "Which of the following days is observed on 4 October?",
-   "options": [
-    "World Statistics Day",
-    "World Habitat Day",
-    "World Radiography Day",
-    "World Animal Day"
-   ],
-   "answer": 3,
-   "explanation": "4 October is observed as World Animal Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00206",
-   "question": "Which of the following days is observed on 22 April?",
-   "options": [
-    "International Yoga Day",
-    "United Nations Day for South-South Cooperation",
-    "United Nations Day",
-    "Earth Day"
-   ],
-   "answer": 3,
-   "explanation": "22 April is observed as Earth Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00207",
    "question": "Which of the following days is observed on 1 December?",
    "options": [
-    "International Mountain Day",
+    "Constitution Day (India)",
     "World AIDS Day",
-    "World Wildlife Day",
-    "World Habitat Day"
+    "World Nature Conservation Day",
+    "World Oceans Day"
    ],
    "answer": 1,
    "explanation": "1 December is observed as World AIDS Day.",
@@ -3121,28 +2821,358 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00208",
-   "question": "Which of the following days is observed on 14 December?",
+   "id": "days-events-00188",
+   "question": "Which of the following days is observed on 5 June?",
+   "options": [
+    "World Polio Day",
+    "World Animal Day",
+    "World Environment Day",
+    "World Press Freedom Day"
+   ],
+   "answer": 2,
+   "explanation": "5 June is observed as World Environment Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00189",
+   "question": "Which of the following days is observed on 15 October?",
+   "options": [
+    "International Asteroid Day",
+    "World Students' Day",
+    "World Animal Day",
+    "World Tourism Day"
+   ],
+   "answer": 1,
+   "explanation": "15 October is observed as World Students' Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00190",
+   "question": "Which of the following days is observed on 11 October?",
+   "options": [
+    "World Tourism Day",
+    "World Hindi Day",
+    "International Day of the Girl Child",
+    "Kargil Vijay Diwas"
+   ],
+   "answer": 2,
+   "explanation": "11 October is observed as International Day of the Girl Child.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00191",
+   "question": "Which of the following days is observed on first Monday of October?",
+   "options": [
+    "International Day of Democracy",
+    "World Wildlife Day",
+    "World Habitat Day",
+    "World Oceans Day"
+   ],
+   "answer": 2,
+   "explanation": "first Monday of October is observed as World Habitat Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00192",
+   "question": "Which of the following days is observed on 8 March?",
    "options": [
     "World Energy Conservation Day",
-    "International Literacy Day",
-    "International Mother Earth Day",
+    "World Diabetes Day",
+    "World Red Cross Day",
+    "International Women's Day"
+   ],
+   "answer": 3,
+   "explanation": "8 March is observed as International Women's Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00193",
+   "question": "Which of the following days is observed on 10 February?",
+   "options": [
+    "World Pulses Day",
+    "National Energy Conservation Day (India)",
+    "International Jazz Day",
     "Teachers' Day (India)"
    ],
    "answer": 0,
+   "explanation": "10 February is observed as World Pulses Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00194",
+   "question": "Which of the following days is observed on 11 July?",
+   "options": [
+    "Earth Day",
+    "World Population Day",
+    "National Mathematics Day (India)",
+    "World Television Day"
+   ],
+   "answer": 1,
+   "explanation": "11 July is observed as World Population Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00195",
+   "question": "Which of the following days is observed on 30 June?",
+   "options": [
+    "Human Rights Day",
+    "International Women's Day",
+    "World Red Cross Day",
+    "International Asteroid Day"
+   ],
+   "answer": 3,
+   "explanation": "30 June is observed as International Asteroid Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00196",
+   "question": "Which of the following days is observed on 15 September?",
+   "options": [
+    "International Day of Democracy",
+    "International Students' Day",
+    "International Literacy Day",
+    "National Science Day (India)"
+   ],
+   "answer": 0,
+   "explanation": "15 September is observed as International Day of Democracy.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00197",
+   "question": "Which of the following days is observed on 21 November?",
+   "options": [
+    "International Day of Democracy",
+    "World Radio Day",
+    "World Television Day",
+    "Engineers' Day (India)"
+   ],
+   "answer": 2,
+   "explanation": "21 November is observed as World Television Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00198",
+   "question": "Which of the following days is observed on 29 August?",
+   "options": [
+    "World Philosophy Day",
+    "World Health Day",
+    "World Nature Conservation Day",
+    "National Sports Day (India)"
+   ],
+   "answer": 3,
+   "explanation": "29 August is observed as National Sports Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00199",
+   "question": "Which of the following days is observed on 14 December?",
+   "options": [
+    "World Heart Day",
+    "International Nurses Day",
+    "World Energy Conservation Day",
+    "International Jazz Day"
+   ],
+   "answer": 2,
    "explanation": "14 December is observed as World Energy Conservation Day.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
+   "id": "days-events-00200",
+   "question": "Which of the following days is observed on 20 March?",
+   "options": [
+    "World Sparrow Day",
+    "World Radiography Day",
+    "World Heritage Day",
+    "World Meteorological Day"
+   ],
+   "answer": 0,
+   "explanation": "20 March is observed as World Sparrow Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00201",
+   "question": "Which of the following days is observed on 14 October?",
+   "options": [
+    "World Meteorological Day",
+    "World Standards Day",
+    "World Population Day",
+    "World Toilet Day"
+   ],
+   "answer": 1,
+   "explanation": "14 October is observed as World Standards Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00202",
+   "question": "Which of the following days is observed on 21 February?",
+   "options": [
+    "International Asteroid Day",
+    "International Mother Language Day",
+    "World Wildlife Day",
+    "World Statistics Day"
+   ],
+   "answer": 1,
+   "explanation": "21 February is observed as International Mother Language Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00203",
+   "question": "Which of the following days is observed on 5 September?",
+   "options": [
+    "United Nations Day for South-South Cooperation",
+    "International Day of the World's Indigenous Peoples",
+    "Teachers' Day (India)",
+    "World Braille Day"
+   ],
+   "answer": 2,
+   "explanation": "5 September is observed as Teachers' Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00204",
+   "question": "Which of the following days is observed on 3 May?",
+   "options": [
+    "International Day of the Girl Child",
+    "World Polio Day",
+    "World Philosophy Day",
+    "World Press Freedom Day"
+   ],
+   "answer": 3,
+   "explanation": "3 May is observed as World Press Freedom Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00205",
+   "question": "Which of the following days is observed on 13 February?",
+   "options": [
+    "World Radio Day",
+    "World Diabetes Day",
+    "International Jazz Day",
+    "World Philosophy Day"
+   ],
+   "answer": 0,
+   "explanation": "13 February is observed as World Radio Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00206",
+   "question": "Which of the following days is observed on 7 April?",
+   "options": [
+    "World Health Day",
+    "Independence Day (India)",
+    "World Radio Day",
+    "World Bee Day"
+   ],
+   "answer": 0,
+   "explanation": "7 April is observed as World Health Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00207",
+   "question": "Which of the following days is observed on 20 October?",
+   "options": [
+    "International Literacy Day",
+    "World Statistics Day",
+    "Independence Day (USA)",
+    "International Day of the World's Indigenous Peoples"
+   ],
+   "answer": 1,
+   "explanation": "20 October is observed as World Statistics Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00208",
+   "question": "Which of the following days is observed on 9 August?",
+   "options": [
+    "World Heritage Day",
+    "National Youth Day (India)",
+    "International Day of the World's Indigenous Peoples",
+    "World Standards Day"
+   ],
+   "answer": 2,
+   "explanation": "9 August is observed as International Day of the World's Indigenous Peoples.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "days-events-00209",
+   "question": "Which of the following days is observed on 19 November?",
+   "options": [
+    "World Pulses Day",
+    "Engineers' Day (India)",
+    "United Nations Day for South-South Cooperation",
+    "World Toilet Day"
+   ],
+   "answer": 3,
+   "explanation": "19 November is observed as World Toilet Day.",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00210",
+   "question": "Which of the following days is observed on 1 July?",
+   "options": [
+    "Doctors' Day (India)",
+    "World Mental Health Day",
+    "World No Tobacco Day",
+    "World Heart Day"
+   ],
+   "answer": 0,
+   "explanation": "1 July is observed as Doctors' Day (India).",
+   "topic": "Important Days",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "days-events-00211",
    "question": "Which of the following days is observed on 26 July?",
    "options": [
     "Kargil Vijay Diwas",
-    "World Energy Conservation Day",
-    "World Diabetes Day",
-    "International Literacy Day"
+    "United Nations Day",
+    "World Heart Day",
+    "Engineers' Day (India)"
    ],
    "answer": 0,
    "explanation": "26 July is observed as Kargil Vijay Diwas.",
@@ -3151,286 +3181,256 @@
    "source": "generated"
   },
   {
-   "id": "days-events-00210",
-   "question": "Which of the following days is observed on 21 May?",
-   "options": [
-    "International Tea Day",
-    "International Yoga Day",
-    "World Press Freedom Day",
-    "Earth Day"
-   ],
-   "answer": 0,
-   "explanation": "21 May is observed as International Tea Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "days-events-00211",
-   "question": "Which of the following days is observed on 29 September?",
-   "options": [
-    "Teachers' Day (India)",
-    "World Heart Day",
-    "World Computer Security Day",
-    "International Yoga Day"
-   ],
-   "answer": 1,
-   "explanation": "29 September is observed as World Heart Day.",
-   "topic": "Important Days",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "days-events-00212",
-   "question": "Which of the following days is observed on 13 November?",
+   "question": "Which of the following days is observed on 26 November?",
    "options": [
-    "World Mental Health Day",
-    "International Day of Education",
-    "National Technology Day (India)",
-    "World Kindness Day"
+    "National Science Day (India)",
+    "World Water Day",
+    "International Anti-Corruption Day",
+    "Constitution Day (India)"
    ],
    "answer": 3,
-   "explanation": "13 November is observed as World Kindness Day.",
+   "explanation": "26 November is observed as Constitution Day (India).",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00213",
-   "question": "World Health Day falls in which month?",
+   "question": "International Jazz Day falls in which month?",
    "options": [
-    "7 April",
-    "10 October",
-    "23 March",
-    "3 March"
+    "January",
+    "April",
+    "June",
+    "March"
    ],
-   "answer": 0,
-   "explanation": "World Health Day is observed on 7 April.",
+   "answer": 1,
+   "explanation": "International Jazz Day is observed on 30 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00214",
-   "question": "World First Aid Day falls in which month?",
+   "question": "Teachers' Day (India) falls in which month?",
    "options": [
-    "13 November",
-    "19 November",
-    "21 November",
-    "second Saturday of September"
+    "June",
+    "September",
+    "February",
+    "December"
    ],
-   "answer": 3,
-   "explanation": "World First Aid Day is observed on second Saturday of September.",
+   "answer": 1,
+   "explanation": "Teachers' Day (India) is observed on 5 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00215",
-   "question": "World Diabetes Day falls in which month?",
+   "question": "World Nature Conservation Day falls in which month?",
    "options": [
-    "5 June",
-    "14 November",
-    "3 May",
-    "21 September"
+    "August",
+    "July",
+    "April",
+    "May"
    ],
    "answer": 1,
-   "explanation": "World Diabetes Day is observed on 14 November.",
+   "explanation": "World Nature Conservation Day is observed on 28 July, which falls in July.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00216",
-   "question": "World Cities Day falls in which month?",
+   "question": "Human Rights Day falls in which month?",
    "options": [
-    "4 February",
-    "31 October",
-    "10 February",
-    "10 December"
+    "December",
+    "May",
+    "March",
+    "April"
    ],
-   "answer": 1,
-   "explanation": "World Cities Day is observed on 31 October.",
+   "answer": 0,
+   "explanation": "Human Rights Day is observed on 10 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00217",
-   "question": "International Students' Day falls in which month?",
+   "question": "World Mental Health Day falls in which month?",
    "options": [
-    "9 December",
-    "17 November",
-    "4 July",
-    "first Monday of October"
+    "November",
+    "October",
+    "May",
+    "February"
    ],
    "answer": 1,
-   "explanation": "International Students' Day is observed on 17 November.",
+   "explanation": "World Mental Health Day is observed on 10 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00218",
-   "question": "Constitution Day (India) falls in which month?",
+   "question": "World Braille Day falls in which month?",
    "options": [
-    "23 April",
-    "26 November",
-    "27 September",
-    "20 May"
+    "January",
+    "November",
+    "December",
+    "February"
    ],
-   "answer": 1,
-   "explanation": "Constitution Day (India) is observed on 26 November.",
+   "answer": 0,
+   "explanation": "World Braille Day is observed on 4 January, which falls in January.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00219",
-   "question": "Doctors' Day (India) falls in which month?",
+   "question": "Independence Day (India) falls in which month?",
    "options": [
-    "5 June",
-    "8 March",
-    "24 October",
-    "1 July"
+    "September",
+    "October",
+    "January",
+    "August"
    ],
    "answer": 3,
-   "explanation": "Doctors' Day (India) is observed on 1 July.",
+   "explanation": "Independence Day (India) is observed on 15 August, which falls in August.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00220",
-   "question": "World Hepatitis Day falls in which month?",
+   "question": "International Day of the Girl Child falls in which month?",
    "options": [
-    "27 September",
-    "21 November",
-    "19 November",
-    "28 July"
+    "October",
+    "February",
+    "March",
+    "January"
    ],
-   "answer": 3,
-   "explanation": "World Hepatitis Day is observed on 28 July.",
+   "answer": 0,
+   "explanation": "International Day of the Girl Child is observed on 11 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00221",
-   "question": "World Radiography Day falls in which month?",
+   "question": "Independence Day (USA) falls in which month?",
    "options": [
-    "8 November",
-    "26 July",
-    "4 July",
-    "7 April"
+    "July",
+    "June",
+    "August",
+    "September"
    ],
    "answer": 0,
-   "explanation": "World Radiography Day is observed on 8 November.",
+   "explanation": "Independence Day (USA) is observed on 4 July, which falls in July.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00222",
-   "question": "World Habitat Day falls in which month?",
+   "question": "World Energy Conservation Day falls in which month?",
    "options": [
-    "8 November",
-    "14 December",
-    "first Monday of October",
-    "30 November"
+    "November",
+    "August",
+    "January",
+    "December"
    ],
-   "answer": 2,
-   "explanation": "World Habitat Day is observed on first Monday of October.",
+   "answer": 3,
+   "explanation": "World Energy Conservation Day is observed on 14 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00223",
-   "question": "World Statistics Day falls in which month?",
+   "question": "International Tea Day falls in which month?",
    "options": [
-    "4 February",
-    "22 December",
-    "20 October",
-    "9 October"
+    "April",
+    "May",
+    "August",
+    "July"
    ],
-   "answer": 2,
-   "explanation": "World Statistics Day is observed on 20 October.",
+   "answer": 1,
+   "explanation": "International Tea Day is observed on 21 May, which falls in May.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00224",
-   "question": "Independence Day (USA) falls in which month?",
+   "question": "World Pulses Day falls in which month?",
    "options": [
-    "1 July",
-    "4 July",
-    "16 September",
-    "16 October"
+    "March",
+    "November",
+    "February",
+    "December"
    ],
-   "answer": 1,
-   "explanation": "Independence Day (USA) is observed on 4 July.",
+   "answer": 2,
+   "explanation": "World Pulses Day is observed on 10 February, which falls in February.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00225",
-   "question": "World Heart Day falls in which month?",
+   "question": "International Labour Day falls in which month?",
    "options": [
-    "24 October",
-    "29 September",
-    "9 October",
-    "19 November"
+    "May",
+    "April",
+    "November",
+    "September"
    ],
-   "answer": 1,
-   "explanation": "World Heart Day is observed on 29 September.",
+   "answer": 0,
+   "explanation": "International Labour Day is observed on 1 May, which falls in May.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00226",
-   "question": "International Mother Earth Day falls in which month?",
+   "question": "World Health Day falls in which month?",
    "options": [
-    "10 December",
-    "12 September",
-    "22 April",
-    "9 October"
+    "November",
+    "October",
+    "August",
+    "April"
    ],
-   "answer": 2,
-   "explanation": "International Mother Earth Day is observed on 22 April.",
+   "answer": 3,
+   "explanation": "World Health Day is observed on 7 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00227",
-   "question": "International Labour Day falls in which month?",
+   "question": "World Computer Security Day falls in which month?",
    "options": [
-    "1 May",
-    "27 September",
-    "13 November",
-    "11 July"
+    "May",
+    "November",
+    "February",
+    "March"
    ],
-   "answer": 0,
-   "explanation": "International Labour Day is observed on 1 May.",
+   "answer": 1,
+   "explanation": "World Computer Security Day is observed on 30 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00228",
-   "question": "World Philosophy Day falls in which month?",
+   "question": "Earth Day falls in which month?",
    "options": [
-    "third Thursday of November",
-    "4 January",
-    "12 May",
-    "21 November"
+    "March",
+    "August",
+    "April",
+    "May"
    ],
-   "answer": 0,
-   "explanation": "World Philosophy Day is observed on third Thursday of November.",
+   "answer": 2,
+   "explanation": "Earth Day is observed on 22 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
@@ -3439,778 +3439,778 @@
    "id": "days-events-00229",
    "question": "World Computer Literacy Day falls in which month?",
    "options": [
-    "10 December",
-    "1 November",
-    "8 March",
-    "2 December"
+    "December",
+    "March",
+    "February",
+    "November"
    ],
-   "answer": 3,
-   "explanation": "World Computer Literacy Day is observed on 2 December.",
+   "answer": 0,
+   "explanation": "World Computer Literacy Day is observed on 2 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00230",
-   "question": "World AIDS Day falls in which month?",
+   "question": "World Radio Day falls in which month?",
    "options": [
-    "1 December",
-    "8 May",
-    "4 October",
-    "8 June"
+    "June",
+    "January",
+    "April",
+    "February"
    ],
-   "answer": 0,
-   "explanation": "World AIDS Day is observed on 1 December.",
+   "answer": 3,
+   "explanation": "World Radio Day is observed on 13 February, which falls in February.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00231",
-   "question": "World Nature Conservation Day falls in which month?",
+   "question": "International Day of the World's Indigenous Peoples falls in which month?",
    "options": [
-    "24 October",
-    "28 July",
-    "31 May",
-    "4 February"
+    "September",
+    "January",
+    "August",
+    "March"
    ],
-   "answer": 1,
-   "explanation": "World Nature Conservation Day is observed on 28 July.",
+   "answer": 2,
+   "explanation": "International Day of the World's Indigenous Peoples is observed on 9 August, which falls in August.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00232",
-   "question": "Republic Day (India) falls in which month?",
+   "question": "Gandhi Jayanti falls in which month?",
    "options": [
-    "24 January",
-    "26 January",
-    "21 November",
-    "4 February"
+    "April",
+    "March",
+    "October",
+    "February"
    ],
-   "answer": 1,
-   "explanation": "Republic Day (India) is observed on 26 January.",
+   "answer": 2,
+   "explanation": "Gandhi Jayanti is observed on 2 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00233",
-   "question": "Teachers' Day (India) falls in which month?",
+   "question": "Kargil Vijay Diwas falls in which month?",
    "options": [
-    "22 December",
-    "5 September",
-    "17 May",
-    "26 November"
+    "November",
+    "August",
+    "July",
+    "June"
    ],
-   "answer": 1,
-   "explanation": "Teachers' Day (India) is observed on 5 September.",
+   "answer": 2,
+   "explanation": "Kargil Vijay Diwas is observed on 26 July, which falls in July.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00234",
-   "question": "International Nurses Day falls in which month?",
+   "question": "World Hepatitis Day falls in which month?",
    "options": [
-    "20 June",
-    "12 May",
-    "11 May",
-    "16 September"
+    "February",
+    "January",
+    "April",
+    "July"
    ],
-   "answer": 1,
-   "explanation": "International Nurses Day is observed on 12 May.",
+   "answer": 3,
+   "explanation": "World Hepatitis Day is observed on 28 July, which falls in July.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00235",
-   "question": "Children's Day (India) falls in which month?",
+   "question": "World Refugee Day falls in which month?",
    "options": [
-    "2 December",
-    "1 May",
-    "16 September",
-    "14 November"
+    "April",
+    "August",
+    "June",
+    "March"
    ],
-   "answer": 3,
-   "explanation": "Children's Day (India) is observed on 14 November.",
+   "answer": 2,
+   "explanation": "World Refugee Day is observed on 20 June, which falls in June.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00236",
-   "question": "International Day of the Girl Child falls in which month?",
+   "question": "World Food Day falls in which month?",
    "options": [
-    "11 October",
-    "1 November",
-    "21 June",
-    "20 October"
+    "June",
+    "May",
+    "October",
+    "February"
    ],
-   "answer": 0,
-   "explanation": "International Day of the Girl Child is observed on 11 October.",
+   "answer": 2,
+   "explanation": "World Food Day is observed on 16 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00237",
-   "question": "World Tourism Day falls in which month?",
+   "question": "National Education Day (India) falls in which month?",
    "options": [
-    "12 September",
-    "9 October",
-    "15 September",
-    "27 September"
+    "July",
+    "November",
+    "May",
+    "February"
    ],
-   "answer": 3,
-   "explanation": "World Tourism Day is observed on 27 September.",
+   "answer": 1,
+   "explanation": "National Education Day (India) is observed on 11 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00238",
-   "question": "World Book Day falls in which month?",
+   "question": "World First Aid Day falls in which month?",
    "options": [
-    "22 March",
-    "11 May",
-    "27 September",
-    "23 April"
+    "June",
+    "September",
+    "March",
+    "July"
    ],
-   "answer": 3,
-   "explanation": "World Book Day is observed on 23 April.",
+   "answer": 1,
+   "explanation": "World First Aid Day is observed on second Saturday of September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00239",
-   "question": "National Girl Child Day (India) falls in which month?",
+   "question": "International Yoga Day falls in which month?",
    "options": [
-    "23 March",
-    "24 January",
-    "30 November",
-    "1 May"
+    "November",
+    "June",
+    "October",
+    "September"
    ],
    "answer": 1,
-   "explanation": "National Girl Child Day (India) is observed on 24 January.",
+   "explanation": "International Yoga Day is observed on 21 June, which falls in June.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00240",
-   "question": "International Jazz Day falls in which month?",
+   "question": "International Mother Language Day falls in which month?",
    "options": [
-    "2 December",
-    "30 April",
-    "30 June",
-    "24 October"
+    "June",
+    "February",
+    "September",
+    "October"
    ],
    "answer": 1,
-   "explanation": "International Jazz Day is observed on 30 April.",
+   "explanation": "International Mother Language Day is observed on 21 February, which falls in February.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00241",
-   "question": "World Refugee Day falls in which month?",
+   "question": "World Water Day falls in which month?",
    "options": [
-    "9 August",
-    "20 June",
-    "21 February",
-    "8 June"
+    "March",
+    "January",
+    "August",
+    "October"
    ],
-   "answer": 1,
-   "explanation": "World Refugee Day is observed on 20 June.",
+   "answer": 0,
+   "explanation": "World Water Day is observed on 22 March, which falls in March.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00242",
-   "question": "World Oceans Day falls in which month?",
+   "question": "International Mother Earth Day falls in which month?",
    "options": [
-    "30 June",
-    "5 June",
-    "29 August",
-    "8 June"
+    "April",
+    "July",
+    "May",
+    "March"
    ],
-   "answer": 3,
-   "explanation": "World Oceans Day is observed on 8 June.",
+   "answer": 0,
+   "explanation": "International Mother Earth Day is observed on 22 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00243",
-   "question": "United Nations Day falls in which month?",
+   "question": "National Energy Conservation Day (India) falls in which month?",
    "options": [
-    "24 October",
-    "1 December",
-    "15 August",
-    "24 January"
+    "April",
+    "June",
+    "March",
+    "December"
    ],
-   "answer": 0,
-   "explanation": "United Nations Day is observed on 24 October.",
+   "answer": 3,
+   "explanation": "National Energy Conservation Day (India) is observed on 14 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00244",
-   "question": "World Ozone Day falls in which month?",
+   "question": "World Book Day falls in which month?",
    "options": [
-    "26 July",
-    "16 September",
-    "31 October",
-    "2 October"
+    "May",
+    "November",
+    "July",
+    "April"
    ],
-   "answer": 1,
-   "explanation": "World Ozone Day is observed on 16 September.",
+   "answer": 3,
+   "explanation": "World Book Day is observed on 23 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00245",
-   "question": "World Animal Day falls in which month?",
+   "question": "World Sparrow Day falls in which month?",
    "options": [
-    "31 October",
-    "4 October",
-    "21 September",
-    "1 December"
+    "May",
+    "October",
+    "March",
+    "April"
    ],
-   "answer": 1,
-   "explanation": "World Animal Day is observed on 4 October.",
+   "answer": 2,
+   "explanation": "World Sparrow Day is observed on 20 March, which falls in March.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00246",
-   "question": "World Bee Day falls in which month?",
+   "question": "Constitution Day (India) falls in which month?",
    "options": [
-    "22 December",
-    "20 May",
-    "8 June",
-    "14 December"
+    "September",
+    "February",
+    "January",
+    "November"
    ],
-   "answer": 1,
-   "explanation": "World Bee Day is observed on 20 May.",
+   "answer": 3,
+   "explanation": "Constitution Day (India) is observed on 26 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00247",
-   "question": "National Mathematics Day (India) falls in which month?",
+   "question": "International Women's Day falls in which month?",
    "options": [
-    "22 December",
-    "24 October",
-    "17 November",
-    "12 September"
+    "July",
+    "May",
+    "June",
+    "March"
    ],
-   "answer": 0,
-   "explanation": "National Mathematics Day (India) is observed on 22 December.",
+   "answer": 3,
+   "explanation": "International Women's Day is observed on 8 March, which falls in March.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00248",
-   "question": "World Mental Health Day falls in which month?",
+   "question": "World Cancer Day falls in which month?",
    "options": [
-    "22 March",
-    "10 October",
-    "9 August",
-    "13 November"
+    "February",
+    "August",
+    "October",
+    "January"
    ],
-   "answer": 1,
-   "explanation": "World Mental Health Day is observed on 10 October.",
+   "answer": 0,
+   "explanation": "World Cancer Day is observed on 4 February, which falls in February.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00249",
-   "question": "World Hindi Day falls in which month?",
+   "question": "National Girl Child Day (India) falls in which month?",
    "options": [
-    "14 October",
-    "10 January",
-    "21 September",
-    "4 July"
+    "August",
+    "January",
+    "February",
+    "July"
    ],
    "answer": 1,
-   "explanation": "World Hindi Day is observed on 10 January.",
+   "explanation": "National Girl Child Day (India) is observed on 24 January, which falls in January.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00250",
-   "question": "National Voters' Day (India) falls in which month?",
+   "question": "International Anti-Corruption Day falls in which month?",
    "options": [
-    "30 June",
-    "25 January",
-    "17 November",
-    "4 January"
+    "June",
+    "December",
+    "May",
+    "November"
    ],
    "answer": 1,
-   "explanation": "National Voters' Day (India) is observed on 25 January.",
+   "explanation": "International Anti-Corruption Day is observed on 9 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00251",
-   "question": "World Wildlife Day falls in which month?",
+   "question": "World Tourism Day falls in which month?",
    "options": [
-    "3 March",
-    "30 November",
-    "26 July",
-    "23 April"
+    "February",
+    "September",
+    "October",
+    "March"
    ],
-   "answer": 0,
-   "explanation": "World Wildlife Day is observed on 3 March.",
+   "answer": 1,
+   "explanation": "World Tourism Day is observed on 27 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00252",
-   "question": "World Post Day falls in which month?",
+   "question": "International Day of Peace falls in which month?",
    "options": [
-    "11 November",
-    "9 October",
-    "21 June",
-    "20 June"
+    "August",
+    "July",
+    "September",
+    "January"
    ],
-   "answer": 1,
-   "explanation": "World Post Day is observed on 9 October.",
+   "answer": 2,
+   "explanation": "International Day of Peace is observed on 21 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00253",
-   "question": "World Standards Day falls in which month?",
+   "question": "National Youth Day (India) falls in which month?",
    "options": [
-    "12 September",
-    "14 October",
-    "27 September",
-    "14 December"
+    "June",
+    "October",
+    "January",
+    "April"
    ],
-   "answer": 1,
-   "explanation": "World Standards Day is observed on 14 October.",
+   "answer": 2,
+   "explanation": "National Youth Day (India) is observed on 12 January, which falls in January.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00254",
-   "question": "Kargil Vijay Diwas falls in which month?",
+   "question": "World Environment Day falls in which month?",
    "options": [
-    "30 November",
-    "2 February",
-    "20 March",
-    "26 July"
+    "June",
+    "July",
+    "May",
+    "January"
    ],
-   "answer": 3,
-   "explanation": "Kargil Vijay Diwas is observed on 26 July.",
+   "answer": 0,
+   "explanation": "World Environment Day is observed on 5 June, which falls in June.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00255",
-   "question": "World Osteoporosis Day falls in which month?",
+   "question": "International Day of Democracy falls in which month?",
    "options": [
-    "28 February",
-    "third Thursday of November",
-    "31 October",
-    "20 October"
+    "September",
+    "January",
+    "March",
+    "June"
    ],
-   "answer": 3,
-   "explanation": "World Osteoporosis Day is observed on 20 October.",
+   "answer": 0,
+   "explanation": "International Day of Democracy is observed on 15 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00256",
-   "question": "World Polio Day falls in which month?",
+   "question": "World Post Day falls in which month?",
    "options": [
-    "16 September",
-    "29 September",
-    "1 May",
-    "24 October"
+    "December",
+    "July",
+    "September",
+    "October"
    ],
    "answer": 3,
-   "explanation": "World Polio Day is observed on 24 October.",
+   "explanation": "World Post Day is observed on 9 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00257",
-   "question": "Gandhi Jayanti falls in which month?",
+   "question": "World Polio Day falls in which month?",
    "options": [
-    "23 March",
-    "11 July",
-    "2 October",
-    "21 November"
+    "December",
+    "May",
+    "October",
+    "June"
    ],
    "answer": 2,
-   "explanation": "Gandhi Jayanti is observed on 2 October.",
+   "explanation": "World Polio Day is observed on 24 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00258",
-   "question": "World Toilet Day falls in which month?",
+   "question": "National Science Day (India) falls in which month?",
    "options": [
-    "31 May",
-    "14 December",
-    "24 January",
-    "19 November"
+    "February",
+    "December",
+    "July",
+    "June"
    ],
-   "answer": 3,
-   "explanation": "World Toilet Day is observed on 19 November.",
+   "answer": 0,
+   "explanation": "National Science Day (India) is observed on 28 February, which falls in February.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00259",
-   "question": "World Braille Day falls in which month?",
+   "question": "World Red Cross Day falls in which month?",
    "options": [
-    "10 December",
-    "26 November",
-    "24 January",
-    "4 January"
+    "April",
+    "June",
+    "December",
+    "May"
    ],
    "answer": 3,
-   "explanation": "World Braille Day is observed on 4 January.",
+   "explanation": "World Red Cross Day is observed on 8 May, which falls in May.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00260",
-   "question": "World Energy Conservation Day falls in which month?",
+   "question": "World Press Freedom Day falls in which month?",
    "options": [
-    "2 October",
-    "14 December",
-    "20 October",
-    "8 June"
+    "January",
+    "May",
+    "August",
+    "March"
    ],
    "answer": 1,
-   "explanation": "World Energy Conservation Day is observed on 14 December.",
+   "explanation": "World Press Freedom Day is observed on 3 May, which falls in May.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00261",
-   "question": "World Vegan Day falls in which month?",
+   "question": "World Kindness Day falls in which month?",
    "options": [
-    "12 January",
-    "26 January",
-    "17 May",
-    "1 November"
+    "August",
+    "November",
+    "January",
+    "April"
    ],
-   "answer": 3,
-   "explanation": "World Vegan Day is observed on 1 November.",
+   "answer": 1,
+   "explanation": "World Kindness Day is observed on 13 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00262",
-   "question": "World Hypertension Day falls in which month?",
+   "question": "World Population Day falls in which month?",
    "options": [
-    "11 October",
-    "2 October",
-    "17 May",
-    "22 April"
+    "September",
+    "June",
+    "July",
+    "October"
    ],
    "answer": 2,
-   "explanation": "World Hypertension Day is observed on 17 May.",
+   "explanation": "World Population Day is observed on 11 July, which falls in July.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00263",
-   "question": "World Water Day falls in which month?",
+   "question": "Republic Day (India) falls in which month?",
    "options": [
-    "18 December",
-    "22 March",
-    "22 December",
-    "17 May"
+    "September",
+    "November",
+    "October",
+    "January"
    ],
-   "answer": 1,
-   "explanation": "World Water Day is observed on 22 March.",
+   "answer": 3,
+   "explanation": "Republic Day (India) is observed on 26 January, which falls in January.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00264",
-   "question": "World Pulses Day falls in which month?",
+   "question": "World Diabetes Day falls in which month?",
    "options": [
-    "14 November",
-    "1 November",
-    "10 February",
-    "15 September"
+    "May",
+    "July",
+    "June",
+    "November"
    ],
-   "answer": 2,
-   "explanation": "World Pulses Day is observed on 10 February.",
+   "answer": 3,
+   "explanation": "World Diabetes Day is observed on 14 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00265",
-   "question": "International Day of Peace falls in which month?",
+   "question": "World Cities Day falls in which month?",
    "options": [
-    "31 May",
-    "15 September",
-    "21 September",
-    "23 April"
+    "April",
+    "October",
+    "November",
+    "June"
    ],
-   "answer": 2,
-   "explanation": "International Day of Peace is observed on 21 September.",
+   "answer": 1,
+   "explanation": "World Cities Day is observed on 31 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00266",
-   "question": "National Youth Day (India) falls in which month?",
+   "question": "World Heritage Day falls in which month?",
    "options": [
-    "11 October",
-    "14 December",
-    "28 July",
-    "12 January"
+    "June",
+    "April",
+    "March",
+    "September"
    ],
-   "answer": 3,
-   "explanation": "National Youth Day (India) is observed on 12 January.",
+   "answer": 1,
+   "explanation": "World Heritage Day is observed on 18 April, which falls in April.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00267",
-   "question": "International Literacy Day falls in which month?",
+   "question": "National Mathematics Day (India) falls in which month?",
    "options": [
-    "8 September",
-    "8 March",
-    "28 February",
-    "2 December"
+    "September",
+    "May",
+    "December",
+    "April"
    ],
-   "answer": 0,
-   "explanation": "International Literacy Day is observed on 8 September.",
+   "answer": 2,
+   "explanation": "National Mathematics Day (India) is observed on 22 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00268",
-   "question": "National Education Day (India) falls in which month?",
+   "question": "International Students' Day falls in which month?",
    "options": [
-    "12 May",
-    "11 November",
-    "3 May",
-    "21 September"
+    "July",
+    "December",
+    "November",
+    "February"
    ],
-   "answer": 1,
-   "explanation": "National Education Day (India) is observed on 11 November.",
+   "answer": 2,
+   "explanation": "International Students' Day is observed on 17 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00269",
-   "question": "International Yoga Day falls in which month?",
+   "question": "World Rivers Day falls in which month?",
    "options": [
-    "21 June",
-    "15 October",
-    "28 July",
-    "26 January"
+    "May",
+    "March",
+    "September",
+    "November"
    ],
-   "answer": 0,
-   "explanation": "International Yoga Day is observed on 21 June.",
+   "answer": 2,
+   "explanation": "World Rivers Day is observed on fourth Sunday of September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00270",
-   "question": "World Rivers Day falls in which month?",
+   "question": "World Vegan Day falls in which month?",
    "options": [
-    "23 April",
-    "29 September",
-    "1 May",
-    "fourth Sunday of September"
+    "November",
+    "April",
+    "August",
+    "July"
    ],
-   "answer": 3,
-   "explanation": "World Rivers Day is observed on fourth Sunday of September.",
+   "answer": 0,
+   "explanation": "World Vegan Day is observed on 1 November, which falls in November.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00271",
-   "question": "International Mother Language Day falls in which month?",
+   "question": "World Habitat Day falls in which month?",
    "options": [
-    "22 April",
-    "second Saturday of September",
-    "21 February",
-    "8 May"
+    "October",
+    "February",
+    "November",
+    "July"
    ],
-   "answer": 2,
-   "explanation": "International Mother Language Day is observed on 21 February.",
+   "answer": 0,
+   "explanation": "World Habitat Day is observed on first Monday of October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00272",
-   "question": "National Energy Conservation Day (India) falls in which month?",
+   "question": "United Nations Day for South-South Cooperation falls in which month?",
    "options": [
-    "14 December",
-    "13 November",
-    "11 November",
-    "20 May"
+    "December",
+    "September",
+    "July",
+    "March"
    ],
-   "answer": 0,
-   "explanation": "National Energy Conservation Day (India) is observed on 14 December.",
+   "answer": 1,
+   "explanation": "United Nations Day for South-South Cooperation is observed on 12 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00273",
-   "question": "World No Tobacco Day falls in which month?",
+   "question": "World Animal Day falls in which month?",
    "options": [
-    "21 May",
-    "30 June",
-    "26 November",
-    "31 May"
+    "October",
+    "December",
+    "May",
+    "September"
    ],
-   "answer": 3,
-   "explanation": "World No Tobacco Day is observed on 31 May.",
+   "answer": 0,
+   "explanation": "World Animal Day is observed on 4 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00274",
-   "question": "International Day of Education falls in which month?",
+   "question": "World Photography Day falls in which month?",
    "options": [
-    "24 January",
-    "25 January",
-    "22 December",
-    "14 October"
+    "November",
+    "February",
+    "September",
+    "August"
    ],
-   "answer": 0,
-   "explanation": "International Day of Education is observed on 24 January.",
+   "answer": 3,
+   "explanation": "World Photography Day is observed on 19 August, which falls in August.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00275",
-   "question": "World Radio Day falls in which month?",
+   "question": "International Literacy Day falls in which month?",
    "options": [
-    "1 May",
-    "21 June",
-    "13 February",
-    "22 March"
+    "September",
+    "March",
+    "January",
+    "June"
    ],
-   "answer": 2,
-   "explanation": "World Radio Day is observed on 13 February.",
+   "answer": 0,
+   "explanation": "International Literacy Day is observed on 8 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00276",
-   "question": "Independence Day (India) falls in which month?",
+   "question": "World Students' Day falls in which month?",
    "options": [
-    "13 February",
-    "20 October",
-    "21 May",
-    "15 August"
+    "November",
+    "October",
+    "January",
+    "March"
    ],
-   "answer": 3,
-   "explanation": "Independence Day (India) is observed on 15 August.",
+   "answer": 1,
+   "explanation": "World Students' Day is observed on 15 October, which falls in October.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00277",
-   "question": "International Anti-Corruption Day falls in which month?",
+   "question": "World Hindi Day falls in which month?",
    "options": [
-    "9 December",
-    "8 May",
-    "28 July",
-    "31 May"
+    "January",
+    "August",
+    "November",
+    "September"
    ],
    "answer": 0,
-   "explanation": "International Anti-Corruption Day is observed on 9 December.",
+   "explanation": "World Hindi Day is observed on 10 January, which falls in January.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00278",
-   "question": "World Television Day falls in which month?",
+   "question": "International Mountain Day falls in which month?",
    "options": [
-    "9 August",
-    "21 November",
-    "11 May",
-    "30 April"
+    "January",
+    "December",
+    "July",
+    "May"
    ],
    "answer": 1,
-   "explanation": "World Television Day is observed on 21 November.",
+   "explanation": "International Mountain Day is observed on 11 December, which falls in December.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00279",
-   "question": "World Meteorological Day falls in which month?",
+   "question": "World Oceans Day falls in which month?",
    "options": [
-    "30 April",
-    "28 July",
-    "23 March",
-    "14 December"
+    "June",
+    "November",
+    "May",
+    "April"
    ],
-   "answer": 2,
-   "explanation": "World Meteorological Day is observed on 23 March.",
+   "answer": 0,
+   "explanation": "World Oceans Day is observed on 8 June, which falls in June.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "days-events-00280",
-   "question": "United Nations Day for South-South Cooperation falls in which month?",
+   "question": "World Heart Day falls in which month?",
    "options": [
-    "24 January",
-    "12 September",
-    "11 October",
-    "16 October"
+    "May",
+    "September",
+    "January",
+    "July"
    ],
    "answer": 1,
-   "explanation": "United Nations Day for South-South Cooperation is observed on 12 September.",
+   "explanation": "World Heart Day is observed on 29 September, which falls in September.",
    "topic": "Important Days",
    "level": 3,
    "source": "generated"

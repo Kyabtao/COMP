@@ -348,12 +348,12 @@
    "id": "general-awareness-00023",
    "question": "What is the capital of Gujarat?",
    "options": [
-    "Bhopal",
     "Gandhinagar",
     "Itanagar",
-    "Agartala"
+    "Kolkata",
+    "Kohima"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Gujarat is Gandhinagar.",
    "topic": "States and Capitals",
    "level": 1,
@@ -363,12 +363,12 @@
    "id": "general-awareness-00024",
    "question": "Which of the following is the National Calendar of India?",
    "options": [
+    "Lion Capital of Ashoka",
     "Saka Calendar",
-    "Ganga",
-    "Banyan",
-    "Indian Rupee"
+    "Lotus",
+    "Banyan"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The National Calendar of India is Saka Calendar.",
    "topic": "National Symbols",
    "level": 1,
@@ -378,10 +378,10 @@
    "id": "general-awareness-00025",
    "question": "First Indian woman IPS officer is associated with which of the following?",
    "options": [
-    "Aryabhata",
-    "Lord Mountbatten",
+    "Dr. Rajendra Prasad",
+    "Bombay and Thane",
     "Kiran Bedi",
-    "Dr. Rajendra Prasad"
+    "Abhinav Bindra"
    ],
    "answer": 2,
    "explanation": "First Indian woman IPS officer — Kiran Bedi.",
@@ -393,10 +393,10 @@
    "id": "general-awareness-00026",
    "question": "Jayaprakash Narayan is known by which of the following titles or descriptions?",
    "options": [
-    "First Education Minister of India",
-    "Revolutionary executed with Bhagat Singh",
+    "Father of the Nation",
+    "Political mentor of Mahatma Gandhi",
     "Leader of the 1974-77 movement",
-    "Father of the Nation"
+    "General of the Revolt of 1857"
    ],
    "answer": 2,
    "explanation": "Jayaprakash Narayan — Leader of the 1974-77 movement.",
@@ -408,10 +408,10 @@
    "id": "general-awareness-00027",
    "question": "NITI Aayog Vice Chairman is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
-    "Protects human rights in India",
+    "Constitutional head of the Republic",
+    "Local self-government in urban areas",
     "Deputy to the Prime Minister in the policy think tank",
-    "Constitutional head of the Republic"
+    "Head of the Indian judiciary"
    ],
    "answer": 2,
    "explanation": "NITI Aayog Vice Chairman — Deputy to the Prime Minister in the policy think tank.",
@@ -453,12 +453,12 @@
    "id": "general-awareness-00030",
    "question": "The scheme Pradhan Mantri Ujjwala Yojana was launched with which objective?",
    "options": [
-    "Free LPG connections to women from poor households",
-    "Day care facilities for working mothers",
-    "Self-reliant India initiative",
-    "Improving nutrition among children and women"
+    "Conservation and development of indigenous cattle",
+    "Loans to women and scheduled caste entrepreneurs",
+    "Portable food entitlements across states",
+    "Free LPG connections to women from poor households"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Pradhan Mantri Ujjwala Yojana — Free LPG connections to women from poor households.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -468,12 +468,12 @@
    "id": "general-awareness-00031",
    "question": "What is the full form of SAI?",
    "options": [
-    "Launch Vehicle Mark 3",
-    "Indian Military Academy",
-    "Closed Circuit Television",
-    "Sports Authority of India"
+    "Sports Authority of India",
+    "Magnetic Resonance Imaging",
+    "United Nations High Commissioner for Refugees",
+    "International Labour Organization"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "SAI stands for Sports Authority of India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -483,12 +483,12 @@
    "id": "general-awareness-00032",
    "question": "What is the main purpose of the Kigali Amendment?",
    "options": [
-    "Conservation and wise use of wetlands",
-    "Control of international trade in endangered species",
     "Elimination of persistent organic pollutants",
-    "Phase down of hydrofluorocarbons"
+    "Phase down of hydrofluorocarbons",
+    "Conservation and wise use of wetlands",
+    "Conservation of biological diversity"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Kigali Amendment — Phase down of hydrofluorocarbons.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -499,9 +499,9 @@
    "question": "What is the capital of Himachal Pradesh?",
    "options": [
     "Shimla",
-    "Jaipur",
-    "Agartala",
-    "Chandigarh"
+    "Bhubaneswar",
+    "Bhopal",
+    "Dehradun"
    ],
    "answer": 0,
    "explanation": "The capital of Himachal Pradesh is Shimla.",
@@ -513,12 +513,12 @@
    "id": "general-awareness-00034",
    "question": "Which of the following is the National Emblem of India?",
    "options": [
-    "Banyan",
-    "Bengal Tiger",
-    "Vande Mataram",
-    "Lion Capital of Ashoka"
+    "Mango",
+    "Lion Capital of Ashoka",
+    "Ganga",
+    "Lotus"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The National Emblem of India is Lion Capital of Ashoka.",
    "topic": "National Symbols",
    "level": 1,
@@ -528,10 +528,10 @@
    "id": "general-awareness-00035",
    "question": "First Indian satellite launched is associated with which of the following?",
    "options": [
-    "Kalpana Chawla",
+    "H. J. Kania",
     "Aryabhata",
-    "Indira Gandhi",
-    "Abhinav Bindra"
+    "Kiran Bedi",
+    "Justice Fathima Beevi"
    ],
    "answer": 1,
    "explanation": "First Indian satellite launched — Aryabhata.",
@@ -543,10 +543,10 @@
    "id": "general-awareness-00036",
    "question": "Maulana Abul Kalam Azad is known by which of the following titles or descriptions?",
    "options": [
-    "Chief architect of the Indian Constitution",
+    "Soldier who sparked the Revolt of 1857",
     "First Education Minister of India",
-    "Punjab Kesari",
-    "General of the Revolt of 1857"
+    "Leader of the 1974-77 movement",
+    "Author of the national anthem of India"
    ],
    "answer": 1,
    "explanation": "Maulana Abul Kalam Azad — First Education Minister of India.",
@@ -558,10 +558,10 @@
    "id": "general-awareness-00037",
    "question": "Union Territories is best described as which of the following?",
    "options": [
-    "Recruits civil servants for the Union",
+    "Chief legal adviser to the Government of India",
     "Administered by the President through administrators",
-    "Aids and advises the President",
-    "Head of the Indian judiciary"
+    "Deputy to the Prime Minister in the policy think tank",
+    "Central bank and monetary authority"
    ],
    "answer": 1,
    "explanation": "Union Territories — Administered by the President through administrators.",
@@ -588,12 +588,12 @@
    "id": "general-awareness-00039",
    "question": "Which scheme provides digital documents to citizens?",
    "options": [
+    "Chilika Lake",
+    "France",
     "DigiLocker",
-    "Mudra Yojana",
-    "Varuna Exercise",
-    "India"
+    "Group Captain Prasanth Balakrishnan Nair"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -603,12 +603,12 @@
    "id": "general-awareness-00040",
    "question": "The scheme Pradhan Mantri Awas Yojana was launched with which objective?",
    "options": [
+    "Upgraded health and wellness centres",
+    "Crop insurance for farmers",
     "Cleaning and conservation of the Ganga",
-    "Support to traditional artisans and craftspeople",
-    "Housing for all",
-    "Building a semiconductor ecosystem in India"
+    "Housing for all"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Pradhan Mantri Awas Yojana — Housing for all.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -618,12 +618,12 @@
    "id": "general-awareness-00041",
    "question": "What is the full form of PIN?",
    "options": [
-    "Corporate Social Responsibility",
-    "Staff Selection Commission",
-    "Personal Identification Number",
-    "Regional Rural Bank"
+    "Pradhan Mantri Jan Dhan Yojana",
+    "National Pension System",
+    "Systeme International d'Unites",
+    "Personal Identification Number"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "PIN stands for Personal Identification Number.",
    "topic": "Abbreviations",
    "level": 2,
@@ -633,12 +633,12 @@
    "id": "general-awareness-00042",
    "question": "What is the main purpose of the International Solar Alliance?",
    "options": [
-    "Control of mercury emissions",
+    "Protection of the ozone layer",
+    "Biosafety of living modified organisms",
     "Cooperation on solar energy",
-    "Phase down of hydrofluorocarbons",
-    "Limiting global temperature rise to well below two degrees Celsius"
+    "Framework for climate action"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "International Solar Alliance — Cooperation on solar energy.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -648,12 +648,12 @@
    "id": "general-awareness-00043",
    "question": "What is the capital of Bihar?",
    "options": [
-    "Chandigarh",
+    "Bengaluru",
+    "Bhubaneswar",
     "Patna",
-    "Imphal",
-    "Panaji"
+    "Raipur"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Bihar is Patna.",
    "topic": "States and Capitals",
    "level": 1,
@@ -663,12 +663,12 @@
    "id": "general-awareness-00044",
    "question": "Which of the following is the National Bird of India?",
    "options": [
-    "Banyan",
+    "Indian Peacock",
     "Saka Calendar",
-    "Lion Capital of Ashoka",
-    "Indian Peacock"
+    "Indian Rupee",
+    "Vande Mataram"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The National Bird of India is Indian Peacock.",
    "topic": "National Symbols",
    "level": 1,
@@ -678,12 +678,12 @@
    "id": "general-awareness-00045",
    "question": "First woman to win a Nobel Prize in India is associated with which of the following?",
    "options": [
-    "Pratibha Patil",
-    "Mother Teresa",
-    "Dr. Rajendra Prasad",
-    "Pokhran"
+    "Sucheta Kripalani",
+    "Indira Gandhi",
+    "C. Rajagopalachari",
+    "Mother Teresa"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First woman to win a Nobel Prize in India — Mother Teresa.",
    "topic": "First in India",
    "level": 2,
@@ -693,12 +693,12 @@
    "id": "general-awareness-00046",
    "question": "Jawaharlal Nehru is known by which of the following titles or descriptions?",
    "options": [
-    "Nightingale of India",
-    "First Prime Minister of India",
-    "Father of the Nation",
-    "Last Governor-General of India"
+    "Founder of the Home Rule League with Tilak",
+    "Punjab Kesari",
+    "Leader of the Revolt in Bihar",
+    "First Prime Minister of India"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Jawaharlal Nehru — First Prime Minister of India.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -708,12 +708,12 @@
    "id": "general-awareness-00047",
    "question": "Election Commission of India is best described as which of the following?",
    "options": [
-    "Union legislature consisting of the President and two Houses",
-    "Supervises elections to Parliament and State legislatures",
-    "Constitutional head of the Republic",
-    "House of the People"
+    "Local self-government at the village level",
+    "Aids and advises the President",
+    "Law-making body of a State",
+    "Supervises elections to Parliament and State legislatures"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Election Commission of India — Supervises elections to Parliament and State legislatures.",
    "topic": "Institutions of India",
    "level": 2,
@@ -738,12 +738,12 @@
    "id": "general-awareness-00049",
    "question": "Which international initiative on millets was led by India at the UN?",
    "options": [
+    "Atmanirbhar Bharat Package",
     "International Year of Millets 2023",
-    "Australia",
-    "Major economies of the world",
-    "New Delhi"
+    "Kerala",
+    "Madhya Pradesh"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -753,12 +753,12 @@
    "id": "general-awareness-00050",
    "question": "The scheme Beti Bachao Beti Padhao was launched with which objective?",
    "options": [
+    "Emergency relief during the COVID-19 pandemic",
+    "Credit facility for farmers",
     "Welfare and education of the girl child",
-    "Upgraded health and wellness centres",
-    "Rooftop solar power for households",
-    "Development of tribal villages"
+    "Conservation and development of indigenous cattle"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Beti Bachao Beti Padhao — Welfare and education of the girl child.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -768,12 +768,12 @@
    "id": "general-awareness-00051",
    "question": "What is the full form of DC?",
    "options": [
-    "Gross Domestic Product",
-    "Direct Current",
-    "Indian Space Research Organisation",
-    "Border Security Force"
+    "National Human Rights Commission",
+    "Insurance Regulatory and Development Authority of India",
+    "Central Board of Indirect Taxes and Customs",
+    "Direct Current"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "DC stands for Direct Current.",
    "topic": "Abbreviations",
    "level": 2,
@@ -783,12 +783,12 @@
    "id": "general-awareness-00052",
    "question": "What is the main purpose of the Global Tiger Initiative?",
    "options": [
+    "Control of transboundary movement of hazardous waste",
     "Control of mercury emissions",
     "Conservation of wild tigers",
-    "Conservation and wise use of wetlands",
-    "Elimination of persistent organic pollutants"
+    "Biosafety of living modified organisms"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Global Tiger Initiative — Conservation of wild tigers.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -798,12 +798,12 @@
    "id": "general-awareness-00053",
    "question": "What is the capital of Tripura?",
    "options": [
+    "Kohima",
+    "Thiruvananthapuram",
     "Agartala",
-    "Panaji",
-    "Jaipur",
-    "Dispur"
+    "Bhopal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Tripura is Agartala.",
    "topic": "States and Capitals",
    "level": 1,
@@ -813,12 +813,12 @@
    "id": "general-awareness-00054",
    "question": "Which of the following is the National Reptile of India?",
    "options": [
-    "Ganga",
-    "Indian Peacock",
-    "Vande Mataram",
-    "King Cobra"
+    "Jana Gana Mana",
+    "King Cobra",
+    "Bengal Tiger",
+    "Indian Elephant"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The National Reptile of India is King Cobra.",
    "topic": "National Symbols",
    "level": 1,
@@ -828,12 +828,12 @@
    "id": "general-awareness-00055",
    "question": "First Indian to climb Mount Everest is associated with which of the following?",
    "options": [
-    "Sushmita Sen",
-    "Tenzing Norgay",
-    "Rakesh Sharma",
-    "Mihir Sen"
+    "Rabindranath Tagore",
+    "Abhinav Bindra",
+    "Indira Gandhi",
+    "Tenzing Norgay"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First Indian to climb Mount Everest — Tenzing Norgay.",
    "topic": "First in India",
    "level": 2,
@@ -843,10 +843,10 @@
    "id": "general-awareness-00056",
    "question": "Bhagat Singh is known by which of the following titles or descriptions?",
    "options": [
-    "Founder of the Indian Independence League in Japan",
+    "Queen who fought at Jhansi in 1857",
     "Revolutionary executed in 1931",
-    "Iron Man of India",
-    "Author of Vande Mataram"
+    "Punjab Kesari",
+    "Leader of the 1974-77 movement"
    ],
    "answer": 1,
    "explanation": "Bhagat Singh — Revolutionary executed in 1931.",
@@ -858,12 +858,12 @@
    "id": "general-awareness-00057",
    "question": "Finance Commission is best described as which of the following?",
    "options": [
-    "Regulator of telecommunications",
-    "Recommends distribution of taxes between the Centre and States",
-    "Audits government accounts",
-    "Regulator of the securities market"
+    "Apex judicial body of India",
+    "Head of the Indian judiciary",
+    "Aids and advises the President",
+    "Recommends distribution of taxes between the Centre and States"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Finance Commission — Recommends distribution of taxes between the Centre and States.",
    "topic": "Institutions of India",
    "level": 2,
@@ -888,12 +888,12 @@
    "id": "general-awareness-00059",
    "question": "Which scheme aims to provide credit to street vendors?",
    "options": [
-    "PM SVANidhi",
-    "World Bank",
-    "Maharashtra",
-    "Malabar Exercise"
+    "Indradhanush Exercise",
+    "Mirabai Chanu",
+    "AstroSat",
+    "PM SVANidhi"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -903,12 +903,12 @@
    "id": "general-awareness-00060",
    "question": "The scheme Pradhan Mantri Garib Kalyan Anna Yojana was launched with which objective?",
    "options": [
-    "Financial inclusion through zero balance bank accounts",
+    "Skill certification of youth",
+    "Online national agriculture market for farmers",
     "Free food grains to the poor",
-    "Portable food entitlements across states",
-    "Incentives to boost manufacturing across sectors"
+    "Financial inclusion through zero balance bank accounts"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Pradhan Mantri Garib Kalyan Anna Yojana — Free food grains to the poor.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -918,12 +918,12 @@
    "id": "general-awareness-00061",
    "question": "What is the full form of SEZ?",
    "options": [
-    "Special Economic Zone",
-    "Digital Infrastructure for Knowledge Sharing",
-    "Geostationary Earth Orbit",
-    "Subscriber Identity Module"
+    "Public Distribution System",
+    "International Cricket Council",
+    "International Organization for Standardization",
+    "Special Economic Zone"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "SEZ stands for Special Economic Zone.",
    "topic": "Abbreviations",
    "level": 2,
@@ -933,12 +933,12 @@
    "id": "general-awareness-00062",
    "question": "What is the main purpose of the Ramsar Convention?",
    "options": [
-    "Reduction of greenhouse gas emissions by developed countries",
-    "Protection of the ozone layer",
     "Conservation and wise use of wetlands",
-    "Restoring degraded ecosystems"
+    "Control of international trade in endangered species",
+    "Phasing out ozone depleting substances",
+    "Cooperation on solar energy"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ramsar Convention — Conservation and wise use of wetlands.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -948,9 +948,9 @@
    "id": "general-awareness-00063",
    "question": "What is the capital of Andhra Pradesh?",
    "options": [
-    "Chennai",
-    "Jaipur",
-    "Patna",
+    "Dehradun",
+    "Ranchi",
+    "Mumbai",
     "Amaravati"
    ],
    "answer": 3,
@@ -963,12 +963,12 @@
    "id": "general-awareness-00064",
    "question": "Which of the following is the National Fruit of India?",
    "options": [
-    "Vande Mataram",
     "Mango",
-    "Saka Calendar",
-    "Jana Gana Mana"
+    "Banyan",
+    "Bengal Tiger",
+    "Indian Rupee"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The National Fruit of India is Mango.",
    "topic": "National Symbols",
    "level": 1,
@@ -979,9 +979,9 @@
    "question": "First Indian to win the Miss World title is associated with which of the following?",
    "options": [
     "Reita Faria",
-    "Jawaharlal Nehru",
-    "Tenzing Norgay",
-    "Mahesh Bhupathi"
+    "Abhinav Bindra",
+    "Bombay and Thane",
+    "Jawaharlal Nehru"
    ],
    "answer": 0,
    "explanation": "First Indian to win the Miss World title — Reita Faria.",
@@ -994,9 +994,9 @@
    "question": "Bhagat Singh is known by which of the following titles or descriptions?",
    "options": [
     "Founder-member of the HSRA",
-    "Netaji, leader of the INA",
-    "Revolutionary executed in 1931",
-    "Leader of the Revolt at Kanpur"
+    "Last Governor-General of India",
+    "First Education Minister of India",
+    "Leader of the Bhoodan movement"
    ],
    "answer": 0,
    "explanation": "Bhagat Singh — Founder-member of the HSRA.",
@@ -1009,9 +1009,9 @@
    "question": "IRDAI is best described as which of the following?",
    "options": [
     "Regulator of the insurance sector",
-    "Ex-officio Chairman of the Rajya Sabha",
-    "Recommends distribution of taxes between the Centre and States",
-    "Constitutional head of a State"
+    "Head of the Indian judiciary",
+    "Local self-government in urban areas",
+    "Ex-officio Chairman of the Rajya Sabha"
    ],
    "answer": 0,
    "explanation": "IRDAI — Regulator of the insurance sector.",
@@ -1038,12 +1038,12 @@
    "id": "general-awareness-00069",
    "question": "Which country hosted the ICC Cricket World Cup 2023?",
    "options": [
-    "Madhya Pradesh",
-    "Indra Exercise",
-    "Agni-V",
-    "India"
+    "2023",
+    "India",
+    "Durga Puja in Kolkata",
+    "Jal Jeevan Mission"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1053,12 +1053,12 @@
    "id": "general-awareness-00070",
    "question": "The scheme Poshan Abhiyaan was launched with which objective?",
    "options": [
+    "Irrigation coverage and water use efficiency",
     "Improving nutrition among children and women",
-    "Portable food entitlements across states",
-    "Extension of free LPG connections to migrant families",
-    "Self-reliance in oilseed production"
+    "Promoting startups and innovation",
+    "Digital health records and health infrastructure"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Poshan Abhiyaan — Improving nutrition among children and women.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1068,12 +1068,12 @@
    "id": "general-awareness-00071",
    "question": "What is the full form of PDS?",
    "options": [
-    "Human Immunodeficiency Virus",
     "Public Distribution System",
-    "International Telecommunication Union",
-    "Goods and Services Tax"
+    "World Wide Fund for Nature",
+    "Tax Deducted at Source",
+    "Employees' State Insurance"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "PDS stands for Public Distribution System.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1083,12 +1083,12 @@
    "id": "general-awareness-00072",
    "question": "What is the main purpose of the UN Decade on Ecosystem Restoration?",
    "options": [
-    "Elimination of persistent organic pollutants",
     "Restoring degraded ecosystems",
-    "Conservation and wise use of wetlands",
-    "Control of international trade in endangered species"
+    "Seventeen goals for people and planet by 2030",
+    "Biosafety of living modified organisms",
+    "Limiting global temperature rise to well below two degrees Celsius"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "UN Decade on Ecosystem Restoration — Restoring degraded ecosystems.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1098,10 +1098,10 @@
    "id": "general-awareness-00073",
    "question": "What is the capital of Jharkhand?",
    "options": [
-    "Chennai",
+    "Thiruvananthapuram",
     "Ranchi",
-    "Patna",
-    "Kohima"
+    "Kohima",
+    "Dehradun"
    ],
    "answer": 1,
    "explanation": "The capital of Jharkhand is Ranchi.",
@@ -1113,12 +1113,12 @@
    "id": "general-awareness-00074",
    "question": "Which of the following is the National Tree of India?",
    "options": [
-    "King Cobra",
-    "Mango",
-    "Lotus",
-    "Banyan"
+    "Banyan",
+    "Vande Mataram",
+    "Saka Calendar",
+    "Ganges River Dolphin"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The National Tree of India is Banyan.",
    "topic": "National Symbols",
    "level": 1,
@@ -1128,12 +1128,12 @@
    "id": "general-awareness-00075",
    "question": "First President of India is associated with which of the following?",
    "options": [
-    "Sushmita Sen",
     "Dr. Rajendra Prasad",
-    "Karnam Malleswari",
-    "Tenzing Norgay"
+    "Mihir Sen",
+    "Jawaharlal Nehru",
+    "Mother Teresa"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First President of India — Dr. Rajendra Prasad.",
    "topic": "First in India",
    "level": 2,
@@ -1143,12 +1143,12 @@
    "id": "general-awareness-00076",
    "question": "Mahatma Gandhi is known by which of the following titles or descriptions?",
    "options": [
+    "Grand Old Man of India",
+    "Soldier who sparked the Revolt of 1857",
     "Founder of the Indian Independence League in Japan",
-    "Father of the Nation",
-    "Leader of the Revolt in Awadh",
-    "Revolutionary executed in 1931"
+    "Father of the Nation"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Mahatma Gandhi — Father of the Nation.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -1158,12 +1158,12 @@
    "id": "general-awareness-00077",
    "question": "President of India is best described as which of the following?",
    "options": [
-    "Regulator of telecommunications",
     "Constitutional head of the Republic",
-    "Head of the State Government",
-    "Recommends distribution of taxes between the Centre and States"
+    "Regulator of the securities market",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "Supervises elections to Parliament and State legislatures"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "President of India — Constitutional head of the Republic.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1188,12 +1188,12 @@
    "id": "general-awareness-00079",
    "question": "Which high-speed rail project is being built in India with Japanese assistance?",
    "options": [
-    "2019",
+    "International Solar Alliance",
+    "India",
     "Mumbai-Ahmedabad High Speed Rail",
-    "Major economies of the world",
-    "France"
+    "Smart Cities Mission"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1204,9 +1204,9 @@
    "question": "The scheme Skill India Mission was launched with which objective?",
    "options": [
     "Skill development and employability of youth",
-    "Emergency relief during the COVID-19 pandemic",
-    "Pension for workers in the unorganised sector",
-    "Universal immunisation of children"
+    "Development of horticulture",
+    "Digital delivery of services and digital literacy",
+    "Upgraded health and wellness centres"
    ],
    "answer": 0,
    "explanation": "Skill India Mission — Skill development and employability of youth.",
@@ -1218,12 +1218,12 @@
    "id": "general-awareness-00081",
    "question": "What is the full form of AWACS?",
    "options": [
-    "Airborne Warning and Control System",
-    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
-    "United Nations Educational, Scientific and Cultural Organization",
-    "Study Webs of Active Learning for Young Aspiring Minds"
+    "Indian Council of Agricultural Research",
+    "Know Your Customer",
+    "Indo-Tibetan Border Police",
+    "Airborne Warning and Control System"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "AWACS stands for Airborne Warning and Control System.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1233,12 +1233,12 @@
    "id": "general-awareness-00082",
    "question": "What is the main purpose of the Convention on Biological Diversity?",
    "options": [
-    "Control of transboundary movement of hazardous waste",
-    "Cooperation on solar energy",
-    "Conservation and wise use of wetlands",
-    "Conservation of biological diversity"
+    "Access and benefit sharing of genetic resources",
+    "Disaster risk reduction",
+    "Conservation of biological diversity",
+    "Cooperation on solar energy"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Convention on Biological Diversity — Conservation of biological diversity.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1248,12 +1248,12 @@
    "id": "general-awareness-00083",
    "question": "What is the capital of Meghalaya?",
    "options": [
-    "Itanagar",
-    "Shillong",
-    "Ranchi",
-    "Lucknow"
+    "Chennai",
+    "Agartala",
+    "Gandhinagar",
+    "Shillong"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Meghalaya is Shillong.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1263,12 +1263,12 @@
    "id": "general-awareness-00084",
    "question": "Which of the following is the National Aquatic Animal of India?",
    "options": [
-    "Indian Rupee",
+    "Ganga",
+    "Bengal Tiger",
     "Ganges River Dolphin",
-    "Jana Gana Mana",
-    "Ganga"
+    "Lotus"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The National Aquatic Animal of India is Ganges River Dolphin.",
    "topic": "National Symbols",
    "level": 1,
@@ -1278,12 +1278,12 @@
    "id": "general-awareness-00085",
    "question": "First Indian to win a Grand Slam in tennis is associated with which of the following?",
    "options": [
-    "Sushmita Sen",
+    "Aryabhata",
+    "Karnam Malleswari",
     "Mahesh Bhupathi",
-    "Rabindranath Tagore",
-    "Sucheta Kripalani"
+    "Mother Teresa"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "First Indian to win a Grand Slam in tennis — Mahesh Bhupathi.",
    "topic": "First in India",
    "level": 2,
@@ -1293,10 +1293,10 @@
    "id": "general-awareness-00086",
    "question": "Nana Saheb is known by which of the following titles or descriptions?",
    "options": [
-    "Founder of the Indian Independence League in Japan",
+    "Iron Man of India",
     "Leader of the Revolt at Kanpur",
-    "Grand Old Man of India",
-    "Founder of the Home Rule League with Tilak"
+    "Revolutionary executed in 1931",
+    "Last Governor-General of India"
    ],
    "answer": 1,
    "explanation": "Nana Saheb — Leader of the Revolt at Kanpur.",
@@ -1308,12 +1308,12 @@
    "id": "general-awareness-00087",
    "question": "Governor is best described as which of the following?",
    "options": [
-    "Regulator of telecommunications",
+    "Administered by the President through administrators",
+    "Head of the State Government",
     "Constitutional head of a State",
-    "Apex judicial body of India",
-    "Local self-government at the village level"
+    "Supervises elections to Parliament and State legislatures"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Governor — Constitutional head of a State.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1338,9 +1338,9 @@
    "id": "general-awareness-00089",
    "question": "Which Indian Air Force fighter jet is indigenous?",
    "options": [
-    "Sachin Tendulkar",
-    "CoWIN",
-    "Aspirational Districts Programme",
+    "Sikkim",
+    "Vande Bharat Express",
+    "BRICS Summit",
     "Tejas"
    ],
    "answer": 3,
@@ -1353,12 +1353,12 @@
    "id": "general-awareness-00090",
    "question": "The scheme Pradhan Mantri Matru Vandana Yojana was launched with which objective?",
    "options": [
-    "Reform of school and higher education in India",
-    "Cash incentive for pregnant and lactating mothers",
     "Income support of six thousand rupees to small farmers",
-    "Skill development and employability of youth"
+    "Self-reliance in edible oil production",
+    "Cash incentive for pregnant and lactating mothers",
+    "Incentives to boost manufacturing across sectors"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Pradhan Mantri Matru Vandana Yojana — Cash incentive for pregnant and lactating mothers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1368,9 +1368,9 @@
    "id": "general-awareness-00091",
    "question": "What is the full form of MSME?",
    "options": [
-    "National Council of Educational Research and Training",
-    "Computed Tomography",
-    "Food Corporation of India",
+    "Insolvency and Bankruptcy Code",
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Joint Entrance Examination",
     "Micro, Small and Medium Enterprises"
    ],
    "answer": 3,
@@ -1383,12 +1383,12 @@
    "id": "general-awareness-00092",
    "question": "What is the main purpose of the Sendai Framework?",
    "options": [
+    "Cooperation on solar energy",
     "Seventeen goals for people and planet by 2030",
     "Disaster risk reduction",
-    "Limiting global temperature rise to well below two degrees Celsius",
     "Biosafety of living modified organisms"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sendai Framework — Disaster risk reduction.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1398,12 +1398,12 @@
    "id": "general-awareness-00093",
    "question": "What is the capital of Madhya Pradesh?",
    "options": [
+    "Jaipur",
+    "Dehradun",
     "Bhopal",
-    "Chandigarh",
-    "Lucknow",
-    "Imphal"
+    "Lucknow"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Madhya Pradesh is Bhopal.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1413,12 +1413,12 @@
    "id": "general-awareness-00094",
    "question": "Which of the following is the National Anthem of India?",
    "options": [
-    "Ganga",
-    "Saka Calendar",
-    "Jana Gana Mana",
-    "Lotus"
+    "Indian Elephant",
+    "Bengal Tiger",
+    "Indian Rupee",
+    "Jana Gana Mana"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The National Anthem of India is Jana Gana Mana.",
    "topic": "National Symbols",
    "level": 1,
@@ -1428,12 +1428,12 @@
    "id": "general-awareness-00095",
    "question": "First Indian to win a Nobel Prize is associated with which of the following?",
    "options": [
-    "Indira Gandhi",
-    "Mother Teresa",
-    "Bachendri Pal",
-    "Rabindranath Tagore"
+    "Sushmita Sen",
+    "Rabindranath Tagore",
+    "Lord Mountbatten",
+    "Kharagpur"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian to win a Nobel Prize — Rabindranath Tagore.",
    "topic": "First in India",
    "level": 2,
@@ -1443,12 +1443,12 @@
    "id": "general-awareness-00096",
    "question": "Dadabhai Naoroji is known by which of the following titles or descriptions?",
    "options": [
-    "Punjab Kesari",
-    "First Prime Minister of India",
-    "Revolutionary who died at Alfred Park",
-    "Grand Old Man of India"
+    "Leader of the Revolt at Kanpur",
+    "Grand Old Man of India",
+    "First Education Minister of India",
+    "Iron Man of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Dadabhai Naoroji — Grand Old Man of India.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -1458,12 +1458,12 @@
    "id": "general-awareness-00097",
    "question": "Supreme Court of India is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
-    "Supervises elections to Parliament and State legislatures",
-    "Policy think tank of the Government of India",
-    "Apex judicial body of India"
+    "Regulator of telecommunications",
+    "Apex judicial body of India",
+    "Protects human rights in India",
+    "Local body at the district level"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Supreme Court of India — Apex judicial body of India.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1488,12 +1488,12 @@
    "id": "general-awareness-00099",
    "question": "Which country jointly developed the BrahMos missile with India?",
    "options": [
-    "Swachh Bharat Abhiyan",
-    "Russia",
-    "NITI Aayog",
-    "National Dairy Development Programme"
+    "United Arab Emirates",
+    "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "Rohit Sharma",
+    "Russia"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1503,12 +1503,12 @@
    "id": "general-awareness-00100",
    "question": "The scheme Pradhan Mantri Krishi Sinchayee Yojana was launched with which objective?",
    "options": [
-    "Crop insurance for farmers",
-    "Rapid transformation of backward districts",
-    "Working capital loans for street vendors",
-    "Irrigation coverage and water use efficiency"
+    "Irrigation coverage and water use efficiency",
+    "Support to traditional artisans and craftspeople",
+    "Emergency relief during the COVID-19 pandemic",
+    "Cleanliness and sanitation for all"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Pradhan Mantri Krishi Sinchayee Yojana — Irrigation coverage and water use efficiency.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1518,12 +1518,12 @@
    "id": "general-awareness-00101",
    "question": "What is the full form of IIT?",
    "options": [
-    "Personal Identification Number",
-    "Geosynchronous Satellite Launch Vehicle",
+    "Indian Standards Institution",
     "Indian Institute of Technology",
-    "National Institution for Transforming India"
+    "Competition Commission of India",
+    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "IIT stands for Indian Institute of Technology.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1533,12 +1533,12 @@
    "id": "general-awareness-00102",
    "question": "What is the main purpose of the Vienna Convention?",
    "options": [
-    "Control of mercury emissions",
     "Protection of the ozone layer",
-    "Control of transboundary movement of hazardous waste",
-    "Seventeen goals for people and planet by 2030"
+    "Wetlands facing ecological change",
+    "Limiting global temperature rise to well below two degrees Celsius",
+    "Cooperation on solar energy"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Vienna Convention — Protection of the ozone layer.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1548,9 +1548,9 @@
    "id": "general-awareness-00103",
    "question": "What is the capital of Chhattisgarh?",
    "options": [
-    "Bengaluru",
-    "Panaji",
-    "Patna",
+    "Jaipur",
+    "Amaravati",
+    "Itanagar",
     "Raipur"
    ],
    "answer": 3,
@@ -1563,12 +1563,12 @@
    "id": "general-awareness-00104",
    "question": "Which of the following is the National Song of India?",
    "options": [
+    "King Cobra",
+    "Jana Gana Mana",
     "Vande Mataram",
-    "Bengal Tiger",
-    "Saka Calendar",
-    "Indian Elephant"
+    "Ganges River Dolphin"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The National Song of India is Vande Mataram.",
    "topic": "National Symbols",
    "level": 1,
@@ -1578,12 +1578,12 @@
    "id": "general-awareness-00105",
    "question": "First Indian to receive the Bharat Ratna is associated with which of the following?",
    "options": [
-    "C. Rajagopalachari",
-    "Tenzing Norgay",
-    "G. V. Mavalankar",
-    "Justice Fathima Beevi"
+    "Indira Gandhi",
+    "Mihir Sen",
+    "Reita Faria",
+    "C. Rajagopalachari"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Indian to receive the Bharat Ratna — C. Rajagopalachari.",
    "topic": "First in India",
    "level": 2,
@@ -1594,8 +1594,8 @@
    "question": "Kunwar Singh is known by which of the following titles or descriptions?",
    "options": [
     "Leader of the Revolt in Bihar",
-    "Revolutionary executed in 1931",
-    "Queen who fought at Jhansi in 1857",
+    "Revolutionary executed with Bhagat Singh",
+    "Leader of the 1974-77 movement",
     "Author of the national anthem of India"
    ],
    "answer": 0,
@@ -1608,12 +1608,12 @@
    "id": "general-awareness-00107",
    "question": "State Legislature is best described as which of the following?",
    "options": [
-    "Law-making body of a State",
-    "Recommends distribution of taxes between the Centre and States",
+    "House of the People",
     "Second highest law officer of the Union",
-    "Central bank and monetary authority"
+    "Regulator of the securities market",
+    "Law-making body of a State"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "State Legislature — Law-making body of a State.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1638,12 +1638,12 @@
    "id": "general-awareness-00109",
    "question": "Which year was declared the International Year of Millets?",
    "options": [
-    "Sikkim",
-    "India",
     "2023",
-    "Rajasthan"
+    "Tejas",
+    "Delhi Metro",
+    "Mars Orbiter Mission"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1653,12 +1653,12 @@
    "id": "general-awareness-00110",
    "question": "The scheme e-NAM was launched with which objective?",
    "options": [
-    "Free food grains to the poor",
-    "Subsidised food grains to two-thirds of the population",
-    "Online national agriculture market for farmers",
-    "Development of fisheries and aquaculture"
+    "Cooperative development of the dairy sector",
+    "Digital health records and health infrastructure",
+    "Housing for all",
+    "Online national agriculture market for farmers"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "e-NAM — Online national agriculture market for farmers.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1668,12 +1668,12 @@
    "id": "general-awareness-00111",
    "question": "What is the full form of ILO?",
    "options": [
-    "Special Economic Zone",
     "International Labour Organization",
-    "Closed Circuit Television",
-    "International Cricket Council"
+    "Global Positioning System",
+    "International Maritime Organization",
+    "National Eligibility cum Entrance Test"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "ILO stands for International Labour Organization.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1683,9 +1683,9 @@
    "id": "general-awareness-00112",
    "question": "What is the main purpose of the Ramsar Montreux Record?",
    "options": [
-    "Restoring degraded ecosystems",
-    "Conservation of wild tigers",
+    "Framework for climate action",
     "Disaster risk reduction",
+    "Limiting global temperature rise to well below two degrees Celsius",
     "Wetlands facing ecological change"
    ],
    "answer": 3,
@@ -1698,12 +1698,12 @@
    "id": "general-awareness-00113",
    "question": "What is the capital of Arunachal Pradesh?",
    "options": [
-    "Aizawl",
-    "Amaravati",
+    "Kohima",
     "Itanagar",
-    "Bengaluru"
+    "Amaravati",
+    "Kolkata"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Arunachal Pradesh is Itanagar.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1713,12 +1713,12 @@
    "id": "general-awareness-00114",
    "question": "Which of the following is the National Heritage Animal of India?",
    "options": [
-    "Ganges River Dolphin",
-    "Vande Mataram",
-    "Banyan",
-    "Indian Elephant"
+    "Lion Capital of Ashoka",
+    "Mango",
+    "Indian Elephant",
+    "Saka Calendar"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The National Heritage Animal of India is Indian Elephant.",
    "topic": "National Symbols",
    "level": 1,
@@ -1728,12 +1728,12 @@
    "id": "general-awareness-00115",
    "question": "First Indian Governor-General of India is associated with which of the following?",
    "options": [
-    "Rakesh Sharma",
     "C. Rajagopalachari",
-    "Mahesh Bhupathi",
-    "Sushmita Sen"
+    "Justice Fathima Beevi",
+    "Dr. Rajendra Prasad",
+    "Pokhran"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First Indian Governor-General of India — C. Rajagopalachari.",
    "topic": "First in India",
    "level": 2,
@@ -1743,12 +1743,12 @@
    "id": "general-awareness-00116",
    "question": "Sukhdev is known by which of the following titles or descriptions?",
    "options": [
-    "Iron Man of India",
-    "Revolutionary executed with Bhagat Singh",
+    "Leader of the Bhoodan movement",
+    "Father of the Nation",
     "Leader of the Revolt at Kanpur",
-    "Founder of the Indian Independence League in Japan"
+    "Revolutionary executed with Bhagat Singh"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Sukhdev — Revolutionary executed with Bhagat Singh.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -1758,12 +1758,12 @@
    "id": "general-awareness-00117",
    "question": "Central Vigilance Commission is best described as which of the following?",
    "options": [
-    "Audits government accounts",
+    "Constitutional head of the Republic",
+    "Deputy to the Prime Minister in the policy think tank",
     "Watches over vigilance in government",
-    "Constitutional head of a State",
-    "Regulator of telecommunications"
+    "Local self-government in urban areas"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Central Vigilance Commission — Watches over vigilance in government.",
    "topic": "Institutions of India",
    "level": 2,
@@ -1788,12 +1788,12 @@
    "id": "general-awareness-00119",
    "question": "Which mission of ISRO reached Mars orbit in 2014?",
    "options": [
-    "Production Linked Incentive Scheme",
-    "Sriharikota",
-    "Rajasthan",
-    "Mars Orbiter Mission"
+    "Odisha Super Cyclone",
+    "XPoSat",
+    "Mars Orbiter Mission",
+    "Poshan Abhiyaan"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1803,12 +1803,12 @@
    "id": "general-awareness-00120",
    "question": "The scheme Ayushman Bharat Digital Mission was launched with which objective?",
    "options": [
-    "Self-reliance in edible oil production",
-    "Building a semiconductor ecosystem in India",
+    "Rooftop solar power for households",
     "Digital health records and health infrastructure",
-    "Sustainable and citizen friendly urban development"
+    "Pension for workers in the unorganised sector",
+    "Welfare and education of the girl child"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ayushman Bharat Digital Mission — Digital health records and health infrastructure.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1818,12 +1818,12 @@
    "id": "general-awareness-00121",
    "question": "What is the full form of JAM?",
    "options": [
-    "Immediate Payment Service",
-    "Central Statistics Office",
-    "United Nations Development Programme",
-    "Jan Dhan, Aadhaar and Mobile"
+    "Real Time Gross Settlement",
+    "Net National Product",
+    "Jan Dhan, Aadhaar and Mobile",
+    "Intensive Care Unit"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "JAM stands for Jan Dhan, Aadhaar and Mobile.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1833,12 +1833,12 @@
    "id": "general-awareness-00122",
    "question": "What is the main purpose of the Paris Agreement?",
    "options": [
-    "Limiting global temperature rise to well below two degrees Celsius",
-    "Access and benefit sharing of genetic resources",
-    "Control of international trade in endangered species",
-    "Cooperation on solar energy"
+    "Conservation of wild tigers",
+    "Phasing out ozone depleting substances",
+    "Conservation of biological diversity",
+    "Limiting global temperature rise to well below two degrees Celsius"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Paris Agreement — Limiting global temperature rise to well below two degrees Celsius.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1848,12 +1848,12 @@
    "id": "general-awareness-00123",
    "question": "What is the capital of Uttarakhand?",
    "options": [
-    "Patna",
-    "Ranchi",
+    "Gangtok",
     "Dehradun",
-    "Bhopal"
+    "Amaravati",
+    "Chennai"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The capital of Uttarakhand is Dehradun.",
    "topic": "States and Capitals",
    "level": 1,
@@ -1863,10 +1863,10 @@
    "id": "general-awareness-00124",
    "question": "Which of the following is the National Currency of India?",
    "options": [
-    "Mango",
+    "Banyan",
     "Indian Rupee",
-    "King Cobra",
-    "Ganga"
+    "Bengal Tiger",
+    "Indian Peacock"
    ],
    "answer": 1,
    "explanation": "The National Currency of India is Indian Rupee.",
@@ -1878,12 +1878,12 @@
    "id": "general-awareness-00125",
    "question": "First Vice President of India is associated with which of the following?",
    "options": [
-    "Reita Faria",
-    "Dr. S. Radhakrishnan",
-    "Rakesh Sharma",
-    "Mihir Sen"
+    "Mahesh Bhupathi",
+    "C. Rajagopalachari",
+    "Kharagpur",
+    "Dr. S. Radhakrishnan"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First Vice President of India — Dr. S. Radhakrishnan.",
    "topic": "First in India",
    "level": 2,
@@ -1893,12 +1893,12 @@
    "id": "general-awareness-00126",
    "question": "Bal Gangadhar Tilak is known by which of the following titles or descriptions?",
    "options": [
-    "Founder-member of the HSRA",
-    "Lokamanya",
-    "Iron Man of India",
-    "Author of Vande Mataram"
+    "General of the Revolt of 1857",
+    "Nightingale of India",
+    "Revolutionary executed with Bhagat Singh",
+    "Lokamanya"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Bal Gangadhar Tilak — Lokamanya.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -1910,8 +1910,8 @@
    "options": [
     "Regulator of the insurance sector",
     "Head of the Union Government",
-    "Audits government accounts",
-    "Regulator of the securities market"
+    "Watches over vigilance in government",
+    "Apex judicial body of India"
    ],
    "answer": 1,
    "explanation": "Prime Minister of India — Head of the Union Government.",
@@ -1938,12 +1938,12 @@
    "id": "general-awareness-00129",
    "question": "Which group of nations does the G20 represent?",
    "options": [
-    "IndiaAI Mission",
-    "Sachin Tendulkar",
-    "Major economies of the world",
-    "Australia"
+    "Ravichandran Ashwin",
+    "New Delhi",
+    "Ujjwala Plus",
+    "Major economies of the world"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -1953,12 +1953,12 @@
    "id": "general-awareness-00130",
    "question": "The scheme PM Gati Shakti was launched with which objective?",
    "options": [
-    "Crop insurance for farmers",
-    "Irrigation coverage and water use efficiency",
-    "Free food grains to the poor",
-    "Integrated infrastructure planning platform"
+    "Welfare and education of the girl child",
+    "Promotion of electric and hybrid vehicles",
+    "Integrated infrastructure planning platform",
+    "Building a semiconductor ecosystem in India"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "PM Gati Shakti — Integrated infrastructure planning platform.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -1968,12 +1968,12 @@
    "id": "general-awareness-00131",
    "question": "What is the full form of PPP?",
    "options": [
-    "Public Private Partnership",
-    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest",
-    "Deoxyribonucleic Acid",
-    "Bombay Stock Exchange"
+    "Geosynchronous Satellite Launch Vehicle",
+    "Launch Vehicle Mark 3",
+    "Sports Authority of India",
+    "Public Private Partnership"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "PPP stands for Public Private Partnership.",
    "topic": "Abbreviations",
    "level": 2,
@@ -1983,12 +1983,12 @@
    "id": "general-awareness-00132",
    "question": "What is the main purpose of the Montreal Protocol?",
    "options": [
-    "Protection of the ozone layer",
-    "Wetlands facing ecological change",
+    "Reduction of greenhouse gas emissions by developed countries",
     "Phasing out ozone depleting substances",
-    "Reduction of greenhouse gas emissions by developed countries"
+    "Disaster risk reduction",
+    "Restoring degraded ecosystems"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Montreal Protocol — Phasing out ozone depleting substances.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -1998,12 +1998,12 @@
    "id": "general-awareness-00133",
    "question": "What is the capital of Nagaland?",
    "options": [
-    "Aizawl",
     "Kohima",
-    "Gangtok",
-    "Kolkata"
+    "Aizawl",
+    "Dispur",
+    "Thiruvananthapuram"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The capital of Nagaland is Kohima.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2013,12 +2013,12 @@
    "id": "general-awareness-00134",
    "question": "Which of the following is the National Flower of India?",
    "options": [
-    "Bengal Tiger",
-    "Saka Calendar",
     "Lotus",
-    "Jana Gana Mana"
+    "Mango",
+    "Saka Calendar",
+    "Indian Rupee"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The National Flower of India is Lotus.",
    "topic": "National Symbols",
    "level": 1,
@@ -2028,12 +2028,12 @@
    "id": "general-awareness-00135",
    "question": "First Indian to swim across the English Channel is associated with which of the following?",
    "options": [
-    "Sushmita Sen",
-    "Dr. Rajendra Prasad",
+    "Kiran Bedi",
     "Mihir Sen",
-    "Abhinav Bindra"
+    "Dr. S. Radhakrishnan",
+    "Bombay and Thane"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First Indian to swim across the English Channel — Mihir Sen.",
    "topic": "First in India",
    "level": 2,
@@ -2043,12 +2043,12 @@
    "id": "general-awareness-00136",
    "question": "Bankim Chandra Chatterjee is known by which of the following titles or descriptions?",
    "options": [
-    "Founder of the Indian Independence League in Japan",
-    "Father of the Nation",
+    "Founder of the Home Rule League with Tilak",
     "Author of Vande Mataram",
-    "General of the Revolt of 1857"
+    "Revolutionary executed with Bhagat Singh",
+    "Founder of the Indian Independence League in Japan"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Bankim Chandra Chatterjee — Author of Vande Mataram.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2058,12 +2058,12 @@
    "id": "general-awareness-00137",
    "question": "SEBI is best described as which of the following?",
    "options": [
-    "Regulator of telecommunications",
-    "Constitutional head of the Republic",
     "Regulator of the securities market",
-    "Head of the Indian judiciary"
+    "Aids and advises the President",
+    "Protects human rights in India",
+    "Law-making body of a State"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "SEBI — Regulator of the securities market.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2088,12 +2088,12 @@
    "id": "general-awareness-00139",
    "question": "Which platform is used for online pension services in India?",
    "options": [
-    "Sikkim",
-    "Bhavishya",
-    "Tamil Nadu",
-    "National Green Hydrogen Mission"
+    "Agni-V",
+    "National Biofuel Policy",
+    "XPoSat",
+    "Bhavishya"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -2103,12 +2103,12 @@
    "id": "general-awareness-00140",
    "question": "The scheme Golden Revolution was launched with which objective?",
    "options": [
-    "Development of fisheries and aquaculture",
-    "Income support of six thousand rupees to small farmers",
-    "Digital delivery of services and digital literacy",
-    "Development of horticulture"
+    "Development of horticulture",
+    "Cleanliness and sanitation for all",
+    "Free food grains to the poor",
+    "Day care facilities for working mothers"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Golden Revolution — Development of horticulture.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2118,12 +2118,12 @@
    "id": "general-awareness-00141",
    "question": "What is the full form of GEO?",
    "options": [
-    "National Company Law Tribunal",
+    "Comptroller and Auditor General",
+    "Employees' State Insurance",
     "Geostationary Earth Orbit",
-    "National Service Scheme",
-    "Minimum Support Price"
+    "Indian Premier League"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "GEO stands for Geostationary Earth Orbit.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2133,12 +2133,12 @@
    "id": "general-awareness-00142",
    "question": "What is the main purpose of the Minamata Convention?",
    "options": [
-    "Seventeen goals for people and planet by 2030",
-    "Control of mercury emissions",
-    "Cooperation on solar energy",
-    "Framework for climate action"
+    "Limiting global temperature rise to well below two degrees Celsius",
+    "Elimination of persistent organic pollutants",
+    "Phase down of hydrofluorocarbons",
+    "Control of mercury emissions"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Minamata Convention — Control of mercury emissions.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -2148,12 +2148,12 @@
    "id": "general-awareness-00143",
    "question": "What is the capital of Manipur?",
    "options": [
-    "Raipur",
-    "Imphal",
-    "Amaravati",
-    "Dispur"
+    "Kolkata",
+    "Bhubaneswar",
+    "Dispur",
+    "Imphal"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Manipur is Imphal.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2163,12 +2163,12 @@
    "id": "general-awareness-00144",
    "question": "Which of the following is the National Animal of India?",
    "options": [
-    "Saka Calendar",
     "Lion Capital of Ashoka",
-    "Indian Peacock",
-    "Bengal Tiger"
+    "Banyan",
+    "Bengal Tiger",
+    "Indian Elephant"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The National Animal of India is Bengal Tiger.",
    "topic": "National Symbols",
    "level": 1,
@@ -2178,12 +2178,12 @@
    "id": "general-awareness-00145",
    "question": "First Chief Justice of India is associated with which of the following?",
    "options": [
-    "Abhinav Bindra",
-    "Jawaharlal Nehru",
+    "Reita Faria",
+    "H. J. Kania",
     "Pokhran",
-    "H. J. Kania"
+    "Tenzing Norgay"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Chief Justice of India — H. J. Kania.",
    "topic": "First in India",
    "level": 2,
@@ -2193,12 +2193,12 @@
    "id": "general-awareness-00146",
    "question": "Mangal Pandey is known by which of the following titles or descriptions?",
    "options": [
-    "General of the Revolt of 1857",
-    "Leader of the Bhoodan movement",
-    "Last Governor-General of India",
-    "Soldier who sparked the Revolt of 1857"
+    "Soldier who sparked the Revolt of 1857",
+    "Iron Man of India",
+    "First Prime Minister of India",
+    "Author of Vande Mataram"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Mangal Pandey — Soldier who sparked the Revolt of 1857.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2208,9 +2208,9 @@
    "id": "general-awareness-00147",
    "question": "Attorney General of India is best described as which of the following?",
    "options": [
-    "Head of the Indian judiciary",
-    "Council of States, permanent house",
-    "House of the People",
+    "Ex-officio Chairman of the Rajya Sabha",
+    "Administered by the President through administrators",
+    "Audits government accounts",
     "Chief legal adviser to the Government of India"
    ],
    "answer": 3,
@@ -2238,12 +2238,12 @@
    "id": "general-awareness-00149",
    "question": "Which exercise is conducted by the Quad countries?",
    "options": [
-    "National COVID-19 Vaccination Drive",
-    "Chilika Lake",
-    "Malabar Exercise",
-    "State of the Environment Report"
+    "Kerala",
+    "United States of America",
+    "Mary Kom",
+    "Malabar Exercise"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -2253,12 +2253,12 @@
    "id": "general-awareness-00150",
    "question": "The scheme PM Vishwakarma Yojana was launched with which objective?",
    "options": [
-    "Crop insurance for farmers",
-    "Development of tribal villages",
-    "Skill certification of youth",
-    "Support to traditional artisans and craftspeople"
+    "Promoting manufacturing and investment in India",
+    "Loans to women and scheduled caste entrepreneurs",
+    "Support to traditional artisans and craftspeople",
+    "Cleanliness and sanitation for all"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "PM Vishwakarma Yojana — Support to traditional artisans and craftspeople.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2268,10 +2268,10 @@
    "id": "general-awareness-00151",
    "question": "What is the full form of BSF?",
    "options": [
-    "Association of Mutual Funds in India",
+    "Airborne Warning and Control System",
     "Border Security Force",
-    "Universal Postal Union",
-    "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest"
+    "Sports Authority of India",
+    "Pradhan Mantri Jan Dhan Yojana"
    ],
    "answer": 1,
    "explanation": "BSF stands for Border Security Force.",
@@ -2283,12 +2283,12 @@
    "id": "general-awareness-00152",
    "question": "What is the main purpose of the Kyoto Protocol?",
    "options": [
+    "Control of mercury emissions",
     "Reduction of greenhouse gas emissions by developed countries",
-    "Biosafety of living modified organisms",
-    "Protection of the ozone layer",
-    "Control of transboundary movement of hazardous waste"
+    "Framework for climate action",
+    "Seventeen goals for people and planet by 2030"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Kyoto Protocol — Reduction of greenhouse gas emissions by developed countries.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -2298,9 +2298,9 @@
    "id": "general-awareness-00153",
    "question": "What is the capital of Sikkim?",
    "options": [
-    "Bengaluru",
-    "Gandhinagar",
-    "Chandigarh",
+    "Bhubaneswar",
+    "Patna",
+    "Lucknow",
     "Gangtok"
    ],
    "answer": 3,
@@ -2313,12 +2313,12 @@
    "id": "general-awareness-00154",
    "question": "Which of the following is the National River of India?",
    "options": [
+    "King Cobra",
     "Ganga",
-    "Jana Gana Mana",
-    "Mango",
-    "Saka Calendar"
+    "Indian Elephant",
+    "Ganges River Dolphin"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The National River of India is Ganga.",
    "topic": "National Symbols",
    "level": 1,
@@ -2328,12 +2328,12 @@
    "id": "general-awareness-00155",
    "question": "First Indian to win an individual Olympic gold is associated with which of the following?",
    "options": [
-    "Abhinav Bindra",
-    "C. Rajagopalachari",
-    "Mihir Sen",
-    "Justice Fathima Beevi"
+    "Rabindranath Tagore",
+    "Mahesh Bhupathi",
+    "Dr. S. Radhakrishnan",
+    "Abhinav Bindra"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Indian to win an individual Olympic gold — Abhinav Bindra.",
    "topic": "First in India",
    "level": 2,
@@ -2343,12 +2343,12 @@
    "id": "general-awareness-00156",
    "question": "Tatya Tope is known by which of the following titles or descriptions?",
    "options": [
-    "General of the Revolt of 1857",
-    "Revolutionary executed with Bhagat Singh",
-    "Author of Vande Mataram",
-    "Author of the national anthem of India"
+    "Queen who fought at Jhansi in 1857",
+    "Founder of the Home Rule League with Tilak",
+    "Author of the national anthem of India",
+    "General of the Revolt of 1857"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Tatya Tope — General of the Revolt of 1857.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2358,12 +2358,12 @@
    "id": "general-awareness-00157",
    "question": "Chief Justice of India is best described as which of the following?",
    "options": [
-    "Head of the Indian judiciary",
-    "Watches over vigilance in government",
-    "Regulator of the securities market",
-    "Central bank and monetary authority"
+    "Audits government accounts",
+    "Central bank and monetary authority",
+    "Supervises elections to Parliament and State legislatures",
+    "Head of the Indian judiciary"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Chief Justice of India — Head of the Indian judiciary.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2389,9 +2389,9 @@
    "question": "Which air exercise is conducted between India and the United Kingdom?",
    "options": [
     "Indradhanush Exercise",
-    "2015",
-    "Deen Dayal Upadhyaya Gram Jyoti Yojana",
-    "Durga Puja in Kolkata"
+    "ISRO",
+    "2023",
+    "Namami Gange"
    ],
    "answer": 0,
    "explanation": "Recent events and schemes.",
@@ -2403,10 +2403,10 @@
    "id": "general-awareness-00160",
    "question": "The scheme One Nation One Ration Card was launched with which objective?",
    "options": [
-    "Building a semiconductor ecosystem in India",
-    "Skill certification of youth",
+    "Upgraded health and wellness centres",
+    "Guaranteed wage employment in rural areas",
     "Portable food entitlements across states",
-    "Promoting startups and innovation"
+    "Irrigation coverage and water use efficiency"
    ],
    "answer": 2,
    "explanation": "One Nation One Ration Card — Portable food entitlements across states.",
@@ -2418,12 +2418,12 @@
    "id": "general-awareness-00161",
    "question": "What is the full form of TB?",
    "options": [
-    "Commission for Agricultural Costs and Prices",
-    "Wholesale Price Index",
     "Tuberculosis",
-    "Insurance Regulatory and Development Authority of India"
+    "Indian Financial System Code",
+    "Public Private Partnership",
+    "Liquid Crystal Display"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "TB stands for Tuberculosis.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2433,10 +2433,10 @@
    "id": "general-awareness-00162",
    "question": "What is the main purpose of the UN Framework Convention on Climate Change?",
    "options": [
-    "Elimination of persistent organic pollutants",
-    "Restoring degraded ecosystems",
+    "Wetlands facing ecological change",
+    "Limiting global temperature rise to well below two degrees Celsius",
     "Framework for climate action",
-    "Biosafety of living modified organisms"
+    "Disaster risk reduction"
    ],
    "answer": 2,
    "explanation": "UN Framework Convention on Climate Change — Framework for climate action.",
@@ -2448,9 +2448,9 @@
    "id": "general-awareness-00163",
    "question": "What is the capital of Maharashtra?",
    "options": [
-    "Thiruvananthapuram",
-    "Itanagar",
     "Shimla",
+    "Gandhinagar",
+    "Gangtok",
     "Mumbai"
    ],
    "answer": 3,
@@ -2461,15 +2461,15 @@
   },
   {
    "id": "general-awareness-00164",
-   "question": "Indian Rupee holds which of the following positions in India?",
+   "question": "King Cobra holds which of the following positions in India?",
    "options": [
-    "National River",
+    "National Calendar",
+    "National Reptile",
     "National Anthem",
-    "National Song",
-    "National Currency"
+    "National River"
    ],
-   "answer": 3,
-   "explanation": "Indian Rupee is the National Currency of India.",
+   "answer": 1,
+   "explanation": "King Cobra is the National Reptile of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -2478,12 +2478,12 @@
    "id": "general-awareness-00165",
    "question": "First Indian Institute of Technology was set up at is associated with which of the following?",
    "options": [
-    "Aryabhata",
+    "Lord Mountbatten",
+    "Reita Faria",
     "Jawaharlal Nehru",
-    "Kharagpur",
-    "Bachendri Pal"
+    "Kharagpur"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "First Indian Institute of Technology was set up at — Kharagpur.",
    "topic": "First in India",
    "level": 2,
@@ -2493,10 +2493,10 @@
    "id": "general-awareness-00166",
    "question": "Madan Mohan Malaviya is known by which of the following titles or descriptions?",
    "options": [
-    "First Education Minister of India",
-    "Netaji, leader of the INA",
+    "Founder of the Home Rule League with Tilak",
+    "Lokamanya",
     "Founder of Banaras Hindu University",
-    "Revolutionary who died at Alfred Park"
+    "Author of Vande Mataram"
    ],
    "answer": 2,
    "explanation": "Madan Mohan Malaviya — Founder of Banaras Hindu University.",
@@ -2508,12 +2508,12 @@
    "id": "general-awareness-00167",
    "question": "Zilla Parishad is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
-    "Ex-officio Chairman of the Rajya Sabha",
+    "Constitutional head of the Republic",
     "Local body at the district level",
-    "Policy think tank of the Government of India"
+    "Union legislature consisting of the President and two Houses",
+    "Audits government accounts"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Zilla Parishad — Local body at the district level.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2538,12 +2538,12 @@
    "id": "general-awareness-00169",
    "question": "Which portal was used for COVID-19 vaccination registration in India?",
    "options": [
-    "Rashtriya Gokul Mission",
-    "CoWIN",
-    "Panchamrit Commitments",
-    "International Year of Millets"
+    "Tejas",
+    "Economic Survey",
+    "Manu Bhaker",
+    "CoWIN"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -2553,12 +2553,12 @@
    "id": "general-awareness-00170",
    "question": "The scheme National Green Hydrogen Mission was launched with which objective?",
    "options": [
-    "Digital delivery of services and digital literacy",
-    "Development of fisheries and aquaculture",
-    "Cooperative development of the dairy sector",
-    "Production and use of green hydrogen"
+    "Production and use of green hydrogen",
+    "Building a semiconductor ecosystem in India",
+    "Online national agriculture market for farmers",
+    "Digital delivery of services and digital literacy"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "National Green Hydrogen Mission — Production and use of green hydrogen.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2568,12 +2568,12 @@
    "id": "general-awareness-00171",
    "question": "What is the full form of CT?",
    "options": [
-    "Unified Payments Interface",
     "Computed Tomography",
-    "Deoxyribonucleic Acid",
-    "Central Industrial Security Force"
+    "International Cricket Council",
+    "South Asian Association for Regional Cooperation",
+    "National Company Law Tribunal"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "CT stands for Computed Tomography.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2583,12 +2583,12 @@
    "id": "general-awareness-00172",
    "question": "What is the main purpose of the Basel Convention?",
    "options": [
+    "Reduction of greenhouse gas emissions by developed countries",
+    "Limiting global temperature rise to well below two degrees Celsius",
     "Control of transboundary movement of hazardous waste",
-    "Control of international trade in endangered species",
-    "Restoring degraded ecosystems",
     "Conservation of biological diversity"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Basel Convention — Control of transboundary movement of hazardous waste.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -2598,12 +2598,12 @@
    "id": "general-awareness-00173",
    "question": "What is the capital of Tamil Nadu?",
    "options": [
-    "Imphal",
-    "Kohima",
-    "Dehradun",
-    "Chennai"
+    "Panaji",
+    "Bengaluru",
+    "Chennai",
+    "Imphal"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Tamil Nadu is Chennai.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2613,12 +2613,12 @@
    "id": "general-awareness-00174",
    "question": "Ganges River Dolphin holds which of the following positions in India?",
    "options": [
-    "National Reptile",
-    "National Emblem",
-    "National Aquatic Animal",
-    "National River"
+    "National River",
+    "National Anthem",
+    "National Song",
+    "National Aquatic Animal"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Ganges River Dolphin is the National Aquatic Animal of India.",
    "topic": "National Symbols",
    "level": 2,
@@ -2628,12 +2628,12 @@
    "id": "general-awareness-00175",
    "question": "First woman Prime Minister of India is associated with which of the following?",
    "options": [
-    "Mihir Sen",
-    "Abhinav Bindra",
     "Indira Gandhi",
-    "Rabindranath Tagore"
+    "Sushmita Sen",
+    "Dr. S. Radhakrishnan",
+    "Tenzing Norgay"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "First woman Prime Minister of India — Indira Gandhi.",
    "topic": "First in India",
    "level": 2,
@@ -2643,12 +2643,12 @@
    "id": "general-awareness-00176",
    "question": "Lala Lajpat Rai is known by which of the following titles or descriptions?",
    "options": [
-    "Author of Vande Mataram",
-    "General of the Revolt of 1857",
     "Punjab Kesari",
-    "Grand Old Man of India"
+    "Founder-member of the HSRA",
+    "Nightingale of India",
+    "Chief architect of the Indian Constitution"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Lala Lajpat Rai — Punjab Kesari.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2658,12 +2658,12 @@
    "id": "general-awareness-00177",
    "question": "Council of Ministers is best described as which of the following?",
    "options": [
-    "Regulator of the securities market",
-    "Head of the Indian judiciary",
     "Aids and advises the President",
-    "Apex judicial body of India"
+    "Constitutional head of the Republic",
+    "Union legislature consisting of the President and two Houses",
+    "Protects human rights in India"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Council of Ministers — Aids and advises the President.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2688,12 +2688,12 @@
    "id": "general-awareness-00179",
    "question": "Which Indian city is home to the National Stock Exchange?",
    "options": [
-    "Mumbai",
-    "Act East Policy",
-    "Kerala",
-    "Vivek Express"
+    "G20 Summit",
+    "Chandrayaan-3",
+    "PM SVANidhi",
+    "Mumbai"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -2703,12 +2703,12 @@
    "id": "general-awareness-00180",
    "question": "The scheme Startup India was launched with which objective?",
    "options": [
-    "Upgraded health and wellness centres",
-    "Building a semiconductor ecosystem in India",
+    "All-weather roads for rural areas",
     "Promoting startups and innovation",
-    "Emergency relief during the COVID-19 pandemic"
+    "Rooftop solar power for households",
+    "Cooperative development of the dairy sector"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Startup India — Promoting startups and innovation.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -2719,9 +2719,9 @@
    "question": "What is the full form of NATO?",
    "options": [
     "North Atlantic Treaty Organization",
-    "Insolvency and Bankruptcy Code",
-    "Athletics track and field club naming",
-    "Personal Identification Number"
+    "Research and Analysis Wing",
+    "United Nations Development Programme",
+    "Direct Current"
    ],
    "answer": 0,
    "explanation": "NATO stands for North Atlantic Treaty Organization.",
@@ -2734,9 +2734,9 @@
    "question": "What is the main purpose of the Sustainable Development Goals?",
    "options": [
     "Seventeen goals for people and planet by 2030",
-    "Access and benefit sharing of genetic resources",
-    "Wetlands facing ecological change",
-    "Control of mercury emissions"
+    "Framework for climate action",
+    "Phase down of hydrofluorocarbons",
+    "Wetlands facing ecological change"
    ],
    "answer": 0,
    "explanation": "Sustainable Development Goals — Seventeen goals for people and planet by 2030.",
@@ -2748,10 +2748,10 @@
    "id": "general-awareness-00183",
    "question": "What is the capital of Telangana?",
    "options": [
+    "Patna",
     "Chandigarh",
-    "Raipur",
     "Hyderabad",
-    "Aizawl"
+    "Shimla"
    ],
    "answer": 2,
    "explanation": "The capital of Telangana is Hyderabad.",
@@ -2761,15 +2761,15 @@
   },
   {
    "id": "general-awareness-00184",
-   "question": "Indian Elephant holds which of the following positions in India?",
+   "question": "Indian Peacock holds which of the following positions in India?",
    "options": [
-    "National Flower",
-    "National River",
-    "National Heritage Animal",
-    "National Bird"
+    "National Bird",
+    "National Emblem",
+    "National Aquatic Animal",
+    "National Calendar"
    ],
-   "answer": 2,
-   "explanation": "Indian Elephant is the National Heritage Animal of India.",
+   "answer": 0,
+   "explanation": "Indian Peacock is the National Bird of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -2778,12 +2778,12 @@
    "id": "general-awareness-00185",
    "question": "First woman Chief Minister in India is associated with which of the following?",
    "options": [
-    "Indira Gandhi",
-    "Sucheta Kripalani",
-    "Pokhran",
-    "Jawaharlal Nehru"
+    "Dr. Rajendra Prasad",
+    "C. Rajagopalachari",
+    "Rakesh Sharma",
+    "Sucheta Kripalani"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "First woman Chief Minister in India — Sucheta Kripalani.",
    "topic": "First in India",
    "level": 2,
@@ -2793,12 +2793,12 @@
    "id": "general-awareness-00186",
    "question": "Annie Besant is known by which of the following titles or descriptions?",
    "options": [
-    "Punjab Kesari",
     "Founder of the Home Rule League with Tilak",
-    "Last Governor-General of India",
-    "Leader of the Bhoodan movement"
+    "Father of the Nation",
+    "Founder of the Indian Independence League in Japan",
+    "Revolutionary executed with Bhagat Singh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Annie Besant — Founder of the Home Rule League with Tilak.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2808,12 +2808,12 @@
    "id": "general-awareness-00187",
    "question": "Panchayat is best described as which of the following?",
    "options": [
-    "Aids and advises the President",
+    "Regulator of telecommunications",
+    "Central bank and monetary authority",
     "Local self-government at the village level",
-    "House of the People",
-    "Council of States, permanent house"
+    "Chief legal adviser to the Government of India"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Panchayat — Local self-government at the village level.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2838,10 +2838,10 @@
    "id": "general-awareness-00189",
    "question": "Which Indian state has the highest installed solar capacity?",
    "options": [
-    "2023",
+    "United Arab Emirates",
     "Rajasthan",
-    "One Earth, One Family, One Future",
-    "Madhya Pradesh"
+    "Sriharikota",
+    "World Happiness Report"
    ],
    "answer": 1,
    "explanation": "Recent events and schemes.",
@@ -2853,10 +2853,10 @@
    "id": "general-awareness-00190",
    "question": "The scheme Mission Shakti was launched with which objective?",
    "options": [
-    "Cash incentive for pregnant and lactating mothers",
-    "Universal immunisation of children",
+    "Self-reliance in edible oil production",
+    "Working capital loans for street vendors",
     "Safety and empowerment of women",
-    "Emergency relief during the COVID-19 pandemic"
+    "Cooperative development of the dairy sector"
    ],
    "answer": 2,
    "explanation": "Mission Shakti — Safety and empowerment of women.",
@@ -2868,12 +2868,12 @@
    "id": "general-awareness-00191",
    "question": "What is the full form of AIIB?",
    "options": [
+    "Geostationary Earth Orbit",
+    "Dematerialised account for shares",
     "Asian Infrastructure Investment Bank",
-    "Indian Military Academy",
-    "National Eligibility Test",
-    "Central Bureau of Investigation"
+    "Deoxyribonucleic Acid"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "AIIB stands for Asian Infrastructure Investment Bank.",
    "topic": "Abbreviations",
    "level": 2,
@@ -2884,9 +2884,9 @@
    "question": "What is the main purpose of the CITES?",
    "options": [
     "Control of international trade in endangered species",
-    "Conservation of wild tigers",
-    "Framework for climate action",
-    "Phasing out ozone depleting substances"
+    "Cooperation on solar energy",
+    "Elimination of persistent organic pollutants",
+    "Protection of the ozone layer"
    ],
    "answer": 0,
    "explanation": "CITES — Control of international trade in endangered species.",
@@ -2898,12 +2898,12 @@
    "id": "general-awareness-00193",
    "question": "What is the capital of Goa?",
    "options": [
+    "Bengaluru",
+    "Agartala",
     "Panaji",
-    "Gangtok",
-    "Dehradun",
-    "Imphal"
+    "Lucknow"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Goa is Panaji.",
    "topic": "States and Capitals",
    "level": 1,
@@ -2911,15 +2911,15 @@
   },
   {
    "id": "general-awareness-00194",
-   "question": "Banyan holds which of the following positions in India?",
+   "question": "Ganga holds which of the following positions in India?",
    "options": [
-    "National Tree",
-    "National Song",
-    "National Currency",
-    "National Aquatic Animal"
+    "National Bird",
+    "National River",
+    "National Calendar",
+    "National Emblem"
    ],
-   "answer": 0,
-   "explanation": "Banyan is the National Tree of India.",
+   "answer": 1,
+   "explanation": "Ganga is the National River of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -2928,12 +2928,12 @@
    "id": "general-awareness-00195",
    "question": "First Speaker of the Lok Sabha is associated with which of the following?",
    "options": [
-    "Jawaharlal Nehru",
     "G. V. Mavalankar",
-    "Kalpana Chawla",
-    "Pratibha Patil"
+    "Mahesh Bhupathi",
+    "C. Rajagopalachari",
+    "Bachendri Pal"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "First Speaker of the Lok Sabha — G. V. Mavalankar.",
    "topic": "First in India",
    "level": 2,
@@ -2943,12 +2943,12 @@
    "id": "general-awareness-00196",
    "question": "Rani Lakshmibai is known by which of the following titles or descriptions?",
    "options": [
-    "Leader of the Bhoodan movement",
+    "Leader of the Revolt in Bihar",
+    "Revolutionary executed with Bhagat Singh",
     "Queen who fought at Jhansi in 1857",
-    "Chief architect of the Indian Constitution",
-    "Nightingale of India"
+    "Founder-member of the HSRA"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Rani Lakshmibai — Queen who fought at Jhansi in 1857.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -2958,12 +2958,12 @@
    "id": "general-awareness-00197",
    "question": "Solicitor General of India is best described as which of the following?",
    "options": [
-    "Council of States, permanent house",
     "Second highest law officer of the Union",
-    "Recruits civil servants for the Union",
-    "Union legislature consisting of the President and two Houses"
+    "Constitutional head of a State",
+    "Administered by the President through administrators",
+    "Local body at the district level"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Solicitor General of India — Second highest law officer of the Union.",
    "topic": "Institutions of India",
    "level": 2,
@@ -2988,12 +2988,12 @@
    "id": "general-awareness-00199",
    "question": "Which is the longest train route in India?",
    "options": [
-    "Swachh Bharat Mission",
-    "Vivek Express",
-    "Beti Bachao Beti Padhao",
-    "UPI"
+    "Tamil Nadu",
+    "World Happiness Report",
+    "UPI",
+    "Vivek Express"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -3003,12 +3003,12 @@
    "id": "general-awareness-00200",
    "question": "The scheme National Food Security Act was launched with which objective?",
    "options": [
-    "Emergency relief during the COVID-19 pandemic",
-    "Promotion of electric and hybrid vehicles",
+    "Free health cover for senior citizens above seventy",
     "Subsidised food grains to two-thirds of the population",
-    "Upgraded health and wellness centres"
+    "Self-reliance in edible oil production",
+    "Building a semiconductor ecosystem in India"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "National Food Security Act — Subsidised food grains to two-thirds of the population.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -3018,12 +3018,12 @@
    "id": "general-awareness-00201",
    "question": "What is the full form of AMFI?",
    "options": [
-    "Group of Twenty major economies",
-    "International Union for Conservation of Nature",
+    "Alternating Current",
     "Association of Mutual Funds in India",
-    "Direct Benefit Transfer"
+    "Liquid Crystal Display",
+    "Indian Institute of Management"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "AMFI stands for Association of Mutual Funds in India.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3033,12 +3033,12 @@
    "id": "general-awareness-00202",
    "question": "What is the main purpose of the Cartagena Protocol?",
    "options": [
-    "Phase down of hydrofluorocarbons",
-    "Access and benefit sharing of genetic resources",
     "Biosafety of living modified organisms",
-    "Phasing out ozone depleting substances"
+    "Conservation of biological diversity",
+    "Phase down of hydrofluorocarbons",
+    "Limiting global temperature rise to well below two degrees Celsius"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Cartagena Protocol — Biosafety of living modified organisms.",
    "topic": "Environmental Agreements",
    "level": 3,
@@ -3048,12 +3048,12 @@
    "id": "general-awareness-00203",
    "question": "What is the capital of Odisha?",
    "options": [
-    "Bhubaneswar",
-    "Chennai",
-    "Jaipur",
-    "Ranchi"
+    "Bhopal",
+    "Kohima",
+    "Shimla",
+    "Bhubaneswar"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The capital of Odisha is Bhubaneswar.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3061,15 +3061,15 @@
   },
   {
    "id": "general-awareness-00204",
-   "question": "Mango holds which of the following positions in India?",
+   "question": "Indian Rupee holds which of the following positions in India?",
    "options": [
-    "National Fruit",
-    "National Animal",
-    "National Bird",
-    "National Aquatic Animal"
+    "National River",
+    "National Reptile",
+    "National Anthem",
+    "National Currency"
    ],
-   "answer": 0,
-   "explanation": "Mango is the National Fruit of India.",
+   "answer": 3,
+   "explanation": "Indian Rupee is the National Currency of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3078,12 +3078,12 @@
    "id": "general-awareness-00205",
    "question": "First woman President of India is associated with which of the following?",
    "options": [
-    "Pratibha Patil",
-    "Dr. Rajendra Prasad",
-    "Bachendri Pal",
-    "Jawaharlal Nehru"
+    "Kalpana Chawla",
+    "Mihir Sen",
+    "Jawaharlal Nehru",
+    "Pratibha Patil"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First woman President of India — Pratibha Patil.",
    "topic": "First in India",
    "level": 2,
@@ -3094,9 +3094,9 @@
    "question": "Sarojini Naidu is known by which of the following titles or descriptions?",
    "options": [
     "Nightingale of India",
-    "Father of the Nation",
-    "Revolutionary who died at Alfred Park",
-    "Netaji, leader of the INA"
+    "Founder-member of the HSRA",
+    "Netaji, leader of the INA",
+    "Revolutionary executed with Bhagat Singh"
    ],
    "answer": 0,
    "explanation": "Sarojini Naidu — Nightingale of India.",
@@ -3108,12 +3108,12 @@
    "id": "general-awareness-00207",
    "question": "Parliament of India is best described as which of the following?",
    "options": [
-    "Union legislature consisting of the President and two Houses",
-    "Constitutional head of the Republic",
-    "Policy think tank of the Government of India",
-    "Ex-officio Chairman of the Rajya Sabha"
+    "Head of the Union Government",
+    "Law-making body of a State",
+    "Chief legal adviser to the Government of India",
+    "Union legislature consisting of the President and two Houses"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Parliament of India — Union legislature consisting of the President and two Houses.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3138,12 +3138,12 @@
    "id": "general-awareness-00209",
    "question": "Which Indian institution launched the Unified Lending Interface?",
    "options": [
-    "North East Special Infrastructure Development Scheme",
     "Reserve Bank of India",
-    "Swachh Bharat Mission",
-    "Poshan Abhiyaan"
+    "Kerala",
+    "All India Tiger Estimation",
+    "Make in India"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -3153,12 +3153,12 @@
    "id": "general-awareness-00210",
    "question": "The scheme Production Linked Incentive Scheme was launched with which objective?",
    "options": [
-    "Rooftop solar power for households",
-    "Rapid transformation of backward districts",
-    "Incentives to boost manufacturing across sectors",
-    "Promotion of electric and hybrid vehicles"
+    "Day care facilities for working mothers",
+    "Support to traditional artisans and craftspeople",
+    "All-weather roads for rural areas",
+    "Incentives to boost manufacturing across sectors"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Production Linked Incentive Scheme — Incentives to boost manufacturing across sectors.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -3168,10 +3168,10 @@
    "id": "general-awareness-00211",
    "question": "What is the full form of DBT?",
    "options": [
-    "South Asian Association for Regional Cooperation",
-    "World Anti-Doping Agency",
+    "Right to Education",
+    "Indian Council of Agricultural Research",
     "Direct Benefit Transfer",
-    "Computed Tomography"
+    "National Payments Corporation of India"
    ],
    "answer": 2,
    "explanation": "DBT stands for Direct Benefit Transfer.",
@@ -3184,9 +3184,9 @@
    "question": "What is the main purpose of the Stockholm Convention?",
    "options": [
     "Elimination of persistent organic pollutants",
-    "Restoring degraded ecosystems",
     "Access and benefit sharing of genetic resources",
-    "Biosafety of living modified organisms"
+    "Conservation of wild tigers",
+    "Reduction of greenhouse gas emissions by developed countries"
    ],
    "answer": 0,
    "explanation": "Stockholm Convention — Elimination of persistent organic pollutants.",
@@ -3198,12 +3198,12 @@
    "id": "general-awareness-00213",
    "question": "What is the capital of Uttar Pradesh?",
    "options": [
-    "Dispur",
-    "Lucknow",
-    "Thiruvananthapuram",
-    "Agartala"
+    "Kohima",
+    "Hyderabad",
+    "Bengaluru",
+    "Lucknow"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The capital of Uttar Pradesh is Lucknow.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3211,15 +3211,15 @@
   },
   {
    "id": "general-awareness-00214",
-   "question": "Saka Calendar holds which of the following positions in India?",
+   "question": "Mango holds which of the following positions in India?",
    "options": [
-    "National Calendar",
-    "National Animal",
-    "National Anthem",
-    "National Bird"
+    "National Tree",
+    "National Reptile",
+    "National Bird",
+    "National Fruit"
    ],
-   "answer": 0,
-   "explanation": "Saka Calendar is the National Calendar of India.",
+   "answer": 3,
+   "explanation": "Mango is the National Fruit of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3229,11 +3229,11 @@
    "question": "First Indian woman to climb Mount Everest is associated with which of the following?",
    "options": [
     "C. Rajagopalachari",
-    "Rakesh Sharma",
     "Justice Fathima Beevi",
-    "Bachendri Pal"
+    "Bachendri Pal",
+    "Karnam Malleswari"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First Indian woman to climb Mount Everest — Bachendri Pal.",
    "topic": "First in India",
    "level": 2,
@@ -3243,12 +3243,12 @@
    "id": "general-awareness-00216",
    "question": "Chandrashekhar Azad is known by which of the following titles or descriptions?",
    "options": [
-    "Leader of the Revolt in Bihar",
-    "Iron Man of India",
-    "Author of the national anthem of India",
-    "Revolutionary who died at Alfred Park"
+    "Leader of the Revolt at Kanpur",
+    "Revolutionary who died at Alfred Park",
+    "Leader of the Bhoodan movement",
+    "Revolutionary executed in 1931"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Chandrashekhar Azad — Revolutionary who died at Alfred Park.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -3258,9 +3258,9 @@
    "id": "general-awareness-00217",
    "question": "NITI Aayog is best described as which of the following?",
    "options": [
-    "Law-making body of a State",
-    "Audits government accounts",
-    "Central bank and monetary authority",
+    "Deputy to the Prime Minister in the policy think tank",
+    "Chief legal adviser to the Government of India",
+    "Regulator of the insurance sector",
     "Policy think tank of the Government of India"
    ],
    "answer": 3,
@@ -3289,9 +3289,9 @@
    "question": "Which Indian cricketer retired from international cricket in 2024?",
    "options": [
     "Ravichandran Ashwin",
-    "2023",
-    "Odisha Super Cyclone",
-    "XPoSat"
+    "National COVID-19 Vaccination Drive",
+    "Pradhan Mantri Ujjwala Yojana",
+    "INS Arighaat"
    ],
    "answer": 0,
    "explanation": "Recent events and schemes.",
@@ -3304,9 +3304,9 @@
    "question": "The scheme Swachh Bharat Mission was launched with which objective?",
    "options": [
     "Cleanliness and sanitation for all",
-    "Irrigation coverage and water use efficiency",
-    "Free food grains to the poor",
-    "Digital health ecosystem for India"
+    "Cash incentive for pregnant and lactating mothers",
+    "Upgraded health and wellness centres",
+    "Skill development and employability of youth"
    ],
    "answer": 0,
    "explanation": "Swachh Bharat Mission — Cleanliness and sanitation for all.",
@@ -3318,12 +3318,12 @@
    "id": "general-awareness-00221",
    "question": "What is the full form of UNDP?",
    "options": [
-    "National Service Scheme",
-    "Direct Benefit Transfer",
     "United Nations Development Programme",
-    "Intelligence Bureau"
+    "Point of Sale",
+    "Council of Scientific and Industrial Research",
+    "Sports Authority of India"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "UNDP stands for United Nations Development Programme.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3333,10 +3333,10 @@
    "id": "general-awareness-00222",
    "question": "What is the main purpose of the Nagoya Protocol?",
    "options": [
-    "Conservation of biological diversity",
+    "Elimination of persistent organic pollutants",
     "Access and benefit sharing of genetic resources",
-    "Protection of the ozone layer",
-    "Control of transboundary movement of hazardous waste"
+    "Framework for climate action",
+    "Phase down of hydrofluorocarbons"
    ],
    "answer": 1,
    "explanation": "Nagoya Protocol — Access and benefit sharing of genetic resources.",
@@ -3348,9 +3348,9 @@
    "id": "general-awareness-00223",
    "question": "What is the capital of Karnataka?",
    "options": [
-    "Hyderabad",
-    "Aizawl",
-    "Kohima",
+    "Ranchi",
+    "Lucknow",
+    "Shimla",
     "Bengaluru"
    ],
    "answer": 3,
@@ -3361,15 +3361,15 @@
   },
   {
    "id": "general-awareness-00224",
-   "question": "Vande Mataram holds which of the following positions in India?",
+   "question": "Saka Calendar holds which of the following positions in India?",
    "options": [
-    "National Song",
-    "National Tree",
     "National Aquatic Animal",
-    "National Emblem"
+    "National Calendar",
+    "National Flower",
+    "National River"
    ],
-   "answer": 0,
-   "explanation": "Vande Mataram is the National Song of India.",
+   "answer": 1,
+   "explanation": "Saka Calendar is the National Calendar of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3378,12 +3378,12 @@
    "id": "general-awareness-00225",
    "question": "First Governor-General of independent India is associated with which of the following?",
    "options": [
-    "Mahesh Bhupathi",
-    "C. Rajagopalachari",
-    "Abhinav Bindra",
-    "Lord Mountbatten"
+    "Justice Fathima Beevi",
+    "Bombay and Thane",
+    "Lord Mountbatten",
+    "Indira Gandhi"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "First Governor-General of independent India — Lord Mountbatten.",
    "topic": "First in India",
    "level": 2,
@@ -3393,12 +3393,12 @@
    "id": "general-awareness-00226",
    "question": "Rajguru is known by which of the following titles or descriptions?",
    "options": [
-    "Leader of the Revolt at Kanpur",
-    "Founder of the Indian Independence League in Japan",
-    "General of the Revolt of 1857",
-    "Revolutionary executed with Bhagat Singh"
+    "Revolutionary executed with Bhagat Singh",
+    "Grand Old Man of India",
+    "Punjab Kesari",
+    "Author of Vande Mataram"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Rajguru — Revolutionary executed with Bhagat Singh.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -3408,12 +3408,12 @@
    "id": "general-awareness-00227",
    "question": "National Human Rights Commission is best described as which of the following?",
    "options": [
-    "Constitutional head of a State",
-    "Watches over vigilance in government",
-    "Head of the Indian judiciary",
-    "Protects human rights in India"
+    "Audits government accounts",
+    "Protects human rights in India",
+    "Union legislature consisting of the President and two Houses",
+    "Local self-government at the village level"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "National Human Rights Commission — Protects human rights in India.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3423,12 +3423,12 @@
    "id": "general-awareness-00228",
    "question": "Where is the headquarters of the World Bank?",
    "options": [
-    "Opportunity cost",
-    "Fourteen",
-    "GST Council and CBIC",
-    "Washington, D.C."
+    "Wholesale Price Index",
+    "Fiscal deficit",
+    "Washington, D.C.",
+    "Mahbub ul Haq"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3438,12 +3438,12 @@
    "id": "general-awareness-00229",
    "question": "Which country has the largest tiger population?",
    "options": [
-    "Atal Pension Yojana",
-    "Bharat Ratna",
-    "Namami Gange",
-    "India"
+    "India",
+    "Vulture Conservation Action Plan",
+    "Udhampur-Srinagar-Baramulla Rail Link",
+    "2023"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -3453,12 +3453,12 @@
    "id": "general-awareness-00230",
    "question": "The scheme National Education Policy 2020 was launched with which objective?",
    "options": [
-    "Food grain self-sufficiency",
-    "Emergency relief during the COVID-19 pandemic",
-    "Skill certification of youth",
-    "Reform of school and higher education in India"
+    "Self-reliance in edible oil production",
+    "Reform of school and higher education in India",
+    "Free LPG connections to women from poor households",
+    "Collateral-free loans for micro enterprises"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "National Education Policy 2020 — Reform of school and higher education in India.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -3468,12 +3468,12 @@
    "id": "general-awareness-00231",
    "question": "What is the full form of IPL?",
    "options": [
-    "National Education Policy",
-    "Central Bureau of Investigation",
-    "Indian Premier League",
-    "Point of Sale"
+    "International Civil Aviation Organization",
+    "World Trade Organization",
+    "Telecom Regulatory Authority of India",
+    "Indian Premier League"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "IPL stands for Indian Premier League.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3481,15 +3481,15 @@
   },
   {
    "id": "general-awareness-00232",
-   "question": "Which agreement or organisation is described as: Reduction of greenhouse gas emissions by developed countries?",
+   "question": "Which agreement or organisation is described as: Control of international trade in endangered species?",
    "options": [
-    "Stockholm Convention",
-    "Basel Convention",
+    "Paris Agreement",
     "Kyoto Protocol",
-    "Montreal Protocol"
+    "CITES",
+    "Minamata Convention"
    ],
    "answer": 2,
-   "explanation": "Reduction of greenhouse gas emissions by developed countries describes the Kyoto Protocol.",
+   "explanation": "Control of international trade in endangered species describes the CITES.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3498,12 +3498,12 @@
    "id": "general-awareness-00233",
    "question": "What is the capital of Assam?",
    "options": [
-    "Bengaluru",
-    "Thiruvananthapuram",
     "Bhubaneswar",
-    "Dispur"
+    "Dispur",
+    "Amaravati",
+    "Gangtok"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The capital of Assam is Dispur.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3511,15 +3511,15 @@
   },
   {
    "id": "general-awareness-00234",
-   "question": "Ganga holds which of the following positions in India?",
+   "question": "Bengal Tiger holds which of the following positions in India?",
    "options": [
-    "National Animal",
-    "National Anthem",
+    "National Flower",
     "National Emblem",
-    "National River"
+    "National Animal",
+    "National Aquatic Animal"
    ],
-   "answer": 3,
-   "explanation": "Ganga is the National River of India.",
+   "answer": 2,
+   "explanation": "Bengal Tiger is the National Animal of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3528,12 +3528,12 @@
    "id": "general-awareness-00235",
    "question": "First Indian to win the Miss Universe title is associated with which of the following?",
    "options": [
-    "Sushmita Sen",
     "Kharagpur",
-    "Jawaharlal Nehru",
-    "Karnam Malleswari"
+    "Indira Gandhi",
+    "Pratibha Patil",
+    "Sushmita Sen"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "First Indian to win the Miss Universe title — Sushmita Sen.",
    "topic": "First in India",
    "level": 2,
@@ -3544,9 +3544,9 @@
    "question": "Rash Behari Bose is known by which of the following titles or descriptions?",
    "options": [
     "Founder of the Indian Independence League in Japan",
-    "Founder of Banaras Hindu University",
-    "Netaji, leader of the INA",
-    "Leader of the Revolt in Awadh"
+    "Lokamanya",
+    "Leader of the 1974-77 movement",
+    "Leader of the Bhoodan movement"
    ],
    "answer": 0,
    "explanation": "Rash Behari Bose — Founder of the Indian Independence League in Japan.",
@@ -3558,12 +3558,12 @@
    "id": "general-awareness-00237",
    "question": "Telecom Regulatory Authority of India is best described as which of the following?",
    "options": [
+    "Apex judicial body of India",
+    "Local self-government at the village level",
     "Regulator of telecommunications",
-    "Local body at the district level",
-    "Ex-officio Chairman of the Rajya Sabha",
-    "Head of the State Government"
+    "Union legislature consisting of the President and two Houses"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Telecom Regulatory Authority of India — Regulator of telecommunications.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3573,9 +3573,9 @@
    "id": "general-awareness-00238",
    "question": "Which article of the Constitution deals with the Annual Financial Statement?",
    "options": [
-    "Customs duty",
-    "State Bank of India",
-    "Six",
+    "Atal Pension Yojana",
+    "Pound Sterling",
+    "Lending rate",
     "Article 112"
    ],
    "answer": 3,
@@ -3588,10 +3588,10 @@
    "id": "general-awareness-00239",
    "question": "Which programme aims to develop the north-eastern region of India?",
    "options": [
-    "Gaganyaan",
+    "2023",
     "Act East Policy",
-    "Aryabhatta Research Institute of Observational Sciences telescope",
-    "Vande Bharat Express"
+    "West Indies",
+    "COP26"
    ],
    "answer": 1,
    "explanation": "Recent events and schemes.",
@@ -3603,12 +3603,12 @@
    "id": "general-awareness-00240",
    "question": "The scheme Namami Gange was launched with which objective?",
    "options": [
-    "Support to traditional artisans and craftspeople",
-    "Housing for all",
+    "Loans to women and scheduled caste entrepreneurs",
     "Cleaning and conservation of the Ganga",
-    "Universal immunisation of children"
+    "Sustainable and citizen friendly urban development",
+    "Improving nutrition among children and women"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Namami Gange — Cleaning and conservation of the Ganga.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -3618,12 +3618,12 @@
    "id": "general-awareness-00241",
    "question": "What is the full form of CBSE?",
    "options": [
-    "International Atomic Energy Agency",
-    "Medecins Sans Frontieres",
-    "Central Board of Secondary Education",
-    "Athletics track and field club naming"
+    "Subscriber Identity Module",
+    "United Nations Children's Fund",
+    "World Anti-Doping Agency",
+    "Central Board of Secondary Education"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "CBSE stands for Central Board of Secondary Education.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3631,15 +3631,15 @@
   },
   {
    "id": "general-awareness-00242",
-   "question": "Which agreement or organisation is described as: Control of transboundary movement of hazardous waste?",
+   "question": "Which agreement or organisation is described as: Framework for climate action?",
    "options": [
+    "Kyoto Protocol",
+    "Stockholm Convention",
     "UN Framework Convention on Climate Change",
-    "Basel Convention",
-    "International Solar Alliance",
-    "Kigali Amendment"
+    "Basel Convention"
    ],
-   "answer": 1,
-   "explanation": "Control of transboundary movement of hazardous waste describes the Basel Convention.",
+   "answer": 2,
+   "explanation": "Framework for climate action describes the UN Framework Convention on Climate Change.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3648,12 +3648,12 @@
    "id": "general-awareness-00243",
    "question": "What is the capital of Punjab?",
    "options": [
+    "Lucknow",
+    "Hyderabad",
     "Chandigarh",
-    "Agartala",
-    "Jaipur",
-    "Bengaluru"
+    "Shillong"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The capital of Punjab is Chandigarh.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3661,15 +3661,15 @@
   },
   {
    "id": "general-awareness-00244",
-   "question": "King Cobra holds which of the following positions in India?",
+   "question": "Lotus holds which of the following positions in India?",
    "options": [
-    "National Song",
-    "National Reptile",
-    "National Fruit",
-    "National Flower"
+    "National Currency",
+    "National Flower",
+    "National Tree",
+    "National Fruit"
    ],
    "answer": 1,
-   "explanation": "King Cobra is the National Reptile of India.",
+   "explanation": "Lotus is the National Flower of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3678,12 +3678,12 @@
    "id": "general-awareness-00245",
    "question": "First Indian nuclear test was conducted at is associated with which of the following?",
    "options": [
-    "Pratibha Patil",
-    "Dr. S. Radhakrishnan",
-    "Karnam Malleswari",
-    "Pokhran"
+    "Pokhran",
+    "Dr. Rajendra Prasad",
+    "Reita Faria",
+    "Rakesh Sharma"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "First Indian nuclear test was conducted at — Pokhran.",
    "topic": "First in India",
    "level": 2,
@@ -3693,12 +3693,12 @@
    "id": "general-awareness-00246",
    "question": "C. Rajagopalachari is known by which of the following titles or descriptions?",
    "options": [
-    "Nightingale of India",
-    "Lokamanya",
+    "Founder of the Indian Independence League in Japan",
     "Leader of the Revolt in Awadh",
-    "Last Governor-General of India"
+    "Last Governor-General of India",
+    "Founder of Banaras Hindu University"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "C. Rajagopalachari — Last Governor-General of India.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -3708,12 +3708,12 @@
    "id": "general-awareness-00247",
    "question": "Lok Sabha is best described as which of the following?",
    "options": [
-    "Union legislature consisting of the President and two Houses",
-    "Head of the Union Government",
-    "Head of the State Government",
-    "House of the People"
+    "Local self-government at the village level",
+    "House of the People",
+    "Audits government accounts",
+    "Constitutional head of the Republic"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Lok Sabha — House of the People.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3723,12 +3723,12 @@
    "id": "general-awareness-00248",
    "question": "What is the cost of the next best alternative forgone called?",
    "options": [
-    "Opportunity cost",
-    "Foreign Direct Investment",
-    "DICGC",
-    "NABARD"
+    "Inflation",
+    "1995",
+    "Disinvestment",
+    "Opportunity cost"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3738,12 +3738,12 @@
    "id": "general-awareness-00249",
    "question": "Which Indian railway station has the most platforms?",
    "options": [
-    "Howrah Junction",
-    "2016",
-    "Digital Bharat Nidhi",
-    "Bharat Ratna"
+    "BrahMos",
+    "India Meteorological Department",
+    "PM-JAY",
+    "Howrah Junction"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -3753,12 +3753,12 @@
    "id": "general-awareness-00250",
    "question": "The scheme Pradhan Mantri Mudra Yojana was launched with which objective?",
    "options": [
-    "Free health cover for senior citizens above seventy",
-    "Soil testing and nutrient recommendations",
-    "Day care facilities for working mothers",
-    "Collateral-free loans for micro enterprises"
+    "Reform of school and higher education in India",
+    "Collateral-free loans for micro enterprises",
+    "Digital health records and health infrastructure",
+    "Welfare and education of the girl child"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Pradhan Mantri Mudra Yojana — Collateral-free loans for micro enterprises.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -3768,12 +3768,12 @@
    "id": "general-awareness-00251",
    "question": "What is the full form of KVK?",
    "options": [
-    "Krishi Vigyan Kendra",
     "Railway Recruitment Board",
-    "Ribonucleic Acid",
-    "Human Immunodeficiency Virus"
+    "Indian Military Academy",
+    "Institute of Banking Personnel Selection",
+    "Krishi Vigyan Kendra"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "KVK stands for Krishi Vigyan Kendra.",
    "topic": "Abbreviations",
    "level": 2,
@@ -3781,15 +3781,15 @@
   },
   {
    "id": "general-awareness-00252",
-   "question": "Which agreement or organisation is described as: Restoring degraded ecosystems?",
+   "question": "Which agreement or organisation is described as: Elimination of persistent organic pollutants?",
    "options": [
-    "UN Decade on Ecosystem Restoration",
-    "Montreal Protocol",
+    "Sendai Framework",
     "Ramsar Montreux Record",
-    "Kigali Amendment"
+    "Basel Convention",
+    "Stockholm Convention"
    ],
-   "answer": 0,
-   "explanation": "Restoring degraded ecosystems describes the UN Decade on Ecosystem Restoration.",
+   "answer": 3,
+   "explanation": "Elimination of persistent organic pollutants describes the Stockholm Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3798,12 +3798,12 @@
    "id": "general-awareness-00253",
    "question": "What is the capital of Rajasthan?",
    "options": [
-    "Chennai",
-    "Gandhinagar",
-    "Shimla",
-    "Jaipur"
+    "Raipur",
+    "Dehradun",
+    "Jaipur",
+    "Hyderabad"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of Rajasthan is Jaipur.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3811,15 +3811,15 @@
   },
   {
    "id": "general-awareness-00254",
-   "question": "Indian Peacock holds which of the following positions in India?",
+   "question": "Vande Mataram holds which of the following positions in India?",
    "options": [
-    "National Heritage Animal",
-    "National Reptile",
+    "National Song",
+    "National Tree",
     "National Bird",
-    "National Animal"
+    "National Anthem"
    ],
-   "answer": 2,
-   "explanation": "Indian Peacock is the National Bird of India.",
+   "answer": 0,
+   "explanation": "Vande Mataram is the National Song of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3828,12 +3828,12 @@
    "id": "general-awareness-00255",
    "question": "First Indian to travel to space is associated with which of the following?",
    "options": [
-    "Bachendri Pal",
-    "Pokhran",
-    "Indira Gandhi",
-    "Rakesh Sharma"
+    "Dr. Rajendra Prasad",
+    "Rakesh Sharma",
+    "Abhinav Bindra",
+    "Justice Fathima Beevi"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "First Indian to travel to space — Rakesh Sharma.",
    "topic": "First in India",
    "level": 2,
@@ -3843,12 +3843,12 @@
    "id": "general-awareness-00256",
    "question": "Sardar Vallabhbhai Patel is known by which of the following titles or descriptions?",
    "options": [
-    "Revolutionary who died at Alfred Park",
     "Last Governor-General of India",
-    "Punjab Kesari",
-    "Iron Man of India"
+    "Iron Man of India",
+    "Lokamanya",
+    "First Prime Minister of India"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Sardar Vallabhbhai Patel — Iron Man of India.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -3858,12 +3858,12 @@
    "id": "general-awareness-00257",
    "question": "Comptroller and Auditor General is best described as which of the following?",
    "options": [
-    "Policy think tank of the Government of India",
-    "House of the People",
-    "Aids and advises the President",
-    "Audits government accounts"
+    "Audits government accounts",
+    "Constitutional head of the Republic",
+    "Regulator of the insurance sector",
+    "Local body at the district level"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Comptroller and Auditor General — Audits government accounts.",
    "topic": "Institutions of India",
    "level": 2,
@@ -3873,12 +3873,12 @@
    "id": "general-awareness-00258",
    "question": "In which year did SEBI become a statutory body?",
    "options": [
-    "Unified Payments Interface",
-    "Call money rate",
-    "Article 279A",
-    "1992"
+    "Food Corporation of India",
+    "1992",
+    "DICGC",
+    "Punjab National Bank"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -3888,12 +3888,12 @@
    "id": "general-awareness-00259",
    "question": "Which Indian city hosted the 2023 G20 finance track meetings?",
    "options": [
+    "Tamil Nadu",
+    "Ayushman Bharat",
     "New Delhi",
-    "Malabar Exercise",
-    "Act East Policy",
-    "Aditya-L1"
+    "Namami Gange"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -3903,9 +3903,9 @@
    "id": "general-awareness-00260",
    "question": "The scheme Pradhan Mantri Jan Dhan Yojana was launched with which objective?",
    "options": [
-    "Self-reliance in oilseed production",
+    "Support to traditional artisans and craftspeople",
     "Promoting startups and innovation",
-    "Skill development and employability of youth",
+    "Day care facilities for working mothers",
     "Financial inclusion through zero balance bank accounts"
    ],
    "answer": 3,
@@ -3919,9 +3919,9 @@
    "question": "What is the full form of RTE?",
    "options": [
     "Right to Education",
-    "Asian Infrastructure Investment Bank",
-    "Joint Entrance Examination",
-    "International Maritime Organization"
+    "Central Industrial Security Force",
+    "Central Board of Indirect Taxes and Customs",
+    "Athletics track and field club naming"
    ],
    "answer": 0,
    "explanation": "RTE stands for Right to Education.",
@@ -3931,15 +3931,15 @@
   },
   {
    "id": "general-awareness-00262",
-   "question": "Which agreement or organisation is described as: Limiting global temperature rise to well below two degrees Celsius?",
+   "question": "Which agreement or organisation is described as: Protection of the ozone layer?",
    "options": [
-    "Ramsar Montreux Record",
-    "Paris Agreement",
-    "Nagoya Protocol",
-    "Sustainable Development Goals"
+    "Vienna Convention",
+    "Montreal Protocol",
+    "Global Tiger Initiative",
+    "Kigali Amendment"
    ],
-   "answer": 1,
-   "explanation": "Limiting global temperature rise to well below two degrees Celsius describes the Paris Agreement.",
+   "answer": 0,
+   "explanation": "Protection of the ozone layer describes the Vienna Convention.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -3948,12 +3948,12 @@
    "id": "general-awareness-00263",
    "question": "What is the capital of Haryana?",
    "options": [
-    "Hyderabad",
+    "Kohima",
+    "Shillong",
     "Chandigarh",
-    "Imphal",
-    "Thiruvananthapuram"
+    "Bhubaneswar"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The capital of Haryana is Chandigarh.",
    "topic": "States and Capitals",
    "level": 1,
@@ -3961,15 +3961,15 @@
   },
   {
    "id": "general-awareness-00264",
-   "question": "Bengal Tiger holds which of the following positions in India?",
+   "question": "Indian Elephant holds which of the following positions in India?",
    "options": [
+    "National Song",
     "National Currency",
-    "National River",
-    "National Aquatic Animal",
+    "National Heritage Animal",
     "National Animal"
    ],
-   "answer": 3,
-   "explanation": "Bengal Tiger is the National Animal of India.",
+   "answer": 2,
+   "explanation": "Indian Elephant is the National Heritage Animal of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -3978,12 +3978,12 @@
    "id": "general-awareness-00265",
    "question": "First Prime Minister of India is associated with which of the following?",
    "options": [
-    "Aryabhata",
-    "Rakesh Sharma",
+    "Sucheta Kripalani",
     "Jawaharlal Nehru",
-    "Pratibha Patil"
+    "Sushmita Sen",
+    "C. Rajagopalachari"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First Prime Minister of India — Jawaharlal Nehru.",
    "topic": "First in India",
    "level": 2,
@@ -3993,12 +3993,12 @@
    "id": "general-awareness-00266",
    "question": "Subhas Chandra Bose is known by which of the following titles or descriptions?",
    "options": [
-    "First Education Minister of India",
-    "Iron Man of India",
+    "Grand Old Man of India",
     "Netaji, leader of the INA",
-    "Nightingale of India"
+    "Leader of the Revolt in Bihar",
+    "Author of Vande Mataram"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Subhas Chandra Bose — Netaji, leader of the INA.",
    "topic": "Freedom Fighters",
    "level": 2,
@@ -4008,12 +4008,12 @@
    "id": "general-awareness-00267",
    "question": "Vice President of India is best described as which of the following?",
    "options": [
-    "Administered by the President through administrators",
-    "Audits government accounts",
     "Ex-officio Chairman of the Rajya Sabha",
-    "Union legislature consisting of the President and two Houses"
+    "Audits government accounts",
+    "Local self-government in urban areas",
+    "Constitutional head of a State"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Vice President of India — Ex-officio Chairman of the Rajya Sabha.",
    "topic": "Institutions of India",
    "level": 2,
@@ -4023,12 +4023,12 @@
    "id": "general-awareness-00268",
    "question": "Which is the central bank of Japan?",
    "options": [
-    "Make in India",
-    "1955",
-    "Nifty",
-    "Bank of Japan"
+    "Mumbai",
+    "Bank of Japan",
+    "Deposit insurance",
+    "Bank of Hindustan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -4038,12 +4038,12 @@
    "id": "general-awareness-00269",
    "question": "Which Indian institution is the nodal agency for the Aspirational Districts Programme?",
    "options": [
-    "BharatNet",
-    "Chenab Bridge",
     "NITI Aayog",
-    "CoWIN"
+    "Neeraj Chopra",
+    "Panchamrit Commitments",
+    "Maharashtra"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -4053,12 +4053,12 @@
    "id": "general-awareness-00270",
    "question": "The scheme Make in India was launched with which objective?",
    "options": [
-    "Skill development and employability of youth",
-    "Credit facility for farmers",
     "Promoting manufacturing and investment in India",
-    "Digital delivery of services and digital literacy"
+    "Free LPG connections to women from poor households",
+    "Promotion of electric and hybrid vehicles",
+    "Self-reliant India initiative"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Make in India — Promoting manufacturing and investment in India.",
    "topic": "Schemes and Programmes",
    "level": 2,
@@ -4068,12 +4068,12 @@
    "id": "general-awareness-00271",
    "question": "What is the full form of GNP?",
    "options": [
-    "Defence Research and Development Organisation",
+    "National Education Policy",
+    "Public Private Partnership",
     "Gross National Product",
-    "National Electronic Funds Transfer",
-    "Digital Infrastructure for Knowledge Sharing"
+    "World Meteorological Organization"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "GNP stands for Gross National Product.",
    "topic": "Abbreviations",
    "level": 2,
@@ -4081,15 +4081,15 @@
   },
   {
    "id": "general-awareness-00272",
-   "question": "Which agreement or organisation is described as: Conservation and wise use of wetlands?",
+   "question": "Which agreement or organisation is described as: Biosafety of living modified organisms?",
    "options": [
-    "CITES",
-    "Ramsar Convention",
-    "Basel Convention",
-    "Stockholm Convention"
+    "Global Tiger Initiative",
+    "Vienna Convention",
+    "Paris Agreement",
+    "Cartagena Protocol"
    ],
-   "answer": 1,
-   "explanation": "Conservation and wise use of wetlands describes the Ramsar Convention.",
+   "answer": 3,
+   "explanation": "Biosafety of living modified organisms describes the Cartagena Protocol.",
    "topic": "Environmental Agreements",
    "level": 3,
    "source": "generated"
@@ -4098,12 +4098,12 @@
    "id": "general-awareness-00273",
    "question": "What is the capital of West Bengal?",
    "options": [
-    "Bengaluru",
-    "Bhubaneswar",
-    "Amaravati",
-    "Kolkata"
+    "Itanagar",
+    "Dehradun",
+    "Kolkata",
+    "Raipur"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The capital of West Bengal is Kolkata.",
    "topic": "States and Capitals",
    "level": 1,
@@ -4111,15 +4111,15 @@
   },
   {
    "id": "general-awareness-00274",
-   "question": "Jana Gana Mana holds which of the following positions in India?",
+   "question": "Banyan holds which of the following positions in India?",
    "options": [
-    "National Emblem",
-    "National Anthem",
-    "National River",
-    "National Bird"
+    "National Fruit",
+    "National Tree",
+    "National Bird",
+    "National Song"
    ],
    "answer": 1,
-   "explanation": "Jana Gana Mana is the National Anthem of India.",
+   "explanation": "Banyan is the National Tree of India.",
    "topic": "National Symbols",
    "level": 2,
    "source": "generated"
@@ -4128,12 +4128,12 @@
    "id": "general-awareness-00275",
    "question": "First Indian woman to win an Olympic medal is associated with which of the following?",
    "options": [
-    "Dr. Rajendra Prasad",
-    "Rakesh Sharma",
+    "Tenzing Norgay",
     "Karnam Malleswari",
-    "Pokhran"
+    "Abhinav Bindra",
+    "Reita Faria"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "First Indian woman to win an Olympic medal — Karnam Malleswari.",
    "topic": "First in India",
    "level": 2,
@@ -4143,10 +4143,10 @@
    "id": "general-awareness-00276",
    "question": "Begum Hazrat Mahal is known by which of the following titles or descriptions?",
    "options": [
-    "Father of the Nation",
-    "Iron Man of India",
+    "Queen who fought at Jhansi in 1857",
+    "Leader of the 1974-77 movement",
     "Leader of the Revolt in Awadh",
-    "Last Governor-General of India"
+    "Chief architect of the Indian Constitution"
    ],
    "answer": 2,
    "explanation": "Begum Hazrat Mahal — Leader of the Revolt in Awadh.",
@@ -4158,10 +4158,10 @@
    "id": "general-awareness-00277",
    "question": "Chief Minister is best described as which of the following?",
    "options": [
-    "Constitutional head of the Republic",
-    "Audits government accounts",
+    "Local self-government at the village level",
+    "Local self-government in urban areas",
     "Head of the State Government",
-    "House of the People"
+    "Chief legal adviser to the Government of India"
    ],
    "answer": 2,
    "explanation": "Chief Minister — Head of the State Government.",
@@ -4173,12 +4173,12 @@
    "id": "general-awareness-00278",
    "question": "Which institution provides refinance to agriculture in India?",
    "options": [
-    "Sensex",
-    "FRBM Act, 2003",
     "NABARD",
-    "Yellow Revolution"
+    "1991",
+    "1875",
+    "Bank of Japan"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Economics and banking fact.",
    "topic": "Economics and Banking",
    "level": 2,
@@ -4188,12 +4188,12 @@
    "id": "general-awareness-00279",
    "question": "Which scheme is associated with the Ministry of Rural Development for rural roads?",
    "options": [
-    "Gaganyaan",
-    "INS Arighaat",
-    "Namami Gange",
-    "Pradhan Mantri Gram Sadak Yojana"
+    "INS Vikrant",
+    "Pradhan Mantri Gram Sadak Yojana",
+    "Paramparagat Krishi Vikas Yojana",
+    "Rajasthan"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Recent events and schemes.",
    "topic": "Current Affairs",
    "level": 2,
@@ -4203,10 +4203,10 @@
    "id": "general-awareness-00280",
    "question": "The scheme Smart Cities Mission was launched with which objective?",
    "options": [
-    "Rapid transformation of backward districts",
+    "Welfare and education of the girl child",
     "Sustainable and citizen friendly urban development",
-    "Online national agriculture market for farmers",
-    "Promoting startups and innovation"
+    "Extension of free LPG connections to migrant families",
+    "Free food grains to the poor"
    ],
    "answer": 1,
    "explanation": "Smart Cities Mission — Sustainable and citizen friendly urban development.",

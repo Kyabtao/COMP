@@ -333,12 +333,12 @@
    "id": "awards-honours-00022",
    "question": "Right Livelihood Award is associated with which of the following?",
    "options": [
-    "Highest military decoration of India",
+    "Lifetime achievement in Indian sports",
+    "Coaching excellence in Indian sports",
     "Alternative Nobel Prize",
-    "Third highest civilian award of India",
-    "Outstanding performance in Indian sports"
+    "American award for music"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Right Livelihood Award — Alternative Nobel Prize.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -348,12 +348,12 @@
    "id": "awards-honours-00023",
    "question": "Arjuna Award is associated with which of the following?",
    "options": [
-    "Asian award for public service",
-    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Award for brave children in India",
     "Highest military decoration of India",
-    "Outstanding performance in Indian sports"
+    "Outstanding performance in Indian sports",
+    "Lifetime achievement in Indian sports"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Arjuna Award — Outstanding performance in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -363,12 +363,12 @@
    "id": "awards-honours-00024",
    "question": "Indira Gandhi Prize is associated with which of the following?",
    "options": [
-    "American award for films",
-    "American award for music",
-    "Asian award for public service",
-    "Indian award for peace, disarmament and development"
+    "Indian award for peace, disarmament and development",
+    "Awards for Indian cinema",
+    "American award for journalism and letters",
+    "American award for music"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Indira Gandhi Prize — Indian award for peace, disarmament and development.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -378,10 +378,10 @@
    "id": "awards-honours-00025",
    "question": "Pulitzer Prize is associated with which of the following?",
    "options": [
-    "Indian award in agricultural science",
+    "Award for brave children in India",
     "American award for journalism and letters",
-    "Indian literary award",
-    "Indian award in science and technology"
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Highest civilian award of India"
    ],
    "answer": 1,
    "explanation": "Pulitzer Prize — American award for journalism and letters.",
@@ -394,9 +394,9 @@
    "question": "National Film Award is associated with which of the following?",
    "options": [
     "Awards for Indian cinema",
-    "UNESCO award for popularisation of science",
-    "Asian award for public service",
-    "Performing arts award of India"
+    "American award for journalism and letters",
+    "Highest civilian award of India",
+    "Indian literary award"
    ],
    "answer": 0,
    "explanation": "National Film Award — Awards for Indian cinema.",
@@ -408,12 +408,12 @@
    "id": "awards-honours-00027",
    "question": "Sangeet Natak Akademi Award is associated with which of the following?",
    "options": [
-    "Coaching excellence in Indian sports",
+    "Indian award for peace, disarmament and development",
+    "Alternative Nobel Prize",
     "Performing arts award of India",
-    "British award for fiction",
-    "Alternative Nobel Prize"
+    "American award for journalism and letters"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sangeet Natak Akademi Award — Performing arts award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -423,12 +423,12 @@
    "id": "awards-honours-00028",
    "question": "Kirti Chakra is associated with which of the following?",
    "options": [
-    "Asian award for public service",
+    "Highest award in Indian cinema",
+    "Awards for Indian cinema",
     "Third highest civilian award of India",
-    "Second highest peacetime gallantry award of India",
-    "Second highest civilian award of India"
+    "Second highest peacetime gallantry award of India"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Kirti Chakra — Second highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -438,12 +438,12 @@
    "id": "awards-honours-00029",
    "question": "Jnanpith Award is associated with which of the following?",
    "options": [
-    "Highest literary award of India",
-    "Performing arts award of India",
-    "Highest civilian award of India",
-    "American award for journalism and letters"
+    "Second highest peacetime gallantry award of India",
+    "Outstanding performance in Indian sports",
+    "Lifetime achievement in Indian sports",
+    "Highest literary award of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Jnanpith Award — Highest literary award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -453,12 +453,12 @@
    "id": "awards-honours-00030",
    "question": "National Bravery Award is associated with which of the following?",
    "options": [
-    "Coaching excellence in Indian sports",
     "Award for brave children in India",
-    "Second highest peacetime gallantry award of India",
-    "Highest military decoration of India"
+    "Asian award for public service",
+    "Highest sporting honour of India",
+    "Coaching excellence in Indian sports"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "National Bravery Award — Award for brave children in India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -468,12 +468,12 @@
    "id": "awards-honours-00031",
    "question": "Shanti Swarup Bhatnagar Prize is associated with which of the following?",
    "options": [
+    "UNESCO award for popularisation of science",
+    "Lifetime achievement in Indian sports",
     "Indian award in science and technology",
-    "American award for music",
-    "Highest civilian award of India",
-    "Third highest peacetime gallantry award of India"
+    "American award for music"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Shanti Swarup Bhatnagar Prize — Indian award in science and technology.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -483,12 +483,12 @@
    "id": "awards-honours-00032",
    "question": "Ashoka Chakra is associated with which of the following?",
    "options": [
+    "Highest peacetime gallantry award of India",
+    "Alternative Nobel Prize",
     "Indian literary award",
-    "Second highest military decoration of India",
-    "Second highest peacetime gallantry award of India",
-    "Highest peacetime gallantry award of India"
+    "Lifetime achievement in Indian sports"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Ashoka Chakra — Highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -498,12 +498,12 @@
    "id": "awards-honours-00033",
    "question": "Vyas Samman is associated with which of the following?",
    "options": [
-    "Second highest civilian award of India",
-    "Award for progress in spiritual matters",
+    "Second highest military decoration of India",
     "Indian literary award",
-    "Highest peacetime gallantry award of India"
+    "Second highest peacetime gallantry award of India",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Vyas Samman — Indian literary award.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -513,10 +513,10 @@
    "id": "awards-honours-00034",
    "question": "Ramon Magsaysay Award is associated with which of the following?",
    "options": [
-    "Third highest military decoration of India",
-    "Lifetime achievement in Indian sports",
+    "Fourth highest civilian award of India",
+    "Alternative Nobel Prize",
     "Asian award for public service",
-    "Indian award in science and technology"
+    "Awards for Indian cinema"
    ],
    "answer": 2,
    "explanation": "Ramon Magsaysay Award — Asian award for public service.",
@@ -528,12 +528,12 @@
    "id": "awards-honours-00035",
    "question": "Maha Vir Chakra is associated with which of the following?",
    "options": [
-    "Second highest military decoration of India",
-    "Second highest civilian award of India",
-    "Indian literary award",
-    "American award for films"
+    "UNESCO award for popularisation of science",
+    "Highest civilian award of India",
+    "Award for progress in spiritual matters",
+    "Second highest military decoration of India"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Maha Vir Chakra — Second highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -543,12 +543,12 @@
    "id": "awards-honours-00036",
    "question": "Padma Bhushan is associated with which of the following?",
    "options": [
-    "Second highest civilian award of India",
     "American award for music",
-    "Second highest peacetime gallantry award of India",
-    "Third highest civilian award of India"
+    "Outstanding performance in Indian sports",
+    "Third highest civilian award of India",
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Padma Bhushan — Third highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -558,12 +558,12 @@
    "id": "awards-honours-00037",
    "question": "Saraswati Samman is associated with which of the following?",
    "options": [
-    "Awards for Indian cinema",
-    "British award for fiction",
-    "Second highest military decoration of India",
-    "Indian literary award"
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Highest peacetime gallantry award of India",
+    "Indian literary award",
+    "Indian award in agricultural science"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Saraswati Samman — Indian literary award.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -573,12 +573,12 @@
    "id": "awards-honours-00038",
    "question": "Academy Award (Oscar) is associated with which of the following?",
    "options": [
+    "Indian award for social work and peace",
     "American award for films",
-    "Second highest civilian award of India",
-    "Award for brave children in India",
-    "Indian award for social work and peace"
+    "British award for fiction",
+    "Fourth highest civilian award of India"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Academy Award (Oscar) — American award for films.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -588,12 +588,12 @@
    "id": "awards-honours-00039",
    "question": "Infosys Prize is associated with which of the following?",
    "options": [
-    "Alternative Nobel Prize",
-    "Indian award for social work and peace",
-    "Highest sporting honour of India",
-    "Indian award for research"
+    "Award for brave children in India",
+    "Third highest peacetime gallantry award of India",
+    "Indian award for research",
+    "Highest civilian award of India"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Infosys Prize — Indian award for research.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -603,12 +603,12 @@
    "id": "awards-honours-00040",
    "question": "Shaurya Chakra is associated with which of the following?",
    "options": [
-    "Lifetime achievement in Indian sports",
-    "Alternative Nobel Prize",
     "Third highest peacetime gallantry award of India",
-    "Literary award for Indian languages"
+    "Indian literary award",
+    "Coaching excellence in Indian sports",
+    "Indian award in agricultural science"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Shaurya Chakra — Third highest peacetime gallantry award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -618,12 +618,12 @@
    "id": "awards-honours-00041",
    "question": "Param Vir Chakra is associated with which of the following?",
    "options": [
-    "American award for music",
-    "British award for fiction",
-    "Indian award in science and technology",
-    "Highest military decoration of India"
+    "American award for films",
+    "Highest military decoration of India",
+    "Highest peacetime gallantry award of India",
+    "Award for progress in spiritual matters"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Param Vir Chakra — Highest military decoration of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -633,12 +633,12 @@
    "id": "awards-honours-00042",
    "question": "Booker Prize is associated with which of the following?",
    "options": [
+    "Outstanding performance in Indian sports",
+    "Indian award in agricultural science",
     "British award for fiction",
-    "Performing arts award of India",
-    "Indian award in science and technology",
-    "Highest award in Indian cinema"
+    "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Booker Prize — British award for fiction.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -648,12 +648,12 @@
    "id": "awards-honours-00043",
    "question": "Padma Vibhushan is associated with which of the following?",
    "options": [
-    "Alternative Nobel Prize",
+    "Asian award for public service",
+    "Outstanding performance in Indian sports",
     "Second highest civilian award of India",
-    "Highest civilian award of India",
-    "Highest literary award of India"
+    "Awards for Indian cinema"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Padma Vibhushan — Second highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -663,9 +663,9 @@
    "id": "awards-honours-00044",
    "question": "Nobel Prize is associated with which of the following?",
    "options": [
-    "Indian award for social work and peace",
-    "Highest military decoration of India",
-    "Indian literary award",
+    "Third highest civilian award of India",
+    "Alternative Nobel Prize",
+    "Highest civilian award of India",
     "International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
    "answer": 3,
@@ -678,12 +678,12 @@
    "id": "awards-honours-00045",
    "question": "Gandhi Peace Prize is associated with which of the following?",
    "options": [
-    "British award for fiction",
-    "Indian award for social work and peace",
-    "Second highest peacetime gallantry award of India",
-    "Awards for Indian cinema"
+    "Award for progress in spiritual matters",
+    "Indian award for research",
+    "American award for journalism and letters",
+    "Indian award for social work and peace"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Gandhi Peace Prize — Indian award for social work and peace.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -693,12 +693,12 @@
    "id": "awards-honours-00046",
    "question": "Kalinga Prize is associated with which of the following?",
    "options": [
-    "Highest peacetime gallantry award of India",
-    "Indian literary award",
-    "Indian award for peace, disarmament and development",
-    "UNESCO award for popularisation of science"
+    "Indian award for research",
+    "Performing arts award of India",
+    "UNESCO award for popularisation of science",
+    "Indian literary award"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Kalinga Prize — UNESCO award for popularisation of science.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -708,8 +708,8 @@
    "id": "awards-honours-00047",
    "question": "Vir Chakra is associated with which of the following?",
    "options": [
-    "Highest award in Indian cinema",
-    "American award for music",
+    "Literary award for Indian languages",
+    "Performing arts award of India",
     "Third highest military decoration of India",
     "Alternative Nobel Prize"
    ],
@@ -723,10 +723,10 @@
    "id": "awards-honours-00048",
    "question": "Borlaug Award is associated with which of the following?",
    "options": [
-    "Award for progress in spiritual matters",
-    "Lifetime achievement in Indian sports",
+    "UNESCO award for popularisation of science",
+    "Fourth highest civilian award of India",
     "Indian award in agricultural science",
-    "British award for fiction"
+    "Indian literary award"
    ],
    "answer": 2,
    "explanation": "Borlaug Award — Indian award in agricultural science.",
@@ -738,10 +738,10 @@
    "id": "awards-honours-00049",
    "question": "Bharat Ratna is associated with which of the following?",
    "options": [
-    "UNESCO award for popularisation of science",
+    "American award for journalism and letters",
     "Highest civilian award of India",
-    "Coaching excellence in Indian sports",
-    "Asian award for public service"
+    "Fourth highest civilian award of India",
+    "Indian award in agricultural science"
    ],
    "answer": 1,
    "explanation": "Bharat Ratna — Highest civilian award of India.",
@@ -753,12 +753,12 @@
    "id": "awards-honours-00050",
    "question": "Templeton Prize is associated with which of the following?",
    "options": [
-    "UNESCO award for popularisation of science",
-    "Award for progress in spiritual matters",
+    "Third highest military decoration of India",
     "Outstanding performance in Indian sports",
-    "Lifetime achievement in Indian sports"
+    "Second highest civilian award of India",
+    "Award for progress in spiritual matters"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Templeton Prize — Award for progress in spiritual matters.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -768,12 +768,12 @@
    "id": "awards-honours-00051",
    "question": "Padma Shri is associated with which of the following?",
    "options": [
-    "Indian literary award",
     "Fourth highest civilian award of India",
-    "American award for films",
-    "American award for journalism and letters"
+    "Indian award for peace, disarmament and development",
+    "Coaching excellence in Indian sports",
+    "American award for films"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Padma Shri — Fourth highest civilian award of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -783,10 +783,10 @@
    "id": "awards-honours-00052",
    "question": "Dronacharya Award is associated with which of the following?",
    "options": [
-    "Indian award for peace, disarmament and development",
-    "Highest peacetime gallantry award of India",
+    "American award for music",
+    "Award for brave children in India",
     "Coaching excellence in Indian sports",
-    "Highest civilian award of India"
+    "American award for journalism and letters"
    ],
    "answer": 2,
    "explanation": "Dronacharya Award — Coaching excellence in Indian sports.",
@@ -799,9 +799,9 @@
    "question": "Grammy Award is associated with which of the following?",
    "options": [
     "American award for music",
-    "Lifetime achievement in Indian sports",
-    "Third highest military decoration of India",
-    "UNESCO award for popularisation of science"
+    "Third highest civilian award of India",
+    "Coaching excellence in Indian sports",
+    "Third highest military decoration of India"
    ],
    "answer": 0,
    "explanation": "Grammy Award — American award for music.",
@@ -813,12 +813,12 @@
    "id": "awards-honours-00054",
    "question": "Major Dhyan Chand Khel Ratna Award is associated with which of the following?",
    "options": [
+    "Indian award in science and technology",
+    "British award for fiction",
     "Highest sporting honour of India",
-    "Highest award in Indian cinema",
-    "Indian award for research",
-    "Third highest civilian award of India"
+    "Indian award for peace, disarmament and development"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Major Dhyan Chand Khel Ratna Award — Highest sporting honour of India.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -828,9 +828,9 @@
    "id": "awards-honours-00055",
    "question": "Dada Saheb Phalke Award is associated with which of the following?",
    "options": [
-    "American award for films",
-    "Third highest civilian award of India",
-    "Third highest military decoration of India",
+    "Indian award in science and technology",
+    "Indian literary award",
+    "Outstanding performance in Indian sports",
     "Highest award in Indian cinema"
    ],
    "answer": 3,
@@ -843,12 +843,12 @@
    "id": "awards-honours-00056",
    "question": "Dhyan Chand Award is associated with which of the following?",
    "options": [
-    "Second highest peacetime gallantry award of India",
-    "Asian award for public service",
+    "Third highest civilian award of India",
     "Lifetime achievement in Indian sports",
-    "Indian award for social work and peace"
+    "Alternative Nobel Prize",
+    "Indian award for research"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Dhyan Chand Award — Lifetime achievement in Indian sports.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -858,12 +858,12 @@
    "id": "awards-honours-00057",
    "question": "Sahitya Akademi Award is associated with which of the following?",
    "options": [
+    "Second highest peacetime gallantry award of India",
+    "American award for journalism and letters",
     "Literary award for Indian languages",
-    "Highest literary award of India",
-    "Performing arts award of India",
-    "Second highest civilian award of India"
+    "Indian award for peace, disarmament and development"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Sahitya Akademi Award — Literary award for Indian languages.",
    "topic": "Awards and Honours",
    "level": 2,
@@ -871,146 +871,71 @@
   },
   {
    "id": "awards-honours-00058",
-   "question": "Which award is described as: Indian literary award?",
+   "question": "Which award is described as: Highest literary award of India?",
    "options": [
-    "Vir Chakra",
-    "Ashoka Chakra",
-    "Right Livelihood Award",
-    "Vyas Samman"
+    "Shanti Swarup Bhatnagar Prize",
+    "Jnanpith Award",
+    "Borlaug Award",
+    "Dronacharya Award"
    ],
-   "answer": 3,
-   "explanation": "Indian literary award describes Vyas Samman.",
+   "answer": 1,
+   "explanation": "Highest literary award of India describes Jnanpith Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "awards-honours-00059",
-   "question": "Which award is described as: UNESCO award for popularisation of science?",
+   "question": "Which award is described as: Second highest civilian award of India?",
    "options": [
-    "Booker Prize",
-    "Shanti Swarup Bhatnagar Prize",
-    "Dronacharya Award",
-    "Kalinga Prize"
+    "Vir Chakra",
+    "Borlaug Award",
+    "Infosys Prize",
+    "Padma Vibhushan"
    ],
    "answer": 3,
-   "explanation": "UNESCO award for popularisation of science describes Kalinga Prize.",
+   "explanation": "Second highest civilian award of India describes Padma Vibhushan.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "awards-honours-00060",
-   "question": "Which award is described as: American award for films?",
-   "options": [
-    "Sahitya Akademi Award",
-    "Vir Chakra",
-    "Academy Award (Oscar)",
-    "Saraswati Samman"
-   ],
-   "answer": 2,
-   "explanation": "American award for films describes Academy Award (Oscar).",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00061",
-   "question": "Which award is described as: Asian award for public service?",
-   "options": [
-    "Param Vir Chakra",
-    "Ramon Magsaysay Award",
-    "Borlaug Award",
-    "Kalinga Prize"
-   ],
-   "answer": 1,
-   "explanation": "Asian award for public service describes Ramon Magsaysay Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00062",
    "question": "Which award is described as: Performing arts award of India?",
    "options": [
+    "Indira Gandhi Prize",
     "Sangeet Natak Akademi Award",
-    "Dada Saheb Phalke Award",
-    "Major Dhyan Chand Khel Ratna Award",
-    "Arjuna Award"
+    "Padma Shri",
+    "Booker Prize"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Performing arts award of India describes Sangeet Natak Akademi Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00063",
-   "question": "Which award is described as: Indian award in agricultural science?",
+   "id": "awards-honours-00061",
+   "question": "Which award is described as: Literary award for Indian languages?",
    "options": [
-    "Booker Prize",
-    "Padma Vibhushan",
-    "Padma Bhushan",
-    "Borlaug Award"
-   ],
-   "answer": 3,
-   "explanation": "Indian award in agricultural science describes Borlaug Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00064",
-   "question": "Which award is described as: Award for brave children in India?",
-   "options": [
-    "Sangeet Natak Akademi Award",
-    "National Bravery Award",
-    "Grammy Award",
-    "Gandhi Peace Prize"
+    "Vyas Samman",
+    "Sahitya Akademi Award",
+    "Kirti Chakra",
+    "Jnanpith Award"
    ],
    "answer": 1,
-   "explanation": "Award for brave children in India describes National Bravery Award.",
+   "explanation": "Literary award for Indian languages describes Sahitya Akademi Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00065",
-   "question": "Which award is described as: Coaching excellence in Indian sports?",
-   "options": [
-    "Padma Vibhushan",
-    "Sahitya Akademi Award",
-    "Dronacharya Award",
-    "Saraswati Samman"
-   ],
-   "answer": 2,
-   "explanation": "Coaching excellence in Indian sports describes Dronacharya Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00066",
-   "question": "Which award is described as: Outstanding performance in Indian sports?",
-   "options": [
-    "Infosys Prize",
-    "Padma Bhushan",
-    "Padma Shri",
-    "Arjuna Award"
-   ],
-   "answer": 3,
-   "explanation": "Outstanding performance in Indian sports describes Arjuna Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00067",
+   "id": "awards-honours-00062",
    "question": "Which award is described as: Highest civilian award of India?",
    "options": [
-    "Borlaug Award",
-    "Major Dhyan Chand Khel Ratna Award",
-    "Padma Bhushan",
+    "Kalinga Prize",
+    "Dronacharya Award",
+    "Padma Shri",
     "Bharat Ratna"
    ],
    "answer": 3,
@@ -1020,118 +945,103 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00068",
-   "question": "Which award is described as: Second highest military decoration of India?",
+   "id": "awards-honours-00063",
+   "question": "Which award is described as: Indian award for research?",
    "options": [
-    "Grammy Award",
-    "Pulitzer Prize",
+    "Dada Saheb Phalke Award",
     "Maha Vir Chakra",
-    "Kalinga Prize"
+    "Infosys Prize",
+    "Sangeet Natak Akademi Award"
    ],
    "answer": 2,
-   "explanation": "Second highest military decoration of India describes Maha Vir Chakra.",
+   "explanation": "Indian award for research describes Infosys Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00069",
-   "question": "Which award is described as: Awards for Indian cinema?",
-   "options": [
-    "National Film Award",
-    "Shaurya Chakra",
-    "Major Dhyan Chand Khel Ratna Award",
-    "Shanti Swarup Bhatnagar Prize"
-   ],
-   "answer": 0,
-   "explanation": "Awards for Indian cinema describes National Film Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00070",
+   "id": "awards-honours-00064",
    "question": "Which award is described as: British award for fiction?",
    "options": [
-    "Booker Prize",
-    "Padma Vibhushan",
-    "Ramon Magsaysay Award",
-    "Maha Vir Chakra"
+    "Templeton Prize",
+    "Bharat Ratna",
+    "Padma Bhushan",
+    "Booker Prize"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "British award for fiction describes Booker Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00071",
-   "question": "Which award is described as: Second highest peacetime gallantry award of India?",
+   "id": "awards-honours-00065",
+   "question": "Which award is described as: Highest military decoration of India?",
    "options": [
-    "Kirti Chakra",
-    "Ashoka Chakra",
-    "Bharat Ratna",
-    "Maha Vir Chakra"
-   ],
-   "answer": 0,
-   "explanation": "Second highest peacetime gallantry award of India describes Kirti Chakra.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00072",
-   "question": "Which award is described as: Indian literary award?",
-   "options": [
-    "Major Dhyan Chand Khel Ratna Award",
-    "Infosys Prize",
-    "Saraswati Samman",
-    "Dronacharya Award"
-   ],
-   "answer": 2,
-   "explanation": "Indian literary award describes Saraswati Samman.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00073",
-   "question": "Which award is described as: Indian award in science and technology?",
-   "options": [
-    "Shaurya Chakra",
-    "Jnanpith Award",
+    "Padma Vibhushan",
     "Academy Award (Oscar)",
-    "Shanti Swarup Bhatnagar Prize"
+    "Grammy Award",
+    "Param Vir Chakra"
    ],
    "answer": 3,
-   "explanation": "Indian award in science and technology describes Shanti Swarup Bhatnagar Prize.",
+   "explanation": "Highest military decoration of India describes Param Vir Chakra.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00074",
-   "question": "Which award is described as: Highest sporting honour of India?",
+   "id": "awards-honours-00066",
+   "question": "Which award is described as: American award for films?",
    "options": [
-    "Right Livelihood Award",
-    "Param Vir Chakra",
+    "Vir Chakra",
     "Major Dhyan Chand Khel Ratna Award",
-    "Ashoka Chakra"
+    "Academy Award (Oscar)",
+    "Indira Gandhi Prize"
    ],
    "answer": 2,
-   "explanation": "Highest sporting honour of India describes Major Dhyan Chand Khel Ratna Award.",
+   "explanation": "American award for films describes Academy Award (Oscar).",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00075",
+   "id": "awards-honours-00067",
+   "question": "Which award is described as: Indian literary award?",
+   "options": [
+    "Vyas Samman",
+    "Kirti Chakra",
+    "Maha Vir Chakra",
+    "Dada Saheb Phalke Award"
+   ],
+   "answer": 0,
+   "explanation": "Indian literary award describes Vyas Samman.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00068",
+   "question": "Which award is described as: Alternative Nobel Prize?",
+   "options": [
+    "Booker Prize",
+    "Vir Chakra",
+    "Kirti Chakra",
+    "Right Livelihood Award"
+   ],
+   "answer": 3,
+   "explanation": "Alternative Nobel Prize describes Right Livelihood Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00069",
    "question": "Which award is described as: American award for journalism and letters?",
    "options": [
     "Pulitzer Prize",
-    "Booker Prize",
-    "Padma Shri",
-    "Infosys Prize"
+    "Vir Chakra",
+    "Shaurya Chakra",
+    "Ramon Magsaysay Award"
    ],
    "answer": 0,
    "explanation": "American award for journalism and letters describes Pulitzer Prize.",
@@ -1140,252 +1050,87 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00076",
-   "question": "Which award is described as: Highest literary award of India?",
+   "id": "awards-honours-00070",
+   "question": "Which award is described as: Highest award in Indian cinema?",
    "options": [
-    "Templeton Prize",
-    "Infosys Prize",
-    "Jnanpith Award",
-    "Pulitzer Prize"
-   ],
-   "answer": 2,
-   "explanation": "Highest literary award of India describes Jnanpith Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00077",
-   "question": "Which award is described as: Alternative Nobel Prize?",
-   "options": [
-    "Right Livelihood Award",
-    "Padma Bhushan",
-    "Booker Prize",
-    "Sangeet Natak Akademi Award"
-   ],
-   "answer": 0,
-   "explanation": "Alternative Nobel Prize describes Right Livelihood Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00078",
-   "question": "Which award is described as: Indian award for research?",
-   "options": [
-    "Kalinga Prize",
-    "Infosys Prize",
-    "Pulitzer Prize",
-    "Shanti Swarup Bhatnagar Prize"
-   ],
-   "answer": 1,
-   "explanation": "Indian award for research describes Infosys Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00079",
-   "question": "Which award is described as: Third highest civilian award of India?",
-   "options": [
-    "Padma Bhushan",
-    "Kalinga Prize",
-    "Borlaug Award",
-    "Maha Vir Chakra"
-   ],
-   "answer": 0,
-   "explanation": "Third highest civilian award of India describes Padma Bhushan.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00080",
-   "question": "Which award is described as: Highest peacetime gallantry award of India?",
-   "options": [
-    "Saraswati Samman",
     "Ashoka Chakra",
-    "Nobel Prize",
-    "Shanti Swarup Bhatnagar Prize"
+    "Academy Award (Oscar)",
+    "Right Livelihood Award",
+    "Dada Saheb Phalke Award"
    ],
-   "answer": 1,
-   "explanation": "Highest peacetime gallantry award of India describes Ashoka Chakra.",
+   "answer": 3,
+   "explanation": "Highest award in Indian cinema describes Dada Saheb Phalke Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00081",
-   "question": "Which award is described as: Highest military decoration of India?",
+   "id": "awards-honours-00071",
+   "question": "Which award is described as: Indian literary award?",
    "options": [
-    "Param Vir Chakra",
-    "Gandhi Peace Prize",
-    "Jnanpith Award",
-    "Pulitzer Prize"
+    "Bharat Ratna",
+    "National Film Award",
+    "Arjuna Award",
+    "Saraswati Samman"
    ],
-   "answer": 0,
-   "explanation": "Highest military decoration of India describes Param Vir Chakra.",
+   "answer": 3,
+   "explanation": "Indian literary award describes Saraswati Samman.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00082",
-   "question": "Which award is described as: Second highest civilian award of India?",
+   "id": "awards-honours-00072",
+   "question": "Which award is described as: Outstanding performance in Indian sports?",
    "options": [
-    "Vir Chakra",
-    "National Bravery Award",
-    "Padma Vibhushan",
-    "Infosys Prize"
+    "Ramon Magsaysay Award",
+    "Ashoka Chakra",
+    "Booker Prize",
+    "Arjuna Award"
    ],
-   "answer": 2,
-   "explanation": "Second highest civilian award of India describes Padma Vibhushan.",
+   "answer": 3,
+   "explanation": "Outstanding performance in Indian sports describes Arjuna Award.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00083",
-   "question": "Which award is described as: Third highest military decoration of India?",
-   "options": [
-    "Maha Vir Chakra",
-    "Vir Chakra",
-    "Infosys Prize",
-    "Vyas Samman"
-   ],
-   "answer": 1,
-   "explanation": "Third highest military decoration of India describes Vir Chakra.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00084",
+   "id": "awards-honours-00073",
    "question": "Which award is described as: Award for progress in spiritual matters?",
    "options": [
-    "Infosys Prize",
-    "Templeton Prize",
-    "Arjuna Award",
-    "Bharat Ratna"
+    "Dhyan Chand Award",
+    "Borlaug Award",
+    "Kalinga Prize",
+    "Templeton Prize"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Award for progress in spiritual matters describes Templeton Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00085",
-   "question": "Which award is described as: Fourth highest civilian award of India?",
+   "id": "awards-honours-00074",
+   "question": "Which award is described as: Highest peacetime gallantry award of India?",
    "options": [
-    "National Bravery Award",
-    "Padma Shri",
-    "Jnanpith Award",
-    "Booker Prize"
-   ],
-   "answer": 1,
-   "explanation": "Fourth highest civilian award of India describes Padma Shri.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00086",
-   "question": "Which award is described as: Literary award for Indian languages?",
-   "options": [
-    "Templeton Prize",
-    "Booker Prize",
-    "Sahitya Akademi Award",
-    "Kirti Chakra"
-   ],
-   "answer": 2,
-   "explanation": "Literary award for Indian languages describes Sahitya Akademi Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00087",
-   "question": "Which award is described as: Third highest peacetime gallantry award of India?",
-   "options": [
-    "Right Livelihood Award",
-    "Shaurya Chakra",
     "Maha Vir Chakra",
-    "Major Dhyan Chand Khel Ratna Award"
-   ],
-   "answer": 1,
-   "explanation": "Third highest peacetime gallantry award of India describes Shaurya Chakra.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00088",
-   "question": "Which award is described as: American award for music?",
-   "options": [
-    "Dada Saheb Phalke Award",
-    "Grammy Award",
-    "Right Livelihood Award",
-    "Major Dhyan Chand Khel Ratna Award"
-   ],
-   "answer": 1,
-   "explanation": "American award for music describes Grammy Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00089",
-   "question": "Which award is described as: Indian award for peace, disarmament and development?",
-   "options": [
-    "Kirti Chakra",
-    "Infosys Prize",
-    "Dhyan Chand Award",
-    "Indira Gandhi Prize"
+    "Gandhi Peace Prize",
+    "Param Vir Chakra",
+    "Ashoka Chakra"
    ],
    "answer": 3,
-   "explanation": "Indian award for peace, disarmament and development describes Indira Gandhi Prize.",
+   "explanation": "Highest peacetime gallantry award of India describes Ashoka Chakra.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00090",
-   "question": "Which award is described as: Indian award for social work and peace?",
-   "options": [
-    "Sangeet Natak Akademi Award",
-    "Gandhi Peace Prize",
-    "Indira Gandhi Prize",
-    "Dada Saheb Phalke Award"
-   ],
-   "answer": 1,
-   "explanation": "Indian award for social work and peace describes Gandhi Peace Prize.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00091",
-   "question": "Which award is described as: Lifetime achievement in Indian sports?",
-   "options": [
-    "Maha Vir Chakra",
-    "Pulitzer Prize",
-    "Dhyan Chand Award",
-    "Right Livelihood Award"
-   ],
-   "answer": 2,
-   "explanation": "Lifetime achievement in Indian sports describes Dhyan Chand Award.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00092",
+   "id": "awards-honours-00075",
    "question": "Which award is described as: International award for Physics, Chemistry, Medicine, Literature, Peace and Economics?",
    "options": [
     "National Bravery Award",
-    "Ashoka Chakra",
-    "Infosys Prize",
+    "Templeton Prize",
+    "Major Dhyan Chand Khel Ratna Award",
     "Nobel Prize"
    ],
    "answer": 3,
@@ -1395,16 +1140,271 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00093",
-   "question": "Which award is described as: Highest award in Indian cinema?",
+   "id": "awards-honours-00076",
+   "question": "Which award is described as: Asian award for public service?",
    "options": [
+    "Right Livelihood Award",
+    "Ramon Magsaysay Award",
+    "Dronacharya Award",
+    "Maha Vir Chakra"
+   ],
+   "answer": 1,
+   "explanation": "Asian award for public service describes Ramon Magsaysay Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00077",
+   "question": "Which award is described as: Third highest military decoration of India?",
+   "options": [
+    "Borlaug Award",
     "Kirti Chakra",
-    "Padma Bhushan",
-    "Dada Saheb Phalke Award",
-    "Arjuna Award"
+    "Vir Chakra",
+    "Indira Gandhi Prize"
    ],
    "answer": 2,
-   "explanation": "Highest award in Indian cinema describes Dada Saheb Phalke Award.",
+   "explanation": "Third highest military decoration of India describes Vir Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00078",
+   "question": "Which award is described as: Indian award in science and technology?",
+   "options": [
+    "Vyas Samman",
+    "Padma Shri",
+    "Shanti Swarup Bhatnagar Prize",
+    "Dada Saheb Phalke Award"
+   ],
+   "answer": 2,
+   "explanation": "Indian award in science and technology describes Shanti Swarup Bhatnagar Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00079",
+   "question": "Which award is described as: Indian award for peace, disarmament and development?",
+   "options": [
+    "Pulitzer Prize",
+    "Academy Award (Oscar)",
+    "Dada Saheb Phalke Award",
+    "Indira Gandhi Prize"
+   ],
+   "answer": 3,
+   "explanation": "Indian award for peace, disarmament and development describes Indira Gandhi Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00080",
+   "question": "Which award is described as: Fourth highest civilian award of India?",
+   "options": [
+    "Padma Shri",
+    "Param Vir Chakra",
+    "Vir Chakra",
+    "Padma Vibhushan"
+   ],
+   "answer": 0,
+   "explanation": "Fourth highest civilian award of India describes Padma Shri.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00081",
+   "question": "Which award is described as: Awards for Indian cinema?",
+   "options": [
+    "Indira Gandhi Prize",
+    "Saraswati Samman",
+    "National Film Award",
+    "Jnanpith Award"
+   ],
+   "answer": 2,
+   "explanation": "Awards for Indian cinema describes National Film Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00082",
+   "question": "Which award is described as: Indian award in agricultural science?",
+   "options": [
+    "Indira Gandhi Prize",
+    "Borlaug Award",
+    "Templeton Prize",
+    "Right Livelihood Award"
+   ],
+   "answer": 1,
+   "explanation": "Indian award in agricultural science describes Borlaug Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00083",
+   "question": "Which award is described as: Third highest civilian award of India?",
+   "options": [
+    "Kalinga Prize",
+    "Nobel Prize",
+    "Dronacharya Award",
+    "Padma Bhushan"
+   ],
+   "answer": 3,
+   "explanation": "Third highest civilian award of India describes Padma Bhushan.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00084",
+   "question": "Which award is described as: Third highest peacetime gallantry award of India?",
+   "options": [
+    "Vir Chakra",
+    "Kalinga Prize",
+    "Kirti Chakra",
+    "Shaurya Chakra"
+   ],
+   "answer": 3,
+   "explanation": "Third highest peacetime gallantry award of India describes Shaurya Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00085",
+   "question": "Which award is described as: Second highest military decoration of India?",
+   "options": [
+    "Jnanpith Award",
+    "Vyas Samman",
+    "Maha Vir Chakra",
+    "Dronacharya Award"
+   ],
+   "answer": 2,
+   "explanation": "Second highest military decoration of India describes Maha Vir Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00086",
+   "question": "Which award is described as: Coaching excellence in Indian sports?",
+   "options": [
+    "Grammy Award",
+    "Templeton Prize",
+    "Dronacharya Award",
+    "Kalinga Prize"
+   ],
+   "answer": 2,
+   "explanation": "Coaching excellence in Indian sports describes Dronacharya Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00087",
+   "question": "Which award is described as: American award for music?",
+   "options": [
+    "Dhyan Chand Award",
+    "Grammy Award",
+    "Academy Award (Oscar)",
+    "Vir Chakra"
+   ],
+   "answer": 1,
+   "explanation": "American award for music describes Grammy Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00088",
+   "question": "Which award is described as: Lifetime achievement in Indian sports?",
+   "options": [
+    "Dhyan Chand Award",
+    "National Film Award",
+    "Sahitya Akademi Award",
+    "Param Vir Chakra"
+   ],
+   "answer": 0,
+   "explanation": "Lifetime achievement in Indian sports describes Dhyan Chand Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00089",
+   "question": "Which award is described as: UNESCO award for popularisation of science?",
+   "options": [
+    "Sangeet Natak Akademi Award",
+    "Shanti Swarup Bhatnagar Prize",
+    "Maha Vir Chakra",
+    "Kalinga Prize"
+   ],
+   "answer": 3,
+   "explanation": "UNESCO award for popularisation of science describes Kalinga Prize.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00090",
+   "question": "Which award is described as: Highest sporting honour of India?",
+   "options": [
+    "Major Dhyan Chand Khel Ratna Award",
+    "Templeton Prize",
+    "Dronacharya Award",
+    "Sangeet Natak Akademi Award"
+   ],
+   "answer": 0,
+   "explanation": "Highest sporting honour of India describes Major Dhyan Chand Khel Ratna Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00091",
+   "question": "Which award is described as: Second highest peacetime gallantry award of India?",
+   "options": [
+    "Kirti Chakra",
+    "Pulitzer Prize",
+    "Sahitya Akademi Award",
+    "Borlaug Award"
+   ],
+   "answer": 0,
+   "explanation": "Second highest peacetime gallantry award of India describes Kirti Chakra.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00092",
+   "question": "Which award is described as: Award for brave children in India?",
+   "options": [
+    "Templeton Prize",
+    "Dronacharya Award",
+    "National Bravery Award",
+    "National Film Award"
+   ],
+   "answer": 2,
+   "explanation": "Award for brave children in India describes National Bravery Award.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00093",
+   "question": "Which award is described as: Indian award for social work and peace?",
+   "options": [
+    "Maha Vir Chakra",
+    "Pulitzer Prize",
+    "Gandhi Peace Prize",
+    "Right Livelihood Award"
+   ],
+   "answer": 2,
+   "explanation": "Indian award for social work and peace describes Gandhi Peace Prize.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1413,13 +1413,13 @@
    "id": "awards-honours-00094",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Param Vir Chakra - Highest military decoration of India",
-    "Param Vir Chakra - American award for journalism and letters",
-    "Param Vir Chakra - Highest award in Indian cinema",
-    "Param Vir Chakra - Lifetime achievement in Indian sports"
+    "Ashoka Chakra - Indian literary award",
+    "Ashoka Chakra - UNESCO award for popularisation of science",
+    "Ashoka Chakra - Highest peacetime gallantry award of India",
+    "Ashoka Chakra - Highest award in Indian cinema"
    ],
-   "answer": 0,
-   "explanation": "Only Param Vir Chakra - Highest military decoration of India is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1428,13 +1428,13 @@
    "id": "awards-honours-00095",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Param Vir Chakra - Awards for Indian cinema",
-    "Param Vir Chakra - Highest award in Indian cinema",
-    "Param Vir Chakra - Indian literary award",
-    "Param Vir Chakra - Highest military decoration of India"
+    "Ashoka Chakra - Lifetime achievement in Indian sports",
+    "Ashoka Chakra - Highest peacetime gallantry award of India",
+    "Ashoka Chakra - Awards for Indian cinema",
+    "Ashoka Chakra - Highest sporting honour of India"
    ],
-   "answer": 3,
-   "explanation": "Only Param Vir Chakra - Highest military decoration of India is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1443,13 +1443,13 @@
    "id": "awards-honours-00096",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Borlaug Award - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Borlaug Award - Third highest civilian award of India",
-    "Borlaug Award - Indian award in agricultural science",
-    "Borlaug Award - Award for progress in spiritual matters"
+    "National Bravery Award - Second highest peacetime gallantry award of India",
+    "National Bravery Award - Award for brave children in India",
+    "National Bravery Award - Second highest civilian award of India",
+    "National Bravery Award - Third highest civilian award of India"
    ],
-   "answer": 2,
-   "explanation": "Only Borlaug Award - Indian award in agricultural science is correctly matched.",
+   "answer": 1,
+   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1458,13 +1458,13 @@
    "id": "awards-honours-00097",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Borlaug Award - Coaching excellence in Indian sports",
-    "Borlaug Award - Awards for Indian cinema",
-    "Borlaug Award - Indian award in agricultural science",
-    "Borlaug Award - Highest peacetime gallantry award of India"
+    "National Bravery Award - British award for fiction",
+    "National Bravery Award - Award for brave children in India",
+    "National Bravery Award - Performing arts award of India",
+    "National Bravery Award - Asian award for public service"
    ],
-   "answer": 2,
-   "explanation": "Only Borlaug Award - Indian award in agricultural science is correctly matched.",
+   "answer": 1,
+   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1473,13 +1473,13 @@
    "id": "awards-honours-00098",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Vyas Samman - Indian literary award",
-    "Vyas Samman - Second highest military decoration of India",
-    "Vyas Samman - Third highest peacetime gallantry award of India",
-    "Vyas Samman - Indian award for research"
+    "Infosys Prize - Outstanding performance in Indian sports",
+    "Infosys Prize - Second highest civilian award of India",
+    "Infosys Prize - Third highest civilian award of India",
+    "Infosys Prize - Indian award for research"
    ],
-   "answer": 0,
-   "explanation": "Only Vyas Samman - Indian literary award is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Infosys Prize - Indian award for research is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1488,13 +1488,13 @@
    "id": "awards-honours-00099",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Vyas Samman - Second highest peacetime gallantry award of India",
-    "Vyas Samman - Highest sporting honour of India",
-    "Vyas Samman - Awards for Indian cinema",
-    "Vyas Samman - Indian literary award"
+    "Infosys Prize - British award for fiction",
+    "Infosys Prize - Fourth highest civilian award of India",
+    "Infosys Prize - Indian award for research",
+    "Infosys Prize - American award for journalism and letters"
    ],
-   "answer": 3,
-   "explanation": "Only Vyas Samman - Indian literary award is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Infosys Prize - Indian award for research is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1503,13 +1503,13 @@
    "id": "awards-honours-00100",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Templeton Prize - Awards for Indian cinema",
-    "Templeton Prize - American award for journalism and letters",
-    "Templeton Prize - Indian literary award",
-    "Templeton Prize - Award for progress in spiritual matters"
+    "Kirti Chakra - Highest military decoration of India",
+    "Kirti Chakra - Highest sporting honour of India",
+    "Kirti Chakra - Indian literary award",
+    "Kirti Chakra - Second highest peacetime gallantry award of India"
    ],
    "answer": 3,
-   "explanation": "Only Templeton Prize - Award for progress in spiritual matters is correctly matched.",
+   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1518,9 +1518,84 @@
    "id": "awards-honours-00101",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Templeton Prize - Third highest civilian award of India",
-    "Templeton Prize - Indian literary award",
-    "Templeton Prize - Third highest military decoration of India",
+    "Kirti Chakra - UNESCO award for popularisation of science",
+    "Kirti Chakra - Second highest peacetime gallantry award of India",
+    "Kirti Chakra - Third highest peacetime gallantry award of India",
+    "Kirti Chakra - Highest literary award of India"
+   ],
+   "answer": 1,
+   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00102",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Arjuna Award - Indian award in agricultural science",
+    "Arjuna Award - Lifetime achievement in Indian sports",
+    "Arjuna Award - Outstanding performance in Indian sports",
+    "Arjuna Award - Second highest military decoration of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00103",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Arjuna Award - Highest peacetime gallantry award of India",
+    "Arjuna Award - Outstanding performance in Indian sports",
+    "Arjuna Award - Highest military decoration of India",
+    "Arjuna Award - Alternative Nobel Prize"
+   ],
+   "answer": 1,
+   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00104",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Ramon Magsaysay Award - Third highest peacetime gallantry award of India",
+    "Ramon Magsaysay Award - British award for fiction",
+    "Ramon Magsaysay Award - Outstanding performance in Indian sports",
+    "Ramon Magsaysay Award - Asian award for public service"
+   ],
+   "answer": 3,
+   "explanation": "Only Ramon Magsaysay Award - Asian award for public service is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00105",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Ramon Magsaysay Award - Coaching excellence in Indian sports",
+    "Ramon Magsaysay Award - American award for music",
+    "Ramon Magsaysay Award - Asian award for public service",
+    "Ramon Magsaysay Award - Literary award for Indian languages"
+   ],
+   "answer": 2,
+   "explanation": "Only Ramon Magsaysay Award - Asian award for public service is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00106",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Templeton Prize - UNESCO award for popularisation of science",
+    "Templeton Prize - Alternative Nobel Prize",
+    "Templeton Prize - Highest literary award of India",
     "Templeton Prize - Award for progress in spiritual matters"
    ],
    "answer": 3,
@@ -1530,67 +1605,82 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00102",
+   "id": "awards-honours-00107",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Academy Award (Oscar) - Indian award for social work and peace",
-    "Academy Award (Oscar) - Alternative Nobel Prize",
-    "Academy Award (Oscar) - American award for films",
-    "Academy Award (Oscar) - Second highest peacetime gallantry award of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00103",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Academy Award (Oscar) - UNESCO award for popularisation of science",
-    "Academy Award (Oscar) - Awards for Indian cinema",
-    "Academy Award (Oscar) - American award for films",
-    "Academy Award (Oscar) - Indian award for research"
-   ],
-   "answer": 2,
-   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00104",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Nobel Prize - Indian literary award",
-    "Nobel Prize - Indian award for research",
-    "Nobel Prize - Indian award in agricultural science"
+    "Templeton Prize - Award for progress in spiritual matters",
+    "Templeton Prize - Indian award for research",
+    "Templeton Prize - Awards for Indian cinema",
+    "Templeton Prize - Third highest civilian award of India"
    ],
    "answer": 0,
-   "explanation": "Only Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics is correctly matched.",
+   "explanation": "Only Templeton Prize - Award for progress in spiritual matters is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00105",
+   "id": "awards-honours-00108",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Nobel Prize - Indian award in agricultural science",
-    "Nobel Prize - Third highest military decoration of India",
-    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Nobel Prize - Second highest military decoration of India"
+    "Shanti Swarup Bhatnagar Prize - Indian literary award",
+    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
+    "Shanti Swarup Bhatnagar Prize - Indian award for social work and peace",
+    "Shanti Swarup Bhatnagar Prize - Second highest peacetime gallantry award of India"
    ],
-   "answer": 2,
-   "explanation": "Only Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00106",
+   "id": "awards-honours-00109",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
+    "Shanti Swarup Bhatnagar Prize - Third highest peacetime gallantry award of India",
+    "Shanti Swarup Bhatnagar Prize - UNESCO award for popularisation of science",
+    "Shanti Swarup Bhatnagar Prize - Indian award for research"
+   ],
+   "answer": 0,
+   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00110",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Indira Gandhi Prize - Indian award for peace, disarmament and development",
+    "Indira Gandhi Prize - Indian literary award",
+    "Indira Gandhi Prize - Indian award for research",
+    "Indira Gandhi Prize - Indian award in agricultural science"
+   ],
+   "answer": 0,
+   "explanation": "Only Indira Gandhi Prize - Indian award for peace, disarmament and development is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00111",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Indira Gandhi Prize - Indian award in agricultural science",
+    "Indira Gandhi Prize - Third highest military decoration of India",
+    "Indira Gandhi Prize - Indian award for peace, disarmament and development",
+    "Indira Gandhi Prize - Second highest military decoration of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Indira Gandhi Prize - Indian award for peace, disarmament and development is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00112",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
     "Booker Prize - British award for fiction",
@@ -1605,7 +1695,7 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00107",
+   "id": "awards-honours-00113",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
     "Booker Prize - British award for fiction",
@@ -1620,106 +1710,16 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00108",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Jnanpith Award - Second highest civilian award of India",
-    "Jnanpith Award - Indian literary award",
-    "Jnanpith Award - American award for journalism and letters",
-    "Jnanpith Award - Highest literary award of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00109",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Jnanpith Award - Award for progress in spiritual matters",
-    "Jnanpith Award - Indian award in science and technology",
-    "Jnanpith Award - Highest literary award of India",
-    "Jnanpith Award - Outstanding performance in Indian sports"
-   ],
-   "answer": 2,
-   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00110",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Vir Chakra - Highest civilian award of India",
-    "Vir Chakra - Third highest military decoration of India",
-    "Vir Chakra - Literary award for Indian languages",
-    "Vir Chakra - American award for films"
-   ],
-   "answer": 1,
-   "explanation": "Only Vir Chakra - Third highest military decoration of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00111",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Vir Chakra - Awards for Indian cinema",
-    "Vir Chakra - Indian award in agricultural science",
-    "Vir Chakra - Lifetime achievement in Indian sports",
-    "Vir Chakra - Third highest military decoration of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Vir Chakra - Third highest military decoration of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00112",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Dhyan Chand Award - Third highest peacetime gallantry award of India",
-    "Dhyan Chand Award - Asian award for public service",
-    "Dhyan Chand Award - Highest award in Indian cinema",
-    "Dhyan Chand Award - Lifetime achievement in Indian sports"
-   ],
-   "answer": 3,
-   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00113",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Dhyan Chand Award - Third highest civilian award of India",
-    "Dhyan Chand Award - Lifetime achievement in Indian sports",
-    "Dhyan Chand Award - American award for music",
-    "Dhyan Chand Award - Awards for Indian cinema"
-   ],
-   "answer": 1,
-   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "awards-honours-00114",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Padma Shri - Second highest military decoration of India",
-    "Padma Shri - Awards for Indian cinema",
-    "Padma Shri - Indian award for research",
-    "Padma Shri - Fourth highest civilian award of India"
+    "Saraswati Samman - American award for journalism and letters",
+    "Saraswati Samman - Indian literary award",
+    "Saraswati Samman - Second highest civilian award of India",
+    "Saraswati Samman - American award for music"
    ],
-   "answer": 3,
-   "explanation": "Only Padma Shri - Fourth highest civilian award of India is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1728,13 +1728,13 @@
    "id": "awards-honours-00115",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Padma Shri - Second highest military decoration of India",
-    "Padma Shri - Awards for Indian cinema",
-    "Padma Shri - Indian literary award",
-    "Padma Shri - Fourth highest civilian award of India"
+    "Saraswati Samman - Outstanding performance in Indian sports",
+    "Saraswati Samman - Indian award in science and technology",
+    "Saraswati Samman - Indian literary award",
+    "Saraswati Samman - British award for fiction"
    ],
-   "answer": 3,
-   "explanation": "Only Padma Shri - Fourth highest civilian award of India is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -1743,204 +1743,9 @@
    "id": "awards-honours-00116",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Indira Gandhi Prize - Highest military decoration of India",
-    "Indira Gandhi Prize - Lifetime achievement in Indian sports",
-    "Indira Gandhi Prize - Indian award for peace, disarmament and development",
-    "Indira Gandhi Prize - American award for journalism and letters"
-   ],
-   "answer": 2,
-   "explanation": "Only Indira Gandhi Prize - Indian award for peace, disarmament and development is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00117",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Indira Gandhi Prize - Highest military decoration of India",
-    "Indira Gandhi Prize - Third highest peacetime gallantry award of India",
-    "Indira Gandhi Prize - Indian award for peace, disarmament and development",
-    "Indira Gandhi Prize - Lifetime achievement in Indian sports"
-   ],
-   "answer": 2,
-   "explanation": "Only Indira Gandhi Prize - Indian award for peace, disarmament and development is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00118",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Kalinga Prize - Indian award in agricultural science",
-    "Kalinga Prize - American award for music",
-    "Kalinga Prize - Literary award for Indian languages",
-    "Kalinga Prize - UNESCO award for popularisation of science"
-   ],
-   "answer": 3,
-   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00119",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Kalinga Prize - Third highest military decoration of India",
-    "Kalinga Prize - British award for fiction",
-    "Kalinga Prize - UNESCO award for popularisation of science",
-    "Kalinga Prize - Highest civilian award of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00120",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Kirti Chakra - Second highest peacetime gallantry award of India",
-    "Kirti Chakra - Performing arts award of India",
-    "Kirti Chakra - Indian literary award",
-    "Kirti Chakra - Second highest civilian award of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00121",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Kirti Chakra - Award for brave children in India",
-    "Kirti Chakra - Highest military decoration of India",
-    "Kirti Chakra - Asian award for public service",
-    "Kirti Chakra - Second highest peacetime gallantry award of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Kirti Chakra - Second highest peacetime gallantry award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00122",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Right Livelihood Award - Alternative Nobel Prize",
-    "Right Livelihood Award - American award for music",
-    "Right Livelihood Award - Fourth highest civilian award of India",
-    "Right Livelihood Award - Asian award for public service"
-   ],
-   "answer": 0,
-   "explanation": "Only Right Livelihood Award - Alternative Nobel Prize is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00123",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Right Livelihood Award - Highest literary award of India",
-    "Right Livelihood Award - Alternative Nobel Prize",
-    "Right Livelihood Award - Third highest peacetime gallantry award of India",
-    "Right Livelihood Award - Indian award in science and technology"
-   ],
-   "answer": 1,
-   "explanation": "Only Right Livelihood Award - Alternative Nobel Prize is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00124",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Ramon Magsaysay Award - Asian award for public service",
-    "Ramon Magsaysay Award - Awards for Indian cinema",
-    "Ramon Magsaysay Award - Award for progress in spiritual matters",
-    "Ramon Magsaysay Award - Indian award for social work and peace"
-   ],
-   "answer": 0,
-   "explanation": "Only Ramon Magsaysay Award - Asian award for public service is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00125",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Ramon Magsaysay Award - Indian award for social work and peace",
-    "Ramon Magsaysay Award - Asian award for public service",
-    "Ramon Magsaysay Award - Highest peacetime gallantry award of India",
-    "Ramon Magsaysay Award - Highest sporting honour of India"
-   ],
-   "answer": 1,
-   "explanation": "Only Ramon Magsaysay Award - Asian award for public service is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00126",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Shanti Swarup Bhatnagar Prize - Indian literary award",
-    "Shanti Swarup Bhatnagar Prize - Alternative Nobel Prize",
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
-    "Shanti Swarup Bhatnagar Prize - Highest military decoration of India"
-   ],
-   "answer": 2,
-   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00127",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Shanti Swarup Bhatnagar Prize - Third highest peacetime gallantry award of India",
-    "Shanti Swarup Bhatnagar Prize - Outstanding performance in Indian sports",
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
-    "Shanti Swarup Bhatnagar Prize - Indian award in agricultural science"
-   ],
-   "answer": 2,
-   "explanation": "Only Shanti Swarup Bhatnagar Prize - Indian award in science and technology is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00128",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Grammy Award - Award for progress in spiritual matters",
-    "Grammy Award - American award for music",
-    "Grammy Award - Awards for Indian cinema",
-    "Grammy Award - Award for brave children in India"
-   ],
-   "answer": 1,
-   "explanation": "Only Grammy Award - American award for music is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00129",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Grammy Award - Third highest military decoration of India",
-    "Grammy Award - Third highest civilian award of India",
-    "Grammy Award - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Grammy Award - American award for films",
+    "Grammy Award - Highest civilian award of India",
+    "Grammy Award - Second highest civilian award of India",
     "Grammy Award - American award for music"
    ],
    "answer": 3,
@@ -1950,417 +1755,117 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00130",
+   "id": "awards-honours-00117",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Major Dhyan Chand Khel Ratna Award - Indian award in science and technology",
-    "Major Dhyan Chand Khel Ratna Award - British award for fiction",
-    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India",
-    "Major Dhyan Chand Khel Ratna Award - Outstanding performance in Indian sports"
+    "Grammy Award - Third highest civilian award of India",
+    "Grammy Award - Lifetime achievement in Indian sports",
+    "Grammy Award - Awards for Indian cinema",
+    "Grammy Award - American award for music"
    ],
-   "answer": 2,
-   "explanation": "Only Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Grammy Award - American award for music is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00131",
+   "id": "awards-honours-00118",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India",
-    "Major Dhyan Chand Khel Ratna Award - UNESCO award for popularisation of science",
-    "Major Dhyan Chand Khel Ratna Award - Outstanding performance in Indian sports",
-    "Major Dhyan Chand Khel Ratna Award - Awards for Indian cinema"
+    "Right Livelihood Award - Third highest peacetime gallantry award of India",
+    "Right Livelihood Award - Alternative Nobel Prize",
+    "Right Livelihood Award - Highest peacetime gallantry award of India",
+    "Right Livelihood Award - Asian award for public service"
+   ],
+   "answer": 1,
+   "explanation": "Only Right Livelihood Award - Alternative Nobel Prize is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00119",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Right Livelihood Award - Alternative Nobel Prize",
+    "Right Livelihood Award - Indian award in science and technology",
+    "Right Livelihood Award - American award for music",
+    "Right Livelihood Award - Third highest civilian award of India"
    ],
    "answer": 0,
-   "explanation": "Only Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India is correctly matched.",
+   "explanation": "Only Right Livelihood Award - Alternative Nobel Prize is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00132",
+   "id": "awards-honours-00120",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Bharat Ratna - Indian award for research",
-    "Bharat Ratna - Highest civilian award of India",
-    "Bharat Ratna - Second highest peacetime gallantry award of India",
-    "Bharat Ratna - Outstanding performance in Indian sports"
+    "Padma Shri - Awards for Indian cinema",
+    "Padma Shri - Fourth highest civilian award of India",
+    "Padma Shri - Second highest military decoration of India",
+    "Padma Shri - Highest award in Indian cinema"
    ],
    "answer": 1,
-   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
+   "explanation": "Only Padma Shri - Fourth highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00133",
+   "id": "awards-honours-00121",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Bharat Ratna - Outstanding performance in Indian sports",
-    "Bharat Ratna - Highest civilian award of India",
-    "Bharat Ratna - Indian award for social work and peace",
-    "Bharat Ratna - Coaching excellence in Indian sports"
-   ],
-   "answer": 1,
-   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00134",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Shaurya Chakra - Performing arts award of India",
-    "Shaurya Chakra - American award for films",
-    "Shaurya Chakra - Indian award for social work and peace",
-    "Shaurya Chakra - Third highest peacetime gallantry award of India"
+    "Padma Shri - Third highest peacetime gallantry award of India",
+    "Padma Shri - Second highest military decoration of India",
+    "Padma Shri - Awards for Indian cinema",
+    "Padma Shri - Fourth highest civilian award of India"
    ],
    "answer": 3,
-   "explanation": "Only Shaurya Chakra - Third highest peacetime gallantry award of India is correctly matched.",
+   "explanation": "Only Padma Shri - Fourth highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00135",
+   "id": "awards-honours-00122",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Shaurya Chakra - Highest peacetime gallantry award of India",
-    "Shaurya Chakra - Second highest peacetime gallantry award of India",
-    "Shaurya Chakra - Lifetime achievement in Indian sports",
-    "Shaurya Chakra - Third highest peacetime gallantry award of India"
+    "Dronacharya Award - Highest military decoration of India",
+    "Dronacharya Award - Indian award for peace, disarmament and development",
+    "Dronacharya Award - Lifetime achievement in Indian sports",
+    "Dronacharya Award - Coaching excellence in Indian sports"
    ],
    "answer": 3,
-   "explanation": "Only Shaurya Chakra - Third highest peacetime gallantry award of India is correctly matched.",
+   "explanation": "Only Dronacharya Award - Coaching excellence in Indian sports is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00136",
+   "id": "awards-honours-00123",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Ashoka Chakra - Award for brave children in India",
-    "Ashoka Chakra - Highest sporting honour of India",
-    "Ashoka Chakra - Fourth highest civilian award of India",
-    "Ashoka Chakra - Highest peacetime gallantry award of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00137",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Ashoka Chakra - American award for films",
-    "Ashoka Chakra - Highest peacetime gallantry award of India",
-    "Ashoka Chakra - Third highest peacetime gallantry award of India",
-    "Ashoka Chakra - Outstanding performance in Indian sports"
+    "Dronacharya Award - Lifetime achievement in Indian sports",
+    "Dronacharya Award - Coaching excellence in Indian sports",
+    "Dronacharya Award - Highest military decoration of India",
+    "Dronacharya Award - Award for brave children in India"
    ],
    "answer": 1,
-   "explanation": "Only Ashoka Chakra - Highest peacetime gallantry award of India is correctly matched.",
+   "explanation": "Only Dronacharya Award - Coaching excellence in Indian sports is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "awards-honours-00138",
+   "id": "awards-honours-00124",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Sangeet Natak Akademi Award - Awards for Indian cinema",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Sangeet Natak Akademi Award - Indian award in agricultural science",
-    "Sangeet Natak Akademi Award - Coaching excellence in Indian sports"
-   ],
-   "answer": 1,
-   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00139",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Sangeet Natak Akademi Award - Highest sporting honour of India",
-    "Sangeet Natak Akademi Award - Highest military decoration of India",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Sangeet Natak Akademi Award - Indian award for social work and peace"
-   ],
-   "answer": 2,
-   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00140",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Saraswati Samman - British award for fiction",
-    "Saraswati Samman - Indian award for social work and peace",
-    "Saraswati Samman - Second highest military decoration of India",
-    "Saraswati Samman - Indian literary award"
-   ],
-   "answer": 3,
-   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00141",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Saraswati Samman - Indian literary award",
-    "Saraswati Samman - Indian award in science and technology",
-    "Saraswati Samman - Coaching excellence in Indian sports",
-    "Saraswati Samman - Asian award for public service"
-   ],
-   "answer": 0,
-   "explanation": "Only Saraswati Samman - Indian literary award is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00142",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "National Bravery Award - Award for brave children in India",
-    "National Bravery Award - Highest award in Indian cinema",
-    "National Bravery Award - Highest civilian award of India",
-    "National Bravery Award - Indian award for peace, disarmament and development"
-   ],
-   "answer": 0,
-   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00143",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "National Bravery Award - Third highest military decoration of India",
-    "National Bravery Award - Award for brave children in India",
-    "National Bravery Award - American award for journalism and letters",
-    "National Bravery Award - Indian award in agricultural science"
-   ],
-   "answer": 1,
-   "explanation": "Only National Bravery Award - Award for brave children in India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00144",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Gandhi Peace Prize - British award for fiction",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Gandhi Peace Prize - Indian literary award",
-    "Gandhi Peace Prize - American award for music"
-   ],
-   "answer": 1,
-   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00145",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Gandhi Peace Prize - Award for progress in spiritual matters",
-    "Gandhi Peace Prize - Coaching excellence in Indian sports",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Gandhi Peace Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
-   ],
-   "answer": 2,
-   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00146",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Vibhushan - Alternative Nobel Prize",
-    "Padma Vibhushan - Second highest civilian award of India",
-    "Padma Vibhushan - American award for journalism and letters",
-    "Padma Vibhushan - Third highest military decoration of India"
-   ],
-   "answer": 1,
-   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00147",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Vibhushan - Highest literary award of India",
-    "Padma Vibhushan - Indian literary award",
-    "Padma Vibhushan - Alternative Nobel Prize",
-    "Padma Vibhushan - Second highest civilian award of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00148",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Infosys Prize - Lifetime achievement in Indian sports",
-    "Infosys Prize - Award for brave children in India",
-    "Infosys Prize - Indian award for social work and peace",
-    "Infosys Prize - Indian award for research"
-   ],
-   "answer": 3,
-   "explanation": "Only Infosys Prize - Indian award for research is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00149",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Infosys Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Infosys Prize - Indian literary award",
-    "Infosys Prize - Indian award for research",
-    "Infosys Prize - Asian award for public service"
-   ],
-   "answer": 2,
-   "explanation": "Only Infosys Prize - Indian award for research is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00150",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Arjuna Award - American award for journalism and letters",
-    "Arjuna Award - Third highest civilian award of India",
-    "Arjuna Award - Outstanding performance in Indian sports",
-    "Arjuna Award - American award for music"
-   ],
-   "answer": 2,
-   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00151",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Arjuna Award - Outstanding performance in Indian sports",
-    "Arjuna Award - Award for brave children in India",
-    "Arjuna Award - Indian award for social work and peace",
-    "Arjuna Award - Lifetime achievement in Indian sports"
-   ],
-   "answer": 0,
-   "explanation": "Only Arjuna Award - Outstanding performance in Indian sports is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00152",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Maha Vir Chakra - Coaching excellence in Indian sports",
-    "Maha Vir Chakra - Indian award in science and technology",
-    "Maha Vir Chakra - Highest military decoration of India",
-    "Maha Vir Chakra - Second highest military decoration of India"
-   ],
-   "answer": 3,
-   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00153",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Maha Vir Chakra - Second highest military decoration of India",
-    "Maha Vir Chakra - Third highest military decoration of India",
-    "Maha Vir Chakra - Asian award for public service",
-    "Maha Vir Chakra - Highest military decoration of India"
-   ],
-   "answer": 0,
-   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00154",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Sahitya Akademi Award - American award for music",
-    "Sahitya Akademi Award - Outstanding performance in Indian sports",
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Sahitya Akademi Award - American award for films"
-   ],
-   "answer": 2,
-   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00155",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Sahitya Akademi Award - Second highest civilian award of India",
-    "Sahitya Akademi Award - British award for fiction",
-    "Sahitya Akademi Award - Lifetime achievement in Indian sports"
-   ],
-   "answer": 0,
-   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00156",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Bhushan - Coaching excellence in Indian sports",
-    "Padma Bhushan - Third highest civilian award of India",
-    "Padma Bhushan - Indian award for research",
-    "Padma Bhushan - Lifetime achievement in Indian sports"
-   ],
-   "answer": 1,
-   "explanation": "Only Padma Bhushan - Third highest civilian award of India is correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00157",
-   "question": "Which of the following pairs of award and field is correctly matched?",
-   "options": [
-    "Padma Bhushan - Awards for Indian cinema",
-    "Padma Bhushan - UNESCO award for popularisation of science",
-    "Padma Bhushan - Highest military decoration of India",
+    "Padma Bhushan - Literary award for Indian languages",
+    "Padma Bhushan - American award for music",
+    "Padma Bhushan - Highest award in Indian cinema",
     "Padma Bhushan - Third highest civilian award of India"
    ],
    "answer": 3,
@@ -2370,13 +1875,508 @@
    "source": "generated"
   },
   {
+   "id": "awards-honours-00125",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Padma Bhushan - British award for fiction",
+    "Padma Bhushan - Third highest military decoration of India",
+    "Padma Bhushan - Third highest civilian award of India",
+    "Padma Bhushan - American award for journalism and letters"
+   ],
+   "answer": 2,
+   "explanation": "Only Padma Bhushan - Third highest civilian award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00126",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Vir Chakra - British award for fiction",
+    "Vir Chakra - Performing arts award of India",
+    "Vir Chakra - Indian literary award",
+    "Vir Chakra - Third highest military decoration of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Vir Chakra - Third highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00127",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Vir Chakra - Highest military decoration of India",
+    "Vir Chakra - Award for brave children in India",
+    "Vir Chakra - Asian award for public service",
+    "Vir Chakra - Third highest military decoration of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Vir Chakra - Third highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00128",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "National Film Award - Awards for Indian cinema",
+    "National Film Award - American award for music",
+    "National Film Award - Fourth highest civilian award of India",
+    "National Film Award - Asian award for public service"
+   ],
+   "answer": 0,
+   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00129",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "National Film Award - Highest literary award of India",
+    "National Film Award - Awards for Indian cinema",
+    "National Film Award - Third highest peacetime gallantry award of India",
+    "National Film Award - Indian award in science and technology"
+   ],
+   "answer": 1,
+   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00130",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Sahitya Akademi Award - Literary award for Indian languages",
+    "Sahitya Akademi Award - Awards for Indian cinema",
+    "Sahitya Akademi Award - Award for progress in spiritual matters",
+    "Sahitya Akademi Award - Indian award for social work and peace"
+   ],
+   "answer": 0,
+   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00131",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Sahitya Akademi Award - Indian award for social work and peace",
+    "Sahitya Akademi Award - Literary award for Indian languages",
+    "Sahitya Akademi Award - Highest peacetime gallantry award of India",
+    "Sahitya Akademi Award - Highest sporting honour of India"
+   ],
+   "answer": 1,
+   "explanation": "Only Sahitya Akademi Award - Literary award for Indian languages is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00132",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Jnanpith Award - Indian literary award",
+    "Jnanpith Award - Alternative Nobel Prize",
+    "Jnanpith Award - Highest literary award of India",
+    "Jnanpith Award - Highest military decoration of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00133",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Jnanpith Award - Third highest peacetime gallantry award of India",
+    "Jnanpith Award - Outstanding performance in Indian sports",
+    "Jnanpith Award - Highest literary award of India",
+    "Jnanpith Award - Indian award in agricultural science"
+   ],
+   "answer": 2,
+   "explanation": "Only Jnanpith Award - Highest literary award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00134",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Param Vir Chakra - Award for progress in spiritual matters",
+    "Param Vir Chakra - Highest military decoration of India",
+    "Param Vir Chakra - Awards for Indian cinema",
+    "Param Vir Chakra - Award for brave children in India"
+   ],
+   "answer": 1,
+   "explanation": "Only Param Vir Chakra - Highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00135",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Param Vir Chakra - Third highest military decoration of India",
+    "Param Vir Chakra - Third highest civilian award of India",
+    "Param Vir Chakra - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Param Vir Chakra - Highest military decoration of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Param Vir Chakra - Highest military decoration of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00136",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Borlaug Award - Indian award in science and technology",
+    "Borlaug Award - British award for fiction",
+    "Borlaug Award - Indian award in agricultural science",
+    "Borlaug Award - Outstanding performance in Indian sports"
+   ],
+   "answer": 2,
+   "explanation": "Only Borlaug Award - Indian award in agricultural science is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00137",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Borlaug Award - Indian award in agricultural science",
+    "Borlaug Award - UNESCO award for popularisation of science",
+    "Borlaug Award - Outstanding performance in Indian sports",
+    "Borlaug Award - Awards for Indian cinema"
+   ],
+   "answer": 0,
+   "explanation": "Only Borlaug Award - Indian award in agricultural science is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00138",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Sangeet Natak Akademi Award - Outstanding performance in Indian sports",
+    "Sangeet Natak Akademi Award - Highest civilian award of India",
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Sangeet Natak Akademi Award - Second highest peacetime gallantry award of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00139",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Sangeet Natak Akademi Award - Indian award for social work and peace",
+    "Sangeet Natak Akademi Award - Coaching excellence in Indian sports",
+    "Sangeet Natak Akademi Award - Award for brave children in India"
+   ],
+   "answer": 0,
+   "explanation": "Only Sangeet Natak Akademi Award - Performing arts award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00140",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Kalinga Prize - American award for music",
+    "Kalinga Prize - UNESCO award for popularisation of science",
+    "Kalinga Prize - American award for films",
+    "Kalinga Prize - Indian award for social work and peace"
+   ],
+   "answer": 1,
+   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00141",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Kalinga Prize - Second highest peacetime gallantry award of India",
+    "Kalinga Prize - Highest peacetime gallantry award of India",
+    "Kalinga Prize - UNESCO award for popularisation of science",
+    "Kalinga Prize - British award for fiction"
+   ],
+   "answer": 2,
+   "explanation": "Only Kalinga Prize - UNESCO award for popularisation of science is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00142",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Gandhi Peace Prize - Highest sporting honour of India",
+    "Gandhi Peace Prize - Indian award in science and technology",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Gandhi Peace Prize - Award for brave children in India"
+   ],
+   "answer": 2,
+   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00143",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Gandhi Peace Prize - Third highest civilian award of India",
+    "Gandhi Peace Prize - Outstanding performance in Indian sports",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Gandhi Peace Prize - Third highest peacetime gallantry award of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Gandhi Peace Prize - Indian award for social work and peace is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00144",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Academy Award (Oscar) - American award for music",
+    "Academy Award (Oscar) - Indian award in agricultural science",
+    "Academy Award (Oscar) - American award for films",
+    "Academy Award (Oscar) - Awards for Indian cinema"
+   ],
+   "answer": 2,
+   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00145",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Academy Award (Oscar) - Highest sporting honour of India",
+    "Academy Award (Oscar) - Highest military decoration of India",
+    "Academy Award (Oscar) - American award for films",
+    "Academy Award (Oscar) - Outstanding performance in Indian sports"
+   ],
+   "answer": 2,
+   "explanation": "Only Academy Award (Oscar) - American award for films is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00146",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Nobel Prize - Highest peacetime gallantry award of India",
+    "Nobel Prize - British award for fiction",
+    "Nobel Prize - Second highest military decoration of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00147",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Nobel Prize - Coaching excellence in Indian sports",
+    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Nobel Prize - Fourth highest civilian award of India",
+    "Nobel Prize - Indian literary award"
+   ],
+   "answer": 1,
+   "explanation": "Only Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00148",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India",
+    "Major Dhyan Chand Khel Ratna Award - Awards for Indian cinema",
+    "Major Dhyan Chand Khel Ratna Award - Literary award for Indian languages",
+    "Major Dhyan Chand Khel Ratna Award - Highest civilian award of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00149",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Major Dhyan Chand Khel Ratna Award - Highest peacetime gallantry award of India",
+    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India",
+    "Major Dhyan Chand Khel Ratna Award - Third highest military decoration of India",
+    "Major Dhyan Chand Khel Ratna Award - Award for progress in spiritual matters"
+   ],
+   "answer": 1,
+   "explanation": "Only Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00150",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Padma Vibhushan - Indian literary award",
+    "Padma Vibhushan - Alternative Nobel Prize",
+    "Padma Vibhushan - Second highest civilian award of India",
+    "Padma Vibhushan - Performing arts award of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00151",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Padma Vibhushan - Indian award in science and technology",
+    "Padma Vibhushan - Coaching excellence in Indian sports",
+    "Padma Vibhushan - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Padma Vibhushan - Second highest civilian award of India"
+   ],
+   "answer": 3,
+   "explanation": "Only Padma Vibhushan - Second highest civilian award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00152",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Shaurya Chakra - Second highest peacetime gallantry award of India",
+    "Shaurya Chakra - Third highest peacetime gallantry award of India",
+    "Shaurya Chakra - Third highest civilian award of India",
+    "Shaurya Chakra - Highest peacetime gallantry award of India"
+   ],
+   "answer": 1,
+   "explanation": "Only Shaurya Chakra - Third highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00153",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Shaurya Chakra - Indian literary award",
+    "Shaurya Chakra - Indian award for social work and peace",
+    "Shaurya Chakra - Third highest peacetime gallantry award of India",
+    "Shaurya Chakra - Second highest military decoration of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Shaurya Chakra - Third highest peacetime gallantry award of India is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00154",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Vyas Samman - Indian award for social work and peace",
+    "Vyas Samman - Performing arts award of India",
+    "Vyas Samman - Indian literary award",
+    "Vyas Samman - Second highest military decoration of India"
+   ],
+   "answer": 2,
+   "explanation": "Only Vyas Samman - Indian literary award is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00155",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Vyas Samman - Asian award for public service",
+    "Vyas Samman - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Vyas Samman - Highest peacetime gallantry award of India",
+    "Vyas Samman - Indian literary award"
+   ],
+   "answer": 3,
+   "explanation": "Only Vyas Samman - Indian literary award is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00156",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Dada Saheb Phalke Award - Highest award in Indian cinema",
+    "Dada Saheb Phalke Award - Third highest civilian award of India",
+    "Dada Saheb Phalke Award - American award for music",
+    "Dada Saheb Phalke Award - Performing arts award of India"
+   ],
+   "answer": 0,
+   "explanation": "Only Dada Saheb Phalke Award - Highest award in Indian cinema is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00157",
+   "question": "Which of the following pairs of award and field is correctly matched?",
+   "options": [
+    "Dada Saheb Phalke Award - Lifetime achievement in Indian sports",
+    "Dada Saheb Phalke Award - Highest award in Indian cinema",
+    "Dada Saheb Phalke Award - Indian award for social work and peace",
+    "Dada Saheb Phalke Award - Indian literary award"
+   ],
+   "answer": 1,
+   "explanation": "Only Dada Saheb Phalke Award - Highest award in Indian cinema is correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "awards-honours-00158",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
     "Pulitzer Prize - American award for journalism and letters",
-    "Pulitzer Prize - Alternative Nobel Prize",
-    "Pulitzer Prize - Indian award in science and technology",
-    "Pulitzer Prize - Highest award in Indian cinema"
+    "Pulitzer Prize - Coaching excellence in Indian sports",
+    "Pulitzer Prize - British award for fiction",
+    "Pulitzer Prize - Highest military decoration of India"
    ],
    "answer": 0,
    "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
@@ -2389,9 +2389,9 @@
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
     "Pulitzer Prize - American award for journalism and letters",
-    "Pulitzer Prize - Indian literary award",
-    "Pulitzer Prize - Third highest civilian award of India",
-    "Pulitzer Prize - Highest peacetime gallantry award of India"
+    "Pulitzer Prize - Third highest military decoration of India",
+    "Pulitzer Prize - Award for progress in spiritual matters",
+    "Pulitzer Prize - Highest military decoration of India"
    ],
    "answer": 0,
    "explanation": "Only Pulitzer Prize - American award for journalism and letters is correctly matched.",
@@ -2403,13 +2403,13 @@
    "id": "awards-honours-00160",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dada Saheb Phalke Award - Highest award in Indian cinema",
-    "Dada Saheb Phalke Award - Highest sporting honour of India",
-    "Dada Saheb Phalke Award - Alternative Nobel Prize",
-    "Dada Saheb Phalke Award - Award for brave children in India"
+    "Bharat Ratna - Indian award for research",
+    "Bharat Ratna - American award for films",
+    "Bharat Ratna - Outstanding performance in Indian sports",
+    "Bharat Ratna - Highest civilian award of India"
    ],
-   "answer": 0,
-   "explanation": "Only Dada Saheb Phalke Award - Highest award in Indian cinema is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2418,13 +2418,13 @@
    "id": "awards-honours-00161",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dada Saheb Phalke Award - Award for brave children in India",
-    "Dada Saheb Phalke Award - Performing arts award of India",
-    "Dada Saheb Phalke Award - Highest peacetime gallantry award of India",
-    "Dada Saheb Phalke Award - Highest award in Indian cinema"
+    "Bharat Ratna - Coaching excellence in Indian sports",
+    "Bharat Ratna - Lifetime achievement in Indian sports",
+    "Bharat Ratna - Highest civilian award of India",
+    "Bharat Ratna - Second highest civilian award of India"
    ],
-   "answer": 3,
-   "explanation": "Only Dada Saheb Phalke Award - Highest award in Indian cinema is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Bharat Ratna - Highest civilian award of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2433,13 +2433,13 @@
    "id": "awards-honours-00162",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dronacharya Award - Second highest civilian award of India",
-    "Dronacharya Award - American award for journalism and letters",
-    "Dronacharya Award - American award for music",
-    "Dronacharya Award - Coaching excellence in Indian sports"
+    "Dhyan Chand Award - Highest military decoration of India",
+    "Dhyan Chand Award - American award for music",
+    "Dhyan Chand Award - Coaching excellence in Indian sports",
+    "Dhyan Chand Award - Lifetime achievement in Indian sports"
    ],
    "answer": 3,
-   "explanation": "Only Dronacharya Award - Coaching excellence in Indian sports is correctly matched.",
+   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2448,13 +2448,13 @@
    "id": "awards-honours-00163",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "Dronacharya Award - Indian award for social work and peace",
-    "Dronacharya Award - American award for journalism and letters",
-    "Dronacharya Award - Coaching excellence in Indian sports",
-    "Dronacharya Award - British award for fiction"
+    "Dhyan Chand Award - Fourth highest civilian award of India",
+    "Dhyan Chand Award - Lifetime achievement in Indian sports",
+    "Dhyan Chand Award - Awards for Indian cinema",
+    "Dhyan Chand Award - Second highest peacetime gallantry award of India"
    ],
-   "answer": 2,
-   "explanation": "Only Dronacharya Award - Coaching excellence in Indian sports is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Dhyan Chand Award - Lifetime achievement in Indian sports is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2463,13 +2463,13 @@
    "id": "awards-honours-00164",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "National Film Award - American award for music",
-    "National Film Award - Second highest peacetime gallantry award of India",
-    "National Film Award - Awards for Indian cinema",
-    "National Film Award - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
+    "Maha Vir Chakra - Alternative Nobel Prize",
+    "Maha Vir Chakra - American award for journalism and letters",
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Maha Vir Chakra - Indian award in science and technology"
    ],
    "answer": 2,
-   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
+   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2478,13 +2478,13 @@
    "id": "awards-honours-00165",
    "question": "Which of the following pairs of award and field is correctly matched?",
    "options": [
-    "National Film Award - Highest peacetime gallantry award of India",
-    "National Film Award - Third highest civilian award of India",
-    "National Film Award - Second highest peacetime gallantry award of India",
-    "National Film Award - Awards for Indian cinema"
+    "Maha Vir Chakra - British award for fiction",
+    "Maha Vir Chakra - Third highest civilian award of India",
+    "Maha Vir Chakra - Indian award for peace, disarmament and development",
+    "Maha Vir Chakra - Second highest military decoration of India"
    ],
    "answer": 3,
-   "explanation": "Only National Film Award - Awards for Indian cinema is correctly matched.",
+   "explanation": "Only Maha Vir Chakra - Second highest military decoration of India is correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2493,13 +2493,13 @@
    "id": "awards-honours-00166",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Ramon Magsaysay Award - Asian award for public service",
-    "Maha Vir Chakra - Performing arts award of India",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Sahitya Akademi Award - Literary award for Indian languages"
+    "Borlaug Award - Indian award in agricultural science",
+    "Saraswati Samman - Indian literary award",
+    "Major Dhyan Chand Khel Ratna Award - American award for music",
+    "Booker Prize - British award for fiction"
    ],
-   "answer": 1,
-   "explanation": "The pair Maha Vir Chakra - Performing arts award of India is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Major Dhyan Chand Khel Ratna Award - American award for music is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2508,13 +2508,13 @@
    "id": "awards-honours-00167",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Bharat Ratna - Highest civilian award of India",
-    "Vyas Samman - Indian literary award",
-    "Borlaug Award - Third highest civilian award of India",
-    "Booker Prize - British award for fiction"
+    "Grammy Award - American award for music",
+    "Kirti Chakra - Second highest peacetime gallantry award of India",
+    "Vyas Samman - Fourth highest civilian award of India",
+    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
    ],
    "answer": 2,
-   "explanation": "The pair Borlaug Award - Third highest civilian award of India is not correctly matched.",
+   "explanation": "The pair Vyas Samman - Fourth highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2523,13 +2523,13 @@
    "id": "awards-honours-00168",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Dada Saheb Phalke Award - Second highest civilian award of India",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Kalinga Prize - UNESCO award for popularisation of science",
-    "Grammy Award - American award for music"
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Kirti Chakra - Second highest peacetime gallantry award of India",
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Vir Chakra - Highest peacetime gallantry award of India"
    ],
-   "answer": 0,
-   "explanation": "The pair Dada Saheb Phalke Award - Second highest civilian award of India is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Vir Chakra - Highest peacetime gallantry award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2538,13 +2538,13 @@
    "id": "awards-honours-00169",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Dronacharya Award - Indian literary award",
-    "Bharat Ratna - Highest civilian award of India",
-    "Padma Shri - Fourth highest civilian award of India",
-    "Booker Prize - British award for fiction"
+    "Templeton Prize - Highest sporting honour of India",
+    "Padma Bhushan - Third highest civilian award of India",
+    "Param Vir Chakra - Highest military decoration of India",
+    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India"
    ],
    "answer": 0,
-   "explanation": "The pair Dronacharya Award - Indian literary award is not correctly matched.",
+   "explanation": "The pair Templeton Prize - Highest sporting honour of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2553,13 +2553,13 @@
    "id": "awards-honours-00170",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Kirti Chakra - Second highest peacetime gallantry award of India",
-    "Sangeet Natak Akademi Award - Indian literary award",
-    "Infosys Prize - Indian award for research"
+    "Padma Bhushan - Third highest civilian award of India",
+    "Vir Chakra - Third highest military decoration of India",
+    "Ashoka Chakra - Highest peacetime gallantry award of India",
+    "Gandhi Peace Prize - Second highest civilian award of India"
    ],
-   "answer": 2,
-   "explanation": "The pair Sangeet Natak Akademi Award - Indian literary award is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Gandhi Peace Prize - Second highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2568,13 +2568,13 @@
    "id": "awards-honours-00171",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Padma Bhushan - Third highest civilian award of India",
-    "Jnanpith Award - Indian literary award",
-    "National Bravery Award - Award for brave children in India",
-    "Gandhi Peace Prize - Indian award for social work and peace"
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Grammy Award - Highest literary award of India",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Ramon Magsaysay Award - Asian award for public service"
    ],
    "answer": 1,
-   "explanation": "The pair Jnanpith Award - Indian literary award is not correctly matched.",
+   "explanation": "The pair Grammy Award - Highest literary award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2583,13 +2583,13 @@
    "id": "awards-honours-00172",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Bharat Ratna - Highest civilian award of India",
-    "Gandhi Peace Prize - Lifetime achievement in Indian sports",
-    "Padma Shri - Fourth highest civilian award of India",
-    "Shaurya Chakra - Third highest peacetime gallantry award of India"
+    "Ramon Magsaysay Award - Asian award for public service",
+    "Sahitya Akademi Award - Highest civilian award of India",
+    "Vyas Samman - Indian literary award",
+    "Booker Prize - British award for fiction"
    ],
    "answer": 1,
-   "explanation": "The pair Gandhi Peace Prize - Lifetime achievement in Indian sports is not correctly matched.",
+   "explanation": "The pair Sahitya Akademi Award - Highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2598,13 +2598,13 @@
    "id": "awards-honours-00173",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Shaurya Chakra - Indian literary award",
-    "Academy Award (Oscar) - American award for films",
-    "Templeton Prize - Award for progress in spiritual matters",
-    "Padma Vibhushan - Second highest civilian award of India"
+    "Kalinga Prize - UNESCO award for popularisation of science",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Sahitya Akademi Award - Literary award for Indian languages",
+    "Shanti Swarup Bhatnagar Prize - Highest literary award of India"
    ],
-   "answer": 0,
-   "explanation": "The pair Shaurya Chakra - Indian literary award is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Shanti Swarup Bhatnagar Prize - Highest literary award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2613,13 +2613,13 @@
    "id": "awards-honours-00174",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Booker Prize - Indian award for research",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Padma Vibhushan - Second highest military decoration of India",
     "Padma Shri - Fourth highest civilian award of India",
-    "Vir Chakra - Third highest military decoration of India"
+    "Bharat Ratna - Highest civilian award of India",
+    "Ashoka Chakra - Highest peacetime gallantry award of India"
    ],
    "answer": 0,
-   "explanation": "The pair Booker Prize - Indian award for research is not correctly matched.",
+   "explanation": "The pair Padma Vibhushan - Second highest military decoration of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2628,13 +2628,13 @@
    "id": "awards-honours-00175",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Maha Vir Chakra - Second highest military decoration of India",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Shaurya Chakra - Third highest peacetime gallantry award of India",
-    "Param Vir Chakra - American award for films"
+    "Shaurya Chakra - Indian award in science and technology",
+    "Jnanpith Award - Highest literary award of India",
+    "Vyas Samman - Indian literary award",
+    "Infosys Prize - Indian award for research"
    ],
-   "answer": 3,
-   "explanation": "The pair Param Vir Chakra - American award for films is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Shaurya Chakra - Indian award in science and technology is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2643,13 +2643,13 @@
    "id": "awards-honours-00176",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Kirti Chakra - Second highest peacetime gallantry award of India",
-    "Vir Chakra - Indian literary award",
-    "National Film Award - Awards for Indian cinema",
-    "National Bravery Award - Award for brave children in India"
+    "Dhyan Chand Award - Indian award for social work and peace",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Shaurya Chakra - Third highest peacetime gallantry award of India",
+    "Sangeet Natak Akademi Award - Performing arts award of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Vir Chakra - Indian literary award is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Dhyan Chand Award - Indian award for social work and peace is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2658,13 +2658,13 @@
    "id": "awards-honours-00177",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
+    "Pulitzer Prize - American award for journalism and letters",
+    "Gandhi Peace Prize - Indian award for social work and peace",
     "Vyas Samman - Indian literary award",
-    "Templeton Prize - Award for progress in spiritual matters",
-    "Nobel Prize - Highest award in Indian cinema",
-    "Dhyan Chand Award - Lifetime achievement in Indian sports"
+    "Bharat Ratna - Alternative Nobel Prize"
    ],
-   "answer": 2,
-   "explanation": "The pair Nobel Prize - Highest award in Indian cinema is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Bharat Ratna - Alternative Nobel Prize is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2673,13 +2673,13 @@
    "id": "awards-honours-00178",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Indira Gandhi Prize - Alternative Nobel Prize",
-    "Maha Vir Chakra - Second highest military decoration of India",
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology"
+    "Sahitya Akademi Award - Literary award for Indian languages",
+    "Padma Shri - Lifetime achievement in Indian sports",
+    "Vyas Samman - Indian literary award",
+    "Right Livelihood Award - Alternative Nobel Prize"
    ],
    "answer": 1,
-   "explanation": "The pair Indira Gandhi Prize - Alternative Nobel Prize is not correctly matched.",
+   "explanation": "The pair Padma Shri - Lifetime achievement in Indian sports is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2688,13 +2688,13 @@
    "id": "awards-honours-00179",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Padma Vibhushan - Highest award in Indian cinema",
-    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Padma Bhushan - Third highest civilian award of India"
+    "Shaurya Chakra - Third highest peacetime gallantry award of India",
+    "Infosys Prize - Indian award for research",
+    "National Bravery Award - Highest sporting honour of India",
+    "Bharat Ratna - Highest civilian award of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Padma Vibhushan - Highest award in Indian cinema is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair National Bravery Award - Highest sporting honour of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2703,13 +2703,13 @@
    "id": "awards-honours-00180",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Param Vir Chakra - Highest military decoration of India",
-    "Ramon Magsaysay Award - Second highest military decoration of India",
-    "Padma Bhushan - Third highest civilian award of India",
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology"
+    "Arjuna Award - Indian award in science and technology",
+    "Padma Shri - Fourth highest civilian award of India",
+    "Academy Award (Oscar) - American award for films",
+    "National Bravery Award - Award for brave children in India"
    ],
-   "answer": 1,
-   "explanation": "The pair Ramon Magsaysay Award - Second highest military decoration of India is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Arjuna Award - Indian award in science and technology is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2718,13 +2718,13 @@
    "id": "awards-honours-00181",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Sahitya Akademi Award - Literary award for Indian languages",
-    "Booker Prize - British award for fiction",
-    "Pulitzer Prize - American award for journalism and letters",
-    "Templeton Prize - Alternative Nobel Prize"
+    "Kalinga Prize - UNESCO award for popularisation of science",
+    "Ramon Magsaysay Award - Asian award for public service",
+    "Infosys Prize - Third highest civilian award of India",
+    "Vyas Samman - Indian literary award"
    ],
-   "answer": 3,
-   "explanation": "The pair Templeton Prize - Alternative Nobel Prize is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Infosys Prize - Third highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2733,13 +2733,13 @@
    "id": "awards-honours-00182",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Jnanpith Award - Highest literary award of India",
-    "Shaurya Chakra - Third highest peacetime gallantry award of India",
-    "Pulitzer Prize - Second highest peacetime gallantry award of India",
-    "Arjuna Award - Outstanding performance in Indian sports"
+    "Saraswati Samman - Indian literary award",
+    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Maha Vir Chakra - Awards for Indian cinema",
+    "Dada Saheb Phalke Award - Highest award in Indian cinema"
    ],
    "answer": 2,
-   "explanation": "The pair Pulitzer Prize - Second highest peacetime gallantry award of India is not correctly matched.",
+   "explanation": "The pair Maha Vir Chakra - Awards for Indian cinema is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2748,13 +2748,13 @@
    "id": "awards-honours-00183",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Vir Chakra - Third highest military decoration of India",
-    "Padma Shri - Fourth highest civilian award of India",
-    "Bharat Ratna - Awards for Indian cinema",
-    "Dronacharya Award - Coaching excellence in Indian sports"
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Indira Gandhi Prize - Second highest civilian award of India",
+    "Dada Saheb Phalke Award - Highest award in Indian cinema",
+    "Right Livelihood Award - Alternative Nobel Prize"
    ],
-   "answer": 2,
-   "explanation": "The pair Bharat Ratna - Awards for Indian cinema is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Indira Gandhi Prize - Second highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2763,13 +2763,13 @@
    "id": "awards-honours-00184",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Infosys Prize - Indian award for research",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Kirti Chakra - American award for journalism and letters",
-    "Maha Vir Chakra - Second highest military decoration of India"
+    "Arjuna Award - Outstanding performance in Indian sports",
+    "Ramon Magsaysay Award - Asian award for public service",
+    "Dronacharya Award - Literary award for Indian languages",
+    "Dada Saheb Phalke Award - Highest award in Indian cinema"
    ],
    "answer": 2,
-   "explanation": "The pair Kirti Chakra - American award for journalism and letters is not correctly matched.",
+   "explanation": "The pair Dronacharya Award - Literary award for Indian languages is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2778,13 +2778,13 @@
    "id": "awards-honours-00185",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Padma Vibhushan - Second highest civilian award of India",
-    "Grammy Award - Performing arts award of India",
-    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Kalinga Prize - UNESCO award for popularisation of science"
+    "Vir Chakra - Third highest military decoration of India",
+    "Maha Vir Chakra - Second highest military decoration of India",
+    "Nobel Prize - Awards for Indian cinema",
+    "Bharat Ratna - Highest civilian award of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Grammy Award - Performing arts award of India is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Nobel Prize - Awards for Indian cinema is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2793,13 +2793,13 @@
    "id": "awards-honours-00186",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Saraswati Samman - Indian literary award",
-    "Kalinga Prize - UNESCO award for popularisation of science",
-    "National Film Award - Awards for Indian cinema",
-    "Vyas Samman - Second highest peacetime gallantry award of India"
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Right Livelihood Award - Alternative Nobel Prize",
+    "Ramon Magsaysay Award - Asian award for public service",
+    "Academy Award (Oscar) - Fourth highest civilian award of India"
    ],
    "answer": 3,
-   "explanation": "The pair Vyas Samman - Second highest peacetime gallantry award of India is not correctly matched.",
+   "explanation": "The pair Academy Award (Oscar) - Fourth highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2808,13 +2808,13 @@
    "id": "awards-honours-00187",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Borlaug Award - Indian award in agricultural science",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Infosys Prize - Indian award for research",
-    "Major Dhyan Chand Khel Ratna Award - Literary award for Indian languages"
+    "Kirti Chakra - Second highest peacetime gallantry award of India",
+    "Padma Bhushan - Third highest civilian award of India",
+    "Param Vir Chakra - Second highest civilian award of India",
+    "Vyas Samman - Indian literary award"
    ],
-   "answer": 3,
-   "explanation": "The pair Major Dhyan Chand Khel Ratna Award - Literary award for Indian languages is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Param Vir Chakra - Second highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2823,13 +2823,13 @@
    "id": "awards-honours-00188",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Borlaug Award - Indian award in agricultural science",
-    "Infosys Prize - American award for music",
-    "Vyas Samman - Indian literary award",
-    "Kalinga Prize - UNESCO award for popularisation of science"
+    "Dhyan Chand Award - Lifetime achievement in Indian sports",
+    "National Film Award - Awards for Indian cinema",
+    "Padma Bhushan - Second highest civilian award of India",
+    "Maha Vir Chakra - Second highest military decoration of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Infosys Prize - American award for music is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Padma Bhushan - Second highest civilian award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2838,13 +2838,13 @@
    "id": "awards-honours-00189",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Grammy Award - American award for music",
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Shanti Swarup Bhatnagar Prize - Third highest peacetime gallantry award of India",
-    "Padma Shri - Fourth highest civilian award of India"
+    "Padma Bhushan - Third highest civilian award of India",
+    "Right Livelihood Award - Alternative Nobel Prize",
+    "Pulitzer Prize - American award for journalism and letters",
+    "Jnanpith Award - Asian award for public service"
    ],
-   "answer": 2,
-   "explanation": "The pair Shanti Swarup Bhatnagar Prize - Third highest peacetime gallantry award of India is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Jnanpith Award - Asian award for public service is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2854,12 +2854,12 @@
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
     "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
-    "Right Livelihood Award - Indian award for peace, disarmament and development",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India"
+    "Dada Saheb Phalke Award - Second highest peacetime gallantry award of India",
+    "Indira Gandhi Prize - Indian award for peace, disarmament and development",
+    "Shaurya Chakra - Third highest peacetime gallantry award of India"
    ],
    "answer": 1,
-   "explanation": "The pair Right Livelihood Award - Indian award for peace, disarmament and development is not correctly matched.",
+   "explanation": "The pair Dada Saheb Phalke Award - Second highest peacetime gallantry award of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2868,13 +2868,13 @@
    "id": "awards-honours-00191",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
-    "Saraswati Samman - Coaching excellence in Indian sports",
-    "Infosys Prize - Indian award for research",
-    "Pulitzer Prize - American award for journalism and letters"
+    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India",
+    "Borlaug Award - Indian award in agricultural science",
+    "Kalinga Prize - UNESCO award for popularisation of science",
+    "National Film Award - Highest military decoration of India"
    ],
-   "answer": 1,
-   "explanation": "The pair Saraswati Samman - Coaching excellence in Indian sports is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair National Film Award - Highest military decoration of India is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -2883,19 +2883,94 @@
    "id": "awards-honours-00192",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Dhyan Chand Award - Indian literary award",
-    "Grammy Award - American award for music",
-    "Vir Chakra - Third highest military decoration of India",
-    "Right Livelihood Award - Alternative Nobel Prize"
+    "Borlaug Award - Indian award in agricultural science",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Infosys Prize - Indian award for research",
+    "Saraswati Samman - Lifetime achievement in Indian sports"
    ],
-   "answer": 0,
-   "explanation": "The pair Dhyan Chand Award - Indian literary award is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Saraswati Samman - Lifetime achievement in Indian sports is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "awards-honours-00193",
+   "question": "Which of the following pairs of award and field is NOT correctly matched?",
+   "options": [
+    "Borlaug Award - Indian award in agricultural science",
+    "Booker Prize - American award for music",
+    "Vyas Samman - Indian literary award",
+    "Kalinga Prize - UNESCO award for popularisation of science"
+   ],
+   "answer": 1,
+   "explanation": "The pair Booker Prize - American award for music is not correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00194",
+   "question": "Which of the following pairs of award and field is NOT correctly matched?",
+   "options": [
+    "Grammy Award - American award for music",
+    "Gandhi Peace Prize - Indian award for social work and peace",
+    "Sangeet Natak Akademi Award - Third highest peacetime gallantry award of India",
+    "Padma Shri - Fourth highest civilian award of India"
+   ],
+   "answer": 2,
+   "explanation": "The pair Sangeet Natak Akademi Award - Third highest peacetime gallantry award of India is not correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00195",
+   "question": "Which of the following pairs of award and field is NOT correctly matched?",
+   "options": [
+    "Nobel Prize - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics",
+    "Pulitzer Prize - Indian award for peace, disarmament and development",
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India"
+   ],
+   "answer": 1,
+   "explanation": "The pair Pulitzer Prize - Indian award for peace, disarmament and development is not correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00196",
+   "question": "Which of the following pairs of award and field is NOT correctly matched?",
+   "options": [
+    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
+    "Right Livelihood Award - Coaching excellence in Indian sports",
+    "Infosys Prize - Indian award for research",
+    "Pulitzer Prize - American award for journalism and letters"
+   ],
+   "answer": 1,
+   "explanation": "The pair Right Livelihood Award - Coaching excellence in Indian sports is not correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00197",
+   "question": "Which of the following pairs of award and field is NOT correctly matched?",
+   "options": [
+    "Borlaug Award - Indian literary award",
+    "Grammy Award - American award for music",
+    "Vir Chakra - Third highest military decoration of India",
+    "Right Livelihood Award - Alternative Nobel Prize"
+   ],
+   "answer": 0,
+   "explanation": "The pair Borlaug Award - Indian literary award is not correctly matched.",
+   "topic": "Awards and Honours",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "awards-honours-00198",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
     "Vir Chakra - Third highest military decoration of India",
@@ -2910,91 +2985,16 @@
    "source": "generated"
   },
   {
-   "id": "awards-honours-00194",
+   "id": "awards-honours-00199",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
     "National Film Award - Awards for Indian cinema",
     "Grammy Award - American award for music",
     "Kalinga Prize - UNESCO award for popularisation of science",
-    "Padma Shri - Indian award for social work and peace"
+    "Ashoka Chakra - Indian award for social work and peace"
    ],
    "answer": 3,
-   "explanation": "The pair Padma Shri - Indian award for social work and peace is not correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00195",
-   "question": "Which of the following pairs of award and field is NOT correctly matched?",
-   "options": [
-    "Grammy Award - American award for music",
-    "Sangeet Natak Akademi Award - Performing arts award of India",
-    "Padma Shri - Fourth highest civilian award of India",
-    "Padma Bhushan - Award for progress in spiritual matters"
-   ],
-   "answer": 3,
-   "explanation": "The pair Padma Bhushan - Award for progress in spiritual matters is not correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00196",
-   "question": "Which of the following pairs of award and field is NOT correctly matched?",
-   "options": [
-    "Templeton Prize - Award for progress in spiritual matters",
-    "National Bravery Award - Award for brave children in India",
-    "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
-    "National Film Award - American award for music"
-   ],
-   "answer": 3,
-   "explanation": "The pair National Film Award - American award for music is not correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00197",
-   "question": "Which of the following pairs of award and field is NOT correctly matched?",
-   "options": [
-    "National Film Award - Awards for Indian cinema",
-    "National Bravery Award - Award for brave children in India",
-    "Bharat Ratna - Highest civilian award of India",
-    "Academy Award (Oscar) - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics"
-   ],
-   "answer": 3,
-   "explanation": "The pair Academy Award (Oscar) - International award for Physics, Chemistry, Medicine, Literature, Peace and Economics is not correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00198",
-   "question": "Which of the following pairs of award and field is NOT correctly matched?",
-   "options": [
-    "Arjuna Award - Asian award for public service",
-    "Vyas Samman - Indian literary award",
-    "Padma Bhushan - Third highest civilian award of India",
-    "Padma Shri - Fourth highest civilian award of India"
-   ],
-   "answer": 0,
-   "explanation": "The pair Arjuna Award - Asian award for public service is not correctly matched.",
-   "topic": "Awards and Honours",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "awards-honours-00199",
-   "question": "Which of the following pairs of award and field is NOT correctly matched?",
-   "options": [
-    "Templeton Prize - Award for progress in spiritual matters",
-    "Right Livelihood Award - Alternative Nobel Prize",
-    "Param Vir Chakra - Highest military decoration of India",
-    "Sahitya Akademi Award - Indian award for research"
-   ],
-   "answer": 3,
-   "explanation": "The pair Sahitya Akademi Award - Indian award for research is not correctly matched.",
+   "explanation": "The pair Ashoka Chakra - Indian award for social work and peace is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -3003,13 +3003,13 @@
    "id": "awards-honours-00200",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Gandhi Peace Prize - Indian award for social work and peace",
-    "Dada Saheb Phalke Award - Highest award in Indian cinema",
-    "Ashoka Chakra - Highest civilian award of India",
-    "Major Dhyan Chand Khel Ratna Award - Highest sporting honour of India"
+    "Grammy Award - American award for music",
+    "Sangeet Natak Akademi Award - Performing arts award of India",
+    "Padma Shri - Fourth highest civilian award of India",
+    "Kirti Chakra - Award for progress in spiritual matters"
    ],
-   "answer": 2,
-   "explanation": "The pair Ashoka Chakra - Highest civilian award of India is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Kirti Chakra - Award for progress in spiritual matters is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"
@@ -3018,13 +3018,13 @@
    "id": "awards-honours-00201",
    "question": "Which of the following pairs of award and field is NOT correctly matched?",
    "options": [
-    "Infosys Prize - Indian award for research",
+    "Templeton Prize - Award for progress in spiritual matters",
+    "National Bravery Award - Award for brave children in India",
     "Shanti Swarup Bhatnagar Prize - Indian award in science and technology",
-    "National Bravery Award - American award for films",
-    "Sahitya Akademi Award - Literary award for Indian languages"
+    "Ramon Magsaysay Award - American award for music"
    ],
-   "answer": 2,
-   "explanation": "The pair National Bravery Award - American award for films is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Ramon Magsaysay Award - American award for music is not correctly matched.",
    "topic": "Awards and Honours",
    "level": 3,
    "source": "generated"

@@ -477,3 +477,116 @@ test("top nav keeps clean 5-tab layout without Old Archive and footer shows vers
   assert.ok(footer.querySelectorAll(".footer-links a").length >= 5, "footer has quick navigation links");
 });
 
+test("qbank-loader reaches all multi-part shards and avoids infinite error recursion", (t) => {
+  const loaderScript = fs.readFileSync(path.join(__dirname, "../../assets/js/qbank-loader.js"), "utf8");
+  const dom = new JSDOM(
+    '<!DOCTYPE html><html><head></head><body><main id="app"></main><div id="load-bar"></div><div id="load-status"></div><button id="theme-toggle"></button><p id="bank-stats"></p></body></html>',
+    { url: "https://examsathi.test/#/practice/gk-misc", runScripts: "outside-only" }
+  );
+  t.after(() => dom.window.close());
+  const w = dom.window;
+  w.requestIdleCallback = undefined;
+  w.QBANK_MANIFEST = [
+    { slug: "gk-misc", name: "GK Misc (17 Parts)", count: 3000, parts: 3, partDir: "tools/categories/gk-misc", levelCounts: { 1: 1000, 2: 1000, 3: 1000 } }
+  ];
+  w.QBANK_CATEGORIES = {};
+  w.eval(loaderScript);
+
+  assert.equal(w.QBANK_LOADER.hasMoreParts("gk-misc"), true);
+  const appended = [];
+  const origAppend = w.document.head.appendChild.bind(w.document.head);
+  w.document.head.appendChild = (node) => {
+    appended.push(node.getAttribute("src"));
+    if (node.tagName === "SCRIPT") {
+      setTimeout(() => node.onload && node.onload(), 0);
+    }
+    return origAppend(node);
+  };
+
+  return new Promise((resolve, reject) => {
+    w.QBANK_LOADER.ensure(["gk-misc"], (err1) => {
+      try {
+        assert.equal(err1, null);
+        assert.equal(appended.length, 1);
+        assert.equal(w.QBANK_LOADER.hasMoreParts("gk-misc"), true);
+        w.QBANK_LOADER.ensure(["gk-misc"], (err2) => {
+          try {
+            assert.equal(err2, null);
+            assert.equal(appended.length, 2);
+            assert.notEqual(appended[0], appended[1], "loadAnother loads a fresh shard");
+            resolve();
+          } catch (e) { reject(e); }
+        }, { loadAnother: true });
+      } catch (e) { reject(e); }
+    });
+  });
+});
+
+test("app handles loader failures without recursion, clears exam answers, preserves focus and keeps one h1 per view", (t) => {
+  const dom = new JSDOM('<main id="app"></main><button id="theme-toggle"></button><p id="bank-stats"></p>', {
+    url: "https://examsathi.test/#/practice/physics", runScripts: "outside-only"
+  });
+  t.after(() => dom.window.close());
+  const w = dom.window;
+  const d = w.document;
+  w.localStorage.setItem("examsathi.target", "class-1");
+  w.QBANK_MANIFEST = [
+    { slug: "physics", name: "Physics", count: 10, levelCounts: { 1: 0, 2: 10, 3: 0 } },
+    { slug: "indian-history", name: "Indian History", count: 1, levelCounts: { 1: 1, 2: 0, 3: 0 } }
+  ];
+  w.QBANK_CATEGORIES = {
+    "indian-history": { slug: "indian-history", name: "Indian History", questions: [example] }
+  };
+  let ensureCalls = 0;
+  w.QBANK_LOADER = {
+    ensure(slugs, cb) {
+      ensureCalls++;
+      cb(new Error("Network error"));
+    }
+  };
+  w.eval(appScript);
+  w.dispatchEvent(new w.Event("qbank-ready"));
+
+  assert.equal(ensureCalls, 1, "does not recurse on loader failure");
+  assert.match(d.querySelector("#app").textContent, /Could not load Physics/);
+
+  // Empty level pool does not record a 0/0 attempt
+  w.QBANK_CATEGORIES.physics = { slug: "physics", name: "Physics", questions: [{ ...example, level: 3 }] };
+  w.location.hash = "#/practice/physics";
+  w.dispatchEvent(new w.Event("hashchange"));
+  assert.match(d.querySelector("#app").textContent, /No matching questions yet/);
+  assert.equal(w.localStorage.getItem("examsathi.progress.v1"), null);
+
+  // Enter on a focused button does not hijack button activation
+  w.location.hash = "#/practice/indian-history";
+  w.dispatchEvent(new w.Event("hashchange"));
+  d.querySelectorAll(".opt")[0].focus();
+  d.querySelectorAll(".opt")[0].dispatchEvent(new w.KeyboardEvent("keydown", { key: "Enter", bubbles: true }));
+  assert.equal(d.querySelector(".qtext").textContent, example.question);
+
+  // Exam clear response & initial active filter & single h1
+  const pad = (n) => String(n).padStart(2, "0");
+  const now = new Date();
+  const stamp = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
+  const wDaily = setup(t, "#/daily", [
+    { slug: "english", name: "English", questions: [{ ...example, id: "english-daily-" + stamp + "-01", source: "daily", dailyDate: stamp }] }
+  ]);
+  assert.equal(wDaily.document.querySelectorAll("h1").length, 1, "single h1 on daily challenge");
+  wDaily.document.querySelectorAll(".opt")[example.answer].click();
+  wDaily.document.querySelector("#next").click();
+  assert.equal(wDaily.document.querySelectorAll("h1").length, 1, "single h1 on daily summary");
+
+  const wExam = setup(t, "#/exam");
+  const dExam = wExam.document;
+  dExam.querySelector("#begin").click();
+  dExam.querySelectorAll(".opt")[0].click();
+  assert.equal(dExam.querySelector("#clear-ans").disabled, false);
+  dExam.querySelector("#clear-ans").click();
+  assert.equal(dExam.querySelector("#clear-ans").disabled, true);
+  assert.match(dExam.querySelector(".qhead").textContent, /0 answered/);
+  dExam.querySelector("#submit").click();
+  dExam.querySelector("#review").click();
+  assert.equal(dExam.querySelector('#review-filters [data-filter="all"]').classList.contains("is-active"), true);
+});
+
+

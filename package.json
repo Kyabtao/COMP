@@ -7,6 +7,7 @@
     "daily": "node tools/daily.js",
     "news": "node tools/news.js",
     "validate": "node tools/validate.js",
+    "validate:check": "node tools/validate.js --check",
     "workflows": "node tools/scripts/install-workflows.js",
     "test": "node --test tools/tests/*.test.js"
   },

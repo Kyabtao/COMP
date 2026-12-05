@@ -363,12 +363,12 @@
    "id": "sports-00024",
    "question": "How many players are there in a Cricket team?",
    "options": [
-    "2",
-    "15",
-    "4",
-    "11"
+    "11",
+    "7",
+    "1",
+    "6"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "A Cricket team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -378,12 +378,12 @@
    "id": "sports-00025",
    "question": "FIH Hockey World Cup is associated with which sport?",
    "options": [
-    "Football",
-    "Hockey",
-    "Multi-sport",
-    "Cricket"
+    "Tennis",
+    "Cricket",
+    "Badminton",
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "FIH Hockey World Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -393,12 +393,12 @@
    "id": "sports-00026",
    "question": "How many players are there in a Polo team?",
    "options": [
-    "4",
-    "6",
+    "2",
     "8",
+    "4",
     "7"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A Polo team has 4 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -408,9 +408,9 @@
    "id": "sports-00027",
    "question": "Davis Cup is associated with which sport?",
    "options": [
-    "Badminton",
     "Cricket",
     "Football",
+    "Hockey",
     "Tennis"
    ],
    "answer": 3,
@@ -423,9 +423,9 @@
    "id": "sports-00028",
    "question": "How many players are there in a Table tennis (singles) team?",
    "options": [
-    "7",
-    "15",
     "2",
+    "7",
+    "11",
     "1"
    ],
    "answer": 3,
@@ -439,9 +439,9 @@
    "question": "Deodhar Trophy is associated with which sport?",
    "options": [
     "Football",
-    "Table Tennis",
+    "Badminton",
     "Cricket",
-    "Tennis"
+    "Hockey"
    ],
    "answer": 2,
    "explanation": "Deodhar Trophy is associated with Cricket.",
@@ -453,12 +453,12 @@
    "id": "sports-00030",
    "question": "How many players are there in a Ice hockey team?",
    "options": [
-    "7",
-    "2",
     "6",
-    "5"
+    "4",
+    "11",
+    "7"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A Ice hockey team has 6 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -468,10 +468,10 @@
    "id": "sports-00031",
    "question": "Santosh Trophy is associated with which sport?",
    "options": [
-    "Badminton",
-    "Football",
     "Cricket",
-    "Tennis"
+    "Football",
+    "Hockey",
+    "Badminton"
    ],
    "answer": 1,
    "explanation": "Santosh Trophy is associated with Football.",
@@ -483,12 +483,12 @@
    "id": "sports-00032",
    "question": "How many players are there in a Rugby union team?",
    "options": [
+    "9",
     "15",
-    "7",
-    "5",
-    "6"
+    "6",
+    "11"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A Rugby union team has 15 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -498,12 +498,12 @@
    "id": "sports-00033",
    "question": "World Cup (Cricket) is associated with which sport?",
    "options": [
+    "Cricket",
     "Tennis",
-    "Football",
-    "Hockey",
-    "Cricket"
+    "Table Tennis",
+    "Badminton"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "World Cup (Cricket) is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -513,10 +513,10 @@
    "id": "sports-00034",
    "question": "How many players are there in a Kho Kho team?",
    "options": [
+    "4",
     "2",
-    "8",
     "9",
-    "6"
+    "5"
    ],
    "answer": 2,
    "explanation": "A Kho Kho team has 9 players.",
@@ -528,12 +528,12 @@
    "id": "sports-00035",
    "question": "Champions Trophy (Cricket) is associated with which sport?",
    "options": [
-    "Badminton",
     "Multi-sport",
-    "Cricket",
-    "Football"
+    "Tennis",
+    "Football",
+    "Cricket"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -543,12 +543,12 @@
    "id": "sports-00036",
    "question": "How many players are there in a Throwball team?",
    "options": [
-    "5",
-    "6",
-    "7",
-    "11"
+    "15",
+    "9",
+    "11",
+    "7"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A Throwball team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -559,11 +559,11 @@
    "question": "Irani Cup is associated with which sport?",
    "options": [
     "Football",
-    "Multi-sport",
     "Cricket",
-    "Tennis"
+    "Tennis",
+    "Hockey"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Irani Cup is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -573,12 +573,12 @@
    "id": "sports-00038",
    "question": "How many players are there in a Badminton (doubles) team?",
    "options": [
-    "9",
     "2",
+    "11",
     "6",
     "7"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "A Badminton (doubles) team has 2 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -588,12 +588,12 @@
    "id": "sports-00039",
    "question": "Syed Mushtaq Ali Trophy is associated with which sport?",
    "options": [
+    "Cricket",
     "Hockey",
-    "Tennis",
-    "Badminton",
-    "Cricket"
+    "Football",
+    "Badminton"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Syed Mushtaq Ali Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -603,12 +603,12 @@
    "id": "sports-00040",
    "question": "How many players are there in a Hockey team?",
    "options": [
-    "6",
+    "4",
+    "7",
     "15",
-    "11",
-    "7"
+    "11"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A Hockey team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -619,11 +619,11 @@
    "question": "The Ashes is associated with which sport?",
    "options": [
     "Football",
-    "Badminton",
-    "Cricket",
-    "Hockey"
+    "Table Tennis",
+    "Tennis",
+    "Cricket"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The Ashes is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -633,12 +633,12 @@
    "id": "sports-00042",
    "question": "How many players are there in a Volleyball team?",
    "options": [
-    "11",
+    "15",
     "7",
-    "6",
-    "8"
+    "1",
+    "6"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A Volleyball team has 6 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -648,12 +648,12 @@
    "id": "sports-00043",
    "question": "Asia Cup is associated with which sport?",
    "options": [
-    "Cricket",
+    "Hockey",
+    "Football",
     "Badminton",
-    "Tennis",
-    "Hockey"
+    "Cricket"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Asia Cup is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -663,12 +663,12 @@
    "id": "sports-00044",
    "question": "How many players are there in a Water polo team?",
    "options": [
-    "7",
-    "11",
     "9",
-    "1"
+    "7",
+    "2",
+    "6"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A Water polo team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -678,12 +678,12 @@
    "id": "sports-00045",
    "question": "Subroto Cup is associated with which sport?",
    "options": [
-    "Badminton",
-    "Multi-sport",
     "Football",
-    "Tennis"
+    "Tennis",
+    "Table Tennis",
+    "Hockey"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Subroto Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -693,12 +693,12 @@
    "id": "sports-00046",
    "question": "How many players are there in a Baseball team?",
    "options": [
+    "2",
     "7",
-    "9",
     "11",
-    "6"
+    "9"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A Baseball team has 9 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -708,12 +708,12 @@
    "id": "sports-00047",
    "question": "Copa America is associated with which sport?",
    "options": [
-    "Football",
-    "Hockey",
+    "Multi-sport",
+    "Tennis",
     "Cricket",
-    "Badminton"
+    "Football"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Copa America is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -723,12 +723,12 @@
    "id": "sports-00048",
    "question": "How many players are there in a Football team?",
    "options": [
+    "9",
     "11",
     "7",
-    "2",
-    "4"
+    "8"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A Football team has 11 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -738,12 +738,12 @@
    "id": "sports-00049",
    "question": "Ranji Trophy is associated with which sport?",
    "options": [
-    "Tennis",
-    "Football",
     "Cricket",
-    "Table Tennis"
+    "Table Tennis",
+    "Football",
+    "Badminton"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Ranji Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -754,7 +754,7 @@
    "question": "How many players are there in a Basketball team?",
    "options": [
     "11",
-    "6",
+    "2",
     "5",
     "7"
    ],
@@ -768,12 +768,12 @@
    "id": "sports-00051",
    "question": "Rovers Cup is associated with which sport?",
    "options": [
+    "Hockey",
     "Football",
     "Cricket",
-    "Multi-sport",
-    "Badminton"
+    "Golf"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rovers Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -783,12 +783,12 @@
    "id": "sports-00052",
    "question": "How many players are there in a Korfball team?",
    "options": [
-    "11",
     "7",
-    "8",
-    "2"
+    "2",
+    "11",
+    "8"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A Korfball team has 8 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -798,12 +798,12 @@
    "id": "sports-00053",
    "question": "Corbillon Cup is associated with which sport?",
    "options": [
+    "Football",
     "Table Tennis",
-    "Cricket",
-    "Tennis",
-    "Football"
+    "Multi-sport",
+    "Hockey"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corbillon Cup is associated with Table Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -813,12 +813,12 @@
    "id": "sports-00054",
    "question": "How many players are there in a Rugby sevens team?",
    "options": [
-    "4",
-    "2",
+    "9",
     "7",
+    "11",
     "5"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "A Rugby sevens team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -828,12 +828,12 @@
    "id": "sports-00055",
    "question": "Duleep Trophy is associated with which sport?",
    "options": [
-    "Football",
     "Cricket",
-    "Golf",
-    "Multi-sport"
+    "Badminton",
+    "Football",
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Duleep Trophy is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -843,12 +843,12 @@
    "id": "sports-00056",
    "question": "How many players are there in a Netball team?",
    "options": [
-    "9",
-    "11",
+    "6",
     "7",
-    "15"
+    "2",
+    "4"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "A Netball team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -858,10 +858,10 @@
    "id": "sports-00057",
    "question": "Australian Open is associated with which sport?",
    "options": [
+    "Football",
     "Cricket",
-    "Table Tennis",
     "Tennis",
-    "Football"
+    "Hockey"
    ],
    "answer": 2,
    "explanation": "Australian Open is associated with Tennis.",
@@ -873,12 +873,12 @@
    "id": "sports-00058",
    "question": "How many players are there in a Kabaddi team?",
    "options": [
-    "11",
-    "9",
+    "5",
     "7",
-    "8"
+    "2",
+    "11"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "A Kabaddi team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -888,12 +888,12 @@
    "id": "sports-00059",
    "question": "Nehru Cup is associated with which sport?",
    "options": [
-    "Badminton",
     "Hockey",
-    "Tennis",
-    "Football"
+    "Football",
+    "Table Tennis",
+    "Cricket"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Nehru Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -903,12 +903,12 @@
    "id": "sports-00060",
    "question": "How many players are there in a Handball team?",
    "options": [
-    "4",
-    "9",
     "7",
+    "15",
+    "8",
     "1"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A Handball team has 7 players.",
    "topic": "Sports Teams",
    "level": 2,
@@ -918,12 +918,12 @@
    "id": "sports-00061",
    "question": "French Open is associated with which sport?",
    "options": [
-    "Hockey",
+    "Football",
+    "Table Tennis",
     "Tennis",
-    "Cricket",
-    "Football"
+    "Cricket"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "French Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -931,161 +931,11 @@
   },
   {
    "id": "sports-00062",
-   "question": "Which sport uses teams of 7 players?",
-   "options": [
-    "Table tennis (singles)",
-    "Netball",
-    "Rugby union",
-    "Baseball"
-   ],
-   "answer": 1,
-   "explanation": "Teams of 7 players play Netball.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00063",
-   "question": "Sudirman Cup is associated with which sport?",
-   "options": [
-    "Badminton",
-    "Cricket",
-    "Table Tennis",
-    "Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Sudirman Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00064",
    "question": "Which sport uses teams of 11 players?",
    "options": [
+    "Volleyball",
     "Kho Kho",
-    "Basketball",
-    "Baseball",
-    "Football"
-   ],
-   "answer": 3,
-   "explanation": "Teams of 11 players play Football.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00065",
-   "question": "Bordoloi Trophy is associated with which sport?",
-   "options": [
-    "Football",
-    "Hockey",
-    "Badminton",
-    "Cricket"
-   ],
-   "answer": 0,
-   "explanation": "Bordoloi Trophy is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00066",
-   "question": "Which sport uses teams of 2 players?",
-   "options": [
-    "Baseball",
-    "Badminton (doubles)",
-    "Volleyball",
-    "Hockey"
-   ],
-   "answer": 1,
-   "explanation": "Teams of 2 players play Badminton (doubles).",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00067",
-   "question": "Ryder Cup is associated with which sport?",
-   "options": [
-    "Tennis",
-    "Golf",
-    "Cricket",
-    "Badminton"
-   ],
-   "answer": 1,
-   "explanation": "Ryder Cup is associated with Golf.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00068",
-   "question": "Which sport uses teams of 6 players?",
-   "options": [
-    "Badminton (doubles)",
-    "Volleyball",
-    "Basketball",
-    "Hockey"
-   ],
-   "answer": 1,
-   "explanation": "Teams of 6 players play Volleyball.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00069",
-   "question": "Wimbledon is associated with which sport?",
-   "options": [
-    "Cricket",
-    "Football",
-    "Tennis",
-    "Table Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Wimbledon is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00070",
-   "question": "Which sport uses teams of 5 players?",
-   "options": [
-    "Ice hockey",
-    "Water polo",
-    "Football",
-    "Basketball"
-   ],
-   "answer": 3,
-   "explanation": "Teams of 5 players play Basketball.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00071",
-   "question": "Vijay Hazare Trophy is associated with which sport?",
-   "options": [
-    "Table Tennis",
-    "Golf",
-    "Tennis",
-    "Cricket"
-   ],
-   "answer": 3,
-   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00072",
-   "question": "Which sport uses teams of 11 players?",
-   "options": [
-    "Rugby union",
     "Rugby sevens",
-    "Kho Kho",
     "Cricket"
    ],
    "answer": 3,
@@ -1095,15 +945,165 @@
    "source": "generated"
   },
   {
+   "id": "sports-00063",
+   "question": "Sudirman Cup is associated with which sport?",
+   "options": [
+    "Football",
+    "Hockey",
+    "Cricket",
+    "Badminton"
+   ],
+   "answer": 3,
+   "explanation": "Sudirman Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00064",
+   "question": "Which sport uses teams of 11 players?",
+   "options": [
+    "Throwball",
+    "Hockey",
+    "Volleyball",
+    "Ice hockey"
+   ],
+   "answer": 1,
+   "explanation": "Teams of 11 players play Hockey.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00065",
+   "question": "Bordoloi Trophy is associated with which sport?",
+   "options": [
+    "Table Tennis",
+    "Football",
+    "Cricket",
+    "Hockey"
+   ],
+   "answer": 1,
+   "explanation": "Bordoloi Trophy is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00066",
+   "question": "Which sport uses teams of 6 players?",
+   "options": [
+    "Volleyball",
+    "Kho Kho",
+    "Throwball",
+    "Table tennis (singles)"
+   ],
+   "answer": 0,
+   "explanation": "Teams of 6 players play Volleyball.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00067",
+   "question": "Ryder Cup is associated with which sport?",
+   "options": [
+    "Golf",
+    "Cricket",
+    "Badminton",
+    "Multi-sport"
+   ],
+   "answer": 0,
+   "explanation": "Ryder Cup is associated with Golf.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00068",
+   "question": "Which sport uses teams of 6 players?",
+   "options": [
+    "Throwball",
+    "Rugby union",
+    "Polo",
+    "Ice hockey"
+   ],
+   "answer": 3,
+   "explanation": "Teams of 6 players play Ice hockey.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00069",
+   "question": "Wimbledon is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Football",
+    "Hockey",
+    "Cricket"
+   ],
+   "answer": 0,
+   "explanation": "Wimbledon is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00070",
+   "question": "Which sport uses teams of 7 players?",
+   "options": [
+    "Badminton (doubles)",
+    "Water polo",
+    "Korfball",
+    "Rugby union"
+   ],
+   "answer": 1,
+   "explanation": "Teams of 7 players play Water polo.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00071",
+   "question": "Vijay Hazare Trophy is associated with which sport?",
+   "options": [
+    "Football",
+    "Cricket",
+    "Badminton",
+    "Tennis"
+   ],
+   "answer": 1,
+   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00072",
+   "question": "Which sport uses teams of 7 players?",
+   "options": [
+    "Kho Kho",
+    "Handball",
+    "Ice hockey",
+    "Rugby union"
+   ],
+   "answer": 1,
+   "explanation": "Teams of 7 players play Handball.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
    "id": "sports-00073",
    "question": "All England Open is associated with which sport?",
    "options": [
+    "Hockey",
+    "Football",
     "Tennis",
-    "Cricket",
-    "Badminton",
-    "Golf"
+    "Badminton"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "All England Open is associated with Badminton.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1111,15 +1111,15 @@
   },
   {
    "id": "sports-00074",
-   "question": "Which sport uses teams of 7 players?",
+   "question": "Which sport uses teams of 9 players?",
    "options": [
-    "Netball",
-    "Rugby sevens",
     "Hockey",
+    "Baseball",
+    "Throwball",
     "Volleyball"
    ],
    "answer": 1,
-   "explanation": "Teams of 7 players play Rugby sevens.",
+   "explanation": "Teams of 9 players play Baseball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1128,12 +1128,12 @@
    "id": "sports-00075",
    "question": "Beighton Cup is associated with which sport?",
    "options": [
-    "Table Tennis",
-    "Hockey",
+    "Cricket",
     "Football",
-    "Cricket"
+    "Multi-sport",
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Beighton Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1141,15 +1141,15 @@
   },
   {
    "id": "sports-00076",
-   "question": "Which sport uses teams of 7 players?",
+   "question": "Which sport uses teams of 5 players?",
    "options": [
-    "Netball",
-    "Hockey",
-    "Kho Kho",
-    "Kabaddi"
+    "Table tennis (singles)",
+    "Basketball",
+    "Polo",
+    "Hockey"
    ],
-   "answer": 3,
-   "explanation": "Teams of 7 players play Kabaddi.",
+   "answer": 1,
+   "explanation": "Teams of 5 players play Basketball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1158,12 +1158,12 @@
    "id": "sports-00077",
    "question": "Uber Cup is associated with which sport?",
    "options": [
-    "Tennis",
     "Badminton",
-    "Hockey",
-    "Cricket"
+    "Cricket",
+    "Football",
+    "Tennis"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Uber Cup is associated with Badminton.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1173,12 +1173,12 @@
    "id": "sports-00078",
    "question": "Which sport uses teams of 9 players?",
    "options": [
-    "Kabaddi",
-    "Cricket",
-    "Badminton (doubles)",
-    "Kho Kho"
+    "Kho Kho",
+    "Ice hockey",
+    "Hockey",
+    "Football"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Teams of 9 players play Kho Kho.",
    "topic": "Sports Teams",
    "level": 3,
@@ -1188,12 +1188,12 @@
    "id": "sports-00079",
    "question": "Durand Cup is associated with which sport?",
    "options": [
-    "Football",
+    "Cricket",
     "Tennis",
-    "Golf",
-    "Cricket"
+    "Football",
+    "Badminton"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Durand Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1201,15 +1201,15 @@
   },
   {
    "id": "sports-00080",
-   "question": "Which sport uses teams of 1 players?",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Volleyball",
-    "Rugby union",
-    "Table tennis (singles)",
-    "Badminton (doubles)"
+    "Kho Kho",
+    "Throwball",
+    "Football",
+    "Polo"
    ],
-   "answer": 2,
-   "explanation": "Teams of 1 players play Table tennis (singles).",
+   "answer": 1,
+   "explanation": "Teams of 7 players play Throwball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1218,12 +1218,12 @@
    "id": "sports-00081",
    "question": "UEFA Champions League is associated with which sport?",
    "options": [
-    "Cricket",
+    "Football",
     "Tennis",
     "Badminton",
-    "Football"
+    "Cricket"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "UEFA Champions League is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1233,13 +1233,13 @@
    "id": "sports-00082",
    "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Handball",
-    "Football",
-    "Basketball",
-    "Kabaddi"
+    "Rugby sevens",
+    "Hockey",
+    "Badminton (doubles)",
+    "Cricket"
    ],
    "answer": 0,
-   "explanation": "Teams of 7 players play Handball.",
+   "explanation": "Teams of 7 players play Rugby sevens.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1248,9 +1248,9 @@
    "id": "sports-00083",
    "question": "Thomas Cup is associated with which sport?",
    "options": [
-    "Cricket",
     "Football",
-    "Hockey",
+    "Cricket",
+    "Tennis",
     "Badminton"
    ],
    "answer": 3,
@@ -1261,15 +1261,15 @@
   },
   {
    "id": "sports-00084",
-   "question": "Which sport uses teams of 9 players?",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Cricket",
-    "Baseball",
+    "Polo",
     "Kho Kho",
-    "Handball"
+    "Korfball",
+    "Kabaddi"
    ],
-   "answer": 1,
-   "explanation": "Teams of 9 players play Baseball.",
+   "answer": 3,
+   "explanation": "Teams of 7 players play Kabaddi.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1278,8 +1278,8 @@
    "id": "sports-00085",
    "question": "Azlan Shah Trophy is associated with which sport?",
    "options": [
+    "Cricket",
     "Football",
-    "Tennis",
     "Hockey",
     "Golf"
    ],
@@ -1291,15 +1291,15 @@
   },
   {
    "id": "sports-00086",
-   "question": "Which sport uses teams of 8 players?",
+   "question": "Which sport uses teams of 15 players?",
    "options": [
-    "Korfball",
     "Netball",
+    "Hockey",
     "Badminton (doubles)",
-    "Kho Kho"
+    "Rugby union"
    ],
-   "answer": 0,
-   "explanation": "Teams of 8 players play Korfball.",
+   "answer": 3,
+   "explanation": "Teams of 15 players play Rugby union.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1308,12 +1308,12 @@
    "id": "sports-00087",
    "question": "Swaythling Cup is associated with which sport?",
    "options": [
-    "Table Tennis",
     "Football",
+    "Cricket",
     "Hockey",
-    "Tennis"
+    "Table Tennis"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Swaythling Cup is associated with Table Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1321,15 +1321,15 @@
   },
   {
    "id": "sports-00088",
-   "question": "Which sport uses teams of 4 players?",
+   "question": "Which sport uses teams of 1 players?",
    "options": [
-    "Netball",
-    "Polo",
-    "Rugby sevens",
-    "Hockey"
+    "Football",
+    "Cricket",
+    "Kho Kho",
+    "Table tennis (singles)"
    ],
-   "answer": 1,
-   "explanation": "Teams of 4 players play Polo.",
+   "answer": 3,
+   "explanation": "Teams of 1 players play Table tennis (singles).",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1338,12 +1338,12 @@
    "id": "sports-00089",
    "question": "Aga Khan Cup is associated with which sport?",
    "options": [
-    "Golf",
     "Football",
-    "Hockey",
-    "Table Tennis"
+    "Cricket",
+    "Tennis",
+    "Hockey"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Aga Khan Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1351,15 +1351,15 @@
   },
   {
    "id": "sports-00090",
-   "question": "Which sport uses teams of 15 players?",
+   "question": "Which sport uses teams of 7 players?",
    "options": [
-    "Baseball",
-    "Throwball",
-    "Rugby union",
-    "Badminton (doubles)"
+    "Volleyball",
+    "Polo",
+    "Ice hockey",
+    "Netball"
    ],
-   "answer": 2,
-   "explanation": "Teams of 15 players play Rugby union.",
+   "answer": 3,
+   "explanation": "Teams of 7 players play Netball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1368,12 +1368,12 @@
    "id": "sports-00091",
    "question": "FIFA World Cup is associated with which sport?",
    "options": [
-    "Hockey",
-    "Football",
     "Cricket",
-    "Tennis"
+    "Tennis",
+    "Hockey",
+    "Football"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "FIFA World Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1381,15 +1381,15 @@
   },
   {
    "id": "sports-00092",
-   "question": "Which sport uses teams of 6 players?",
+   "question": "Which sport uses teams of 2 players?",
    "options": [
-    "Badminton (doubles)",
+    "Hockey",
+    "Throwball",
     "Handball",
-    "Ice hockey",
-    "Table tennis (singles)"
+    "Badminton (doubles)"
    ],
-   "answer": 2,
-   "explanation": "Teams of 6 players play Ice hockey.",
+   "answer": 3,
+   "explanation": "Teams of 2 players play Badminton (doubles).",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1398,12 +1398,12 @@
    "id": "sports-00093",
    "question": "Grand Slam (Tennis) is associated with which sport?",
    "options": [
-    "Badminton",
     "Football",
     "Tennis",
-    "Cricket"
+    "Hockey",
+    "Multi-sport"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Grand Slam (Tennis) is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1411,15 +1411,15 @@
   },
   {
    "id": "sports-00094",
-   "question": "Which sport uses teams of 7 players?",
+   "question": "Which sport uses teams of 4 players?",
    "options": [
-    "Badminton (doubles)",
-    "Rugby union",
-    "Water polo",
-    "Netball"
+    "Throwball",
+    "Korfball",
+    "Polo",
+    "Water polo"
    ],
    "answer": 2,
-   "explanation": "Teams of 7 players play Water polo.",
+   "explanation": "Teams of 4 players play Polo.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1428,12 +1428,12 @@
    "id": "sports-00095",
    "question": "Sultan Azlan Shah Cup is associated with which sport?",
    "options": [
-    "Football",
+    "Golf",
+    "Cricket",
     "Hockey",
-    "Badminton",
-    "Tennis"
+    "Football"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1443,13 +1443,13 @@
    "id": "sports-00096",
    "question": "Which sport uses teams of 11 players?",
    "options": [
+    "Kho Kho",
+    "Football",
     "Badminton (doubles)",
-    "Throwball",
-    "Table tennis (singles)",
-    "Hockey"
+    "Baseball"
    ],
-   "answer": 3,
-   "explanation": "Teams of 11 players play Hockey.",
+   "answer": 1,
+   "explanation": "Teams of 11 players play Football.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1458,12 +1458,12 @@
    "id": "sports-00097",
    "question": "US Open is associated with which sport?",
    "options": [
+    "Football",
     "Tennis",
-    "Table Tennis",
     "Cricket",
-    "Football"
+    "Badminton"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "US Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1471,15 +1471,15 @@
   },
   {
    "id": "sports-00098",
-   "question": "Which sport uses teams of 7 players?",
+   "question": "Which sport uses teams of 8 players?",
    "options": [
-    "Handball",
-    "Throwball",
-    "Rugby union",
-    "Table tennis (singles)"
+    "Korfball",
+    "Rugby sevens",
+    "Cricket",
+    "Hockey"
    ],
-   "answer": 1,
-   "explanation": "Teams of 7 players play Throwball.",
+   "answer": 0,
+   "explanation": "Teams of 8 players play Korfball.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1489,9 +1489,9 @@
    "question": "Indian Premier League is associated with which sport?",
    "options": [
     "Cricket",
+    "Tennis",
     "Football",
-    "Badminton",
-    "Hockey"
+    "Badminton"
    ],
    "answer": 0,
    "explanation": "Indian Premier League is associated with Cricket.",
@@ -1503,13 +1503,13 @@
    "id": "sports-00100",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Water polo - 1",
-    "Water polo - 7",
-    "Water polo - 11",
-    "Water polo - 5"
+    "Polo - 1",
+    "Polo - 4",
+    "Polo - 6",
+    "Polo - 8"
    ],
    "answer": 1,
-   "explanation": "Only Water polo - 7 is correctly matched.",
+   "explanation": "Only Polo - 4 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1518,12 +1518,12 @@
    "id": "sports-00101",
    "question": "Merdeka Cup is associated with which sport?",
    "options": [
+    "Cricket",
     "Table Tennis",
     "Football",
-    "Badminton",
-    "Tennis"
+    "Hockey"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Merdeka Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1533,13 +1533,13 @@
    "id": "sports-00102",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Water polo - 2",
-    "Water polo - 9",
-    "Water polo - 11",
-    "Water polo - 7"
+    "Polo - 4",
+    "Polo - 11",
+    "Polo - 7",
+    "Polo - 8"
    ],
-   "answer": 3,
-   "explanation": "Only Water polo - 7 is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Polo - 4 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -1548,12 +1548,12 @@
    "id": "sports-00103",
    "question": "Khelo India Games is associated with which sport?",
    "options": [
-    "Football",
-    "Table Tennis",
-    "Hockey",
-    "Multi-sport"
+    "Cricket",
+    "Multi-sport",
+    "Golf",
+    "Tennis"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Khelo India Games is associated with Multi-sport.",
    "topic": "Trophies and Cups",
    "level": 2,
@@ -1561,6 +1561,261 @@
   },
   {
    "id": "sports-00104",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Basketball - 4",
+    "Basketball - 2",
+    "Basketball - 5",
+    "Basketball - 9"
+   ],
+   "answer": 2,
+   "explanation": "Only Basketball - 5 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00105",
+   "question": "World Test Championship is associated with which sport?",
+   "options": [
+    "Hockey",
+    "Football",
+    "Cricket",
+    "Table Tennis"
+   ],
+   "answer": 2,
+   "explanation": "World Test Championship is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00106",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Basketball - 9",
+    "Basketball - 5",
+    "Basketball - 7",
+    "Basketball - 11"
+   ],
+   "answer": 1,
+   "explanation": "Only Basketball - 5 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00107",
+   "question": "Which trophy or cup is associated with Table Tennis?",
+   "options": [
+    "Sudirman Cup",
+    "Nehru Cup",
+    "Durand Cup",
+    "Corbillon Cup"
+   ],
+   "answer": 3,
+   "explanation": "Corbillon Cup is associated with Table Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00108",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Football - 11",
+    "Football - 7",
+    "Football - 15",
+    "Football - 8"
+   ],
+   "answer": 0,
+   "explanation": "Only Football - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00109",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Indian Premier League",
+    "Subroto Cup",
+    "Duleep Trophy",
+    "French Open"
+   ],
+   "answer": 3,
+   "explanation": "French Open is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00110",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Football - 5",
+    "Football - 2",
+    "Football - 11",
+    "Football - 6"
+   ],
+   "answer": 2,
+   "explanation": "Only Football - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00111",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Sudirman Cup",
+    "Merdeka Cup",
+    "Irani Cup",
+    "Wimbledon"
+   ],
+   "answer": 1,
+   "explanation": "Merdeka Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00112",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Water polo - 8",
+    "Water polo - 11",
+    "Water polo - 7",
+    "Water polo - 2"
+   ],
+   "answer": 2,
+   "explanation": "Only Water polo - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00113",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Khelo India Games",
+    "Bordoloi Trophy",
+    "Rovers Cup",
+    "Ranji Trophy"
+   ],
+   "answer": 3,
+   "explanation": "Ranji Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00114",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Aga Khan Cup",
+    "Asia Cup",
+    "All England Open",
+    "Grand Slam (Tennis)"
+   ],
+   "answer": 1,
+   "explanation": "Asia Cup is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00115",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Cricket - 7",
+    "Cricket - 11",
+    "Cricket - 8",
+    "Cricket - 2"
+   ],
+   "answer": 1,
+   "explanation": "Only Cricket - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00116",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Vijay Hazare Trophy",
+    "FIFA World Cup",
+    "French Open",
+    "FIH Hockey World Cup"
+   ],
+   "answer": 0,
+   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00117",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Cricket - 1",
+    "Cricket - 11",
+    "Cricket - 5",
+    "Cricket - 7"
+   ],
+   "answer": 1,
+   "explanation": "Only Cricket - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00118",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Santosh Trophy",
+    "Indian Premier League",
+    "Sudirman Cup",
+    "Ranji Trophy"
+   ],
+   "answer": 0,
+   "explanation": "Santosh Trophy is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00119",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Badminton (doubles) - 7",
+    "Badminton (doubles) - 9",
+    "Badminton (doubles) - 11",
+    "Badminton (doubles) - 2"
+   ],
+   "answer": 3,
+   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00120",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Swaythling Cup",
+    "UEFA Champions League",
+    "Duleep Trophy",
+    "Ryder Cup"
+   ],
+   "answer": 1,
+   "explanation": "UEFA Champions League is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00121",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
     "Badminton (doubles) - 5",
@@ -1575,292 +1830,292 @@
    "source": "generated"
   },
   {
-   "id": "sports-00105",
-   "question": "World Test Championship is associated with which sport?",
-   "options": [
-    "Cricket",
-    "Football",
-    "Badminton",
-    "Tennis"
-   ],
-   "answer": 0,
-   "explanation": "World Test Championship is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00106",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Badminton (doubles) - 8",
-    "Badminton (doubles) - 2",
-    "Badminton (doubles) - 9",
-    "Badminton (doubles) - 7"
-   ],
-   "answer": 1,
-   "explanation": "Only Badminton (doubles) - 2 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00107",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Syed Mushtaq Ali Trophy",
-    "Bordoloi Trophy",
-    "Grand Slam (Tennis)",
-    "Swaythling Cup"
-   ],
-   "answer": 0,
-   "explanation": "Syed Mushtaq Ali Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00108",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Basketball - 6",
-    "Basketball - 5",
-    "Basketball - 9",
-    "Basketball - 7"
-   ],
-   "answer": 1,
-   "explanation": "Only Basketball - 5 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00109",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Durand Cup",
-    "All England Open",
-    "Rovers Cup",
-    "World Cup (Cricket)"
-   ],
-   "answer": 3,
-   "explanation": "World Cup (Cricket) is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00110",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Basketball - 15",
-    "Basketball - 7",
-    "Basketball - 5",
-    "Basketball - 9"
-   ],
-   "answer": 2,
-   "explanation": "Only Basketball - 5 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00111",
-   "question": "Which trophy or cup is associated with Table Tennis?",
-   "options": [
-    "Corbillon Cup",
-    "Khelo India Games",
-    "Sudirman Cup",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 0,
-   "explanation": "Corbillon Cup is associated with Table Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00112",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Volleyball - 2",
-    "Volleyball - 4",
-    "Volleyball - 7",
-    "Volleyball - 6"
-   ],
-   "answer": 3,
-   "explanation": "Only Volleyball - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00113",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "US Open",
-    "World Cup (Cricket)",
-    "Aga Khan Cup",
-    "Swaythling Cup"
-   ],
-   "answer": 0,
-   "explanation": "US Open is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00114",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Volleyball - 9",
-    "Volleyball - 6",
-    "Volleyball - 7",
-    "Volleyball - 15"
-   ],
-   "answer": 1,
-   "explanation": "Only Volleyball - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00115",
+   "id": "sports-00122",
    "question": "Which trophy or cup is associated with Football?",
    "options": [
-    "Grand Slam (Tennis)",
-    "Subroto Cup",
-    "World Test Championship",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 1,
-   "explanation": "Subroto Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00116",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Hockey - 7",
-    "Hockey - 8",
-    "Hockey - 11",
-    "Hockey - 4"
-   ],
-   "answer": 2,
-   "explanation": "Only Hockey - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00117",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Sudirman Cup",
-    "Beighton Cup",
-    "Syed Mushtaq Ali Trophy",
-    "Australian Open"
-   ],
-   "answer": 1,
-   "explanation": "Beighton Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00118",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Hockey - 7",
-    "Hockey - 4",
-    "Hockey - 11",
-    "Hockey - 5"
-   ],
-   "answer": 2,
-   "explanation": "Only Hockey - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00119",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
+    "Davis Cup",
+    "Swaythling Cup",
     "Nehru Cup",
-    "Syed Mushtaq Ali Trophy",
-    "Vijay Hazare Trophy",
-    "World Cup (Cricket)"
+    "Asia Cup"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Nehru Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00120",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Polo - 7",
-    "Polo - 8",
-    "Polo - 4",
-    "Polo - 5"
-   ],
-   "answer": 2,
-   "explanation": "Only Polo - 4 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00121",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Champions Trophy (Cricket)",
-    "Azlan Shah Trophy",
-    "FIH Hockey World Cup",
-    "Khelo India Games"
-   ],
-   "answer": 2,
-   "explanation": "FIH Hockey World Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00122",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Polo - 4",
-    "Polo - 7",
-    "Polo - 6",
-    "Polo - 5"
-   ],
-   "answer": 0,
-   "explanation": "Only Polo - 4 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "sports-00123",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Grand Slam (Tennis)",
-    "Subroto Cup",
-    "UEFA Champions League",
-    "Swaythling Cup"
+    "Baseball - 7",
+    "Baseball - 9",
+    "Baseball - 8",
+    "Baseball - 5"
    ],
-   "answer": 0,
-   "explanation": "Grand Slam (Tennis) is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
+   "answer": 1,
+   "explanation": "Only Baseball - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
    "source": "generated"
   },
   {
    "id": "sports-00124",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Deodhar Trophy",
+    "FIH Hockey World Cup",
+    "Durand Cup",
+    "Ryder Cup"
+   ],
+   "answer": 2,
+   "explanation": "Durand Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00125",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Baseball - 5",
+    "Baseball - 9",
+    "Baseball - 6",
+    "Baseball - 7"
+   ],
+   "answer": 1,
+   "explanation": "Only Baseball - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00126",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Sudirman Cup",
+    "Indian Premier League",
+    "Wimbledon",
+    "Merdeka Cup"
+   ],
+   "answer": 2,
+   "explanation": "Wimbledon is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00127",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Hockey - 15",
+    "Hockey - 7",
+    "Hockey - 11",
+    "Hockey - 9"
+   ],
+   "answer": 2,
+   "explanation": "Only Hockey - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00128",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "French Open",
+    "Australian Open",
+    "Rovers Cup",
+    "Irani Cup"
+   ],
+   "answer": 3,
+   "explanation": "Irani Cup is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00129",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Hockey - 6",
+    "Hockey - 2",
+    "Hockey - 11",
+    "Hockey - 7"
+   ],
+   "answer": 2,
+   "explanation": "Only Hockey - 11 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00130",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "Nehru Cup",
+    "Ryder Cup",
+    "FIH Hockey World Cup",
+    "Sudirman Cup"
+   ],
+   "answer": 3,
+   "explanation": "Sudirman Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00131",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kabaddi - 6",
+    "Kabaddi - 15",
+    "Kabaddi - 7",
+    "Kabaddi - 9"
+   ],
+   "answer": 2,
+   "explanation": "Only Kabaddi - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00132",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Deodhar Trophy",
+    "US Open",
+    "Copa America",
+    "Ryder Cup"
+   ],
+   "answer": 2,
+   "explanation": "Copa America is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00133",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kabaddi - 4",
+    "Kabaddi - 7",
+    "Kabaddi - 9",
+    "Kabaddi - 8"
+   ],
+   "answer": 1,
+   "explanation": "Only Kabaddi - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00134",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Aga Khan Cup",
+    "Australian Open",
+    "Bordoloi Trophy",
+    "Grand Slam (Tennis)"
+   ],
+   "answer": 2,
+   "explanation": "Bordoloi Trophy is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00135",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Handball - 11",
+    "Handball - 4",
+    "Handball - 7",
+    "Handball - 5"
+   ],
+   "answer": 2,
+   "explanation": "Only Handball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00136",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Sudirman Cup",
+    "UEFA Champions League",
+    "Davis Cup",
+    "Champions Trophy (Cricket)"
+   ],
+   "answer": 2,
+   "explanation": "Davis Cup is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00137",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Handball - 5",
+    "Handball - 8",
+    "Handball - 7",
+    "Handball - 4"
+   ],
+   "answer": 2,
+   "explanation": "Only Handball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00138",
+   "question": "Which trophy or cup is associated with Golf?",
+   "options": [
+    "Bordoloi Trophy",
+    "The Ashes",
+    "Syed Mushtaq Ali Trophy",
+    "Ryder Cup"
+   ],
+   "answer": 3,
+   "explanation": "Ryder Cup is associated with Golf.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00139",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby sevens - 7",
+    "Rugby sevens - 5",
+    "Rugby sevens - 6",
+    "Rugby sevens - 4"
+   ],
+   "answer": 0,
+   "explanation": "Only Rugby sevens - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00140",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Grand Slam (Tennis)",
+    "Syed Mushtaq Ali Trophy",
+    "Ryder Cup",
+    "Swaythling Cup"
+   ],
+   "answer": 1,
+   "explanation": "Syed Mushtaq Ali Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00141",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
     "Rugby sevens - 11",
@@ -1875,177 +2130,147 @@
    "source": "generated"
   },
   {
-   "id": "sports-00125",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Davis Cup",
-    "Vijay Hazare Trophy",
-    "Swaythling Cup",
-    "US Open"
-   ],
-   "answer": 1,
-   "explanation": "Vijay Hazare Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00126",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Rugby sevens - 7",
-    "Rugby sevens - 15",
-    "Rugby sevens - 1",
-    "Rugby sevens - 11"
-   ],
-   "answer": 0,
-   "explanation": "Only Rugby sevens - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00127",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "World Test Championship",
-    "Duleep Trophy",
-    "The Ashes",
-    "Azlan Shah Trophy"
-   ],
-   "answer": 0,
-   "explanation": "World Test Championship is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00128",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Cricket - 9",
-    "Cricket - 11",
-    "Cricket - 15",
-    "Cricket - 2"
-   ],
-   "answer": 1,
-   "explanation": "Only Cricket - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00129",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Indian Premier League",
-    "Swaythling Cup",
-    "Wimbledon",
-    "World Test Championship"
-   ],
-   "answer": 0,
-   "explanation": "Indian Premier League is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00130",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Cricket - 11",
-    "Cricket - 2",
-    "Cricket - 6",
-    "Cricket - 8"
-   ],
-   "answer": 0,
-   "explanation": "Only Cricket - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00131",
-   "question": "Which trophy or cup is associated with Table Tennis?",
-   "options": [
-    "Khelo India Games",
-    "Sultan Azlan Shah Cup",
-    "Beighton Cup",
-    "Swaythling Cup"
-   ],
-   "answer": 3,
-   "explanation": "Swaythling Cup is associated with Table Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00132",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kho Kho - 9",
-    "Kho Kho - 7",
-    "Kho Kho - 6",
-    "Kho Kho - 15"
-   ],
-   "answer": 0,
-   "explanation": "Only Kho Kho - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00133",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "French Open",
-    "All England Open",
-    "Aga Khan Cup",
-    "Thomas Cup"
-   ],
-   "answer": 1,
-   "explanation": "All England Open is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00134",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kho Kho - 6",
-    "Kho Kho - 8",
-    "Kho Kho - 11",
-    "Kho Kho - 9"
-   ],
-   "answer": 3,
-   "explanation": "Only Kho Kho - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00135",
+   "id": "sports-00142",
    "question": "Which trophy or cup is associated with Football?",
    "options": [
-    "World Cup (Cricket)",
-    "Duleep Trophy",
-    "UEFA Champions League",
-    "Uber Cup"
+    "Ranji Trophy",
+    "Rovers Cup",
+    "Grand Slam (Tennis)",
+    "Davis Cup"
    ],
-   "answer": 2,
-   "explanation": "UEFA Champions League is associated with Football.",
+   "answer": 1,
+   "explanation": "Rovers Cup is associated with Football.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00136",
+   "id": "sports-00143",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Netball - 4",
-    "Netball - 11",
+    "Ice hockey - 1",
+    "Ice hockey - 7",
+    "Ice hockey - 6",
+    "Ice hockey - 15"
+   ],
+   "answer": 2,
+   "explanation": "Only Ice hockey - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00144",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "US Open",
+    "Australian Open",
+    "Indian Premier League",
+    "Azlan Shah Trophy"
+   ],
+   "answer": 3,
+   "explanation": "Azlan Shah Trophy is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00145",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Ice hockey - 5",
+    "Ice hockey - 6",
+    "Ice hockey - 11",
+    "Ice hockey - 15"
+   ],
+   "answer": 1,
+   "explanation": "Only Ice hockey - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00146",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "FIFA World Cup",
+    "UEFA Champions League",
+    "Santosh Trophy",
+    "Thomas Cup"
+   ],
+   "answer": 3,
+   "explanation": "Thomas Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00147",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kho Kho - 2",
+    "Kho Kho - 8",
+    "Kho Kho - 9",
+    "Kho Kho - 7"
+   ],
+   "answer": 2,
+   "explanation": "Only Kho Kho - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00148",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Australian Open",
+    "Aga Khan Cup",
+    "The Ashes",
+    "Grand Slam (Tennis)"
+   ],
+   "answer": 2,
+   "explanation": "The Ashes is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00149",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Kho Kho - 5",
+    "Kho Kho - 9",
+    "Kho Kho - 1",
+    "Kho Kho - 6"
+   ],
+   "answer": 1,
+   "explanation": "Only Kho Kho - 9 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00150",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "FIFA World Cup",
+    "Sudirman Cup",
+    "Asia Cup",
+    "Ryder Cup"
+   ],
+   "answer": 0,
+   "explanation": "FIFA World Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00151",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
     "Netball - 6",
+    "Netball - 1",
+    "Netball - 9",
     "Netball - 7"
    ],
    "answer": 3,
@@ -2055,112 +2280,142 @@
    "source": "generated"
   },
   {
-   "id": "sports-00137",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "id": "sports-00152",
+   "question": "Which trophy or cup is associated with Cricket?",
    "options": [
-    "Khelo India Games",
-    "Wimbledon",
-    "Merdeka Cup",
-    "FIFA World Cup"
+    "Corbillon Cup",
+    "World Test Championship",
+    "FIFA World Cup",
+    "French Open"
    ],
    "answer": 1,
-   "explanation": "Wimbledon is associated with Tennis.",
+   "explanation": "World Test Championship is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00138",
+   "id": "sports-00153",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Netball - 7",
-    "Netball - 1",
     "Netball - 8",
-    "Netball - 5"
+    "Netball - 9",
+    "Netball - 4",
+    "Netball - 7"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Only Netball - 7 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00139",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "id": "sports-00154",
+   "question": "Which trophy or cup is associated with Hockey?",
    "options": [
-    "Duleep Trophy",
+    "Davis Cup",
     "Irani Cup",
-    "Sultan Azlan Shah Cup",
-    "French Open"
+    "Subroto Cup",
+    "Aga Khan Cup"
    ],
    "answer": 3,
-   "explanation": "French Open is associated with Tennis.",
+   "explanation": "Aga Khan Cup is associated with Hockey.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00140",
+   "id": "sports-00155",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
-    "Baseball - 1",
-    "Baseball - 7",
-    "Baseball - 2",
-    "Baseball - 9"
+    "Table tennis (singles) - 7",
+    "Table tennis (singles) - 1",
+    "Table tennis (singles) - 4",
+    "Table tennis (singles) - 5"
    ],
-   "answer": 3,
-   "explanation": "Only Baseball - 9 is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00141",
-   "question": "Which trophy or cup is associated with Football?",
+   "id": "sports-00156",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Subroto Cup",
+    "Champions Trophy (Cricket)",
+    "Rovers Cup",
+    "Beighton Cup"
+   ],
+   "answer": 1,
+   "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00157",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Table tennis (singles) - 2",
+    "Table tennis (singles) - 9",
+    "Table tennis (singles) - 7",
+    "Table tennis (singles) - 1"
+   ],
+   "answer": 3,
+   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00158",
+   "question": "Which trophy or cup is associated with Cricket?",
    "options": [
     "Sultan Azlan Shah Cup",
-    "Bordoloi Trophy",
-    "Merdeka Cup",
-    "Vijay Hazare Trophy"
+    "Deodhar Trophy",
+    "Uber Cup",
+    "FIH Hockey World Cup"
+   ],
+   "answer": 1,
+   "explanation": "Deodhar Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00159",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Throwball - 4",
+    "Throwball - 6",
+    "Throwball - 11",
+    "Throwball - 7"
+   ],
+   "answer": 3,
+   "explanation": "Only Throwball - 7 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00160",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Uber Cup",
+    "Nehru Cup",
+    "Indian Premier League",
+    "Bordoloi Trophy"
    ],
    "answer": 2,
-   "explanation": "Merdeka Cup is associated with Football.",
+   "explanation": "Indian Premier League is associated with Cricket.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00142",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Baseball - 7",
-    "Baseball - 9",
-    "Baseball - 4",
-    "Baseball - 11"
-   ],
-   "answer": 1,
-   "explanation": "Only Baseball - 9 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00143",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "US Open",
-    "Santosh Trophy",
-    "Aga Khan Cup",
-    "Grand Slam (Tennis)"
-   ],
-   "answer": 1,
-   "explanation": "Santosh Trophy is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00144",
+   "id": "sports-00161",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
     "Throwball - 7",
@@ -2175,172 +2430,172 @@
    "source": "generated"
   },
   {
-   "id": "sports-00145",
-   "question": "Which trophy or cup is associated with Golf?",
+   "id": "sports-00162",
+   "question": "Which trophy or cup is associated with Hockey?",
    "options": [
-    "Ryder Cup",
+    "Australian Open",
+    "Rovers Cup",
+    "Beighton Cup",
+    "FIFA World Cup"
+   ],
+   "answer": 2,
+   "explanation": "Beighton Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00163",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Volleyball - 6",
+    "Volleyball - 9",
+    "Volleyball - 7",
+    "Volleyball - 5"
+   ],
+   "answer": 0,
+   "explanation": "Only Volleyball - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00164",
+   "question": "Which trophy or cup is associated with Badminton?",
+   "options": [
+    "Beighton Cup",
+    "All England Open",
+    "Durand Cup",
+    "French Open"
+   ],
+   "answer": 1,
+   "explanation": "All England Open is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00165",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Volleyball - 1",
+    "Volleyball - 9",
+    "Volleyball - 6",
+    "Volleyball - 7"
+   ],
+   "answer": 2,
+   "explanation": "Only Volleyball - 6 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00166",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Irani Cup",
+    "Khelo India Games",
+    "Syed Mushtaq Ali Trophy",
+    "Sultan Azlan Shah Cup"
+   ],
+   "answer": 3,
+   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00167",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby union - 15",
+    "Rugby union - 5",
+    "Rugby union - 7",
+    "Rugby union - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only Rugby union - 15 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00168",
+   "question": "Which trophy or cup is associated with Hockey?",
+   "options": [
+    "Grand Slam (Tennis)",
+    "FIH Hockey World Cup",
+    "Irani Cup",
+    "Khelo India Games"
+   ],
+   "answer": 1,
+   "explanation": "FIH Hockey World Cup is associated with Hockey.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00169",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Rugby union - 6",
+    "Rugby union - 2",
+    "Rugby union - 15",
+    "Rugby union - 7"
+   ],
+   "answer": 2,
+   "explanation": "Only Rugby union - 15 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00170",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Corbillon Cup",
+    "FIFA World Cup",
+    "Grand Slam (Tennis)",
+    "Aga Khan Cup"
+   ],
+   "answer": 2,
+   "explanation": "Grand Slam (Tennis) is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00171",
+   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "options": [
+    "Korfball - 8",
+    "Korfball - 6",
+    "Korfball - 7",
+    "Korfball - 11"
+   ],
+   "answer": 0,
+   "explanation": "Only Korfball - 8 is correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00172",
+   "question": "Which trophy or cup is associated with Multi-sport?",
+   "options": [
+    "Khelo India Games",
     "Nehru Cup",
     "Corbillon Cup",
     "Irani Cup"
    ],
    "answer": 0,
-   "explanation": "Ryder Cup is associated with Golf.",
+   "explanation": "Khelo India Games is associated with Multi-sport.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00146",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Throwball - 7",
-    "Throwball - 5",
-    "Throwball - 9",
-    "Throwball - 1"
-   ],
-   "answer": 0,
-   "explanation": "Only Throwball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00147",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Grand Slam (Tennis)",
-    "Aga Khan Cup",
-    "Durand Cup",
-    "World Cup (Cricket)"
-   ],
-   "answer": 1,
-   "explanation": "Aga Khan Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00148",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Handball - 5",
-    "Handball - 11",
-    "Handball - 9",
-    "Handball - 7"
-   ],
-   "answer": 3,
-   "explanation": "Only Handball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00149",
-   "question": "Which trophy or cup is associated with Tennis?",
-   "options": [
-    "Davis Cup",
-    "Sultan Azlan Shah Cup",
-    "Ranji Trophy",
-    "Syed Mushtaq Ali Trophy"
-   ],
-   "answer": 0,
-   "explanation": "Davis Cup is associated with Tennis.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00150",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Handball - 7",
-    "Handball - 4",
-    "Handball - 15",
-    "Handball - 2"
-   ],
-   "answer": 0,
-   "explanation": "Only Handball - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00151",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "US Open",
-    "Beighton Cup",
-    "Syed Mushtaq Ali Trophy",
-    "Copa America"
-   ],
-   "answer": 3,
-   "explanation": "Copa America is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00152",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Table tennis (singles) - 1",
-    "Table tennis (singles) - 9",
-    "Table tennis (singles) - 7",
-    "Table tennis (singles) - 2"
-   ],
-   "answer": 0,
-   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00153",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "Sudirman Cup",
-    "Indian Premier League",
-    "Grand Slam (Tennis)",
-    "French Open"
-   ],
-   "answer": 0,
-   "explanation": "Sudirman Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00154",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Table tennis (singles) - 6",
-    "Table tennis (singles) - 5",
-    "Table tennis (singles) - 11",
-    "Table tennis (singles) - 1"
-   ],
-   "answer": 3,
-   "explanation": "Only Table tennis (singles) - 1 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00155",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "The Ashes",
-    "Bordoloi Trophy",
-    "Rovers Cup",
-    "Indian Premier League"
-   ],
-   "answer": 1,
-   "explanation": "Bordoloi Trophy is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00156",
+   "id": "sports-00173",
    "question": "Which of the following pairs of sport and number of players is correctly matched?",
    "options": [
     "Korfball - 7",
@@ -2355,572 +2610,317 @@
    "source": "generated"
   },
   {
-   "id": "sports-00157",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Rovers Cup",
-    "Davis Cup",
-    "Asia Cup",
-    "Sultan Azlan Shah Cup"
-   ],
-   "answer": 2,
-   "explanation": "Asia Cup is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00158",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Korfball - 2",
-    "Korfball - 8",
-    "Korfball - 7",
-    "Korfball - 11"
-   ],
-   "answer": 1,
-   "explanation": "Only Korfball - 8 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00159",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Ryder Cup",
-    "Champions Trophy (Cricket)",
-    "Grand Slam (Tennis)",
-    "Uber Cup"
-   ],
-   "answer": 1,
-   "explanation": "Champions Trophy (Cricket) is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00160",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kabaddi - 7",
-    "Kabaddi - 8",
-    "Kabaddi - 6",
-    "Kabaddi - 5"
-   ],
-   "answer": 0,
-   "explanation": "Only Kabaddi - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00161",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Rovers Cup",
-    "Subroto Cup",
-    "Aga Khan Cup",
-    "Corbillon Cup"
-   ],
-   "answer": 0,
-   "explanation": "Rovers Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00162",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Kabaddi - 11",
-    "Kabaddi - 7",
-    "Kabaddi - 4",
-    "Kabaddi - 9"
-   ],
-   "answer": 1,
-   "explanation": "Only Kabaddi - 7 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00163",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Duleep Trophy",
-    "Merdeka Cup",
-    "Grand Slam (Tennis)",
-    "FIFA World Cup"
-   ],
-   "answer": 0,
-   "explanation": "Duleep Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00164",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Football - 15",
-    "Football - 5",
-    "Football - 1",
-    "Football - 11"
-   ],
-   "answer": 3,
-   "explanation": "Only Football - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00165",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Deodhar Trophy",
-    "Vijay Hazare Trophy",
-    "Aga Khan Cup",
-    "Corbillon Cup"
-   ],
-   "answer": 0,
-   "explanation": "Deodhar Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00166",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Football - 2",
-    "Football - 6",
-    "Football - 11",
-    "Football - 9"
-   ],
-   "answer": 2,
-   "explanation": "Only Football - 11 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00167",
-   "question": "Which trophy or cup is associated with Multi-sport?",
-   "options": [
-    "Beighton Cup",
-    "Santosh Trophy",
-    "Khelo India Games",
-    "Champions Trophy (Cricket)"
-   ],
-   "answer": 2,
-   "explanation": "Khelo India Games is associated with Multi-sport.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00168",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Ice hockey - 2",
-    "Ice hockey - 5",
-    "Ice hockey - 6",
-    "Ice hockey - 7"
-   ],
-   "answer": 2,
-   "explanation": "Only Ice hockey - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00169",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Champions Trophy (Cricket)",
-    "The Ashes",
-    "Merdeka Cup",
-    "All England Open"
-   ],
-   "answer": 1,
-   "explanation": "The Ashes is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00170",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Ice hockey - 2",
-    "Ice hockey - 7",
-    "Ice hockey - 11",
-    "Ice hockey - 6"
-   ],
-   "answer": 3,
-   "explanation": "Only Ice hockey - 6 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00171",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Sultan Azlan Shah Cup",
-    "Grand Slam (Tennis)",
-    "Swaythling Cup",
-    "Deodhar Trophy"
-   ],
-   "answer": 0,
-   "explanation": "Sultan Azlan Shah Cup is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00172",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
-   "options": [
-    "Rugby union - 11",
-    "Rugby union - 15",
-    "Rugby union - 7",
-    "Rugby union - 1"
-   ],
-   "answer": 1,
-   "explanation": "Only Rugby union - 15 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00173",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Champions Trophy (Cricket)",
-    "Ranji Trophy",
-    "Durand Cup",
-    "Uber Cup"
-   ],
-   "answer": 2,
-   "explanation": "Durand Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
    "id": "sports-00174",
-   "question": "Which of the following pairs of sport and number of players is correctly matched?",
+   "question": "Which trophy or cup is associated with Table Tennis?",
    "options": [
-    "Rugby union - 7",
-    "Rugby union - 15",
-    "Rugby union - 9",
-    "Rugby union - 1"
+    "All England Open",
+    "Swaythling Cup",
+    "Irani Cup",
+    "Thomas Cup"
    ],
    "answer": 1,
-   "explanation": "Only Rugby union - 15 is correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
+   "explanation": "Swaythling Cup is associated with Table Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
    "source": "generated"
   },
   {
    "id": "sports-00175",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Ranji Trophy",
-    "US Open",
-    "Irani Cup",
-    "UEFA Champions League"
-   ],
-   "answer": 2,
-   "explanation": "Irani Cup is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00176",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Rugby sevens - 7",
-    "Water polo - 7",
-    "Basketball - 6",
-    "Baseball - 9"
-   ],
-   "answer": 2,
-   "explanation": "The pair Basketball - 6 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00177",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "Thomas Cup",
-    "Merdeka Cup",
-    "Irani Cup",
-    "Beighton Cup"
-   ],
-   "answer": 0,
-   "explanation": "Thomas Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00178",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Volleyball - 6",
-    "Rugby union - 15",
-    "Rugby sevens - 7",
-    "Kabaddi - 11"
-   ],
-   "answer": 3,
-   "explanation": "The pair Kabaddi - 11 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00179",
-   "question": "Which trophy or cup is associated with Badminton?",
-   "options": [
-    "Uber Cup",
-    "World Cup (Cricket)",
-    "Champions Trophy (Cricket)",
-    "All England Open"
-   ],
-   "answer": 0,
-   "explanation": "Uber Cup is associated with Badminton.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00180",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
     "Kabaddi - 7",
-    "Polo - 7",
-    "Rugby union - 15",
-    "Water polo - 7"
+    "Football - 9",
+    "Basketball - 5",
+    "Polo - 4"
    ],
    "answer": 1,
-   "explanation": "The pair Polo - 7 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00181",
-   "question": "Which trophy or cup is associated with Hockey?",
-   "options": [
-    "Azlan Shah Trophy",
-    "Durand Cup",
-    "Uber Cup",
-    "UEFA Champions League"
-   ],
-   "answer": 0,
-   "explanation": "Azlan Shah Trophy is associated with Hockey.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00182",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Football - 11",
-    "Handball - 7",
-    "Rugby sevens - 6",
-    "Polo - 4"
-   ],
-   "answer": 2,
-   "explanation": "The pair Rugby sevens - 6 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00183",
-   "question": "Which trophy or cup is associated with Cricket?",
-   "options": [
-    "Santosh Trophy",
-    "Champions Trophy (Cricket)",
-    "Subroto Cup",
-    "Ranji Trophy"
-   ],
-   "answer": 3,
-   "explanation": "Ranji Trophy is associated with Cricket.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00184",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Kho Kho - 9",
-    "Rugby union - 15",
-    "Volleyball - 7",
-    "Polo - 4"
-   ],
-   "answer": 2,
-   "explanation": "The pair Volleyball - 7 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00185",
-   "question": "Which trophy or cup is associated with Football?",
-   "options": [
-    "Beighton Cup",
-    "Davis Cup",
-    "FIFA World Cup",
-    "Grand Slam (Tennis)"
-   ],
-   "answer": 2,
-   "explanation": "FIFA World Cup is associated with Football.",
-   "topic": "Trophies and Cups",
-   "level": 2,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00186",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Baseball - 9",
-    "Rugby sevens - 7",
-    "Football - 9",
-    "Table tennis (singles) - 1"
-   ],
-   "answer": 2,
    "explanation": "The pair Football - 9 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00187",
-   "question": "Which trophy or cup is associated with Tennis?",
+   "id": "sports-00176",
+   "question": "Which trophy or cup is associated with Badminton?",
    "options": [
-    "Irani Cup",
-    "US Open",
-    "Corbillon Cup",
-    "Australian Open"
+    "French Open",
+    "Ranji Trophy",
+    "FIH Hockey World Cup",
+    "Uber Cup"
    ],
    "answer": 3,
+   "explanation": "Uber Cup is associated with Badminton.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00177",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Netball - 7",
+    "Rugby union - 15",
+    "Korfball - 7",
+    "Table tennis (singles) - 1"
+   ],
+   "answer": 2,
+   "explanation": "The pair Korfball - 7 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00178",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Khelo India Games",
+    "World Cup (Cricket)",
+    "Nehru Cup",
+    "Durand Cup"
+   ],
+   "answer": 1,
+   "explanation": "World Cup (Cricket) is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00179",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Cricket - 9",
+    "Kabaddi - 7",
+    "Handball - 7",
+    "Polo - 4"
+   ],
+   "answer": 0,
+   "explanation": "The pair Cricket - 9 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00180",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "US Open",
+    "Santosh Trophy",
+    "Merdeka Cup",
+    "Bordoloi Trophy"
+   ],
+   "answer": 0,
+   "explanation": "US Open is associated with Tennis.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00181",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Baseball - 9",
+    "Handball - 7",
+    "Basketball - 5",
+    "Badminton (doubles) - 6"
+   ],
+   "answer": 3,
+   "explanation": "The pair Badminton (doubles) - 6 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00182",
+   "question": "Which trophy or cup is associated with Cricket?",
+   "options": [
+    "Durand Cup",
+    "Davis Cup",
+    "Duleep Trophy",
+    "All England Open"
+   ],
+   "answer": 2,
+   "explanation": "Duleep Trophy is associated with Cricket.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00183",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Kabaddi - 7",
+    "Netball - 4",
+    "Water polo - 7",
+    "Table tennis (singles) - 1"
+   ],
+   "answer": 1,
+   "explanation": "The pair Netball - 4 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00184",
+   "question": "Which trophy or cup is associated with Tennis?",
+   "options": [
+    "Copa America",
+    "Indian Premier League",
+    "Australian Open",
+    "Sultan Azlan Shah Cup"
+   ],
+   "answer": 2,
    "explanation": "Australian Open is associated with Tennis.",
    "topic": "Trophies and Cups",
    "level": 2,
    "source": "generated"
   },
   {
-   "id": "sports-00188",
+   "id": "sports-00185",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Netball - 7",
-    "Polo - 4",
-    "Cricket - 7",
-    "Kabaddi - 7"
+    "Cricket - 11",
+    "Polo - 9",
+    "Handball - 7",
+    "Table tennis (singles) - 1"
+   ],
+   "answer": 1,
+   "explanation": "The pair Polo - 9 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00186",
+   "question": "Which trophy or cup is associated with Football?",
+   "options": [
+    "Asia Cup",
+    "Indian Premier League",
+    "Subroto Cup",
+    "French Open"
    ],
    "answer": 2,
-   "explanation": "The pair Cricket - 7 is not correctly matched.",
+   "explanation": "Subroto Cup is associated with Football.",
+   "topic": "Trophies and Cups",
+   "level": 2,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00187",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Rugby sevens - 7",
+    "Volleyball - 9",
+    "Hockey - 11",
+    "Ice hockey - 6"
+   ],
+   "answer": 1,
+   "explanation": "The pair Volleyball - 9 is not correctly matched.",
    "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00188",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Ranji Trophy - Hockey",
+    "Ranji Trophy - Football",
+    "Ranji Trophy - Golf",
+    "Ranji Trophy - Cricket"
+   ],
+   "answer": 3,
+   "explanation": "Only Ranji Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "sports-00189",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Davis Cup - Tennis",
-    "Davis Cup - Hockey",
-    "Davis Cup - Cricket",
-    "Davis Cup - Badminton"
+    "Rugby sevens - 7",
+    "Water polo - 7",
+    "Ice hockey - 5",
+    "Baseball - 9"
    ],
-   "answer": 0,
-   "explanation": "Only Davis Cup - Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
+   "answer": 2,
+   "explanation": "The pair Ice hockey - 5 is not correctly matched.",
+   "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "sports-00190",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Rugby sevens - 7",
-    "Kabaddi - 7",
-    "Throwball - 1",
-    "Kho Kho - 9"
+    "Ranji Trophy - Cricket",
+    "Ranji Trophy - Hockey",
+    "Ranji Trophy - Badminton",
+    "Ranji Trophy - Football"
    ],
-   "answer": 2,
-   "explanation": "The pair Throwball - 1 is not correctly matched.",
-   "topic": "Sports Teams",
+   "answer": 0,
+   "explanation": "Only Ranji Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "sports-00191",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Korfball - 8",
+    "Handball - 7",
+    "Basketball - 11",
+    "Volleyball - 6"
+   ],
+   "answer": 2,
+   "explanation": "The pair Basketball - 11 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00192",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
     "Davis Cup - Cricket",
+    "Davis Cup - Football",
     "Davis Cup - Tennis",
-    "Davis Cup - Golf",
     "Davis Cup - Hockey"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Only Davis Cup - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00192",
+   "id": "sports-00193",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
     "Rugby union - 15",
-    "Football - 11",
-    "Kabaddi - 7",
-    "Baseball - 8"
+    "Handball - 7",
+    "Water polo - 5",
+    "Kho Kho - 9"
    ],
-   "answer": 3,
-   "explanation": "The pair Baseball - 8 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Water polo - 5 is not correctly matched.",
    "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00193",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Subroto Cup - Cricket",
-    "Subroto Cup - Football",
-    "Subroto Cup - Hockey",
-    "Subroto Cup - Tennis"
-   ],
-   "answer": 1,
-   "explanation": "Only Subroto Cup - Football is correctly matched.",
-   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "sports-00194",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Rugby union - 15",
-    "Ice hockey - 15",
-    "Netball - 7",
-    "Kabaddi - 7"
+    "Davis Cup - Multi-sport",
+    "Davis Cup - Football",
+    "Davis Cup - Tennis",
+    "Davis Cup - Hockey"
    ],
-   "answer": 1,
-   "explanation": "The pair Ice hockey - 15 is not correctly matched.",
-   "topic": "Sports Teams",
+   "answer": 2,
+   "explanation": "Only Davis Cup - Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
@@ -2928,13 +2928,13 @@
    "id": "sports-00195",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Hockey - 11",
-    "Korfball - 8",
-    "Kabaddi - 7",
-    "Badminton (doubles) - 9"
+    "Handball - 6",
+    "Badminton (doubles) - 2",
+    "Football - 11",
+    "Polo - 4"
    ],
-   "answer": 3,
-   "explanation": "The pair Badminton (doubles) - 9 is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Handball - 6 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -2943,13 +2943,13 @@
    "id": "sports-00196",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Sultan Azlan Shah Cup - Multi-sport",
-    "Sultan Azlan Shah Cup - Hockey",
-    "Sultan Azlan Shah Cup - Cricket",
-    "Sultan Azlan Shah Cup - Badminton"
+    "Sudirman Cup - Table Tennis",
+    "Sudirman Cup - Cricket",
+    "Sudirman Cup - Badminton",
+    "Sudirman Cup - Hockey"
    ],
-   "answer": 1,
-   "explanation": "Only Sultan Azlan Shah Cup - Hockey is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Sudirman Cup - Badminton is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -2958,13 +2958,13 @@
    "id": "sports-00197",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Water polo - 11",
-    "Rugby sevens - 7",
-    "Kabaddi - 7",
-    "Volleyball - 6"
+    "Kho Kho - 9",
+    "Rugby union - 15",
+    "Baseball - 6",
+    "Polo - 4"
    ],
-   "answer": 0,
-   "explanation": "The pair Water polo - 11 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Baseball - 6 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -2973,13 +2973,13 @@
    "id": "sports-00198",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Sultan Azlan Shah Cup - Hockey",
-    "Sultan Azlan Shah Cup - Football",
-    "Sultan Azlan Shah Cup - Cricket",
-    "Sultan Azlan Shah Cup - Table Tennis"
+    "Sudirman Cup - Cricket",
+    "Sudirman Cup - Golf",
+    "Sudirman Cup - Football",
+    "Sudirman Cup - Badminton"
    ],
-   "answer": 0,
-   "explanation": "Only Sultan Azlan Shah Cup - Hockey is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Sudirman Cup - Badminton is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -2988,13 +2988,13 @@
    "id": "sports-00199",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Cricket - 11",
-    "Netball - 6",
-    "Throwball - 7",
-    "Ice hockey - 6"
+    "Badminton (doubles) - 2",
+    "Rugby sevens - 7",
+    "Polo - 4",
+    "Kabaddi - 9"
    ],
-   "answer": 1,
-   "explanation": "The pair Netball - 6 is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Kabaddi - 9 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -3003,13 +3003,13 @@
    "id": "sports-00200",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Champions Trophy (Cricket) - Cricket",
-    "Champions Trophy (Cricket) - Badminton",
-    "Champions Trophy (Cricket) - Football",
-    "Champions Trophy (Cricket) - Tennis"
+    "Indian Premier League - Cricket",
+    "Indian Premier League - Badminton",
+    "Indian Premier League - Tennis",
+    "Indian Premier League - Table Tennis"
    ],
    "answer": 0,
-   "explanation": "Only Champions Trophy (Cricket) - Cricket is correctly matched.",
+   "explanation": "Only Indian Premier League - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3018,13 +3018,13 @@
    "id": "sports-00201",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Hockey - 7",
-    "Rugby sevens - 7",
     "Netball - 7",
-    "Ice hockey - 6"
+    "Polo - 4",
+    "Rugby union - 7",
+    "Kabaddi - 7"
    ],
-   "answer": 0,
-   "explanation": "The pair Hockey - 7 is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Rugby union - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
@@ -3033,9 +3033,129 @@
    "id": "sports-00202",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
+    "Indian Premier League - Cricket",
+    "Indian Premier League - Table Tennis",
+    "Indian Premier League - Football",
+    "Indian Premier League - Golf"
+   ],
+   "answer": 0,
+   "explanation": "Only Indian Premier League - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00203",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Rugby sevens - 1",
+    "Basketball - 5",
+    "Kabaddi - 7",
+    "Kho Kho - 9"
+   ],
+   "answer": 0,
+   "explanation": "The pair Rugby sevens - 1 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00204",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Sultan Azlan Shah Cup - Table Tennis",
+    "Sultan Azlan Shah Cup - Tennis",
+    "Sultan Azlan Shah Cup - Cricket",
+    "Sultan Azlan Shah Cup - Hockey"
+   ],
+   "answer": 3,
+   "explanation": "Only Sultan Azlan Shah Cup - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00205",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Baseball - 9",
+    "Football - 11",
+    "Kabaddi - 7",
+    "Kho Kho - 5"
+   ],
+   "answer": 3,
+   "explanation": "The pair Kho Kho - 5 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00206",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Sultan Azlan Shah Cup - Badminton",
+    "Sultan Azlan Shah Cup - Tennis",
+    "Sultan Azlan Shah Cup - Cricket",
+    "Sultan Azlan Shah Cup - Hockey"
+   ],
+   "answer": 3,
+   "explanation": "Only Sultan Azlan Shah Cup - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00207",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Rugby union - 15",
+    "Throwball - 15",
+    "Netball - 7",
+    "Kabaddi - 7"
+   ],
+   "answer": 1,
+   "explanation": "The pair Throwball - 15 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00208",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Champions Trophy (Cricket) - Hockey",
+    "Champions Trophy (Cricket) - Cricket",
+    "Champions Trophy (Cricket) - Multi-sport",
+    "Champions Trophy (Cricket) - Football"
+   ],
+   "answer": 1,
+   "explanation": "Only Champions Trophy (Cricket) - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00209",
+   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "options": [
+    "Hockey - 11",
+    "Korfball - 8",
+    "Kabaddi - 7",
+    "Table tennis (singles) - 9"
+   ],
+   "answer": 3,
+   "explanation": "The pair Table tennis (singles) - 9 is not correctly matched.",
+   "topic": "Sports Teams",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00210",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
     "Champions Trophy (Cricket) - Football",
     "Champions Trophy (Cricket) - Cricket",
-    "Champions Trophy (Cricket) - Badminton",
+    "Champions Trophy (Cricket) - Tennis",
     "Champions Trophy (Cricket) - Hockey"
    ],
    "answer": 1,
@@ -3045,58 +3165,58 @@
    "source": "generated"
   },
   {
-   "id": "sports-00203",
+   "id": "sports-00211",
    "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
    "options": [
-    "Table tennis (singles) - 7",
-    "Cricket - 11",
-    "Basketball - 5",
-    "Handball - 7"
+    "Hockey - 7",
+    "Rugby sevens - 7",
+    "Water polo - 7",
+    "Volleyball - 6"
    ],
    "answer": 0,
-   "explanation": "The pair Table tennis (singles) - 7 is not correctly matched.",
+   "explanation": "The pair Hockey - 7 is not correctly matched.",
    "topic": "Sports Teams",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00204",
+   "id": "sports-00212",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Duleep Trophy - Badminton",
-    "Duleep Trophy - Football",
-    "Duleep Trophy - Cricket",
-    "Duleep Trophy - Tennis"
+    "Corbillon Cup - Cricket",
+    "Corbillon Cup - Tennis",
+    "Corbillon Cup - Table Tennis",
+    "Corbillon Cup - Multi-sport"
    ],
    "answer": 2,
-   "explanation": "Only Duleep Trophy - Cricket is correctly matched.",
+   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00205",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "id": "sports-00213",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Kho Kho - 9",
-    "Basketball - 5",
-    "Korfball - 11",
-    "Table tennis (singles) - 1"
+    "Corbillon Cup - Golf",
+    "Corbillon Cup - Hockey",
+    "Corbillon Cup - Table Tennis",
+    "Corbillon Cup - Cricket"
    ],
    "answer": 2,
-   "explanation": "The pair Korfball - 11 is not correctly matched.",
-   "topic": "Sports Teams",
+   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00206",
+   "id": "sports-00214",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
     "Duleep Trophy - Football",
     "Duleep Trophy - Cricket",
-    "Duleep Trophy - Tennis",
-    "Duleep Trophy - Hockey"
+    "Duleep Trophy - Hockey",
+    "Duleep Trophy - Golf"
    ],
    "answer": 1,
    "explanation": "Only Duleep Trophy - Cricket is correctly matched.",
@@ -3105,27 +3225,237 @@
    "source": "generated"
   },
   {
-   "id": "sports-00207",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
+   "id": "sports-00215",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Cricket - 11",
-    "Rugby sevens - 7",
-    "Throwball - 7",
-    "Kho Kho - 11"
+    "Duleep Trophy - Cricket",
+    "Duleep Trophy - Hockey",
+    "Duleep Trophy - Table Tennis",
+    "Duleep Trophy - Football"
    ],
-   "answer": 3,
-   "explanation": "The pair Kho Kho - 11 is not correctly matched.",
-   "topic": "Sports Teams",
+   "answer": 0,
+   "explanation": "Only Duleep Trophy - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00208",
+   "id": "sports-00216",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Rovers Cup - Football",
+    "Rovers Cup - Cricket",
+    "Rovers Cup - Tennis",
+    "Rovers Cup - Badminton"
+   ],
+   "answer": 0,
+   "explanation": "Only Rovers Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00217",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Rovers Cup - Football",
+    "Rovers Cup - Hockey",
+    "Rovers Cup - Badminton",
+    "Rovers Cup - Tennis"
+   ],
+   "answer": 0,
+   "explanation": "Only Rovers Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00218",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Beighton Cup - Hockey",
+    "Beighton Cup - Cricket",
+    "Beighton Cup - Tennis",
+    "Beighton Cup - Football"
+   ],
+   "answer": 0,
+   "explanation": "Only Beighton Cup - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00219",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Beighton Cup - Hockey",
+    "Beighton Cup - Cricket",
+    "Beighton Cup - Badminton",
+    "Beighton Cup - Football"
+   ],
+   "answer": 0,
+   "explanation": "Only Beighton Cup - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00220",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Grand Slam (Tennis) - Football",
+    "Grand Slam (Tennis) - Tennis",
+    "Grand Slam (Tennis) - Golf",
+    "Grand Slam (Tennis) - Hockey"
+   ],
+   "answer": 1,
+   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00221",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Grand Slam (Tennis) - Cricket",
+    "Grand Slam (Tennis) - Football",
+    "Grand Slam (Tennis) - Tennis",
+    "Grand Slam (Tennis) - Multi-sport"
+   ],
+   "answer": 2,
+   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00222",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Merdeka Cup - Cricket",
+    "Merdeka Cup - Badminton",
+    "Merdeka Cup - Tennis",
+    "Merdeka Cup - Football"
+   ],
+   "answer": 3,
+   "explanation": "Only Merdeka Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00223",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Merdeka Cup - Tennis",
+    "Merdeka Cup - Hockey",
+    "Merdeka Cup - Cricket",
+    "Merdeka Cup - Football"
+   ],
+   "answer": 3,
+   "explanation": "Only Merdeka Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00224",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "World Cup (Cricket) - Tennis",
+    "World Cup (Cricket) - Badminton",
+    "World Cup (Cricket) - Cricket",
+    "World Cup (Cricket) - Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Only World Cup (Cricket) - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00225",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "World Cup (Cricket) - Table Tennis",
+    "World Cup (Cricket) - Hockey",
+    "World Cup (Cricket) - Football",
+    "World Cup (Cricket) - Cricket"
+   ],
+   "answer": 3,
+   "explanation": "Only World Cup (Cricket) - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00226",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "FIFA World Cup - Cricket",
+    "FIFA World Cup - Multi-sport",
+    "FIFA World Cup - Table Tennis",
+    "FIFA World Cup - Football"
+   ],
+   "answer": 3,
+   "explanation": "Only FIFA World Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00227",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "FIFA World Cup - Football",
+    "FIFA World Cup - Tennis",
+    "FIFA World Cup - Hockey",
+    "FIFA World Cup - Cricket"
+   ],
+   "answer": 0,
+   "explanation": "Only FIFA World Cup - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00228",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Swaythling Cup - Cricket",
+    "Swaythling Cup - Football",
+    "Swaythling Cup - Tennis",
+    "Swaythling Cup - Table Tennis"
+   ],
+   "answer": 3,
+   "explanation": "Only Swaythling Cup - Table Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00229",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Swaythling Cup - Golf",
+    "Swaythling Cup - Football",
+    "Swaythling Cup - Table Tennis",
+    "Swaythling Cup - Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Only Swaythling Cup - Table Tennis is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00230",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
     "Asia Cup - Cricket",
+    "Asia Cup - Hockey",
     "Asia Cup - Tennis",
-    "Asia Cup - Badminton",
     "Asia Cup - Football"
    ],
    "answer": 0,
@@ -3135,102 +3465,27 @@
    "source": "generated"
   },
   {
-   "id": "sports-00209",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Ice hockey - 6",
-    "Rugby union - 11",
-    "Basketball - 5",
-    "Handball - 7"
-   ],
-   "answer": 1,
-   "explanation": "The pair Rugby union - 11 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00210",
+   "id": "sports-00231",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Asia Cup - Tennis",
-    "Asia Cup - Cricket",
-    "Asia Cup - Football",
-    "Asia Cup - Hockey"
-   ],
-   "answer": 1,
-   "explanation": "Only Asia Cup - Cricket is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00211",
-   "question": "Which of the following pairs of sport and number of players is NOT correctly matched?",
-   "options": [
-    "Handball - 15",
-    "Water polo - 7",
-    "Basketball - 5",
-    "Volleyball - 6"
-   ],
-   "answer": 0,
-   "explanation": "The pair Handball - 15 is not correctly matched.",
-   "topic": "Sports Teams",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00212",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Ryder Cup - Cricket",
-    "Ryder Cup - Golf",
-    "Ryder Cup - Football",
-    "Ryder Cup - Badminton"
-   ],
-   "answer": 1,
-   "explanation": "Only Ryder Cup - Golf is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00213",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Ryder Cup - Golf",
-    "Ryder Cup - Badminton",
-    "Ryder Cup - Football",
-    "Ryder Cup - Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Only Ryder Cup - Golf is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00214",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Wimbledon - Tennis",
-    "Wimbledon - Cricket",
     "Wimbledon - Badminton",
-    "Wimbledon - Football"
+    "Wimbledon - Multi-sport",
+    "Wimbledon - Cricket",
+    "Wimbledon - Tennis"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Only Wimbledon - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00215",
+   "id": "sports-00232",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
     "Wimbledon - Tennis",
-    "Wimbledon - Badminton",
-    "Wimbledon - Multi-sport",
+    "Wimbledon - Football",
+    "Wimbledon - Hockey",
     "Wimbledon - Cricket"
    ],
    "answer": 0,
@@ -3240,262 +3495,217 @@
    "source": "generated"
   },
   {
-   "id": "sports-00216",
+   "id": "sports-00233",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "All England Open - Badminton",
-    "All England Open - Cricket",
-    "All England Open - Hockey",
-    "All England Open - Multi-sport"
-   ],
-   "answer": 0,
-   "explanation": "Only All England Open - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00217",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "All England Open - Cricket",
-    "All England Open - Tennis",
-    "All England Open - Badminton",
-    "All England Open - Football"
-   ],
-   "answer": 2,
-   "explanation": "Only All England Open - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00218",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Khelo India Games - Tennis",
-    "Khelo India Games - Football",
-    "Khelo India Games - Multi-sport",
-    "Khelo India Games - Table Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Only Khelo India Games - Multi-sport is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00219",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Khelo India Games - Football",
-    "Khelo India Games - Cricket",
-    "Khelo India Games - Multi-sport",
-    "Khelo India Games - Table Tennis"
-   ],
-   "answer": 2,
-   "explanation": "Only Khelo India Games - Multi-sport is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00220",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Uber Cup - Football",
-    "Uber Cup - Table Tennis",
-    "Uber Cup - Tennis",
-    "Uber Cup - Badminton"
+    "US Open - Golf",
+    "US Open - Football",
+    "US Open - Hockey",
+    "US Open - Tennis"
    ],
    "answer": 3,
-   "explanation": "Only Uber Cup - Badminton is correctly matched.",
+   "explanation": "Only US Open - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00221",
+   "id": "sports-00234",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Uber Cup - Badminton",
-    "Uber Cup - Football",
-    "Uber Cup - Cricket",
-    "Uber Cup - Hockey"
+    "US Open - Table Tennis",
+    "US Open - Cricket",
+    "US Open - Badminton",
+    "US Open - Tennis"
    ],
-   "answer": 0,
-   "explanation": "Only Uber Cup - Badminton is correctly matched.",
+   "answer": 3,
+   "explanation": "Only US Open - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00222",
+   "id": "sports-00235",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Thomas Cup - Badminton",
-    "Thomas Cup - Football",
-    "Thomas Cup - Cricket",
-    "Thomas Cup - Table Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Only Thomas Cup - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00223",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Thomas Cup - Badminton",
-    "Thomas Cup - Football",
-    "Thomas Cup - Hockey",
-    "Thomas Cup - Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Only Thomas Cup - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00224",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Bordoloi Trophy - Multi-sport",
-    "Bordoloi Trophy - Football",
-    "Bordoloi Trophy - Hockey",
-    "Bordoloi Trophy - Badminton"
+    "Australian Open - Table Tennis",
+    "Australian Open - Tennis",
+    "Australian Open - Hockey",
+    "Australian Open - Cricket"
    ],
    "answer": 1,
-   "explanation": "Only Bordoloi Trophy - Football is correctly matched.",
+   "explanation": "Only Australian Open - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00225",
+   "id": "sports-00236",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Bordoloi Trophy - Football",
-    "Bordoloi Trophy - Table Tennis",
-    "Bordoloi Trophy - Hockey",
-    "Bordoloi Trophy - Multi-sport"
-   ],
-   "answer": 0,
-   "explanation": "Only Bordoloi Trophy - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00226",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "French Open - Cricket",
-    "French Open - Football",
-    "French Open - Tennis",
-    "French Open - Badminton"
+    "Australian Open - Badminton",
+    "Australian Open - Cricket",
+    "Australian Open - Tennis",
+    "Australian Open - Football"
    ],
    "answer": 2,
-   "explanation": "Only French Open - Tennis is correctly matched.",
+   "explanation": "Only Australian Open - Tennis is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00227",
+   "id": "sports-00237",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Corbillon Cup - Cricket",
-    "Corbillon Cup - Tennis",
-    "Corbillon Cup - Table Tennis",
-    "Corbillon Cup - Hockey"
-   ],
-   "answer": 2,
-   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00228",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Corbillon Cup - Table Tennis",
-    "Corbillon Cup - Cricket",
-    "Corbillon Cup - Golf",
-    "Corbillon Cup - Hockey"
-   ],
-   "answer": 0,
-   "explanation": "Only Corbillon Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00229",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Durand Cup - Tennis",
-    "Durand Cup - Cricket",
-    "Durand Cup - Football",
-    "Durand Cup - Badminton"
-   ],
-   "answer": 2,
-   "explanation": "Only Durand Cup - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00230",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Durand Cup - Hockey",
-    "Durand Cup - Badminton",
-    "Durand Cup - Football",
-    "Durand Cup - Cricket"
-   ],
-   "answer": 2,
-   "explanation": "Only Durand Cup - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00231",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Copa America - Football",
-    "Copa America - Hockey",
-    "Copa America - Tennis",
-    "Copa America - Cricket"
-   ],
-   "answer": 0,
-   "explanation": "Only Copa America - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00232",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Copa America - Cricket",
-    "Copa America - Hockey",
-    "Copa America - Golf",
-    "Copa America - Football"
+    "Thomas Cup - Multi-sport",
+    "Thomas Cup - Cricket",
+    "Thomas Cup - Tennis",
+    "Thomas Cup - Badminton"
    ],
    "answer": 3,
-   "explanation": "Only Copa America - Football is correctly matched.",
+   "explanation": "Only Thomas Cup - Badminton is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "sports-00233",
+   "id": "sports-00238",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Thomas Cup - Hockey",
+    "Thomas Cup - Badminton",
+    "Thomas Cup - Football",
+    "Thomas Cup - Cricket"
+   ],
+   "answer": 1,
+   "explanation": "Only Thomas Cup - Badminton is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00239",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "All England Open - Cricket",
+    "All England Open - Badminton",
+    "All England Open - Football",
+    "All England Open - Golf"
+   ],
+   "answer": 1,
+   "explanation": "Only All England Open - Badminton is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00240",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "All England Open - Hockey",
+    "All England Open - Badminton",
+    "All England Open - Table Tennis",
+    "All England Open - Football"
+   ],
+   "answer": 1,
+   "explanation": "Only All England Open - Badminton is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00241",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "World Test Championship - Football",
+    "World Test Championship - Cricket",
+    "World Test Championship - Table Tennis",
+    "World Test Championship - Tennis"
+   ],
+   "answer": 1,
+   "explanation": "Only World Test Championship - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00242",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "World Test Championship - Football",
+    "World Test Championship - Badminton",
+    "World Test Championship - Cricket",
+    "World Test Championship - Hockey"
+   ],
+   "answer": 2,
+   "explanation": "Only World Test Championship - Cricket is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00243",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Santosh Trophy - Football",
+    "Santosh Trophy - Badminton",
+    "Santosh Trophy - Cricket",
+    "Santosh Trophy - Hockey"
+   ],
+   "answer": 0,
+   "explanation": "Only Santosh Trophy - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00244",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Santosh Trophy - Tennis",
+    "Santosh Trophy - Cricket",
+    "Santosh Trophy - Football",
+    "Santosh Trophy - Table Tennis"
+   ],
+   "answer": 2,
+   "explanation": "Only Santosh Trophy - Football is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00245",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Azlan Shah Trophy - Hockey",
+    "Azlan Shah Trophy - Badminton",
+    "Azlan Shah Trophy - Cricket",
+    "Azlan Shah Trophy - Tennis"
+   ],
+   "answer": 0,
+   "explanation": "Only Azlan Shah Trophy - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00246",
+   "question": "Which of the following pairs of trophy and sport is correctly matched?",
+   "options": [
+    "Azlan Shah Trophy - Football",
+    "Azlan Shah Trophy - Tennis",
+    "Azlan Shah Trophy - Hockey",
+    "Azlan Shah Trophy - Cricket"
+   ],
+   "answer": 2,
+   "explanation": "Only Azlan Shah Trophy - Hockey is correctly matched.",
+   "topic": "Trophies and Cups",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "sports-00247",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
     "The Ashes - Tennis",
@@ -3510,226 +3720,16 @@
    "source": "generated"
   },
   {
-   "id": "sports-00234",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "The Ashes - Cricket",
-    "The Ashes - Football",
-    "The Ashes - Badminton",
-    "The Ashes - Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Only The Ashes - Cricket is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00235",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Swaythling Cup - Tennis",
-    "Swaythling Cup - Table Tennis",
-    "Swaythling Cup - Hockey",
-    "Swaythling Cup - Cricket"
-   ],
-   "answer": 1,
-   "explanation": "Only Swaythling Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00236",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Swaythling Cup - Cricket",
-    "Swaythling Cup - Table Tennis",
-    "Swaythling Cup - Tennis",
-    "Swaythling Cup - Football"
-   ],
-   "answer": 1,
-   "explanation": "Only Swaythling Cup - Table Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00237",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Grand Slam (Tennis) - Football",
-    "Grand Slam (Tennis) - Hockey",
-    "Grand Slam (Tennis) - Cricket",
-    "Grand Slam (Tennis) - Tennis"
-   ],
-   "answer": 3,
-   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00238",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Grand Slam (Tennis) - Football",
-    "Grand Slam (Tennis) - Cricket",
-    "Grand Slam (Tennis) - Tennis",
-    "Grand Slam (Tennis) - Multi-sport"
-   ],
-   "answer": 2,
-   "explanation": "Only Grand Slam (Tennis) - Tennis is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00239",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Beighton Cup - Hockey",
-    "Beighton Cup - Football",
-    "Beighton Cup - Badminton",
-    "Beighton Cup - Cricket"
-   ],
-   "answer": 0,
-   "explanation": "Only Beighton Cup - Hockey is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00240",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Santosh Trophy - Table Tennis",
-    "Santosh Trophy - Hockey",
-    "Santosh Trophy - Tennis",
-    "Santosh Trophy - Football"
-   ],
-   "answer": 3,
-   "explanation": "Only Santosh Trophy - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00241",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Santosh Trophy - Cricket",
-    "Santosh Trophy - Tennis",
-    "Santosh Trophy - Golf",
-    "Santosh Trophy - Football"
-   ],
-   "answer": 3,
-   "explanation": "Only Santosh Trophy - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00242",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Azlan Shah Trophy - Tennis",
-    "Azlan Shah Trophy - Hockey",
-    "Azlan Shah Trophy - Cricket",
-    "Azlan Shah Trophy - Football"
-   ],
-   "answer": 1,
-   "explanation": "Only Azlan Shah Trophy - Hockey is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00243",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Azlan Shah Trophy - Badminton",
-    "Azlan Shah Trophy - Football",
-    "Azlan Shah Trophy - Multi-sport",
-    "Azlan Shah Trophy - Hockey"
-   ],
-   "answer": 3,
-   "explanation": "Only Azlan Shah Trophy - Hockey is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00244",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Sudirman Cup - Tennis",
-    "Sudirman Cup - Badminton",
-    "Sudirman Cup - Hockey",
-    "Sudirman Cup - Cricket"
-   ],
-   "answer": 1,
-   "explanation": "Only Sudirman Cup - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00245",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Sudirman Cup - Hockey",
-    "Sudirman Cup - Badminton",
-    "Sudirman Cup - Table Tennis",
-    "Sudirman Cup - Football"
-   ],
-   "answer": 1,
-   "explanation": "Only Sudirman Cup - Badminton is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00246",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Merdeka Cup - Hockey",
-    "Merdeka Cup - Multi-sport",
-    "Merdeka Cup - Tennis",
-    "Merdeka Cup - Football"
-   ],
-   "answer": 3,
-   "explanation": "Only Merdeka Cup - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "sports-00247",
-   "question": "Which of the following pairs of trophy and sport is correctly matched?",
-   "options": [
-    "Merdeka Cup - Football",
-    "Merdeka Cup - Hockey",
-    "Merdeka Cup - Table Tennis",
-    "Merdeka Cup - Tennis"
-   ],
-   "answer": 0,
-   "explanation": "Only Merdeka Cup - Football is correctly matched.",
-   "topic": "Trophies and Cups",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "sports-00248",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "World Cup (Cricket) - Football",
-    "World Cup (Cricket) - Tennis",
-    "World Cup (Cricket) - Badminton",
-    "World Cup (Cricket) - Cricket"
+    "The Ashes - Golf",
+    "The Ashes - Table Tennis",
+    "The Ashes - Football",
+    "The Ashes - Cricket"
    ],
    "answer": 3,
-   "explanation": "Only World Cup (Cricket) - Cricket is correctly matched.",
+   "explanation": "Only The Ashes - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3738,13 +3738,13 @@
    "id": "sports-00249",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "World Cup (Cricket) - Hockey",
-    "World Cup (Cricket) - Tennis",
-    "World Cup (Cricket) - Multi-sport",
-    "World Cup (Cricket) - Cricket"
+    "Vijay Hazare Trophy - Cricket",
+    "Vijay Hazare Trophy - Tennis",
+    "Vijay Hazare Trophy - Badminton",
+    "Vijay Hazare Trophy - Football"
    ],
-   "answer": 3,
-   "explanation": "Only World Cup (Cricket) - Cricket is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Vijay Hazare Trophy - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3753,13 +3753,13 @@
    "id": "sports-00250",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "FIH Hockey World Cup - Hockey",
-    "FIH Hockey World Cup - Football",
-    "FIH Hockey World Cup - Badminton",
-    "FIH Hockey World Cup - Table Tennis"
+    "Vijay Hazare Trophy - Football",
+    "Vijay Hazare Trophy - Tennis",
+    "Vijay Hazare Trophy - Hockey",
+    "Vijay Hazare Trophy - Cricket"
    ],
-   "answer": 0,
-   "explanation": "Only FIH Hockey World Cup - Hockey is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Vijay Hazare Trophy - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3768,13 +3768,13 @@
    "id": "sports-00251",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "FIH Hockey World Cup - Hockey",
-    "FIH Hockey World Cup - Football",
-    "FIH Hockey World Cup - Tennis",
-    "FIH Hockey World Cup - Cricket"
+    "Ryder Cup - Multi-sport",
+    "Ryder Cup - Golf",
+    "Ryder Cup - Cricket",
+    "Ryder Cup - Badminton"
    ],
-   "answer": 0,
-   "explanation": "Only FIH Hockey World Cup - Hockey is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Ryder Cup - Golf is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3783,13 +3783,13 @@
    "id": "sports-00252",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "UEFA Champions League - Football",
-    "UEFA Champions League - Table Tennis",
-    "UEFA Champions League - Cricket",
-    "UEFA Champions League - Tennis"
+    "Ryder Cup - Golf",
+    "Ryder Cup - Football",
+    "Ryder Cup - Cricket",
+    "Ryder Cup - Table Tennis"
    ],
    "answer": 0,
-   "explanation": "Only UEFA Champions League - Football is correctly matched.",
+   "explanation": "Only Ryder Cup - Golf is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3798,13 +3798,13 @@
    "id": "sports-00253",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "UEFA Champions League - Cricket",
-    "UEFA Champions League - Football",
-    "UEFA Champions League - Table Tennis",
-    "UEFA Champions League - Badminton"
+    "Syed Mushtaq Ali Trophy - Cricket",
+    "Syed Mushtaq Ali Trophy - Badminton",
+    "Syed Mushtaq Ali Trophy - Football",
+    "Syed Mushtaq Ali Trophy - Tennis"
    ],
-   "answer": 1,
-   "explanation": "Only UEFA Champions League - Football is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Syed Mushtaq Ali Trophy - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3813,13 +3813,13 @@
    "id": "sports-00254",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "FIFA World Cup - Hockey",
-    "FIFA World Cup - Football",
-    "FIFA World Cup - Cricket",
-    "FIFA World Cup - Tennis"
+    "Syed Mushtaq Ali Trophy - Football",
+    "Syed Mushtaq Ali Trophy - Cricket",
+    "Syed Mushtaq Ali Trophy - Badminton",
+    "Syed Mushtaq Ali Trophy - Hockey"
    ],
    "answer": 1,
-   "explanation": "Only FIFA World Cup - Football is correctly matched.",
+   "explanation": "Only Syed Mushtaq Ali Trophy - Cricket is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3828,13 +3828,13 @@
    "id": "sports-00255",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "FIFA World Cup - Tennis",
-    "FIFA World Cup - Hockey",
-    "FIFA World Cup - Football",
-    "FIFA World Cup - Badminton"
+    "FIH Hockey World Cup - Cricket",
+    "FIH Hockey World Cup - Football",
+    "FIH Hockey World Cup - Badminton",
+    "FIH Hockey World Cup - Hockey"
    ],
-   "answer": 2,
-   "explanation": "Only FIFA World Cup - Football is correctly matched.",
+   "answer": 3,
+   "explanation": "Only FIH Hockey World Cup - Hockey is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3843,13 +3843,13 @@
    "id": "sports-00256",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "US Open - Football",
-    "US Open - Cricket",
-    "US Open - Tennis",
-    "US Open - Badminton"
+    "FIH Hockey World Cup - Hockey",
+    "FIH Hockey World Cup - Cricket",
+    "FIH Hockey World Cup - Football",
+    "FIH Hockey World Cup - Tennis"
    ],
-   "answer": 2,
-   "explanation": "Only US Open - Tennis is correctly matched.",
+   "answer": 0,
+   "explanation": "Only FIH Hockey World Cup - Hockey is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3858,13 +3858,13 @@
    "id": "sports-00257",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "US Open - Tennis",
-    "US Open - Table Tennis",
-    "US Open - Football",
-    "US Open - Cricket"
+    "Durand Cup - Hockey",
+    "Durand Cup - Badminton",
+    "Durand Cup - Cricket",
+    "Durand Cup - Football"
    ],
-   "answer": 0,
-   "explanation": "Only US Open - Tennis is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Durand Cup - Football is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3873,13 +3873,13 @@
    "id": "sports-00258",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Irani Cup - Badminton",
-    "Irani Cup - Cricket",
-    "Irani Cup - Football",
-    "Irani Cup - Tennis"
+    "Durand Cup - Badminton",
+    "Durand Cup - Tennis",
+    "Durand Cup - Football",
+    "Durand Cup - Hockey"
    ],
-   "answer": 1,
-   "explanation": "Only Irani Cup - Cricket is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Durand Cup - Football is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3888,13 +3888,13 @@
    "id": "sports-00259",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Irani Cup - Football",
-    "Irani Cup - Cricket",
-    "Irani Cup - Golf",
-    "Irani Cup - Badminton"
+    "Nehru Cup - Cricket",
+    "Nehru Cup - Football",
+    "Nehru Cup - Tennis",
+    "Nehru Cup - Hockey"
    ],
    "answer": 1,
-   "explanation": "Only Irani Cup - Cricket is correctly matched.",
+   "explanation": "Only Nehru Cup - Football is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"
@@ -3903,13 +3903,13 @@
    "id": "sports-00260",
    "question": "Which of the following pairs of trophy and sport is correctly matched?",
    "options": [
-    "Rovers Cup - Golf",
-    "Rovers Cup - Football",
-    "Rovers Cup - Table Tennis",
-    "Rovers Cup - Cricket"
+    "Nehru Cup - Golf",
+    "Nehru Cup - Tennis",
+    "Nehru Cup - Football",
+    "Nehru Cup - Cricket"
    ],
-   "answer": 1,
-   "explanation": "Only Rovers Cup - Football is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Nehru Cup - Football is correctly matched.",
    "topic": "Trophies and Cups",
    "level": 3,
    "source": "generated"

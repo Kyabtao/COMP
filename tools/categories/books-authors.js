@@ -347,12 +347,12 @@
    "id": "books-authors-00023",
    "question": "Who is the author of Autobiography of a Yogi?",
    "options": [
-    "Sigmund Freud",
-    "Paramahansa Yogananda",
+    "Adam Smith",
     "Jawaharlal Nehru",
-    "Stephen Hawking"
+    "Paramahansa Yogananda",
+    "Sigmund Freud"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Autobiography of a Yogi is written by Paramahansa Yogananda.",
    "topic": "Books and Authors",
    "level": 2,
@@ -362,12 +362,12 @@
    "id": "books-authors-00024",
    "question": "Who is the author of David Copperfield?",
    "options": [
-    "Adam Smith",
-    "Arundhati Roy",
+    "Charles Dickens",
     "Shrilal Shukla",
-    "Charles Dickens"
+    "Rabindranath Tagore",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "David Copperfield is written by Charles Dickens.",
    "topic": "Books and Authors",
    "level": 2,
@@ -377,12 +377,12 @@
    "id": "books-authors-00025",
    "question": "Who is the author of The Iliad?",
    "options": [
-    "Dante Alighieri",
-    "Homer",
-    "Jane Austen",
-    "Shrilal Shukla"
+    "Sigmund Freud",
+    "Ved Vyasa",
+    "Vishnu Sharma",
+    "Homer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Iliad is written by Homer.",
    "topic": "Books and Authors",
    "level": 2,
@@ -393,9 +393,9 @@
    "question": "Who is the author of An Autobiography (Toward Freedom)?",
    "options": [
     "Jawaharlal Nehru",
+    "Karl Marx and Friedrich Engels",
     "Rabindranath Tagore",
-    "Arundhati Roy",
-    "Homer"
+    "Adolf Hitler"
    ],
    "answer": 0,
    "explanation": "An Autobiography (Toward Freedom) is written by Jawaharlal Nehru.",
@@ -407,12 +407,12 @@
    "id": "books-authors-00027",
    "question": "Who is the author of Abhijnanashakuntalam?",
    "options": [
-    "Mahatma Gandhi",
-    "Rabindranath Tagore",
-    "Dante Alighieri",
-    "Kalidasa"
+    "Kalidasa",
+    "Jawaharlal Nehru",
+    "Sigmund Freud",
+    "Helen Keller"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Abhijnanashakuntalam is written by Kalidasa.",
    "topic": "Books and Authors",
    "level": 2,
@@ -422,12 +422,12 @@
    "id": "books-authors-00028",
    "question": "Who is the author of Raag Darbari?",
    "options": [
-    "Shrilal Shukla",
-    "Milkha Singh",
-    "Maxim Gorky",
-    "Plato"
+    "Sigmund Freud",
+    "Plato",
+    "Paramahansa Yogananda",
+    "Shrilal Shukla"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Raag Darbari is written by Shrilal Shukla.",
    "topic": "Books and Authors",
    "level": 2,
@@ -438,9 +438,9 @@
    "question": "Who is the author of The Divine Comedy?",
    "options": [
     "Dante Alighieri",
-    "Charles Dickens",
-    "Sachin Tendulkar",
-    "Kalidasa"
+    "Paramahansa Yogananda",
+    "Salman Rushdie",
+    "Maulana Abul Kalam Azad"
    ],
    "answer": 0,
    "explanation": "The Divine Comedy is written by Dante Alighieri.",
@@ -452,12 +452,12 @@
    "id": "books-authors-00030",
    "question": "Who is the author of The Story of My Life?",
    "options": [
-    "Sigmund Freud",
-    "Helen Keller",
-    "Rabindranath Tagore",
-    "Milkha Singh"
+    "Rudyard Kipling",
+    "Paramahansa Yogananda",
+    "Maulana Abul Kalam Azad",
+    "Helen Keller"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Story of My Life is written by Helen Keller.",
    "topic": "Books and Authors",
    "level": 2,
@@ -467,12 +467,12 @@
    "id": "books-authors-00031",
    "question": "Who is the author of India 2020?",
    "options": [
-    "Sigmund Freud",
-    "Jane Austen",
-    "Kalidasa",
-    "A. P. J. Abdul Kalam"
+    "A. P. J. Abdul Kalam",
+    "Homer",
+    "Munshi Premchand",
+    "Mahatma Gandhi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "India 2020 is written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
    "level": 2,
@@ -482,12 +482,12 @@
    "id": "books-authors-00032",
    "question": "Who is the author of The Wealth of Nations?",
    "options": [
+    "Ved Vyasa",
     "Adam Smith",
-    "Charles Dickens",
-    "Jonathan Swift",
-    "Charles Darwin"
+    "Leo Tolstoy",
+    "Jawaharlal Nehru"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The Wealth of Nations is written by Adam Smith.",
    "topic": "Books and Authors",
    "level": 2,
@@ -497,12 +497,12 @@
    "id": "books-authors-00033",
    "question": "Who is the author of Hamlet?",
    "options": [
-    "Sachin Tendulkar",
-    "Munshi Premchand",
-    "Arundhati Roy",
-    "William Shakespeare"
+    "Maxim Gorky",
+    "William Shakespeare",
+    "John Milton",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Hamlet is written by William Shakespeare.",
    "topic": "Books and Authors",
    "level": 2,
@@ -512,12 +512,12 @@
    "id": "books-authors-00034",
    "question": "Who is the author of Ignited Minds?",
    "options": [
-    "Sigmund Freud",
     "A. P. J. Abdul Kalam",
-    "Adam Smith",
-    "Mary Kom"
+    "Salman Rushdie",
+    "Plato",
+    "John Milton"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Ignited Minds is written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
    "level": 2,
@@ -527,12 +527,12 @@
    "id": "books-authors-00035",
    "question": "Who is the author of India Wins Freedom?",
    "options": [
-    "William Shakespeare",
-    "Jonathan Swift",
-    "Karl Marx",
-    "Maulana Abul Kalam Azad"
+    "Maulana Abul Kalam Azad",
+    "Vishnu Sharma",
+    "Karl Marx and Friedrich Engels",
+    "Karl Marx"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "India Wins Freedom is written by Maulana Abul Kalam Azad.",
    "topic": "Books and Authors",
    "level": 2,
@@ -542,12 +542,12 @@
    "id": "books-authors-00036",
    "question": "Who is the author of Gitanjali and Other Songs?",
    "options": [
-    "Jawaharlal Nehru",
     "Rabindranath Tagore",
-    "Adolf Hitler",
-    "Karl Marx"
+    "Vishnu Sharma",
+    "Helen Keller",
+    "Salman Rushdie"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Gitanjali and Other Songs is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
@@ -557,12 +557,12 @@
    "id": "books-authors-00037",
    "question": "Who is the author of Discovery of India?",
    "options": [
+    "Paramahansa Yogananda",
+    "Arundhati Roy",
     "Jawaharlal Nehru",
-    "Maulana Abul Kalam Azad",
-    "Rabindranath Tagore",
-    "A. P. J. Abdul Kalam"
+    "Charles Dickens"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Discovery of India is written by Jawaharlal Nehru.",
    "topic": "Books and Authors",
    "level": 2,
@@ -572,12 +572,12 @@
    "id": "books-authors-00038",
    "question": "Who is the author of On the Origin of Species?",
    "options": [
-    "John Milton",
     "Charles Darwin",
-    "Adolf Hitler",
-    "Plato"
+    "Jawaharlal Nehru",
+    "Rabindranath Tagore",
+    "Kalidasa"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "On the Origin of Species is written by Charles Darwin.",
    "topic": "Books and Authors",
    "level": 2,
@@ -587,12 +587,12 @@
    "id": "books-authors-00039",
    "question": "Who is the author of Playing It My Way?",
    "options": [
-    "Rabindranath Tagore",
-    "Sachin Tendulkar",
+    "Stephen Hawking",
+    "Dante Alighieri",
     "William Shakespeare",
-    "Phanishwar Nath Renu"
+    "Sachin Tendulkar"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Playing It My Way is written by Sachin Tendulkar.",
    "topic": "Books and Authors",
    "level": 2,
@@ -602,12 +602,12 @@
    "id": "books-authors-00040",
    "question": "Who is the author of A Brief History of Time?",
    "options": [
+    "Sachin Tendulkar",
     "A. P. J. Abdul Kalam",
     "Stephen Hawking",
-    "Salman Rushdie",
-    "Charles Dickens"
+    "Leo Tolstoy"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "A Brief History of Time is written by Stephen Hawking.",
    "topic": "Books and Authors",
    "level": 2,
@@ -617,12 +617,12 @@
    "id": "books-authors-00041",
    "question": "Who is the author of The Origin of Species by Means of Natural Selection?",
    "options": [
-    "Rabindranath Tagore",
-    "Charles Darwin",
-    "Jonathan Swift",
-    "Ved Vyasa"
+    "Milkha Singh",
+    "Maxim Gorky",
+    "Leo Tolstoy",
+    "Charles Darwin"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The Origin of Species by Means of Natural Selection is written by Charles Darwin.",
    "topic": "Books and Authors",
    "level": 2,
@@ -632,12 +632,12 @@
    "id": "books-authors-00042",
    "question": "Who is the author of The God of Small Things?",
    "options": [
-    "Homer",
-    "Sachin Tendulkar",
-    "Vishnu Sharma",
-    "Arundhati Roy"
+    "Dante Alighieri",
+    "Arundhati Roy",
+    "Charles Dickens",
+    "Rabindranath Tagore"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The God of Small Things is written by Arundhati Roy.",
    "topic": "Books and Authors",
    "level": 2,
@@ -647,12 +647,12 @@
    "id": "books-authors-00043",
    "question": "Who is the author of Broken Wings?",
    "options": [
-    "Ved Vyasa",
-    "Helen Keller",
-    "Sarojini Naidu",
-    "Mahatma Gandhi"
+    "Salman Rushdie",
+    "Kalidasa",
+    "Mahatma Gandhi",
+    "Sarojini Naidu"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Broken Wings is written by Sarojini Naidu.",
    "topic": "Books and Authors",
    "level": 2,
@@ -662,12 +662,12 @@
    "id": "books-authors-00044",
    "question": "Who is the author of The Jungle Book?",
    "options": [
-    "Charles Dickens",
-    "Rabindranath Tagore",
-    "Munshi Premchand",
-    "Rudyard Kipling"
+    "Rudyard Kipling",
+    "Mahatma Gandhi",
+    "Nelson Mandela",
+    "Paramahansa Yogananda"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Jungle Book is written by Rudyard Kipling.",
    "topic": "Books and Authors",
    "level": 2,
@@ -677,12 +677,12 @@
    "id": "books-authors-00045",
    "question": "Who is the author of Maila Anchal?",
    "options": [
-    "Phanishwar Nath Renu",
-    "Leo Tolstoy",
-    "Jonathan Swift",
-    "Jawaharlal Nehru"
+    "Rabindranath Tagore",
+    "William Shakespeare",
+    "Shrilal Shukla",
+    "Phanishwar Nath Renu"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Maila Anchal is written by Phanishwar Nath Renu.",
    "topic": "Books and Authors",
    "level": 2,
@@ -692,12 +692,12 @@
    "id": "books-authors-00046",
    "question": "Who is the author of Paradise Lost?",
    "options": [
-    "Sarojini Naidu",
-    "John Milton",
-    "Rabindranath Tagore",
-    "Rudyard Kipling"
+    "Plato",
+    "Salman Rushdie",
+    "Helen Keller",
+    "John Milton"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Paradise Lost is written by John Milton.",
    "topic": "Books and Authors",
    "level": 2,
@@ -707,12 +707,12 @@
    "id": "books-authors-00047",
    "question": "Who is the author of The Interpretation of Dreams?",
    "options": [
-    "Stephen Hawking",
-    "Munshi Premchand",
-    "Mahatma Gandhi",
-    "Sigmund Freud"
+    "Sigmund Freud",
+    "Mary Kom",
+    "Sarojini Naidu",
+    "Charles Darwin"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Interpretation of Dreams is written by Sigmund Freud.",
    "topic": "Books and Authors",
    "level": 2,
@@ -722,12 +722,12 @@
    "id": "books-authors-00048",
    "question": "Who is the author of War and Peace?",
    "options": [
-    "Stephen Hawking",
-    "Jonathan Swift",
     "Leo Tolstoy",
-    "William Shakespeare"
+    "Jawaharlal Nehru",
+    "Milkha Singh",
+    "Mahatma Gandhi"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "War and Peace is written by Leo Tolstoy.",
    "topic": "Books and Authors",
    "level": 2,
@@ -737,12 +737,12 @@
    "id": "books-authors-00049",
    "question": "Who is the author of Ramayana?",
    "options": [
-    "Jane Austen",
-    "Rabindranath Tagore",
+    "Stephen Hawking",
     "Valmiki",
-    "Milkha Singh"
+    "A. P. J. Abdul Kalam",
+    "Arundhati Roy"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Ramayana is written by Valmiki.",
    "topic": "Books and Authors",
    "level": 2,
@@ -752,12 +752,12 @@
    "id": "books-authors-00050",
    "question": "Who is the author of Midnight's Children?",
    "options": [
-    "Homer",
     "Salman Rushdie",
-    "Helen Keller",
-    "Nelson Mandela"
+    "Jane Austen",
+    "Adam Smith",
+    "Mahatma Gandhi"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Midnight's Children is written by Salman Rushdie.",
    "topic": "Books and Authors",
    "level": 2,
@@ -767,10 +767,10 @@
    "id": "books-authors-00051",
    "question": "Who is the author of Gitanjali?",
    "options": [
-    "Vishnu Sharma",
-    "Homer",
+    "Shrilal Shukla",
+    "Adam Smith",
     "Rabindranath Tagore",
-    "Sigmund Freud"
+    "John Milton"
    ],
    "answer": 2,
    "explanation": "Gitanjali is written by Rabindranath Tagore.",
@@ -782,12 +782,12 @@
    "id": "books-authors-00052",
    "question": "Who is the author of The Republic?",
    "options": [
+    "Maxim Gorky",
     "Charles Dickens",
     "Plato",
-    "Valmiki",
-    "A. P. J. Abdul Kalam"
+    "Valmiki"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The Republic is written by Plato.",
    "topic": "Books and Authors",
    "level": 2,
@@ -797,12 +797,12 @@
    "id": "books-authors-00053",
    "question": "Who is the author of Wings of Fire?",
    "options": [
-    "Valmiki",
-    "A. P. J. Abdul Kalam",
-    "Helen Keller",
-    "Sachin Tendulkar"
+    "Ved Vyasa",
+    "Adolf Hitler",
+    "Karl Marx",
+    "A. P. J. Abdul Kalam"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Wings of Fire is written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
    "level": 2,
@@ -812,12 +812,12 @@
    "id": "books-authors-00054",
    "question": "Who is the author of Gaban?",
    "options": [
-    "Sigmund Freud",
+    "Plato",
+    "Nelson Mandela",
     "Munshi Premchand",
-    "Homer",
-    "Charles Darwin"
+    "Milkha Singh"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Gaban is written by Munshi Premchand.",
    "topic": "Books and Authors",
    "level": 2,
@@ -827,12 +827,12 @@
    "id": "books-authors-00055",
    "question": "Who is the author of The Communist Manifesto?",
    "options": [
-    "Mahatma Gandhi",
     "Charles Darwin",
     "Karl Marx and Friedrich Engels",
-    "Rabindranath Tagore"
+    "Nelson Mandela",
+    "Munshi Premchand"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The Communist Manifesto is written by Karl Marx and Friedrich Engels.",
    "topic": "Books and Authors",
    "level": 2,
@@ -842,12 +842,12 @@
    "id": "books-authors-00056",
    "question": "Who is the author of Mahabharata?",
    "options": [
-    "Homer",
-    "Maulana Abul Kalam Azad",
     "Ved Vyasa",
-    "Karl Marx"
+    "Mahatma Gandhi",
+    "Sarojini Naidu",
+    "Rabindranath Tagore"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Mahabharata is written by Ved Vyasa.",
    "topic": "Books and Authors",
    "level": 2,
@@ -857,12 +857,12 @@
    "id": "books-authors-00057",
    "question": "Who is the author of The Odyssey?",
    "options": [
-    "Charles Darwin",
-    "Jawaharlal Nehru",
-    "Plato",
-    "Homer"
+    "Homer",
+    "Kalidasa",
+    "Karl Marx and Friedrich Engels",
+    "Jonathan Swift"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The Odyssey is written by Homer.",
    "topic": "Books and Authors",
    "level": 2,
@@ -872,12 +872,12 @@
    "id": "books-authors-00058",
    "question": "Who is the author of Gitanjali (Song Offerings)?",
    "options": [
+    "Plato",
+    "Milkha Singh",
     "Rabindranath Tagore",
-    "Leo Tolstoy",
-    "Ved Vyasa",
-    "Homer"
+    "Ved Vyasa"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Gitanjali (Song Offerings) is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
@@ -887,12 +887,12 @@
    "id": "books-authors-00059",
    "question": "Who is the author of Oliver Twist?",
    "options": [
-    "Mary Kom",
-    "Homer",
+    "Kalidasa",
     "Charles Dickens",
-    "William Shakespeare"
+    "Maulana Abul Kalam Azad",
+    "Rabindranath Tagore"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Oliver Twist is written by Charles Dickens.",
    "topic": "Books and Authors",
    "level": 2,
@@ -902,12 +902,12 @@
    "id": "books-authors-00060",
    "question": "Who is the author of Pride and Prejudice?",
    "options": [
-    "Sigmund Freud",
+    "Salman Rushdie",
+    "Plato",
     "Jane Austen",
-    "Arundhati Roy",
-    "Charles Dickens"
+    "William Shakespeare"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Pride and Prejudice is written by Jane Austen.",
    "topic": "Books and Authors",
    "level": 2,
@@ -917,12 +917,12 @@
    "id": "books-authors-00061",
    "question": "Who is the author of Arthashastra?",
    "options": [
+    "John Milton",
     "Charles Darwin",
-    "Rabindranath Tagore",
-    "Kautilya",
-    "A. P. J. Abdul Kalam"
+    "Leo Tolstoy",
+    "Kautilya"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Arthashastra is written by Kautilya.",
    "topic": "Books and Authors",
    "level": 2,
@@ -932,12 +932,12 @@
    "id": "books-authors-00062",
    "question": "Who is the author of Mother?",
    "options": [
-    "Maxim Gorky",
-    "Vishnu Sharma",
+    "Adam Smith",
+    "Charles Darwin",
     "Plato",
-    "Homer"
+    "Maxim Gorky"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Mother is written by Maxim Gorky.",
    "topic": "Books and Authors",
    "level": 2,
@@ -947,12 +947,12 @@
    "id": "books-authors-00063",
    "question": "Who is the author of Gitanjali: Rabindranath Tagore's Nobel work?",
    "options": [
+    "Sachin Tendulkar",
+    "Munshi Premchand",
     "Rabindranath Tagore",
-    "A. P. J. Abdul Kalam",
-    "Mary Kom",
-    "Karl Marx"
+    "Maxim Gorky"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Gitanjali: Rabindranath Tagore's Nobel work is written by Rabindranath Tagore.",
    "topic": "Books and Authors",
    "level": 2,
@@ -962,12 +962,12 @@
    "id": "books-authors-00064",
    "question": "Who is the author of Romeo and Juliet?",
    "options": [
-    "Jonathan Swift",
-    "Plato",
+    "Homer",
     "William Shakespeare",
-    "Vishnu Sharma"
+    "Plato",
+    "Phanishwar Nath Renu"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Romeo and Juliet is written by William Shakespeare.",
    "topic": "Books and Authors",
    "level": 2,
@@ -977,10 +977,10 @@
    "id": "books-authors-00065",
    "question": "Who is the author of Gulliver's Travels?",
    "options": [
-    "Kalidasa",
+    "Valmiki",
     "Jonathan Swift",
     "Paramahansa Yogananda",
-    "Ved Vyasa"
+    "Maxim Gorky"
    ],
    "answer": 1,
    "explanation": "Gulliver's Travels is written by Jonathan Swift.",
@@ -992,12 +992,12 @@
    "id": "books-authors-00066",
    "question": "Who is the author of Mein Kampf?",
    "options": [
-    "Munshi Premchand",
-    "William Shakespeare",
-    "Charles Dickens",
-    "Adolf Hitler"
+    "Adolf Hitler",
+    "Kalidasa",
+    "Homer",
+    "Rabindranath Tagore"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Mein Kampf is written by Adolf Hitler.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1007,12 +1007,12 @@
    "id": "books-authors-00067",
    "question": "Who is the author of Panchatantra?",
    "options": [
-    "Stephen Hawking",
     "Vishnu Sharma",
     "Munshi Premchand",
-    "Plato"
+    "Sarojini Naidu",
+    "Milkha Singh"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Panchatantra is written by Vishnu Sharma.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1022,10 +1022,10 @@
    "id": "books-authors-00068",
    "question": "Who is the author of Das Kapital?",
    "options": [
-    "Jawaharlal Nehru",
+    "Mahatma Gandhi",
     "Karl Marx",
-    "Sachin Tendulkar",
-    "Munshi Premchand"
+    "Stephen Hawking",
+    "Rabindranath Tagore"
    ],
    "answer": 1,
    "explanation": "Das Kapital is written by Karl Marx.",
@@ -1037,10 +1037,10 @@
    "id": "books-authors-00069",
    "question": "Who is the author of The Race of My Life?",
    "options": [
-    "Arundhati Roy",
+    "Vishnu Sharma",
     "Milkha Singh",
-    "John Milton",
-    "Valmiki"
+    "Maulana Abul Kalam Azad",
+    "Charles Darwin"
    ],
    "answer": 1,
    "explanation": "The Race of My Life is written by Milkha Singh.",
@@ -1052,12 +1052,12 @@
    "id": "books-authors-00070",
    "question": "Who is the author of My Experiments with Truth?",
    "options": [
-    "Milkha Singh",
     "Sarojini Naidu",
-    "Rabindranath Tagore",
-    "Mahatma Gandhi"
+    "Mahatma Gandhi",
+    "Kautilya",
+    "Dante Alighieri"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "My Experiments with Truth is written by Mahatma Gandhi.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1067,12 +1067,12 @@
    "id": "books-authors-00071",
    "question": "Who is the author of Meghaduta?",
    "options": [
-    "William Shakespeare",
-    "Kautilya",
-    "Mary Kom",
-    "Kalidasa"
+    "Paramahansa Yogananda",
+    "Kalidasa",
+    "Phanishwar Nath Renu",
+    "Munshi Premchand"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Meghaduta is written by Kalidasa.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1082,12 +1082,12 @@
    "id": "books-authors-00072",
    "question": "Who is the author of Godaan?",
    "options": [
+    "Milkha Singh",
+    "Rabindranath Tagore",
     "Munshi Premchand",
-    "Homer",
-    "Mary Kom",
-    "John Milton"
+    "Valmiki"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Godaan is written by Munshi Premchand.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1097,12 +1097,12 @@
    "id": "books-authors-00073",
    "question": "Who is the author of Long Walk to Freedom?",
    "options": [
-    "Leo Tolstoy",
-    "Phanishwar Nath Renu",
-    "Charles Dickens",
-    "Nelson Mandela"
+    "Shrilal Shukla",
+    "Nelson Mandela",
+    "Munshi Premchand",
+    "Paramahansa Yogananda"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Long Walk to Freedom is written by Nelson Mandela.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1112,12 +1112,12 @@
    "id": "books-authors-00074",
    "question": "Who is the author of Unbreakable?",
    "options": [
+    "Paramahansa Yogananda",
     "Rabindranath Tagore",
-    "William Shakespeare",
-    "Mary Kom",
-    "Dante Alighieri"
+    "Charles Darwin",
+    "Mary Kom"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Unbreakable is written by Mary Kom.",
    "topic": "Books and Authors",
    "level": 2,
@@ -1125,357 +1125,27 @@
   },
   {
    "id": "books-authors-00075",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "question": "Which of the following books was written by Shrilal Shukla?",
    "options": [
-    "The Odyssey",
-    "Wings of Fire",
-    "War and Peace",
-    "The Communist Manifesto"
+    "Abhijnanashakuntalam",
+    "Gitanjali",
+    "The Divine Comedy",
+    "Raag Darbari"
    ],
-   "answer": 1,
-   "explanation": "Wings of Fire was written by A. P. J. Abdul Kalam.",
+   "answer": 3,
+   "explanation": "Raag Darbari was written by Shrilal Shukla.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "books-authors-00076",
-   "question": "Which of the following books was written by Sarojini Naidu?",
-   "options": [
-    "Gulliver's Travels",
-    "Broken Wings",
-    "Gitanjali (Song Offerings)",
-    "Midnight's Children"
-   ],
-   "answer": 1,
-   "explanation": "Broken Wings was written by Sarojini Naidu.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00077",
-   "question": "Which of the following books was written by Kautilya?",
-   "options": [
-    "Playing It My Way",
-    "The Communist Manifesto",
-    "Oliver Twist",
-    "Arthashastra"
-   ],
-   "answer": 3,
-   "explanation": "Arthashastra was written by Kautilya.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00078",
-   "question": "Which of the following books was written by Jonathan Swift?",
-   "options": [
-    "Gulliver's Travels",
-    "Pride and Prejudice",
-    "The Story of My Life",
-    "Mein Kampf"
-   ],
-   "answer": 0,
-   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00079",
-   "question": "Which of the following books was written by Ved Vyasa?",
-   "options": [
-    "Mother",
-    "The Divine Comedy",
-    "Autobiography of a Yogi",
-    "Mahabharata"
-   ],
-   "answer": 3,
-   "explanation": "Mahabharata was written by Ved Vyasa.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00080",
-   "question": "Which of the following books was written by Homer?",
-   "options": [
-    "Broken Wings",
-    "The Iliad",
-    "War and Peace",
-    "Gitanjali (Song Offerings)"
-   ],
-   "answer": 1,
-   "explanation": "The Iliad was written by Homer.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00081",
-   "question": "Which of the following books was written by Karl Marx and Friedrich Engels?",
-   "options": [
-    "The God of Small Things",
-    "The Communist Manifesto",
-    "My Experiments with Truth",
-    "Unbreakable"
-   ],
-   "answer": 1,
-   "explanation": "The Communist Manifesto was written by Karl Marx and Friedrich Engels.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00082",
-   "question": "Which of the following books was written by Stephen Hawking?",
-   "options": [
-    "The Jungle Book",
-    "India Wins Freedom",
-    "Mein Kampf",
-    "A Brief History of Time"
-   ],
-   "answer": 3,
-   "explanation": "A Brief History of Time was written by Stephen Hawking.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00083",
-   "question": "Which of the following books was written by William Shakespeare?",
-   "options": [
-    "The Origin of Species by Means of Natural Selection",
-    "Romeo and Juliet",
-    "Hamlet",
-    "A Brief History of Time"
-   ],
-   "answer": 2,
-   "explanation": "Hamlet was written by William Shakespeare.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00084",
-   "question": "Which of the following books was written by Kalidasa?",
-   "options": [
-    "Abhijnanashakuntalam",
-    "The Origin of Species by Means of Natural Selection",
-    "Mein Kampf",
-    "Das Kapital"
-   ],
-   "answer": 0,
-   "explanation": "Abhijnanashakuntalam was written by Kalidasa.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00085",
-   "question": "Which of the following books was written by Munshi Premchand?",
-   "options": [
-    "Wings of Fire",
-    "Das Kapital",
-    "Pride and Prejudice",
-    "Gaban"
-   ],
-   "answer": 3,
-   "explanation": "Gaban was written by Munshi Premchand.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00086",
-   "question": "Which of the following books was written by Maulana Abul Kalam Azad?",
-   "options": [
-    "The God of Small Things",
-    "The Divine Comedy",
-    "India Wins Freedom",
-    "Gitanjali: Rabindranath Tagore's Nobel work"
-   ],
-   "answer": 2,
-   "explanation": "India Wins Freedom was written by Maulana Abul Kalam Azad.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00087",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
-   "options": [
-    "Long Walk to Freedom",
-    "Mother",
-    "Arthashastra",
-    "Ignited Minds"
-   ],
-   "answer": 3,
-   "explanation": "Ignited Minds was written by A. P. J. Abdul Kalam.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00088",
-   "question": "Which of the following books was written by Valmiki?",
-   "options": [
-    "Gitanjali",
-    "Mahabharata",
-    "Das Kapital",
-    "Ramayana"
-   ],
-   "answer": 3,
-   "explanation": "Ramayana was written by Valmiki.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00089",
-   "question": "Which of the following books was written by Vishnu Sharma?",
-   "options": [
-    "Meghaduta",
-    "Mein Kampf",
-    "Maila Anchal",
-    "Panchatantra"
-   ],
-   "answer": 3,
-   "explanation": "Panchatantra was written by Vishnu Sharma.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00090",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
-   "options": [
-    "Unbreakable",
-    "Romeo and Juliet",
-    "Gitanjali",
-    "The Story of My Life"
-   ],
-   "answer": 2,
-   "explanation": "Gitanjali was written by Rabindranath Tagore.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00091",
-   "question": "Which of the following books was written by Adam Smith?",
-   "options": [
-    "The Story of My Life",
-    "The Wealth of Nations",
-    "Long Walk to Freedom",
-    "My Experiments with Truth"
-   ],
-   "answer": 1,
-   "explanation": "The Wealth of Nations was written by Adam Smith.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00092",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
-   "options": [
-    "Gitanjali and Other Songs",
-    "On the Origin of Species",
-    "The Communist Manifesto",
-    "Mein Kampf"
-   ],
-   "answer": 0,
-   "explanation": "Gitanjali and Other Songs was written by Rabindranath Tagore.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00093",
-   "question": "Which of the following books was written by Charles Dickens?",
-   "options": [
-    "David Copperfield",
-    "Gulliver's Travels",
-    "Ramayana",
-    "The Race of My Life"
-   ],
-   "answer": 0,
-   "explanation": "David Copperfield was written by Charles Dickens.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00094",
-   "question": "Which of the following books was written by Milkha Singh?",
-   "options": [
-    "Discovery of India",
-    "The Divine Comedy",
-    "Hamlet",
-    "The Race of My Life"
-   ],
-   "answer": 3,
-   "explanation": "The Race of My Life was written by Milkha Singh.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00095",
-   "question": "Which of the following books was written by Maxim Gorky?",
-   "options": [
-    "The Communist Manifesto",
-    "Godaan",
-    "Mother",
-    "On the Origin of Species"
-   ],
-   "answer": 2,
-   "explanation": "Mother was written by Maxim Gorky.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00096",
-   "question": "Which of the following books was written by Adolf Hitler?",
-   "options": [
-    "Mein Kampf",
-    "Mother",
-    "Ignited Minds",
-    "Pride and Prejudice"
-   ],
-   "answer": 0,
-   "explanation": "Mein Kampf was written by Adolf Hitler.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00097",
-   "question": "Which of the following books was written by John Milton?",
-   "options": [
-    "India Wins Freedom",
-    "Paradise Lost",
-    "Long Walk to Freedom",
-    "Broken Wings"
-   ],
-   "answer": 1,
-   "explanation": "Paradise Lost was written by John Milton.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00098",
    "question": "Which of the following books was written by Dante Alighieri?",
    "options": [
-    "Pride and Prejudice",
+    "India Wins Freedom",
     "The Divine Comedy",
-    "Gitanjali",
-    "Ramayana"
+    "Gitanjali and Other Songs",
+    "Gulliver's Travels"
    ],
    "answer": 1,
    "explanation": "The Divine Comedy was written by Dante Alighieri.",
@@ -1484,103 +1154,43 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00099",
-   "question": "Which of the following books was written by Munshi Premchand?",
+   "id": "books-authors-00077",
+   "question": "Which of the following books was written by Adam Smith?",
    "options": [
-    "Hamlet",
-    "On the Origin of Species",
-    "Midnight's Children",
-    "Godaan"
+    "A Brief History of Time",
+    "The Republic",
+    "The Wealth of Nations",
+    "Long Walk to Freedom"
    ],
-   "answer": 3,
-   "explanation": "Godaan was written by Munshi Premchand.",
+   "answer": 2,
+   "explanation": "The Wealth of Nations was written by Adam Smith.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00100",
-   "question": "Which of the following books was written by Karl Marx?",
+   "id": "books-authors-00078",
+   "question": "Which of the following books was written by Maulana Abul Kalam Azad?",
    "options": [
     "India Wins Freedom",
-    "The God of Small Things",
-    "Oliver Twist",
-    "Das Kapital"
+    "Playing It My Way",
+    "Panchatantra",
+    "The Story of My Life"
    ],
-   "answer": 3,
-   "explanation": "Das Kapital was written by Karl Marx.",
+   "answer": 0,
+   "explanation": "India Wins Freedom was written by Maulana Abul Kalam Azad.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00101",
-   "question": "Which of the following books was written by Mary Kom?",
-   "options": [
-    "The Republic",
-    "Unbreakable",
-    "Godaan",
-    "Romeo and Juliet"
-   ],
-   "answer": 1,
-   "explanation": "Unbreakable was written by Mary Kom.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00102",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
-   "options": [
-    "Mein Kampf",
-    "Gitanjali: Rabindranath Tagore's Nobel work",
-    "The Divine Comedy",
-    "Meghaduta"
-   ],
-   "answer": 1,
-   "explanation": "Gitanjali: Rabindranath Tagore's Nobel work was written by Rabindranath Tagore.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00103",
-   "question": "Which of the following books was written by Helen Keller?",
-   "options": [
-    "Gitanjali (Song Offerings)",
-    "The Story of My Life",
-    "The Interpretation of Dreams",
-    "The Republic"
-   ],
-   "answer": 1,
-   "explanation": "The Story of My Life was written by Helen Keller.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00104",
-   "question": "Which of the following books was written by Homer?",
-   "options": [
-    "Maila Anchal",
-    "The Odyssey",
-    "The Origin of Species by Means of Natural Selection",
-    "Das Kapital"
-   ],
-   "answer": 1,
-   "explanation": "The Odyssey was written by Homer.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00105",
+   "id": "books-authors-00079",
    "question": "Which of the following books was written by Kalidasa?",
    "options": [
     "Meghaduta",
-    "Gaban",
-    "Discovery of India",
-    "Gulliver's Travels"
+    "Gitanjali and Other Songs",
+    "Playing It My Way",
+    "The Communist Manifesto"
    ],
    "answer": 0,
    "explanation": "Meghaduta was written by Kalidasa.",
@@ -1589,28 +1199,283 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00106",
-   "question": "Which of the following books was written by Plato?",
+   "id": "books-authors-00080",
+   "question": "Which of the following books was written by Milkha Singh?",
    "options": [
-    "Meghaduta",
-    "The Republic",
-    "The Wealth of Nations",
-    "Ramayana"
+    "The Origin of Species by Means of Natural Selection",
+    "Gitanjali and Other Songs",
+    "The Race of My Life",
+    "Gaban"
    ],
-   "answer": 1,
-   "explanation": "The Republic was written by Plato.",
+   "answer": 2,
+   "explanation": "The Race of My Life was written by Milkha Singh.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00107",
+   "id": "books-authors-00081",
+   "question": "Which of the following books was written by Homer?",
+   "options": [
+    "My Experiments with Truth",
+    "Maila Anchal",
+    "The Odyssey",
+    "Oliver Twist"
+   ],
+   "answer": 2,
+   "explanation": "The Odyssey was written by Homer.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00082",
+   "question": "Which of the following books was written by Munshi Premchand?",
+   "options": [
+    "The Wealth of Nations",
+    "Gaban",
+    "The Odyssey",
+    "Gitanjali"
+   ],
+   "answer": 1,
+   "explanation": "Gaban was written by Munshi Premchand.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00083",
+   "question": "Which of the following books was written by Phanishwar Nath Renu?",
+   "options": [
+    "Maila Anchal",
+    "The Communist Manifesto",
+    "The Race of My Life",
+    "The Divine Comedy"
+   ],
+   "answer": 0,
+   "explanation": "Maila Anchal was written by Phanishwar Nath Renu.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00084",
+   "question": "Which of the following books was written by Helen Keller?",
+   "options": [
+    "The Story of My Life",
+    "A Brief History of Time",
+    "Ignited Minds",
+    "Das Kapital"
+   ],
+   "answer": 0,
+   "explanation": "The Story of My Life was written by Helen Keller.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00085",
+   "question": "Which of the following books was written by Arundhati Roy?",
+   "options": [
+    "The God of Small Things",
+    "Ignited Minds",
+    "The Iliad",
+    "The Story of My Life"
+   ],
+   "answer": 0,
+   "explanation": "The God of Small Things was written by Arundhati Roy.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00086",
+   "question": "Which of the following books was written by Nelson Mandela?",
+   "options": [
+    "The Story of My Life",
+    "Midnight's Children",
+    "Long Walk to Freedom",
+    "Hamlet"
+   ],
+   "answer": 2,
+   "explanation": "Long Walk to Freedom was written by Nelson Mandela.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00087",
+   "question": "Which of the following books was written by Vishnu Sharma?",
+   "options": [
+    "Gitanjali",
+    "The Origin of Species by Means of Natural Selection",
+    "Panchatantra",
+    "Broken Wings"
+   ],
+   "answer": 2,
+   "explanation": "Panchatantra was written by Vishnu Sharma.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00088",
+   "question": "Which of the following books was written by Sigmund Freud?",
+   "options": [
+    "Maila Anchal",
+    "The Odyssey",
+    "Gitanjali",
+    "The Interpretation of Dreams"
+   ],
+   "answer": 3,
+   "explanation": "The Interpretation of Dreams was written by Sigmund Freud.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00089",
+   "question": "Which of the following books was written by Salman Rushdie?",
+   "options": [
+    "India 2020",
+    "Meghaduta",
+    "The Communist Manifesto",
+    "Midnight's Children"
+   ],
+   "answer": 3,
+   "explanation": "Midnight's Children was written by Salman Rushdie.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00090",
+   "question": "Which of the following books was written by Paramahansa Yogananda?",
+   "options": [
+    "Playing It My Way",
+    "Autobiography of a Yogi",
+    "Maila Anchal",
+    "Ignited Minds"
+   ],
+   "answer": 1,
+   "explanation": "Autobiography of a Yogi was written by Paramahansa Yogananda.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00091",
+   "question": "Which of the following books was written by Karl Marx and Friedrich Engels?",
+   "options": [
+    "The Origin of Species by Means of Natural Selection",
+    "Panchatantra",
+    "The Communist Manifesto",
+    "Das Kapital"
+   ],
+   "answer": 2,
+   "explanation": "The Communist Manifesto was written by Karl Marx and Friedrich Engels.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00092",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "The God of Small Things",
+    "The Divine Comedy",
+    "Gitanjali",
+    "Broken Wings"
+   ],
+   "answer": 2,
+   "explanation": "Gitanjali was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00093",
+   "question": "Which of the following books was written by Jawaharlal Nehru?",
+   "options": [
+    "Paradise Lost",
+    "Discovery of India",
+    "War and Peace",
+    "Gulliver's Travels"
+   ],
+   "answer": 1,
+   "explanation": "Discovery of India was written by Jawaharlal Nehru.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00094",
+   "question": "Which of the following books was written by Charles Dickens?",
+   "options": [
+    "Godaan",
+    "Gaban",
+    "The Wealth of Nations",
+    "Oliver Twist"
+   ],
+   "answer": 3,
+   "explanation": "Oliver Twist was written by Charles Dickens.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00095",
+   "question": "Which of the following books was written by Mary Kom?",
+   "options": [
+    "Romeo and Juliet",
+    "Gaban",
+    "Paradise Lost",
+    "Unbreakable"
+   ],
+   "answer": 3,
+   "explanation": "Unbreakable was written by Mary Kom.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00096",
+   "question": "Which of the following books was written by Charles Darwin?",
+   "options": [
+    "Gitanjali and Other Songs",
+    "Discovery of India",
+    "The Origin of Species by Means of Natural Selection",
+    "The Jungle Book"
+   ],
+   "answer": 2,
+   "explanation": "The Origin of Species by Means of Natural Selection was written by Charles Darwin.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00097",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "Gitanjali and Other Songs",
+    "The Divine Comedy",
+    "An Autobiography (Toward Freedom)",
+    "David Copperfield"
+   ],
+   "answer": 0,
+   "explanation": "Gitanjali and Other Songs was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00098",
    "question": "Which of the following books was written by Rudyard Kipling?",
    "options": [
-    "Das Kapital",
-    "Playing It My Way",
+    "A Brief History of Time",
+    "Romeo and Juliet",
     "The Jungle Book",
-    "Mother"
+    "India 2020"
    ],
    "answer": 2,
    "explanation": "The Jungle Book was written by Rudyard Kipling.",
@@ -1619,42 +1484,162 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00108",
-   "question": "Which of the following books was written by Leo Tolstoy?",
+   "id": "books-authors-00099",
+   "question": "Which of the following books was written by Charles Dickens?",
    "options": [
-    "A Brief History of Time",
-    "Das Kapital",
-    "War and Peace",
-    "Gitanjali"
+    "David Copperfield",
+    "The Odyssey",
+    "Discovery of India",
+    "Panchatantra"
+   ],
+   "answer": 0,
+   "explanation": "David Copperfield was written by Charles Dickens.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00100",
+   "question": "Which of the following books was written by Valmiki?",
+   "options": [
+    "Ramayana",
+    "The Wealth of Nations",
+    "The Story of My Life",
+    "The Race of My Life"
+   ],
+   "answer": 0,
+   "explanation": "Ramayana was written by Valmiki.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00101",
+   "question": "Which of the following books was written by Jonathan Swift?",
+   "options": [
+    "Gulliver's Travels",
+    "Gitanjali",
+    "Meghaduta",
+    "Oliver Twist"
+   ],
+   "answer": 0,
+   "explanation": "Gulliver's Travels was written by Jonathan Swift.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00102",
+   "question": "Which of the following books was written by Munshi Premchand?",
+   "options": [
+    "Gitanjali and Other Songs",
+    "The Republic",
+    "Godaan",
+    "Romeo and Juliet"
    ],
    "answer": 2,
-   "explanation": "War and Peace was written by Leo Tolstoy.",
+   "explanation": "Godaan was written by Munshi Premchand.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00103",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "options": [
+    "Long Walk to Freedom",
+    "India Wins Freedom",
+    "Wings of Fire",
+    "Paradise Lost"
+   ],
+   "answer": 2,
+   "explanation": "Wings of Fire was written by A. P. J. Abdul Kalam.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00104",
+   "question": "Which of the following books was written by Kautilya?",
+   "options": [
+    "Gaban",
+    "Ramayana",
+    "Arthashastra",
+    "Playing It My Way"
+   ],
+   "answer": 2,
+   "explanation": "Arthashastra was written by Kautilya.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00105",
+   "question": "Which of the following books was written by John Milton?",
+   "options": [
+    "An Autobiography (Toward Freedom)",
+    "Paradise Lost",
+    "Broken Wings",
+    "A Brief History of Time"
+   ],
+   "answer": 1,
+   "explanation": "Paradise Lost was written by John Milton.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00106",
+   "question": "Which of the following books was written by William Shakespeare?",
+   "options": [
+    "Gaban",
+    "Abhijnanashakuntalam",
+    "Paradise Lost",
+    "Hamlet"
+   ],
+   "answer": 3,
+   "explanation": "Hamlet was written by William Shakespeare.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00107",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "The God of Small Things",
+    "The Origin of Species by Means of Natural Selection",
+    "Gitanjali (Song Offerings)",
+    "Mother"
+   ],
+   "answer": 2,
+   "explanation": "Gitanjali (Song Offerings) was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00108",
+   "question": "Which of the following books was written by Maxim Gorky?",
+   "options": [
+    "Maila Anchal",
+    "Discovery of India",
+    "Mother",
+    "India Wins Freedom"
+   ],
+   "answer": 2,
+   "explanation": "Mother was written by Maxim Gorky.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "books-authors-00109",
-   "question": "Which of the following books was written by Sigmund Freud?",
-   "options": [
-    "Hamlet",
-    "The Interpretation of Dreams",
-    "The Wealth of Nations",
-    "Autobiography of a Yogi"
-   ],
-   "answer": 1,
-   "explanation": "The Interpretation of Dreams was written by Sigmund Freud.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00110",
    "question": "Which of the following books was written by Mahatma Gandhi?",
    "options": [
-    "The Origin of Species by Means of Natural Selection",
-    "Hamlet",
-    "Gaban",
+    "Ignited Minds",
+    "Gitanjali and Other Songs",
+    "Oliver Twist",
     "My Experiments with Truth"
    ],
    "answer": 3,
@@ -1664,241 +1649,256 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00111",
-   "question": "Which of the following books was written by Charles Dickens?",
-   "options": [
-    "The Race of My Life",
-    "Oliver Twist",
-    "Midnight's Children",
-    "Gitanjali and Other Songs"
-   ],
-   "answer": 1,
-   "explanation": "Oliver Twist was written by Charles Dickens.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00112",
-   "question": "Which of the following books was written by Jane Austen?",
-   "options": [
-    "Ramayana",
-    "Pride and Prejudice",
-    "The Republic",
-    "Long Walk to Freedom"
-   ],
-   "answer": 1,
-   "explanation": "Pride and Prejudice was written by Jane Austen.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00113",
-   "question": "Which of the following books was written by Phanishwar Nath Renu?",
-   "options": [
-    "Maila Anchal",
-    "India 2020",
-    "Discovery of India",
-    "Oliver Twist"
-   ],
-   "answer": 0,
-   "explanation": "Maila Anchal was written by Phanishwar Nath Renu.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00114",
-   "question": "Which of the following books was written by Charles Darwin?",
-   "options": [
-    "The Origin of Species by Means of Natural Selection",
-    "Discovery of India",
-    "Romeo and Juliet",
-    "David Copperfield"
-   ],
-   "answer": 0,
-   "explanation": "The Origin of Species by Means of Natural Selection was written by Charles Darwin.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00115",
-   "question": "Which of the following books was written by Rabindranath Tagore?",
-   "options": [
-    "Gitanjali (Song Offerings)",
-    "David Copperfield",
-    "Meghaduta",
-    "The Wealth of Nations"
-   ],
-   "answer": 0,
-   "explanation": "Gitanjali (Song Offerings) was written by Rabindranath Tagore.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00116",
-   "question": "Which of the following books was written by Sachin Tendulkar?",
-   "options": [
-    "Raag Darbari",
-    "Playing It My Way",
-    "David Copperfield",
-    "The Odyssey"
-   ],
-   "answer": 1,
-   "explanation": "Playing It My Way was written by Sachin Tendulkar.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00117",
-   "question": "Which of the following books was written by Shrilal Shukla?",
-   "options": [
-    "Arthashastra",
-    "Raag Darbari",
-    "Panchatantra",
-    "Playing It My Way"
-   ],
-   "answer": 1,
-   "explanation": "Raag Darbari was written by Shrilal Shukla.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00118",
+   "id": "books-authors-00110",
    "question": "Which of the following books was written by Jawaharlal Nehru?",
    "options": [
-    "The God of Small Things",
-    "Discovery of India",
-    "A Brief History of Time",
-    "An Autobiography (Toward Freedom)"
+    "Godaan",
+    "The Divine Comedy",
+    "An Autobiography (Toward Freedom)",
+    "Mahabharata"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "An Autobiography (Toward Freedom) was written by Jawaharlal Nehru.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00119",
-   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "id": "books-authors-00111",
+   "question": "Which of the following books was written by Plato?",
    "options": [
-    "Broken Wings",
-    "Discovery of India",
+    "Gitanjali and Other Songs",
+    "The Republic",
+    "Long Walk to Freedom",
+    "The Origin of Species by Means of Natural Selection"
+   ],
+   "answer": 1,
+   "explanation": "The Republic was written by Plato.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00112",
+   "question": "Which of the following books was written by Stephen Hawking?",
+   "options": [
+    "A Brief History of Time",
+    "Gaban",
+    "Autobiography of a Yogi",
+    "Ramayana"
+   ],
+   "answer": 0,
+   "explanation": "A Brief History of Time was written by Stephen Hawking.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00113",
+   "question": "Which of the following books was written by Homer?",
+   "options": [
+    "Abhijnanashakuntalam",
     "The God of Small Things",
-    "India 2020"
+    "Wings of Fire",
+    "The Iliad"
    ],
    "answer": 3,
-   "explanation": "India 2020 was written by A. P. J. Abdul Kalam.",
+   "explanation": "The Iliad was written by Homer.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00120",
-   "question": "Which of the following books was written by Arundhati Roy?",
+   "id": "books-authors-00114",
+   "question": "Which of the following books was written by Adolf Hitler?",
    "options": [
-    "The God of Small Things",
-    "The Story of My Life",
-    "Meghaduta",
-    "Romeo and Juliet"
-   ],
-   "answer": 0,
-   "explanation": "The God of Small Things was written by Arundhati Roy.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00121",
-   "question": "Which of the following books was written by Nelson Mandela?",
-   "options": [
-    "Romeo and Juliet",
-    "David Copperfield",
-    "Long Walk to Freedom",
-    "Unbreakable"
-   ],
-   "answer": 2,
-   "explanation": "Long Walk to Freedom was written by Nelson Mandela.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00122",
-   "question": "Which of the following books was written by William Shakespeare?",
-   "options": [
-    "Gitanjali (Song Offerings)",
-    "Romeo and Juliet",
-    "On the Origin of Species",
-    "Autobiography of a Yogi"
+    "Mother",
+    "Mein Kampf",
+    "The Republic",
+    "Gitanjali: Rabindranath Tagore's Nobel work"
    ],
    "answer": 1,
-   "explanation": "Romeo and Juliet was written by William Shakespeare.",
+   "explanation": "Mein Kampf was written by Adolf Hitler.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00123",
-   "question": "Which of the following books was written by Salman Rushdie?",
+   "id": "books-authors-00115",
+   "question": "Which of the following books was written by Karl Marx?",
    "options": [
-    "On the Origin of Species",
-    "Midnight's Children",
-    "Autobiography of a Yogi",
+    "Panchatantra",
+    "Broken Wings",
+    "The Odyssey",
+    "Das Kapital"
+   ],
+   "answer": 3,
+   "explanation": "Das Kapital was written by Karl Marx.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00116",
+   "question": "Which of the following books was written by Rabindranath Tagore?",
+   "options": [
+    "Discovery of India",
+    "Raag Darbari",
+    "Panchatantra",
+    "Gitanjali: Rabindranath Tagore's Nobel work"
+   ],
+   "answer": 3,
+   "explanation": "Gitanjali: Rabindranath Tagore's Nobel work was written by Rabindranath Tagore.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00117",
+   "question": "Which of the following books was written by Sachin Tendulkar?",
+   "options": [
+    "Gaban",
+    "The Origin of Species by Means of Natural Selection",
+    "Arthashastra",
     "Playing It My Way"
    ],
-   "answer": 1,
-   "explanation": "Midnight's Children was written by Salman Rushdie.",
+   "answer": 3,
+   "explanation": "Playing It My Way was written by Sachin Tendulkar.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00124",
-   "question": "Which of the following books was written by Paramahansa Yogananda?",
-   "options": [
-    "Autobiography of a Yogi",
-    "Gulliver's Travels",
-    "My Experiments with Truth",
-    "Mahabharata"
-   ],
-   "answer": 0,
-   "explanation": "Autobiography of a Yogi was written by Paramahansa Yogananda.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00125",
+   "id": "books-authors-00118",
    "question": "Which of the following books was written by Charles Darwin?",
    "options": [
+    "Gitanjali: Rabindranath Tagore's Nobel work",
     "On the Origin of Species",
-    "Raag Darbari",
-    "Playing It My Way",
+    "Meghaduta",
     "The Wealth of Nations"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "On the Origin of Species was written by Charles Darwin.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00126",
-   "question": "Which of the following books was written by Jawaharlal Nehru?",
+   "id": "books-authors-00119",
+   "question": "Which of the following books was written by Sarojini Naidu?",
    "options": [
-    "Discovery of India",
-    "The Iliad",
-    "The Republic",
-    "Mein Kampf"
+    "Broken Wings",
+    "Das Kapital",
+    "The Race of My Life",
+    "Gaban"
    ],
    "answer": 0,
-   "explanation": "Discovery of India was written by Jawaharlal Nehru.",
+   "explanation": "Broken Wings was written by Sarojini Naidu.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00120",
+   "question": "Which of the following books was written by Kalidasa?",
+   "options": [
+    "Abhijnanashakuntalam",
+    "Arthashastra",
+    "Broken Wings",
+    "Long Walk to Freedom"
+   ],
+   "answer": 0,
+   "explanation": "Abhijnanashakuntalam was written by Kalidasa.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00121",
+   "question": "Which of the following books was written by Jane Austen?",
+   "options": [
+    "Pride and Prejudice",
+    "War and Peace",
+    "The Iliad",
+    "Gitanjali: Rabindranath Tagore's Nobel work"
+   ],
+   "answer": 0,
+   "explanation": "Pride and Prejudice was written by Jane Austen.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00122",
+   "question": "Which of the following books was written by Ved Vyasa?",
+   "options": [
+    "Godaan",
+    "Mahabharata",
+    "The Race of My Life",
+    "Long Walk to Freedom"
+   ],
+   "answer": 1,
+   "explanation": "Mahabharata was written by Ved Vyasa.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00123",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "options": [
+    "India 2020",
+    "Autobiography of a Yogi",
+    "Ramayana",
+    "Paradise Lost"
+   ],
+   "answer": 0,
+   "explanation": "India 2020 was written by A. P. J. Abdul Kalam.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00124",
+   "question": "Which of the following books was written by Leo Tolstoy?",
+   "options": [
+    "War and Peace",
+    "The Wealth of Nations",
+    "The Jungle Book",
+    "Paradise Lost"
+   ],
+   "answer": 0,
+   "explanation": "War and Peace was written by Leo Tolstoy.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00125",
+   "question": "Which of the following books was written by William Shakespeare?",
+   "options": [
+    "The Odyssey",
+    "Das Kapital",
+    "Gitanjali and Other Songs",
+    "Romeo and Juliet"
+   ],
+   "answer": 3,
+   "explanation": "Romeo and Juliet was written by William Shakespeare.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00126",
+   "question": "Which of the following books was written by A. P. J. Abdul Kalam?",
+   "options": [
+    "Ramayana",
+    "Abhijnanashakuntalam",
+    "Ignited Minds",
+    "Raag Darbari"
+   ],
+   "answer": 2,
+   "explanation": "Ignited Minds was written by A. P. J. Abdul Kalam.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1907,13 +1907,13 @@
    "id": "books-authors-00127",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Mein Kampf - Arundhati Roy",
-    "Mein Kampf - A. P. J. Abdul Kalam",
-    "Mein Kampf - Charles Dickens",
-    "Mein Kampf - Adolf Hitler"
+    "Playing It My Way - Arundhati Roy",
+    "Playing It My Way - Sachin Tendulkar",
+    "Playing It My Way - Mahatma Gandhi",
+    "Playing It My Way - Homer"
    ],
-   "answer": 3,
-   "explanation": "Only Mein Kampf - Adolf Hitler is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Playing It My Way - Sachin Tendulkar is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1922,13 +1922,13 @@
    "id": "books-authors-00128",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Mein Kampf - Kalidasa",
-    "Mein Kampf - Adolf Hitler",
-    "Mein Kampf - Nelson Mandela",
-    "Mein Kampf - Rabindranath Tagore"
+    "Playing It My Way - Plato",
+    "Playing It My Way - Maulana Abul Kalam Azad",
+    "Playing It My Way - Sachin Tendulkar",
+    "Playing It My Way - Munshi Premchand"
    ],
-   "answer": 1,
-   "explanation": "Only Mein Kampf - Adolf Hitler is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Playing It My Way - Sachin Tendulkar is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1937,13 +1937,13 @@
    "id": "books-authors-00129",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Ignited Minds - A. P. J. Abdul Kalam",
-    "Ignited Minds - Munshi Premchand",
-    "Ignited Minds - Charles Dickens",
-    "Ignited Minds - Homer"
+    "Wings of Fire - A. P. J. Abdul Kalam",
+    "Wings of Fire - Ved Vyasa",
+    "Wings of Fire - Charles Darwin",
+    "Wings of Fire - Kalidasa"
    ],
    "answer": 0,
-   "explanation": "Only Ignited Minds - A. P. J. Abdul Kalam is correctly matched.",
+   "explanation": "Only Wings of Fire - A. P. J. Abdul Kalam is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1952,13 +1952,13 @@
    "id": "books-authors-00130",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Ignited Minds - Plato",
-    "Ignited Minds - A. P. J. Abdul Kalam",
-    "Ignited Minds - Kalidasa",
-    "Ignited Minds - Sarojini Naidu"
+    "Wings of Fire - Homer",
+    "Wings of Fire - A. P. J. Abdul Kalam",
+    "Wings of Fire - Phanishwar Nath Renu",
+    "Wings of Fire - Dante Alighieri"
    ],
    "answer": 1,
-   "explanation": "Only Ignited Minds - A. P. J. Abdul Kalam is correctly matched.",
+   "explanation": "Only Wings of Fire - A. P. J. Abdul Kalam is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1967,13 +1967,13 @@
    "id": "books-authors-00131",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Pride and Prejudice - Plato",
-    "Pride and Prejudice - Ved Vyasa",
-    "Pride and Prejudice - Shrilal Shukla",
-    "Pride and Prejudice - Jane Austen"
+    "The Communist Manifesto - Karl Marx and Friedrich Engels",
+    "The Communist Manifesto - Maulana Abul Kalam Azad",
+    "The Communist Manifesto - Dante Alighieri",
+    "The Communist Manifesto - Kalidasa"
    ],
-   "answer": 3,
-   "explanation": "Only Pride and Prejudice - Jane Austen is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Communist Manifesto - Karl Marx and Friedrich Engels is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1982,13 +1982,13 @@
    "id": "books-authors-00132",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Pride and Prejudice - Jane Austen",
-    "Pride and Prejudice - Mahatma Gandhi",
-    "Pride and Prejudice - Jawaharlal Nehru",
-    "Pride and Prejudice - Stephen Hawking"
+    "The Communist Manifesto - Maxim Gorky",
+    "The Communist Manifesto - Maulana Abul Kalam Azad",
+    "The Communist Manifesto - Karl Marx and Friedrich Engels",
+    "The Communist Manifesto - A. P. J. Abdul Kalam"
    ],
-   "answer": 0,
-   "explanation": "Only Pride and Prejudice - Jane Austen is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The Communist Manifesto - Karl Marx and Friedrich Engels is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -1997,13 +1997,13 @@
    "id": "books-authors-00133",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Playing It My Way - Leo Tolstoy",
-    "Playing It My Way - Mahatma Gandhi",
-    "Playing It My Way - Adolf Hitler",
-    "Playing It My Way - Sachin Tendulkar"
+    "Gitanjali: Rabindranath Tagore's Nobel work - A. P. J. Abdul Kalam",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Sigmund Freud",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Adam Smith"
    ],
-   "answer": 3,
-   "explanation": "Only Playing It My Way - Sachin Tendulkar is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2012,13 +2012,13 @@
    "id": "books-authors-00134",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Playing It My Way - Leo Tolstoy",
-    "Playing It My Way - Sarojini Naidu",
-    "Playing It My Way - William Shakespeare",
-    "Playing It My Way - Sachin Tendulkar"
+    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Maxim Gorky",
+    "Gitanjali: Rabindranath Tagore's Nobel work - A. P. J. Abdul Kalam",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Helen Keller"
    ],
-   "answer": 3,
-   "explanation": "Only Playing It My Way - Sachin Tendulkar is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2027,12 +2027,12 @@
    "id": "books-authors-00135",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali (Song Offerings) - Maxim Gorky",
-    "Gitanjali (Song Offerings) - Rabindranath Tagore",
-    "Gitanjali (Song Offerings) - Jane Austen",
-    "Gitanjali (Song Offerings) - Nelson Mandela"
+    "Gitanjali (Song Offerings) - Kalidasa",
+    "Gitanjali (Song Offerings) - Rudyard Kipling",
+    "Gitanjali (Song Offerings) - Arundhati Roy",
+    "Gitanjali (Song Offerings) - Rabindranath Tagore"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Only Gitanjali (Song Offerings) - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
@@ -2042,12 +2042,12 @@
    "id": "books-authors-00136",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali (Song Offerings) - Maxim Gorky",
-    "Gitanjali (Song Offerings) - Munshi Premchand",
-    "Gitanjali (Song Offerings) - Rabindranath Tagore",
-    "Gitanjali (Song Offerings) - John Milton"
+    "Gitanjali (Song Offerings) - Arundhati Roy",
+    "Gitanjali (Song Offerings) - William Shakespeare",
+    "Gitanjali (Song Offerings) - Sarojini Naidu",
+    "Gitanjali (Song Offerings) - Rabindranath Tagore"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Only Gitanjali (Song Offerings) - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
@@ -2057,13 +2057,13 @@
    "id": "books-authors-00137",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Origin of Species by Means of Natural Selection - Rabindranath Tagore",
-    "The Origin of Species by Means of Natural Selection - Charles Darwin",
-    "The Origin of Species by Means of Natural Selection - Jawaharlal Nehru",
-    "The Origin of Species by Means of Natural Selection - Jonathan Swift"
+    "Discovery of India - A. P. J. Abdul Kalam",
+    "Discovery of India - Homer",
+    "Discovery of India - Jawaharlal Nehru",
+    "Discovery of India - Helen Keller"
    ],
-   "answer": 1,
-   "explanation": "Only The Origin of Species by Means of Natural Selection - Charles Darwin is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Discovery of India - Jawaharlal Nehru is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2072,13 +2072,13 @@
    "id": "books-authors-00138",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Origin of Species by Means of Natural Selection - Sigmund Freud",
-    "The Origin of Species by Means of Natural Selection - Charles Darwin",
-    "The Origin of Species by Means of Natural Selection - Plato",
-    "The Origin of Species by Means of Natural Selection - John Milton"
+    "Discovery of India - Jawaharlal Nehru",
+    "Discovery of India - Sigmund Freud",
+    "Discovery of India - Milkha Singh",
+    "Discovery of India - Homer"
    ],
-   "answer": 1,
-   "explanation": "Only The Origin of Species by Means of Natural Selection - Charles Darwin is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Discovery of India - Jawaharlal Nehru is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2087,13 +2087,13 @@
    "id": "books-authors-00139",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Interpretation of Dreams - Jane Austen",
-    "The Interpretation of Dreams - Kautilya",
-    "The Interpretation of Dreams - Sigmund Freud",
-    "The Interpretation of Dreams - William Shakespeare"
+    "David Copperfield - Sigmund Freud",
+    "David Copperfield - A. P. J. Abdul Kalam",
+    "David Copperfield - Charles Dickens",
+    "David Copperfield - Maxim Gorky"
    ],
    "answer": 2,
-   "explanation": "Only The Interpretation of Dreams - Sigmund Freud is correctly matched.",
+   "explanation": "Only David Copperfield - Charles Dickens is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2102,13 +2102,13 @@
    "id": "books-authors-00140",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Interpretation of Dreams - Kautilya",
-    "The Interpretation of Dreams - Jawaharlal Nehru",
-    "The Interpretation of Dreams - Sigmund Freud",
-    "The Interpretation of Dreams - Valmiki"
+    "David Copperfield - Charles Dickens",
+    "David Copperfield - Salman Rushdie",
+    "David Copperfield - Shrilal Shukla",
+    "David Copperfield - Sachin Tendulkar"
    ],
-   "answer": 2,
-   "explanation": "Only The Interpretation of Dreams - Sigmund Freud is correctly matched.",
+   "answer": 0,
+   "explanation": "Only David Copperfield - Charles Dickens is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2117,13 +2117,13 @@
    "id": "books-authors-00141",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Hamlet - William Shakespeare",
-    "Hamlet - Sigmund Freud",
-    "Hamlet - Salman Rushdie",
-    "Hamlet - Helen Keller"
+    "Ramayana - Valmiki",
+    "Ramayana - William Shakespeare",
+    "Ramayana - Sachin Tendulkar",
+    "Ramayana - Charles Dickens"
    ],
    "answer": 0,
-   "explanation": "Only Hamlet - William Shakespeare is correctly matched.",
+   "explanation": "Only Ramayana - Valmiki is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2132,13 +2132,13 @@
    "id": "books-authors-00142",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Hamlet - Helen Keller",
-    "Hamlet - Vishnu Sharma",
-    "Hamlet - William Shakespeare",
-    "Hamlet - Stephen Hawking"
+    "Ramayana - Milkha Singh",
+    "Ramayana - Phanishwar Nath Renu",
+    "Ramayana - Valmiki",
+    "Ramayana - Nelson Mandela"
    ],
    "answer": 2,
-   "explanation": "Only Hamlet - William Shakespeare is correctly matched.",
+   "explanation": "Only Ramayana - Valmiki is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2147,13 +2147,13 @@
    "id": "books-authors-00143",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Communist Manifesto - Leo Tolstoy",
-    "The Communist Manifesto - Kalidasa",
-    "The Communist Manifesto - Rudyard Kipling",
-    "The Communist Manifesto - Karl Marx and Friedrich Engels"
+    "Oliver Twist - Rudyard Kipling",
+    "Oliver Twist - Munshi Premchand",
+    "Oliver Twist - Charles Dickens",
+    "Oliver Twist - Homer"
    ],
-   "answer": 3,
-   "explanation": "Only The Communist Manifesto - Karl Marx and Friedrich Engels is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Oliver Twist - Charles Dickens is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2162,13 +2162,13 @@
    "id": "books-authors-00144",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Communist Manifesto - Rudyard Kipling",
-    "The Communist Manifesto - Kautilya",
-    "The Communist Manifesto - Karl Marx and Friedrich Engels",
-    "The Communist Manifesto - John Milton"
+    "Oliver Twist - Jawaharlal Nehru",
+    "Oliver Twist - Arundhati Roy",
+    "Oliver Twist - Charles Dickens",
+    "Oliver Twist - Shrilal Shukla"
    ],
    "answer": 2,
-   "explanation": "Only The Communist Manifesto - Karl Marx and Friedrich Engels is correctly matched.",
+   "explanation": "Only Oliver Twist - Charles Dickens is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2177,13 +2177,13 @@
    "id": "books-authors-00145",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Panchatantra - Vishnu Sharma",
-    "Panchatantra - Sigmund Freud",
-    "Panchatantra - Maxim Gorky",
-    "Panchatantra - Leo Tolstoy"
+    "The Odyssey - Homer",
+    "The Odyssey - Shrilal Shukla",
+    "The Odyssey - Sachin Tendulkar",
+    "The Odyssey - Jonathan Swift"
    ],
    "answer": 0,
-   "explanation": "Only Panchatantra - Vishnu Sharma is correctly matched.",
+   "explanation": "Only The Odyssey - Homer is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2192,9 +2192,234 @@
    "id": "books-authors-00146",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Panchatantra - William Shakespeare",
-    "Panchatantra - Charles Dickens",
-    "Panchatantra - Milkha Singh",
+    "The Odyssey - Rabindranath Tagore",
+    "The Odyssey - Dante Alighieri",
+    "The Odyssey - Homer",
+    "The Odyssey - Sigmund Freud"
+   ],
+   "answer": 2,
+   "explanation": "Only The Odyssey - Homer is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00147",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Ignited Minds - Paramahansa Yogananda",
+    "Ignited Minds - A. P. J. Abdul Kalam",
+    "Ignited Minds - Kalidasa",
+    "Ignited Minds - Mary Kom"
+   ],
+   "answer": 1,
+   "explanation": "Only Ignited Minds - A. P. J. Abdul Kalam is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00148",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Ignited Minds - Charles Dickens",
+    "Ignited Minds - Plato",
+    "Ignited Minds - A. P. J. Abdul Kalam",
+    "Ignited Minds - Helen Keller"
+   ],
+   "answer": 2,
+   "explanation": "Only Ignited Minds - A. P. J. Abdul Kalam is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00149",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Pride and Prejudice - John Milton",
+    "Pride and Prejudice - Nelson Mandela",
+    "Pride and Prejudice - Leo Tolstoy",
+    "Pride and Prejudice - Jane Austen"
+   ],
+   "answer": 3,
+   "explanation": "Only Pride and Prejudice - Jane Austen is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00150",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Pride and Prejudice - Paramahansa Yogananda",
+    "Pride and Prejudice - Jawaharlal Nehru",
+    "Pride and Prejudice - Salman Rushdie",
+    "Pride and Prejudice - Jane Austen"
+   ],
+   "answer": 3,
+   "explanation": "Only Pride and Prejudice - Jane Austen is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00151",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Meghaduta - Vishnu Sharma",
+    "Meghaduta - Maxim Gorky",
+    "Meghaduta - Kalidasa",
+    "Meghaduta - Milkha Singh"
+   ],
+   "answer": 2,
+   "explanation": "Only Meghaduta - Kalidasa is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00152",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Meghaduta - Kalidasa",
+    "Meghaduta - Charles Dickens",
+    "Meghaduta - Ved Vyasa",
+    "Meghaduta - A. P. J. Abdul Kalam"
+   ],
+   "answer": 0,
+   "explanation": "Only Meghaduta - Kalidasa is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00153",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Mein Kampf - Mahatma Gandhi",
+    "Mein Kampf - A. P. J. Abdul Kalam",
+    "Mein Kampf - Adolf Hitler",
+    "Mein Kampf - Munshi Premchand"
+   ],
+   "answer": 2,
+   "explanation": "Only Mein Kampf - Adolf Hitler is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00154",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Mein Kampf - A. P. J. Abdul Kalam",
+    "Mein Kampf - John Milton",
+    "Mein Kampf - Helen Keller",
+    "Mein Kampf - Adolf Hitler"
+   ],
+   "answer": 3,
+   "explanation": "Only Mein Kampf - Adolf Hitler is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00155",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Unbreakable - Mary Kom",
+    "Unbreakable - Helen Keller",
+    "Unbreakable - Arundhati Roy",
+    "Unbreakable - Rabindranath Tagore"
+   ],
+   "answer": 0,
+   "explanation": "Only Unbreakable - Mary Kom is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00156",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Unbreakable - Mary Kom",
+    "Unbreakable - Stephen Hawking",
+    "Unbreakable - Rabindranath Tagore",
+    "Unbreakable - Maulana Abul Kalam Azad"
+   ],
+   "answer": 0,
+   "explanation": "Only Unbreakable - Mary Kom is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00157",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "India Wins Freedom - Nelson Mandela",
+    "India Wins Freedom - Maulana Abul Kalam Azad",
+    "India Wins Freedom - A. P. J. Abdul Kalam",
+    "India Wins Freedom - Charles Dickens"
+   ],
+   "answer": 1,
+   "explanation": "Only India Wins Freedom - Maulana Abul Kalam Azad is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00158",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "India Wins Freedom - Maulana Abul Kalam Azad",
+    "India Wins Freedom - Charles Dickens",
+    "India Wins Freedom - Jonathan Swift",
+    "India Wins Freedom - Charles Darwin"
+   ],
+   "answer": 0,
+   "explanation": "Only India Wins Freedom - Maulana Abul Kalam Azad is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00159",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "The Jungle Book - Rudyard Kipling",
+    "The Jungle Book - Milkha Singh",
+    "The Jungle Book - Karl Marx and Friedrich Engels",
+    "The Jungle Book - Adam Smith"
+   ],
+   "answer": 0,
+   "explanation": "Only The Jungle Book - Rudyard Kipling is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00160",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "The Jungle Book - Rudyard Kipling",
+    "The Jungle Book - Charles Dickens",
+    "The Jungle Book - Karl Marx",
+    "The Jungle Book - Maulana Abul Kalam Azad"
+   ],
+   "answer": 0,
+   "explanation": "Only The Jungle Book - Rudyard Kipling is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00161",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Panchatantra - A. P. J. Abdul Kalam",
+    "Panchatantra - Leo Tolstoy",
+    "Panchatantra - Rabindranath Tagore",
     "Panchatantra - Vishnu Sharma"
    ],
    "answer": 3,
@@ -2204,241 +2429,16 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00147",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Mahabharata - Jawaharlal Nehru",
-    "Mahabharata - Ved Vyasa",
-    "Mahabharata - John Milton",
-    "Mahabharata - Charles Darwin"
-   ],
-   "answer": 1,
-   "explanation": "Only Mahabharata - Ved Vyasa is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00148",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Mahabharata - Salman Rushdie",
-    "Mahabharata - Karl Marx",
-    "Mahabharata - Ved Vyasa",
-    "Mahabharata - Helen Keller"
-   ],
-   "answer": 2,
-   "explanation": "Only Mahabharata - Ved Vyasa is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00149",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Meghaduta - Maulana Abul Kalam Azad",
-    "Meghaduta - Sarojini Naidu",
-    "Meghaduta - Rabindranath Tagore",
-    "Meghaduta - Kalidasa"
-   ],
-   "answer": 3,
-   "explanation": "Only Meghaduta - Kalidasa is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00150",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Meghaduta - Rabindranath Tagore",
-    "Meghaduta - Maulana Abul Kalam Azad",
-    "Meghaduta - Jawaharlal Nehru",
-    "Meghaduta - Kalidasa"
-   ],
-   "answer": 3,
-   "explanation": "Only Meghaduta - Kalidasa is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00151",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Gaban - Munshi Premchand",
-    "Gaban - John Milton",
-    "Gaban - Homer",
-    "Gaban - Maxim Gorky"
-   ],
-   "answer": 0,
-   "explanation": "Only Gaban - Munshi Premchand is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00152",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Gaban - Adolf Hitler",
-    "Gaban - Jawaharlal Nehru",
-    "Gaban - Munshi Premchand",
-    "Gaban - Vishnu Sharma"
-   ],
-   "answer": 2,
-   "explanation": "Only Gaban - Munshi Premchand is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00153",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "The Jungle Book - Rabindranath Tagore",
-    "The Jungle Book - Charles Dickens",
-    "The Jungle Book - Paramahansa Yogananda",
-    "The Jungle Book - Rudyard Kipling"
-   ],
-   "answer": 3,
-   "explanation": "Only The Jungle Book - Rudyard Kipling is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00154",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "The Jungle Book - Rudyard Kipling",
-    "The Jungle Book - Jawaharlal Nehru",
-    "The Jungle Book - Charles Dickens",
-    "The Jungle Book - Munshi Premchand"
-   ],
-   "answer": 0,
-   "explanation": "Only The Jungle Book - Rudyard Kipling is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00155",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Arthashastra - Karl Marx and Friedrich Engels",
-    "Arthashastra - Dante Alighieri",
-    "Arthashastra - Adolf Hitler",
-    "Arthashastra - Kautilya"
-   ],
-   "answer": 3,
-   "explanation": "Only Arthashastra - Kautilya is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00156",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Arthashastra - Karl Marx",
-    "Arthashastra - Kautilya",
-    "Arthashastra - Milkha Singh",
-    "Arthashastra - Jawaharlal Nehru"
-   ],
-   "answer": 1,
-   "explanation": "Only Arthashastra - Kautilya is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00157",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "The Story of My Life - Helen Keller",
-    "The Story of My Life - Sachin Tendulkar",
-    "The Story of My Life - Adam Smith",
-    "The Story of My Life - Nelson Mandela"
-   ],
-   "answer": 0,
-   "explanation": "Only The Story of My Life - Helen Keller is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00158",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "The Story of My Life - Helen Keller",
-    "The Story of My Life - Jawaharlal Nehru",
-    "The Story of My Life - A. P. J. Abdul Kalam",
-    "The Story of My Life - Rabindranath Tagore"
-   ],
-   "answer": 0,
-   "explanation": "Only The Story of My Life - Helen Keller is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00159",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Long Walk to Freedom - William Shakespeare",
-    "Long Walk to Freedom - Plato",
-    "Long Walk to Freedom - Karl Marx and Friedrich Engels",
-    "Long Walk to Freedom - Nelson Mandela"
-   ],
-   "answer": 3,
-   "explanation": "Only Long Walk to Freedom - Nelson Mandela is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00160",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Long Walk to Freedom - Karl Marx and Friedrich Engels",
-    "Long Walk to Freedom - Salman Rushdie",
-    "Long Walk to Freedom - Nelson Mandela",
-    "Long Walk to Freedom - Charles Darwin"
-   ],
-   "answer": 2,
-   "explanation": "Only Long Walk to Freedom - Nelson Mandela is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00161",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "On the Origin of Species - William Shakespeare",
-    "On the Origin of Species - Adam Smith",
-    "On the Origin of Species - Kautilya",
-    "On the Origin of Species - Charles Darwin"
-   ],
-   "answer": 3,
-   "explanation": "Only On the Origin of Species - Charles Darwin is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "books-authors-00162",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "On the Origin of Species - Maxim Gorky",
-    "On the Origin of Species - Charles Darwin",
-    "On the Origin of Species - Jawaharlal Nehru",
-    "On the Origin of Species - Rabindranath Tagore"
+    "Panchatantra - Kautilya",
+    "Panchatantra - Vishnu Sharma",
+    "Panchatantra - Rabindranath Tagore",
+    "Panchatantra - Kalidasa"
    ],
    "answer": 1,
-   "explanation": "Only On the Origin of Species - Charles Darwin is correctly matched.",
+   "explanation": "Only Panchatantra - Vishnu Sharma is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2447,13 +2447,13 @@
    "id": "books-authors-00163",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Race of My Life - Milkha Singh",
-    "The Race of My Life - Charles Darwin",
-    "The Race of My Life - Karl Marx and Friedrich Engels",
-    "The Race of My Life - Homer"
+    "The Republic - Stephen Hawking",
+    "The Republic - Plato",
+    "The Republic - Rabindranath Tagore",
+    "The Republic - A. P. J. Abdul Kalam"
    ],
-   "answer": 0,
-   "explanation": "Only The Race of My Life - Milkha Singh is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The Republic - Plato is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2462,13 +2462,13 @@
    "id": "books-authors-00164",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Race of My Life - Jane Austen",
-    "The Race of My Life - Homer",
-    "The Race of My Life - A. P. J. Abdul Kalam",
-    "The Race of My Life - Milkha Singh"
+    "The Republic - Plato",
+    "The Republic - Salman Rushdie",
+    "The Republic - Kalidasa",
+    "The Republic - Maulana Abul Kalam Azad"
    ],
-   "answer": 3,
-   "explanation": "Only The Race of My Life - Milkha Singh is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Republic - Plato is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2477,13 +2477,13 @@
    "id": "books-authors-00165",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali - Rabindranath Tagore",
-    "Gitanjali - Sachin Tendulkar",
-    "Gitanjali - Salman Rushdie",
-    "Gitanjali - Phanishwar Nath Renu"
+    "The Wealth of Nations - Jawaharlal Nehru",
+    "The Wealth of Nations - Munshi Premchand",
+    "The Wealth of Nations - Adam Smith",
+    "The Wealth of Nations - Homer"
    ],
-   "answer": 0,
-   "explanation": "Only Gitanjali - Rabindranath Tagore is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The Wealth of Nations - Adam Smith is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2492,9 +2492,24 @@
    "id": "books-authors-00166",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali - Leo Tolstoy",
-    "Gitanjali - A. P. J. Abdul Kalam",
-    "Gitanjali - Charles Dickens",
+    "The Wealth of Nations - Adam Smith",
+    "The Wealth of Nations - Munshi Premchand",
+    "The Wealth of Nations - Leo Tolstoy",
+    "The Wealth of Nations - Sarojini Naidu"
+   ],
+   "answer": 0,
+   "explanation": "Only The Wealth of Nations - Adam Smith is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00167",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Gitanjali - Karl Marx and Friedrich Engels",
+    "Gitanjali - Kautilya",
+    "Gitanjali - Kalidasa",
     "Gitanjali - Rabindranath Tagore"
    ],
    "answer": 3,
@@ -2504,31 +2519,16 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00167",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "The Wealth of Nations - Charles Darwin",
-    "The Wealth of Nations - Ved Vyasa",
-    "The Wealth of Nations - Adam Smith",
-    "The Wealth of Nations - Mary Kom"
-   ],
-   "answer": 2,
-   "explanation": "Only The Wealth of Nations - Adam Smith is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "books-authors-00168",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Wealth of Nations - Adam Smith",
-    "The Wealth of Nations - Maulana Abul Kalam Azad",
-    "The Wealth of Nations - William Shakespeare",
-    "The Wealth of Nations - Jonathan Swift"
+    "Gitanjali - Homer",
+    "Gitanjali - Rabindranath Tagore",
+    "Gitanjali - William Shakespeare",
+    "Gitanjali - Maxim Gorky"
    ],
-   "answer": 0,
-   "explanation": "Only The Wealth of Nations - Adam Smith is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Gitanjali - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2537,13 +2537,13 @@
    "id": "books-authors-00169",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Broken Wings - Rabindranath Tagore",
-    "Broken Wings - Sarojini Naidu",
-    "Broken Wings - A. P. J. Abdul Kalam",
-    "Broken Wings - Kautilya"
+    "The Interpretation of Dreams - Sigmund Freud",
+    "The Interpretation of Dreams - William Shakespeare",
+    "The Interpretation of Dreams - Milkha Singh",
+    "The Interpretation of Dreams - Rabindranath Tagore"
    ],
-   "answer": 1,
-   "explanation": "Only Broken Wings - Sarojini Naidu is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Interpretation of Dreams - Sigmund Freud is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2552,13 +2552,13 @@
    "id": "books-authors-00170",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Broken Wings - Homer",
-    "Broken Wings - Nelson Mandela",
-    "Broken Wings - Sarojini Naidu",
-    "Broken Wings - Rabindranath Tagore"
+    "The Interpretation of Dreams - Munshi Premchand",
+    "The Interpretation of Dreams - Rudyard Kipling",
+    "The Interpretation of Dreams - Homer",
+    "The Interpretation of Dreams - Sigmund Freud"
    ],
-   "answer": 2,
-   "explanation": "Only Broken Wings - Sarojini Naidu is correctly matched.",
+   "answer": 3,
+   "explanation": "Only The Interpretation of Dreams - Sigmund Freud is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2567,13 +2567,13 @@
    "id": "books-authors-00171",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The God of Small Things - Jonathan Swift",
-    "The God of Small Things - Rudyard Kipling",
-    "The God of Small Things - Rabindranath Tagore",
-    "The God of Small Things - Arundhati Roy"
+    "Raag Darbari - Shrilal Shukla",
+    "Raag Darbari - Mahatma Gandhi",
+    "Raag Darbari - Rudyard Kipling",
+    "Raag Darbari - Paramahansa Yogananda"
    ],
-   "answer": 3,
-   "explanation": "Only The God of Small Things - Arundhati Roy is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Raag Darbari - Shrilal Shukla is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2582,13 +2582,13 @@
    "id": "books-authors-00172",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The God of Small Things - Rabindranath Tagore",
-    "The God of Small Things - Arundhati Roy",
-    "The God of Small Things - Homer",
-    "The God of Small Things - Phanishwar Nath Renu"
+    "Raag Darbari - Sachin Tendulkar",
+    "Raag Darbari - Charles Darwin",
+    "Raag Darbari - Rabindranath Tagore",
+    "Raag Darbari - Shrilal Shukla"
    ],
-   "answer": 1,
-   "explanation": "Only The God of Small Things - Arundhati Roy is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Raag Darbari - Shrilal Shukla is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2597,13 +2597,13 @@
    "id": "books-authors-00173",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Mother - Karl Marx and Friedrich Engels",
-    "Mother - Ved Vyasa",
-    "Mother - Mahatma Gandhi",
-    "Mother - Maxim Gorky"
+    "War and Peace - Rabindranath Tagore",
+    "War and Peace - Arundhati Roy",
+    "War and Peace - Leo Tolstoy",
+    "War and Peace - Plato"
    ],
-   "answer": 3,
-   "explanation": "Only Mother - Maxim Gorky is correctly matched.",
+   "answer": 2,
+   "explanation": "Only War and Peace - Leo Tolstoy is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2612,13 +2612,13 @@
    "id": "books-authors-00174",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Mother - Vishnu Sharma",
-    "Mother - Maxim Gorky",
-    "Mother - A. P. J. Abdul Kalam",
-    "Mother - Valmiki"
+    "War and Peace - Leo Tolstoy",
+    "War and Peace - Rabindranath Tagore",
+    "War and Peace - Vishnu Sharma",
+    "War and Peace - Ved Vyasa"
    ],
-   "answer": 1,
-   "explanation": "Only Mother - Maxim Gorky is correctly matched.",
+   "answer": 0,
+   "explanation": "Only War and Peace - Leo Tolstoy is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2627,13 +2627,13 @@
    "id": "books-authors-00175",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Unbreakable - Rabindranath Tagore",
-    "Unbreakable - Jane Austen",
-    "Unbreakable - Mary Kom",
-    "Unbreakable - A. P. J. Abdul Kalam"
+    "The Iliad - Homer",
+    "The Iliad - John Milton",
+    "The Iliad - Sarojini Naidu",
+    "The Iliad - Sachin Tendulkar"
    ],
-   "answer": 2,
-   "explanation": "Only Unbreakable - Mary Kom is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Iliad - Homer is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2642,13 +2642,13 @@
    "id": "books-authors-00176",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Unbreakable - Charles Darwin",
-    "Unbreakable - Munshi Premchand",
-    "Unbreakable - Mary Kom",
-    "Unbreakable - A. P. J. Abdul Kalam"
+    "The Iliad - A. P. J. Abdul Kalam",
+    "The Iliad - Homer",
+    "The Iliad - William Shakespeare",
+    "The Iliad - Valmiki"
    ],
-   "answer": 2,
-   "explanation": "Only Unbreakable - Mary Kom is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The Iliad - Homer is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2657,13 +2657,13 @@
    "id": "books-authors-00177",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Republic - Ved Vyasa",
-    "The Republic - A. P. J. Abdul Kalam",
-    "The Republic - Plato",
-    "The Republic - Phanishwar Nath Renu"
+    "A Brief History of Time - Munshi Premchand",
+    "A Brief History of Time - Stephen Hawking",
+    "A Brief History of Time - Adam Smith",
+    "A Brief History of Time - Homer"
    ],
-   "answer": 2,
-   "explanation": "Only The Republic - Plato is correctly matched.",
+   "answer": 1,
+   "explanation": "Only A Brief History of Time - Stephen Hawking is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2672,13 +2672,13 @@
    "id": "books-authors-00178",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Republic - Ved Vyasa",
-    "The Republic - Plato",
-    "The Republic - Kautilya",
-    "The Republic - Jawaharlal Nehru"
+    "A Brief History of Time - Rabindranath Tagore",
+    "A Brief History of Time - Maulana Abul Kalam Azad",
+    "A Brief History of Time - Salman Rushdie",
+    "A Brief History of Time - Stephen Hawking"
    ],
-   "answer": 1,
-   "explanation": "Only The Republic - Plato is correctly matched.",
+   "answer": 3,
+   "explanation": "Only A Brief History of Time - Stephen Hawking is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2687,13 +2687,13 @@
    "id": "books-authors-00179",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Divine Comedy - Ved Vyasa",
-    "The Divine Comedy - Dante Alighieri",
-    "The Divine Comedy - Adolf Hitler",
-    "The Divine Comedy - Jane Austen"
+    "Broken Wings - Valmiki",
+    "Broken Wings - Phanishwar Nath Renu",
+    "Broken Wings - Arundhati Roy",
+    "Broken Wings - Sarojini Naidu"
    ],
-   "answer": 1,
-   "explanation": "Only The Divine Comedy - Dante Alighieri is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Broken Wings - Sarojini Naidu is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2702,13 +2702,13 @@
    "id": "books-authors-00180",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Divine Comedy - Charles Darwin",
-    "The Divine Comedy - Mahatma Gandhi",
-    "The Divine Comedy - Shrilal Shukla",
-    "The Divine Comedy - Dante Alighieri"
+    "Broken Wings - Vishnu Sharma",
+    "Broken Wings - Rabindranath Tagore",
+    "Broken Wings - Sarojini Naidu",
+    "Broken Wings - Jawaharlal Nehru"
    ],
-   "answer": 3,
-   "explanation": "Only The Divine Comedy - Dante Alighieri is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Broken Wings - Sarojini Naidu is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2717,13 +2717,13 @@
    "id": "books-authors-00181",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Iliad - Homer",
-    "The Iliad - Shrilal Shukla",
-    "The Iliad - Valmiki",
-    "The Iliad - Mary Kom"
+    "Long Walk to Freedom - Maulana Abul Kalam Azad",
+    "Long Walk to Freedom - Rabindranath Tagore",
+    "Long Walk to Freedom - Nelson Mandela",
+    "Long Walk to Freedom - Paramahansa Yogananda"
    ],
-   "answer": 0,
-   "explanation": "Only The Iliad - Homer is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Long Walk to Freedom - Nelson Mandela is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2732,13 +2732,13 @@
    "id": "books-authors-00182",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Iliad - Jane Austen",
-    "The Iliad - A. P. J. Abdul Kalam",
-    "The Iliad - Kalidasa",
-    "The Iliad - Homer"
+    "Long Walk to Freedom - Nelson Mandela",
+    "Long Walk to Freedom - Kautilya",
+    "Long Walk to Freedom - Leo Tolstoy",
+    "Long Walk to Freedom - Charles Dickens"
    ],
-   "answer": 3,
-   "explanation": "Only The Iliad - Homer is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Long Walk to Freedom - Nelson Mandela is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2747,13 +2747,13 @@
    "id": "books-authors-00183",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Abhijnanashakuntalam - Sigmund Freud",
-    "Abhijnanashakuntalam - Mahatma Gandhi",
-    "Abhijnanashakuntalam - Kalidasa",
-    "Abhijnanashakuntalam - William Shakespeare"
+    "Mahabharata - Vishnu Sharma",
+    "Mahabharata - Ved Vyasa",
+    "Mahabharata - Nelson Mandela",
+    "Mahabharata - Valmiki"
    ],
-   "answer": 2,
-   "explanation": "Only Abhijnanashakuntalam - Kalidasa is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Mahabharata - Ved Vyasa is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2762,13 +2762,13 @@
    "id": "books-authors-00184",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Abhijnanashakuntalam - Phanishwar Nath Renu",
-    "Abhijnanashakuntalam - Karl Marx",
-    "Abhijnanashakuntalam - Kalidasa",
-    "Abhijnanashakuntalam - A. P. J. Abdul Kalam"
+    "Mahabharata - Ved Vyasa",
+    "Mahabharata - Homer",
+    "Mahabharata - Paramahansa Yogananda",
+    "Mahabharata - Maxim Gorky"
    ],
-   "answer": 2,
-   "explanation": "Only Abhijnanashakuntalam - Kalidasa is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Mahabharata - Ved Vyasa is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2777,13 +2777,13 @@
    "id": "books-authors-00185",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali: Rabindranath Tagore's Nobel work - Kalidasa",
-    "Gitanjali: Rabindranath Tagore's Nobel work - Sachin Tendulkar",
-    "Gitanjali: Rabindranath Tagore's Nobel work - Munshi Premchand",
-    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore"
+    "Arthashastra - Arundhati Roy",
+    "Arthashastra - A. P. J. Abdul Kalam",
+    "Arthashastra - Kautilya",
+    "Arthashastra - Rabindranath Tagore"
    ],
-   "answer": 3,
-   "explanation": "Only Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Arthashastra - Kautilya is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2792,13 +2792,13 @@
    "id": "books-authors-00186",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali: Rabindranath Tagore's Nobel work - Mary Kom",
-    "Gitanjali: Rabindranath Tagore's Nobel work - A. P. J. Abdul Kalam",
-    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
-    "Gitanjali: Rabindranath Tagore's Nobel work - Jawaharlal Nehru"
+    "Arthashastra - Kalidasa",
+    "Arthashastra - Kautilya",
+    "Arthashastra - Leo Tolstoy",
+    "Arthashastra - Munshi Premchand"
    ],
-   "answer": 2,
-   "explanation": "Only Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Arthashastra - Kautilya is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2807,13 +2807,13 @@
    "id": "books-authors-00187",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gulliver's Travels - Jonathan Swift",
-    "Gulliver's Travels - Arundhati Roy",
-    "Gulliver's Travels - Sigmund Freud",
-    "Gulliver's Travels - Paramahansa Yogananda"
+    "Abhijnanashakuntalam - Kalidasa",
+    "Abhijnanashakuntalam - William Shakespeare",
+    "Abhijnanashakuntalam - Munshi Premchand",
+    "Abhijnanashakuntalam - Karl Marx"
    ],
    "answer": 0,
-   "explanation": "Only Gulliver's Travels - Jonathan Swift is correctly matched.",
+   "explanation": "Only Abhijnanashakuntalam - Kalidasa is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2822,13 +2822,13 @@
    "id": "books-authors-00188",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gulliver's Travels - Maxim Gorky",
-    "Gulliver's Travels - Jonathan Swift",
-    "Gulliver's Travels - Valmiki",
-    "Gulliver's Travels - Vishnu Sharma"
+    "Abhijnanashakuntalam - Kalidasa",
+    "Abhijnanashakuntalam - Mahatma Gandhi",
+    "Abhijnanashakuntalam - Salman Rushdie",
+    "Abhijnanashakuntalam - Adolf Hitler"
    ],
-   "answer": 1,
-   "explanation": "Only Gulliver's Travels - Jonathan Swift is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Abhijnanashakuntalam - Kalidasa is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2837,13 +2837,13 @@
    "id": "books-authors-00189",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Midnight's Children - A. P. J. Abdul Kalam",
-    "Midnight's Children - Jawaharlal Nehru",
-    "Midnight's Children - Adolf Hitler",
-    "Midnight's Children - Salman Rushdie"
+    "On the Origin of Species - Stephen Hawking",
+    "On the Origin of Species - Charles Darwin",
+    "On the Origin of Species - Adolf Hitler",
+    "On the Origin of Species - Kautilya"
    ],
-   "answer": 3,
-   "explanation": "Only Midnight's Children - Salman Rushdie is correctly matched.",
+   "answer": 1,
+   "explanation": "Only On the Origin of Species - Charles Darwin is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2852,13 +2852,13 @@
    "id": "books-authors-00190",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Midnight's Children - Dante Alighieri",
-    "Midnight's Children - Salman Rushdie",
-    "Midnight's Children - Sigmund Freud",
-    "Midnight's Children - Rabindranath Tagore"
+    "On the Origin of Species - Charles Darwin",
+    "On the Origin of Species - Jawaharlal Nehru",
+    "On the Origin of Species - Salman Rushdie",
+    "On the Origin of Species - Stephen Hawking"
    ],
-   "answer": 1,
-   "explanation": "Only Midnight's Children - Salman Rushdie is correctly matched.",
+   "answer": 0,
+   "explanation": "Only On the Origin of Species - Charles Darwin is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2867,13 +2867,13 @@
    "id": "books-authors-00191",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "David Copperfield - Charles Dickens",
-    "David Copperfield - Adam Smith",
-    "David Copperfield - Shrilal Shukla",
-    "David Copperfield - Mahatma Gandhi"
+    "Paradise Lost - Charles Dickens",
+    "Paradise Lost - Mary Kom",
+    "Paradise Lost - John Milton",
+    "Paradise Lost - Rabindranath Tagore"
    ],
-   "answer": 0,
-   "explanation": "Only David Copperfield - Charles Dickens is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Paradise Lost - John Milton is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2882,13 +2882,13 @@
    "id": "books-authors-00192",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "David Copperfield - Charles Dickens",
-    "David Copperfield - Maxim Gorky",
-    "David Copperfield - Rabindranath Tagore",
-    "David Copperfield - Homer"
+    "Paradise Lost - Homer",
+    "Paradise Lost - Phanishwar Nath Renu",
+    "Paradise Lost - Rabindranath Tagore",
+    "Paradise Lost - John Milton"
    ],
-   "answer": 0,
-   "explanation": "Only David Copperfield - Charles Dickens is correctly matched.",
+   "answer": 3,
+   "explanation": "Only Paradise Lost - John Milton is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2897,13 +2897,13 @@
    "id": "books-authors-00193",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Odyssey - John Milton",
-    "The Odyssey - Homer",
-    "The Odyssey - Jawaharlal Nehru",
-    "The Odyssey - Charles Darwin"
+    "Autobiography of a Yogi - Paramahansa Yogananda",
+    "Autobiography of a Yogi - Charles Darwin",
+    "Autobiography of a Yogi - Leo Tolstoy",
+    "Autobiography of a Yogi - Jane Austen"
    ],
-   "answer": 1,
-   "explanation": "Only The Odyssey - Homer is correctly matched.",
+   "answer": 0,
+   "explanation": "Only Autobiography of a Yogi - Paramahansa Yogananda is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2912,13 +2912,13 @@
    "id": "books-authors-00194",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "The Odyssey - Shrilal Shukla",
-    "The Odyssey - Rudyard Kipling",
-    "The Odyssey - Rabindranath Tagore",
-    "The Odyssey - Homer"
+    "Autobiography of a Yogi - Stephen Hawking",
+    "Autobiography of a Yogi - Paramahansa Yogananda",
+    "Autobiography of a Yogi - A. P. J. Abdul Kalam",
+    "Autobiography of a Yogi - Rabindranath Tagore"
    ],
-   "answer": 3,
-   "explanation": "Only The Odyssey - Homer is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Autobiography of a Yogi - Paramahansa Yogananda is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2927,13 +2927,13 @@
    "id": "books-authors-00195",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Maila Anchal - Charles Dickens",
-    "Maila Anchal - A. P. J. Abdul Kalam",
-    "Maila Anchal - Phanishwar Nath Renu",
-    "Maila Anchal - Rabindranath Tagore"
+    "The Divine Comedy - A. P. J. Abdul Kalam",
+    "The Divine Comedy - Dante Alighieri",
+    "The Divine Comedy - Sarojini Naidu",
+    "The Divine Comedy - Kalidasa"
    ],
-   "answer": 2,
-   "explanation": "Only Maila Anchal - Phanishwar Nath Renu is correctly matched.",
+   "answer": 1,
+   "explanation": "Only The Divine Comedy - Dante Alighieri is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2942,13 +2942,13 @@
    "id": "books-authors-00196",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Maila Anchal - Helen Keller",
-    "Maila Anchal - Phanishwar Nath Renu",
-    "Maila Anchal - Leo Tolstoy",
-    "Maila Anchal - John Milton"
+    "The Divine Comedy - Dante Alighieri",
+    "The Divine Comedy - William Shakespeare",
+    "The Divine Comedy - Mahatma Gandhi",
+    "The Divine Comedy - Jawaharlal Nehru"
    ],
-   "answer": 1,
-   "explanation": "Only Maila Anchal - Phanishwar Nath Renu is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The Divine Comedy - Dante Alighieri is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2957,13 +2957,13 @@
    "id": "books-authors-00197",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Discovery of India - Munshi Premchand",
-    "Discovery of India - William Shakespeare",
-    "Discovery of India - Jawaharlal Nehru",
-    "Discovery of India - Ved Vyasa"
+    "Gulliver's Travels - Rabindranath Tagore",
+    "Gulliver's Travels - A. P. J. Abdul Kalam",
+    "Gulliver's Travels - Jonathan Swift",
+    "Gulliver's Travels - Karl Marx"
    ],
    "answer": 2,
-   "explanation": "Only Discovery of India - Jawaharlal Nehru is correctly matched.",
+   "explanation": "Only Gulliver's Travels - Jonathan Swift is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2972,13 +2972,13 @@
    "id": "books-authors-00198",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Discovery of India - Stephen Hawking",
-    "Discovery of India - Munshi Premchand",
-    "Discovery of India - Jawaharlal Nehru",
-    "Discovery of India - Karl Marx and Friedrich Engels"
+    "Gulliver's Travels - Kalidasa",
+    "Gulliver's Travels - Jonathan Swift",
+    "Gulliver's Travels - Sachin Tendulkar",
+    "Gulliver's Travels - Charles Dickens"
    ],
-   "answer": 2,
-   "explanation": "Only Discovery of India - Jawaharlal Nehru is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Gulliver's Travels - Jonathan Swift is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -2987,19 +2987,214 @@
    "id": "books-authors-00199",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Romeo and Juliet - William Shakespeare",
-    "Romeo and Juliet - A. P. J. Abdul Kalam",
-    "Romeo and Juliet - Maulana Abul Kalam Azad",
-    "Romeo and Juliet - Paramahansa Yogananda"
+    "Midnight's Children - Ved Vyasa",
+    "Midnight's Children - Salman Rushdie",
+    "Midnight's Children - Jawaharlal Nehru",
+    "Midnight's Children - A. P. J. Abdul Kalam"
    ],
-   "answer": 0,
-   "explanation": "Only Romeo and Juliet - William Shakespeare is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Midnight's Children - Salman Rushdie is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
    "id": "books-authors-00200",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Midnight's Children - Arundhati Roy",
+    "Midnight's Children - Salman Rushdie",
+    "Midnight's Children - Charles Darwin",
+    "Midnight's Children - Paramahansa Yogananda"
+   ],
+   "answer": 1,
+   "explanation": "Only Midnight's Children - Salman Rushdie is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00201",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Gaban - Munshi Premchand",
+    "Gaban - Vishnu Sharma",
+    "Gaban - Sachin Tendulkar",
+    "Gaban - Maxim Gorky"
+   ],
+   "answer": 0,
+   "explanation": "Only Gaban - Munshi Premchand is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00202",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Gaban - Dante Alighieri",
+    "Gaban - Munshi Premchand",
+    "Gaban - Adolf Hitler",
+    "Gaban - A. P. J. Abdul Kalam"
+   ],
+   "answer": 1,
+   "explanation": "Only Gaban - Munshi Premchand is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00203",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "The Race of My Life - Salman Rushdie",
+    "The Race of My Life - Dante Alighieri",
+    "The Race of My Life - Rabindranath Tagore",
+    "The Race of My Life - Milkha Singh"
+   ],
+   "answer": 3,
+   "explanation": "Only The Race of My Life - Milkha Singh is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00204",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "The Race of My Life - Stephen Hawking",
+    "The Race of My Life - Shrilal Shukla",
+    "The Race of My Life - Adam Smith",
+    "The Race of My Life - Milkha Singh"
+   ],
+   "answer": 3,
+   "explanation": "Only The Race of My Life - Milkha Singh is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00205",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "India 2020 - A. P. J. Abdul Kalam",
+    "India 2020 - Dante Alighieri",
+    "India 2020 - Charles Dickens",
+    "India 2020 - Rabindranath Tagore"
+   ],
+   "answer": 0,
+   "explanation": "Only India 2020 - A. P. J. Abdul Kalam is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00206",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "India 2020 - A. P. J. Abdul Kalam",
+    "India 2020 - John Milton",
+    "India 2020 - Kalidasa",
+    "India 2020 - Charles Darwin"
+   ],
+   "answer": 0,
+   "explanation": "Only India 2020 - A. P. J. Abdul Kalam is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00207",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Mother - Shrilal Shukla",
+    "Mother - Maxim Gorky",
+    "Mother - Charles Darwin",
+    "Mother - Ved Vyasa"
+   ],
+   "answer": 1,
+   "explanation": "Only Mother - Maxim Gorky is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00208",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Mother - Maxim Gorky",
+    "Mother - William Shakespeare",
+    "Mother - Charles Dickens",
+    "Mother - Kalidasa"
+   ],
+   "answer": 0,
+   "explanation": "Only Mother - Maxim Gorky is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00209",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "An Autobiography (Toward Freedom) - John Milton",
+    "An Autobiography (Toward Freedom) - Valmiki",
+    "An Autobiography (Toward Freedom) - Jawaharlal Nehru",
+    "An Autobiography (Toward Freedom) - Leo Tolstoy"
+   ],
+   "answer": 2,
+   "explanation": "Only An Autobiography (Toward Freedom) - Jawaharlal Nehru is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00210",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "An Autobiography (Toward Freedom) - Ved Vyasa",
+    "An Autobiography (Toward Freedom) - Munshi Premchand",
+    "An Autobiography (Toward Freedom) - Milkha Singh",
+    "An Autobiography (Toward Freedom) - Jawaharlal Nehru"
+   ],
+   "answer": 3,
+   "explanation": "Only An Autobiography (Toward Freedom) - Jawaharlal Nehru is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00211",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Hamlet - Stephen Hawking",
+    "Hamlet - Munshi Premchand",
+    "Hamlet - William Shakespeare",
+    "Hamlet - Karl Marx and Friedrich Engels"
+   ],
+   "answer": 2,
+   "explanation": "Only Hamlet - William Shakespeare is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00212",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Hamlet - William Shakespeare",
+    "Hamlet - A. P. J. Abdul Kalam",
+    "Hamlet - Maulana Abul Kalam Azad",
+    "Hamlet - Paramahansa Yogananda"
+   ],
+   "answer": 0,
+   "explanation": "Only Hamlet - William Shakespeare is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00213",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
     "Romeo and Juliet - Paramahansa Yogananda",
@@ -3014,112 +3209,112 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00201",
+   "id": "books-authors-00214",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "An Autobiography (Toward Freedom) - Homer",
-    "An Autobiography (Toward Freedom) - Karl Marx",
-    "An Autobiography (Toward Freedom) - Jawaharlal Nehru",
-    "An Autobiography (Toward Freedom) - Charles Darwin"
+    "Romeo and Juliet - Homer",
+    "Romeo and Juliet - Karl Marx",
+    "Romeo and Juliet - William Shakespeare",
+    "Romeo and Juliet - Charles Darwin"
    ],
    "answer": 2,
-   "explanation": "Only An Autobiography (Toward Freedom) - Jawaharlal Nehru is correctly matched.",
+   "explanation": "Only Romeo and Juliet - William Shakespeare is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00202",
+   "id": "books-authors-00215",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "An Autobiography (Toward Freedom) - Rudyard Kipling",
-    "An Autobiography (Toward Freedom) - Kalidasa",
-    "An Autobiography (Toward Freedom) - Jane Austen",
-    "An Autobiography (Toward Freedom) - Jawaharlal Nehru"
+    "The Origin of Species by Means of Natural Selection - Rudyard Kipling",
+    "The Origin of Species by Means of Natural Selection - Kalidasa",
+    "The Origin of Species by Means of Natural Selection - Jane Austen",
+    "The Origin of Species by Means of Natural Selection - Charles Darwin"
    ],
    "answer": 3,
-   "explanation": "Only An Autobiography (Toward Freedom) - Jawaharlal Nehru is correctly matched.",
+   "explanation": "Only The Origin of Species by Means of Natural Selection - Charles Darwin is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00203",
+   "id": "books-authors-00216",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Oliver Twist - John Milton",
-    "Oliver Twist - Charles Dickens",
-    "Oliver Twist - Leo Tolstoy",
-    "Oliver Twist - Kalidasa"
+    "The Origin of Species by Means of Natural Selection - John Milton",
+    "The Origin of Species by Means of Natural Selection - Charles Darwin",
+    "The Origin of Species by Means of Natural Selection - Leo Tolstoy",
+    "The Origin of Species by Means of Natural Selection - Kalidasa"
    ],
    "answer": 1,
-   "explanation": "Only Oliver Twist - Charles Dickens is correctly matched.",
+   "explanation": "Only The Origin of Species by Means of Natural Selection - Charles Darwin is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00204",
+   "id": "books-authors-00217",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Oliver Twist - Rabindranath Tagore",
-    "Oliver Twist - Charles Darwin",
-    "Oliver Twist - Shrilal Shukla",
-    "Oliver Twist - Charles Dickens"
-   ],
-   "answer": 3,
-   "explanation": "Only Oliver Twist - Charles Dickens is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00205",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "War and Peace - Leo Tolstoy",
-    "War and Peace - Rabindranath Tagore",
-    "War and Peace - Mahatma Gandhi",
-    "War and Peace - John Milton"
-   ],
-   "answer": 0,
-   "explanation": "Only War and Peace - Leo Tolstoy is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00206",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "War and Peace - Leo Tolstoy",
-    "War and Peace - Vishnu Sharma",
-    "War and Peace - William Shakespeare",
-    "War and Peace - Rabindranath Tagore"
-   ],
-   "answer": 0,
-   "explanation": "Only War and Peace - Leo Tolstoy is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00207",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "My Experiments with Truth - Valmiki",
-    "My Experiments with Truth - Jawaharlal Nehru",
-    "My Experiments with Truth - Mahatma Gandhi",
-    "My Experiments with Truth - Munshi Premchand"
+    "Gitanjali and Other Songs - Mahatma Gandhi",
+    "Gitanjali and Other Songs - Shrilal Shukla",
+    "Gitanjali and Other Songs - Rabindranath Tagore",
+    "Gitanjali and Other Songs - Charles Darwin"
    ],
    "answer": 2,
-   "explanation": "Only My Experiments with Truth - Mahatma Gandhi is correctly matched.",
+   "explanation": "Only Gitanjali and Other Songs - Rabindranath Tagore is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
   },
   {
-   "id": "books-authors-00208",
+   "id": "books-authors-00218",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Gitanjali and Other Songs - Rabindranath Tagore",
+    "Gitanjali and Other Songs - Kalidasa",
+    "Gitanjali and Other Songs - Mahatma Gandhi",
+    "Gitanjali and Other Songs - John Milton"
+   ],
+   "answer": 0,
+   "explanation": "Only Gitanjali and Other Songs - Rabindranath Tagore is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00219",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Maila Anchal - Homer",
+    "Maila Anchal - William Shakespeare",
+    "Maila Anchal - Rabindranath Tagore",
+    "Maila Anchal - Phanishwar Nath Renu"
+   ],
+   "answer": 3,
+   "explanation": "Only Maila Anchal - Phanishwar Nath Renu is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00220",
+   "question": "Which of the following pairs of book and author is correctly matched?",
+   "options": [
+    "Maila Anchal - Mahatma Gandhi",
+    "Maila Anchal - Jawaharlal Nehru",
+    "Maila Anchal - Phanishwar Nath Renu",
+    "Maila Anchal - Munshi Premchand"
+   ],
+   "answer": 2,
+   "explanation": "Only Maila Anchal - Phanishwar Nath Renu is correctly matched.",
+   "topic": "Books and Authors",
+   "level": 3,
+   "source": "generated"
+  },
+  {
+   "id": "books-authors-00221",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
     "My Experiments with Truth - Rabindranath Tagore",
@@ -3134,211 +3329,16 @@
    "source": "generated"
   },
   {
-   "id": "books-authors-00209",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "India 2020 - Arundhati Roy",
-    "India 2020 - Sarojini Naidu",
-    "India 2020 - A. P. J. Abdul Kalam",
-    "India 2020 - Rabindranath Tagore"
-   ],
-   "answer": 2,
-   "explanation": "Only India 2020 - A. P. J. Abdul Kalam is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00210",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "India 2020 - Kautilya",
-    "India 2020 - Jonathan Swift",
-    "India 2020 - A. P. J. Abdul Kalam",
-    "India 2020 - Adolf Hitler"
-   ],
-   "answer": 2,
-   "explanation": "Only India 2020 - A. P. J. Abdul Kalam is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00211",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Raag Darbari - Kalidasa",
-    "Raag Darbari - Shrilal Shukla",
-    "Raag Darbari - Valmiki",
-    "Raag Darbari - Jonathan Swift"
-   ],
-   "answer": 1,
-   "explanation": "Only Raag Darbari - Shrilal Shukla is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00212",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Raag Darbari - Shrilal Shukla",
-    "Raag Darbari - Karl Marx and Friedrich Engels",
-    "Raag Darbari - Rabindranath Tagore",
-    "Raag Darbari - John Milton"
-   ],
-   "answer": 0,
-   "explanation": "Only Raag Darbari - Shrilal Shukla is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00213",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Autobiography of a Yogi - Paramahansa Yogananda",
-    "Autobiography of a Yogi - Homer",
-    "Autobiography of a Yogi - Milkha Singh",
-    "Autobiography of a Yogi - Charles Darwin"
-   ],
-   "answer": 0,
-   "explanation": "Only Autobiography of a Yogi - Paramahansa Yogananda is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00214",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Autobiography of a Yogi - Charles Darwin",
-    "Autobiography of a Yogi - Jawaharlal Nehru",
-    "Autobiography of a Yogi - Paramahansa Yogananda",
-    "Autobiography of a Yogi - Valmiki"
-   ],
-   "answer": 2,
-   "explanation": "Only Autobiography of a Yogi - Paramahansa Yogananda is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00215",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Ramayana - Stephen Hawking",
-    "Ramayana - Charles Darwin",
-    "Ramayana - Kalidasa",
-    "Ramayana - Valmiki"
-   ],
-   "answer": 3,
-   "explanation": "Only Ramayana - Valmiki is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00216",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Ramayana - Munshi Premchand",
-    "Ramayana - Ved Vyasa",
-    "Ramayana - Valmiki",
-    "Ramayana - Rabindranath Tagore"
-   ],
-   "answer": 2,
-   "explanation": "Only Ramayana - Valmiki is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00217",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Paradise Lost - John Milton",
-    "Paradise Lost - Rabindranath Tagore",
-    "Paradise Lost - Nelson Mandela",
-    "Paradise Lost - Homer"
-   ],
-   "answer": 0,
-   "explanation": "Only Paradise Lost - John Milton is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00218",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Paradise Lost - Mahatma Gandhi",
-    "Paradise Lost - Plato",
-    "Paradise Lost - John Milton",
-    "Paradise Lost - Ved Vyasa"
-   ],
-   "answer": 2,
-   "explanation": "Only Paradise Lost - John Milton is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00219",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "A Brief History of Time - Mary Kom",
-    "A Brief History of Time - Stephen Hawking",
-    "A Brief History of Time - Homer",
-    "A Brief History of Time - John Milton"
-   ],
-   "answer": 1,
-   "explanation": "Only A Brief History of Time - Stephen Hawking is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00220",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "A Brief History of Time - Stephen Hawking",
-    "A Brief History of Time - Adam Smith",
-    "A Brief History of Time - Rabindranath Tagore",
-    "A Brief History of Time - Nelson Mandela"
-   ],
-   "answer": 0,
-   "explanation": "Only A Brief History of Time - Stephen Hawking is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
-   "id": "books-authors-00221",
-   "question": "Which of the following pairs of book and author is correctly matched?",
-   "options": [
-    "Godaan - Dante Alighieri",
-    "Godaan - Charles Dickens",
-    "Godaan - A. P. J. Abdul Kalam",
-    "Godaan - Munshi Premchand"
-   ],
-   "answer": 3,
-   "explanation": "Only Godaan - Munshi Premchand is correctly matched.",
-   "topic": "Books and Authors",
-   "level": 3,
-   "source": "generated"
-  },
-  {
    "id": "books-authors-00222",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Godaan - Paramahansa Yogananda",
-    "Godaan - Helen Keller",
-    "Godaan - Munshi Premchand",
-    "Godaan - Sarojini Naidu"
+    "My Experiments with Truth - Arundhati Roy",
+    "My Experiments with Truth - Sarojini Naidu",
+    "My Experiments with Truth - Mahatma Gandhi",
+    "My Experiments with Truth - Rabindranath Tagore"
    ],
    "answer": 2,
-   "explanation": "Only Godaan - Munshi Premchand is correctly matched.",
+   "explanation": "Only My Experiments with Truth - Mahatma Gandhi is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3347,13 +3347,13 @@
    "id": "books-authors-00223",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "India Wins Freedom - Maulana Abul Kalam Azad",
-    "India Wins Freedom - Rudyard Kipling",
-    "India Wins Freedom - Mahatma Gandhi",
-    "India Wins Freedom - Rabindranath Tagore"
+    "Das Kapital - Kautilya",
+    "Das Kapital - Jonathan Swift",
+    "Das Kapital - Karl Marx",
+    "Das Kapital - Adolf Hitler"
    ],
-   "answer": 0,
-   "explanation": "Only India Wins Freedom - Maulana Abul Kalam Azad is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Das Kapital - Karl Marx is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3362,13 +3362,13 @@
    "id": "books-authors-00224",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "India Wins Freedom - Maulana Abul Kalam Azad",
-    "India Wins Freedom - Homer",
-    "India Wins Freedom - Rabindranath Tagore",
-    "India Wins Freedom - Sarojini Naidu"
+    "Das Kapital - Kalidasa",
+    "Das Kapital - Karl Marx",
+    "Das Kapital - Valmiki",
+    "Das Kapital - Jonathan Swift"
    ],
-   "answer": 0,
-   "explanation": "Only India Wins Freedom - Maulana Abul Kalam Azad is correctly matched.",
+   "answer": 1,
+   "explanation": "Only Das Kapital - Karl Marx is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3377,13 +3377,13 @@
    "id": "books-authors-00225",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Wings of Fire - Leo Tolstoy",
-    "Wings of Fire - A. P. J. Abdul Kalam",
-    "Wings of Fire - Charles Dickens",
-    "Wings of Fire - Munshi Premchand"
+    "The God of Small Things - Arundhati Roy",
+    "The God of Small Things - Karl Marx and Friedrich Engels",
+    "The God of Small Things - Rabindranath Tagore",
+    "The God of Small Things - John Milton"
    ],
-   "answer": 1,
-   "explanation": "Only Wings of Fire - A. P. J. Abdul Kalam is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The God of Small Things - Arundhati Roy is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3392,13 +3392,13 @@
    "id": "books-authors-00226",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Wings of Fire - John Milton",
-    "Wings of Fire - A. P. J. Abdul Kalam",
-    "Wings of Fire - Sarojini Naidu",
-    "Wings of Fire - Vishnu Sharma"
+    "The God of Small Things - Arundhati Roy",
+    "The God of Small Things - Homer",
+    "The God of Small Things - Milkha Singh",
+    "The God of Small Things - Charles Darwin"
    ],
-   "answer": 1,
-   "explanation": "Only Wings of Fire - A. P. J. Abdul Kalam is correctly matched.",
+   "answer": 0,
+   "explanation": "Only The God of Small Things - Arundhati Roy is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3407,13 +3407,13 @@
    "id": "books-authors-00227",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali and Other Songs - Karl Marx",
-    "Gitanjali and Other Songs - Rabindranath Tagore",
-    "Gitanjali and Other Songs - Jane Austen",
-    "Gitanjali and Other Songs - Sarojini Naidu"
+    "The Story of My Life - Charles Darwin",
+    "The Story of My Life - Jawaharlal Nehru",
+    "The Story of My Life - Helen Keller",
+    "The Story of My Life - Valmiki"
    ],
-   "answer": 1,
-   "explanation": "Only Gitanjali and Other Songs - Rabindranath Tagore is correctly matched.",
+   "answer": 2,
+   "explanation": "Only The Story of My Life - Helen Keller is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3422,13 +3422,13 @@
    "id": "books-authors-00228",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Gitanjali and Other Songs - Helen Keller",
-    "Gitanjali and Other Songs - A. P. J. Abdul Kalam",
-    "Gitanjali and Other Songs - Sachin Tendulkar",
-    "Gitanjali and Other Songs - Rabindranath Tagore"
+    "The Story of My Life - Stephen Hawking",
+    "The Story of My Life - Charles Darwin",
+    "The Story of My Life - Kalidasa",
+    "The Story of My Life - Helen Keller"
    ],
    "answer": 3,
-   "explanation": "Only Gitanjali and Other Songs - Rabindranath Tagore is correctly matched.",
+   "explanation": "Only The Story of My Life - Helen Keller is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3437,13 +3437,13 @@
    "id": "books-authors-00229",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Das Kapital - Karl Marx",
-    "Das Kapital - Homer",
-    "Das Kapital - A. P. J. Abdul Kalam",
-    "Das Kapital - Stephen Hawking"
+    "Godaan - Munshi Premchand",
+    "Godaan - Rabindranath Tagore",
+    "Godaan - Ved Vyasa",
+    "Godaan - A. P. J. Abdul Kalam"
    ],
    "answer": 0,
-   "explanation": "Only Das Kapital - Karl Marx is correctly matched.",
+   "explanation": "Only Godaan - Munshi Premchand is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3452,13 +3452,13 @@
    "id": "books-authors-00230",
    "question": "Which of the following pairs of book and author is correctly matched?",
    "options": [
-    "Das Kapital - Munshi Premchand",
-    "Das Kapital - Karl Marx",
-    "Das Kapital - Leo Tolstoy",
-    "Das Kapital - Kalidasa"
+    "Godaan - Adam Smith",
+    "Godaan - Homer",
+    "Godaan - Munshi Premchand",
+    "Godaan - A. P. J. Abdul Kalam"
    ],
-   "answer": 1,
-   "explanation": "Only Das Kapital - Karl Marx is correctly matched.",
+   "answer": 2,
+   "explanation": "Only Godaan - Munshi Premchand is correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3467,13 +3467,13 @@
    "id": "books-authors-00231",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Iliad - Kautilya",
-    "Wings of Fire - A. P. J. Abdul Kalam",
-    "The Story of My Life - Helen Keller",
-    "Abhijnanashakuntalam - Kalidasa"
+    "The Jungle Book - William Shakespeare",
+    "David Copperfield - Charles Dickens",
+    "Unbreakable - Mary Kom",
+    "Long Walk to Freedom - Nelson Mandela"
    ],
    "answer": 0,
-   "explanation": "The pair The Iliad - Kautilya is not correctly matched.",
+   "explanation": "The pair The Jungle Book - William Shakespeare is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3482,13 +3482,13 @@
    "id": "books-authors-00232",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Panchatantra - Vishnu Sharma",
-    "Pride and Prejudice - Jane Austen",
-    "Oliver Twist - Charles Dickens",
-    "Abhijnanashakuntalam - Karl Marx and Friedrich Engels"
+    "Broken Wings - Sarojini Naidu",
+    "Mahabharata - Ved Vyasa",
+    "Gulliver's Travels - Rabindranath Tagore",
+    "Playing It My Way - Sachin Tendulkar"
    ],
-   "answer": 3,
-   "explanation": "The pair Abhijnanashakuntalam - Karl Marx and Friedrich Engels is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Gulliver's Travels - Rabindranath Tagore is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3497,13 +3497,13 @@
    "id": "books-authors-00233",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Odyssey - Salman Rushdie",
+    "The Interpretation of Dreams - Sigmund Freud",
     "Oliver Twist - Charles Dickens",
-    "Romeo and Juliet - William Shakespeare",
-    "Playing It My Way - Sachin Tendulkar"
+    "Godaan - Munshi Premchand",
+    "Mother - Rabindranath Tagore"
    ],
-   "answer": 0,
-   "explanation": "The pair The Odyssey - Salman Rushdie is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Mother - Rabindranath Tagore is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3512,13 +3512,13 @@
    "id": "books-authors-00234",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Discovery of India - Jawaharlal Nehru",
-    "Gitanjali: Rabindranath Tagore's Nobel work - A. P. J. Abdul Kalam",
-    "The Interpretation of Dreams - Sigmund Freud",
-    "My Experiments with Truth - Mahatma Gandhi"
+    "Broken Wings - John Milton",
+    "Mahabharata - Ved Vyasa",
+    "The God of Small Things - Arundhati Roy",
+    "The Communist Manifesto - Karl Marx and Friedrich Engels"
    ],
-   "answer": 1,
-   "explanation": "The pair Gitanjali: Rabindranath Tagore's Nobel work - A. P. J. Abdul Kalam is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Broken Wings - John Milton is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3527,13 +3527,13 @@
    "id": "books-authors-00235",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Ignited Minds - Karl Marx and Friedrich Engels",
-    "Gitanjali (Song Offerings) - Rabindranath Tagore",
-    "Das Kapital - Karl Marx",
-    "Long Walk to Freedom - Nelson Mandela"
+    "Broken Wings - Sarojini Naidu",
+    "The Story of My Life - Helen Keller",
+    "Ramayana - Shrilal Shukla",
+    "Ignited Minds - A. P. J. Abdul Kalam"
    ],
-   "answer": 0,
-   "explanation": "The pair Ignited Minds - Karl Marx and Friedrich Engels is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Ramayana - Shrilal Shukla is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3542,13 +3542,13 @@
    "id": "books-authors-00236",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Discovery of India - Leo Tolstoy",
-    "Gitanjali and Other Songs - Rabindranath Tagore",
-    "India Wins Freedom - Maulana Abul Kalam Azad",
-    "The Republic - Plato"
+    "The Race of My Life - A. P. J. Abdul Kalam",
+    "Hamlet - William Shakespeare",
+    "Gaban - Munshi Premchand",
+    "A Brief History of Time - Stephen Hawking"
    ],
    "answer": 0,
-   "explanation": "The pair Discovery of India - Leo Tolstoy is not correctly matched.",
+   "explanation": "The pair The Race of My Life - A. P. J. Abdul Kalam is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3557,13 +3557,13 @@
    "id": "books-authors-00237",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Gitanjali (Song Offerings) - Rabindranath Tagore",
-    "Gitanjali - Jane Austen",
-    "Mein Kampf - Adolf Hitler",
-    "The Race of My Life - Milkha Singh"
+    "Gitanjali and Other Songs - A. P. J. Abdul Kalam",
+    "Mother - Maxim Gorky",
+    "Gaban - Munshi Premchand",
+    "Meghaduta - Kalidasa"
    ],
-   "answer": 1,
-   "explanation": "The pair Gitanjali - Jane Austen is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Gitanjali and Other Songs - A. P. J. Abdul Kalam is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3572,13 +3572,13 @@
    "id": "books-authors-00238",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
+    "Pride and Prejudice - Charles Dickens",
     "An Autobiography (Toward Freedom) - Jawaharlal Nehru",
-    "India 2020 - Rabindranath Tagore",
-    "The Republic - Plato",
-    "The Interpretation of Dreams - Sigmund Freud"
+    "Unbreakable - Mary Kom",
+    "Midnight's Children - Salman Rushdie"
    ],
-   "answer": 1,
-   "explanation": "The pair India 2020 - Rabindranath Tagore is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Pride and Prejudice - Charles Dickens is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3587,13 +3587,13 @@
    "id": "books-authors-00239",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Interpretation of Dreams - Vishnu Sharma",
-    "India Wins Freedom - Maulana Abul Kalam Azad",
+    "The Race of My Life - Milkha Singh",
     "Playing It My Way - Sachin Tendulkar",
-    "Das Kapital - Karl Marx"
+    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
+    "The Divine Comedy - Arundhati Roy"
    ],
-   "answer": 0,
-   "explanation": "The pair The Interpretation of Dreams - Vishnu Sharma is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair The Divine Comedy - Arundhati Roy is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3602,13 +3602,13 @@
    "id": "books-authors-00240",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Republic - Plato",
-    "The Wealth of Nations - Jawaharlal Nehru",
-    "The Divine Comedy - Dante Alighieri",
-    "The Odyssey - Homer"
+    "Godaan - Maxim Gorky",
+    "Mein Kampf - Adolf Hitler",
+    "Das Kapital - Karl Marx",
+    "Autobiography of a Yogi - Paramahansa Yogananda"
    ],
-   "answer": 1,
-   "explanation": "The pair The Wealth of Nations - Jawaharlal Nehru is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair Godaan - Maxim Gorky is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3617,13 +3617,13 @@
    "id": "books-authors-00241",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Origin of Species by Means of Natural Selection - Salman Rushdie",
-    "Mahabharata - Ved Vyasa",
-    "Das Kapital - Karl Marx",
-    "Ramayana - Valmiki"
+    "The Story of My Life - Helen Keller",
+    "Maila Anchal - A. P. J. Abdul Kalam",
+    "Arthashastra - Kautilya",
+    "The Iliad - Homer"
    ],
-   "answer": 0,
-   "explanation": "The pair The Origin of Species by Means of Natural Selection - Salman Rushdie is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Maila Anchal - A. P. J. Abdul Kalam is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3632,13 +3632,13 @@
    "id": "books-authors-00242",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Arthashastra - Homer",
-    "Gitanjali and Other Songs - Rabindranath Tagore",
-    "The Wealth of Nations - Adam Smith",
-    "The Odyssey - Homer"
+    "Autobiography of a Yogi - Paramahansa Yogananda",
+    "Mother - Maxim Gorky",
+    "India 2020 - Plato",
+    "Meghaduta - Kalidasa"
    ],
-   "answer": 0,
-   "explanation": "The pair Arthashastra - Homer is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair India 2020 - Plato is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3647,13 +3647,13 @@
    "id": "books-authors-00243",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Mein Kampf - Adolf Hitler",
-    "Panchatantra - Kalidasa",
-    "The Republic - Plato",
-    "Mahabharata - Ved Vyasa"
+    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
+    "Midnight's Children - Salman Rushdie",
+    "Panchatantra - Vishnu Sharma",
+    "A Brief History of Time - Kautilya"
    ],
-   "answer": 1,
-   "explanation": "The pair Panchatantra - Kalidasa is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair A Brief History of Time - Kautilya is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3662,13 +3662,13 @@
    "id": "books-authors-00244",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
+    "Long Walk to Freedom - Nelson Mandela",
+    "Ignited Minds - A. P. J. Abdul Kalam",
     "The Odyssey - Homer",
-    "My Experiments with Truth - Charles Darwin",
-    "A Brief History of Time - Stephen Hawking",
-    "Paradise Lost - John Milton"
+    "Discovery of India - Jonathan Swift"
    ],
-   "answer": 1,
-   "explanation": "The pair My Experiments with Truth - Charles Darwin is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Discovery of India - Jonathan Swift is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3677,13 +3677,13 @@
    "id": "books-authors-00245",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "A Brief History of Time - Stephen Hawking",
-    "Raag Darbari - Shrilal Shukla",
-    "Ramayana - Rabindranath Tagore",
-    "Gitanjali - Rabindranath Tagore"
+    "The Communist Manifesto - Karl Marx and Friedrich Engels",
+    "Gaban - Sarojini Naidu",
+    "Wings of Fire - A. P. J. Abdul Kalam",
+    "The Origin of Species by Means of Natural Selection - Charles Darwin"
    ],
-   "answer": 2,
-   "explanation": "The pair Ramayana - Rabindranath Tagore is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Gaban - Sarojini Naidu is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3692,13 +3692,13 @@
    "id": "books-authors-00246",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Godaan - William Shakespeare",
-    "The Republic - Plato",
-    "Das Kapital - Karl Marx",
-    "Panchatantra - Vishnu Sharma"
+    "War and Peace - Leo Tolstoy",
+    "An Autobiography (Toward Freedom) - Helen Keller",
+    "Hamlet - William Shakespeare",
+    "Godaan - Munshi Premchand"
    ],
-   "answer": 0,
-   "explanation": "The pair Godaan - William Shakespeare is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair An Autobiography (Toward Freedom) - Helen Keller is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3707,13 +3707,13 @@
    "id": "books-authors-00247",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Meghaduta - Kalidasa",
-    "Broken Wings - Sarojini Naidu",
-    "The Republic - Maulana Abul Kalam Azad",
-    "The God of Small Things - Arundhati Roy"
+    "Pride and Prejudice - Jane Austen",
+    "Mahabharata - Ved Vyasa",
+    "The Odyssey - Charles Dickens",
+    "Gulliver's Travels - Jonathan Swift"
    ],
    "answer": 2,
-   "explanation": "The pair The Republic - Maulana Abul Kalam Azad is not correctly matched.",
+   "explanation": "The pair The Odyssey - Charles Dickens is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3722,13 +3722,13 @@
    "id": "books-authors-00248",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Discovery of India - Jawaharlal Nehru",
-    "Abhijnanashakuntalam - Kalidasa",
-    "Arthashastra - Kautilya",
-    "The Jungle Book - Jawaharlal Nehru"
+    "The Story of My Life - Helen Keller",
+    "Raag Darbari - Adam Smith",
+    "Hamlet - William Shakespeare",
+    "Autobiography of a Yogi - Paramahansa Yogananda"
    ],
-   "answer": 3,
-   "explanation": "The pair The Jungle Book - Jawaharlal Nehru is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Raag Darbari - Adam Smith is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3737,13 +3737,13 @@
    "id": "books-authors-00249",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Paradise Lost - William Shakespeare",
-    "An Autobiography (Toward Freedom) - Jawaharlal Nehru",
-    "Raag Darbari - Shrilal Shukla",
-    "The Iliad - Homer"
+    "Long Walk to Freedom - Nelson Mandela",
+    "India Wins Freedom - Rudyard Kipling",
+    "Mother - Maxim Gorky",
+    "Abhijnanashakuntalam - Kalidasa"
    ],
-   "answer": 0,
-   "explanation": "The pair Paradise Lost - William Shakespeare is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair India Wins Freedom - Rudyard Kipling is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3752,13 +3752,13 @@
    "id": "books-authors-00250",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Broken Wings - Kalidasa",
-    "Gitanjali (Song Offerings) - Rabindranath Tagore",
-    "Pride and Prejudice - Jane Austen",
-    "Mein Kampf - Adolf Hitler"
+    "The Wealth of Nations - Adam Smith",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Shrilal Shukla",
+    "Gitanjali and Other Songs - Rabindranath Tagore",
+    "Arthashastra - Kautilya"
    ],
-   "answer": 0,
-   "explanation": "The pair Broken Wings - Kalidasa is not correctly matched.",
+   "answer": 1,
+   "explanation": "The pair Gitanjali: Rabindranath Tagore's Nobel work - Shrilal Shukla is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3767,13 +3767,13 @@
    "id": "books-authors-00251",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Romeo and Juliet - William Shakespeare",
-    "Gitanjali (Song Offerings) - Jawaharlal Nehru",
+    "The Wealth of Nations - Adam Smith",
+    "Maila Anchal - Phanishwar Nath Renu",
     "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore",
-    "Discovery of India - Jawaharlal Nehru"
+    "Mahabharata - A. P. J. Abdul Kalam"
    ],
-   "answer": 1,
-   "explanation": "The pair Gitanjali (Song Offerings) - Jawaharlal Nehru is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Mahabharata - A. P. J. Abdul Kalam is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3782,13 +3782,13 @@
    "id": "books-authors-00252",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Mein Kampf - Adolf Hitler",
-    "The Story of My Life - Helen Keller",
-    "Mahabharata - Sigmund Freud",
-    "Gaban - Munshi Premchand"
+    "Paradise Lost - John Milton",
+    "Raag Darbari - Shrilal Shukla",
+    "Oliver Twist - Charles Dickens",
+    "The Communist Manifesto - Karl Marx"
    ],
-   "answer": 2,
-   "explanation": "The pair Mahabharata - Sigmund Freud is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair The Communist Manifesto - Karl Marx is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3797,13 +3797,13 @@
    "id": "books-authors-00253",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Meghaduta - Leo Tolstoy",
-    "India 2020 - A. P. J. Abdul Kalam",
-    "Autobiography of a Yogi - Paramahansa Yogananda",
-    "Pride and Prejudice - Jane Austen"
+    "The Origin of Species by Means of Natural Selection - Charles Darwin",
+    "Abhijnanashakuntalam - Kalidasa",
+    "The Iliad - Rabindranath Tagore",
+    "Gitanjali (Song Offerings) - Rabindranath Tagore"
    ],
-   "answer": 0,
-   "explanation": "The pair Meghaduta - Leo Tolstoy is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair The Iliad - Rabindranath Tagore is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3812,13 +3812,13 @@
    "id": "books-authors-00254",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Origin of Species by Means of Natural Selection - Charles Darwin",
-    "The Story of My Life - Helen Keller",
-    "My Experiments with Truth - Mahatma Gandhi",
-    "Autobiography of a Yogi - Shrilal Shukla"
+    "The Communist Manifesto - Karl Marx and Friedrich Engels",
+    "The Interpretation of Dreams - Sigmund Freud",
+    "David Copperfield - Plato",
+    "The Wealth of Nations - Adam Smith"
    ],
-   "answer": 3,
-   "explanation": "The pair Autobiography of a Yogi - Shrilal Shukla is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair David Copperfield - Plato is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3827,13 +3827,13 @@
    "id": "books-authors-00255",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The God of Small Things - Arundhati Roy",
-    "India Wins Freedom - Homer",
-    "Maila Anchal - Phanishwar Nath Renu",
-    "War and Peace - Leo Tolstoy"
+    "Oliver Twist - Charles Dickens",
+    "The Wealth of Nations - Adam Smith",
+    "Das Kapital - Homer",
+    "Godaan - Munshi Premchand"
    ],
-   "answer": 1,
-   "explanation": "The pair India Wins Freedom - Homer is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair Das Kapital - Homer is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3842,13 +3842,13 @@
    "id": "books-authors-00256",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Gitanjali - Rabindranath Tagore",
-    "Discovery of India - Jawaharlal Nehru",
-    "The Divine Comedy - William Shakespeare",
-    "Oliver Twist - Charles Dickens"
+    "Broken Wings - Sarojini Naidu",
+    "Das Kapital - Karl Marx",
+    "War and Peace - Leo Tolstoy",
+    "Long Walk to Freedom - Rabindranath Tagore"
    ],
-   "answer": 2,
-   "explanation": "The pair The Divine Comedy - William Shakespeare is not correctly matched.",
+   "answer": 3,
+   "explanation": "The pair Long Walk to Freedom - Rabindranath Tagore is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3857,13 +3857,13 @@
    "id": "books-authors-00257",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "War and Peace - Karl Marx and Friedrich Engels",
-    "Gitanjali - Rabindranath Tagore",
-    "Mein Kampf - Adolf Hitler",
-    "The God of Small Things - Arundhati Roy"
+    "Ignited Minds - Vishnu Sharma",
+    "The God of Small Things - Arundhati Roy",
+    "Arthashastra - Kautilya",
+    "Midnight's Children - Salman Rushdie"
    ],
    "answer": 0,
-   "explanation": "The pair War and Peace - Karl Marx and Friedrich Engels is not correctly matched.",
+   "explanation": "The pair Ignited Minds - Vishnu Sharma is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3872,13 +3872,13 @@
    "id": "books-authors-00258",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Communist Manifesto - Homer",
-    "India Wins Freedom - Maulana Abul Kalam Azad",
-    "On the Origin of Species - Charles Darwin",
-    "Romeo and Juliet - William Shakespeare"
+    "A Brief History of Time - Stephen Hawking",
+    "The Communist Manifesto - Karl Marx and Friedrich Engels",
+    "My Experiments with Truth - Sarojini Naidu",
+    "Wings of Fire - A. P. J. Abdul Kalam"
    ],
-   "answer": 0,
-   "explanation": "The pair The Communist Manifesto - Homer is not correctly matched.",
+   "answer": 2,
+   "explanation": "The pair My Experiments with Truth - Sarojini Naidu is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3887,13 +3887,13 @@
    "id": "books-authors-00259",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "Unbreakable - Mary Kom",
-    "The God of Small Things - William Shakespeare",
-    "The Jungle Book - Rudyard Kipling",
-    "Pride and Prejudice - Jane Austen"
+    "Ramayana - Valmiki",
+    "Paradise Lost - Jawaharlal Nehru",
+    "David Copperfield - Charles Dickens",
+    "Gitanjali and Other Songs - Rabindranath Tagore"
    ],
    "answer": 1,
-   "explanation": "The pair The God of Small Things - William Shakespeare is not correctly matched.",
+   "explanation": "The pair Paradise Lost - Jawaharlal Nehru is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
@@ -3902,13 +3902,13 @@
    "id": "books-authors-00260",
    "question": "Which of the following pairs of book and author is NOT correctly matched?",
    "options": [
-    "The Interpretation of Dreams - Sigmund Freud",
-    "Raag Darbari - Shrilal Shukla",
-    "Oliver Twist - Charles Dickens",
-    "Long Walk to Freedom - Karl Marx and Friedrich Engels"
+    "The Origin of Species by Means of Natural Selection - Homer",
+    "Abhijnanashakuntalam - Kalidasa",
+    "The Wealth of Nations - Adam Smith",
+    "Gitanjali: Rabindranath Tagore's Nobel work - Rabindranath Tagore"
    ],
-   "answer": 3,
-   "explanation": "The pair Long Walk to Freedom - Karl Marx and Friedrich Engels is not correctly matched.",
+   "answer": 0,
+   "explanation": "The pair The Origin of Species by Means of Natural Selection - Homer is not correctly matched.",
    "topic": "Books and Authors",
    "level": 3,
    "source": "generated"
